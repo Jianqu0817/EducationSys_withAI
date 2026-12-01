@@ -23,6 +23,7 @@
 - **`knowledge-base/`**：250 张机检 0 硬性违规的教学法原子卡片（8 大分类桶）+ `MANIFEST.yaml`（v1.1）+ `GLOSSARY.md` + `CONFLICT_PRIORITY.md`。
 - **`eval-sets/golden_tutor_dialogues.jsonl`**：20 段带专家与 MRBench 8 维评分的黄金评测对话集。
 - **`tools/`**：知识库解析、OCR、Schema 机检（`validate_kb.py`）与索引重建（`rebuild_manifest.py`）工具链。
+- **`archive/`**：V1.1 建设期历史材料（问卷、任务书、阶段报告、OCR 中间产物、协作包快照），**已封存只读**，清单见 `archive/README.md`。
 
 ---
 
