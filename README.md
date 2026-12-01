@@ -1,1 +1,38 @@
 # EducationSys_withAI
+
+面向 18–30 岁成人的、全自动闭环、纯 Prompt 驱动的 **1对1 自适应交互教学系统**（覆盖学科考试、技能实操、论文深读、通识探索四大场景）。
+
+---
+
+## 必读入口（人类成员 & AI Agent）
+
+> **所有协作成员的 AI Coding Agent 接入本仓库后，请第一时间阅读根目录的 [AGENTS.md](./AGENTS.md)！**
+
+| 文档 | 适用对象 | 说明 |
+| :--- | :--- | :--- |
+| **[AGENTS.md](./AGENTS.md)** | **所有 AI Coding Agent** | 5 人（2:3）目录所有权、4 份核心契约、UI 事件流协议、教学与工程红线、Git/PR 规范 |
+| **[COLLABORATION.md](./COLLABORATION.md)** | **全体成员 & Agent** | 完整 5 人分工表、架构与数据流图、前端 Mock 并行方案、P0/P1/P2 优先级与 M0–M3 里程碑 |
+| **[AI教学设计系统_项目交接文档.md](./AI教学设计系统_项目交接文档.md)** | 架构与产品设计 | 系统顶层理念、教研/执教/评估解耦、Learning Harness 与风险应对矩阵 |
+| **[专家共创_Skill编写指南与大纲.md](./专家共创_Skill编写指南与大纲.md)** | 教研与 Skill 编写 | 4 份核心 Skill 共创骨架与正反样例规范 |
+| **[knowledge-base/CONFLICT_PRIORITY.md](./knowledge-base/CONFLICT_PRIORITY.md)** | 全体成员 & Agent | 17 条跨理论冲突仲裁铁律（系统运行时底线） |
+
+---
+
+## 当前资产总览（V1.1）
+
+- **`knowledge-base/`**：250 张机检 0 硬性违规的教学法原子卡片（8 大分类桶）+ `MANIFEST.yaml`（v1.1）+ `GLOSSARY.md` + `CONFLICT_PRIORITY.md`。
+- **`eval-sets/golden_tutor_dialogues.jsonl`**：20 段带专家与 MRBench 8 维评分的黄金评测对话集。
+- **`tools/`**：知识库解析、OCR、Schema 机检（`validate_kb.py`）与索引重建（`rebuild_manifest.py`）工具链。
+
+---
+
+## 克隆与上手避坑（Windows 必看）
+
+由于仓库内 `books/` 目录包含超长文件名 PDF，**Windows 环境克隆前请先开启 Git 长路径支持**：
+
+```powershell
+git config --global core.longpaths true
+git clone https://github.com/Jianqu0817/EducationSys_withAI.git
+```
+
+*(若日常开发无需拉取 200MB+ 原始 PDF 书籍，可使用 `git clone --filter=blob:none --sparse` 按需检出。)*
