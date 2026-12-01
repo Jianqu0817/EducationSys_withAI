@@ -1,0 +1,128 @@
+Step 5: Analyze Cognitive Strategies  177
+With regard to rules of thumb, there may also be large differences between
+the intuitive heuristics used by learners and the rules of thumb identified in
+a SAP analysis. We refer back to the rules of thumb presented in the previous
+section to make this point clear. The intuitive counterpart for the rule-of-
+thumb for going around curves with an unfamiliar vehicle by estimating the
+angle is to steer by lining up the hood ornament to the road stripe, a strategy
+that requires many more decisions and leads to a higher cognitive workload.
+The intuitive counterpart for the rule-of-thumb for defending in a soccer
+play by closely watching the ball is to focus on the person being defended
+against, a strategy that has negative effects on performance because feints will
+then easily set the defender on the wrong foot. The intuitive counterpart of
+the rule-of-thumb to control air traffic by making corrections only if this is
+necessary to prevent dangerous situations is to make many small corrections,
+a strategy that may work when only a few aircraft are on the radar screen
+but which is not suitable for handling large numbers of aircraft. And finally,
+the intuitive counterpart of the rule-of-thumb to adapt the amount of pre-
+sented information to the prior knowledge of the audience is to provide the
+audience with as much information as possible in the available time, a strat-
+egy that clearly does not work because the audience becomes cognitively
+overloaded.
+8.3  Using SAPs to Make Design Decisions
+Step 5 is only performed if information on systematic approaches to prob-
+lem solving is not available in the existing instructional materials. If the step
+is performed, the produced analysis results provide the basis for a number of
+different design activities. In particular, specified SAPs may help set up guid-
+ance for task performance, further refine an existing sequence of task classes,
+and design part of the supportive information. Furthermore, the identifica-
+tion of intuitive strategies may affect several design decisions.
+Designing Guidance for Task Performance
+SAPs can be used to design problem-solving guidance in the form of process
+worksheets (see Section 4.6 and Table 4.5 for an example). Such worksheets
+clearly indicate the phases to go through when carrying out the task. The
+rules of thumb may either be presented to the learners as statements (e.g., “If
+you want to improve your understanding of the problem, then you might
+try to draw a figure representing the problem situation”) or as guiding ques-
+tions (“What activities could you undertake to improve your understanding
+of the problem?”). Moreover, worksheets can be used to determine perfor-
+mance constraints that can be applied to ensure that learners cannot perform
+actions irrelevant to or detrimental for the phase they are working on
+and/or cannot continue to the next phase before successfully completing the
+
+178  Step 5: Analyze Cognitive Strategies
+current one. For example, based on the SAP presented in Figure 8.1, a per-
+formance constraint might be that learners must first submit their scheme
+of characteristics of the problem and its system boundaries to the teacher
+and are only allowed to continue solving the problem after this scheme has
+been approved.
+Refining Task Classes Through a Progression of SAPs
+SAPs can be used to refine an existing sequence of task classes, using a
+method known as knowledge progression (see Section 6.1). The easiest version
+of the task (i.e., the first task class) will usually be equivalent to the simplest
+or shortest path through a SAP-chart. Paths that are more complex and that
+correspond to more complex task classes can subsequently be identified in
+a process known as path analysis (Merrill, 1987). In general, more complex
+paths contain more decisions that need to be made and/or more goals that
+need to be reached than less complex paths. In addition, more complex paths
+usually contain the steps of simpler paths, so that a hierarchy of paths can be
+organized in order to refine a sequence of task classes. For example, three
+paths may be distinguished in the SAP-chart shown in Figure 8.1:
+1. The shortest path occurs for a standard problem. Thus, the question “Is
+this a standard problem?” is answered with “Yes.” Consequently, the first
+task class contains standard problems in thermodynamics.
+2. The next shortest path occurs for a nonstandard problem that can be
+transformed into a standard problem if the identification of key relations
+yields a solvable set of equations. Thus, the question “Is this a standard
+problem?” is answered with “No,” and the question “Is this a solvable
+set of equations?” is answered with “Yes.” Consequently, the second
+task class contains non­standard problems that can easily be converted to
+standard problems.
+3. The longest path occurs for a nonstandard problem that cannot be
+transformed into a standard problem through the identification of key
+relations. In this situation, the question “Is this a standard problem?” is
+answered with “No,” and the question “Is this a soluble set of equa-
+tions?” is also answered with “No.” Consequently, the third and final task
+class contains non­standard problems that can only be transformed into
+standard problems via reformulations, special cases, or analogies.
+Designing Supportive Information
+SAPs also provide the basis for designing the part of the supportive informa-
+tion related to cognitive strategies. First, SAPs can explicitly be presented
+to learners because they tell them how to best approach problems in a par-
+ticular task domain (see Section 7.1). Often, an instructional specification is
+needed after the analysis to ensure that the phases and the rules of thumb
+
+Step 5: Analyze Cognitive Strategies  179
+are formulated such that they are clearly understandable for the learners
+for whom the instruction is designed. Second, SAPs can drive the search
+for or design of modeling examples that give concrete examples of their
+application (see Section 7.2). Such modeling examples may be seen as either
+learning tasks with maximum process-oriented support or illustrations of
+cognitive strategies (see Figure 7.2). Finally, SAPs can be used to provide
+cognitive feedback to learners (see Section 7.4). For instance, learners can be
+asked to compare their own problem-solving process with a presented SAP
+or with modeling examples illustrating this SAP.
+Dealing With Intuitive Strategies
+The identification of intuitive strategies may affect decision making for the
+three design activities discussed. With regard to designing problem-solving
+guidance, the existence of intuitive strategies may be a reason to provide
+extra guidance to learners working on the learning tasks. This extra guid-
+ance prevents unproductive behaviors and mistakes that result from using
+the intuitive strategy. Providing particular aids such as process worksheets
+and structured answer forms can help learners stay on track and apply useful
+rules of thumb. Performance constraints can block using intuitive strate-
+gies and can force learners to apply a more effective systematic approach.
+In a course on scientific writing, for example, learners could be forced or
+coerced into fully decomposing their manuscript into ideas and subideas
+with associated headings and subheadings (i.e., to use a top-down breadth-
+first approach) before they are allowed to start writing the text. Certain word
+processors have this function (i.e., the outline function or view) built into
+them (see, for example, De Smet et al., 2011).
+With regard to refining task classes, the existence of intuitive strategies can
+be a reason for providing additional task classes, that is, to slowly work from
+simpler learning tasks toward more complex learning tasks. This allows learn-
+ers to carefully compare and contrast, at each level of complexity, their intui-
+tive approach to problem solving with more effective approaches. Ideally,
+the intuitive approach will then gradually be replaced, although it should be
+noted that some intuitive strategies are highly resistant to change.
+With regard to designing supportive information, the existence of intuitive
+strategies can be a reason to use particular instructional methods. For the
+coupling of SAPs and modeling examples, an inductive-expository strat-
+egy working from the study of modeling examples to the discussion of the
+general SAP is prescribed as the default strategy for novice learners (see
+Figure 7.3). To deal with intuitive strategies, extra modeling examples could
+be provided, and the inductive-expository strategy might be replaced by an
+inductive-inquisitory strategy (i.e., guided discovery), which offers oppor-
+tunities for learners to interconnect the newly presented phases and rules of
+thumb to their already existing intuitive ideas. For using cognitive feedback
+(see Section 7.4), the existence of intuitive strategies makes it of utmost

@@ -1,0 +1,411 @@
+251
+25    IT TAKES A COMMUNITY TO SAVE $100 MILLION
+COMMUNITIES OF PRACTICE
+IT TAKES A COMMUNITY TO
+SAVE $100 MILLION
+25
+
+252
+V
+LEARNING IN CONTEXT
+1
+
+WENGER, E. (2000). COMMUNITIES OF PRACTICE AND SOCIAL LEARNING SYSTEMS. ORGANIZATION,
+7, 225–246.
+QUOTE
+“Since the beginning of history, human beings have formed commu-
+nities that share cultural practices reflecting their collective learning:
+from a tribe around a cave fire, to a medieval guild, to a group of
+nurses in a ward, to a street gang, to a community of engineers
+interested in brake design. Participating in these ‘communities of
+practice’ is essential to our learning. It is at the very core of what
+makes us human beings capable of meaningful knowing.”
+Why you should read this article
+The Xerox corporation used to train their employees in a fairly orthodox
+way. They would provide manuals and training for their technicians
+who fixed the machines in order that they could meet the needs of the
+customer. Anyone having problems with their printer or photocopier
+would call a customer service rep who would send out a “trained”
+technician who would then fix the problem with the help of error codes.
+Sounds straightforward but in reality it didn’t work like that.
+First, the machines were highly unpredictable and often didn’t
+malfunction in the way prescribed in the manual (anyone frantically
+flicking through the “troubleshooting” section of a computer manual
+will be familiar with this). There were usually a myriad of overlapping
+problems that were not covered by the manual or by training and the
+knowledge needed to fix them represented what Michal Polanyi (1958)
+refers to as “tacit knowledge”, meaning things that we know, yet are
+difficult or that we are even unable to express. In other words, the way
+to fix the machines was not covered in manuals or training; it was often
+PAPER
+“Communities of Practice and Social Learning Systems”1
+IT TAKES A COMMUNITY
+TO SAVE $100 MILLION
+25
+TACIT
+KNOWLEDGE
+Implicit knowledge
+that’s hard to explain
+
+253
+25    IT TAKES A COMMUNITY TO SAVE $100 MILLION
+contained in a collective wisdom about the machines that was borne out
+of direct experience in fixing them.
+So how did they get anything done? Researcher Julian Orr spent time
+with the employees and noticed that many of them would meet for
+breakfast and discuss the problems they were facing while having coffee
+before work. They would share specialist knowledge of particular machines
+they had worked on and the various ways in which they could break down
+and the solutions they used to address the problem. He discovered that the
+employees would often share their stories and learn from each other in an
+informal way that the manuals and training did not cover.
+Xerox then created a knowledge management system of this tacit
+knowledge called Eureka, which was initially rolled out in France and then
+worldwide, where workers would input problems and solutions to a database
+which other workers could then access and learn from. As one worker notes:
+Eureka isn’t so much an end, as a beginning. Someone will call over
+the radio with a fault code like, ‘I’m having 12–142s’, and I can look it
+up in Eureka and scroll through common causes. It’s faster to find it
+in Eureka than it is to go in and fire up the documentation CD for the
+repair procedures there.
+(Bobrow & Whalen, 2002, p. 55)
+Eureka made its debut in 1994, and in 12 years of its implementation it
+saved Xerox over $100 million in service costs (Whalen & Bobrow, 2011).
+What they had created was a unique social learning system and a very
+good example of the power of a community of practice.
+Abstract of the article
+This essay argues that the success of organizations depends on their ability
+to design themselves as social learning systems and also to participate in
+broader learning systems such as an industry, a region, or a consortium.
+It explores the structure of these social learning systems. It proposes a
+social definition of learning and distinguishes between three “modes of
+belonging” by which we participate in social learning systems. Then it uses
+this framework to look at three constitutive elements of these systems:
+communities of practice, boundary processes among these communities,
+and identities as shaped by our participation in these systems.
+The article
+In 1991, Jean Lave and Etienne Wenger published a hugely influential
+book, claiming that learning is not a solitary enterprise but rather is formed
+through one’s cultural and historical context (Lave & Wenger, 1991).
+
+254
+V
+LEARNING IN CONTEXT
+Three elements need to be in place in order to be what they called a
+community of practice: the domain, the community, and the practice.
+In this 2000 article, Wenger develops this idea and begins by making
+the case that learning is essentially “an interplay between social
+competence and personal experience” (p. 227), that is to say there are
+certain competencies or skills that are socially recognised, such as being
+a qualified plumber, and then there are the personal experiences of
+plumbers within that social structure. Wenger argues that whenever
+there is tension between the two and one starts to pull against the other,
+learning takes place.
+What does it mean to “belong” to a community? There are three modes
+of belonging offered by the author: 1) engagement, where we do things
+together such as enter into dialogue or produce artefacts, 2) imagination,
+how we construct an image of ourselves; for example, conceiving of
+ourselves as a nation or that the earth is round are acts of imagination,
+and 3) alignment, where our activities chime with or are in sync with a
+broader set of processes such as the scientific method or obeying the
+law. These different modes help distinguish what a community is and
+how it functions in the sense that a community of imagination such as
+nation is very different from a community of engagement such as a team
+of electricians.
+Communities of practice then are collectives which have a shared set
+joint enterprise, feature mutual engagement and will have produced a
+shared repertoire of resources such as language, artefacts, narratives
+etc. and have ready access to these. Communities of practice have been
+around for centuries in the form of medieval guilds and are now popular
+in the form of online communities, and although they are focused on
+learning, they are not always positive entities. For example, the Witch
+trials of the nineteenth century were a community of practice that had
+“learned not to learn” (p. 230) and had become more of a closed circuit
+fuelled by dogma and fear rather than a flourishing network informed by
+evidence and dialogue. We see this today on the Internet, where virulent
+dogmatic communities troll and threaten others who don’t see the world
+as they do and dare to say so.
+Boundaries are an important idea within communities of practice
+as they suggest a liminal space (what Turner (1969) calls a “betwixt
+and between space”) where competence and experience converge and
+knowledge becomes expanded. For example, a group of educators who
+are largely concerned with philosophical aspects of education might
+come into contact with a community of cognitive scientists and learn
+more about the architecture of the brain, which might inform and even
+challenge preconceived ideas and thus expand their knowledge base,
+This process might even work the other way, with the cognitive scientists
+Three modes of
+belonging
+Communities of
+practice are not
+always positive
+LIMINAL SPACE
+A boundary or
+threshold
+COMMUNITY OF
+PRACTICE
+A collective that
+shares a profession
+or craft
+
+25    IT TAKES A COMMUNITY TO SAVE $100 MILLION
+255
+reconceiving their knowledge base and practice through the lens of
+various philosophical questions. In this way, a more cross-disciplinary
+approach can be enacted within organisations and institutions where
+different groups can meet, share, and exchange ideas with boundaries
+seen as a fruitful place of creation as opposed to rigid defensive
+boundaries to be protected.
+Another key element of social learning systems is individual
+identities. Wenger claims that “we define ourselves by what we are not
+as well as by what we are, by the communities we do not belong to as
+well as by the ones we do” (p. 239). For example, we do not stop being a
+parent when we go to work or stop being a science teacher when we’re
+not teaching science. We carry multiple identities as we move across
+boundaries from community to community, creating bridges as we do
+so. There are three elements to an identity: connectedness, expansiveness,
+and effectiveness. Connectedness refers to the kinds of enduring social
+relationships through which an identity gains depth. A robust identity
+has deep connections with others through shared history and experience
+and mutual commitments. Expansiveness refers to the fact that an
+identity will initially be defined in a local sense, but it will then cross
+multiple boundaries and will seek a range of experiences and direct
+participation in a range of other communities. Effectiveness asks whether
+an identity enables action and involvement and represents a vehicle for
+social participation. A healthy identity is empowering, not marginalising.
+Navigating the tensions between these different elements is a crucial
+aspect of forming a healthy identity within a social learning system.
+ELEMENTS OF
+IDENTITY
+Connectedness,
+expansiveness, and
+effectiveness
+COMMUNITIES OF PRACTICE AND LEGITIMATE
+PERIPHERAL PARTICIPATION
+For communities of practice, it requires a balance between core
+and boundary processes, so that the practice is both a strong
+node in the web of interconnections – an enabler of deep learning
+in a specific area – and, at the same time, highly linked with
+other parts of the system – a player in systemwide processes of
+knowledge production, exchange, and transformation.
+(Wenger, 2000, p. 243).
+Important here is the concept of legitimate peripheral participation,
+which describes how newcomers to a community of practice
+become experienced members and eventually old timers of
+LEGITIMATE
+PERIPHERAL
+PARTICIPATION
+Meaningful
+interaction between
+new and old
+members
+
+(Continued)
+
+256
+V
+LEARNING IN CONTEXT
+Conclusions/implications of the work for educational
+practice
+While all of the other articles in this book deal primarily with learning
+and teaching, this article possibly is more suited – in our opinion – to
+teachers and the community of practice that is the school.
+In terms of how to use the ideas outlined on Wenger’s article, he suggests
+that a community of practice should look at things like: events, leadership,
+connectivity, membership, projects, and artefacts (Table 25.1). Events bring
+together members of a community and must decide on the rhythm of these
+events; too many and members stop coming, too few and the community
+doesn’t gain momentum. The community also needs internal leadership
+and multiple forms of active membership such as networkers, thought
+leaders, and administrative workers. It’s also important for members of this
+community to be able to connect with each other through multiple forms
+of media (e.g. face-to-face, social media, computer-based environments)
+and to deepen their shared commitment by working on a range of projects
+together such as a literature review, empirical research, community
+projects, and so forth. Finally, a community should produce a set of
+artefacts such as documents, stories, tools, websites etc. which will remain
+practically useful as the community grows and evolves.
+Technology
+has afforded
+communities more
+opportunities
+2
+HTTPS://EN.WIKIPEDIA.ORG/WIKI/LEGITIMATE_PERIPHERAL_PARTICIPATION.
+that community. It sees learning as a social phenomenon that
+occurs in a context which is achieved through participation in
+a community. In this way we can see it as a form of situated
+learning (see Chapter 23, The culture of learning). Newcomers
+become community members by participating in simple, often
+low-risk tasks that are nevertheless both productive and
+necessary and which further the goals of the community.
+Through peripheral activities, novices become acquainted
+with the tasks, vocabulary, and organising principles of the
+community’s practitioners. In time, as newcomers become old
+timers and gain a recognised level of mastery, their participation
+takes forms that are more and more central to the functioning
+of the community. Legitimate peripheral participation suggests
+that membership in a community of practice is mediated by the
+possible forms of participation to which newcomers have access,
+both physically and socially.2
+
+(Continued)
+
+25    IT TAKES A COMMUNITY TO SAVE $100 MILLION
+257
+TABLE 25.1
+COMMUNITY
+DIMENSIONS
+(ADAPTED FROM
+WENGER, 2000,
+P. 231)
+How to use the work in your teaching
+In many cases, communities of practice are typically used as a template for
+subject specific associations where groups of English or maths teachers
+will create a network to share domain-specific knowledge about teaching
+particular exam units or address changing requirements of exam boards
+and government policy changes. When teachers get together and share
+ideas and experiences in this way, the results are often profoundly useful
+to the members of that community and are far more practical than the
+“official” advice given by exam boards. Nuanced knowledge such as how to
+A good example of this in practice is the ways in which certain
+educators choose to engage with the wider research about their own
+practice in the form of journal reading groups where teachers will meet
+weekly or monthly to discuss a research paper they have read and then
+discuss how it applies to their own immediate context. In this way, these
+communities then act as a sort of “brokerage” between research and
+practice and create a more evidence informed community.
+
+258
+V
+LEARNING IN CONTEXT
+teach Shakespeare to specific age groups in specific contexts can provide
+powerful instances of professional development with huge benefits to not
+just teachers but the students in their charge.
+In education we are currently seeing very far-reaching communities of
+practice form around education research, in the form of large networks
+such as researchED, but also more local ones in schools with the advent
+of research journal groups where teachers get together in their own time
+and read a particular article, literature review or book and then discuss
+ways in which that research is significant to their own context. The
+notion of communities of practice has particular resonance for all levels
+of educational institution, such as leadership for example, where head
+teachers often create networks to share and address specific problems
+that often only other school leaders can help with.
+By allowing communities of practice to not only form and collaborate
+but also to flourish beyond the borders of their own boundaries,
+educational institutions can harness a very powerful and old form of
+researchED
+International
+community sharing
+education research
+between researchers
+and practitioners
+COMMUNITIES OF PRACTICE IN ACTION
+Traditional knowledge management approaches attempt to capture
+existing knowledge within formal systems, such as databases.
+Yet systematically addressing the kind of dynamic “knowing”
+that makes a difference in practice requires the participation of
+people who are fully engaged in the process of creating, refining,
+communicating, and using knowledge (Wenger, 1998, p. 2). In
+this respect, you as reader might consider using this book as a
+starting point for a community of knowledge and practice within
+your school or section. Each of the chapters could be the basis
+of thinking and discussion on the content, the theory, its use in
+the school and class, etc. Here’s how: Every week or two one
+member of the community takes the time and makes the effort
+to thoroughly read a chapter (including some of the referenced
+materials); (s)he is the expert. The other teachers “just” read the
+chapter. Then, in a short (let’s say one hour) meeting the expert
+presents the content, after which a discussion ensues about the
+research, its usefulness, and – probably most importantly – how
+the school or section can best implement it and where. Finally,
+this is all brought into a shared document, wiki, or whatever so
+that there is documentation where (1) new teachers can go to
+begin their membership in the community and (2) new thoughts,
+information, and uses can be added, growing the database. Kind of
+like Eureka, which was implemented at Xerox!
+Using this book to
+form a community
+of practice
+
+25    IT TAKES A COMMUNITY TO SAVE $100 MILLION
+259
+knowledge creation and also empower their own members at the same
+time. Unlike the Xerox corporation they may not save $100 million (impact
+is far more difficult to quantify in education) but the knowledge created
+can have far-researching benefits to both teachers and students alike.
+Takeaways
+■
+■Communities of practice are systems of learning where participants
+come together in shared process of human endeavour.
+■
+■Communities of practice can create and share domain-specific knowl-
+edge that more formal systems cannot.
+■
+■The boundaries of such systems should not be closed and protected
+but rather should seek to connect with other communities to further
+knowledge.
+■
+■Communities of practice require three elements: domain, community,
+and practice.
+■
+■Belonging to a community of practice means having engagement,
+imagination and alignment.
+■
+■Communities of practice allow for legitimate peripheral participation
+where all members (newbies and old sods) can meaningfully participate.
+References
+BOBROW, D. G., & WHALEN, J. (2002). COMMUNITY KNOWLEDGE SHARING IN PRACTICE: THE
+EUREKA STORY. REFLECTIONS, 4, 47–59.
+LAVE, J., & WENGER, E. (1991). SITUATED LEARNING: LEGITIMATE PERIPHERAL PARTICIPATION.
+CAMBRIDGE: CAMBRIDGE UNIVERSITY PRESS.
+POLANYI, M. (1958). PERSONAL KNOWLEDGE: TOWARDS A POST-CRITICAL PHILOSOPHY. CHICAGO, IL:
+UNIVERSITY OF CHICAGO PRESS.
+TURNER, V. (1969). THE RITUAL PROCESS: STRUCTURE AND ANTI-STRUCTURE. CHICAGO, IL: ALDINE
+PUBLISHING.
+WENGER, E. (1998). COMMUNITIES OF PRACTICE LEARNING AS A SOCIAL SYSTEM. SYSTEMS
+THINKER, 9(5), NP.
+WENGER, E. (2000). COMMUNITIES OF PRACTICE AND SOCIAL LEARNING SYSTEMS.
+ORGANIZATION, 7(2), 225–246.
+WHALEN, J., & BOBROW, D. G. (2011). COMMUNAL KNOWLEDGE SHARING: THE EUREKA
+STORY. IN M. H. SZYMANSKI AND J. WHALEN (EDS.), MAKING WORK VISIBLE: ETHNOGRAPHICALLY
+GROUNDED CASE STUDIES OF WORK PRACTICE (PP. 257–284). CAMBRIDGE: CAMBRIDGE UNIVERSITY
+PRESS.
+Suggested readings and links
+FREQUENTLY ASKED QUESTIONS ABOUT COMMUNITIES OF
+PRACTICE, NETWORKS, AND SOCIAL LEARNING SET UP BY
+ETIENNE AND BEVERLY WENGER-TRAYNER ARE
+AVAILABLE FROM HTTP://WENGERTRAYNER.COM/FAQS/.
+
+260
+V
+LEARNING IN CONTEXT
+A CHAPTER WRITTEN BY ETIENNE AND BEVERLY WENGER-
+TRAYNER: LEADERSHIP GROUPS, A PRACTICE FOR FOSTERING
+LEADERSHIP IN SOCIAL LEARNING CONTEXTS, IS
+AVAILABLE FROM HTTPS://WENGER-TRAYNER.COM/WP-CONTENT/
+UPLOADS/2013/03/13-11-25-LEADERSHIP-GROUPS-V2.PDF.
+STRATEGIC EVALUATION OF NETWORK ACTIVITIES. HIGHLIGHTS
+OF THE DEVELOPMENT OF THE FRAMEWORK AND ITS
+APPLICATION TO A PROJECT.
+AVAILABLE FROM HTTP://WENGER-TRAYNER.COM/RESOURCES/
+PUBLICATIONS/STRATEGICEVALUATION-OF-NETWORK-ACTIVITIES/.
+A RESOURCE FROM DURHAM UNIVERSITY ON HOW TO APPLY
+COMMUNITIES OF PRACTICE TO HIGHER EDUCATION WITH A
+FOCUS ON TECHNOLOGY IS
+AVAILABLE FROM HTTP://COMMUNITY.DUR.AC.UK/
+LT.TEAM/?PORTFOLIO=COMMUNITIES-OF-PRACTICE.
+A GOOD DEFINITION OF LEGITIMATE PERIPHERAL
+PARTICIPATION IS
+AVAILABLE FROM WWW.IGI-GLOBAL.COM/DICTIONARY/LEGITIMATE-
+PERIPHERAL-PARTICIPATION/17026.
+
+261
+VI    CAUTIONARY TALES
+We close this book with four cautionary tales because, as they say in
+Dutch, a person forewarned counts double. We discuss whether learners
+really know what’s best for them, when teaching kills learning, what are
+the ten dubious reasons for using multimedia, and what the ten deadly
+sins of education are.
+CAUTIONARY TALES
+PART VI

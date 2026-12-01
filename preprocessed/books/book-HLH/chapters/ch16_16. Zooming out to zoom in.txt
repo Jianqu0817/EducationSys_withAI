@@ -1,0 +1,425 @@
+155
+16    ZOOMING OUT TO ZOOM IN
+ELABORATION THEORY OF INSTRUCTION
+ZOOMING OUT TO ZOOM IN
+16
+
+156
+IV
+THE TEACHER
+PAPER
+“The elaboration theory of instruction”3
+ZOOMING OUT TO ZOOM IN
+16
+QUOTE
+“The simple-to-complex sequence prescribed by the Elaboration
+Theory helps to ensure that the learner is always aware of the
+context and importance of the different ideas that are being taught.
+It allows the learner to learn at the level of complexity that is most
+appropriate and meaningful to him or her at any given state in the
+development of one’s knowledge”
+Why you should read this article
+As a young musician, Claude Debussy was greatly influenced by the
+German composer Richard Wagner and once considered his music to
+represent the birth of modern music, but in later years he began to feel
+that his work was not as significant as he previously thought and later
+referred to him as “a beautiful sunset that was mistaken for a dawn”.4
+The use of analogy is really a form of heuristic which aims to illuminate
+meaning by introducing a new concept and relating it to a concept
+already known to the learner. To someone who was not knowledgeable of
+the music of either composer, or indeed the genre as a whole, it would be
+impossible to discern whether Wagner was as ground-breaking as many
+thought he was but by using the comparison of a sunset and a dawn as
+an analogy, Debussy is able to illuminate the novice as to how that might
+make sense and orient them towards a deeper appreciation, or at least
+initiate them into a first stage of understanding of the debate.
+The use of analogy is just one component of elaboration theory,
+a model for the sequencing and organising instruction on a course
+3
+
+REIGELUTH, C., & STEIN, F. (1983). THE ELABORATION THEORY OF INSTRUCTION. IN C.
+REIGELUTH (ED.), INSTRUCTIONAL DESIGN THEORIES AND MODELS, HILLSDALE, NJ: ERLBAUM ASSOCIATES.
+4
+
+DEBUSSY, C. (1971). L’INFLUENCE ALLEMANDE SUR LA MUSIQUE FRANCAISE. IN MONSIEUR CROCHE
+(P.  67). PARIS: EDITIONS GAILLIMARD.
+ELABORATION
+THEORY
+Content should be
+ordered from simple
+to complex
+
+157
+16    ZOOMING OUT TO ZOOM IN
+of content developed by Charles Reigeluth in the 1970s and 1980s.
+The organising structure for a particular course may be conceptual,
+procedural, or theoretical and requires various strategy components such
+as “epitomising” or giving the ultimate concrete examples of a particular
+concept and providing analogy to initiate the learner into a particular
+domain of knowledge. In the intervening years, elaboration theory has
+been well received by the community and has been highly influential in
+course design and the sequencing of instruction.
+Summary of the article (adapted from the chapter)
+The elaboration theory’s prescriptions are based both on an analysis
+of the structure of knowledge and on an understanding of cognitive
+processes and leaming theories. As with other theories, goals form the
+basis for prescribing models. The most important aspect of all three
+models is a specific kind of simple-to-complex sequence, which is an
+extension of Ausubel’s subsumptive sequencing, Bruner’s spiral curriculum,
+and Norman’s web learning. This sequencing pattern helps to build stable
+cognitive structures, provides a meaningful context for all instructional
+content, and allows for a meaningful context for all instructional content
+and meaningful application-level learning from the very first “lesson”.
+Gagné’s learning-prerequisite sequences are then introduced only as they
+become necessary within each lesson, and systematic integration and
+review are provided at the end of each lesson and unit. Also, each lesson
+is adjusted in certain ways to make it appropriate for the ability level of
+the students in relation to the complexity or difficulty of the content.
+The article
+Using an analogy, the authors liken the initial stage of elaboration theory
+to looking at a picture with a zoom lens. You begin with an overview
+or wide-angle view of things which allows you to see the component
+parts and how they relate to one another, however with no detail. From
+there you can zoom into the component parts and look more closely
+at its individual elements and their subtleties (in contrast to “cutting”
+to a detail). Then you zoom back out again and consider how those
+individual elements relate to the whole picture again. These smaller
+constituent parts are what Robert Gagné (1968, 1977) referred to as
+learning prerequisites which represent the fact that in order to acquire new
+knowledge, certain previous knowledge is needed to fully understand it
+(see also Chapter 6, What you know determines what you learn).
+For example, when looking at Picasso’s “Guernica” as a whole, it
+seems to be an abstract collection of unrelated images. However,
+when the viewer zooms in, they can see a bull, a horse and numerous
+SUBSUMPTIVE
+SEQUENCING
+General to complex
+SPIRAL
+CURRICULUM
+Revisiting content
+with increasing
+complexity each
+time
+LEARNING
+PREREQUISITES
+Foundational
+knowledge needed
+to build new
+knowledge
+
+158
+IV
+THE TEACHER
+faces contorted with pain. When they learn that the bull and horse are
+significant images in Spanish culture and that Guernica was the site of a
+bombing during the Spanish Civil war where many civilians were killed,
+they can begin to attribute meaning where previously there was none.
+These elements of knowledge coalesce to form a deeper understanding
+and appreciation of the work through a process of zooming in and out
+and connecting various elements, previously unconnected.
+Reigeluth (1979, pp. 8–9) summed this up as follows:
+A person starts with a wide angle view, which allows one to see the
+major part of the picture and the major relationships among those
+parts (e.g. the composition or balance of the picture), but without any
+detail.
+Zooming in at one level on a given part of the picture allows the
+person to see the major subparts.
+After having studied those subparts and their interrelationships,
+the person could then zoom back out to the wide-angle view to
+review the other parts of the whole picture and to review the context
+of this part within the whole picture.
+The person continues this pattern of zooming in at one level to see
+the major subparts of a part and zooming back out for context and
+review, until the whole picture has been seen at the first level of detail.
+The person follows the same zoom-in/zoom-out pattern for the
+second level of detail, the third level, and so on, until the desired level
+of detail is reached.
+The authors’ outline of elaboration theory features seven major strategy
+components: (1) an elaborative sequence, (2) learning-prerequisite
+sequences, (3) summary, (4) synthesis, (5) analogies, (6) cognitive
+strategies, and (7) learner control. The most important of these is the
+initial stage where the emphasis should be on introducing the overall
+topic or course with the aim of moving from simple-to-complex
+components in the instructional design. At this stage a key concept,
+procedure, or principle should be epitomised with additional layers of
+complexity being added appropriately later on. According to Reigeluth
+(1979), such an epitome is a “perfect example” of the to-be-learned
+material plus it also has what he calls “a single orientation” in that it
+emphasises only one kind of content. Simply stated, an epitome is the
+simplest and most fundamental example of an idea; the exemplary
+example. Epitomising is differentiated from summarising a topic by
+introducing a small element of the concept at a concrete level with
+applicable examples, which then allows the learner to build on those and
+relate them to subsequent concepts, procedures, or principles.
+The seven
+components of
+elaboration theory
+EPITOME
+The exemplary
+example
+
+159
+16    ZOOMING OUT TO ZOOM IN
+A summariser is a strategy component which gives a concise statement
+of what has been learned with typical easy-to-remember examples and
+a diagnostic test to be taken by the learner. A synthesiser will integrate
+what has already been learned with the bigger picture and aims to
+increase student motivation and agency by creating more continuity
+between new knowledge and the learner’s prior knowledge. The use of
+analogy is recommended to relate new or difficult knowledge to familiar
+knowledge. For example, when teaching iambic pentameter in poetry,
+the teacher might use the analogy of rhythm in a contemporary song
+which may be familiar to the learners. Cognitive strategies are strategy
+components which explicitly harness the cognitive architecture of
+the brain by using less domain-specific elements such as diagrams,
+mnemonics, or paraphrases. However this component veers somewhat
+dangerously close to the idea of generic skills which is less supported
+by more recent evidence (Tricot & Sweller, 2014). The learner control
+component refers to the process where the learner has more agency
+over the entire domain of knowledge due to the knowledge they have
+acquired and are then best placed to use metacognitive strategies to
+decide where to focus their attention on what they wish to review or
+attend to more closely to plug any gaps they might have. A key element of
+this last component is that material will have been presented in a simple-
+to-complex sequence with various concepts clearly labelled so that the
+learner can choose where to select and review the relevant content.
+They also note that there are two fundamental types of sequencing
+strategies, namely a topical sequencing where a topic or task is taught
+to that level of understanding or competence which is necessary to go to
+the next level, and spiral sequencing where learners study the material in
+a number of rounds, going deeper or broader in each round. Within each
+of these two sequencing strategies, one can choose to go from simple to
+complex, general to detailed, or concrete to abstract.
+Designing instruction according to the elaboration model has two
+major phases. The first phase is structuring the subject matter. This is
+done in the following six steps (see Figure 16.1):
+1. Select how you want to organise the content based on what your
+instruction hopes to achieve. Should it be conceptual, procedural, or
+theoretical?
+2. Develop an organising structure in the most detailed/complex version
+that the student needs to learn (i.e. detailed content analysis or task
+description).
+3. Analyse the organising structure to determine which aspect(s) of con-
+tent should be presented in the epitome and which in each level of elab-
+oration. This is the “skeleton”.
+SYNTHESISER
+Presentation device
+to help learners
+integrate new
+content
+Learner control
+supports agency of
+the learner
+PHASE 1
+Structure the subject
+matter
+
+160
+IV
+THE TEACHER
+FIGURE 16.1
+THE SIX-
+STEP DESIGN
+PROCEDURE FOR
+STRUCTURING
+THE INSTRUCTION
+IN ANY COURSE
+ENTAILING
+COGNITIVE
+SUBJECT MATTER
+(REIGELUTH &
+STEIN, 1983, P. 371)
+Having done this we can begin with phase 2, namely designing the actual
+instruction (Reigeluth, 1979; Reigeluth & Stein, 1983). First, we present
+the epitome. Having done this we present what is known as a level-1
+elaboration, which provides detail of the aspect of the epitome that is
+most important or contributes most to an understanding of the whole
+structure. We follow this by a summariser with an expanded epitome,
+which is followed by another level-1 elaboration with a summariser and
+an expanded epitome until all aspects of the content in the epitome have
+been elaborated at that level. Then a deeper – level-2 – elaboration is
+presented and so forth until the level of detail/complexity specified by
+the objectives is attained in all aspects of the content. See Figure 16.2.
+Reigeluth and Stein define a summariser as an additional instructional
+strategy component of elaboration theory which provides 1) a
+concise statement of each concept, idea or fact that has been taught;
+2) a reference example or a relatively easy to remember example of
+that reference; and 3) some kind of self-test for each of the ideas.
+Furthermore, there are two types of summariser: an internal summariser
+which appears at the end of each lesson and reviews only the content
+covered in that lesson, and a within-set summariser which covers all the
+material that has been taught up until this point in the “set of lessons”
+which refers to any single lesson and the lesson on which it elaborates in
+addition to the coordinate lessons that also elaborate on that lesson. For
+example, when studying a novel such as “The Great Gatsby” the teacher
+might use some form of advance organiser (see Chapter 6, What you
+know determines what you learn) featuring a definition of the American
+dream and an easy to understand example and then set a quiz on the
+PHASE 2
+Design the
+instruction
+EXAMPLE
+Internal and within-
+set summarisers
+4. Put some meat on the skeleton by adding the other two types of content
+plus facts at the lowest appropriate levels of detail. For example, if you
+chose in the first step for a conceptual organisation, then add the neces-
+sary procedural and theoretical content.
+5. Establish the scope and depth of each lesson that will comprise each
+level. How broad and deep do your students need to learn?
+6.	Plan the internal structure of each lesson. Determine what is prerequi-
+site to what, what is needed to understand the whole, and what anal-
+ogies, synthesisers, and summarisers you’ll use. Finally, specify the
+content of each expanded epitome.
+
+161
+16    ZOOMING OUT TO ZOOM IN
+sequence of events and that relates to the American dream in Chapter 4
+covered in that lesson. For homework, the teacher might set a quiz on all
+new vocab encountered in Chapters 1–4.
+Space doesn’t allow us to discuss all of the different aspects of
+this theory. We, however, strongly recommend going to the original
+sources (links are given in the references; Reigeluth, 1979; Reigeluth
+& Stein, 1983) as they present many examples of epitomes, sequences,
+and structures for using elaboration theory in many different fields
+(government, STEM, language, etc.).
+Conclusions/implications of the work for educational
+practice
+Reigeluth and Stein stress that elaboration theory is mainly to be used
+at a macro level and is most helpful when looking at the “big picture”.
+Essentially it’s a series of strategic components to be considered when
+FIGURE 16.2
+A DIAGRAMMATIC
+REPRESENTATION
+OF THE
+ELABORATION
+MODEL OF
+INSTRUCTION
+(REIGELUTH &
+STEIN, 1983, P. 367)
+
+162
+IV
+THE TEACHER
+planning the sequencing and organising of a course which borrowed
+from emerging cognitive psychology at the time.
+The core idea in elaboration theory is a deceptively simple one: when
+designing a sequence of lessons units, content should be presented in a
+simple way at first and then with increasingly complexity, but crucially
+the student must have a sound contextual understanding of the broad
+domain within which to process and assimilate new knowledge, skills,
+and concepts. This has many implications, particularly in terms of
+curriculum design; indeed Reigeluth notes that his work draws heavily
+on the concept of the spiral curriculum (Bruner, 1960) which asserts that
+no content is too “difficult” for students if it is presented in the right way.
+Bruner wrote: “We begin with the hypothesis that any subject can be
+taught effectively in some intellectually honest form to any child at any
+stage of development” (p. 33).
+How to use the work in your teaching
+As stated, the most important element of elaborative teaching is not
+just the sequencing of content from simple to increasingly complex, but
+the introduction of new content in relation to previously understood
+knowledge, skills and concepts. Reigeluth and Stein provide a number
+of examples of how to provide epitomes at the outset of a course. For
+example, when introducing a course on economics one might begin
+instruction by selecting or “epitomising” the concept of supply and
+demand and then zooming in and out as necessary.
+THEORETICAL EPITOME FOR AN INTRODUCTORY
+COURSE IN ECONOMICS:
+Organising content (principles) – the law of supply and demand
+(a) An increase in price causes an increase in the quantity supplied
+and a decrease in the quantity demanded.
+(b) A decrease in price causes a decrease in the quantity supplied
+and an increase in the quantity demanded.
+
+Supporting content – concepts of price, supply, demand, increase,
+decrease
+EXAMPLE
+Using an epitome
+in Economics
+instruction
+There has been a recent shift towards carefully considering curriculum
+design, particularly in the UK where the government inspection body will
+now examine the ways in which schools are choosing, sequencing, and
+
+163
+16    ZOOMING OUT TO ZOOM IN
+Takeaways
+■
+■Begin a course by “epitomising” a key concept or idea and then zooming
+in or out using it to build connections in the learner’s knowledge base.
+■
+■Use summarisers at the end of a lesson to consolidate knowledge and
+relate to the “bigger picture” through quizzes.
+■
+■Use analogies to relate new knowledge to familiar concepts and ideas.
+■
+■Sequence your lessons/curricula either from simple to complex, gen-
+eral to detailed, or concrete to abstract.
+■
+■Once the learner has a sound understanding of a domain of knowl-
+edge, then allow them more control over which areas they need to
+zoom in on to consolidate knowledge.
+References
+BRUNER, J. S. (1960). THE PROCESS OF EDUCATION. CAMBRIDGE, MA: HARVARD UNIVERSITY PRESS.
+DEBUSSY, C. (1971) L’INFLUENCE ALLEMANDE SUR LA MUSIQUE FRANCAISE, IN F. LESEUR (ED.),
+MONSIEUR CROCHE (PP. 67). PARIS: EDITIONS GAILLIMARD.
+FIGURE 16.3
+A DIAGRAMMATIC
+REPRESENTATION
+OF A SET OF
+LESSONS
+(REIGELUTH &
+STEIN, 1983, P. 359)
+designing course content. One positive aspect of this is that it moves us
+away from the idea of learning as a single unit (a lesson) where teachers
+must demonstrate student progress within that unit. By considering how
+a particular “set” of lessons might link with and “elaborate” on previous
+lessons, we can begin to see how student learning takes place over many
+different phases and is cumulative in nature. 3 gives a good model of
+what you can do to implement the elaboration theory in your teaching,
+particularly when considering the sequencing of content and the use of
+summarisers.
+
+164
+IV
+THE TEACHER
+GAGNÉ, R. M. (1968). LEARNING HIERARCHIES. EDUCATIONAL PSYCHOLOGIST, 6(L), L–6.
+GAGNÉ, R. M. (1977). THE CONDITIONS OF LEARNING (3RD ED.). NEW YORK, NY: HOLT, RINEHART &
+WINSTON.
+REIGELUTH, C. M. (1979). IN SEARCH OF A BETTER WAY TO ORGANIZE INSTRUCTION: THE
+ELABORATION THEORY. JOURNAL OF INSTRUCTIONAL DEVELOPMENT, 2(3), 8–15. AVAILABLE FROM
+WWW.RESEARCHGATE.NET/PUBLICATION/226063833_THE_ELABORATION_THEORY_OF_
+INSTRUCTION_A_MODEL_FOR_SEQUENCING_AND_SYNTHESIZING_INSTRUCTION_11.
+REIGELUTH, C. M., & STEIN, F. (1983). THE ELABORATION THEORY OF
+INSTRUCTION. IN C. REIGELUTH (EDS.), INSTRUCTIONAL DESIGN THEORIES
+AND MODELS: AN OVERVIEW OF THEIR CURRENT STATUS (PP. 335–381). HILLSDALE,
+NJ: ERLBAUM ASSOCIATES. AVAILABLE FROM WWW.RESEARCHGATE.NET/
+PUBLICATION/243768474_THE_ELABORATION_THEORY_OF_INSTRUCTION_19.
+TRICOT, A., & SWELLER, J. (2014). DOMAIN-SPECIFIC KNOWLEDGE AND WHY TEACHING
+GENERIC SKILLS DOES NOT WORK. EDUCATIONAL PSYCHOLOGY REVIEW, 26, 265–283.
+Suggested readings and links
+THE WEBSITE INSTRUCTIONALDESIGN.ORG GIVES A GOOD
+OVERVIEW OF ELABORATION THEORY.
+AVAILABLE FROM HTTPS://WWW.INSTRUCTIONALDESIGN.ORG/THEORIES/
+ELABORATION-THEORY/.
+THE DESIGN THEORY DATA BASE PRESENTS THIS OVERVIEW OF
+ELABORATION THEORY.
+AVAILABLE FROM HTTP://JCSITES.JUNIATA.EDU/STAFF/PHEASAJ/INSYS525/
+ELABORATION.HTML.
+IF YOU WANT TO KNOW MORE ABOUT HOW TO SEQUENCE
+ACCORDING TO ELABORATION THEORY, HERE’S A GOOD
+ARTICLE: REIGELUTH, C. M., MERRILL, M. D., WILSON, B. G., & SPILLER, R. T. (1980).
+THE ELABORATION THEORY OF INSTRUCTION: A MODEL FOR SEQUENCING
+AND SYNTHESIZING INSTRUCTION. INSTRUCTIONAL SCIENCE, 9, 195–219.
+AVAILABLE FROM WWW.RESEARCHGATE.NET/PUBLICATION/226063833_
+THE_ELABORATION_THEORY_OF_INSTRUCTION_A_MODEL_FOR_
+SEQUENCING_AND_SYNTHESIZING_INSTRUCTION_11.
+IMPORTANT CRITIQUE OF ELABORATION THEORY WITH SOME
+FURTHER RECOMMENDATIONS:WILSON, B. & COLE, P. A. CRITICAL
+REVIEW OF ELABORATION THEORY ETR&D (1992). 40, 63. DOI: 10.1007/
+BF02296843.
+A VIDEO WHICH GIVES AN OVERVIEW OF THE MAIN TENETS OF
+THE ELABORATION THEORY OF INSTRUCTION.
+AVAILABLE FROM HTTPS://WWW.YOUTUBE.COM/WATCH?V=
+8RPBANBKPAS.

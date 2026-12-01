@@ -1,0 +1,43 @@
+248  Step 9: Analyze Prerequisite Knowledge
+in a task domain and, to a lesser degree, by teachers. This is because experi-
+enced task performers are very familiar with their domain, which makes it
+difficult to put themselves in the position of novices. Therefore, the analysis
+process should typically go one or two levels beyond the entry level as indi-
+cated by proficient task performers or teachers.
+12.2  Analyzing Misconceptions
+In addition to a rational analysis of the knowledge prerequisite to learning
+to perform particular rules or procedural steps, an empirical analysis may be
+performed to identify misconceptions that may hinder the acquisition of
+prerequisite knowledge. The term misconception is often used in a broad
+sense, referring not only to erroneous concepts but also to naïve or buggy
+plans (in the case of knowledge of plans) and misunderstandings (in the case
+of knowledge of principles). Quite often, misconceptions arise from dif-
+ferences in linguistic usage. For instance, whereas approximately the same
+language is spoken in the United States and Great Britain, some words have
+other meanings. In the United States, the concept ‘tip’ refers to what one
+adds to a restaurant bill for good service, whereas in Great Britain it refers to
+a place where garbage is dumped. In other words, the concept ‘refuse tip’ can
+have two completely different meanings. For a designer, the concept ‘elegant’
+refers to how attractive something is, while for a computer programmer,
+‘elegant’ refers to how parsimonious the program is (i.e., how few lines were
+needed for the program). In other words, the concept ‘elegant application’
+can have two completely different meanings. In teaching, one should be
+aware of such differences to prevent misconceptions hindering learning.
+With regard to plans, an example of a common naïve plan in scientific
+writing concerns the misuse of ‘et al.’ for all citations in the body text with
+more than two authors. For three, four, or five authors, the correct plan
+(according to the Publication Manual of the American Psychological Association,
+6th edition) is to cite all authors the first time the reference occurs and to
+include only the surname of the first author followed by ‘et al.’ in subsequent
+citations (not underlined or italic and with a period after ‘al’). For six or
+more authors, the correct plan is to cite only the surname of the first author
+followed by ‘et al.’ from the very first time the reference occurs.
+With regard to principles, an example of a common misunderstanding
+(also referred to as a misconception) is that heavy objects fall faster than
+light objects. This misunderstanding might easily interfere with the correct
+application of the procedures for computing forces, masses, and acceleration.
+Actually, in the absence of air resistance (in a vacuum) all objects fall at the
+same rate of acceleration, regardless of their mass. The analysis of miscon-
+ceptions best starts from a description of all prerequisite knowledge for one
+particular recurrent task aspect. Then, the question to ask for each concept,
+plan, or principle is: Are there any misconceptions or misunderstandings for

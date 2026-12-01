@@ -1,0 +1,571 @@
+8    Pebble in the Pond
+81
+DOI: 10.4324/9781003228165-10
+M. DAVID MERRILL AND JEROEN VAN MERRIËNBOER ON
+INSTRUCTIONAL DESIGN
+PEBBLE IN THE POND
+8
+ANALYSIS
+STRATEGY
+DESIGN
+PRODUCTION
+PROBLEMS
+
+82
+8
+2
+Curriculum Development/Instructional Design
+PEBBLE IN THE POND
+ARTICLES
+Training complex cognitive skills: A four-component
+instructional design model for technical training
+1
+
+A pebble-in-the-pond model for instructional design
+2
+QUOTE
+
+“Merely following a series of steps, when there is insufficient
+guidance as to quality, is likely to result in an inferior product.” 
+3
+Why You Should Read These Articles
+The famous Dutch philosopher (and football player, or is it the other
+way around?) Johan Cruijff once said, “Something has to happen before
+something happens”. Cruijff’s “words of wisdom” are often, at first glance,
+waved off by many as nonsensical or trite but behind the seemingly trite
+phrase there lies hidden wisdoms about the elusive nature of expertise.
+Take the moment in 1995 in the Champions League final between Ajax
+Amsterdam and AC Milan when Louis van Gaal, the Ajax coach, got
+really mad about what an opposing player from AC Milan did – it’s called
+dangerous play when you raise your leg so high that it can injure an
+opposing player – which the ref didn’t penalise. To make his point, he
+jumped and gave a demonstrative “karate-kick” in the air. It could have
+gotten him a red card (it didn’t), but what it did do according to the players
+was shake the team up and Ajax won the match on a late goal by Patrick
+Kluivert and were the European champions. Van Gaal needed to shake
+things up; something needed to happen to get something to happen.
+When you throw a pebble into a pond, you get a series of ripples
+starting from where the pebble hit the water and emanating out from
+1
+VAN MERRIENBOER, J. J. G. (1997). TRAINING COMPLEX COGNITIVE SKILLS: A  FOUR-COMPONENT
+INSTRUCTIONAL DESIGN MODEL FOR TECHNICAL TRAINING. EDUCATIONAL TECHNOLOGY
+PUBLICATIONS.
+2
+MERRILL, M. D. (2002). A PEBBLE-IN-THE-POND MODEL FOR INSTRUCTIONAL DESIGN. PERFORMANCE
+IMPROVEMENT, 41(7), 39–44.
+3
+MERRILL, M. D. (2002). A PEBBLE-IN-THE-POND MODEL FOR INSTRUCTIONAL DESIGN. PERFORMANCE
+IMPROVEMENT, 41(7), 39–44.
+
+83
+8    Pebble in the Pond
+that point. This one thing happening causes other things to happen.
+David Merrill came up with his Pebble-in-the-Pond design model in 2002
+which consists of a series of expanding activities initiated by first casting
+in a pebble, that is, a whole task or problem of the type that learners will
+be taught to accomplish by the instruction: the content to be learned.
+This is followed by a series of design activities which he notes is a version
+of the 4C/ID model proposed in 1992 and expanded in 1997 by Jeroen van
+Merriënboer.
+Abstracts of the Articles
+Training Complex Cognitive Skills
+Our society is characterised by fast technological changes. More and
+more routine tasks are taken over by machines. As a result, complex
+cognitive tasks that must be performed by humans because they
+require flexible problem-solving behaviour are becoming increasingly
+important. . . . While there is an increasing need for instructional
+guidelines that may help to design efficient training programs for
+complex cognitive skills, and to make those training programs more
+effective in terms of learning outcomes, only a few of those guidelines
+have been discussed in the literature. . . . The main purpose of this book
+is to fill this gap by giving a comprehensive description of the Four-
+Component Instructional Design model (4C/ID-model) . . . . This
+model presents diverse guidelines and heuristics for the development
+of training programs for complex cognitive skills . . . [through] the
+integration of theoretical developments and empirical results . . .
+A Pebble-in-the-Pond Model for Instructional Design
+Instructional systems development (ISD) has recently come under attack to
+suggestions that it may not be an appropriate methodology for developing
+effective instruction (Gordon & Zemke, 2000). ISD is accused of being
+too slow and clumsy, of claiming to be a technology when it is not, of
+producing bad instruction, and of being out of touch with today’s training
+needs. The aphorism that a bad craftsman blames his tools is helpful here.
+It should be obvious to the thoughtful observer that the problem may be
+the implementation of ISD, not a systematic approach itself.
+The Articles
+Let’s begin with Jeroen van Merriënboer’s, 1997 ground-breaking book
+Training complex cognitive skills: A four-component instructional design
+model for technical training. His 4C/ID model has become a go-to model
+4C/ID: Four
+Component
+Instructional Design
+
+84
+2
+Curriculum Development/Instructional Design
+for designing instruction for teaching, training, and curricula that
+can be applied to real world problems. According to van Merriënboer
+and colleagues (2002), it “addresses at least three deficits in previous
+instructional design models”. First, [it] focuses on
+the integration and the coordinated performance of task-specific
+constituent skills rather than on knowledge types, context or
+­presentation-delivery media. Second, [it] makes a critical distinc­
+tion between supportive information
+4 and required just-in-time
+information. . . . And third, traditional models use either part-task
+or whole-task practice; the 4C/ID model recommends a mixture
+where part-task practice supports very complex, “whole-task”
+­learning. (p. 39)
+4C/ID is a holistic design approach based upon authentic whole
+learning task. This is the opposite of atomistic design where complex
+contents and tasks are usually reduced to their simplest or smallest
+elements. Such a holistic design approach deals with complexity without
+losing sight of the separate elements and the interconnections between
+them. In this holistic approach, each learning task confronts the learner
+with all or almost all of the constituent skills needed to perform the
+task, including the knowledge and attitudes associated with them.
+This approach solves three common educational problems, namely,
+compartmentalisation (i.e., separation of a whole into distinct parts or
+categories), fragmentation (i.e., breaking something down into small,
+incomplete, or isolated parts which cannot magically be integrated when
+needed), and the transfer paradox (i.e., where methods that work best for
+reaching isolated, specific objectives are not best for reaching integrated
+objectives and transfer of learning.
+4
+INFORMATION RELEVANT FOR LEARNING THE NON-RECURRENT (I.E., PROBLEM SOLVING,
+REASONING AND DECISION-MAKING) ASPECTS OF LEARNING TASKS THROUGH ELABORATION
+AND UNDERSTANDING.
+PROBLEMS WITH TRADITIONAL EDUCATION/
+INSTRUCTIONAL DESIGN
+Compartmentalisation: The tendency in traditional education to
+teach knowledge, skills, and attitudes separately. This approach
+hinders complex learning and competence development.
+Compartmentalisa­
+tion, Fragmentation,
+Transfer paradox
+(Continued)
+
+85
+8    Pebble in the Pond
+A basic assumption of the 4C/ID model is that educational programs
+designed for acquiring complex cognitive skills can be described in
+terms of four basic components, namely (a) learning tasks, (b) supportive
+information, (c) procedural information, and (d) part-task practice (see
+Figure 8.1). Learning tasks provide the backbone of the educational
+program; they provide learning from varied experiences and explicitly
+aim at the transfer of learning. The three other components are
+connected to this backbone.
+Van Merriënboer teamed up with Paul A. Kirschner and expanded the
+4C/ID model into a design process of Ten steps to complex learning (2018).
+The steps are organised into the four basic components (see Figure 8.2
+and Table 8.1).
+Four components:
+Learning tasks,
+Supportive
+information,
+Procedural
+information, Part-
+task practice
+Fragmentation: The tendency in traditional education to analyse
+a complex learning domain in small pieces which often
+correspond with specific learning objectives, and then teach
+the domain piece-by-piece without paying attention to the
+relationships between pieces. This hinders complex learning
+and competence development.
+Transfer paradox: The tendency in traditional education to use
+instructional methods that are highly efficient for achieving
+specific learning objectives (e.g., blocked practice), but that are
+not efficient for reaching a transfer of learning. This hinders
+complex learning and competence development.
+Part-task practice
+• For selected recurrent task aspects
+• Provides repetitive practice
+• In fruitful cognitive context
+Learning tasks
+• Integrate skills, knowlege, and attitudes
+• Variability of practice
+• Simple-to-comple sequencing
+• Scaffolding of support and guidance
+Procedural informatiom
+• For recurrent task aspects
+• How-to instructions
+• Corrective feedback
+• Just-in-time
+Supportive informatiom
+• For non-recurrent task aspects
+• Mental models
+• Cognitive strategies
+• Cognitive feedback
+FIGURE 8.1 
+A GRAPHICAL
+VIEW OF
+THE FOUR
+COMPONENTS OF
+THE 4C/ID MODEL.
+LEARNING TASKS,
+SUPPORTIVE
+INFORMATION,
+PROCEDURAL
+INFORMATION,
+AND PART-
+TASK PRACTICE.
+(SOURCE: VAN
+MERRIËNBOER &
+KIRSCHNER, 2018).
+(Continued)
+
+86
+2
+Curriculum Development/Instructional Design
+10 | design part-task practice
+3 | sequence
+ learning tasks
+7 | design procedural information
+4 | design supportive information
+1 | design learning tasks
+9 | analyse prerequisite knowledge
+analyse recurrent aspects
+8 | analyse cognitive rules
+2 | design performance assessments
+6 | analyse mental models
+analyse non-recurrent aspects
+5 | analyse cognitive stratgies
+FIGURE 8.2 
+THE TEN STEPS
+TO COMPLEX
+LEARNING
+(SOURCE: VAN
+MERRIËNBOER &
+KIRSCHNER, 2018).
+Learning Tasks
+Supportive
+Information
+Procedural
+Information
+Part-Task
+Practice
+1. Design learning
+tasks
+supportive
+procedural
+practice
+2. sequence task
+information
+information
+classes
+5. analyse
+8. analyse
+3. set performance
+cognitive
+cognitive
+objectives
+strategies
+rules
+6. analyse
+9. analyse
+mental
+prerequisite
+models
+knowledge
+authentic, whole-
+Helps learners
+tells learners
+Here students
+task experiences
+perform non-
+how to perform
+perform/practice
+based on real tasks
+routine aspects
+routine aspects
+routine activities to
+that integrate the
+(problem solving,
+of learning
+develop a high level
+necessary skills,
+reasoning,
+tasks (how-to
+of automaticity
+knowledge, and
+decision making)
+instructions). it’s
+Part-task practice
+attitudes organised
+of learning tasks.
+best presented
+requires huge
+in stages, with
+it is presented to
+to them just-in-
+amounts of
+each stage having
+them before they
+time, precisely
+repetition and
+diminished learner
+start working on
+when they need
+should only
+support. a series of
+learning tasks and/
+it during their
+start after the
+increasingly complex
+or made available
+work on learning
+routine has been
+learning tasks serves
+to them while
+tasks.
+introduced within a
+as the backbone of an
+they are working
+whole, meaningful
+educational program.
+on these tasks.
+learning task.
+4. Design
+7. Design
+10.	Design part-task
+TABLE 8.1 
+THE TEN STEPS
+
+87
+8    Pebble in the Pond
+Strongly related to this is David Merrill’s Pebble in the Pond model
+for instructional design which (2002b), in turn, is based upon his First
+Principles of Instruction (2002a). In his view, effective learning is
+problem-centred
+5 where learners are involved in a cycle of learning with
+four distinct phases: (1) activating prior experience, (2) demonstrating
+skills, (3) applying skills, and (4) integrating these skills into real-
+world activities. Note here that it’s necessary to have adequate
+prior knowledge and experiences, otherwise weak problem-solving
+(means-ends analysis; HLH, Chapter 1). He then comes with five basic
+principles, namely:
+1. Present instruction in the context of real-world problems.
+2. Ensure that the instruction activates relevant prior knowledge or
+experience.
+3. Have instruction demonstrate what is to be learned rather than
+merely giving information about what is to be learned.
+4. Give learners an opportunity to practice and apply their newly
+acquired knowledge or skill.
+5. Have instruction provide techniques that encourage learners
+to integrate (transfer) the new knowledge or skill into their
+everyday life.
+Having defined his first principles, he uses a pebble in a pond as an
+analogy (see Figure 8.3) for a series of expanding activities initiated by
+first casting in a pebble, a whole task or problem of the type that
+learners will be taught to accomplish by the instruction. Having
+identified an initial problem the second ripple in the design pond is
+to identify a progression of such problems of increasing difficulty or
+complexity, such that if learners are able to do all of the whole tasks
+thus identified, they would have mastered the knowledge and skill
+to be taught. The third ripple in the design pond is to identify the
+component knowledge and skill required to complete each task or
+solve each problem in the progression. The fourth ripple is to deter­
+mine the instructional strategy that will be used to engage learners in
+the problems and help them acquire the component knowledge and
+skill required to complete the tasks or solve the problems. The fifth
+ripple is interface design. It is at this point in the design process that
+the content to be learned and the strategy used to engage learners
+is adapted to the delivery system and instructional architecture of
+5
+NOTE: PROBLEM- OR TASK-CENTRED DESIGN IS NOT THE SAME AS PROBLEM-BASED LEARNING.
+PROBLEM-CENTRED DESIGN CONTEXTUALISES WHAT IS TO BE LEARNT WHILE PROBLEM-BASED
+LEARNING IS A SPECIFIC TEACHING- OR LEARNING STRATEGY AIMED AT SOLVING A PROBLEM
+WITH LEARNING AS RESIDUAL OF THE SOLUTION PROCESS.
+First principles of
+instruction
+Activate prior
+experience,
+Demonstrate skills,
+Apply skills. Integrate
+skills
+
+88
+2
+Curriculum Development/Instructional Design
+the learning situation or product. The ripples have now expanded
+sufficiently to engage in the production of the instructional materials
+or situation. (p. 40–41)
+Sound familiar? It should as Merrill wrote in his article on First
+Principles (2002a, p. 53) “Van Merriënboer provided perhaps the
+most comprehensive recent model of instructional design that
+is problem-centered and involves all of the phases of instruction
+identified in this paper. His model integrated more directive
+approaches to instruction with problem-based approaches all in the
+context of what is known about cognitive processing”. He even went
+as far as to say that his model was a version of Van Merriënboer’s
+4C/ID model.
+Merrill noted that traditional instruction usually begins with the
+specification of a mass of atomistic instructional objectives which
+are “abstract representations of the knowledge to be taught rather
+than the knowledge itself” (p. 41): in other words, in a fragmented
+and compartmentalised way. Pebble-in-the-Pond (see Figure 8.3)
+avoids this by starting (first ripple) with what the learner should be
+able to do after instruction (i.e., the whole tasks to be completed or
+the problems to be solved) rather than abstract representations of
+this (i.e., the list of learning objectives). In other words, it begins
+with an instructional goal and not detailed objectives. After this,
+it specifies a progression of problems (ripple 2) that begin simple
+and that gradually increase in complexity, difficulty or the amount
+of component knowledge or number of component skills required
+to carry out the task/solve the problem. To solve each problem in
+the progression from simple to complex, learners need to use all
+of the necessary knowledge and skill required by the instructional
+goals. The third ripple comprises the analysis and identification
+of what knowledge and skills are needed to complete each task
+in the progression. This component knowledge “consists of the
+information, parts, kinds, how-to and what-happens knowledge
+and skill required to solve each problem” (p. 42). Ripple 4 is
+determining the instructional strategy to be used. An instructional
+strategy combines four modes of instructional interaction with the
+components of the to-be-learned knowledge: tell, ask, show, and do.
+The fifth and final ripple is what Merrill calls production is where
+“the content to be learned and the strategy used to engage learners is
+adapted to the delivery system and instructional architecture of the
+learning situation or product” (p. 42).
+
+89
+8    Pebble in the Pond
+What characterises Merrill’s Pebble-in the-Pond model and his First
+Principles is that they are very general and can be implemented in many
+ways. They are fundamental foundational principles of instruction. If
+these first principles of instruction are implemented they should result “in
+instruction that is more effective, efficient and appealing” (Merrill, 2002a).
+Conclusions
+The major conclusion that we can draw from the work of both Jeroen van
+Merriënboer and David Merrill is that our approach to curriculum design
+and teaching should radically shift away from our traditional atomistic,
+fragmented, and compartmentalised definition of learning objectives
+followed by developing instruction for each of those separate objectives
+hoping at the end that the sum will be greater than the individual
+parts. Rather, our teaching should embrace a holistic, coherent, and
+unified determination of what the ultimate goals that you, as teacher
+and instructional design (yes, we consider teachers to be the ultimate
+instructional designers), want your students to be able to reach. What
+tasks should they be able to carry out or what problems should they be
+able to solve when they’ve finished your course? This is the pebble that’s
+thrown into the learning pond that causes the first ripple. The next step/
+ripple is to analyse what component knowledge and skills your students
+need to successfully carry out the tasks or solve the problems. Then
+determine the most effective, efficient, and enjoyable (Merrill uses the
+word "appealing") way to engage your students in the tasks/problems
+and help them acquire the component knowledge and skills required
+to complete the tasks or solve the problems (i.e., determine the proper
+teaching and learning strategy). Finally, you need to design and then
+ANALYSIS
+STRATEGY
+DESIGN
+PRODUCTION
+PROBLEMS
+FIGURE 8.3 
+ADAPTED FROM
+PEBBLE-IN-THE-
+POND. (SOURCE:
+MERRILL, 2002B).
+
+90
+2
+Curriculum Development/Instructional Design
+develop (i.e., produce) the teaching or instructional environment to reach
+the goal or goals.
+Takeaways
+
+Q Teachers are the ultimate instructional designers.
+
+Q Designing a curriculum based on a mass of learning objectives that
+students need to learn and then teaching to those objectives leads
+to learning that is fragmented and compartmentalised and where
+transfer is minimal.
+
+Q Designing a curriculum based on what tasks a student should be able
+to carry out or what problems they should be able to solve and then
+teaching to those goals leads to learning that is coherent and unified
+where transfer is maximised.
+
+Q Take a note from Reigeluth’s elaboration theory (see Chapter 16 in
+HLH) and work in classes of authentic whole tasks. Begin with simple
+versions of those tasks and add complexity (i.e., more components) to
+new tasks as students advance.
+
+Q Good instruction should present what is to be learned in the context
+of real-world problems, activate relevant prior knowledge and
+experience, demonstrate what is to be learned rather than just telling
+it, allow students to apply their newly learned knowledge and skills,
+and finally integrate or transfer the knowledge and skills in authentic
+situations.
+References
+CORE KNOWLEDGE. (2021, SEPTEMBER 16). GROUPING ANIMALS [SAMPLE LESSON PLAN].
+AVAILABLE VIA FROM WWW.COREKNOWLEDGE.ORG.UK/RESOURCES/SCIENCE%20RESOURCE%20
+PACK-%20YEAR%201-%20ANIMALS.PDF
+GORDON, J., & ZEMKE, R. (2000). THE ATTACK ON ISD. TRAINING, 37(4), 42–45.
+MERRILL, M. D. (2002A). FIRST PRINCIPLES OF INSTRUCTION. EDUCATIONAL TECHNOLOGY
+RESEARCH & DEVELOPMENT, 50(3), 43–59.
+MERRILL, M. D. (2002B). A PEBBLE-IN-THE-POND MODEL FOR INSTRUCTIONAL DESIGN.
+PERFORMANCE IMPROVEMENT, 41(7), 39–44.
+VAN MERRIËNBOER, J. J. G. (1997). TRAINING COMPLEX COGNITIVE SKILLS. EDUCATIONAL
+TECHNOLOGY PUBLICATIONS.
+VAN MERRIËNBOER, J. J. G., CLARK, R. E., & DE CROOCK, M. B. M. (2002). BLUEPRINTS FOR
+COMPLEX LEARNING: THE 4C/ID-MODEL. EDUCATIONAL TECHNOLOGY, RESEARCH AND DEVELOPMENT,
+50(2), 39–64.
+VAN MERRIËNBOER, J. J. G. V., & KIRSCHNER, P. A. (2018). TEN STEPS TO COMPLEX LEARNING:
+A SYSTEMATIC APPROACH TO FOUR-COMPONENT INSTRUCTIONAL DESIGN (3RD ED.). ROUTLEDGE.
+
+91
+8    Pebble in the Pond
+Suggested Readings and Links
+MERRILL, M. D. (2002A). FIRST PRINCIPLES OF INSTRUCTION. EDUCATIONAL
+TECHNOLOGY RESEARCH & DEVELOPMENT, 50(3), 43–59.
+AVAILABLE VIA HTTPS://DOI.ORG/10.1007/BF02505024
+MERRILL, M. D. (2002B). A PEBBLE-IN-THE-POND MODEL FOR
+INSTRUCTIONAL DESIGN. PERFORMANCE IMPROVEMENT, 41(7), 39–44.
+AVAILABLE VIA HTTPS://DOI.ORG/10.1002/PFI.4140410709
+SWELLER, J., VAN MERRIËNBOER, J., & PAAS, F. (1998). COGNITIVE
+ARCHITECTURE AND INSTRUCTIONAL DESIGN. EDUCATIONAL PSYCHOLOGY
+REVIEW, 10, 251–296.
+AVAILABLE VIA HTTPS://DOI.ORG/10.1023/A:1022193728205
+KIRSCHNER, P. A., & VAN MERRIËNBOER, J. J. G. (2009). TEN STEPS
+TO COMPLEX LEARNING: A NEW APPROACH TO INSTRUCTION AND
+INSTRUCTIONAL DESIGN. IN T. L. GOOD (ED.), 21ST CENTURY EDUCATION:
+A REFERENCE HANDBOOK (PP. 244–253). SAGE.
+AVAILABLE VIA HTTPS://CORE.AC.UK/DOWNLOAD/PDF/55535269.PDF
+VAN MERRIËNBOER, J. J. G. (2019). THE FOUR-COMPONENT INSTRUCTIONAL
+DESIGN MODEL: AN OVERVIEW OF ITS MAIN DESIGN PRINCIPLES. MAASTRICHT
+UNIVERSITY.
+This report gives a concise description of the main characteristics of the 4C/ID
+model, describing the four components from which competence-based education
+is built and briefly explains how an integrated curriculum based on the four
+components helps to reach transfer of learning.
+AVAILABLE VIA WWW.4CID.ORG/WP-CONTENT/UPLOADS/2021/04/
+VANMERRIENBOER-4CID-OVERVIEW-OF-MAIN-DESIGN-PRINCIPLES-2021.PDF
+VIDEOS
+WHOLE TASK LEARNING 4C ID MODEL AS PRESENTED BY JEROEN
+VAN MERRIËNBOER
+AVAILABLE VIA WWW.YOUTUBE.COM/WATCH?V=IRK5UHE6QOI
+THIS IS A WEB LECTURE BY JEROEN VAN MERRIËNBOER THAT
+YOU CAN DOWNLOAD AND LISTEN TO. IT IS AN INTERACTIVE
+POWERPOINT PRESENTATION WITH BASIC INFORMATION
+ABOUT THE 4C/ID MODEL. THE VIDEOS ARE ONLINE AND WILL
+OPEN IN YOUR BROWSER.
+WWW.4CID.ORG/WP-CONTENT/UPLOADS/2021/04/WEBLECTURE4CID-MET_
+VIDEOLINKS.PPSX
+
+92
+2
+Curriculum Development/Instructional Design
+THIS IS A BRIEF INTRODUCTION TO DAVID MERRILL’S THOUGHTS
+ABOUT INSTRUCTIONAL DESIGN.
+AVAILABLE VIA WWW.YOUTUBE.COM/WATCH?V=I_TKAO2-JXA
+THIS IS THE SECOND OF TWO BRIEF VIDEOS ON FIRST PRINCIPLES
+OF INSTRUCTION. THIS VIDEO INTRODUCES THE PEBBLE-IN-THE-
+POND MODEL OF INSTRUCTIONAL DESIGN.
+AVAILABLE VIA WWW.YOUTUBE.COM/WATCH?V=SUG2U_V56L0
+WEBSITES
+THE OFFICIAL 4C/ID WEBSITE
+AVAILABLE VIA WWW.4CID.ORG/
+FIRST PRINCIPLES OF INSTRUCTION EDUTECH WIKI
+AVAILABLE VIA HTTP://EDUTECHWIKI.UNIGE.CH/EN/
+FIRST_PRINCIPLES_OF_INSTRUCTION

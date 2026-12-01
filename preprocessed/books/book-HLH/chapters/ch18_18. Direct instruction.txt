@@ -1,0 +1,522 @@
+175
+18    DIRECT INSTRUCTION
+18 DIRECT INSTRUCTION
+DIRECT INSTRUCTION
+
+176
+IV
+THE TEACHER
+PAPER
+
+“Principles of instruction. Research-based strategies that
+all teachers should know”1
+DIRECT INSTRUCTION
+18
+QUOTE
+“The most successful teachers spent more time in guided practice,
+more time asking questions, more time checking for understanding,
+and more time correcting errors”.
+Why you should read this article
+Robert Pondiscio, Senior Fellow and Vice President for External Affairs
+at the Thomas B. Fordham Institute in the US, published a blog in which
+he called direct instruction the Rodney Dangerfield of curricula. Rodney
+Dangerfield was an American comedian who constantly complained that
+he didn’t get any respect, no matter what he did. Poor Rodney.2
+The same seems to be true for direct instruction. But before discussing the
+article by Barak Rosenshine, we need to say that there is Direct Instruction
+and direct instruction. Yes, there is not one, but rather two types! The first
+is Direct Instruction (with capital DI). This is a model for instruction that
+emphasises well-developed, carefully planned lessons, focusing on small
+learning steps with clearly defined and prescribed learning tasks. This model
+was developed by the American Siegfried Engelmann (Oregon University).
+His theory is that clear instruction should eliminate misconceptions and
+will/could lead to more effective and efficient learning. Educational/
+instructional techniques that are used with DI are, for example, working
+groups, participation labs, discussions, lectures, seminars, workshops,
+observation, active learning, practical assignments, and internships.
+Engelmann’s model
+of Direct Instruction
+(DI)
+1
+
+ROSENSHINE, B. (2010) PRINCIPLES OF INSTRUCTION. INTERNATIONAL ACADEMY OF EDUCATION,
+UNESCO. GENEVA, SWITZERLAND: INTERNATIONAL BUREAU OF EDUCATION.ROSENSHINE, B. V.
+(2012, SPRING). PRINCIPLES OF INSTRUCTION. RESEARCH-BASED STRATEGIES THAT ALL TEACHERS
+SHOULD KNOW. AMERICAN EDUCATOR, 36(1), 12–19.
+2
+
+PARTS OF THIS CHAPTER LEAN STRONGLY ON TWO BLOGS WRITTEN BY THE FIRST AUTHOR AND MIRJAM
+NEELEN ON THEIR WEBSITE 3-STAR LEARNING EXPERIENCES (HTTPS://3STARLEARNINGEXPERIENCES.
+WORDPRESS.COM/).
+
+177
+18    DIRECT INSTRUCTION
+The second type of direct instruction (with lowercase di) was
+introduced by Barak Rosenshine in 1976/1979. He used the term direct
+instruction for a collection of variables that are significantly related to
+optimal learning.
+Abstract of the articles
+This article presents 10 research-based principles of instruction,
+along with suggestions for classroom practice. These principles come
+from three sources: (a) research in cognitive science, (b) research on
+master teachers, and (c) research on cognitive supports. Each is briefly
+explained in this article. Even though these are three very different
+bodies of research, there is “no conflict at all” between the instructional
+suggestions that come from each of these three sources. In other words,
+these three sources supplement and complement each other. The fact
+that the instructional ideas from three different sources supplement
+and complement each other gives teachers faith in the validity of these
+findings.
+The article
+Brophy (1979) summarised Rosenshine’s “small di” as follows: Instructors
+1) emphasise academic goals, 2) ensure that learners are involved in
+learning, 3) select the learning objectives and monitor learner progress,
+4) structure the learning activities and give immediate academically
+focused feedback, and 5) create a task-oriented yet “relaxed” learning
+environment. In essence, direct instruction:
+■
+■sets the stage for learning via introductions and review of what has
+been learnt
+■
+■presents clear explanation of what to do
+■
+■models the process/shows how to do something
+■
+■guides practice in which the process is monitored
+■
+■encourages independent practice, but only after the teacher is confi-
+dent that the students will be successful
+■
+■provides assessment of student progress and closure of the learning
+experience (i.e. reviews what the lesson was about)
+In 2012, Barak Rosenshine, emeritus professor of educational
+psychology at the University of Illinois, published an article in American
+Educator magazine about instructional principles that have proven their
+value time and again. The article was an adapted version of a report
+that he wrote in 2010 for UNESCO. In that article he extracted principles
+from research in cognitive science, research on master teachers, and
+research on cognitive supports for learning. The major strength of
+Rosenshine’s model
+of direct instruction
+(di)
+
+178
+IV
+THE TEACHER
+this synthesis is, even though these are three very different bodies of
+research, there is no conflict whatsoever between the instructional
+suggestions that they provide. Here are his ten golden instruction
+principles (see Figure 18.1).
+Principle 1: Begin a learning experience with a short review of
+previous learning
+Reviewing what you’ve learnt reinforces learning and retention by
+establishing connections between what we already know and the new
+information that is coming. By beginning each session with a short
+review, we refresh our memory and activate our prior knowledge (see
+Chapter 6, What we know determines what we learn). Daily review is
+especially important for things that need to be used often as repetition
+helps automate the retrieval of that information. It allows for the
+effortless retrieval of words, concepts, procedures, etc. from our memory
+which we need to solve problems, carry out tasks and understand new
+subject matter.
+Principle 2: Present new learning material in small steps and help
+students practice with it
+Our working memory is very small: it can hold between four and seven
+pieces of new information at any one time. Those chunks are processed
+and stored in our long-term memory as schemata. Too much information
+overwhelms our working memory and the working memory will simply
+no longer process it. Always offer small amounts of information, then
+help students practice it and only go to the next step if the previous one is
+mastered.
+FIGURE 18.1
+ROSENSHINE’S
+TEN GOLDEN
+PRINCIPLES
+PRIOR
+KNOWLEDGE
+Establish connections
+SMALL STEPS
+Offer new
+information
+incrementally
+
+179
+18    DIRECT INSTRUCTION
+Principle 3: Ask a large number of questions to support
+connections between new materials and prior learning
+Answering questions helps students to practice what has just been
+presented (i.e. new information) and to then to make connections
+between that new information and with what they have already learnt.
+This is especially the case for “how and why” questions, so-called
+epistemic questions. The most successful teachers appear to spend more
+than half of their lessons teaching, demonstrating and asking questions.
+Also, asking a teacher can also determine how well the students have
+learnt, whether they themselves taught properly, and whether further or
+different instruction is needed. To this end, it’s also useful to ask students
+to explain how they came to the answer.
+Principle 4: Provide models and worked examples; this supports
+learners to solve problems faster or better
+Or even better, be a model. Students need what Rosenshine calls
+“cognitive” support to learn how to carry out tasks and solve problems. By
+acting as a model and also telling them about what you’re thinking, what
+you’re doing, what working steps you’re taking, and why you’re doing
+what you’re doing you can show them how to do it properly.
+Principle 5: Guide your students in practising with new learning
+material
+Simply offering new material isn’t enough. In addition to review and
+repetition (Principle 1), sufficient and varied practice and testing are
+required. Pupils must spend time reformulating, expanding on, and
+summarising new material if you want them to store it properly in
+their long-term memory. This increases the retrieval strength of the
+information. Look at it this way: It’s easy to store something in a drawer,
+but it can be very difficult to remember exactly where you left it. Practice
+helps us remember where it is! You as a teacher can help this rehearsal
+process by asking students questions, because good questions require
+them to process and review what they have learnt.
+Principle 6: Check whether students have really understood what
+you’ve taught
+Effective teachers very often check whether students are actually learning
+the new subject matter. They not only check the product, but also the
+process of learning. In this way, they not only promote the processing of
+the material, they can also check whether students actually learn well and
+also whether they have actually understood the material. By the way, this
+also helps you to see whether the students have acquired misconceptions.
+RETRIEVAL
+PRACTICE
+Ask lots of questions
+COGNITIVE
+SUPPORTS
+Worked examples
+and models
+QUESTIONING
+Helps students
+understand and
+remember content
+UNDERSTANDING
+Check for
+understanding often
+
+180
+IV
+THE TEACHER
+Principle 7: Obtain a high success rate
+It’s important that students achieve success (small steps; Principle 2
+helps this) as success breed self-efficacy, a feeling of achievement, and
+ultimately the motivation to continue. Also, it’s important that learners
+have mastered prerequisite knowledge for further learning. Effective
+teachers check whether their students are successful often. This isn’t
+for grading (assessment of learning), but rather as a learning strategy
+(assessment for learning). This was discussed in Chapter 19, Assessment
+for, not of learning and Chapter 21, Learning techniques that really
+work. This last is what is known as retrieval practice. And although
+practice makes perfect, this is only if students or learners don’t practice
+mistakes. If the practice doesn’t lead to success, chances are that the
+student is practising the wrong thing. And ingrained errors – as well as
+misconceptions – are very difficult to eradicate.
+Principle 8: Provide scaffolds for difficult tasks
+In addition to explaining things yourself (see Principle 4), you can
+also give your students temporary support that is used to assist them.
+These so-called scaffolds are gradually withdrawn as they become more
+competent. There are many types of scaffolds. Best known are worked
+(out) examples where the solution steps are gradually removed until
+the learner solves a problem or carries out a task without support or
+process worksheets where the process is laid out step for step and also is
+gradually diminished. In this way you offer students temporary cognitive
+support. Eliminating more and more steps, you break down the scaffold
+piece by piece, gradually guiding your students towards independent
+implementation.
+Principle 9: Require and monitor independent practice
+You can’t endlessly take your students by the hand; in the end they have
+to be able to do it themselves. Let them practice independently and check
+whether they can really do it or whether more and/or different (guided
+or unguided) practice is needed. Rosenshine (2010, p. 24) writes: “When
+material is overlearned it can be recalled automatically, and doesn’t
+take up any space in our working memory. When students become
+automatic in an area, they can then devote more of their attention to
+comprehension and application”.
+Principle 10: Engage students in weekly and monthly review
+Students need to have extensive practice in order to develop well-
+connected and automatic knowledge. In other words, you need to
+activate what they have learnt regularly. It’s important here to note
+ENSURE SUCCESS
+Success breeds
+confidence
+EMPLOY
+SCAFFOLDING
+Take away support
+as students become
+more independent
+REMOVE
+GUIDANCE
+Allow room for
+independent
+practice
+
+181
+18    DIRECT INSTRUCTION
+that this review should be varied (i.e. interleaved) and spread over
+time (i.e. distributed) so as to help them develop strong and rich
+schemata. By returning to something that has already been learned
+often – but with the necessary time in between so that they can gain
+new knowledge in new and different situations – the connections
+in the schemata are strengthened and they become richer and
+more extensive.
+Now the question is, does direct instruction (both the uppercase and
+lowercase version) work? The first real evidence of the efficacy of direct
+instruction was a very large scale study known as Project Follow Through.
+This project was a US government funded project meant to determine
+the best way to teach “at-risk children” from kindergarten through third
+grade. From 1968–1977, more than 200,000 children took part in this
+project which compared 22 different models of instruction ranging from
+open education through constructivism/discovery learning to DI. The
+results were crystal clear. Siegfried Engelmann’s DI method had the
+highest gains. Cathy Watkins (1997) writes:
+The Follow Through experiment was intended to answer the ques-
+tion “what works” in educating disadvantaged children. If education
+is defined as the acquisition of academic skills, the results of the
+Follow Through experiment provide an unequivocal answer to the
+question. The evidence provided by the Follow Through experiment
+clearly indicates that the instructional methods employed in the
+Direct Instruction and Behavior Analysis models are most effective
+in teaching the skills necessary for basic literacy and mathematical
+competence.
+(p. 42)
+Not only did students who received DI have significantly higher academic
+achievement, but they also had higher self-esteem and self-confidence
+than students whose instruction followed any other programme. It
+is interesting that subsequent research found that the DI children
+continued to outperform their peers, were more likely to finish high
+school, and more likely to go on to higher education.
+Stockard and colleagues (2018) conducted a meta-analysis of studies
+on direct instruction. They included more than 400 studies that were
+carried out between 1966 and 2016. The research papers included
+subjects such as language, reading, maths, and spelling, as well as
+subjects that also focused on learning outcomes, affective outcomes
+(e.g. learner attitudes, confidence, self-esteem, and behaviour),
+perceptions from the instructor about the effectiveness of the process,
+and parent opinions. All effects of direct instruction were positive and
+REVIEW OFTEN
+Interleave and space
+student practice
+PROJECT FOLLOW
+THROUGH
+Largest experimental
+project in education
+ever
+
+182
+IV
+THE TEACHER
+significant, except for the affective outcomes, which were positive but
+not significant. In other words, direct instruction (1) has a positive effect
+on learning, (2) instructors and parents are positive about it, and (3) it
+doesn’t hurt learner attitudes, confidence, self-esteem, and behaviour.
+That sounds hopeful to say the least, we’d say.
+Furtak and colleagues (2012) also carried out a meta-analysis,
+including experimental and quasi-experimental studies on discovery
+learning. They investigated 37 studies, completed between 1996 and
+2006. The authors characterise this period as the decade in which
+curriculum innovation (especially in physics) clearly focused on
+discovery learning. They found an overall positive effect; however,
+the effect of the instructor-driven activities were much larger (effect
+size 0.40) than learner-driven activities. This might very well be the
+case, because discovery learning over time has started to show many
+similarities to high quality direct instruction. In other words, discovery
+learning works if (and only if) the instructor provides clear guidance
+during the discovery process!
+Last but not least, Andersen and Andersen (2017) investigated the
+possible (side-) effects of learner-centred education on inequality. In
+this case, learner-centred education means an educational approach
+in which 1) learners set their own goals, 2) activities are tailored to
+the individual learner, 3) learners are responsible for (self-)directing
+their learning and seek help from the instructor at their own initiative,
+4) learners are actively seeking knowledge, 5) educational methods
+are focused on individual learning and collaboration (often with ICT
+support), and 6) the instructors’ role is to coach and facilitate. In a study
+with over 56,000 learners in 825 Danish schools, the effects of learner-
+centred education on academic achievement from learners with
+various socio-economic backgrounds were analysed (its measurement
+was based on the highest educational degree from the parents, which
+is an often-used measure of socio-economic status). The researchers
+found that overall learner-centred education had a negative impact
+on the academic achievement of the learners; however (and this is
+worrisome), that effect was larger for learners whose parents had a
+lower socio-economic status. Therefore, the unfortunate conclusion
+is that learner-centred education appears to increase inequality
+in education.
+Conclusions/implications of the work for educational
+practice
+There are a lot of things that people think direct instruction is and isn’t.
+Here is a handy table (see Table 18.1) to help understand this.
+DIRECTION
+INSTRUCTION
+An overall positive
+effect
+
+183
+18    DIRECT INSTRUCTION
+How to use the work in your teaching
+The article has possibly the most directly implementable guidance for the
+classroom. The simplest way to explain how to use Barak Rosenshine’s
+principles is to follow them.
+Takeaways
+We cannot say it better than Rosenshine (2010, p. 7) himself, so:
+■
+■Begin a lesson with a short review of previous learning.
+■
+■Present new material in small steps with student practice after each step.
+■
+■Limit the amount of material students receive at one time.
+■
+■Give clear and detailed instructions and explanations.
+■
+■Ask a large number of questions and check for understanding.
+■
+■Provide a high level of active practice for all students.
+■
+■Guide students as they begin to practice.
+■
+■Think aloud and model steps.
+■
+■Provide models of worked-out problems.
+■
+■Ask students to explain what they have learnt.
+■
+■Check the responses of all students.
+■
+■Provide systematic feedback and corrections.
+■
+■Use more time to provide explanations.
+■
+■Provide many examples.
+Direct Instruction is
+Direct Instruction isn’t
+• 
+skill based with active student
+participation
+• 
+drill and practice
+• 
+holistic where the whole task is
+modelled
+• 
+limited to learning isolated facts and
+procedures
+• 
+integrates smaller learning units into
+meaningful wholes
+• 
+teaching basic skills in isolation from
+meaningful contexts
+• 
+developmentally appropriate; tailored to
+students’ learning and attentional needs
+• 
+a one size fits all approach
+• 
+geared towards understanding
+where student progress is constantly
+monitored
+• 
+geared towards rote learning of facts
+and procedures
+• 
+usable in all different contexts and areas • 
+usable only for basic skills
+• 
+allows students the opportunity to
+monitor and direct their own learning
+• 
+all teacher directed
+TABLE 18.1
+WHAT DIRECT
+INSTRUCTION
+IS AND ISN’T
+(ADAPTED FROM
+GOEKE, 2018)
+
+184
+IV
+THE TEACHER
+■
+■Re-teach material when necessary.
+■
+■Prepare students for independent practice.
+■
+■Monitor students when they begin independent practice.
+References
+ANDERSEN, I. G., & ANDERSEN, S. C. (2017). STUDENT-CENTERED INSTRUCTION AND
+ACADEMIC ACHIEVEMENT: LINKING MECHANISMS OF EDUCATIONAL INEQUALITY TO SCHOOLS’
+INSTRUCTIONAL STRATEGY. BRITISH JOURNAL OF SOCIOLOGY OF EDUCATION, 38, 533–550.
+BROPHY, J. (1979). ADVANCES IN TEACHER RESEARCH. JOURNAL OF CLASSROOM INSTRUCTION, 15, 1–7.
+FURTAK, E. M., SEIDEL, T., IVERSON, H., & BRIGGS, D. C. (2012). EXPERIMENTAL AND
+QUASI-EXPERIMENTAL STUDIES OF INQUIRY-BASED SCIENCE TEACHING: A META-ANALYSIS.
+REVIEW OF EDUCATIONAL RESEARCH, 82, 300–329. AVAILABLE FROM WWW.RESEARCHGATE.NET/
+PUBLICATION/256648693_EXPERIMENTAL_AND_QUASI-EXPERIMENTAL_STUDIES_OF_INQUIRY-
+BASED_SCIENCE_TEACHING_A_META-ANALYSIS.
+GOEKE, J. L. (2018). EXPLICIT INSTRUCTION: A FRAMEWORK FOR MEANINGFUL DIRECT TEACHING.
+UPPER SADDLE RIVER, NJ: MERRILL.
+ROSENSHINE, B. (2010). PRINCIPLES OF INSTRUCTION. INTERNATIONAL ACADEMY OF
+EDUCATION, UNESCO. GENEVA, SWITZERLAND: INTERNATIONAL BUREAU OF EDUCATION.
+AVAILABLE FROM WWW.IBE.UNESCO.ORG/FILEADMIN/USER_UPLOAD/PUBLICATIONS/
+EDUCATIONAL_PRACTICES/EDPRACTICES_21.PDF.
+ROSENSHINE, B. V. (1976). CLASSROOM INSTRUCTION. IN N. GAGE (ED.), THE PSYCHOLOGY
+OF TEACHING METHODS, 75TH YEARBOOK OF THE NATIONAL SOCIETY FOR THE STUDY OF EDUCATION.
+CHICAGO, IL: UNIVERSITY OF CHICAGO PRESS.
+ROSENSHINE, B. V. (1979). CONTENT, TIME, AND DIRECT INSTRUCTION. IN P. L. PETERSON AND
+H. J. WALBERG (EDS.), RESEARCH ON TEACHING: CONCEPTS. FINDINGS AND IMPLICATIONS (PP. 28–56).
+BERKLEY, CA: MCCUTCHAN PUBLISHING.
+ROSENSHINE, B. V. (2012, SPRING). PRINCIPLES OF INSTRUCTION. RESEARCH-BASED STRATEGIES
+THAT ALL TEACHERS SHOULD KNOW. AMERICAN EDUCATOR, 36 (1), 12–19. AVAILABLE FROM WWW.
+AFT.ORG/SITES/DEFAULT/FILES/PERIODICALS/ROSENSHINE.PDF.
+STOCKARD, J., WOOD, T. W., COUGHLIN, C., & KHOURY, C. R. (2018. ONLINE
+FIRST). THE EFFECTIVENESS OF DIRECT INSTRUCTION CURRICULA: A META-ANALYSIS
+OF A HALF CENTURY OF RESEARCH. REVIEW OF EDUCATIONAL RESEARCH. AVAILABLE
+FROM HTTP://ARTHURREADINGWORKSHOP.COM/WP-CONTENT/UPLOADS/2018/05/
+STOCKARDDIMETAANALYSIS2018.PDF.
+WATKINS, C. L. (1997). PROJECT FOLLOW THROUGH: A CASE STUDY OF CONTINGENCIES INFLUENCING
+INSTRUCTIONAL PRACTICES OF THE EDUCATIONAL ESTABLISHMENT. CAMBRIDGE, MA: CAMBRIDGE
+CENTER FOR BEHAVIORAL STUDIES. AVAILABLE FROM WWW.BEHAVIOR.ORG/RESOURCES/901.PDF.
+Suggested readings and links
+WHAT IS EXPLICIT INSTRUCTION?
+AVAILABLE FROM 
+HTTPS://GRANITESCHOOLS.INSTRUCTURE.COM/
+FILES/64552171/DOWNLOAD?DOWNLOAD_FRD=1.
+EXPLORING THE FOUNDATIONS OF EXPLICIT INSTRUCTION.
+AVAILABLE FROM 
+HTTPS://EXPLICITINSTRUCTION.ORG/DOWNLOAD/
+SAMPLE-CHAPTER.PDF.
+
+185
+18    DIRECT INSTRUCTION
+THE NATIONAL INSTITUTE FOR DIRECT INSTRUCTION (NIFDI) IS
+THE WORLD’S FOREMOST DIRECT INSTRUCTION (DI) SUPPORT
+PROVIDER. THIS WEBSITE PROVIDES INFORMATION AND
+RESOURCES FOR ADMINISTRATORS, TEACHERS AND PARENTS TO
+HELP THEM MAXIMISE STUDENT ACHIEVEMENT THROUGH DI.
+AVAILABLE FROM 
+WWW.NIFDI.ORG/.
+CARNINE, D., (2000). WHY EDUCATION EXPERTS RESIST EFFECTIVE
+PRACTICES (AND WHAT IT WOULD TAKE TO MAKE EDUCATION
+MORE LIKE MEDICINE).
+AVAILABLE FROM 
+WWW.WRIGHTSLAW.COM/INFO/TEACH.PROFESSION.
+CARNINE.PDF.
+TOM SHERRINGTON – BARAK ROSENSHINE’S PRINCIPLES OF
+INSTRUCTION PAPER – RESEARCHED 2019.
+AVAILABLE FROM 
+WWW.YOUTUBE.COM/WATCH?V=YR1DFO5XOPO.
+EXPLORING BARAK ROSENSHINE’S SEMINAL PRINCIPLES OF
+INSTRUCTION: WHY IT IS THE MUST-READ FOR ALL TEACHERS.
+AVAILABLE FROM 
+HTTPS://TEACHERHEAD.COM/2018/06/10/EXPLORING-
+BARAK-ROSENSHINES-SEMINAL-PRINCIPLES-OF-INSTRUCTION-WHY-IT-IS-THE-
+MUST-READ-FOR-ALL-TEACHERS/.
+DIRECT INSTRUCTION GETS NO RESPECT (BUT IT WORKS).
+AVAILABLE FROM 
+HTTPS://3STARLEARNINGEXPERIENCES.WORDPRESS.
+COM/2018/05/01/DIRECT-INSTRUCTION-GETS-NO-RESPECT-BUT-IT-WORKS/.
+WILL THE EDUCATIONAL SCIENCES EVER GROW UP?
+AVAILABLE FROM 
+HTTPS://3STARLEARNINGEXPERIENCES.WORDPRESS.
+COM/2017/01/10/WILL-THE-EDUCATIONAL-SCIENCES-EVER-GROW-UP/.

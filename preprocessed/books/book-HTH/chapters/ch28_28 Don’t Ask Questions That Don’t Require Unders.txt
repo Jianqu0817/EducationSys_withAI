@@ -1,0 +1,400 @@
+309
+28    Don’t Ask Questions
+DOI: 10.4324/9781003228165-34
+RICHARD ANDERSON ON TEST DESIGN
+DON’T ASK QUESTIONS
+THAT DON’T REQUIRE
+UNDERSTANDING TO
+ANSWER
+28
+
+310
+6
+Assessment
+DON’T ASK QUESTIONS
+THAT DON’T REQUIRE
+UNDERSTANDING TO
+ANSWER
+ARTICLE
+How to construct achievement tests to assess
+comprehension1
+QUOTE
+“Whether a test item measures comprehension depends upon the
+relationship of the wording of the test item to the wording of the
+instruction.”2
+Why You Should Read This Article
+After teaching something, how do you know that your students have
+learned anything? This is a lot more difficult than it seems as Richard
+Anderson illustrates in this chapter. Normally we might ask students
+to recall some word, term, or concept we’ve taught them but being
+able to recall it doesn’t mean they understand it. This is a bit like when
+you’re given directions to a particular destination that seem relatively
+simple such as “go straight on, turn left after half a mile, then take the
+next right and the next left and then it’s the last turn on the right”. “Got
+it” you might say, but after following those instructions to the letter,
+you find yourself lost. Why is this? Well slight variations in conditions
+where left means not a right angle left or where certain turnings are
+not obvious mean that what’s clear and obvious to the person giving
+the directions is radically different in the mind of the person following
+them. In other words, one person knows the way and the other person
+doesn’t. A fundamental question of teaching is this: How do we know
+that they know it?
+1
+
+ANDERSON, R. C. (1972). HOW TO CONSTRUCT ACHIEVEMENT TESTS TO ASSESS COMPREHENSION.
+REVIEW OF EDUCATIONAL RESEARCH. 42(2), 145–170. DOI:10.3102/00346543042002145.
+2
+IBID., P. 167.
+28
+
+311
+28    Don’t Ask Questions
+Richard C. Anderson makes the claim that if the questions students
+are asked in a test are sufficiently similar to the original instruction,
+then this is a bad measure of whether they have learned anything. On a
+simple level, if a teacher says “five times three is fifteen. What does five
+times three equal?” The class parrot back “fifteen” and the impression of
+learning occurs but in reality little learning is actually happening. Now
+this approach might be useful as a behaviour management tool or as a
+broader set of questions which lead to a bigger question or task where
+the students will have to generate an answer themselves by applying
+new knowledge to what they already know, but by itself it is a relatively
+superficial enterprise. As Anderson shows, testing students on what
+they’ve truly learned is a very difficult thing to get right and requires an
+often stealthy approach.
+Abstract of the Article
+The thesis of this paper is that educational research workers have not yet
+learned how to develop achievement tests that meet the primitive first
+requirement for a system of measurement, namely that there is a clear
+and consistent definition of the things being counted. By “achievement
+test” I mean a set of questions asked to ascertain what a person has
+learned from exposure to instruction. There will be in the following
+a tacit restriction to paper-and-pencil test questions expressed in a
+natural language, though much of the discussion can be interpreted
+more broadly. The purpose of this paper is to propose the distinctions
+necessary to determine whether a person has comprehended an
+instructional communication, to outline procedures for constructing test
+questions based on these distinctions, and to show that test questions
+derived according to the procedures give rise to orderly, sensible data.
+The starting point for the analysis will be the now-classic Taxonomy
+of Educational Objectives (Bloom et al., 1956), and I shall rely on the
+important recent work of Bormuth (1970) and Hively (1970). Finally, a
+number of articles in the recent literature will be reviewed to determine
+how investigators currently construct tests and what they report about
+these tests.
+The Article
+Anderson begins by attempting to define in clear terms what
+comprehension means and he does this in relation to printed matter
+only. Firstly, we perceive what is written down, engaging in a process
+called orthographic encoding; in other words the rules by which something
+is written such as spelling, punctuation, or syntax. The next level of
+processing probably involves how what’s written down sounds, which he
+The right
+answer doesn’t
+always indicate
+understanding
+Three levels
+of encoding:
+orthographic,
+phonological, and
+semantic
+
+312
+6
+Assessment
+terms phonological encoding where the written word is rendered into speech,
+either implicitly (in your head) or explicitly (out loud). Lastly there’s semantic
+encoding where a person “may bring to mind meaningful representation
+based on the words he [sic] sees, or hears himself saying” (p. 146).
+This last distinction is important and one that characterises one of
+the most important findings in education psychology. Indeed, Anderson
+draws upon a long tradition in memory research to claim that if
+something is to be truly remembered (encoded into long-term memory)
+then what’s most important is the fundamental meaning (semantic
+encoding) of the material. When we remember something, we don’t
+remember it word for word or letter by letter but rather “store meanings
+rather than strings of symbols or speech sounds” (p. 146). Put simply,
+we don’t remember letters and words, we remember the underlying
+meanings of those letters and words.
+Despite this, mature readers (those who have cracked the alphabetic
+code – see Chapter 20) don’t always make sense of what they’re reading.
+For example, someone with no knowledge of football might read the
+following sentence and recognise every single word and even understand
+every single word but not understand the words used together in this
+context:
+The Striker Was Caught Offside by the Last Defender Stepping Up
+To understand this, the reader needs to know the offside rule in football
+and the use of particular phrases in discussing that. In contrast,
+children can learn something by rote but not understand anything of
+what they have “learned”. For example, a three-year-old can recognise
+a word such as “world” (as in the best girl in the world) yet their actual
+understanding of what the world is, is probably very shallow. So, the
+key point here is that understanding is a difficult thing to understand
+and thus, a difficult thing to assess for. As Anderson puts it “We do not
+yet have a complete and consistent model of what a person has in his
+head when he comprehends a communication” (p. 147).
+While there’s evidence that we can remember a lot using imagery
+(Paivio & Yuille, 1967), this mainly works for relatively simple paired
+associations such as numbers or simple words. Remembering abstract
+nouns such as “justice” or “truth” is much more difficult if not impossible
+to remember in visual form and that’s before we get to complex concepts
+and ideas. Furthermore, those more complex terms and ideas have no
+agreed form and will look radically different to different people. For
+example, the number 72 looks the same to everybody and so is relatively
+easy to test for whereas the word “intelligence” is much harder to
+
+313
+28    Don’t Ask Questions
+define and can often lead to heated debate (and that’s just in the field of
+education). So again, trying to assess what has been learned using that
+approach is futile.
+In order to assess comprehension then, Anderson draws on
+Bloom’s work in the 1950s and his distinction between knowledge,
+comprehension, and application where memorising words is very
+different to being able to then apply that knowledge in a new or novel
+situation using an “abstraction” where the situation is different than the
+original context of what was learned. In other words, someone might be
+able to memorise a speech about a particular historical event and appear
+very knowledgeable about it but when questioned about a tangential
+aspect of the topic they are completely lost. (A very good example of this
+is a politician being asked about anything.) Many History teachers will
+be familiar with the student who gives a very impressive presentation
+on World War II using dates, facts, and images but then when asked a
+question at end about the possible causes of the war stares at the teacher
+with incredulity.
+So another way of thinking about this is: Do students have to struggle
+or think hard to answer the questions they are being asked? Are they
+merely repeating back something or offering a slightly reconfigured
+version of what they have been taught? If so, they are probably answering
+questions which require no understanding.
+Rote learning
+without
+understanding
+WHAT KINDS OF QUESTIONS REQUIRE NO
+UNDERSTANDING?
+Verbatim questions: repeating word for word what has been
+asked.
+Transformed verbatim questions: meaning can be rearranged in
+a slightly different form and may look like an application
+of knowledge but again, might not be evidence of
+comprehension. Being able to deal with transformed
+statements is a necessary but not sufficient condition for
+comprehension. For example:
+“Suppose the nonsense sentence, The sleg juped the horm, were
+presented. A person competent in the language could answer,
+Who juped the horm?, and could also answer, By whom was
+the horm juped?, but he wouldn’t comprehend the message”
+(p. 150).
+Some questions
+don’t require
+understanding to
+answer them
+
+314
+6
+Assessment
+Bloom’s model is more famously known as “Bloom’s Taxonomy”3
+which Anderson spotted was a problem even back then noting that
+the categories overlap and the taxonomy doesn’t lead to operational
+definitions. Anderson then calls for a new form of assessment where
+what is required is a “system of explicit definitions and rules to derive test
+items from instructional statements such that a person can answer the
+items correctly if, and only if, he comprehends the statements” (p. 149).
+In other words, we shouldn’t ask students questions which require no
+understanding to answer them.
+WHAT KINDS OF QUESTIONS REQUIRE
+UNDERSTANDING?
+Paraphrase questions: understanding a question that is qualitatively
+different in form than the original is likely to be a better
+indicator or comprehension that a student parroting back
+something they have learned. Paraphrased questions (1) have
+no substantive words (nouns, verbs, modifiers) in common
+and (2) are equivalent in meaning.
+Transformed paraphrase questions: further rearrangement or
+transformation of paraphrased questions.
+In other words, if you want to test whether a student
+understands photosynthesis, try to ask them in a way that is
+very different to the original form but where the meaning is the
+same. (See the end of this chapter for more examples of this.)
+Based on this, Anderson makes the following
+recommendations:
+“There are at least two ways to assess comprehension of
+concepts. The first involves paraphrase of the concept defini­
+tion. Given the name of the concept the student selects the
+paraphrased definition, or given the paraphrased definition he
+selects or supplies the concept name”. (p. 152)
+So, Anderson suggests that there are two types of questions we should
+ask if we want to test for understanding of a principle. Firstly, questions
+using paraphrases of the principle itself using sufficiently different
+3
+
+FOR MORE ON THIS, READ DE BRUYCKERE, P., KIRSCHNER, P. A., & HULSHOF, C. D. (2015). URBAN MYTHS
+ABOUT LEARNING AND EDUCATION. ELSEVIER ACADEMIC PRESS.
+Paraphrasing
+
+315
+28    Don’t Ask Questions
+language or in the case of concepts, the principle may be referred to and
+the student required to give a new example of that principle. But what if
+there is a concept which is not so cut and dry, what if there is significant
+debate around a particular topic? Anderson offers the following advice:
+“One solution is to qualify the items (e.g., “Answer this question under
+the assumption that the principle of intermittent reinforcement is
+applicable”) (p. 158).
+Another approach is to substitute general terms for particular terms
+and then require the student to “induce” the principle, that is, to say in
+a general way what the instruction has stated in particular way. Take
+for example a study (Barrett & Otto, 1968) featuring the following task
+where children were asked to summarise the “main idea” in the following
+passage:
+Robins may build nests under a roof. Bluejays like nests in trees.
+Ducks make nests in tall grass. Woodpeckers build nests inside wood
+fence posts.
+The general principle or “answer” here is that birds build their nests
+in different places. That general principle has been swapped for specific
+examples and requires an abstraction to arrive at the general principle or
+“main idea”.
+Of course, the central question facing any teacher assessing student
+knowledge is “Of all the stuff I’ve taught them, what should they be
+tested on?” There’s a real danger here that thinking about this before
+instruction can lead to a narrow type of instruction which “may lead to
+a trivial sort of teaching to the test” (p. 161). This is a serious unintended
+consequence of assessment where the means can defeat the ultimate
+goal, which is to give students the kind of knowledge which will allow
+them to become confident, autonomous thinkers. This is a good example
+of Goodhart’s Law. Anderson spells out how this works in practice:
+Performance is poor on a test item, so the author or programmer
+includes statements within the instruction which give the answer
+to the question; or perhaps he [sic] asks the question during the
+course of instruction in a context in which the student cannot fail to
+answer correctly. Performance on the offending test item is bound to
+improve. But the question of what has been learned must be asked.
+It may well be that students have only learned to repeat or recognize
+strings of words. (Anderson, 1969, p. 16)
+Subsitution
+
+316
+6
+Assessment
+GOODHART’S LAW AND TEACHING TO THE TEST
+GOODHART’S LAW is a principle named after economist
+Charles Goodhart who in a 1975 article on monetary policy
+wrote that “any observed statistical regularity will tend to
+collapse once pressure is placed upon it for control purposes”.4
+This was brilliantly summarised by Marilyn Strathern as “When a
+measure becomes a target, it ceases to be a good measure”.5
+In other words, if a school sets a target of say 70% of
+students in a cohort getting a C grade or above, then the
+focus becomes merely getting the grade rather than acquiring
+the knowledge needed in that particular domain. This can
+have disastrous consequences for education where nefarious
+approaches are incentivised such as in the Atlanta Public Schools
+Cheating Scandal where teachers and administrators “gave
+children answers, erased incorrect answers, hid and altered
+documents, offered monetary incentives to encourage the
+cheating, and punished employees who refused to cheat”.6
+One way of alleviating this is to create a “universe” of test
+items in a field of knowledge (Hively et al., 1968). Assessment
+would then be based on a random set of questions from that
+“universe” where teaching to the test as it were would be a
+largely useless enterprise.
+Conclusions
+The central idea in this paper is that in order to accurately test
+comprehension, we need to ask questions that show actual comprehension
+not a mere memorisation of relatively superficial elements such as
+dates, terms, or definitions. Of course, all of these elements are an
+important part of comprehension but there must be an assimilation and
+synthesis of these variables into a broader understanding and subsequent
+application. If a test item or question, has a particular kind of wording
+that is very similar to the original instruction then what you are testing
+could well be memorisation not comprehension.
+It can be easy for teachers and administrators to forget that the whole
+point of testing is to enhance student learning and as Anderson points
+out “answering test questions during or shortly after instruction has a
+4
+
+GOODHART, C. (1975). PROBLEMS OF MONETARY MANAGEMENT: THE U.K. EXPERIENCE. IN PAPERS
+IN MONETARY ECONOMICS (VOL. 1). RESERVE BANK OF AUSTRALIA.
+5
+
+STRATHERN, M. (1997). IMPROVING RATINGS’: AUDIT IN THE BRITISH UNIVERSITY SYSTEM. EUROPEAN
+REVIEW, 5(3), 305–321.
+6
+
+THE ATLANTA PUBLIC SCHOOLS CHEATING SCANDAL. AVAILABLE VIA WWW.GEORGIAPOLICY.ORG/ISSUE/
+THE-ATLANTA-PUBLIC-SCHOOLS-CHEATING-SCANDAL/ (WEBSITE ACCESSED AUGUST 9, 2021)
+
+317
+28    Don’t Ask Questions
+pronounced effect on learning and retention” (p. 163). Indeed there’s a
+large body of evidence that asking students comprehension questions
+say at the end of a chapter or section can have a much enhanced effect
+on long term retention and learning. This is a form of what is now called
+retrieval practice. So regular questioning of material during rather
+than at the end of instruction can have profound effects. All of this has
+serious implications for teaching and learning. After all, if we don’t have
+a reliable way of knowing what students know or don’t know then where
+are we?
+Takeaways
+
+Q Teaching should be geared towards comprehension, not the testing of
+comprehension.
+
+Q Recall is not the same as understanding.
+
+Q If the test question uses the same language as the instruction, you may
+not be testing comprehension.
+
+Q Tests which assess the “main idea” around a concept are better than
+asking for mere definitions of the concept.
+
+Q Questions using the paraphrasing of a taught concept or idea are
+better for assessing learning than mere rote recall.
+
+Q Don’t instantiate Goodhart’s Law. Don’t make measurement the target
+of your teaching, but rather the measure of understanding.
+References
+ANDERSON, R. C. (1969). THE COMPARATIVE FIELD EXPERIMENT: AN ILLUSTRATION FROM HIGH
+SCHOOL BIOLOGY. IN PROCEEDINGS OF THE 1968 INVITATIONAL CONFERENCE ON TESTING PROBLEMS.
+EDUCATIONAL TESTING SERVICE
+THE ATLANTA PUBLIC SCHOOLS CHEATING SCANDAL.
+AVAILABLE VIA WWW.GEORGIAPOLICY.ORG/
+ISSUE/THE-ATLANTA-PUBLIC-SCHOOLS-CHEATING-SCANDAL/ (WEBSITE ACCESSED AUGUST 9,
+2021)
+BARRETT, T., & OTTO, W. (1968). ELEMENTARY PUPILS” ABILITY TO CONCEPTUALIZE THE MAIN IDEA IN
+READING. PAPER PRESENTED AT THE ANNUAL CONVENTION OF THE AMERICAN EDUCATIONAL
+RESEARCH ASSOCIATION, CHICAGO, FEBRUARY.
+BLOOM, B. S., HASTINGS, J. T., & MADAUS, T. (1956). TAXONOMY OF EDUCATIONAL OBJECTIVES.
+DAVID MCKAY COMPANY.
+BORMUTH, J. R. (1970). ON THE THEORY OF ACHIEVEMENT TEST ITEMS. UNIVERSITY OF CHICAGO
+PRESS.
+GOODHART, C. (1975). PROBLEMS OF MONETARY MANAGEMENT: THE U.K. EXPERIENCE. IN
+PAPERS IN MONETARY ECONOMICS (VOL. 1). RESERVE BANK OF AUSTRALIA.
+HIVELY, W. (1970). DOMAIN-REFERENCED ACHIEVEMENT TESTING: THEORY AND PRACTICE.
+UNPUBLISHED MANUSCRIPT.
+HIVELY, W., PATTERSON, H. L., & PAGE, S. H. (1968). GENERALIZABILITY OF PERFORMANCE
+BY JOB CORP TRAINEES ON A UNIVERSE-DEFINED SYSTEM OF ACHIEVEMENT TESTS IN ELEMENTARY
+MATHEMATICAL CALCULATION. MINNESOTA NATIONAL LABORATORY.
+PAIVIO, A., & YUILLE, J. C. (1967). MEDIATION INSTRUCTIONS AND WORD ATTRIBUTES IN
+PAIRED-ASSOCIATE LEARNING. PSYCHONOMIC SCIENCE, 8, 65–66.
+STRATHERN, M. (1997). IMPROVING RATINGS’: AUDIT IN THE BRITISH UNIVERSITY SYSTEM.
+EUROPEAN REVIEW, 5(3), 305–321.
+
+318
+6
+Assessment
+Suggested Readings and Links
+BLOG BY CHRISTODOULOU, D. ASKING THE IMPORTANT
+QUESTION “HOW USEFUL ARE TESTS?”
+HTTPS://DAISYCHRISTODOULOU.COM/2013/12/HOW-USEFUL-ARE-TESTS/
+COMPREHENSIVE BOOK ON EDU-MYTHS AND FADS: DE
+BRUYCKERE, P., KIRSCHNER, P. A., & HULSHOF, C. D. (2015). URBAN
+MYTHS ABOUT LEARNING AND EDUCATION. ELSEVIER ACADEMIC PRESS.
+GUEST POST BY KATHY RASTLE ON TDT BLOG LOOKING AT THE
+VALUE OF TESTING FOR LONG-TERM LEARNING:
+HTTPS://TDTRUST.ORG/2016/05/23/TESTING-IS-KEY-TO-LONG-TERM-LEARNING/
+AUTHORITATIVE PIECE BY ONE OF THE LEADING FIGURES IN
+ASSESSMENT DYLAN WILIAM ARGUING THAT “THERE IS NO SUCH
+THING AS A VALID TEST”
+WWW.DYLANWILIAMCENTER.COM/2018/05/11/THERE-IS-NO-SUCH-THING-
+AS-A-VALID-TEST/

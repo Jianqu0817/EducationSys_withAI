@@ -1,0 +1,109 @@
+294  Domain-General Skills
+performance and monitor progress. In Chapter 6, the section on individual-
+ized learning trajectories described the use of an electronic development
+portfolio to reach that goal. First, the portfolio contained an overview of all
+performed tasks and assessments thereof, allowing the coach and the learner
+to discuss domain-specific performance and progress. Second, it contained
+overviews of points-of-improvement formulated by the learner and tasks
+selected by the learner, allowing the coach and learner to discuss perfor-
+mance and progress on SDL skills. Similarly, an electronic development port-
+folio can also include assessments of literacy skills, thinking skills, and social
+skills. The next chapter will further discuss assessment in programs based on
+the Ten Steps.
+14.5  Summary
+•
+Domain-general skills are not bound to one particular domain, but they
+can nevertheless only be taught in domains. They include self-regulated
+learning skills, self-directed learning skills (i.e., task selection, informa-
+tion literacy, deliberate practice), and other 21st-century skills.
+•
+Self-regulated learning (SRL) and self-directed learning (SDL) include
+the metacognitive processes monitoring and control. Monitoring refers
+to the thoughts learners have about their learning (Am I able to carry
+out this task? Do I understand this text?). Control or regulation refers
+to the things learners do to improve their performance (e.g., continue
+practicing) or understanding (e.g., restudy a text).
+•
+In the Ten Steps, the term SRL relates to the task or topic level while
+the term SDL relates to the instructional-sequence level.
+•
+Metacognitive prompts may help learners to use better cues for moni-
+toring and controlling their learning. The prompts are different for each
+of the four blueprint components.
+•
+Training information literacy skills requires a form of second-order scaf-
+folding, from planned information provision to resource-based learning,
+so that learners become more and more responsible for searching and
+using their own learning resources.
+•
+Training deliberate practice skills requires a form of second-order scaf-
+folding, from unsolicited information presentation to solicited informa-
+tion presentation and from dependent part-task practice to independent
+part-task practice, so that learners become more and more responsi-
+ble for successively refining and automating recurrent aspects of their
+whole-task performance.
+•
+The design principles for training domain-general skills are identical to
+the design principles for training domain-specific skills. In the Ten Steps,
+a ‘secondary’ training blueprint for the domain-general skill is devel-
+oped that can then be intertwined with the ‘primary’ training blueprint
+for the domain-specific skill or professional competency.
+
+Domain-General Skills  295
+•
+The 21st-century skills can be categorized into learning skills, liter-
+acy skills, thinking skills, and social skills—which are all examples of
+domain-general skills. Educational programs based on the Ten Steps
+provide excellent opportunities for teaching 21st-century skills.
+Glossary Terms
+21st-century skills; Control; Deliberate practice; Information literacy skills;
+Monitoring; Primary training blueprint; Secondary training blueprint; Self-
+regulated learning (SRL)
+
+Chapter 15
+Programs of Assessment
+
+Programs of Assessment  297
+Whole tasks as intended in the Ten Steps are virtually absent in many edu-
+cational programs. In the traditional lecture-based curriculum in higher
+education, for example, courses have a strong focus on the transmission of
+supportive information, and procedural information is mainly provided in
+the context of part-task practice, which takes place in practicals or skills labs.
+In some settings, the one and only whole task provided to students is their
+final project, meaning that at the end of the program students are expected
+to integrate everything they learned into this final whole task; it is then not
+surprising that transfer of learning is low. With the exception of the final
+project, student assessments in such an educational program are necessarily
+based on the assessment of acquired knowledge and part-task performance.
+This is completely opposite to assessment in an educational program based
+on the Ten Steps. In the Ten Steps, the backbone of the program is formed
+by learning tasks, and performance assessments are gathered in a develop-
+ment portfolio (see Step 2) to measure learners’ whole-task performance at
+particular points in time as well as their gradual progression toward the final
+attainment levels of the program. The Ten Steps assumes that when learn-
+ers demonstrate they are able to carry out tasks in a way that meets all of
+the standards, they must also have mastered the underlying—supportive and
+procedural—knowledge and routine skills. Thus, performance-based whole-
+task assessment is the only type of assessment that is an integral and required
+part of the Ten Steps. This is sufficient for most situations!
+There might, however, be reasons for assessing learners not only on the
+level of whole-task performance but also on the levels of acquired knowl-
+edge (i.e., remembering and understanding) and part-task performance.
+External authorities may require that learners are not only assessed on reach-
+ing performance objectives (i.e., describing the acceptable performance of
+tasks; Step 2), but also on reaching learning objectives (i.e., describing what
+learners must learn in order to be able to perform those tasks). And espe-
+cially when learners are not frequently assessed on whole-task performance,
+being assessed on part-tasks and acquired knowledge might stimulate them
+to invest time and effort in learning (Reeves, 2006). In that case, a good
+match between these assessments and the organization of the curriculum,
+also called constructive alignment, is necessary to effectively promote learn-
+ing (Carr & Harris, 2001). Therefore, this chapter aims to illuminate what a
+complete program of assessment might look like in a whole-task curriculum
+based on the Ten Steps. The focus is on summative assessment, that is, assess-
+ment in order to make pass/fail and certification decisions.
+The structure of this chapter is as follows. Section 1 describes Miller’s
+pyramid as a framework to distinguish four levels of assessment that can
+be related to the four blueprint components. Section 2 revisits the assess-
+ment of learning tasks, now with a focus on summative assessment. Section 3
+discusses the assessment of supportive information. A distinction is made

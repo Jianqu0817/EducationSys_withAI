@@ -1,0 +1,108 @@
+314  Closing Remarks
+16.1  Positioning the Ten Steps
+The Ten Steps shares its focus on real-life tasks as the basis for designing
+learning tasks with established educational models such as problem-based
+learning (Norman & Schmidt, 2000), project-based learning (Blumenfeld et
+al., 1991), and the case method (Barnes, Christensen, & Hansen, 1994). But
+unlike the Ten Steps, these established educational models provide a tem-
+plate for organizing education rather than a systematic design approach. As a
+result, the educational programs are inflexible, do not take the growing com-
+petencies of learners into account, and after some time are perceived as bor-
+ing because learners may be working in the same pattern for years (Moust,
+van Berkel, & Schmidt, 2005). Models for task-centered learning, includ-
+ing the Ten Steps, offer a systematic approach to designing educational pro-
+grams that are much more flexible, take learners’ growing competencies into
+account, and offer a varied use of instructional methods and technologies.
+The next subsections discuss the Ten Steps as an exponent of task-­centered
+learning models, with ‘toppling the design approach’ as its cornerstone and
+changing teacher roles as its most important practical consequence.
+Task-Centered Learning
+In recent overviews of instructional design models (e.g., Reigeluth, Beatty, &
+Myers, 2017), the Ten Steps is described as belonging to an increasingly pop-
+ular and growing category of instructional design models under the heading
+‘task-centered learning.’ In addition to the Ten Steps or 4C/ID, they include
+models such as elaboration theory, cognitive apprenticeship learning, and
+learning by doing (Francom & Gardner, 2014). Merrill (2012) carefully ana-
+lyzed and compared models for task-centered learning and formulated five
+‘first principles of instruction’ that are shared by all of them:
+1. Learners are engaged in performing real-life tasks or solving real-world
+problems.
+2. Existing knowledge is activated as a foundation for new knowledge.
+3. New knowledge is demonstrated to the learner.
+4. New knowledge is applied by the learner.
+5. New knowledge is integrated into the learner’s world.
+It is interesting to note that different models share these five fundamental
+principles although they are based on very different theoretical assumptions
+and make use of different conceptual descriptions and practical methods.
+When research in different research paradigms (Van Merriënboer  & de
+Bruin, 2014) yields similar conclusions, this provides extra support to the
+credibility and validity of the claims made. Moreover, there is increasing
+empirical evidence that applying the five principles helps improve transfer
+
+Closing Remarks  315
+of learning; that is, the ability to apply what has been learned to new tasks
+and in real-life contexts (Francom, 2017; Van Merriënboer & Kester, 2008).
+Toppling the Design Approach
+When teachers or novice designers use the Ten Steps for the first time, they
+often find the model difficult to apply. We think this is mainly caused by
+their prior experiences in education—either as students or as teachers—
+where teaching typically starts from the presentation of theoretical informa-
+tion and then practice tasks are coupled to the information presented. The
+Ten Steps replaces this knowledge-first approach with a task-first approach,
+which might at first feel counter-intuitive. It reflects a toppling where practice
+tasks are no longer coupled to the information presented but, in contrast,
+where helpful information is coupled to learning tasks that are specified
+first (see Figure 16.1). Together, these changes may appear to be reflective
+of a—moderate—constructivist view of learning and instruction because
+the learning tasks are primarily meant to drive a process of active knowledge
+construction by the learner. However, in contrast to most current construc-
+tivist approaches to learning, the Ten Steps places a strong accent on support
+and guidance by the teacher and/or available instructional materials (Van
+Merriënboer & Kirschner, in press).
+Information
+Information
+Figure 16.1 Toppling the design approach.
+
+316  Closing Remarks
+The toppling of the design approach is a recurring theme in education.
+Nowadays, it can for example be found in discussions on the flipped classroom,
+an approach that is well in line with the Ten Steps. The flipped classroom
+is a blended approach to education whereby theoretical information that is
+normally presented in the classroom is now presented outside of the class-
+room (often online, but not necessarily), and the learning tasks wherein
+the theoretical information is applied (traditionally via homework) are now
+performed in the classroom with guidance from the teacher (O’Flaherty &
+Phillips, 2015). Thus, valuable face-to-face time with a very knowledgeable
+teacher is no longer used for information presentation but reserved to flex-
+ibly guide and support learners who work on meaningful learning tasks.
+Teachers who switch to the flipped classroom experience the same diffi-
+culties as teachers who apply the Ten Steps. They are conditioned to think
+about theoretical information to present in the classroom first, and only then
+to couple (homework) assignments to it. In the new approach, they must
+think about a learning task that students will work on in the classroom first,
+and only then couple the theoretical information that students can study at
+home to it. This switch requires a new mindset and is not easy to make.
+Changing Teacher Roles
+In educational programs based on the Ten Steps, the roles of teachers will
+change—both with regard to preparing and realizing lessons or educational
+programs. With regard to preparing lessons, the flipped classroom as described
+earlier makes clear that teachers need to really fulfill their role as instruc-
+tional designer—the ‘teacher as designer’ (Kali, McKenney, & Sagy, 2015).
+Traditionally, the contents of lessons were largely defined by the contents
+of study books used for a particular course. But in a flipped classroom or a
+program based on the Ten Steps, the lessons are based on learning tasks that
+students work on. Often, these learning tasks will not be available in existing
+instructional materials but need to be designed and developed. Important
+considerations for teachers who act as designers are that:
+•
+Teacher design teams are strongly preferred above individual teachers
+designing their own learning tasks. Learning tasks based on real-life
+tasks typically make an appeal to knowledge from different subjects or
+disciplines, and these different subjects and disciplines should ideally be
+represented by different members of the design team (Dolmans, Wolf-
+hagen, & van Merriënboer, 2013).
+•
+Design teams can be strengthened by adding professional instructional
+designers, media specialists, and, most importantly, practitioners from
+the professional field relevant to the team (Hoogveld, Paas, & Jochems,
+2005). These practitioners will often have a better overview of new

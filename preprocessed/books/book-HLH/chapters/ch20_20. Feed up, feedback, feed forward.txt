@@ -1,0 +1,336 @@
+197
+20    FEED UP, FEEDBACK, FEED FORWARD
+20
+FEED UP, FEEDBACK, FEED
+FORWARD
+FEEDBACK
+
+198
+IV
+THE TEACHER
+1
+
+HATTIE,  J., & TIMPERLEY, H. (2007) THE POWER OF FEEDBACK. REVIEW OF EDUCATIONAL RESEARCH,
+77, 81–112.
+PAPER
+“The power of feedback”1
+FEED UP, FEEDBACK, FEED
+FORWARD
+20
+QUOTE
+“Effective feedback must answer three major questions asked by
+a teacher and/or by a student: Where am I going? (What are the
+goals), How am I going? (What progress is being made toward the
+goal?), and Where to next? (What activities need to be undertaken
+to make better progress?)”
+Why you should read this article
+Do you remember the first time you learned how to ride a bike? For many of
+us that would have been with a parent and often resulted in many crashes
+before you finally took flight. Now if your parent said to you when you
+crashed “Oh you crashed there, okay now try it again but this time try not
+to crash”, this input from the parent is technically a form of feedback in its
+broadest sense but is almost completely useless and more likely to put more
+pressure on the child. Instead, the parent might break down the global skill
+of “riding a bike” into its component parts and give specific instruction on
+how to push off, pedal at the right time, balance the frame and guide the
+handlebars. This form of feedback is likely to result in success because it
+has a clear goal and provides clear steps on how to get there.
+Kluger and DeNisi (1996) define feedback as “actions taken by an
+external agent to provide information regarding some aspect(s) of one’s
+task performance” (p. 235). However a surprising thing about feedback
+is that it doesn’t always lead to positive outcomes, indeed it often gets
+in the way of learning. The word feedback implies a responsibility on
+the teacher and certainly this is true, but what this article clearly shows
+is that students are most successful when they take responsibility for
+feedback. As Dylan Wiliam observes, “feedback should be more work for
+the recipient than the donor” (Wiliam, 2011, p. 129).
+FEEDBACK
+A definition
+Shared responsibility
+of teacher and
+student
+
+199
+20    FEED UP, FEEDBACK, FEED FORWARD
+In this article, Hattie and Timperley draw on a vast amount of
+evidence to make several important conclusions about the purpose and
+type of feedback. They invite us to view the process as a continuum of
+instruction and feedback and offer three central questions to be asked
+when providing feedback along with a four-part model with which to
+conceptualise the power of feedback.
+Abstract of the articles
+Feedback is one of the most powerful influences on learning and
+achievement, but this impact can be either positive or negative. Its
+power is frequently mentioned in articles about learning and teaching,
+but surprisingly few recent studies have systematically investigated
+its meaning. This article provides a conceptual analysis of feedback
+and reviews the evidence related to its impact on learning and
+achievement. This evidence shows that although feedback is among
+the major influences, the type of feedback and the way it is given can
+be differentially effective. A model of feedback is then proposed that
+identifies the particular properties and circumstances that make it
+effective, and some typically thorny issues are discussed, including the
+timing of feedback and the effects of positive and negative feedback.
+Finally, this analysis is used to suggest ways in which feedback can be
+used to enhance its effectiveness in classrooms.
+The article
+The authors begin with a conceptual analysis of the meaning of the term
+feedback, which is more slippery than one might think. Possibly the
+best definition they give, which the authors describe as “an excellent
+summary”, is from Winne and Butler (1994) who write that “feedback is
+information with which a learner can confirm, add to, overwrite, tune, or
+restructure information in memory, whether that information is domain
+knowledge, meta-cognitive knowledge, beliefs about self and tasks, or
+cognitive tactics and strategies” (p. 5740). This notion of a continuum
+or trajectory of learning, in which feedback and student agency are
+symbiotically linked, is a strong theme in this article.
+A key distinction made by the authors is that feedback and instruction
+are not the same thing. If students’ knowledge of a particular domain is
+low then more instruction will be better than feedback. If you are learning
+to drive a car, it is no use for the instructor to tell you to “find the bite
+point” on the accelerator if you don’t know how to use a clutch. As Kulhavy
+(1977, p. 220) points out “if the material studied is unfamiliar or abstruse,
+providing feedback should have little effect on criterion performance since
+there is not a way to relate the new information to what is already known”.
+META-COGNITION
+Awareness and
+ownership of one’s
+own learning
+Feedback and
+instruction are not
+the same thing
+
+200
+IV
+THE TEACHER
+As discussed in Chapter 19, the surprising thing about feedback is
+that some of it is not helpful at all. In Hattie’s meta-analysis he also
+discovered a wide variability in the quality and impact of feedback.
+Simply providing more feedback is not always useful. The authors cite
+Kluger and DeNisi (1996) and their finding that the average effect size
+of feedback was 0.38 yet 32% of the effects were negative. The authors
+conclude from this that feedback is more effective when it builds on
+changes from previous trials and when goals are specific and challenging
+and task complexity is low. Significantly they claim that praise for task
+performance seems to be ineffective “which is hardly surprising because
+it contains such little learning-related information” (Hattie & Timperley,
+2007, p. 86).
+A central theme of this article is that feedback needs to be directed
+at the appropriate level of student learning. (Considering again their
+model of feedback as a continuum between instruction and feedback is
+important to remember). With that in mind, the authors use a three-part
+strategy based on three central questions:
+1. Where am I going? (What is my goal? What am I trying to achieve?)
+2. How am I going? (What is my current level of performance relative to
+my goal?)
+3. Where to next? (What specific actions do I need to take to reduce the gap?)
+They also refer to these three steps as “feed up, feedback and feed forward”.
+In answering the first question, the authors state that it is vital to provide
+clear goals to students that are unambiguous and attainable, which
+attempt to close the gap between current understanding and goals:
+“Feedback cannot lead to a reduction in this discrepancy if the goal is
+poorly defined, because the gap between current learning and intended
+learning is unlikely to be sufficiently clear for students to see a need
+to reduce it” (Hattie & Timperley, 2007, p. 89). In terms of “How am I
+going?”, there is not much guidance given apart from asserting that
+testing is perhaps not an ideal way of assessing current performance.
+The last question, “Where to next?” is a crucial one and may include
+“enhanced challenges, more self-regulation over the learning process,
+greater fluency and automaticity, more strategies and processes to work
+on the tasks, deeper understanding, and more information about what is
+and what is not understood”. (Hattie & Timperley, 2007, p. 90)
+Arising from this, the authors present a four-part model (Figure 20.1)
+which incorporates:
+1. Feedback about the task (FT) is likely to be more powerful if it highlights
+misinterpretations of key concepts or terms instead of merely pointing
+out a lack of information.
+PRAISE
+Good for lots of
+things but not for
+learning
+FEEDBACK
+Three questions
+to ask
+Feed up, feedback,
+feed forward
+
+201
+20    FEED UP, FEEDBACK, FEED FORWARD
+2. Feedback about the process (FP) is aimed at outlining aspects of the pro-
+cess used to create a product or whatever was carried out.
+3. Feedback about the level of self-regulation a student is using (FR) is
+aimed at providing guidance on how students might better assess how
+they can metacognitively reflect on their own learning, assess what
+they need to work on and how to progress.
+4. Lastly, feedback that is aimed at the self (FS) is aimed at personal aspects
+of the student such as saying “Good girl, well done you are a top student”.
+FIGURE 20.1
+A MODEL OF
+FEEDBACK
+TO ENHANCE
+LEARNING
+(HATTIE &
+TIMPERLEY, 2007,
+P. 87)
+discrepancy
+A particularly important part of this model is the self-regulation
+level. Some students have low self-regulation levels and poor overall
+self-concept as they are conscious of the fact that “feedback”, as
+they understand it, is a judgement of sorts. In this case, feedback is
+
+202
+IV
+THE TEACHER
+not always wanted or acted upon. Feedback is particularly powerful
+when it tells the student what they did well and how to expand on
+that, but as we saw in Chapter 10 (How you think about achievement
+is more important than the achievement itself), if overly positive
+praise or undeserved success is given to the student then the impact
+of this feedback can be negative as the student will not attribute their
+performance to effort but rather to external factors. Additionally,
+feedback can be really powerful when it disconfirms what a student
+thought they knew: “Feedback has its greatest effect when a learner
+expects a response to be correct and it turns out to be wrong” (Hattie &
+Timperley, 2007, p. 95).
+An additional problem is that some students view the entire process of
+feedback as the teacher’s responsibility. They expect to be told what they
+need to achieve, how they are currently doing, and then how to get there.
+In the initial stages, there is certainly a responsibility on the teacher to
+provide this information but the students who are really successful will
+take more ownership of this process.
+Conclusions/implications of the work for educational
+practice
+Essentially, you want the student receiving feedback to act upon
+information provided to them and to do so they will need a clear picture
+of where they need to be. Getting students to “take on” this responsibility
+is key. If the teacher is working twice as hard as the student then
+something has gone wrong. Providing clear criteria for success, worked
+examples, and exemplars is particularly helpful. After all, it’s impossible
+to be excellent if you don’t know what excellent looks like. From there
+they need accurate information of their current performance and
+clear steps on how to reduce the gap between the current state and the
+aspired outcome.
+Additionally, feedback needs to be given in a context. Saying “you
+need to use more complex vocabulary and terms” is going to be
+ineffective if the teacher is not specific about what that specific context
+is. Too much “feedback” is really just information about what is wrong
+with the student’s work. For example, in providing students with
+feedback on an essay on Shakespeare teachers often use the language of
+the exam board grade descriptors such as “extensive vocabulary should
+be used widely”; however, this is not useful information for a student
+who does not have that wide vocabulary in the first place. Instructing
+the student to use terms such as “soliloquy” and “iambic pentameter”
+and pointing them to an area where they might expand on these terms is
+likely to lead to more learning.
+Disconfirmation is
+important in learning
+Feedback works
+better when
+the learner has
+ownership
+Feedback should
+clarify and inform
+
+203
+20    FEED UP, FEEDBACK, FEED FORWARD
+In addition, the goals given to students need to be specific. If the
+feedback is unrelated to the goal then it is unlikely to reduce the gap
+between the current level of performance and the intended goal. For
+example, if the goal of a piece of student writing is to “create a mood in
+a story” and the student is given feedback on spelling and presentation
+then they are not likely to improve in their ability to create a mood where
+the focus might be on the use of tone and imagery which would better
+address the task.
+How to use the work in your teaching
+The authors of this article attempt to encourage teachers to view
+feedback as a continuum in which a productive dialogue occurs. The aim
+is to get students to think about, and act upon the information they have
+been given. A helpful model of this is provided by Paul Kirschner, in a
+presentation in 2017 for the MBO Taalacademie (Vocational High School
+Language Academy) on “Effective, efficient and enjoyable feedback: Is
+that possible? And how?” distinguished three forms of feedback (see
+Figure 20.2). With corrective feedback you look at something, say whether
+it is right or wrong and what it should be. A student does not learn very
+much from this kind of feedback. This is called single loop feedback:
+It relates to the actions, behaviour and visible effect or result (good/
+desirable or wrong/undesirable). A little better is directive feedback,
+in which the teacher tells the student what is wrong and how (s)he
+can correct it. This is called double loop and is about how the task was
+performed in which the student is told how it can or should be done
+better. The best type of feedback is knowledge development or epistemic
+feedback. This is called triple loop feedback. As a teacher, with this type of
+feedback you encourage the student to think about the who, what, why,
+when and how of the task. You ask, for example, “Why did you choose
+this formula, Aisha? And what would you have done if the task was X?
+Would you have done it differently?”
+FIGURE 20.2
+SINGLE, DOUBLE,
+AND TRIPLE LOOP
+FEEDBACK
+Feedback is one of the most powerful forms of intervention in
+education but it is also one of the most misunderstood. Many teachers
+
+204
+IV
+THE TEACHER
+are now assessed against the progress of their pupils and how much
+marking is in their students’ books, which can result in a situation where
+feedback is more about showing their own work as opposed to that
+of their students. To really harness the power of feedback it is vital to
+cultivate an environment where students have a clear sense of where they
+are going to, how they are currently doing against that goal, and what to
+do about it to close that gap.
+Takeaways
+■
+■If the student doesn’t know enough about a topic then they don’t need
+feedback, they need more instruction.
+■
+■Feedback needs to be context specific, not general. Saying “use bet-
+ter vocab” is not helpful to students if they don’t know what that
+domain-specific vocab is.
+■
+■If the teacher is putting more work into the process than the student,
+then progress is likely to be impaired.
+■
+■Students need to view the process of feedback as one they will ulti-
+mately take ownership of.
+■
+■Feedback needs to be non-threatening to students in terms of their
+self-concept.
+■
+■Praise that directs the student away from the task and towards the self
+is unlikely to be beneficial as it contains so little information on how to
+improve.
+■
+■Feedback on the task (FT) is most powerful when it addresses faulty
+conceptions as opposed to a complete misunderstanding.
+References
+HATTIE, J., & TIMPERLEY, H. (2007). THE POWER OF FEEDBACK. REVIEW OF EDUCATIONAL
+RESEARCH, 77, 81–112.
+KLUGER, A. N., & DENISI, A. (1996). THE EFFECTS OF FEEDBACK INTERVENTIONS ON
+PERFORMANCE: A HISTORICAL REVIEW, A META-ANALYSIS, AND A PRELIMINARY FEEDBACK
+INTERVENTION THEORY. PSYCHOLOGICAL BULLETIN, 119, 254–284.
+KULHAVY, R. W. (1977). FEEDBACK IN WRITTEN INSTRUCTION. REVIEW OF EDUCATIONAL
+RESEARCH, 47, 2, 211–232.
+WILIAM, D. (2011). EMBEDDED FORMATIVE ASSESSMENT. BLOOMINGTON, MN: SOLUTION TREE
+PRESS.
+WINNE, P. H., & BUTLER, D. L. (1994). STUDENT COGNITION IN LEARNING FROM TEACHING.
+IN T. HUSEN AND T. POSTLEWAITE (EDS.), INTERNATIONAL ENCYCLOPEDIA OF EDUCATION (2ND ED.,
+PP. 5738–5745). OXFORD: PERGAMON.
+
+205
+20    FEED UP, FEEDBACK, FEED FORWARD
+Suggested readings and links
+A VIDEO OF JOHN HATTIE ON VISIBLE LEARNING AND FEEDBACK
+IS
+AVAILABLE FROM 
+WWW.YOUTUBE.COM/WATCH?V=VPQ09EY4PZO.
+DYLAN WILIAM’S “FOUR QUARTERS MARKING” – A WORKLOAD
+SOLUTION?
+AVAILABLE FROM HTTPS://CHRONOTOPEBLOG.COM/2017/09/02/
+FOUR-QUARTERS-MARKING-A-WORKLOAD-SOLUTION/.
+A SUMMARY OF THE ARTICLE WITH SOME USEFUL EXAMPLES OF
+APPLICATION IN THE CLASSROOM IS
+AVAILABLE FROM 
+HTTPS://ROBINBNEAL.COM/2015/04/24/
+THE-POWER-OF-FEEDBACK-SUMMARY-PART-ONE/

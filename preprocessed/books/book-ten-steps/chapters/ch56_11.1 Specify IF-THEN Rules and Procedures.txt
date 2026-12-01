@@ -1,0 +1,270 @@
+Step 8: Analyze Cognitive Rules  227
+When multiplying or dividing two numbers, if both numbers have the same
+sign, then the product or quotient is positive, whereas if the numbers have
+different signs, the product or quotient is negative. When simplifying an
+equation we first multiply the numbers adjacent to the multiplication sign
+before adding (e.g., 3 × 6 + 2 = 20 (18 + 2) and not 24 (3 × 8)). These
+are examples of cognitive rules that we all learned when we were learning
+arithmetic. Such cognitive rules enable us to carry out recurrent aspects of
+learning tasks in a correct way. We do not have to multiply or divide all of
+the numbers that there are or simplify all equations; we can apply the multi-
+plication/division rule to any two numbers we encounter in a problem and
+the precedence procedure to equation.
+This chapter focuses on analyzing cognitive rules for solving recurrent
+aspects of new tasks. The results of the analyses take the form of IF-THEN
+rules or procedures. They specify how competent task performers carry out
+those aspects of real-life tasks that are identical from task to task and problem
+to problem. Sometimes, relevant IF-THEN rules and/or procedures for a
+particular task domain are already available in existing job aids, instructional
+materials, and other documents. If this is the case, then there is no need
+to analyze the cognitive rules. In all other cases, the analysis of cognitive
+rules yields input for the analysis of prerequisite knowledge (Chapter 12).
+Together with the analysis results for prerequisite knowledge, it provides the
+basis for designing the procedural information, in particular JIT information
+displays. If applicable, analyzing cognitive rules also provides a basis for the
+design of part-task practice (Chapter 13).
+The structure of this chapter is as follows. Section 1 explains the speci-
+fication of IF-THEN rules in a rule-based analysis and the specification
+of procedures in an information-processing analysis. Both analysis methods
+stress that the final specification should be at the level of the target group’s
+lowest-ability learner. Section 2 discusses the analysis of typical errors and
+so-called ‘malrules’ because these incorrect rules and procedural steps can
+interfere with acquiring their correct counterparts. Section 3 describes the
+use of IF-THEN rules and procedures in the instructional design process.
+The identified rules and procedures provide input for analyzing prerequisite
+knowledge, designing procedural information, and designing part-task prac-
+tice. For these design activities, the existence of typical errors and malrules
+may affect the selection of instructional methods. The chapter concludes
+with a summary of the main guidelines.
+11.1  Specify IF-THEN Rules and Procedures
+IF-THEN rules and procedures describe how the recurrent aspects of a
+complex task, or recurrent constituent skills, are correctly performed. Like
+SAPs (Chapter 8), rules and procedures organize the task performers’ actions
+
+228  Step 8: Analyze Cognitive Rules
+in the domain of interest. In contrast to the heuristic nature of SAPs, rules
+and procedures are algorithmic, indicating that using the applicable rules or
+performing the procedural steps in the specified order guarantees that the
+task is correctly performed and its goal will be reached. The rules and pro-
+cedures discussed in this chapter are thus examples of ‘strong methods.’ Their
+strength, however, is counterbalanced by their limited flexibility: Highly
+domain-specific rules ensure that familiar aspects of tasks can be correctly
+performed, but they are not at all useful for unfamiliar task aspects in new
+problem situations. For the design of instruction, the analysis of cognitive
+rules into IF-THEN rules or procedures serves three goals:
+1. The analysis of cognitive rules yields input for the analysis of prerequi-
+site knowledge, which describes what learners need to know in order
+to correctly apply the rules or correctly carry out the procedural steps
+(see Step 9 in Chapter 12: Analyze prerequisite knowledge).
+2. Along with the analysis results of prerequisite knowledge, analysis of
+cognitive rules provides the basis for the design of procedural informa-
+tion (JIT information displays, demonstrations, and corrective feedback;
+see Step 7 in Chapter 10: Design procedural information).
+3. If part-task practice needs to be developed, analysis of cognitive rules
+provides the basis for its design (see Step 10 in Chapter 13: Design part-
+task practice).
+Analyzing cognitive rules is a laborious and time-consuming task that has
+much in common with computer programming. It naturally follows the
+analytical activities described in Step 2 (Design performance assessments),
+especially skill decomposition and the formulation and classification of per-
+formance objectives (Sections 5.1–5.3). In Step 2, the main question to be
+answered was: What are the constituent skills or subcompetencies necessary
+to perform professional tasks? Now, the main question to be answered is:
+How are the routine aspects of professional tasks performed? The constituent
+skills and associated performance objectives that were classified in Step 2 as
+being recurrent or to-be-automated recurrent (cf. Table 5.2) provide a good
+starting point for the analysis of cognitive rules and procedures.
+When analyzing rules or procedures, the analyst usually lets one or more
+competent task performers execute the task and simultaneously or retro-
+spectively talk about their performance of the task (‘talk aloud’) or mentally
+walk through the task. All actions and decisions are recorded in a table or
+task outline. This process is repeated for all different versions of the task that
+involve different decisions in order to make sure that all possible IF-THEN
+rules or all different procedural paths are included in the analysis results.
+Moreover, the analysis of recurrent constituent skills is always a hierarchical
+process: It is reiterated until it reaches an elementary level where the rules
+can be applied or the steps can be performed by the lowest-ability learners
+
+Step 8: Analyze Cognitive Rules  229
+from the target group—assuming they have already mastered the prerequi-
+site knowledge.
+All recurrent constituent skills can be described as the application of cog-
+nitive rules and can be analyzed into IF-THEN rules (Anderson, 2007).
+There are, however, many different analysis methods that take advantage of
+specific characteristics of the skill under consideration to simplify the analy-
+sis process (for an overview of methods, see Jonassen, Tessmer, & Hannum,
+1999). Behavioral task analysis, for example, is particularly useful if the major-
+ity of conditions and actions specified in the rules are observable or ‘overt’
+(cf. Figure 10.1 showing a procedure for changing the page orientation of a
+document). Cognitive task analysis (Clark et al., 2008; for examples, see Brink-
+man et al., 2011; Tjiam et al., 2012) is more powerful because it can also deal
+with skills for which the conditions and actions are not observable, or ‘cov-
+ert.’ This chapter discusses two popular methods for cognitive task analysis
+of recurrent skills. The first, rule-based analysis, is a highly flexible method
+suitable for analyzing recurrent skills that lack a temporal order of steps. The
+second, information-processing analysis, is somewhat simpler to perform but is
+only useful for analyzing recurrent skills characterized by a temporal order-
+ing of steps into a procedure (e.g., conducting cardiopulmonary resuscita-
+tion, adding digits, repairing a flat tire).
+Rule-Based Analysis
+Rule-based analysis is used if most of the steps involved in performing a task
+do not show a temporal order such as using a keyboard or control panel,
+typing or editing texts, having a conversation, and operating a software pro-
+gram. Rules specify under which conditions the task performer should take
+particular actions. They have a condition part, which is called the IF-side, and
+an action part, which is called the THEN-side:
+IF
+condition(s)
+THEN action(s)
+The IF-side specifies the conditions in terms of ‘states,’ which either repre-
+sent objects from the outside world or particular mental states in the process
+of performing the task. The THEN-side specifies the actions to be taken
+when the rule applies. When this occurs, the rule is said to ‘fire.’ Actions can
+change either objects in the outside world or mental states. Rules thus reflect
+cognitive contingencies: If a certain condition is met, then a certain action is
+taken. The performance of a task can be modeled by a set of rules; rules from
+this set fire by turns in so-called recognize-act cycles. One rule from the set
+recognizes a particular state because its IF-side matches; it acts by changing
+the state according to the actions specified in its THEN-side; another rule
+recognizes this new state because it matches its IF-side; it acts by changing
+
+230  Step 8: Analyze Cognitive Rules
+this state; yet another rule recognizes this new state and changes it, and so on
+until the task is completed.
+The working of rule-based analysis will be illustrated with a simple set of
+rules. The rules describe the recurrent skill of stacking buckets, in such a way
+that smaller buckets are always placed into larger ones. The first IF-THEN
+rule specifies when the task is finished:
+1.
+IF
+there is only one visible bucket
+THEN
+the task is finished.
+Another IF-THEN rule specifies what should be done to reach this goal:
+2.
+IF
+there are at least two buckets
+THEN
+
+use the two leftmost buckets and put the smaller one into the
+larger one.
+In this rule, the term bucket might refer to either a single bucket or a stack
+of buckets. As shown in the upper part of Figure 11.1, these two rules already
+describe the performance of this task for a great deal of all possible situa-
+tions. However, the middle part shows a situation in which yet another rule
+is needed. Here, an impasse occurs because a larger bucket has been placed
+on a smaller bucket. The following rule may help to overcome this impasse:
+3.
+IF
+a smaller bucket blocks a larger bucket
+THEN
+
+put the larger bucket to the leftmost side and put the smallest
+bucket to the leftmost side.
+As shown in the bottom part of Figure 11.1, this additional rule helps
+overcome the impasse. The three identified IF-THEN rules are actually suf-
+ficient to stack up buckets for all situations one might think of. Moreover,
+the rules are independent of one another, meaning that their order is of no
+importance. This makes it possible to add or delete IF-THEN rules without
+upsetting the behavior of the whole set of rules. For example, stacking up
+buckets can be made more efficient by adding the following rule:
+4.
+IF
+the largest and the smallest bucket are both at the leftmost side
+THEN
+put the smallest bucket to the rightmost side.
+If you try out the rule set with this new rule, it becomes clear that in many
+situations fewer cycles are necessary to stack up the buckets. Moreover, this
+
+Step 8: Analyze Cognitive Rules  231
+has been reached by simply adding one rule to the set, without having to
+bother about the position of this new rule in the whole set.
+It should be noted that performing a specific task may not only be a func-
+tion of the identified rules but also of the way those rules are handled by
+so-called higher-order rules. For instance, it may be true that more than one
+rule has an IF-side that matches the given state (actually, this is also the case
+for rules 2, 3 and 4!). In this situation, a conflict must be solved by selecting
+precisely one rule from among the candidates. This process is called conflict
+resolution. Common approaches to conflict resolution are to give more spe-
+cific rules precedence over more general rules (e.g., give rule 3 precedence
+over rule 2), to give rules that match more recent states precedence over
+rules that match older states (e.g., give rules 3 and 4 precedence over rule 2),
+and give a rule that has not been selected in the previous cycle precedence
+above a rule that has been selected before.
+Information-Processing Analysis
+Information-processing analysis can be used as an alternative to rule-based
+analysis if the steps involved in performing a task show a temporal order (Van
+Merriënboer, 1997). The ordered sequence of steps is called a procedure.
+Examples are procedures for multiplication, starting up a machine, and tra-
+versing a fault tree when troubleshooting a device. Information-processing
+Figure 11.1 
+Working of a set of IF-THEN rules describing the task of stacking
+buckets.
+
+232  Step 8: Analyze Cognitive Rules
+analysis focuses on the overt and/or covert decisions and actions made by
+the task performer and yields a procedure that is typically represented as a
+flowchart. A typical flowchart uses the following symbols:
+•
+Rectangle—represents an action to be taken. In most flowcharts, this will
+be the most frequently used symbol.
+•
+Hexagon—represents a decision to be made. Typically, the statement in
+the symbol will require a ‘yes’ or a ‘no’ response and will branch to dif-
+ferent parts of the flowchart accordingly.
+•
+Circle—represents a point at which the flowchart connects with another
+process or flowchart. The name or reference for the other process should
+appear within the symbol.
+The inclusion of hexagons makes it possible to pay attention to decisions
+that affect the sequence of steps. It enables reiterating parts of the procedure
+or following distinct paths through it. Figure 11.2 provides an example of a
+flowchart representing the recurrent skill of adding two-digit numbers.
+Figure 11.2 
+Flowchart resulting from an information-processing analysis on
+adding two-digit numbers.
+
+Step 8: Analyze Cognitive Rules  233
+In this flowchart, some actions are covert (e.g., add, decrease) and some are
+overt (e.g., write result). To make it easier to refer to the different elements in
+the flowchart, the actions have been indicated with the numbers 1 to 6 and
+the decisions have been indicated with the letters A and B.
+Before ending the analysis process, the flowchart should be validated and
+verified in order to make sure that all actions and decisions (i.e., mental/
+covert and physical/overt) as well as all possible branches from decisions have
+been included. Professional task performers and instructors with experience
+in teaching the task can both furnish important information on the qual-
+ity and completeness of a flowchart. Furthermore, learners from the target
+group should be asked to perform the task as specified in a given flowchart.
+This should be done for all versions of the task, requiring the learner to fol-
+low all different paths through it. If learners have difficulties carrying out the
+task, it might be necessary to further specify the steps, because they are not
+yet formulated at the entry level of the target group.
+Specification at the Entry Level of the Target Group
+As indicated, the description of task performance in a rule-based or
+­information-processing analysis is highly specific and algorithmic. Thus,
+using the applicable rules, making the specified decisions, and performing
+the actions in the given order should guarantee that all learners carry the
+task out correctly. This raises the question: At which level of detail should
+the prescriptions be given? Theoretically, the analysis might be continued
+to a level of mental operations, such as recalling an item from long-term
+memory or temporarily storing an item in working memory, or perceptual-
+motor operations, such as directing attention to a particular object or moving
+specific fingers. This, however, would clearly yield a cumbersome analysis.
+Therefore, the question of how specific the prescriptions should be is
+answered relative to the entry level of the target group. That is, the analysis
+is continued until a level where the lowest-ability learner should be able to
+master the steps. One severe risk is to stop this reiterative process too early;
+analysts often overestimate learners’ prior knowledge. Therefore, the analyst
+may consider reiterating the process one or two levels beyond the expected
+entry level of the target group. This analysis of the recurrent skill is comple-
+mented by analysis of the prior knowledge of the target group by repeat-
+edly asking the question: Will my lowest-ability learners be able to perform
+this step correctly, assuming that the prerequisite knowledge (i.e., concepts
+used in the step) is already known by them? This ensures that the developed
+instruction is at the right grain size: It pays no attention to steps already
+mastered by the learners but is specific enough to be correctly performed
+by all of them.
+The specificity of the steps clearly distinguishes flowcharts that result from
+an information-processing analysis from SAP-charts (cf. Figures 7.1 and 8.1).
+A  SAP analysis leads to the description of a systematic approach that is

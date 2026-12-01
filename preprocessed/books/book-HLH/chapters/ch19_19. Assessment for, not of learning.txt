@@ -1,0 +1,392 @@
+187
+19    ASSESSMENT FOR, NOT OF LEARNING
+19
+ASSESSMENT FOR, NOT OF
+LEARNING
+ASSESSMENT FOR LEARNING
+
+188
+IV
+THE TEACHER
+PAPER
+“Assessment and classroom learning”1
+ASSESSMENT FOR, NOT OF
+LEARNING
+19
+QUOTE “Feedback should be more work for the recipient than the donor”.2
+Why you should read this article
+In thinking about education research and its relevance to the
+classroom, one helpful term to consider is that of “best bets”. It seems
+self-evident that because teacher and pupil time is so precious and
+because of the elusive way in which learning happens, we should focus
+on what is more likely to yield the best learning gains based on the
+best available evidence. Possibly the strongest “bet” we know of is high
+quality feedback and over the last 20 years the practice of formative
+assessment or “assessment for learning” as it would be later known,
+became one of the most influential approaches to classroom practice we
+know of.
+In this seminal article, Paul Black and Dylan Wiliam present a strong
+case for the use of formative assessment as a means of not just reducing
+the gap between pupil achievement and underachievement but for
+raising pupil achievement overall. Feedback is often cited as the most
+effective intervention there is, giving the most “bang for your buck”, but
+surprisingly not all feedback is good. A review by Avraham Kluger and
+Angelo DeNisi (1996) found that while the overall effect size of feedback
+was powerful (0.4), there were huge discrepancies between the effects with
+around two out of every five showing a negative effect. In other words,
+some pupils would have been more successful if they had had no feedback
+at all. It’s not the giving of feedback per se but rather the type of feedback
+FORMATIVE
+ASSESSMENT
+Allows teachers to
+respond to learner’s
+needs
+1
+
+BLACK, P., & WILIAM, D. (1998). ASSESSMENT AND CLASSROOM LEARNING. ASSESSMENT IN
+EDUCATION: PRINCIPLES, POLICY & PRACTICE, 5(1), 7–74.
+2
+
+WILIAM, D. (2011). EMBEDDED FORMATIVE ASSESSMENT. BLOOMINGTON, IN: SOLUTION TREE PRESS.
+FEEDBACK
+Not always a
+positive impact
+
+189
+19    ASSESSMENT FOR, NOT OF LEARNING
+given, possibly combined with the way it’s given. The question is thus:
+What kinds of feedback are effective, and how can teachers use them?
+In the 1990s, Wiliam and Black reviewed a great number of studies
+on assessment completed between 1988 and 1998 (comprised of a
+total of 681 publications) and what they found was that assessment for
+learning as opposed to assessment of learning produced substantial
+improvement in student outcomes. This distinction (Gipps, 1994)
+claimed that approaches to assessment that were formative in nature,
+that is to say they were more focused on responding to a piece of work
+in a way that informed what the student and teacher needed to do
+next, and which viewed feedback as an interaction between teacher
+and pupil (for learning) were far more effective than summative
+feedback in the form of simply giving grades and comments
+(of learning).
+Abstract of the article
+This article is a review of the literature on classroom formative
+assessment. Several studies show firm evidence that innovations
+designed to strengthen the frequent feedback that students receive
+about their learning yield substantial learning gains. The perceptions
+of students and their role in self-assessment are considered alongside
+analysis of the strategies used by teachers and the formative strategies
+incorporated in such systemic approaches as mastery learning. There
+follows a more detailed and theoretical analysis of the nature of
+feedback, which provides a basis for a discussion of the development of
+theoretical models for formative assessment and of the prospects for the
+improvement of practice.
+The article
+In this article, the authors review studies published between 1988 and
+1998 comprised of a total of 681 publications. The studies ranged from
+pupils aged 5 right up to undergraduates. The studies suggest that
+formative assessment practices are very powerful with typical effect sizes
+of formative assessment interventions recorded between 0.4 and 0.7.
+These are big gains. To put this in perspective, the authors note that: “An
+effect size gain of 0.7 in the recent international comparative studies in
+mathematics would have raised the score of a nation in the middle of
+the pack of 41 countries (e.g., the U.S.) to one of the top five”. (Black &
+Wiliam, 1998a, p. 141) These findings would have big implications not just
+for the classroom teacher but for policy makers at a local, national and
+indeed international level.
+Assessment for
+learning versus
+asessment of
+learning
+EFFECT SIZE
+Measure of an
+intervention’s impact
+
+190
+IV
+THE TEACHER
+HOW LARGE IS THE EFFECT?
+THE MOST FREQUENTLY mentioned magnitude of the
+effect of formative testing on learning is an improvement
+between 0.4 and 0.7. What these numbers mean exactly
+becomes clear when you express them in percentages (the
+so-called superiority percentage). These percentages indicate the
+likelihood that a random student from the formative assessment
+group will do better than someone from the control group
+(without formative assessment). For the effect size 0.4 that
+percentage is 61% and for 0.7 it is 69%. A meta-analysis by Neal
+Kingston and Brooke Nash from 2011 shows that this is an
+overestimation. The true effect size of formative testing is more
+in the direction of 0.25 or 57% (Kingston & Nash, 2011).
+The term formative assessment has a long history in education,
+with it usually being attributed to Scriven (1967), however as Black and
+Wiliam state, formative assessment “does not have a tightly defined and
+widely accepted meaning” (p. 7). This points to a core problem in the
+implementation of the research, namely that it’s often a kind of crystal
+ball through which anyone can see anything they want. They define
+formative assessment as “encompassing all those activities undertaken
+by teachers, and/or by their students, which provide information to be
+used as feedback to modify the teaching and learning activities in which
+they are engaged” (p. 7). In their view, formative assessment relates
+to a sequence of two actions: (1) the learners’ perception that there
+is a gap between their goal and the present state of their knowledge,
+understanding, and/or a skill, and (2) what learners do to close that gap
+and attain the desired goal.
+In reviewing the literature on teacher assessment practices, the
+authors found three major themes: first, formative assessment is not well
+understood by most teachers and is poor in practice. Second, the external
+pressure of local and national accountability exerts a strong influence on
+its efficacy. Lastly, to implement it properly requires substantial changes
+in teachers’ perception of their own role and their classroom practice.
+Another key point is that what students want and what we want them
+to want are often two completely different things. Many students “do
+not aspire to learn as much as possible, but are content to ‘get by’, to
+get through the period, the day or the year without any major disaster,
+having made time for activities other than school work” (Perrenoud, 1991,
+p. 92). The authors then lay out the challenge with formative assessment;
+FORMATIVE
+ASSESSMENT
+Modify teaching and
+learning activities
+
+191
+19    ASSESSMENT FOR, NOT OF LEARNING
+not only do we aim for students to learn material and then know it at
+some time in the future, but we also want them to know what they don’t
+know and then be able and motivated to do something about it, to put in
+place actions which will lead to a closing of the gap between aspired goals
+and outcomes. As a side note here: This prepares them for their futures
+without the need of twenty-first century skills hype.
+Another issue is that students often don’t recognise feedback as a first
+step for them to take towards success but rather as an overall judgement
+of ability (Tunstall & Gipps, 1996). The work of Purdie and Hattie (1996)
+in Japanese and Australian students showed a cultural difference in
+students’ response to feedback; some saw it as a means to succeed and
+some just didn’t want it. A key point here is that it’s not just enough to
+provide feedback – students need to want the feedback. If the feedback
+is not desired, then it disappears into the ether (or the bottom of their
+book bags or backpacks). Furthermore, students with a more mastery
+orientated approach to learning as opposed to a performance-orientated
+approach are far more likely to seek out, take on and ultimately act upon
+feedback (see Chapter 8, Beliefs about intelligence can affect intelligence
+and Chapter 11, Where are we going and how do we get there?). Thus,
+the authors are keen to emphasise the importance of self-concept on
+formative assessment.
+One more key point made in this article is that formative assessment
+practices are particularly effective for low-performing students and
+so reduces the gap in achievement and raises the level of achievement
+overall. This has significant implications as such students are often
+demotivated and can be disruptive for other students and can then go on
+to be “alienated from society and to become the sources and the victims
+of serious social problems”. (Black & Wiliam, 1998b, p. 142)
+In summing up, the authors state that formative assessment practices
+are hugely powerful and that the associated practices are not marginal
+changes in teacher practice and require additional support and guidance.
+Additionally, the kinds of significant gains are dependent on a wide range
+of factors that are often beyond the control of the classroom teacher such
+as managerial focus on summative data or the quality of the relationships
+between teacher and pupil for example.
+Conclusions/implications of the work for educational
+practice
+The central takeaway from this article is that assessment of pupil
+progress needs to have more than a summative function in order for it to
+affect learning; it must inform both the teacher and student what to do
+next. One of the problems with the word “assessment” however is that it
+Unwanted feedback
+is counter-productive
+Formative
+assessment informs
+rather than judges
+
+192
+IV
+THE TEACHER
+has certain, often pejorative, connotations. Indeed Dylan Wiliam would
+later say in an interview in the Times Educational Supplement that “The
+big mistake that Paul and I made was calling this stuff ‘assessment’ …
+because when you use the word assessment, people think about tests and
+exams” (Stewart, 2012). In fact, he would later say that he wished he had
+called it “responsive teaching” as opposed to assessment for learning.3
+Crucially also as stated earlier, there is an important distinction to be
+made between assessment of learning and assessment for learning
+(Gipps, 1994) which are two entirely different things. Black et al (2002, p.
+i) define assessment for learning as:
+any assessment for which the first priority in its design and practice
+is to serve the purpose of promoting pupils’ learning. An assessment
+activity can help learning if it provides information to be used as
+feedback, by teachers, and by their pupils, in assessing themselves
+and each other, to modify the teaching and learning activities in
+which they are engaged.
+The article has considerable implications, not just for the classroom
+teacher but also for school leaders in terms of the way in which they
+view the function of assessments. For example, many schools have an
+“assessment week” where year groups take tests and are given grades
+which are then recorded centrally and used for reports. But how many
+schools have a “feedback week”? A time where there is not just a stronger
+dialogue between teacher and student about the test but also a dedicated
+time given for the student to refine and improve and for the teacher to
+review and modify what they will teach next. In this way, assessments are
+truly responsive.
+Essentially this article makes the claim that assessment which
+seeks to inform next steps is one of the most effective ways we know to
+improve pupil achievement (indeed the gains in using this approach
+are among the largest ever reported for educational interventions);
+however, they are at pains to state that a critical set of conditions need
+to be met in order to harness that effectiveness, which are a lot harder
+than one might think. Indeed it is interesting to note that some recent
+discussion has asked whether the subsequent use of assessment for
+learning over the last 20 years can be considered a success or failure
+(Christodoulou, 2017).
+Feedback week
+as opposed to
+assessment week
+3
+
+WILIAM, D. (2013). EXAMPLE OF A REALLY BIG MISTAKE: CALLING FORMATIVE ASSESSMENT FORMATIVE
+ASSESSMENT AND NOT SOMETHING LIKE RESPONSIVE TEACHING. TWITTER BLOG AVAILABLE AT:
+HTTPS://TWITTER.COM/DYLANWILIAM/STATUS/393045049337847808 (ACCESSED JUNE 12, 2019).
+
+193
+19    ASSESSMENT FOR, NOT OF LEARNING
+How to use the work in your teaching
+Following this article, Wiliam and Black worked with a wide range of
+schools in 1999 on putting the principles of assessment for learning
+into practice in the classroom. They explained the research and then
+collaborated with them on how to implement the findings into their own
+practice. Among the strategies identified (Black et al., 2003) were:
+■
+■Marking and feedback: handing back work to students with no grade,
+only comments. The idea here is to focus more on how to improve
+rather than how well they’ve done or gotten wrong.
+■
+■Questioning: Instead of asking questions that are factual recall or guess-
+ing what’s in the teacher’s head, teachers should allow more thinking
+time for deeper understanding.
+■
+■Testing schedule: having tests two-thirds of the way through a unit
+as opposed to the end in order to allow students time to attend to
+miscomprehensions.
+■
+■Peer-assessment and self-assessment: allowing students to look at
+assessment criteria from exam boards and then use that criteria to eval-
+uate their own work and that of their peers.
+According to the researchers, the results were dramatic. By the end of that
+academic year, the performance on external tests by the students taught
+by the teachers using formative assessment practices was significantly
+higher than those not using them in the same school (Black et al., 2003).
+Possibly the most radical of these methods is giving back assessments
+or individual pieces of work with no grades on them. This is where there
+needs to be a serious conversation within a school about the purpose
+of assessment. A key question to ask is: does the assessment serve the
+learning or does the learning serve the assessment? If it’s the latter then
+it’s unlikely that students will be truly mastering a domain and it’s possible
+that they are being taught to pass the test. It is also more uncomfortable
+to have to really think hard about work you have done, where you have
+gone wrong and how to improve it than it is to look at a grade, but it is
+undoubtedly more effective. As Wiliam notes “feedback should be more
+work for the recipient than the donor” (Wiliam, 2011, p.162). The key
+challenge facing educators is in creating a climate where those challenges
+are embraced and genuine learning is a central aspiration.
+Takeaways
+■
+■Make a clear distinction between assessment of learning and assess-
+ment for learning.
+■
+■Formative assessment is particularly effective with lower performing
+students.
+Assessment for
+learning in practice
+Gradeless feedback
+
+194
+IV
+THE TEACHER
+■
+■Don’t always give a grade when handing back work, try comments
+only.
+■
+■Use questions to not only check understanding but to inform what to
+teach next.
+■
+■Give students rubrics, success criteria and exemplar work and get
+them to peer-assess each other’s work.
+■
+■The onus should be put on the student to respond to marked work.
+References
+BLACK, P., HARRISON, C., LEE, C., MARSHALL, B., & WILIAM, D. (2002). WORKING INSIDE THE
+BLACK BOX: ASSESSMENT FOR LEARNING IN THE CLASSROOM. LONDON: KING’S COLLEGE LONDON
+DEPARTMENT OF EDUCATION AND PROFESSIONAL STUDIES.
+BLACK, P.; HARRISON, C., LEE, C., MARSHALL, B., & WILIAM, D. (2003). ASSESSMENT FOR
+LEARNING: PUTTING IT INTO PRACTICE. BUCKINGHAM: OPEN UNIVERSITY PRESS.
+BLACK, P., & WILIAM, D. (1998A). ASSESSMENT AND CLASSROOM LEARNING: ASSESSMENT
+IN EDUCATION: PRINCIPLES, POLICY & PRACTICE, 5(1), 7–74. AVAILABLE FROM WWW.GLA.AC.UK/T4/
+LEARNINGANDTEACHING/FILES/PGCTHE/BLACKANDWILIAM1998.PDF.
+BLACK, P., & WILIAM, D. (1998B). INSIDE THE BLACK BOX: RAISING STANDARDS THROUGH
+CLASSROOM ASSESSMENT. PHI DELTA KAPPAN, 80(2), 139–148. AVAILABLE FROM HTTPS://PDFS.
+SEMANTICSCHOLAR.ORG/15BC/CADD19DBEB64EE5F0EDAC90E5857E6D5AD66.PDF.
+CHRISTODOULOU, D. (2017). MAKING GOOD PROGRESS. LONDON: OPEN UNIVERSITY PRESS.
+GIPPS, C. V. (1994). BEYOND TESTING: TOWARDS A THEORY OF EDUCATIONAL ASSESSMENT,
+WASHINGTON, DC: FALMER PRESS.
+KINGSTON, N., & NASH, B.  (2011). FORMATIVE ASSESSMENT: A META‐ANALYSIS AND A CALL
+FOR RESEARCH. EDUCATIONAL MEASUREMENT: ISSUES AND PRACTICE, 30(4), 28–37. AVAILABLE FROM
+HTTPS://ONLINELIBRARY.WILEY.COM/DOI/ABS/10.1111/J.1745-3992.2011.00220.X.
+KLUGER, A. N., & DENISI, A. (1996). THE EFFECTS OF FEEDBACK INTERVENTIONS ON
+PERFORMANCE: A HISTORICAL REVIEW, A META-ANALYSIS, AND A PRELIMINARY FEEDBACK
+INTERVENTION THEORY. PSYCHOLOGICAL BULLETIN, 119, 254–284. AVAILABLE FROM WWW.
+RESEARCHGATE.NET/PUBLICATION/232458848_THE_EFFECTS_OF_FEEDBACK_INTERVENTIONS_
+ON_PERFORMANCE_A_HISTORICAL_REVIEW_A_META-ANALYSIS_AND_A_PRELIMINARY_
+FEEDBACK_INTERVENTION_THEORY
+PERRENOUD, P. (1991), TOWARDS A PRAGMATIC APPROACH TO FORMATIVE EVALUATION. IN P.
+WESTON (ED.), ASSESSMENT OF PUPIL ACHIEVEMENT: MOTIVATION AND SCHOOL SUCCESS (PP.
+79–101). AMSTERDAM, THE NETHERLANDS: SWETS AND ZEITLINGER.
+PURDIE, N., & HATTIE, H. (1996). CULTURAL DIFFERENCES IN THE USE OF SELF REGULATED
+LEARNING. AMERICAN EDUCATIONAL RESEARCH JOURNAL, 33, 845–871.
+SCRIVEN, M. (1967). THE METHODOLOGY OF EVALUATION. IN R. E. STAKE (ED.), PERSPECTIVES OF
+CURRICULUM EVALUATION (VOL. 1, PP. 39–55). CHICAGO, IL: RAND MCNALLY.
+STEWART, W. (JULY 13, 2012). THINK YOU’VE IMPLEMENTED ASSESSMENT FOR LEARNING? TIMES
+EDUCATIONAL SUPPLEMENT. AVAILABLE FROM HTTPS://WW.TES.COM/NEWS/TES-ARCHIVE/
+TES-PUBLICATION/THINK-YOUVE-IMPLEMENTED-ASSESSMENT-LEARNING.
+TUNSTALL, P., & GIPPS, C. (1996). TEACHER FEEDBACK TO YOUNG CHILDREN IN FORMATIVE
+ASSESSMENT: A TYPOLOGY. BRITISH EDUCATIONAL RESEARCH JOURNAL, 22(4), 389–404.
+WILIAM, D. (2011). EMBEDDED FORMATIVE ASSESSMENT. BLOOMINGTON, IN: SOLUTION TREE
+PRESS.
+WILIAM, D. (2013). EXAMPLE OF A REALLY BIG MISTAKE: CALLING FORMATIVE ASSESSMENT
+FORMATIVE ASSESSMENT AND NOT SOMETHING LIKE “RESPONSIVE TEACHING”. TWITTER BLOG
+AVAILABLE AT: HTTPS://TWITTER.COM/DYLANWILIAM/STATUS/393045049337847808.
+
+195
+19    ASSESSMENT FOR, NOT OF LEARNING
+Suggested readings and link
+BLACK, P., & WILIAM, D. (1998B). INSIDE THE BLACK BOX: RAISING
+STANDARDS THROUGH CLASSROOM ASSESSMENT. PHI DELTA
+KAPPAN, 80(2), 139–148. HTTPS://JOURNALS.SAGEPUB.COM/DOI/
+PDF/10.1177/003172171009200119
+CHRISTODOULOU, D. WHY DID ASSESSMENT FOR LEARNING
+FAIL? FESTIVAL OF EDUCATION, WELLINGTON COLLEGE. 
+Assessment for learning is one of the most well-evidenced
+methods of improving education. Yet, after nearly two
+decades of intensive training and investment in its
+principles, educational standards in England haven’t
+risen. Why? Daisy Christodoulou considers some possible
+explanations.
+AVAILABLE FROM WWW.YOUTUBE.COM/WATCH?V=QLPAALDAQQY.
+BLACK, P. (2006). ASSESSMENT FOR LEARNING: WHERE IS IT NOW?
+WHERE IS IT GOING? IN C. RUST (ED.). IMPROVING STUDENT
+LEARNING THROUGH ASSESSMENT, OXFORD CENTRE FOR STAFF
+AND LEARNING DEVELOPMENT. SLIDE PRESENTATION
+AVAILABLE FROM HTTPS://SLIDEPLAYER.COM/SLIDE/783910/.
+A VIDEO OF DYLAN WILIAM EXPLAINING ASSESSMENT FOR
+LEARNING.
+AVAILABLE FROM WWW.YOUTUBE.COM/WATCH?V=HIU-JY-XAPG.
+LEARNING SCIENCES INTERNATIONAL (PUBLISHED ON
+SEPTEMBER 11, 2018)
+Dylan Wiliam reviews the meaning of assessment for
+learning. He brings forward five helpful studies. Between
+them, five research reports synthesise the results of about
+4000 research projects on feedback on assessment for
+learning in schools and colleges and in workplaces. Find
+out what the data has to say and what it reveals about
+learning assessment.
+AVAILABLE FROM WWW.YOUTUBE.COM/WATCH?V=Q-MYBW36_DA.
+GETTING STARTED WITH ASSESSMENT FOR LEARNING.
+AVAILABLE FROM HTTPS://CAMBRIDGE-COMMUNITY.ORG.UK/
+PROFESSIONAL-DEVELOPMENT/GSWAFL/INDEX.HTML.

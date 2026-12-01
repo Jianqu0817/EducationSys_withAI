@@ -1,0 +1,1410 @@
+WALTER DICK
+LOU CAREY — JAMES O. CAREY
+
+The Systematic
+Design of
+Instruction
+
+seventh edition
+The Systematic
+Designot
+Instruction
+=“ ~w*s
+Walter Dick
+Florida State University, Emeritus
+Lou Carey
+University of South Florida
+James O. Carey
+University of South Florida
+No Langer
+Merrill
+“
+is an imprint of
+PEARSON
+\
+Upper Saddle River, New Jersey
+g
+Columbus, Ohio
+
+Library of Congress Cataloging-in-Publication Data
+Dick, Walter.
+The systematic design of instruction / Walter Dick, Lou Carey, James
+O. Carey.—7th ed.
+1).
+Gian
+Includes bibliographical references and index.
+ISBN-13: 978-0-205-58556-4 (pbk.)
+ISBN-10: 0-205-58556-6 (pbk.)
+1. Instructional systems—Design.
+2. Lesson planning.
+I. Carey,
+Lou.
+IL. Carey,JamesO.
+II. Title.
+LB1028.38.D53 2009
+371.3'028—dc22
+2008020327
+Vice President and Executive Publisher: Jeffery W. Johnston
+Publisher: Kevin M. Davis
+Editorial Assistant: Lauren Reinkober
+Senior Managing Editor: Pamela D. Bennett
+Project Manager: Mary Harlan
+Production Coordinator: Karla Walsh, Omegatype Typography, Inc.
+Design Coordinator: Diane C. Lorenzo
+Text Design and Illustrations: Omegatype Typography, Inc.
+Cover Design: Jason Moore
+Cover Intiage: SuperStock
+Operations Specialist: Laura Messerly
+Director of Marketing: Quinn Perkson
+Marketing Manager: Erica M. DeLuca
+Marketing Coordinator: Brian Mounts
+This book was set in Esprit Book by Omegatype Typography, Inc. It was printed and bound by P. A. Hutchison
+Company. The cover was printed by Phoenix Color Corp.
+Photo Credits: Jim Carey, p. 361 (top left, top right, bottom left, bottom right), p. 362 (bottom right), p. 363
+(center); EMG Education Management Group, p. 361 (center); NASA Headquarters, p. 362 (top); Prentice
+Hall School Division, p. 362 (bottom left), p. 363 (top); George Dodson/PH College, p. 363 (bottom).
+Copyright © 2009, 2005, 2001 by Walter Dick and Lou Carey.
+All rights reserved. Printed in the United States of America. This publication is protected by Copyright and
+permission should be obtained from the publisher prior to any prohibited reproduction, storage in a retrieval
+system, or transmission in any form or by any means, electronic, mechanical, photocopying, recording, or
+likewise. For information regarding permission(s), write to: Rights and Permissions Department, Pearson
+Education, Inc., Upper Saddle River,
+New Jersey 07458.
+Pearson® is a registered trademark of Pearson plc
+Merrill® is a registered trademark of Pearson Education, Inc.
+Pearson Education Ltd., London
+Pearson Education North Asia Ltd., Hong Kong
+Pearson Education Singapore Pte. Ltd.
+Pearson Educacién de Mexico, S.A. de C.V.
+Pearson Education Canada, Inc.
+Pearson Education Malaysia Pte. Ltd.
+Pearson Education-Japan
+Pearson Education Upper Saddle River, New Jersey
+Pearson Education Australia Pty. Limited
+Merrill
+EASTERN WASHINGTON
+is an imprint of
+UNIVERSITY LIBRARIES
+CHENEY.
+WA 99004
+PEARSON
+“t=
+10°98 7/625 See
+Std edi
+s
+ISBN 13:
+_ 978-0-205-58556-4
+www.pearsonhighered.com
+ISBN 10:
+0-205-58556-6
+
+BRIEF CONTENTS
+256
+chapter 1
+Introduction to Instructional Design
+1
+chapter 2
+Identifying Instructional Goals Using Front-End Analysis
+chapter 3
+Conducting a Goal Analysis
+38
+chapter 4
+Identifying Subordinate and Entry Skills
+58
+chapter 5
+Analyzing Learners and Contexts
+90
+chapter 6
+Writing Performance Objectives
+110
+chapter 7
+Developing Assessment Instruments
+130
+chapter 8
+Developing an Instructional Strategy
+164
+chapter 9
+Developing Instructional Materials
+222
+chapter 10
+Designing and Conducting Formative Evaluations
+chapter 11
+Revising Instructional Materials
+294
+chapter 12
+Designing and Conducting Summative Evaluations
+318
+14
+
+Digitized by the Internet Archive
+in 2021 with funding from
+Kahle/Austin Foundation
+https://archive.org/details/systematicdesignOOOOdick_h/m/7
+
+CONTENTS
+ce an ee ER
+RE I SB
+ae ene ener em
+eee
+ee
+Preface
+XX1
+To the Instructor
+XE
+chapter 1
+Introduction to Instructional Design
+1
+The Dick and Carey Systems Approach Model for Designing Instruction
+1
+Components of the Systems Approach Model
+6
+Identify Instructional Goal(s)
+6
+Conduct Instructional Analysis
+6
+Analyze Learners and Contexts
+6
+Write Performance Objectives
+6
+Develop Assessment Instruments
+6
+Develop Instructional Strategy
+fi
+Develop and Select Instructional Materials
+7
+Design and Conduct Formative Evaluation of Instruction
+té
+Revise Instruction
+ve
+Design and Conduct Summative Evaluation
+8
+Using the Systems Approach Model
+8
+Why Use the Systems Approach?
+8
+For Which Instructional Types and Student Groupings Is the Systems
+Approach Appropriate?
+9
+Who Should Use the Systems Approach?
+10
+References and Recommended Readings
+atk
+
+viii
+Contents
+chapter 2
+Identifying Instructional Goals Using Front-End Analysis
+Objectives
+14
+Background
+a5
+Concepts
+16
+Performance Analysis
+ills
+Needs Assessment
+22
+Job Analysis
+24
+Clarity in Instructional Goals
+24
+Learners, Context, and Tools
+25
+Criteria for Establishing Instructional Goals
+26
+Examples
+27
+Providing Customer Service
+Pai
+Case Study: Group Leadership Training
+Leading Group Discussions
+30
+Summary
+33
+Rubric for Evaluating Instructional Goals
+Practice
+34
+Feedback
+35
+References and Recommended Readings
+30
+33
+36
+14
+
+Contents
+ix
+chapter 3
+Conducting a Goal Analysis
+38
+Objectives
+38
+Background
+39
+Concepts
+40
+Verbal Information
+40
+Intellectual Skills
+4]
+Psychomotor Skills
+42
+Attitudes
+42
+Cognitive Strategies
+43
+Bloom’s Domains of Learning Outcomes
+43
+Goal Analysis Procedures
+44
+More Suggestions for Identifying Steps within a Goal
+48
+Examples
+49
+Intellectual Skills Goals
+49
+Psychomotor Skills Goals
+50
+Attitudinal Goals
+51
+Verbal Information Goals
+oe
+Typical First Approach to Goal Analysis
+ape
+Case Study: Group Leadership Training
+53
+Summary
+54
+Rubric for Evaluating a Goal Analysis
+54
+Practice
+55
+Feedback
+55
+References and Recommended Readings
+57
+
+Contents
+chapter 4
+Identifying Subordinate and Entry Skills
+58
+Objectives
+58
+Background
+59
+Concepts
+60
+Hierarchical Approach
+60
+Procedural Analysis
+65
+Cluster Analysis
+66
+Analysis Techniques for Attitude Goals
+66
+Analysis Techniques for Combination Domains
+67
+Instructional Analysis Diagrams
+68
+Entry Skills
+70
+The Tentativeness of Entry Skills
+Te,
+Examples
+74
+Subordinate Skills Analysis of a Psychomotor Skill
+74
+Subordinate Skills Analysis of an Attitudinal Goal
+75
+Identification of Entry Skills
+fits
+Case Study: Group Leadership Training
+78
+Hierarchical Analysis of an Intellectual Skill
+78
+Cluster Analysis for Verbal Information Subordinate Skills
+80
+Identification of Entry Skills
+80
+Summary
+84
+Rubric for Evaluating Subordinate and Entry Skills
+85
+Practice
+86
+Feedback
+87
+References and Recommended Readings
+87
+
+Contents
+xi
+chapter 5
+Analyzing Learners and Contexts
+90
+Objectives
+90
+Background
+91
+Concepts
+92
+Learner Analysis
+92
+Data for Learner Analysis
+94
+Performance Context Analysis
+95
+Data for Performance Context Analysis
+96
+Learning Context Analysis
+96
+Data for Learning Context Analysis
+98
+Public School Contexts
+98
+Evaluation and Revision of the Instructional Analysis
+99
+Examples
+100
+Case Study: Group Leadership Training
+102
+Learner Analysis
+102
+Performance Context Analysis
+104
+Learning Context Analysis
+105
+Summary
+107
+Rubric for Evaluating Analysis of Learners and Contexts
+107
+Practice
+108
+Feedback
+109
+References and Recommended Readings
+109
+
+xii
+Contents
+chapter 6
+Writing Performance Objectives
+110
+Objectives
+110
+Background
+ale la
+Concepts
+H13
+Performance Objective
+113
+The Function of Objectives
+mulls
+Parts of an Objective
+114
+Derivation of Behaviors
+115
+Derivation of Conditions
+116
+Derivation of Criteria
+118
+Process for Writing Objectives
+119
+Evaluation of Objectives
+120
+Examples
+121
+Psychomotor Skills
+eA
+Attitudes
+122
+Case Study: Group Leadership Training
+124
+Verbal Information and Intellectual Skills
+124
+Summary
+126
+Rubric for Evaluating Performance Objectives
+ay,
+Practice
+128
+Feedback
+129
+References and Recommended Readings
+129
+
+Contents
+Xi
+chapter /
+Developing Assessment Instruments
+130
+Objectives
+130
+Background
+133
+Concepts
+132
+Four Types of Criterion-Referenced Tests and Their Uses
+132
+Test Design
+135
+Mastery Levels
+835
+Test Item Criteria
+136
+Mastery Criteria
+139
+Test Item Format and Performance Objectives
+139
+Objective Tests
+141
+Alternative Assessment Instruments for Performances,
+Products, and Attitudes
+142
+Portfolio Assessments
+146
+Congruence in the Design Process
+147
+Examples
+149
+A Checklist for Evaluating Motor Skills
+149
+Instrument for Evaluating Behaviors Related to Attitudes
+151
+Case Study: Group Leadership Training
+153
+Test Items for Verbal Information and Intellectual Skills
+153
+Design Evaluation
+156
+Summary
+158
+Rubric for Evaluating Criterion-Referenced Assessments
+158
+Practice
+159
+Feedback
+161
+References and Recommended Readings
+163
+
+XivV
+Contents
+chapter 8
+Developing an Instructional Strategy
+164
+Objectives
+164
+Background
+165
+Concepts
+166
+Selection of a Delivery System
+166
+Content Sequencing and Clustering
+168
+Learning Components of Instructional Strategies
+171
+Learning Components for Learners of Different Maturity
+and Ability Levels
+179
+Learning Components for Various Learning Outcomes
+180
+Learning Components for Constructivist Strategies
+187
+Student Groupings
+194
+Selection of Media and Delivery Systems
+195
+Examples
+199
+The Process of Developing an Instructional Strategy
+199
+Instructional Strategy Evaluation
+202
+Case Study: Group Leadership Training
+203
+Cognitive Instructional Strategy
+203
+Constructivist Instructional Strategy
+213
+Summary
+216
+Rubric for Evaluating an Instructional Strategy
+216
+Practice
+218
+Feedback
+219
+References and Recommended Readings
+220
+
+Contents
+XV
+chapter 9
+Developing Instructional Materials
+222
+Objectives
+222
+Background
+Z23
+Concepts
+224
+The Designer’s Role in Materials Development
+and Instructional Delivery
+224
+The Delivery System and Media Selections
+eet
+Components of an Instructional Package
+230
+Existing Instructional Materials
+231
+Instructional Materials and Formative Evaluation
+233
+Examples
+235
+The Materials Development Process
+235
+Steps in the Development of Instruction
+236
+Case Study: Group Leadership Training
+237
+Preinstructional Activities
+23%
+Content Presentation and Learning Guidance
+239
+Learner Participation
+242
+Summary
+250
+Rubric for Evaluating Instructional Materials
+250
+Practice
+Pie 8
+Feedback
+252
+References and Recommended Readings
+253
+
+XVI
+Contents
+chapter 10
+Designing and Conducting Formative Evaluations
+256
+Objectives
+256
+Background
+257
+Concepts
+258
+Formative Evaluation Designs
+259
+Role of Subject-Matter, Learning, and Learner Specialists
+in Formative Evaluation
+261
+One-to-One Evaluation with Learners
+261
+Small-Group Evaluation
+266
+Field Trial
+268
+Formative Evaluation in the Performance Context
+270
+Formative Evaluation of Selected Materials
+Paige
+Formative Evaluation of Instructor-Led Instruction
+274
+Data Collection for Selected Materials and Instructor-Led Instruction
+274
+Concerns Influencing Formative Evaluation
+275
+Problem Solving during Instructional Design
+PA
+Examples
+277
+Formative Evaluation Activities
+Di
+Case Study: Group Leadership Training
+281
+One-to-One Formative Evaluation Procedures
+281
+Small-Group Formative Evaluation Procedures
+283
+Instruments for Assessing Learners’ Attitudes about Instruction
+284
+Summary
+288
+Rubric for Evaluating Formative Evaluation Procedures
+289
+Practice
+290
+Feedback
+290
+References and Recommended Readings
+291
+
+Contents
+XvVii
+chapter 11
+Revising Instructional Materials
+294
+Objectives
+294
+Background
+295
+Concepts
+296
+Data Analysis for One-to-One Trials
+296
+Data Analysis for Small-Group and Field Trials
+BOT
+Sequence for Examining Data
+302
+Revision Process
+303
+Revision of Selected Materials and Instructor-Led Instruction
+304
+Examples
+305
+Case Study: Group Leadership Training
+305
+Analysis of Item-by-Objective Data across Tests
+306
+Analysis of Data across Tests
+308
+Analysis of Attitudinal Data
+309
+Plans for Revising Instruction
+312
+Summary
+314
+Rubric for Evaluating Data Summary and Interpretation
+314
+Practice
+315
+Feedback
+316
+References and Recommended Readings
+317
+
+XViii_
+Contents
+chapter 12
+Designing and Conducting Summative Evaluations
+Objectives
+318
+Background
+319
+Concepts
+320
+Expert Judgment Phase of Summative Evaluation
+322
+Field Trial Phase of Summative Evaluation
+324
+Comparison of Formative and Summative Evaluations
+328
+Examples
+329
+Data Summary Form for the Congruence Analysis
+330
+Checklist for Content Analysis: Evaluating the Completeness and
+Accuracy of Materials
+330
+Checklists for Design Analysis: Evaluating the Learning
+and Instructional Strategies in Materials
+382
+Form for Utility and Feasibility Analysis: Expert Judgment
+Form for Current Users’ Analysis
+336
+Summary
+338
+Rubric for Evaluating Summative Evaluations
+338
+Practice
+339
+Feedback
+339
+References and Recommended Readings
+340
+318
+
+Appendixes
+Appendix A
+Appendix B
+Appendix C
+Appendix D
+Appendix E
+Appendix F
+Appendix G
+Appendix H
+Appendix |
+Appendix J
+Appendix K
+Appendix L
+Appendix M
+Glossary
+Index
+387
+Contents
+343
+Design Decisions from Front-End Analysis and Instructional
+Goal for Writing Composition
+344
+Goal Analysis of the Instructional Goal on
+Writing Composition
+345
+Hierarchical Analysis of Declarative Sentence Portion of Writing
+Composition Goal with Entry Skill Lines
+346
+Analysis of Learner Characteristics, Performance Context,
+and Learning Context
+347
+Design Evaluation Chart for Subordinate Skills, Performance
+Objectives, and Parallel Test Items
+349
+Instructional Strategy for Cognitive Instruction: The Objective
+Sequence and Clusters, Preinstructional Activities, and
+Assessment Activities
+352
+Instructional Strategy for Content Presentation, Student
+Participation, and Lesson Time Allocation Based
+on the Strategy
+354
+Plans for a Constructivist Learning Environment
+357
+Session 1: Motivational Materials, Unit Objectives, and
+Assessment for Entry Skills
+361
+Session 2: Pretest: Writing Newsletter Article and Using Rubric to
+Evaluate Article
+365
+Session 3: Pretest and Instruction in Subordinate Skills 5.6
+through 5.11
+367
+Group’s and Individual’s Achievement of Objectives and Attitudes
+about Instruction
+Bie
+Materials Revision Matrix Analysis
+377
+379
+xix
+
+sir
+ie
+4
+7 rreyG oh
+-
+> nN
+e
+P
+‘
+“
+a
+i
+t Vig Page
+<t
+a> wr se
+Pay 1th
+: ay vot?
+ryan
+¥ ri Kee ' 4 al rs
+ita
+ll
+7
+era
+« Hee gone,
+ek: ey ny ina BO So.oppeenwn heise ini eaeah yoq
+-
+ite
+an a ay .
+5 ie at Gl hese
+;
+ee
+3
+era
+;
+Py:
+aad
+st, a WO te tennis 0h nul
+any
+7.
+Ori - “Oats
+}
+oe, :
+a
+
+PREFACE
+N° sO many years ago, instruction was typically created by professors or train-
+ers who simply developed and delivered lectures based on their research, expe-
+rience, and expertise. Over the past thirty-five years, instructional emphasis has shifted
+dramatically from expert lectures to interactive instruction. This instruction focuses
+on the main purposes for and anticipated outcomes of the learning, the nature of the
+environment where acquired knowledge and skills would be used, and the particular
+characteristics of the learners in relation to the discipline and environment. Effective
+instruction today requires careful and systematic analysis and description of the in-
+tertwined elements that affect successful learning; it requires integral evaluation and
+refinement throughout the creative process.
+The elegance of a generic systematic instructional design process is its inherent
+ability to remain current by accommodating emerging technologies, theories, discov-
+eries, or procedures. For example, performance analysis and needs assessment will
+reveal new institutional needs and new performance requirements that must now be
+accommodated in the instruction; analysis and description of the performance con-
+text will uncover novel constraints and new technologies. Likewise, thoughtful analy-
+sis of present learners will disclose characteristics not previously observed, and
+analysis of new instructional delivery options will enable more efficient and cost-
+effective combinations of media and teaching/learning methods. The inquiry and
+analysis phases inherent in each step of a systematic instructional model help to ensure
+the resulting decisions and designs are current, practical, and effective.
+The Systematic Design of Instruction simply and clearly introduces you to the fun-
+damentals of instructional design, namely the concepts and procedures for analyz-
+ing, designing, developing, and formatively evaluating instruction. The text is designed
+to aid your learning in several ways. The intuitive chapter organization explains each
+step in the design process through easily understandable
+sections including
+(1) Objectives, (2) Background, (3) Concepts, (4) Examples, (5) Case Study, (6) Summary,
+(7) Practice, and (8) Feedback. Every chapter leads you through a step of the design
+model, presenting background research that is carefully illustrated with a wide range
+of academic and business applications. The contemporary design examples also help
+you link current theoretical concepts to practical applications. Sample rubrics and ex-
+ercises provide tools you can use when designing instruction to connect theory to your
+own real-life applications. Finally, annotated references direct you to resources that
+help amplify and reinforce each concept in the instructional design process.
+Acquiring the instructional design ideas and skills presented here will undoubt-
+edly change the way you approach creating instruction. This is not a textbook to be
+read and memorized. It is a textbook to be used in order for you to be able to create
+effective instruction. You will learn a systematic, thoughtful, inquiry-based approach
+to creation that helps ensure the success of those who use your instruction. For your
+learning to be most effective, however, we suggest that you choose a relatively small
+instructional goal in your own discipline and context, and then as you study each chap-
+ter, apply the steps in the model to designing instruction for your personal goal. In
+other words, this is a learn-by-doing textbook. This will help ensure that you can make
+the instructional design model from this learning experience an integral part of your
+own instructional design practices.
+ree ren et et aor
+
+XXii
+Preface
+In this new edition we have retained the features that seem most important to
+readers of the previous editions and we have added new perspectives and features that
+keep the text current within the discipline, including:
+e Updated references and recommended readings with annotations
+e Additional attention to learning and portable digital devices
+e Additional attention to the relationship between transfer of learning and the con-
+text in which new skills will be used
+e Application of instructional design concepts through a serial case study example
+carried through the steps of the design model in each chapter of the book
+¢ A complete case study in the Appendixes (in addition to the one contained in the
+chapters) that details the products of design and development activities for each
+step in the model for a school curriculum goal on writing composition.
+e A plan with case study examples for using constructivist learning environments
+in cognitive instructional design
+e An online Instructors’ Manual that contains:
+¢ Course management plans for ten-week and fifteen-week terms
+Goals and objectives for each step in the model
+Illustrations of preinstructional materials
+Goal analyses for each step in the model
+Rubrics for evaluating instructional design and development products for each
+step in the model
+e An additional case study
+e Concept quizzes and application quizzes for each chapter of the text
+e An annotated listing of important web resources in the field of instructional
+design that support each chapter of the text
+e A listing of important organizations and journals in the field of instructional
+design
+For reviewing the seventh edition of The Systematic Design of Instruction, we
+would like to thank Brian Beatty, San Francisco State University; Celina Byers,
+Bloomsburg University; Kendall Hartley, University of Nevada, Las Vegas; Jane B.
+Hutchison, William Paterson University; Catherine McCartney, Bemidji State
+University; and Virginia McGinnis, Edinboro University of Pennsylvania. In the spirit
+of constructive feedback, always an important component of the systematic design
+process, the authors welcome reactions from readers about ways in which the text
+may be strengthened to better meet their needs. Please send comments to the authors
+at the following e-mail addresses.
+Walter Dick
+wdick@penn.com
+Lou Carey
+carey @tempest.coedu.usf.edu
+James O. Carey
+jcarey @cas.usf.edu
+
+TOTHE INSTRUCTOR
+A
+ET EA
+NR RL ELLE AT
+ER A EE CLI NEE
+IE TELL
+LG LC
+RET IT
+TS
+e would like to share some of our experiences in teaching with this text. The
+fundamental decision that must be made by the instructor is to identify the in-
+structional goal for the course. As in any instructional design effort, the nature of the
+goal will drive the instructional strategy and the evaluation.
+The instructional goal can be expressed either as verbal information (i.e., list, de-
+scribe, or recall various aspects of the instructional design process) or as an intellectual
+skill (i.e., apply the instructional design process in the creation of instruction). We refer
+to the first approach as the knowledge approach and the latter as the product approach.
+When knowledge is the course goal, the text serves as a source of information.
+The role of the instructor is to amplify the principles presented in the materials, to
+provide examples, and to evaluate students’ acquisition of the knowledge. The
+Systematic Design of Instruction is well suited to this type of instruction. It provides
+students with an instructional design model they can use to understand major con-
+cepts in the field of education. Ideas such as performance objectives and formative
+evaluation can be presented and understood in terms of the overall design, delivery,
+and evaluation of instruction.
+The product approach to teaching instructional design requires that students not
+only know about designing instruction but also develop instructional materials. It is
+this approach that we personally have found to be most successful in teaching in-
+structional design. From our experience, students learn more through actually de-
+veloping instruction. Concepts that appear to be academic in the text become very real
+to students as they grapple with such decisions as how many test items they need or
+what kind of practice exercises to use. The personal motivation and involvement of
+students also tend to increase with each succeeding assignment as they begin to pro-
+duce instruction in their own content areas. When students reach the one-to-one for-
+mative evaluation stage, they often become quite enthusiastic about observing learners
+as they interact with, and learn from, the materials the students have created. We be-
+lieve that the product approach to teaching instructional design provides the greatest
+long-term return for students.
+Instructional Strategy
+he second major decision you, the instructor, must make in teaching instructional
+design is the instructional strategy you will use. First is the issue of the sequence
+of topics. The text presents the model components in the sequence typically followed
+when designing instruction. If the knowledge approach to the course is used, then it
+is likely that the components in the model will be presented as they appear in the text.
+If the product approach is used, then the component sequence and resulting instruc-
+tional strategy may be different.
+One possibility is to have students learn about a component in the model and then
+complete the developmental assignment related to that component. For example, af-
+ter students read the chapter on instructional goals, they develop a goal for the in-
+struction they plan to write. Then, after reading about instructional analysis
+procedures, they do an instructional analysis for their selected goal. This read—develop,
+
+XXIV
+To the Instructor
+read—develop process continues until they complete the model. Even though this ap-
+proach seems quite rational, students have commented that they would have done
+things very differently in the beginning of the development of their instructional ma-
+terials if they had been knowledgeable about the components at the end of the model.
+Many students also have indicated that they needed more knowledge about the de-
+sign process before making a significant commitment to developing instruction for a
+particular topic.
+An alternative strategy for the product approach to teaching the class is best de-
+scribed as a cluster approach. In a semester course the students read several chapters
+in sequence each week. After several weeks, they identify their instructional goal and
+complete the first stage of analysis, the goal analysis. This demonstrates that they un-
+derstand what they are going to teach, and the instructor can quickly work with stu-
+dents who are having trouble.
+The first report submitted by the students includes their goal statement, goal analy-
+sis, subordinate skills analysis, and learner and context analysis. (Our evaluation sheets
+are shown in Table 1.) While the reports are being graded, students continue with their
+study of objectives, assessments, and instructional strategies. These then become the
+major contents of the second report. The students in our courses typically use illus-
+trated text or simple media for the delivery mechanism for their instruction. They learn
+about developing materials and begin to write their instruction according to their in-
+structional strategy. We have also taught instructional design in conjunction with a
+second course in computer-based and/or web-based instruction. The students who take
+both courses convert and present their instruction via computer and/or web.
+While the students are writing their instruction, class time is spent learning about
+formative evaluation, and they begin as soon as possible to conduct their one-to-one
+evaluations. We require students to do three one-to-ones and use a small group with
+table
+Report Rating Scales
+Report 1
+Points
+Score
+1. Goal statement
+5
+SC aie
+2. Goal analysis
+10
+ane
+3. Subskills analysis
+10
+eee
+4. Identification of entry behaviors
+3
+ppt!
+5. Description of learner interview
+5
+sates:
+6. General description of learners
+2
+Erk
+7. Description of performance context, implications for .
+instruction
+3
+ke
+1 §
+Total
+36
+ae
+Report 2
+Points
+Score
+1, Comments on revisions made since Report 1
+0
+OBE Soe
+2. Attach copy of revised instructional analysis and goal
+statement
+0
+3. Performance objectives
+10
+4, Sample assessments for each objective
+8
+5. Describe instructional sequence
+2
+6. Describe preinstructional activities
+z
+7. Information/example for each objective
+10
+8. Practice/feedback for each objective
+10
+9. Describe strategy for teaching terminal objective
+2
+10. Describe student groupings and media selections
+2
+11. Attach copies of pre- and posttests that will be used with
+the instruction
+4
+Total
+50
+
+To the Instructor
+XXV
+Points
+Score
+. Comments on revisions made since Report 2
+2. Attach copy of instructional analysis and Report 2
+0
+Ae
+3. Describe learners, materials, and procedures used in
+one to ones
+5
+ew
+4. Describe results of one to ones, revisions
+10
+teste
+5. Enclose copy of instructional materials and assessments
+used in small-group evaluation
+20
+co Orit
+6. Describe characteristics of small-group learners
+3
+ished
+7. Describe all the materials and instruments used in the
+small-group evaluation
+3
+se
+8. Describe the procedures in small-group evaluation
+5
+piv
+9. Present the data from small-group evaluation
+12
+[Somer a
+10. Discuss the small-group data
+10
+AS
+11. Describe revisions to instruction and assessment
+12
+Total
+Sample Semester Schedule
+Class Session
+Class Topic
+Assignments Due
+1
+Course introduction
+2
+Needs assessment and goal analysis
+Chapters 1-3
+3
+Subskills analysis and entry skills
+Chapter 4
+4
+Learner and context analyses
+Chapter 5
+5
+Objectives and assessments
+Chapters 6-7
+Report 1 due
+6
+Developing an instructional strategy
+Chapter 8
+id
+Developing instructional materials
+Chapter 9
+8
+Formative evaluation procedures
+Chapter 10
+9
+Consulting session with students
+Begin writing instruction
+Report 2 due
+10
+Revising instruction
+Chapter 11
+Finish writing instruction
+11
+Discussion of projects
+One-to-one formative evaluation
+12
+Consulting session with students
+Small-group evaluation
+13
+Optional consulting session
+Write report 3
+14
+Summative evaluation
+Chapter 12
+Students’ reflections on ID project
+Report 3 due
+15
+Course summary
+Report 3 returned
+at least eight learners. We do not require them to conduct the field trial phase—there
+just is not enough time in the semester. (See Table 2 for our semester schedule for
+the course.) We are insistent that students complete the first two phases of the for-
+mative evaluation process. Their third and final report consists of their instruction
+and their formative evaluation.
+Classroom Activities
+ff selection of the knowledge or product approach to instruction has significant
+implications for course management strategies and, particularly, for the use of class
+time. If the knowledge approach is chosen, then the course will focus primarily on the
+knowledge objectives that are stated at the beginning of each chapter in the text. The
+pace of classroom activities can be slow enough to allow for discussion time and the
+
+XXVi_To the Instructor
+opportunity to talk about various examples and practice and feedback exercises. Students
+may learn the concepts best when they are required to provide their own examples.
+If the product approach is used, the instructor must carefully monitor the weekly
+progress of the course to ensure that students have sufficient time to conduct the for-
+mative evaluation. In our experience talking with students who have used the text at
+other institutions, their greatest problem is moving through the course at a pace that
+allows time for the formative evaluation.
+In our product approach to instruction, we provide some lectures to highlight im-
+portant ideas, but we also use numerous class participation activities. Several sessions
+during the semester are considered workshops—students work in teams of three or four
+to review and critique the work of the other students in their group. This is excellent
+preparation for the group contexts in which many designers will work after graduation.
+Evaluation of Student Products
+W: require that students prepare several reports that document their use of the
+systematic design process. We base our evaluation of students on these reports
+and on the instruction that the students create. Table 1 outlines the major components
+of these reports and shows the points allotted to each component. (The assignment of
+points is arbitrary; however, the points for the third report are approximately equiva-
+lent to the combined points for the first two.) This distribution is proportional to the
+amount of work represented by the reports and it keeps students motivated through-
+out the course (i.e., they can make up for early poor performance, or possibly detract
+from good performance, based on their performance on the final report).
+For the instructor, the rating scales for Reports 1, 2, and 3 provide a convenient
+outline of the content that should be included in the documentation reports and the
+relative weighting of sections of the reports for evaluation purposes. If a component
+of a student’s report fully meets a stated criterion, then the total points for the com-
+ponent should be assigned to the student. If some of the criteria are not met, then
+points should be deducted from the component accordingly. If the component is not
+included in the student’s report, then no points should be given for it.
+Using the Instructors’ Manual
+WwW this edition of the book we have introduced a powerful new feature to sup-
+port the teaching/learning process for students and teachers.
+A complete
+online Instructors’ Manual is available. The course models ID practice by providing
+chapter-by-chapter learning component support for each step in the Dick and Carey
+Model.
+Preinstructional Activities
+¢ Graphic depiction of where the design/development step fits into the model
+¢ Statements of objectives for the design/development step
+¢ Comments on why the design/development step is relevant for ID practitioners
+¢ Descriptions of what is required in order to begin the design/development step
+Content Presentation with Examples
+¢ A goal analysis with selected subskills that serves as a “spatial outline” of the skills
+to be learned in each of the design/development steps
+¢ A complete case study on banking
+¢ A rubric that can be used by students and instructors for evaluating the products
+of each design/development step
+
+To the Instructor XXVii
+Learner Participation
+e A brief quiz with feedback for practicing new information and concepts learned
+in each design/development step
+e A brief quiz with feedback for practicing new applications of knowledge and skills
+learned in each design/development step
+To introduce ID students into the culture of the profession, the Instructors’
+Manual also includes links to important organizations and journals in the field, as
+well as annotated links to important web resources in the field. These annotated links
+are organized in a chapter-by-chapter structure so that they can be used conveniently
+to supplement assigned readings during a course or workshop.
+It is the authors’ intent that the Instructors’ Manual will provide instructors with
+new tools that can be woven into the teaching/learning process. It should be partic-
+ularly valuable in facilitating those teaching instructional design by distance learn-
+ing because it can be used to provide some of the learning guidance that students
+normally expect in face-to-face instruction. The authors welcome your comments and
+suggestions on the Instructors’ Manual and, more generally, on your use of The
+Systematic Design of Instruction for teaching ID concepts and practices.
+
+bl aa |
+a Wate vty
+‘
+Mili
+%
+7
+y
+py a) Te
+ee
+i
+’
+:
+{Al Pele
+as
+lms
+07
+ale)
+.
+iit
+i>)
+'
+=
+¢
+:
+bf
+A
+y
+‘
+7
+‘
+ag
+Mi
+j
++
+oat
+yA
+:
+:
+a
+4,
+4
+é
+lay
+‘i
+'
+f
+of
+>
+Py 2
+a
+q
+’
+’
+tow
+.
+4
+f
+¢
+‘
+°
+shes
+’
+ek thie
+j
+ei%
+'
+’
+b
+Seerdots i {
+pi
+ly
+aay
+“itp ti
+orron.
+4
+*
+——s
+) Sopp
+by
+4d)
+Gio
+anergy
+4.
+“
+9
+A
+¥
+-
+a
+os
+i
+:
+(PRR!
+Set
+Ve
+Sd
+a
+ee
+A
+ee * iy:
+b<
+4
+rena hay
+ys
+:
+mie
+«
+i
+‘
+‘
+a
+at
+¢
+-
+}
+al
+,
+~ fin.
+;
+av
+>
+,
+_
+=
+=
+‘2
+gy
+;
+*
+rm ys
+a ey
+ee
+7
+——
+Ate
+9.
+0G
+eps
+ice a
+Cet")
+Ga
+“aS
+Oe
+a ‘~
+hie
+Tine
+‘
+ry
+P
+m?%
+2A
+oO”
+Vol ey
+,
+-
+“ned
+u
+ans ?
+oY feb? wee
+te
+a _— s Silvis
+ink 2d verrwiiass-uer
+mt
+nd
+fh -Diees Sot hp eee aes
+7
+he
+~F7

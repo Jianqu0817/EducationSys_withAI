@@ -1,0 +1,97 @@
+220  Step 7: Design Procedural Information
+10.5  Media for Procedural Information
+Procedural information helps learners automate their cognitive schemas in a
+process of rule formation, constructing new task-specific cognitive rules in
+long-term memory. The traditional media for presenting procedural infor-
+mation are the teacher and all kinds of paper-based job aids and learning
+aids. The teacher’s role is to walk through the classroom, laboratory, or work-
+place, peer over the learner’s shoulder (remember that his name is Aloys),
+and give directions for performing the routine aspects of learning tasks (e.g.,
+“no—you should hold that instrument like this . . .”; “watch, you should
+now select this option . . .”). Job aids may be the posters with frequently used
+software commands that are hung on the walls of computer classes, quick
+reference guides adjacent to a piece of machinery, or booklets with instruc-
+tions on the house-style for interns at a company.
+In computer-based environments, the presentation of procedural infor-
+mation is being taken over by online job aids and help systems, wizards, and
+intelligent pedagogical agents. And in simulated and real task environments,
+mobile devices such as smartphones and tablets have become important
+tools for presenting procedural information. Such devices are particularly
+useful for presenting small displays of information during task performance
+that tell learners what to do in order to perform the recurrent aspects of the
+task at hand correctly. It is critical that the procedural information is read-
+ily available for learners when they need it and that it is presented in small,
+self-contained information units. Relevant principles in this respect are the
+temporal split-attention principle, the spatial split-attention principle, the
+signaling principle, and the modality principle (Van Merriënboer & Kester,
+2014; see Table 10.2 for examples).
+The split-attention principle has already been described in previous sec-
+tions. It comes in two forms. First, the temporal split-attention principle indi-
+cates that learning from mutually referring information sources is facilitated
+if these sources are not separated from each other in time but rather are
+presented simultaneously. Therefore, how-to instructions for performing
+the routine aspects of learning tasks and corrective feedback are best pre-
+sented just in time, precisely when the learner needs them. Second, the
+spatial split-attention principle suggests physically integrating information
+sources with each other in space, to prevent learners from splitting attention
+over two information sources with negative effects on learning (refer back
+to Figure 10.2).
+The signaling principle indicates that learning may be improved if the
+learner’s attention is focused on the critical aspects of the learning task or the
+presented information. It reduces the need for visual search and so frees up
+cognitive resources that may then be devoted to processing the procedural
+information. For instance, if a teacher instructs a learner how to operate a
+piece of machinery, it is useful to point a finger at those parts that must be
+
+Step 7: Design Procedural Information  221
+controlled, or if a video-based example is used to demonstrate particular
+routine aspects of performance, it is helpful to focus the learners’ atten-
+tion on precisely those aspects through signaling (e.g., by spotlighting hand
+movements or blurring nonrelevant areas).
+The modality principle indicates that dual-mode presentation techniques
+using auditory text or narration to explain visual diagrams, animations, or dem-
+onstrations result in better learning than equivalent single-mode presentations
+that only use visual information (for a review, see Ginns, 2005)—provided
+that the auditory and visual information are not redundant (see Section 7.5)
+but complement each other. The positive effect of dual-mode presentation is
+typically attributed to an expansion of effective working-memory capacity,
+because for dual-mode presentations both the auditory and visual subsystems
+of working memory can be used rather than either subsystem alone.
+Table 10.2  Multimedia principles for the design of procedural information.
+Principle
+Example
+Temporal split-attention principle
+For students of web design who learn
+to develop web pages in a new
+software environment, a pedagogical
+agent tells them how to use the
+different functions of the software
+environment precisely when they
+need them to implement particular
+aspect of their design—instead of
+discussing all available functions
+beforehand.
+Spatial split-attention principle
+For social science students who learn
+to conduct statistical analyses on
+their data files with SPSS, present
+procedural information describing
+how to conduct a particular analysis
+on the computer screen and not in
+a separate manual.
+Signaling principle
+For students of automotive
+engineering who learn to
+disassemble an engine block,
+animate the disassembly process in
+a step-by-step fashion, and always
+put a spotlight on those parts that
+are loosened and removed.
+Modality principle
+For students of instructional design
+who learn to develop training
+blueprints by studying a sequence of
+more and more detailed blueprints,
+explain the blueprints with
+narration or spoken text instead of
+visual on-screen text.

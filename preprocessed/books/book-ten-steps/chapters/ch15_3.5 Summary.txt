@@ -1,0 +1,64 @@
+50  Ten Steps
+At the front end, the Ten Steps assumes that there is a performance prob-
+lem that can be solved through training and that there is an overall instruc-
+tional goal, namely, to teach the complex skill or professional competency
+involved. If this assumption cannot be fully justified, it is desirable to con-
+duct a needs assessment prior to the Ten Steps to find answers to questions
+such as: What should the learners be able to do after the instruction? Can
+they already do this, or is there a performance problem? What might be the
+possible causes for a signaled performance problem? Can the performance
+problem be solved with training? (Barbazette, 2006). After carrying out such
+a needs assessment, a detailed task analysis should then be conducted. The
+analysis techniques discussed in this book (in Chapters 5–6, 8–9, and 11–12)
+are fully integrated in the Ten Steps but share many features with other com-
+prehensive task-analytical models such as integrated task analysis (Ryder &
+Redding, 1993) and concepts, processes, and principles (Clark et al., 2008;
+Yates & Feldon, 2010).
+At the back end, the Ten Steps results in a highly detailed training blue-
+print which forms the basis for developing a learning environment and
+producing instructional materials. In the terminology of ISD, it marks the
+transition from the design phase to the development or production phase.
+3.5  Summary
+•
+The instructional design process consists of ten activities: the design
+of learning tasks, the design of supportive information, the design of
+procedural information, the design of part-task practice, the design of
+performance assessments, the sequencing of learning tasks, the analysis
+of cognitive strategies, the analysis of mental models, the analysis of cog-
+nitive rules, and the analysis of prerequisite knowledge.
+•
+System dynamics indicate that the output of each activity affects all
+other activities. In real-life design projects, iterations, skipping activities
+(layers of necessity), and switches between activities are very common,
+resulting in zigzag design behaviors.
+•
+The pebble-in-the-pond approach is a content-centered modification
+of traditional instructional design in which one or more learning tasks
+are first specified rather than abstract learning objectives. The process is
+thus initiated by first casting a pebble, that is, one or more whole learn-
+ing tasks, in the instructional design pond. The process unrolls as a series
+of expanding activities or ripples initiated by this pebble.
+•
+The Ten Steps, ordered according to the pebble-in-the-pond approach,
+includes the following activities: (1) design learning tasks, (2) design
+performance assessments, (3) sequence learning tasks, (4) design sup-
+portive information, (5) analyze cognitive strategies, (6) analyze mental
+models, (7) design procedural information, (8) analyze cognitive rules,
+(9) analyze prerequisite knowledge, and (10) design part-task practice.
+
+Ten Steps  51
+•
+The Ten Steps is best used in combination with a broader ISD model
+that provides guidelines for needs assessment, production, implementa-
+tion, and summative evaluation.
+Glossary Terms
+ADDIE model; Instructional systems design (ISD); Iteration; Layers of neces-
+sity; Open educational resources (OERs); Pebble-in-the-pond approach;
+Rapid prototyping; System dynamics; Zigzag design
+
+Chapter 4
+Step 1
+Design Learning Tasks
+Necessity
+Learning tasks are the first design component and provide the backbone for
+your training blueprint. You should always perform this step.

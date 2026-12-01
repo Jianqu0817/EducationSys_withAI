@@ -1,0 +1,985 @@
+and relevance) with a view to using it in practice.
+
+Papers that advise you what to do (guidelines)  155
+Chapter 10
+Ten questions to ask about a clinical guideline
+Deborah Swinglehurst [1] rightly points out that all the song and dance about
+encouraging clinicians to follow guidelines is only justified if the guideline is
+worth following in the first place. Sadly, not all of them are. She suggests two
+aspects of a good guideline: (1) the content (e.g. whether it is based on a
+comprehensive and rigorous systematic review of the evidence); and (2) the
+process (how the guideline was put together). We would add a third aspect:
+the presentation of the guideline (how appealing it is to the busy clinician
+and how easy it is to follow).
+Like all published articles, guidelines would be easier to evaluate on all
+these counts if they were presented in a standardised format. An interna-
+tional standard, the Appraisal of Guidelines for Research and Evaluation
+(AGREE) instrument, for developing, reporting and presenting guidelines
+was originally published in 2003 (AGREE) to assess the methodological
+quality of practice guidelines [8], and revised and updated in 2009 (AGREE
+II) [9]. The AGREE Reporting Checklist (a tool to improve reporting of clini-
+cal practice guidelines) was published in 2016 [10]. Box 10.3 offers a prag-
+matic checklist, based partly on the work of the AGREE group, for structuring
+your assessment of a clinical guideline; and Box 10.4 reproduces the revised
+AGREE II criteria (six domains and 23 items) in full. Because few published
+guidelines currently follow such a format, you will probably have to scan the
+Box 10.3  Outline framework for assessing a clinical guideline
+•
+• Objective: the primary objective of the guideline, including the health prob-
+lem and the targeted patients, providers and settings.
+•
+• Options: the clinical practice options considered in formulating the
+guideline.
+•
+• Outcomes: significant health and economic outcomes considered in com-
+paring alternative practices.
+•
+• Evidence: how and when evidence was gathered, selected and
+synthesised.
+•
+• Values: disclosure of how values were assigned to potential outcomes of
+practice options and who participated in the process.
+•
+• Benefits, harms and costs: the type and magnitude of benefits, harms and
+costs expected for patients from guideline implementation.
+•
+• Recommendations: summary of key recommendations.
+•
+• Validation: report of any external review, comparison with other guidelines
+or clinical testing of guideline use.
+•
+• Sponsors and stakeholders: disclosure of the persons who developed, funded
+or endorsed the guideline.
+
+156  How to read a paper
+Chapter 10
+Box 10.4  The six domains and 23 items of the AGREE II
+instrument [9]
+Domain 1: Scope and purpose
+1 The overall objective(s) of the guideline is(are) specifically described.
+2 The health question(s) covered by the guideline is(are) specifically described.
+3 The population to whom the guideline is meant to apply are specifically
+described.
+Domain 2: Stakeholder involvement
+1 The guideline development group includes individuals from all the relevant
+professional groups.
+2 The views and preferences of the target population have been sought.
+3 The target users of the guideline are clearly defined.
+Domain 3: Rigour of development
+1 Systematic methods were used to search for evidence.
+2 The criteria for selecting the evidence are clearly described.
+3 The strengths and limitations of the body of evidence are clearly described.
+4 The methods used for formulating the recommendations are clearly described.
+5 The health benefits, adverse effects and risks have been considered in
+­formulating the recommendations.
+6 There is an explicit link between the recommendations and the supporting
+evidence.
+7 The guideline has been externally reviewed by experts prior to its publication.
+8 A procedure for updating the guideline is provided.
+Domain 4: Clarity and presentation
+1 The recommendations are specific and unambiguous.
+2 The different options for management of the condition or health issue are
+clearly presented.
+3 Key recommendations are easily identifiable.
+Domain 5: Applicability
+1 The guideline provides advice or tools to support its implementation.
+2 The guideline describes facilitators of, and barriers to, adoption.
+3 Potential resource implications of applying the recommendations have
+been considered.
+4 The guideline presents monitoring or auditing criteria.
+Domain 6: Editorial independence
+1 The views of the funding body have not influenced the content of the guideline.
+2 Competing interests of members of the guideline development group have
+been recorded and addressed.
+Source: Reproduced with permission of the Canadian Medical Association.
+
+Papers that advise you what to do (guidelines)  157
+Chapter 10
+full text for answers to the questions given here. In preparing this list, we
+have drawn on many of the other articles referenced in this chapter as well as
+AGREE II instrument.
+Question one: Did the preparation and publication of this guideline involve
+a significant conflict of interest?
+We will resist labouring the point, but a drug company that makes hormone
+replacement therapy or a research professor whose life’s work has been
+spent perfecting this treatment might be tempted to recommend it for wider
+indications than the average clinician. Much has been written about the
+‘medicalisation’ of human experience (are energetic children with a short
+attention span ‘hyperactive’; should women with low sex drive be offered
+‘treatment’, etc.). A guideline may be evidence-­based but the problem it
+addresses will have been constructed by a team that views the world in a
+particular way.
+Question two: Is the guideline concerned with an appropriate topic and does it
+state clearly the target group it applies to?
+Key questions in relation to choice of topic, reproduced from an article
+published a few years ago in the BMJ [11], are given in Box 10.5. The Grimley
+Evans quote on page 153 begs the question ‘To whom does this guideline
+apply?’. If the evidence related to people aged 18–­65 with no comorbidity
+(i.e. with nothing else wrong with them except the disease being considered),
+it might not apply to your patient. Sometimes this means that you will need
+to reject it outright but, more commonly, you will have to exercise your
+judgement in assessing its transferability.
+Box 10.5  Key questions on choice of topic for guideline
+development [11]
+•
+• Is the topic high volume, high risk and high cost?
+•
+• Are there large or unexplained variations in practice?
+•
+• Is the topic important in terms of the process and outcome of patient
+care?
+•
+• Is there potential for improvement?
+•
+• Is the investment of time and money likely to be repaid?
+•
+• Is the topic likely to hold the interest of team members?
+•
+• Is consensus likely?
+•
+• Will change benefit patients?
+•
+• Can change be implemented?
+Source: reproduced with permission of BMJ Publishing Group Ltd.
+
+158  How to read a paper
+Chapter 10
+Question three: Did the guideline development panel include: (1) an expert
+in  the topic area; (2) a  specialist in  the methods of  secondary research
+(e.g.  meta-­analyst, health economist) and  (3) a  person affected by
+the condition?
+If a clinical guideline has been prepared entirely by a panel of internal
+‘experts’, you should, paradoxically, look at it particularly critically as
+researchers have been shown to be less objective in appraising evidence in
+their own field of expertise than in someone else’s. The involvement of an
+outsider (an expert in guideline development rather than in the particular
+clinical topic) to act as arbiter and methodological adviser should make
+the process more objective. But as Gabbay and his team [12] showed in an
+elegant qualitative study, the hard-­to-­measure expertise (what might be
+called embodied knowledge) of frontline clinicians (in this case, GPs) con-
+tributed crucially to the development of workable local guidelines. Since
+then, there has been a lot of research into this somewhat elusive topic (see
+a systematic review by Trisha’s team  [13]). But clinical experience and
+­wisdom don’t bring the knowledge of what it is like to have the condition
+in question yourself, and emerging evidence suggests that patients and
+carers bring a crucial third perspective to the guideline development
+process [14].
+Question four: Have the subjective judgements of the development panel been
+made explicit and are they justified?
+Guideline development is not just a technical process of finding evidence,
+appraising it and turning it into recommendations. Recommendations also
+require judgements (relating to personal or social values, ethical principles,
+etc.). As NICE has stated (www.nice.org.uk), it is right and proper for guide-
+line developers to take account of the ‘ethical principles, preferences, culture
+and aspirations that should underpin the nature and extent of care provided
+by the National Health Service’. Swinglehurst [1] suggests four subquestions
+to ask about these subjective judgements.
+•• What guiding principles have been used to decide how effective an
+intervention must be (compared with its potential harms) before its
+recommendation is considered?
+•• What values have underpinned the panel’s decisions about which ­guideline
+developments to prioritise?
+•• What is the ethical framework to which guideline developers are ­working –­
+in particular relating to matters of distributive justice (‘rationing’)?
+•• Where there was disagreement between guideline developers, what explicit
+processes have been used to resolve such disagreements?
+
+Papers that advise you what to do (guidelines)  159
+Chapter 10
+Question five: Have all the  relevant data been scrutinised and  rigorously
+evaluated?
+The academic validity of guidelines depends (among other things) on
+whether they are supported by high-­quality primary research studies and on
+how strong the evidence from those studies is. At the most basic level, was
+the literature analysed at all, or are these guidelines simply a statement of the
+preferred practice of a selected panel of experts (i.e. consensus guidelines)? If
+the literature was looked at, was a systematic search performed, and if so, did
+it broadly follow the method described in section ‘Evaluating systematic
+reviews’? Were all papers unearthed by the search included or was an explicit
+scoring system (such as GRADE [15]) used to reject those of poor methodo-
+logical quality and give those of high quality the extra weight they deserved?
+Up-­to-­date systematic reviews should ideally be the raw material for
+guideline development. But in many cases, a search for rigorous and relevant
+research on which to base guidelines proves fruitless and the authors, una-
+voidably, resort to ‘best available’ evidence or expert opinion.
+Question six: Has the evidence been properly synthesised and are the guideline’s
+conclusions in keeping with the data on which they are based?
+Another key determinant of the validity of a guideline is how the different
+studies contributing to it have been pulled together (that is, synthesised) in the
+context of the clinical and policy needs being addressed. For one thing, a sys-
+tematic review and meta-­analysis might have been appropriate and, if the latter,
+issues of probability and confidence should have been dealt with acceptably.
+But systematic reviews don’t exist (and never will exist) to cover every
+eventuality in clinical decision-­ and policy-­making. In many areas, especially
+complex ones, the opinion of experts is still the best ‘evidence’ around and, in
+such cases, guideline developers should adopt rigorous methods to ensure
+that it is not just the voice of the expert who talks for longest in the meetings
+that drives the recommendations. Formal guideline development groups
+usually have an explicit set of methods (see e.g. Hill et al. [16]).
+An analysis of three ‘evidence-­based’ guidelines for obstructive sleep apnoea
+found that they made very different recommendations despite being based on
+an almost identical set of primary studies. The main reason for the discrepancy
+was that experts tended to rank studies from their own country more highly [17]!
+Question seven: Does the  guideline address variations in  medical practice
+and  other controversial areas (e.g. optimum care in  response to  genuine or
+perceived underfunding)?
+It would be foolish to make dogmatic statements about ideal practice without
+reference to what actually goes on in the real world. There are many instances
+where some practitioners are marching to an altogether different tune from
+
+160  How to read a paper
+Chapter 10
+the rest of us, and a good guideline should face such realities head on rather
+than hoping that the misguided minority will fall into step by default.
+Another thorny issue that guidelines should tackle head-­on is where
+essential compromises should be made if financial constraints preclude
+‘ideal’ practice. If the ideal, for example, is to offer all patients with significant
+coronary artery disease a bypass operation (at the time of writing it isn’t, but
+never mind) and the health service can only afford to fund 20% of such pro-
+cedures, who should be pushed to the front of the queue?
+Question eight: Is the guideline clinically relevant, comprehensive and flexible?
+In other words, is it written from the perspective of the practising doctor,
+nurse, midwife, physiotherapist and so on, and does it take account of the
+type of patients they are likely to see, and in what circumstances? Perhaps
+the most frequent source of trouble here is when guidelines developed in
+secondary care and intended for use in hospital outpatients (who tend to be
+at the sicker end of the clinical spectrum) are passed on to the primary
+healthcare team with the intention of their being used in the primary care
+setting, where, in general, patients are less ill and may well need fewer
+investigations and less aggressive management. This issue is discussed in
+section ‘Validating diagnostic tests against a gold standard’ in relation to
+the different utilities of diagnostic and screening tests in different
+populations.
+Guidelines should cover all, or most, clinical eventualities. What if the
+patient is intolerant of the recommended medication? What if you can’t send
+off all the recommended blood tests? What if the patient is very young, very
+old or suffers from a coexisting illness? These, after all, are the patients who
+prompt most of us to reach for our guidelines; while the more ‘typical’ patient
+tends to be managed without recourse to written instructions. Bruce Guthrie
+and his team have done great work to address the challenge of developing
+guidelines for people with multimorbidity [18]. Be warned, however, that
+this is to some extent a circle that can’t be squared. Glyn Elwyn, Sietse
+Wieringa and Trisha have written a paper, ‘Clinical encounters in the post-­
+guidelines era’, which discusses the increasing complexity and uniqueness of
+many clinical decisions. In such circumstances, selecting and using a
+guideline will inevitably involve a great deal of situational judgement and
+negotiation with the patient [19].
+Flexibility is a particularly important consideration for national and
+regional bodies who set themselves up to develop guidelines. As noted ear-
+lier, ownership of guidelines by the people who are intended to use them
+locally is crucial to whether the guidelines are actually used. If there is no free
+rein for practitioners to adapt them to meet local needs and priorities, a set of
+guidelines will probably never get taken out of the drawer.
+
+Papers that advise you what to do (guidelines)  161
+Chapter 10
+Question nine: Does the  guideline take into account what is acceptable to,
+affordable by and practically possible for patients?
+There is an apocryphal story of a physician in the 1940s (a time when no
+effective medicines for high blood pressure were available), who discovered
+that restricting the diet of hypertensive patients to plain, boiled, unsalted rice
+dramatically reduced their blood pressure and also reduced the risk of stroke.
+The story goes, however, that the diet made the patients so miserable that
+many of them committed suicide.
+This is an extreme example but, within the past few years, we have seen
+guidelines for treating constipation in the elderly that offered no alternative
+to the combined insults of large amounts of bran and twice-­daily supposito-
+ries. Small wonder that the district nurses who were issued with them (for
+whom we have a good deal of respect) have gone back to giving castor oil.
+For a further discussion on how to incorporate the needs and priorities of
+patients in guideline development, see Boivin et al. [14].
+Question ten: Does the  guideline include recommendations for  its own
+dissemination, implementation and regular review?
+Given the well-­documented gap between what is known to be good practice
+and what actually happens, and the many barriers to the successful imple-
+mentation of guidelines, it would be in the interests of those who develop
+guidelines to suggest methods of maximising their use. If this objective were
+included as standard in the ‘Guidelines for good guidelines’, the guideline
+writers’ output would probably include fewer ivory tower recommendations
+and more that are plausible, possible and capable of being explained to
+patients. Having said that, one very positive development in EBHC since
+Trisha wrote the first edition of this book is the change in guideline develop-
+ers’ attitudes: they now often take responsibility for linking their outputs to
+clinicians (and patients) in the real world and for reviewing and updating
+their recommendations periodically. Nowadays, many guidelines include
+patient information material, often in several different languages.
+Finally, could artificial intelligence (AI) assist in making clinical guidelines
+more accessible to end users, not only clinicians but also patients? One form of
+AI, chatbots, could help (see Chapter 17 on AI in healthcare). Paul and his team
+are investigating how a chatbot based on a custom GPT (generative pretrained
+transformer) framework and programmed to only use a specific anterior
+cruciate ligament (ACL) injury rehabilitation guideline [20] to answer end-­user
+questions, could empower clinicians and patients with evidence-­based knowledge
+to make better decisions. This AI tool aims to demystify the potentially
+complicated ACL rehabilitation guideline by using advanced natural language
+processing techniques that offer interactive, tailored responses to end-­users’
+ACL rehabilitation questions (ideally in their own language).
+
+162  How to read a paper
+Chapter 10
+Exercises based on this chapter
+1. Take a look at the ‘Guidance’ page of the NICE website (https://www.nice.
+org.uk/guidance). Alternatively (since links can change after a book is
+published), put ‘NICE guidelines’ into Google and work your way to the
+relevant page. Browse the list of recently added guidelines. You will find
+that they are typically very long. Look at the recommendations, but also at
+the underpinning evidence (this may be in appendices). Finally, look at
+the account of how the guideline was produced. To what extent do you
+trust it after answering all those questions?
+2. Find your way to the TRIP database (www.tripdatabase.com or put ‘TRIP
+database’ into Google). Put a topic (say ‘PSA testing’) into the search
+engine. Now, on the left-­hand side of the screen, find the header
+‘Guidelines’. You should see a list of different guidelines produced from
+around the world. Use the questions in this chapter to guide you as you
+compare and contrast two or more of these guidelines. Can you explain
+instances when they recommend different courses of action? Is one guide-
+line scientifically better than another or can the differences be explained
+by differences in setting and application?
+3. Take a look at the ‘Aspetar clinical practice guideline on rehabilitation
+after anterior cruciate ligament reconstruction’  [20]. Comment on the
+guideline development process and guideline development group. Do you
+agree with the limitations stated by the author group? What are your
+thoughts about the dissemination strategy described by the author group?
+References
+1. Swinglehurst D. Evidence-­based guidelines: The theory and the practice. Evidence-­
+based Healthcare and Public Health 2005; 9: 308–­14.
+2. Evans JG. Evidence-­based and evidence-­biased medicine. Age and Ageing 1995;
+24: 461–­3.
+3. Greenhalgh T. Of lamp posts, keys, and fabled drunkards: a perspectival tale of
+4 guidelines. Journal of Evaluation in Clinical Practice 2018; 24: 1132–­8.
+4. Allen D, Harkins K. Too much guidance? Lancet 2005; 365: 1768.
+5. Merenstein D. Winners and losers. JAMA 2004; 291: 15–­16.
+6. Merenstein D. PSA Screening: I Finally Won! JAMA Internal Medicine 2015; 175:
+16–­17.
+7. Greenhalgh T. How to Implement Evidence-­Based Healthcare. Hoboken, NJ: Wiley-­
+Blackwell; 2018.
+8. AGREE Collaboration. Development and validation of an international appraisal
+instrument for assessing the quality of clinical practice guidelines: the AGREE
+­project. BMJ Quality and Safety 2003; 12: 18–­23.
+
+Papers that advise you what to do (guidelines)  163
+Chapter 10
+9. Brouwers MC, Kho ME, Browman GP, et al. AGREE II: advancing guideline devel-
+opment, reporting and evaluation in health care. Canadian Medical Association
+Journal 2010; 182: E839–­42.
+10. Brouwers MC, Kerkvliet K, Spithoff K. The AGREE Reporting Checklist: a tool to
+improve reporting of clinical practice guidelines. BMJ 2016; 352: i1152.
+11. Thomson R, Lavender M, Madhok R. Fortnightly review: how to ensure that
+guidelines are effective. BMJ 1995; 311: 237–­42.
+12. Gabbay J, le May A. Evidence based guidelines or collectively constructed
+‘­mindlines?’ Ethnographic study of knowledge management in primary care. BMJ
+2004; 329: 1013.
+13. Wieringa S, Greenhalgh T. 10 years of mindlines: a systematic review and
+­commentary. Implementation Science 2015; 10: 45.
+14. Boivin A, Currie K, Fervers B, et al. Patient and public involvement in clinical
+guidelines: international experiences and future perspectives. Quality and Safety
+in Health Care 2010; 19: e22.
+15. Guyatt G, Oxman AD, Akl EA, et al. GRADE guidelines: 1. Introduction: GRADE
+evidence profiles and summary of findings tables. Journal of Clinical Epidemiology
+2011; 64: 383–­94.
+16. Hill J, Bullock I, Alderson P. A summary of the methods that the National Clinical
+Guideline Centre uses to produce clinical guidelines for the National Institute for
+Health and Clinical Excellence. Annals of Internal Medicine 2011; 154: 752–­7.
+17. Aarts MCJ, van der Heijden GJM, Rovers MM, et  al. Remarkable differences
+between three evidence-­based guidelines on management of obstructive sleep
+apnea-­hypopnea syndrome. Laryngoscope 2013; 123: 283–­91.
+18. Guthrie B, Payne K, Alderson P, et al. Adapting clinical guidelines to take account
+of multimorbidity. BMJ 2012; 345: e6341.
+19. Elwyn G, Wieringa S, Greenhalgh T. Clinical encounters in the post-­guidelines
+era. BMJ 2016; 353: i3200.
+20. Kotsifaki R, Korakakis V, King E, et al. Aspetar clinical practice guideline on reha-
+bilitation after anterior cruciate ligament reconstruction. British Journal of Sports
+Medicine 2023; 57: 500–­14.
+
+How to Read a Paper: The Basics of Evidence-Based Healthcare, Seventh Edition.
+Trisha Greenhalgh and Paul Dijkstra.
+© 2025 John Wiley & Sons Ltd. Published 2025 by John Wiley & Sons Ltd.
+Papers that estimate what
+things cost (health economic
+evaluations)
+Chapter 11
+What is an economic evaluation?
+An economic evaluation can be defined as one that involves the use of analyti-
+cal techniques to define choices in resource allocation (i.e. it helps us choose
+how to spend our money). This chapter draws on two papers in the BMJ by
+Stavros Petrou and Alastair Gray  [1,2] and on the Consolidated Health
+Economic Evaluation Reporting Standards CHEERS [3]. All these sources
+emphasise the importance of setting the health economic questions about a
+paper in the context of the overall focus, quality and relevance of the study
+(see section ‘Twelve questions to ask about a health economic evaluation’).
+First, let’s get our heads round some jargon terms in this subject. Back in
+the 1960s, before the days of dishwashers, Trisha was struck by a TV adver-
+tisement in which the pop singer Cliff Richard tried to persuade a housewife
+that the most expensive brand of washing-­up liquid on the market ‘actually
+works out cheaper’. It was, apparently, stronger on stains, softer on the hands
+and produced more bubbles per penny than ‘a typical cheap liquid’. Although
+she was only nine at the time, she was unconvinced. Which ‘typical cheap
+liquid’ was the product being compared with? How much stronger on stains
+was it? Why should the effectiveness of a washing-­up liquid be measured in
+terms of bubbles produced rather than plates cleaned?
+We can use this trivial example to illustrate the four main types of eco-
+nomic evaluation that you will find in the literature (Table 11.1 gives the con-
+ventional definitions).
+•• Cost-­minimisation analysis: ‘Sudso’ costs 47 pence per bottle whereas ‘Jiffo’
+costs 63 pence per bottle.
+•• Cost-­effectiveness analysis: ‘Sudso’ gives you 15 extra clean plates per wash
+than ‘Jiffo’.
+
+Papers that estimate what things cost  165
+Chapter 11
+•• Cost–­utility analysis: in terms of quality-­adjusted homemaker hours (a
+composite score reflecting time and effort needed to scrub plates clean and
+hand roughness caused by the liquid), ‘Sudso’ provides 29 units per pound
+spent, whereas ‘Jiffo’ provides 23 units.
+•• Cost–­benefit analysis: the net overall cost (reflecting direct cost of the
+product, indirect cost of time spent washing up and estimated financial
+value of a clean plate relative to a slightly grubby one) of ‘Sudso’ per day is
+7.17 pence, while that of ‘Jiffo’ is 9.32 pence.
+You should be able to see immediately that the most sensible analysis to
+use in this example is cost-­effectiveness analysis. Cost-­minimisation analysis
+(Table 11.1) is inappropriate as ‘Sudso’ and ‘Jiffo’ do not have identical effec-
+tiveness. Cost–­utility analysis is unnecessary because, in this example, we are
+interested in very little else apart from the number of plates cleaned per unit
+Table 11.1  Types of economic analysis
+Type of analysis
+Outcome
+measure
+Conditions of use
+Example
+Cost-­minimisation
+analysis
+No outcome
+measure
+Used when the effect
+of both interventions
+is known (or may be
+assumed) to be
+identical
+Comparing the price of a
+brand name drug with
+that of its generic
+equivalent if
+bioequivalence has
+been demonstrated
+Cost-­effectiveness
+analysis
+Natural units
+(e.g. life-­years
+gained)
+Used when the effect
+of the interventions
+can be expressed in
+terms of one main
+variable
+Comparing two
+preventive
+treatments for an
+otherwise fatal
+condition
+Cost–­utility
+analysis
+Utility units
+(e.g. QALYs)
+Used when the effect
+of the interventions
+on health status has
+two or more
+important
+dimensions (e.g.
+benefits and adverse
+effects of drugs)
+Comparing the
+benefits of two
+treatments for
+varicose veins in
+terms of surgical
+result, cosmetic
+appearance and risk
+of serious adverse
+event (e.g.
+pulmonary
+embolus)
+Cost–­benefit
+analysis
+Monetary units
+(e.g.
+estimated
+cost of loss in
+productivity)
+Used when it is
+desirable to compare
+an intervention for
+this condition with
+an intervention for a
+different condition
+For a purchasing
+authority, to decide
+whether to fund a
+heart transplantation
+programme or a stroke
+rehabilitation ward
+
+166  How to read a paper
+Chapter 11
+of washing-­up liquid (i.e. our outcome has only one important dimension).
+Cost–­benefit analysis is, in this example, an over-­complicated way of telling
+you that ‘Sudso’ cleans more plates per penny.
+There are, however, many situations where health professionals and others
+who purchase healthcare from real cash-­limited budgets must choose between
+interventions for a host of different conditions whose outcomes (e.g. cases of
+measles prevented, increased mobility after a hip replacement, reduced risk of
+death from heart attack or likelihood of giving birth to a live baby) cannot be
+directly compared with one another. One option here is a cost–­consequences
+analysis, which presents the results of the economic analysis in a disaggre-
+gated form (e.g. take-­home babies vs. cases of measles prevented).
+Controversy surrounds not just how these kinds of comparisons should be
+made but also who should make them, and to whom the decision-­makers for
+the ‘rationing’ of healthcare should be accountable. These essential, fascinat-
+ing and frustrating questions are beyond the scope of this book, but if you are
+interested, we recommend a book by Donaldson and Mitton [4].
+Health economics studies: two key approaches
+Finding out what it costs to obtain a given health benefit can be done in two
+ways (actually many more, but we will describe the two main ones here):
+health economic evaluation linked to a randomised controlled trial (RCT) [1]
+and health economic evaluation linked to simulation modelling [2]. RCTs are
+covered in Chapters  6 and  7. Models (of which there are many different
+kinds) can be defined as simplified versions of reality which can provide
+insights into complex phenomena and test hypothetical future scenarios. For
+the purposes of this chapter, we are talking about simulation modelling, which
+is explained below. This section explains how to include a health economic
+evaluation alongside each of these designs.
+As you probably know by now, an RCT compares two groups of partici-
+pants, one of which receives the novel intervention and the other receives
+either no intervention (or placebo) or ‘usual care’. The trial compares differ-
+ences in efficacy between the two arms; the health economic evaluation com-
+pares differences in costs. If the novel intervention is more effective but also
+more costly, we then need to ask if that extra benefit is ‘worth it’. As well as
+quantitative data on the chosen primary and secondary outcome measures,
+the researchers must collect the kinds of data that will inform an assessment
+of costs. These include the amount of time spent on different activities by
+different members of staff, the costs of drugs or procedures, and measures of
+the participants’ health status (most usually, health-­related quality of life). As
+Petrou and Gray warn, ‘Designing a rigorous trial based economic evaluation
+requires close collaboration between trialists and health economists’ [1].
+
+Papers that estimate what things cost  167
+Chapter 11
+RCTs are expensive and logistically challenging, and they don’t always
+provide a sufficient basis for making policy decisions (such as ‘should our
+national health service introduce a screening programme for disease X?’ or
+‘should healthcare providers be reimbursed for intensively monitoring
+patients with disease Y?’). This is because a single RCT will not be able to
+compare all the available options, assess all relevant inputs or go on for
+enough time to measure and follow differences in economic outcomes. For
+this reason, many health economic evaluations use a different approach
+called simulation modelling  [2]. In this design, the researchers (using a
+computer) construct a decision tree whose branches represent the various
+input options (e.g. screening women over 50  years every 2  years with
+mammography for breast cancer vs. not screening them) that policymakers
+might wish to consider along with key outcomes (e.g. development of invasive
+cancer). The simulation model uses mathematical techniques to estimate the
+costs and consequences of these different options and their various
+consequences (e.g. if screening is effective in detecting early breast cancer,
+the costs of this treatment are likely to be lower than those of treating more
+advanced cancer detected in unscreened women). In the next sections, we
+explore how we estimate various kinds of costs.
+Costs and benefits of health interventions
+A few years ago, Trisha was taken to hospital to have her appendix removed.
+From the hospital’s point of view, the cost of her care included board and
+lodging for 5  days, a proportion of doctors’ and nurses’ time, drugs and
+dressings and investigations (blood tests and a scan). Other direct costs
+(Table 11.2) included the general practitioner’s time for attending to her in
+Table 11.2  Examples of costs and benefits of health interventions
+Costs
+Benefits
+Direct
+Economic
+‘Board and lodging’
+Prevention of expensive-­to-­treat illness
+Drugs, dressings, etc
+Avoidance of hospital admission
+Investigations
+Return to paid work
+Staff salaries
+Indirect
+Clinical
+Work days lost
+Postponement of death or disability
+Value of ‘unpaid’ work
+Relief of pain, nausea, breathlessness, etc.
+Intangible
+Improved vision, hearing, muscular strength, etc.
+Pain and suffering
+Quality of life
+Social stigma
+Increased mobility and independence
+Improved wellbeing
+Release from sick role
+
+168  How to read a paper
+Chapter 11
+the middle of the night and the cost of the petrol her husband used when
+visiting her (not to mention the grapes and flowers).
+In addition to this, there were the indirect costs of her loss in productivity.
+She was off work for 3  weeks, and her domestic duties were temporarily
+divided between various friends, neighbours and a nice young woman from
+a nanny agency. In addition, there were several intangible costs, such as dis-
+comfort, loss of independence, the allergic rash developed on the medication
+and the cosmetically unsightly scar.
+As Table 11.2 shows, these direct, indirect and intangible costs constitute
+one side of the cost–­benefit equation. On the benefit side, the operation greatly
+increased Trisha’s chances of staying alive. In addition, she had a nice rest from
+work, and rather enjoyed all the attention and sympathy. Note that the social
+‘stigma’ of appendicitis is relatively neutral, and indeed the social kudos of
+(say) a sports injury might even be positive. One would be less likely to view a
+hospital admission as bringing social benefit if it had been precipitated by, say,
+an epileptic fit or a psychotic episode, which have negative social stigmata.
+In the appendicitis example, few patients would perceive much freedom of
+choice in deciding to opt for the operation. Most health interventions do not
+concern definitive procedures for acutely life-­threatening diseases. On the
+contrary, much healthcare these days concerns what are sometimes referred to
+as ‘chronic non-­communicable diseases’ –­ incurable, progressive and (depending
+on how they wax and wane) ranging from inconvenient to downright disabling.
+Most of us can count on developing at least one such condition (e.g. ischaemic
+heart disease, high blood pressure, arthritis, chronic bronchitis, cancer,
+rheumatism, prostatic hypertrophy or diabetes). At some stage, almost all of us
+will be forced to decide whether having a routine procedure or operation, taking
+a particular drug or making a compromise in our lifestyle (reducing our alcohol
+intake or sticking to a cholesterol-­lowering diet) is ‘worth it’.
+It is fine for informed individuals to make choices about their own care by
+gut reaction (‘I’d rather live with my hernia than be cut open’, or ‘I know
+about the risk of thrombosis but I want to continue to smoke and stay on the
+[contraceptive] Pill’). But when the choices are about other people’s care,
+personal values and prejudices are the last thing that should enter the
+equation. Most of us would want the planners and policymakers to use
+objective, explicit and defensible criteria when making decisions such as,
+‘No, Mrs Brown may not have a kidney transplant’.
+Measuring the value of health states
+One important way of addressing the ‘what’s it worth?’ question for a given
+health state (such as having poorly controlled diabetes or asthma) is to ask
+someone in that state how they feel. A number of questionnaires that attempt
+to measure overall health status, such as the EQ-­5D, Nottingham Health
+
+Papers that estimate what things cost  169
+Chapter 11
+Profile and Short Form 36-­question (SF-­36) general health questionnaire
+(widely used in the UK) and the McMaster Health Utilities Index
+Questionnaire (popular in North America), have been developed. For an
+overview of these and more tools, see the systematic review by Haraldstad
+et al. [5]. In some circumstances, disease-­specific measures of wellbeing are
+preferred. For example, answering ‘yes’ to the question, ‘Do you get very con-
+cerned about the food you are eating?’ might indicate anxiety in someone
+without diabetes but normal self-­care attitudes in someone with diabetes.
+The authors of standard instruments (such as the SF-­36) for measuring
+health-­related quality of life have often spent years ensuring they are valid
+(i.e. they measure what we think they are measuring), reliable (they do so
+every time), and responsive to change (i.e. if an intervention improves or
+worsens the patient’s health, the scale will reflect that). For this reason, you
+should be highly suspicious of a paper that eschews these standard instru-
+ments in favour of the authors’ own rough-­and-­ready scale. Note also that
+even instruments that have apparently been well validated often do not stand
+up to rigorous evaluation of their psychometric validity.
+Another way of addressing the ‘what’s it worth?’ of particular health states
+is through health state preference values –­ that is, the value which, in a hypo-
+thetical situation, a healthy person would place on a particular deterioration
+in their health or which a sick person would place on a return to health [6].
+There are three main methods of assigning such values:
+•• Rating scale measurements: the respondent is asked to make a mark on
+a fixed line, labelled, for example, ‘perfect health’ at one end and ‘death’
+at the other, to indicate where they would place themselves concerning
+the state in question (e.g. being wheelchair-­bound from arthritis of
+the hip).
+•• Time trade-­off measurements: the respondent is asked to consider a ­particular
+health state (e.g. infertility) and estimate how many of their remaining years
+in full health they would sacrifice to be ‘cured’ of the condition.
+•• Standard gamble measurements: the respondent is asked to consider the
+choice between living for the rest of their life in a particular health state
+and taking a ‘gamble’ (e.g. an operation) with a given odds of success,
+which would return them to full health if it succeeded but kill them if it
+failed. The odds are then varied to see at what point the respondent decides
+the gamble is not worth taking.
+Quality-­adjusted life-­years
+The quality-­adjusted life-­year (QALY) can be calculated by multiplying the
+preference value for a particular health state with the time the patient is
+likely to spend in that state. The results of cost–­benefit analyses are ­usually
+
+170  How to read a paper
+Chapter 11
+expressed in terms of ‘cost per QALY’, some examples of which are shown in
+Table 11.3 [7–­12]. The absolute cost per QALY is sometimes less important
+in decision-­making than how much the cost per QALY differs between an
+old, inexpensive therapy and a new, expensive one. The new drug may be
+only marginally more effective but many times the price! The value used to
+compare whether the benefit is ‘worth it’ is known as the incremental cost-­
+effectiveness ratio or ICER. For example, in the bottom row of Table 11.3, the
+complex intervention was compared with ‘usual care’; the cost per QALY is
+expressed as an ICER [12]. In this case, it will cost an additional £2,642 per
+QALY if the complex intervention is implemented, compared with people
+simply attending their (undertrained) doctors for hypertension treatment.
+The estimates of cost per QALY in Table 11.3 range from £14 for meticu-
+lously following up people after tuberculosis treatment in a deprived setting
+in South Africa where tuberculosis is prevalent [11] to an upper bound of
+£143,639 for screening low-­risk people in a high-­income country for kidney
+Table 11.3  Cost per quality-­adjusted life year [7–­12]
+Intervention
+Study design
+Cost per QALY
+(£)a
+Screening the general population for kidney
+disease (without any risk factors)
+Systematic review
+of simulation
+models
+94,351–­143,639
+Screening a high-­risk population (diabetes) for
+kidney disease
+91–­33,950
+Screening a high-­risk population (minority
+ethnic group) for kidney disease
+19,157
+Screening over-­65s for atrial fibrillation using a
+wearable
+Simulation
+modelling
+46,402
+Pre-­exposure prophylaxis in men at high risk of
+HIV with branded long-­acting injectable
+drug (USA)
+Simulation
+modelling
+80,149
+Pre-­exposure prophylaxis in men at high risk of
+HIV with generic long-­acting injectable drug
+(USA)
+2,966
+Intensive versus standard blood pressure
+control in people with hypertension (UK)
+RCT
+3,750
+Intensive versus standard blood pressure
+control in people with hypertension (USA)
+20,359
+Long-­term follow-­up after tuberculosis
+treatment in a high-­incidence setting (South
+Africa), calculated as cost per DALY
+Simulation
+modelling
+14
+Complex intervention to improve management
+of hypertension in low-­income setting
+(Argentina), including home visits and
+clinician education, compared with usual
+care
+RCT
+2,642
+a These are mostly 2023 prices, so the absolute values may go out of date, but the
+relative values will remain striking. Cost estimates have been converted to UK pounds.
+
+Papers that estimate what things cost  171
+Chapter 11
+disease [7]. Carefully following up ex-­tuberculosis patients is highly cost-­
+effective, since promptly detecting and treating recurrence could prevent
+transmission, saving many more people the suffering and cost of developing
+tuberculosis. In contrast, screening large numbers of people for a condition
+they are unlikely to have (and, if they do have it, are not going to pass it on to
+anyone else) is sometimes not a good use of resources! Costs per QALY are
+hugely dependent on the cost of the intervention, as the striking example of
+pre-­exposure prophylaxis of HIV from the United States illustrates: switch-
+ing from an expensive branded drug to a generic version of the same drug
+reduces the cost per QALY from over £80,000 to under £3,000 [9].
+As medical ethicist John Harris has pointed out, QALYs are, like the soci-
+ety which produces them, potentially ageist, sexist, racist and loaded against
+those with permanent disabilities (because even a complete cure of an unre-
+lated condition would not restore the individual to ‘perfect health’).
+Furthermore, QALYs distort our ethical instincts by focusing our minds
+on life-­years rather than people’s lives. A disabled premature infant in need
+of  an intensive care cot will, argues Harris, be allocated more resources
+than  it deserves in comparison with a 50-­year-­old woman with cancer
+because the infant, were it to survive, would have so many more life years to
+quality-­adjust [13].
+You will find various adaptations of QALYs (such as the disability-­adjusted
+life year or DALY) in the literature  [14]; they are all based on the same
+principle.
+Low-­value health: choosing wisely
+As the population ages and more and more of us live many years with
+expensive-­to-­treat chronic illness, many healthcare systems around the world
+are struggling to make ends meet. While many of us would be willing to pay
+more taxes to assure the best healthcare for everyone (or higher insurance
+­premiums to get better care for ourselves and our families), there is also the
+question of how much money we are spending on tests, treatments and
+­follow-­up visits that don’t do the patient any good (and which might even do
+harm). When a patient consults with a condition for which the standard
+management is hard-­wired into every doctor’s brain, most of us don’t
+routinely consider whether that management is either effective or cost-­
+effective  –­ we just follow the pattern (prescribe, send for tests, refer to
+specialist and so on).
+An international movement called ‘Choosing Wisely’ is campaigning
+for the use of evidence-­based principles, including questions of efficacy
+(does it work, and if so how well?) and health economics (how much does
+it cost?), to inform local and national policy to reduce the use of ineffective
+and costly healthcare. You may be familiar with some classic examples of
+
+172  How to read a paper
+Chapter 11
+treatments that were once considered good practice but are now viewed as
+unnecessary in most cases (tonsillectomy in children, for example) and a
+waste of resources. For more on Choosing Wisely, see the papers by Cassel
+and Guest from the United States [15] and Ross et al. from UK [16].
+Twelve questions to ask about a health
+economic evaluation
+The elementary checklist that follows is based largely on the sources
+mentioned in the first paragraph of this chapter. We strongly recommend
+that, for a more definitive list, you check out these sources, especially the
+official recommendations by the CHEERS consortium [3].
+Question one: Which health interventions were being compared in  what
+population?
+Before you even start looking at the health economic aspects, make sure that
+you have a clear understanding of what the clinical intervention (and, where
+relevant, the control intervention) was. Describe what a patient would go
+through in each arm of the study (what kind of assessment and by whom,
+which diagnostic tests, what drug(s) or operation, and what kind of follow-­up,
+for how long?). When describing the population, consider whether the
+sample(s) were drawn from primary or secondary care.
+Question two: In what context was the study undertaken?
+Consider whether the study was in a high-­, middle-­ or low-­income setting,
+and what kind of health service and system it was conducted in (for example,
+did people have to pay or co-­pay for their care?). You should also consider
+when the primary study was done and if the intervention(s) compared are
+still relevant today.
+Question three: Were the intervention(s) clinically effective?
+If the intervention is not effective, it can’t be cost-­effective. Note, however, that
+in a resource-­limited healthcare system, it is often sensible to use treatments
+that are a little less effective when they are a lot less expensive than the best
+on offer.
+Question four: Whose viewpoint were costs and benefits being considered from?
+There is no such thing as an economic analysis that is devoid of perspective.
+The patient generally wants to get better as quickly as possible. From a purely
+financial perspective (e.g. the Treasury’s), the most cost-­effective health
+intervention is probably one that returns all citizens promptly to taxpayer
+status and, when this status is no longer tenable, causes immediate sudden
+
+Papers that estimate what things cost  173
+Chapter 11
+death. From the drug company’s point of view, it would be difficult to ­imagine
+a cost–­benefit equation that did not contain one of the company’s products
+and, from a physiotherapist’s point of view, the removal of a physiotherapy
+service would never be cost-­effective. Most assume the perspective of the
+healthcare system itself, although some take into account the hidden costs to
+the patient and society (e.g. as a result of work days lost). There is no ‘right’
+perspective for an economic evaluation, but the paper should say clearly
+whose costs and whose benefits have been counted ‘in’ and ‘out’. You might
+like to look up Carl May’s work on ‘burden of treatment’ –­ the additional
+work and hassle that patients take on when encouraged to ‘self-­manage’ their
+illness [17].
+Question five: Did the  authors state at the  outset how they planned to  do
+the health economic analysis?
+Just as a statistical analysis plan for a quantitative study should be stated at
+the outset, so should a health economic analysis plan. This avoids the temp-
+tation to run a different analysis if the results of the first one didn’t come out
+as hoped.
+Question six: Were the  interventions sensible and  workable in  the settings
+where they are likely to be applied?
+A research trial that compares one obscure and unaffordable intervention
+with another will have little impact on medical practice. Remember that
+standard current practice (which may be ‘doing nothing’) should usually be
+one of the alternatives compared. Too many research trials look at inter-
+vention packages that would be impossible to implement in the non-­
+research setting (e.g. they assume that general practitioners will own a
+state-­of-­the-­art computer and agree to follow a protocol, that infinite nurse
+time is available for the taking of blood tests or that patients will make their
+personal treatment choices solely on the basis of the trial’s primary out-
+come measure). This is where simulation modelling can add value over
+RCT-­linked health economic studies, since the model can be populated
+with options that differ from the gold standard intervention that was tested
+in the trial.
+Question seven: What outcomes were measured and were these reasonable?
+There will be clinical outcomes (such as survival or cure) and also economic
+outcomes (such as health status questionnaires or preference values). Ideally,
+the choice of outcomes will have involved consultation with patients who
+have the condition. In some health economics modelling studies, extensive
+work with patient groups will have informed the choice of outcomes and
+(more generally) the options included in the model.
+
+174  How to read a paper
+Chapter 11
+Question eight: How were costs and benefits measured?
+Look back to earlier in this chapter, where we outlined some of the costs
+associated with Trisha’s appendix operation. Now imagine a more compli-
+cated example –­ the rehabilitation of stroke patients into their own homes
+with attendance at a day centre compared with a standard alternative inter-
+vention (rehabilitation in a long-­stay hospital). The economic analysis must
+take into account not just the time of the various professionals involved, the
+time of the secretaries and administrators who help run the service, and the
+cost of the food and drugs consumed by the stroke patients but also a fraction
+of the capital cost of building the day centre and maintaining a transport
+service to and from it.
+There are no hard and fast rules for deciding which costs to include. If
+calculating ‘cost per case’ from first principles, remember that someone
+has to pay for heating, lighting, personnel support and even the account-
+ants’ bills of the institution. In general terms, these ‘hidden costs’ are
+known as overheads, and generally add an additional 30–­60% to the cost of
+a project. The task of costing things like operations and outpatient visits in
+the UK is easier than it used to be because these experiences are now
+bought and sold at a price that reflects (or should reflect) all overheads
+involved. Be warned, however, that unit costs of health interventions cal-
+culated in one country often bear no relation to those of the same interven-
+tion elsewhere, even when these costs are expressed as a proportion of
+gross national product.
+Benefits such as earlier return to work for a particular individual can, on
+the face of it, be measured in terms of the cost of employing that person at his
+or her usual daily rate. This approach has the unfortunate consequence of
+valuing the health of well-­paid people higher than that of badly paid workers,
+homemakers or the unemployed, and that of the white majority higher than
+that of (on average) lower paid minority ethnic groups. In the rare cases
+when health economists seek to take account of patient-­borne costs, it might
+therefore be preferable to derive the cost of sick days from the average
+national wage.
+In a cost-­effectiveness analysis, changes in health status will be expressed
+in natural units (such as babies taken home or ulcers healed). But just
+because the units are natural does not automatically make them appropri-
+ate. For example, the economic analysis of the treatment of peptic ulcer by
+two different drugs might measure outcome as ‘proportion of ulcers healed
+after a 6-­week course’. Treatments could be compared according to the cost
+per ulcer healed. However, if the relapse rates on the two drugs were very
+different, drug A might be falsely deemed ‘more cost-­effective’ than drug B.
+A better outcome measure here might be ‘ulcers which remained healed at
+one year’.
+
+Papers that estimate what things cost  175
+Chapter 11
+In cost–­benefit analysis, where health status is expressed in utility units,
+such as QALYs, you would, if you were being really rigorous about evaluating
+the paper, look back at how the particular utilities used in the analysis were
+derived. In particular, you will want to know whose health preference values
+were used –­ those of patients, doctors, health economists or the government.
+Question nine: Were incremental, rather than absolute, benefits considered?
+This question is best illustrated by a simple example. Let’s say drug X, at £100
+per course, cures 10 of every 20 patients. Its new competitor, drug Y, costs
+£120 per course and cures 11 of 20 patients. The cost per case cured with
+drug X is £200 (because you spent £2,000 curing 10 people) and the cost per
+case cured with drug Y is £218 (because you spent £2,400 curing 11 people).
+The incremental cost of drug Y –­ that is, the extra cost of curing the extra
+patient –­ is NOT £18 but £400, as this is the total amount extra that you have
+had to pay to achieve an outcome over and above what you would have
+achieved by giving all patients the cheaper drug. This striking example
+should be borne in mind the next time a pharmaceutical representative tries
+to persuade you that their product is ‘more effective and only marginally
+more expensive’.
+Question ten: If modelling was used, which model was selected and how was this
+justified?
+You should ‘unpack’ the model used, examining each of the assumptions
+made by the modellers. In particular, ask whether the researchers have used
+similar assumptions about the nature and course of the disease and the effects
+of treatment to previous studies on the same disease, or whether they are
+offering a novel model based on different assumptions (which they should
+justify).
+Question eleven: Was  the ‘here and  now’ given precedence over the  distant
+future?
+‘A bird in the hand is worth two in the bush.’ In health as well as money terms,
+we value a benefit today more highly than we value a promise of the same
+benefit in 5 years’ time. When the costs or benefits of an intervention (or lack
+of the intervention) will occur sometime in the future, their value should be
+discounted to reflect this. The actual amount of discount that should be
+allowed for future, as opposed to immediate, health benefit, is pretty arbi-
+trary but most analyses use a figure of around 5% per year.
+Question twelve: Was a sensitivity analysis performed?

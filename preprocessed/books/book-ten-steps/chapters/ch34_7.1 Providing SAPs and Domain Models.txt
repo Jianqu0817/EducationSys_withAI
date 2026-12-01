@@ -1,0 +1,345 @@
+142  Step 4: Design Supportive Information
+Having designed the learning tasks, the next step is designing supportive
+information for carrying out those tasks. This chapter presents guidelines for
+this. It concerns the second design component and bridges the gap between
+what learners already know and what they should know to fruitfully work
+on the nonrecurrent aspects of learning tasks within a particular task class.
+Supportive information refers to (a) information on the organization of the
+task domain and how to solve problems within that domain, (b) exam-
+ples illustrating this domain-specific information, and (c) cognitive feed-
+back on the quality of the task performance. All instructional methods for
+presenting supportive information promote schema construction through
+elaboration. In other words they help learners establish meaningful relation-
+ships between both newly presented information elements and these newly
+presented elements and what they already know (i.e., their prior knowledge;
+Wetzels, Kester, & van Merriënboer, 2011). This process of elaboration yields
+rich cognitive schemas that relate many elements to many other elements.
+Such schemas allow for deep understanding and increase the availability and
+accessibility of task-related knowledge in long-term memory.
+The structure of this chapter is as follows. Section 1 discusses the nature
+of general information about how to solve problems in the task domain (i.e.,
+systematic approaches to problem solving—SAPs) and the organization of
+this domain (i.e., domain models). Section 2 describes the use of modeling
+examples to illustrate SAPs and of case studies to illustrate domain models.
+Section 3 discusses the use of deductive and inductive presentation strategies
+for combining general SAPs and domain models with specific modeling
+examples and case studies—here, we also pay attention to inquisitory meth-
+ods such as guided discovery learning and resource-based learning. Section 4
+presents guidelines for providing cognitive feedback on the quality of nonre-
+current aspects of task performance. In section 5, suitable media for present-
+ing supportive information are discussed, including multimedia, hypermedia,
+micro worlds, epistemic games and social media. Section 6 explains how
+supportive information is positioned in the training blueprint. The chapter
+concludes with a brief summary.
+7.1  Providing SAPs and Domain Models
+Learners need information to successfully work on—nonrecurrent aspects
+of—learning tasks and learn from those tasks. This supportive information
+provides a bridge between what learners already know and what they need
+to know to work on the learning tasks. It is the information teachers typi-
+cally call ‘the theory’ and which is often presented in study books and lec-
+tures. Because the same body of knowledge underlies the ability to perform
+all learning tasks in the same task class, supportive information is not cou-
+pled to individual learning tasks but rather to task classes as a whole. The
+supportive information for each subsequent task class is an addition to or an
+
+Step 4: Design Supportive Information  143
+embellishment of the previous supportive information, allowing learners to
+do new things that they could not do before.
+Supportive information concerns two types of knowledge. First, it con-
+cerns the cognitive strategies that allow one to perform tasks and solve
+problems in a systematic fashion. A cognitive strategy may be analyzed as
+a systematic approach to problem solving (abbreviated as SAP; see Step 5 in
+the next chapter), which specifies the phases that an expert typically goes
+through while carrying out the task as well as the rules of thumb that may
+be helpful to successfully complete each phase. An educational or peda-
+gogic specification of a SAP may either be directly presented as supportive
+information—where the learner studies it as helpful information to perform
+the learning tasks within one particular task class—or be rewritten into a
+process worksheet that ‘guides’ the learner through performing a particular
+task (for an example of this kind of problem-solving support, refer back to
+Section 4.6).
+In addition to this, supportive information also concerns the mental mod-
+els that allow reasoning within the task domain. Mental models may be
+analyzed in different kinds of domain models (see Step 6 in Chapter 9) which
+specify what the different and specific things in a domain are (i.e., concep-
+tual models), how they are organized (i.e., structural models), and how they
+work (i.e., causal models). Clearly, mental models of how a task domain is
+organized are only helpful for solving problems if learners also apply useful
+cognitive strategies. Likewise, cognitive strategies are only helpful if learners
+possess good mental models of the domain. There is thus a reciprocal rela-
+tionship between cognitive strategies and mental models: One is of little use
+without the other. The presentation of SAPs and domain models is discussed
+in the next subsections.
+Presenting Systematic Approaches to
+Problem Solving (SAPs)
+SAPs tell learners how they can best solve problems in a particular task
+domain. To this end they provide an overview of the phases and, where
+necessary, the subphases needed to reach particular goals and subgoals. They
+clearly depict the temporal order of these phases and subphases and indicate
+how particular phases and subphases may depend on the outcomes of prior
+phases. In addition, rules of thumb or heuristics are provided that help the
+learner reach the goals for each phase or subphase.
+Figure 7.1 gives an example of a SAP for a training program for patent
+examiners. The left part describes the problem-solving phases that can be
+distinguished for one of the task classes in the skill cluster ‘preparing search
+reports’ (refer back to Figure 6.4). This SAP is presented as a flowchart (also
+called a SAP-chart) in which particular phases are dependent upon the suc-
+cess or failure of one or more of the preceding phases. According to this SAP,
+
+144  Step 4: Design Supportive Information
+‘writing a draft communication’ occurs only if defects have been found in
+the patent application; otherwise, the patent examiner has to ‘write a draft
+vote’ (i.e., a proposal to the examining division to grant the patent). The SAP
+on the right side of Figure 7.1 is a further specification of the first phase
+(‘read application’) of the SAP on the left and is divided into two subphases.
+Usually, you will present global SAPs for early task classes and increasingly
+more detailed SAPs, with more specific subphases, for later task classes.
+The SAP on the right side of Figure 7.1 also provides some helpful rules
+of thumb for building a first impression of the application (i.e., goal of phase
+1) and to get a good grip on the application (goal of phase 2). It is best to
+provide a prescriptive formulation of the rules of thumb such as ‘in order to
+reach [. . .], you should try to do [. . .]’—and to discuss why these rules should
+be used, when they should be used, and how they should be used. Further-
+more, it may be helpful to give SAPs a name (Systematic Search, Split Half
+Method, Methodical Medical Acting, etc.) so that they can easily be referred
+to in later instructional materials and discussions with learners.
+Instructional methods for presenting SAPs must help learners establish, in a
+process of elaboration (see Box 7.1), meaningful relationships between newly
+presented information elements (e.g., phases, goals, rules), and meaningful
+Figure 7.1 
+SAP for examining patent applications. It describes phases in prob-
+lem solving (see left part), as well as subphases and rules of thumb
+that may help to complete each phase or subphase (see right part).
+
+Step 4: Design Supportive Information  145
+relationships between those new information elements and already available
+prior knowledge. For the phases in a SAP, the chosen method or methods
+should stress the temporal organization of the goals and subgoals that must
+be reached by the task performer. For instance, when learners study a SAP,
+the instruction should explain why particular phases need to be performed
+before performing other phases (e.g., “an aqueous solution must be heated
+to a certain temperature before the reagent can be added because the chemi-
+cal reaction that you want to occur is temperature dependent”) or indicate
+the effects and problems of rearranging phases (e.g., “if you first add the
+reagent to the aqueous solution and then heat it, it will cause the reagent to
+bind to a specific molecule and lose its function”). When presenting rules of
+thumb, instructional methods should stress the change relationship between
+an ‘effect’—the goal that must be reached—and its ‘cause’—what must be
+done to reach this goal. For instance, the instruction may explain how par-
+ticular rules of thumb bring about particular desired states of affairs (e.g., “if
+you add a certain reagent to a solution, then the calcium will precipitate out
+of the solution”) or they may predict the effects of the use, or lack of use,
+of particular rules of thumb (e.g., “if you don’t heat the solution, then the
+reagent will not function, because the working of the reagent is temperature
+dependent”).
+Box 7.1  Elaboration and Supportive
+Information
+Well-designed supportive information provides a bridge between what
+learners already know and what might be helpful for them to know
+to carry out and learn to carry out the learning tasks. Its presentation
+should provoke elaboration of new information, that is, those cogni-
+tive activities that integrate new information with cognitive schemas
+already available in memory. Together with induction (see Box 4.1 in
+Chapter 4), elaboration is a major learning process responsible for the
+construction of cognitive schemas.
+Meaningful Learning
+The best way to increase learners’ memory for new information is to
+have them elaborate on the instructional material. This involves hav-
+ing them enrich or embellish the new information with what they
+already know. When learners elaborate, they first search their memory
+for general cognitive schemas that may provide a cognitive structure
+for understanding the information in general terms and for concrete
+
+146  Step 4: Design Supportive Information
+memories that may provide a useful analogy (“Oh, I  came across
+something like this before”). These schemas are connected to the new
+information, and elements from the retrieved schemas that are not part
+of the new information are now related to it. It is a form of meaningful
+learning because the learners consciously connect the new material
+with one or more schemas that already exist in memory. Thus, learners
+use what they already know about a topic to help them structure and
+understand the new information.
+Structural Understanding
+The main result of elaboration is a cognitive schema that is an embel-
+lishment of the new information, with many interconnections both
+within the schema itself as well as from that schema to other schemas.
+This will facilitate retrieving and using the schema because multiple
+retrieval routes to particular information become available. In short,
+the result of elaboration is a rich knowledge base that provides struc-
+tural understanding of subject matter. The knowledge base is suitable
+to be operated upon by controlled processes; that is, it may be inter-
+preted to guide problem-solving behavior, reason about the domain,
+and make decisions in the domain.
+Elaboration Strategies
+Like induction, elaboration is a strategic and controlled cognitive
+process requiring conscious processing from the learners. It can be
+learned and includes subprocesses such as exploring how new infor-
+mation relates to things learned in other contexts, explaining how
+new information fits in with things learned before (‘self-explanation’),
+or asking how the information might be applied in other contexts.
+Collaboration between learners and group discussion might stimulate
+elaboration. In a collaborative setting, learners often must articulate
+or clarify their ideas to the other member(s) of their group, help-
+ing them to deepen their own understanding of the domain. Group
+discussions may also help activate relevant prior knowledge and so
+facilitate elaboration.
+Tacit Knowledge
+Cognitive schemas that result from elaboration (or induction) can be
+interpreted to guide problem-solving behavior, make informed deci-
+sions, and reason about a domain. However, if a cognitive schema is
+
+Step 4: Design Supportive Information  147
+consistently and repeatedly practiced, cognitive rules may be formed
+that eventually directly produce the effect of the use of the cognitive
+schema without referring to this schema anymore (the formation of
+such cognitive rules is discussed in Box 10.1). For many schemas, this
+will never occur. For instance, a troubleshooter may have constructed
+a schema of the behavior of a system with a particular malfunction
+based on one or two experiences. When confronted with a problem
+situation, (s)he might use this—concrete—schema to reason about
+the system (“Oh yes, I had something like this seven or eight years
+ago”). This schema will never become automated because it is not
+used ­frequently enough. However, people may also construct schemas
+that are repeatedly applied afterwards. This may yield tacit knowledge
+(literally: silent or not spoken; also called implicit knowledge, ‘tricks-
+of-the-trade,’ or ‘Fingerspitzengefühl’), which is characterized by the fact
+that it is difficult to articulate and of a heuristic nature; you ‘feel’ that
+something is the way it is. The explanation is that people construct
+advanced schemas through elaboration or induction and then form
+cognitive rules of these as a function of direct experience. Afterwards,
+the schemas quickly become difficult to articulate because they are no
+longer used as such. The cognitive rules directly drive performance but
+are not open to conscious inspection.
+Further Reading
+Kalyuga, S. (2009). Knowledge elaboration: A cognitive load perspec-
+tive. Learning and Instruction, 19, 402–410.
+Van Boxtel, C., van der Linden, J., & Kanselaar, G. (2000). Collabora-
+tive learning tasks and the elaboration of conceptual knowledge.
+Learning and Instruction, 10, 311–330.
+Presenting Domain Models
+Domain models indicate how things are organized in a specific world (i.e.,
+the relevant domain), specifying the relevant elements in a domain as well
+as the relationships between those elements. A  distinction can be made
+between three types of models: conceptual, structural, and causal.
+Conceptual models are the most common type of model encountered. They
+have concepts as their elements and allow for the classification and descrip-
+tion of objects, events, and activities. Conceptual models help learners answer
+the question: What is this? For instance, knowledge about several types of
+medicines, treatments, side effects, and contraindications, along with how
+these differ from each other, helps a doctor determine the possibilities and
+
+148  Step 4: Design Supportive Information
+risks associated with different courses of action. Knowledge of the contents
+of many different patent databases helps a patent examiner decide which
+databases should be searched for proper evaluation of a particular patent
+application. Analogous to instructional methods for presenting SAPs, meth-
+ods for presenting domain models should help learners establish meaning-
+ful relationships between newly presented elements. Table 7.1 summarizes
+some popular methods for establishing such relationships.
+Important methods for presenting conceptual models include (see meth-
+ods 1–4 in Table 7.1):
+•
+Analyze a particular idea into smaller ideas. If a conceptual model of elec-
+tric circuits is discussed, you can distinguish typical kinds of circuits such
+as parallel or series (kind-of relation because parallel and series are kinds
+of circuits) and/or state typical components of an electric circuit such as
+a switch, resistor, or energy source (part-of relation).
+•
+Provide a description of a particular idea in its main features or characteristics.
+When presenting a conceptual model of a human-computer interface
+you can give a definition (i.e., a list of features) of virtual reality helmets
+and data gloves (using kind-of relations, because helmets and gloves are
+particular kinds of interfaces) and/or give a definition of the concepts
+dialog box and selection menu (using part-of relations, because dialog
+boxes and selection menus are often part of an interface).
+Table 7.1 
+Eight popular instructional methods stressing meaningful relation-
+ships in the presentation of supportive information.
+Instructional method
+Highlighted relationship(s)a
+1. 
+Analyze a particular idea into
+smaller ideas
+Subordinate kind-of or part-of
+relation
+2. 
+Provide a description of a
+particular idea in terms of its
+main features or characteristics
+Subordinate kind-of or part-of
+relation
+3. 
+Present a more general idea or
+organizing framework for a set of
+similar ideas
+Superordinate kind-of or
+part-of relation
+4. 
+Compare and contrast a set of
+similar ideas
+Coordinate kind-of or part-of
+relation
+5. 
+Explain the relative location of
+elements in time or space
+Location relation
+6. 
+Rearrange elements and predict
+effects
+Location relation
+7. 
+Make a prediction of future states
+Cause-effect or natural-process
+relation
+8. 
+Explain a particular state of affairs
+Cause-effect or natural-process
+relation
+aThe different types of relationships are further explained in Chapters 8–9.
+
+Step 4: Design Supportive Information  149
+•
+Present a more general idea or organizing framework for a set of similar ideas. If
+a conceptual model of process control, for example, is to be presented,
+you can state what all controllers (e.g., temperature controllers, flow
+controllers, level controllers) have in common. This is often more inclu-
+sive, more general, and more abstract than each of the specific elements.
+If such an organizing framework is presented beforehand it is called an
+advance organizer (Ausubel, 1960).
+•
+Compare and contrast a set of similar ideas. If a conceptual model of iterative
+computer code is discussed, you can compare and contrast the working
+of different kinds of looping constructs (e.g., WHILE-loops, REPEAT-
+UNTIL-loops, FOR-loops, etc.).
+Structural models describe how objects, events or activities for reaching par-
+ticular goals or effects are related to each other in time or in space. They
+have plans as their elements and help learners answer the question: How
+is this organized? Plans that indicate how activities or events are related in
+time are also called scripts (Custers, 2015). Such structural models help learn-
+ers understand and predict events (What happens when?). In medicine, for
+example, illness scripts allow a doctor to recognize particular symptoms as
+belonging to a particular disease, predict how the disease will develop, and
+identify a treatment plan that fits the diagnosis.
+Plans that indicate how objects are related in space are also called templates
+and help the learner to understand and design artifacts (How is this built?).
+In software engineering, for example, knowledge about stereotyped patterns
+of programming code or programming templates and how these patterns fit
+together helps computer programmers understand and write the code for
+computer programs. The same methods used to stress relationships in con-
+ceptual models can also be used for structural models. Additional methods
+for presenting relationships in structural models include (see methods 5 and
+6 in Table 7.1):
+•
+Explain the relative location of elements in time or space. If a structural model
+of scientific articles is presented you would want to explain how the
+main parts of an article (i.e., title, abstract, introduction, method, results,
+conclusions, and discussion) and subparts (i.e., as part of the method sec-
+tion: participants, materials, procedure, etc.) are related to each other so
+that the article will reach its main goals (i.e., visibility, comprehensibility,
+replicability).
+•
+Rearrange elements and predict effects. When presenting a structural model
+of computer programs you could indicate the effects of rearranging
+particular pieces of code on the behavior and the output of programs.
+Causal models focus on how objects, events, or activities affect each other and
+help learners interpret processes, give explanations, and make predictions.

@@ -1,0 +1,83 @@
+Step 8: Analyze Cognitive Rules  237
+automaticity (i.e., they are classified as to-be-automated recurrent constitu-
+ent skills; see Table 5.2) through a learning process called strengthening (see
+Box 13.1). Part-task practice increases the fluency of final whole-task per-
+formance and helps learners pay more attention to the problem-solving,
+reasoning and decision-making aspects of learning tasks because it frees up
+processing resources; fully automated processes no longer require any con-
+scious processing. Providing many practice items that require learners to
+repeatedly apply the identified rules or perform the procedures facilitates
+strengthening. For long and/or multibranched algorithms, the identified
+rule sets or procedures are used to sequence practice items from simple to
+complex, using part-whole techniques. The identified rules and procedures
+are then used to determine suitable methods for drill and overlearning. The
+design of part-task practice is further discussed in Chapter 13, which con-
+cerns the last activity of the Ten Steps.
+Dealing With Typical Errors and Malrules
+The identification of typical errors and malrules may affect decision mak-
+ing for the design activities discussed. Regarding the design of procedural
+information, the existence of typical errors or malrules may be a reason
+to apply particular instructional methods (see Section 10.3). First, learn-
+ers’ attention should be focused on those rules or procedural steps that
+are prone to errors or mistakes. Unsolicited JIT information presentation,
+relatively slow fading of presented information, and using many divergent
+demonstrations for rules and steps that are error-prone may help here. Sec-
+ond, error recovery information should be included in the JIT information
+displays presented. This information helps learners undo or repair the unde-
+sired consequences of errors once they have been made. Finally, especially
+when malrules are at play, learners should be stimulated to critically com-
+pare and contrast the malrules they use with—demonstrations of—correct
+rules and procedural steps.
+11.4  Summary of Guidelines
+•
+If you analyze cognitive rules, then observe thinking-aloud task per-
+formers to identify IF-THEN rules and/or procedures that algorithmi-
+cally specify correct performance of recurrent task aspects.
+•
+If you conduct a rule-based analysis for recurrent skills that do not show
+a temporal order, then specify at the level of the lowest-ability learner a
+set of IF-THEN rules that describe desired task performance. Higher-
+order rules may describe how to select among several applicable rules.
+•
+If you conduct an information-processing analysis for recurrent skills
+that show a temporal order, then specify at the level of the lowest-
+ability learner a procedure that describes desired task performance.
+
+238  Step 8: Analyze Cognitive Rules
+The procedure may be presented as a flowchart with actions (in rectan-
+gles) and decisions (in hexagons).
+•
+If you analyze typical errors and malrules, then focus on behaviors
+shown by naïve learners as well as steps that are difficult, dangerous, or
+easily omitted.
+•
+If you use rules and procedures to analyze prerequisite knowledge, then
+answer for each rule or each procedural step the question ‘what knowl-
+edge is needed to correctly apply this rule or perform this step?’
+•
+If you use rules and procedures to design procedural information, then
+include them in JIT information displays and take them as a starting
+point for identifying useful demonstrations and providing corrective
+feedback on performance.
+•
+If you use rules and procedures to design part-task practice, then use
+them to specify practice items, to sequence practice items for highly
+complex algorithms, and to select methods for drill and overlearning.
+•
+If you use typical errors and malrules to design procedural information,
+then focus the learners’ attention on rules and steps that are liable to
+errors, include related error recovery information in JIT information
+displays, and ask them to critically compare and contrast correct rules
+with malrules.
+Glossary Terms
+Cognitive rule; Cognitive Task Analysis (CTA); IF-THEN rules; ­Information-
+processing analysis; Procedure; Rule-based analysis; Typical error
+
+Chapter 12
+Step 9
+Analyze Prerequisite Knowledge
+Necessity
+The analysis of prerequisite knowledge provides input for designing pro-
+cedural information. This step should only be performed if the procedural
+information is not yet specified in existing materials and if you have already
+analyzed cognitive rules in Step 8.

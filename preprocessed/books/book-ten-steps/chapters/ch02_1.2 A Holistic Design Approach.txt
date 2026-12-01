@@ -1,0 +1,125 @@
+A New Approach to Instruction  5
+and instruction and a description of the main elements of the model, that
+is, its four components and the ten steps. Finally, an overview is given of the
+structure and the contents of the book.
+1.2  A Holistic Design Approach
+A holistic design approach is the opposite of an atomistic one, in which com-
+plex contents and tasks are continually reduced to simpler or smaller ele-
+ments such as facts and simple skills. This reduction usually continues to a
+level where each of the elements can be easily transmitted to the learners
+through presentation (of facts) and/or practice (of skills). Though such an
+approach may work well if there are not very many interactions between
+the elements, it does not work well if the elements are closely interrelated.
+When this is the case, the whole is more than the sum of its parts, because it not
+only contains the elements but also the relationships between these ele-
+ments. This is the basis of the holistic approach. Holistic design approaches
+attempt to deal with complexity without losing sight of the interrelation-
+ships between the elements taught (Van Merriënboer & Kester, 2008). Using
+a holistic design approach can offer a solution for three persistent problems
+in the field of education, namely, compartmentalization, fragmentation, and
+the transfer paradox.
+Compartmentalization
+Instructional design models usually focus on one particular domain of learn-
+ing, such as the cognitive domain, the affective domain, or the psychomo-
+tor domain. A further distinction, for example in the cognitive domain, is
+the differentiation between models for declarative learning, emphasizing
+instructional methods helping learners to construct conceptual knowledge,
+and models for procedural learning, emphasizing instructional methods
+helping learners to acquire skills. This compartmentalization—the separation
+of a whole into distinct parts or categories—has had disastrous effects on
+education.
+Suppose you have to undergo surgery. Would you prefer a surgeon with
+great technical skills, but with no knowledge of the human body? Or would
+you prefer a surgeon with great knowledge of the human body, but with
+two left hands? Or would you want a surgeon with great technical skills, but
+who has a horrible bedside manner and a hostile attitude toward patients?
+Or, finally, a surgeon that has all of the knowledge, skills, and attitudes that
+were learned 35 years ago, but has not kept them up-to-date? Of course,
+your answer would be “None of the above.” You want a surgeon with up-to-
+date knowledge and skills who is cognizant of how your body functions (i.e.,
+its anatomy and physiology), is very technically dexterous, and has a good
+bedside manner. This clearly indicates that it makes little sense to distinguish
+
+6  A New Approach to Instruction
+domains of learning for professional competencies. Many complex surgical
+skills simply cannot be performed without in-depth knowledge of the struc-
+ture and working of the human body, because this allows for the necessary
+flexibility in behavior. Many skills cannot be performed in an acceptable
+fashion if they do not exhibit particular attitudes. And so forth. Holistic
+design models for complex learning therefore aim at the integration of
+declarative learning, procedural learning (including perceptual and psycho-
+motor skills), and affective learning (including the predisposition to keeping
+all of these aspects up-to-date, including patient skills). So they facilitate the
+development of an integrated knowledge base that increases the chance that
+transfer of learning occurs (Janssen-Noordman et al., 2006).
+Fragmentation
+Traditional instructional design models make use of fragmentation—the act
+or process of breaking something into small, incomplete or isolated parts—
+as their basic technique (Van Merriënboer & Dolmans, 2015). Typical of
+20th-century instructional design models is that they first analyze a chosen
+learning domain, then divide it into distinct performance and/or learning
+objectives (e.g., remembering a fact, applying a procedure, understanding
+a concept, and so forth), after which different instructional methods are
+selected for reaching each of the separate objectives (e.g., rote learning, skills
+labs, problem solving, respectively). In the training blueprint or lesson plan
+for that domain, the objectives are dealt with one at a time. For complex
+skills, each objective corresponds with one subskill or constituent skill, and
+the sequencing of the objectives naturally results in a part-task sequence.
+Thus, the learner is taught only one or a very limited number of constitu-
+ent skills at the same time. New constituent skills are gradually added, and
+it is not until the end of the instruction—if at all—that the learner has the
+opportunity to practice the whole complex skill.
+Back in the 1960s, Briggs and Naylor (1962; Naylor  & Briggs, 1963)
+reported that this approach is only suitable if little coordination of constitu-
+ent skills is required and if each of the separate constituent skills is difficult
+for the learners to acquire. The problem with this fragmented approach is
+that most complex skills or professional competencies are characterized by
+numerous interactions between the different aspects of task performance,
+with very high demands on their coordination. In the past half-century,
+overwhelming evidence has been obtained showing that breaking a com-
+plex domain or task down into a set of distinct elements or objectives, then
+teaching or training each of those objectives without taking their interac-
+tions and required coordination into account, does not work because learn-
+ers ultimately are not capable of integrating and coordinating the separate
+elements in transfer situations (e.g., Gagné & Merrill, 1990; Lim, Reiser, &
+Olina, 2009; Spector & Anderson, 2000). To facilitate transfer of learning,
+
+A New Approach to Instruction  7
+holistic design models focus on reaching highly integrated sets of objectives
+and, especially, the coordinated attainment of those objectives in real-life task
+performance.
+The Transfer Paradox
+In addition to compartmentalization and fragmentation, the use of a non-
+integrated list of specific learning objectives as the basis for instructional
+design has a third undesired effect. Logically, the designer will select instruc-
+tional methods that minimize the number of practice items required to learn
+or master something, the time-on-task spent doing this, and the learners’
+investment of effort made to reach those objectives; that is, they strive for
+efficiency. Designing and producing practice items costs time and money,
+both of which are often scarce. In addition, the learner does not have unlim-
+ited time or motivation to study (the learner, as are almost all of us, is a homo
+economicus; one who strives to minimize costs and optimize profits). Take the
+situation that learners must learn to diagnose three different types of errors
+(e1, e2, e3) in a complex technical system, such as a chemical factory. If a
+minimum of three practice items is required to learn to diagnose each error,
+one may first ask the learners to diagnose error 1, then error 2, and finally
+error 3. This leads to the following training blueprint:
+e1, e1, e1, e2, e2, e2, e3, e3, e3
+Although this ‘blocked’ practice schedule will be most efficient for reach-
+ing the three objectives, minimizing the required time-on-task and learners’
+investment of effort, it also yields low transfer of learning. The reason for
+this is that the chosen instructional method invites learners to construct
+highly specific knowledge for diagnosing each distinct error, which only
+allows them to perform in the way specified in the objectives, but not to
+performances that go beyond the given objectives. If a designer is aiming
+at transfer, and the objective is that learners can correctly diagnose as many
+errors as possible in a technical system, then it is far better to train them to
+diagnose the three errors in a random order. This leads, for example, to the
+following training blueprint:
+e3, e2, e2, e1, e3, e3, e1, e2, e1
+This ‘random’ practice schedule (also called ‘interleaving’; Birnbaum et al.,
+2013) is less efficient than the former one for reaching the three isolated
+objectives because it may increase the necessary time-on-task or the invest-
+ment of effort by the learners. It might even require four instead of three
+practice items to reach the same level of performance for each separate
+objective. But in the long run it yields much higher transfer of learning!

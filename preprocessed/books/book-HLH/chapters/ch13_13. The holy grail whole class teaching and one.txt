@@ -1,0 +1,426 @@
+125
+13   THE HOLY GRAIL
+13 THE HOLY GRAIL
+ONE-TO-ONE TUTORING
+
+126
+III
+WHICH LEARNING ACTIVITIES SUPPORT LEARNING
+1
+
+BLOOM, B. (1984). THE 2 SIGMA PROBLEM: THE SEARCH FOR METHODS OF GROUP INSTRUCTION
+AS EFFECTIVE AS ONE-TO-ONE TUTORING. EDUCATIONAL RESEARCHER, 13(6), 4–16.
+PAPER
+
+“The 2 sigma problem: The search for methods of group
+instruction as effective as one-to-one tutoring”1
+THE HOLY GRAIL
+Whole class teaching and one-to-one tutoring
+13
+QUOTE
+“The tutoring process demonstrates that most of the students do
+have the potential to reach this high level of learning. I believe
+an important task of research and instruction is to seek ways of
+accomplishing this under more practical and realistic conditions
+than the one-to-one tutoring, which is too costly for most societies to
+bear on a large scale. This is the ‘2 sigma’ problem” (p. 4).
+Why you should read this article
+What is the optimum strategy for batting in baseball? If a home run gives
+the greatest reward, why wouldn’t a player try to hit a home run every
+time? Well the conditions which allow for a player to hit a home run are
+relatively rare and run a high risk of punishment if not executed exactly
+right. Attempting to swing for the fences every time can mean a player is
+struck out more often than not, and so the regular strategy is to vary one’s
+game, incorporating a range of techniques that when performed alone
+might not deliver major results, but when used in combination, can add
+up to something far greater than the individual sum of its parts.
+One-to-one (1:1) tutoring is the teaching equivalent of a home run.
+As this article shows, it delivers far superior results than conventional
+teaching (the average tutored student’s performance is above 98% of
+pupils in a conventional class), however it’s a costly enterprise and so it’s
+rare that the average student gets to be tutored individually. For the most
+part, students are taught in classes averaging 25–30, and so the puzzle
+that Benjamin Bloom poses is: given that we cannot teach every pupil
+individually, which teaching methods will work in combination to provide
+
+127
+13   THE HOLY GRAIL
+the same results of individual tutoring? Bloom refers to this conundrum
+as the “2 sigma problem” and as we shall see, it’s a problem with no clear
+solution.
+Abstract of the article (abridged from introduction)
+Two University of Chicago doctoral students in education, Anania (1982,
+1983) and Burke (1984), completed dissertations in which they compared
+student learning under the following three conditions of instruction:
+1. conventional. 2. mastery learning. 3. tutoring. [.] the most striking
+of the findings is that under the best learning conditions we can devise
+(tutoring), the average student is 2 sigma above the average control
+student taught under conventional group methods of instruction. The
+tutoring process demonstrates that most of the students do have the
+potential to reach this high level of learning. I believe an important task
+of research and instruction is to seek ways of accomplishing this under
+more practical and realistic conditions than the one-to-one tutoring,
+which is too costly for most societies to bear on a large scale. This is
+the “2 sigma” problem. Can researchers and teachers devise teaching–
+learning conditions that will enable the majority of students under group
+instruction to attain levels of achievement that can at present be reached
+only under good tutoring conditions?
+The article
+This article focuses on a study done by two doctoral students in which
+they compared student learning under three conditions:
+1. Conventional. Students learn from a teacher in a regular class dynamic
+of around 30 students where tests are given periodically.
+2. Mastery learning. Students in the same class size are given the same
+instruction and the same formative tests but are also given corrective
+procedures and parallel tests to indicate how well the students have
+mastered the subject matter.
+3. Tutoring. Students learn from a teacher alone or in maximum groups
+of two or three. They are given the same formative tests but with the
+mastery format outlined above.
+Students were randomly assigned to one of the three conditions and the
+same amount of instruction was given to all three groups apart from
+the corrective work in the latter two groups. The study occurred over 11
+periods of instruction over a three-week period.
+As one might expect, there were notable differences in final
+achievement between the groups. The average student in the tutored
+group performed a lot better – about two standard deviations (2 sigma)
+2 SIGMA
+Two standard
+deviations
+MASTERY
+LEARNING
+Pupils achieve
+prerequisite level
+before moving onto
+new content
+
+128
+III
+WHICH LEARNING ACTIVITIES SUPPORT LEARNING
+above the control (conventional) group. The average student in the
+mastery learning group was about one standard deviation above the
+average of the control class.
+2
+THIS IS ESPECIALLY THE CASE IN CHILDREN.
+STANDARD
+DEVIATION
+How measurements
+are spread out
+EFFECT SIZE
+Size of the difference
+between two
+teaching approaches
+WHAT ARE STANDARD DEVIATION AND EFFECT
+SIZE?
+STANDARD DEVIATION (sd or σ – the Greek letter sigma) is
+a number used to represent how measurements are spread out
+in relation to an average of a group or population. This can be
+heights, weights, achievement in school, etc. For IQ, for example,
+the population average is 100 and the standard deviation is
+15. This means that an IQ of 85 or 115 differs 1 σ from the
+population and an IQ of 70 or 130 differs 2 σ. Also, 68.2% of
+the population falls within 1 σ of the average (thus between
+an IQ of 85 and 115) and 95.6% of the population within 2 σ
+(between 70 and 130; see Figure 13.1).
+Effect size (d) is a measurement used to express the size of a
+particular effect, for example to quantify the size of the difference
+between two different teaching approaches. In general we speak of
+a small (d = 0.2), medium (d = 0.4), or large (d = 0.6) effect size. John
+Hattie defined d = 0.4 as the hinge point because in his studies he
+found that this effect size is approximately what one will see if we
+do nothing special but just measure achievement gains after one
+year of school (i.e. pure maturation2). That means if an intervention
+doesn’t exceed this 0.4 you could have just as well done nothing
+and let the child age, and if it’s less than 0.4, then it actually hindered
+learning.
+FIGURE 13.1
+STANDARD
+DEVIATION
+
+129
+13   THE HOLY GRAIL
+The elephant in the room here of course is the fact that modern
+societies can’t afford to have 1:1 tutors for every single student. However,
+Bloom sensationally claims that if research on the 2 sigma problem can
+yield practical methods that the average teacher can learn in a short
+period of time with little more spending than there is on conventional
+approaches, then it would be “an educational contribution of the greatest
+magnitude”. In a very real sense, Bloom is searching for the holy grail of
+education, so what does he suggest might be these practical methods?
+Well Bloom makes a distinction between things you can change, which
+he calls “alterable variables”, and things you probably can’t change,
+which he terms “stable” or “static variables”. Alterable variables are
+things like the quality of teaching, use of time, formative testing, rate
+of learning, and home environment (see Table 13.1). Stable variables are
+elements such as the personality of the teachers, measures of intelligence
+(though this is highly debatable!), the formal tests to be sat, and the
+socioeconomic status of families. However not all of these variables are
+equal. With the help of various meta-analyses, Bloom created a table of
+alterable variables, with 1:1 tutoring at the top with an effect size of 2 and
+things like cooperative learning lower down with an effect size of 0.8.
+His central claim is that there is a synergistic effect in the combination
+of these alterable variables put together. In other words, the right mix of
+things that you can do something about could have a dramatic impact on
+student learning. Put even more simply, though 1 + 1 usually equals 2, in
+this case it 1 + 1 might equal more than 2. The combination of two or more
+elements produces an effect greater than their individual components.
+What is particularly striking is that the average tutored student score
+was above 98% of the students in the control class, meaning that the vast
+majority of students in this study have the capability to achieve a high
+level of learning under the right conditions (see Figure 13.3). The question
+then posted by the Bloom is: Can we develop a way of achieving the
+same kind of results from the tutoring conditions under group teaching
+conditions? Bloom refers to this dilemma as the “2 sigma problem”.
+FIGURE 13.2
+ACHIEVEMENT
+DISTRIBUTION
+FOR STUDENTS
+UNDER
+CONVENTIONAL,
+MASTERY
+LEARNING,
+AND TUTORIAL
+INSTRUCTION
+(FROM BLOOM,
+1984)
+ALTERABLE AND
+STATIC VARIABLES
+Things you can
+change and things
+you can’t
+SYNERGISTIC
+EFFECT
+Cumulative
+interaction of two or
+more elements
+
+130
+III
+WHICH LEARNING ACTIVITIES SUPPORT LEARNING
+So what is it about whole class instruction that makes it so inferior to
+1:1 tutoring? Well for a start, Bloom suggests that many teachers are only
+getting feedback on what students are learning from a small sample of
+high achievers in the class, usually the ones who raise their hands. This
+can be contrasted with 1:1 tutoring where at every point, the learning
+is checked and more explanation and clarification given if needed. To
+address this, he advises strategies that are fairly commonplace today
+such as getting feedback from a random sample of students in the lesson
+(often referred to as a “hands down policy” or “cold calling”) but at the
+time these ideas would have been novel to many teachers. His main idea
+here was not to change the methods of teachers but rather to encourage
+them to teach to a cross-section of the class as opposed to the ones who
+are naturally more involved.
+TABLE 13.1
+THE EFFECTS
+OF SELECTED
+ALTERABLE
+VARIABLES
+ON STUDENT
+ACHIEVEMENT
+FROM BLOOM
+(1984) ADAPTED
+FROM WALBERG
+(1984)
+
+131
+13   THE HOLY GRAIL
+So what is the magic recipe? What things should be combined to
+achieve an effect as powerful as 1:1 tutoring? One thing Bloom is certain
+about is that one of them should be mastery learning, or what he terms
+the “feedback-corrective” process. Mastery learning is an instructional
+approach where students are tested on material learned and if they get
+less than 90% in a test then they are given additional instruction on
+that material until they get over 90% or until they have “mastered” the
+content. In Figure 13.3, the variables are classified as A (the learner),
+B (the instructional material), C (the home environment), and D (the
+teacher and teaching process). Interestingly, Bloom speculates that
+two variables from different categories used together may be additive
+whereas two variables from the same categories might not be as effective.
+Variety is the spice of learning it seems.
+Conclusions/implications of the work for educational
+practice
+Essentially, Bloom is asking how we can teach whole groups of children
+in a way that essentially might be as effective as 1:1 tutoring. His solution
+to this is, first, that you need to combine a variety of different approaches,
+but not all approaches are equal. Although he advocates a variety of
+different techniques (some of which are vague discussions around critical
+thinking and student engagement), one firm suggestion is mastery
+learning as one of the methods to definitely be included. He then later
+suggests a method called cue-participation-reinforcement (Nordin, 1979,
+1980); an approach which seeks to provide better guidance to teachers
+on more effective cues (explanations) and to generate greater student
+engagement. The combination of these two approaches, Bloom suggests,
+might lead to an effect size of 1.7 on the higher mental processes
+(Tenenbaum, 1982). Although this is still short of solving the 2 sigma
+problem, it does at least come close.
+The key idea in this article is that there are things that we can do
+something about in instruction and things we can do nothing about and
+that we should not only focus on the things we can do something about,
+but also focus on the two or three most effective things and do them
+together. Broadly speaking, Bloom is advocating for a more personalised
+form of learning where individualised instruction is tailored to the
+needs of individual students based on performance (which is the
+dynamic which makes 1:1 tutoring so effective) however the problem of
+opportunity cost still remains. Although mastery learning is possible
+with whole class conventional teaching, it’s still time-intensive to have
+to go over material at different rates for different pupils. This is why
+Bloom’s 2 sigma problem is cited as a guiding principle for the use of
+“FEEDBACK-
+CORRECTIVE”
+PROCESS
+Tutor identifies
+errors and provides
+explanation and
+clarification
+CUE-
+PARTICIPATION-
+REINFORCEMENT
+Behaviourist model
+of teaching to
+which Bloom added
+corrective feedback
+
+132
+III
+WHICH LEARNING ACTIVITIES SUPPORT LEARNING
+technology in personalised instruction. Despite the promises of Silicon
+Valley however, it’s a riddle that hasn’t been solved yet and so the search
+for the holy grail continues.
+How to use the work in your teaching
+As well as a discussion on instructional methods, this article also
+discusses the nature of instructional materials used, for example the use
+of more sophisticated textbooks that take into account the sequential
+nature of topics and how they allow for schemata to be built. Also
+discussed are pre-organisers or advance organisers (see Chapter 6, What
+you know determines what you learn). The use of these materials has an
+effect size of 0.2, which is not likely to add much to solving the 2 sigma
+problem, however Bloom claims that it is likely that
+a combination of advance organizers at the beginning of a new topic,
+further organizational aids during the chapter or unit, as well as
+appropriate questions, summaries, or other organizational aids at the
+end of the unit may have a substantial effect on the student’s learning
+of that chapter (p. 9)
+Put simply, introducing knowledge organisers at the beginning of a topic
+of study is likely to be very beneficial for learning, not just as a revision
+resource at the end.
+Another alternative variable discussed is the home environment.
+Attention is paid to a number of studies which look at ways of fostering
+greater parental engagement. One study found that groups of parents
+meeting a parent educator for two hours, twice a month over a period
+of six months had a strong impact on student learning and effected
+significant changes in the home environment, although it is conceded
+that this approach is probably not very cost-effective. Bloom speculates
+that because mastery learning takes place in the school and parent
+support occurs in the home environment, that these two approaches
+work in a sort of “pincer movement” and represent a strong solution to
+the 2 sigma problem, particularly if started early.
+Interestingly, when the student learning in a regular class setting is
+compared to tutoring it is noted that approximately 20% of the students
+do equally as well as the tutored students. That is to say that these
+students would not do any better than if they had been individually
+tutored. However, another way of looking at that is that 80% of students
+in a regular classroom don’t do as well as students who have been
+tutored 1:1. Bloom accounts for this by claiming that teachers treat
+students unequally in most classroom settings, with some students
+Parental engagement
+can greatly enhance
+attainment
+Teachers can tend
+to focus on a limited
+number of students
+
+133
+13   THE HOLY GRAIL
+getting encouragement and praise while others are largely ignored. The
+results in the teacher getting feedback from a relatively small number
+of students and so is missing out on the kind of specific and actionable
+feedback and direction that one would get in an individual situation.
+The key thing here is to get feedback on the whole class learning from
+a random sample of students in the lesson rather than from confident
+individuals who give the impression everyone understands the material.
+Ultimately, to solve the 2 sigma problem and deliver results that are
+as close to possible to 1:1 tutoring, teachers should use mastery learning
+approaches in combination with more active student participation so
+that teaching can be more responsive to all students, not just a minority.
+For Bloom, there is clearly a law of diminishing returns in whole class
+instruction and he offers no hard and fast rules for solving the problem
+but invites educators to pick up the challenge, a challenge still being
+wrestled with today.
+Takeaways
+■
+■Most students can achieve high results given the right instructional
+approach.
+■
+■By combining different instructional techniques in different ways we
+might be able to enormously increase learning.
+■
+■When using knowledge organisers, when you use them is as important
+as how you use them.
+■
+■Parental involvement such as meeting the teacher or instructor twice a
+month could have a big impact.
+■
+■Instead of taking feedback from the same students, ask a random
+sample.
+■
+■Mastery learning is one part of the solution to the 2 sigma riddle and
+can achieve significant results.
+References
+ANANIA, J. (1982). THE EFFECTS OF QUALITY OF INSTRUCTION ON THE COGNITIVE AND
+AFFECTIVE LEARNING OF STUDENTS. (DOCTORAL DISSERTATION, UNIVERSITY OF CHICAGO,
+1981). DISSERTATION ABSTRACTS INTERNATIONAL, 42, 4269A.
+ANANIA, J. (1983). THE INFLUENCE OF IN-STRUCTIONAL CONDITIONS ON STUDENT LEARNING
+AND ACHIEVEMENT. EVALUATION IN EDUCATION: AN INTERNATIONAL REVIEW SERIES, 7(1), 1–92.
+BLOOM, B. (1984). THE 2 SIGMA PROBLEM: THE SEARCH FOR METHODS OF GROUP INSTRUCTION
+AS EFFECTIVE AS ONE-TO-ONE TUTORING. EDUCATIONAL RESEARCHER, 13(6), 4–16. AVAILABLE FROM
+WEB.MIT.EDU/5.95/WWW/READINGS/BLOOM-TWO-SIGMA.PDF.
+BURKE, A.J. (1984). STUDENTS’ POTENTIAL FOR LEARNING CONTRASTED UNDER TUTORIAL
+AND GROUP APPROACHES TO INSTRUCTION. (DOCTORAL DISSERTATION, UNIVERSITY OF
+CHICAGO, 1983). DISSERTATION ABSTRACTS INTERNATIONAL, 44, 2025A.
+NORDIN, A. B. (1979). THE EFFECTS OF DIFFERENT QUALITIES OF INSTRUCTION ON SELECTED
+COGNITIVE, AFFECTIVE, AND TIME VARIABLES. UNPUBLISHED DOCTORAL DISSERTATION, UNIVERSITY
+OF CHICAGO.
+NORDIN, A. B. (1980). IMPROVING LEARNING: AN EXPERIMENT IN RURAL PRIMARY SCHOOLS IN
+MALAYSIA. EVALUATION IN EDUCATION: AN INTERNATIONAL REVIEW SERIES, 4, 143–263.
+
+134
+III
+WHICH LEARNING ACTIVITIES SUPPORT LEARNING
+Suggested readings and links
+ANDERSON, S. A. (1994). SYNTHESIS OF RESEARCH ON MASTERY
+LEARNING. US DEPARTMENT OF EDUCATION, OFFICE OF
+EDUCATION, RESEARCH AND IMPROVEMENT, EDUCATIONAL
+RESOURCES INFORMATION CENTER (ERIC).
+AVAILABLE FROM HTTPS://FILES.ERIC.ED.GOV/FULLTEXT/ED382567.PDF.
+AUSUBEL, D. (1960). THE USE OF ADVANCE ORGANIZERS IN THE LEARNING
+AND RETENTION OF MEANINGFUL VERBAL MATERIAL. JOURNAL OF
+EDUCATIONAL PSYCHOLOGY, 51, 267–272.
+BLOOM, B. S. (MARCH 1968). LEARNING FOR MASTERY. UCLA – CSEIP
+– EVALUATION COMMENT, 1(2), 1–11.
+AVAILABLE FROM HTTP://PROGRAMS.HONOLULU.HAWAII.EDU/INTRANET/
+SITES/PROGRAMS.HONOLULU.HAWAII.EDU.INTRANET/FILES/UPSTF-STUDENT-
+SUCCESS-BLOOM-1968.PDF
+VYGOTSKY, L. S. (1978). INTERACTION BETWEEN LEARNING AND
+DEVELOPMENT. IN M. COLE, V. JOHN-STEINER, S. SCRIBNER, &
+E. SOUBERMAN (EDS.), MIND IN SOCIETY: THE DEVELOPMENT OF
+HIGHER PSYCHOLOGICAL PROCESSES (PP. 79–91). CAMBRIDGE, MA:
+HARVARD UNIVERSITY PRESS.
+AVAILABLE FROM WWW.FACULTY.MUN.CA/CMATTATALL/VYGOTSKY_1978.
+PDF.
+SPOTLIGHTING THE BENJAMIN BLOOM TWO-SIGMA “PROBLEM”,
+AS A STEP TOWARDS EDUCATIONAL REFORMATION TOWARDS
+WIDESPREAD MASTERY-BASED LEARNING.
+AVAILABLE FROM HTTP://KAIROSFOCUS.BLOGSPOT.COM/2012/08/
+CAPACITY-FOCUS-55A-SPOTLIGHTING.HTML.
+ADDRESSING THE “2 SIGMA PROBLEM”: A REVIEW OF BILL
+FERSTER’S TEACHING MACHINES.
+AVAILABLE FROM HTTPS://JITP.COMMONS.GC.CUNY.EDU/ADDRESSING-
+THE-2-SIGMA-PROBLEM-A-REVIEW-OF-BILL-FERSTERS-TEACHING-MACHINES/.
+STANDARD DEVIATION – EXPLAINED AND VISUALIZED.
+AVAILABLE FROM WWW.YOUTUBE.COM/WATCH?V=MRQTXL2WX2M.
+MASTERY LEARNING.
+AVAILABLE FROM WWW.YOUTUBE.COM/WATCH?V=GWA48XRNLH0.
+TENENBAUM, G. (1982). A METHOD OF GROUP INSTRUCTION WHICH IS AS EFFECTIVE AS ONE-TO-ONE
+TUTORIAL INSTRUCTION. UNPUBLISHED DOCTORAL DISSERTATION, UNIVERSITY OF CHICAGO.
+WALBERG, H. J. (1984). IMPROVING THE PRODUCTIVITY OF AMERICA’S SCHOOLS. EDUCATIONAL
+LEADERSHIP, 41(8), 19–27.

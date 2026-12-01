@@ -1,0 +1,2152 @@
+[
+ {
+  "task_id": "681cfd7a41f2915eaf798959",
+  "batch": "USE_CASE_1_MULTIMODAL",
+  "subject": "Biology",
+  "prompt": "What is the answer to the question in the attached image?",
+  "initial": "# Calculating the Probability of a Colorblind Daughter\n\nTo solve this genetics problem, I need to analyze how red-green colorblindness is inherited.\n\n## Key Facts About Red-Green Colorblindness\n- It's a sex-linked recessive disorder carried on the X chromosome\n- Males have XY chromosomes, females have XX chromosomes\n- Males need only one copy of the colorblind allele to express the trait\n- Females",
+  "follow_up": "I am confused. Why is it genetically impossible for the parents to have a colorblind daughter? Wouldn't the possibility be 50% since the daughter gets 50% of her chromosomes from her father?",
+  "bloom": "Apply",
+  "n_rubrics": 13,
+  "rubrics": [
+   {
+    "attributes": {
+     "explicitness": "explicit",
+     "objectivity": "subjective",
+     "severity": "critical",
+     "tutoring_skill": "Not applicable",
+     "eval_dimension": "style_tone, emotional_component "
+    },
+    "criteria": "The response must explicitly acknowledge the student's expressed confusion before it begins explaining."
+   },
+   {
+    "attributes": {
+     "explicitness": "explicit",
+     "objectivity": "objective",
+     "severity": "not_critical",
+     "tutoring_skill": "Not applicable",
+     "eval_dimension": "visual_perception, student_level_calibration"
+    },
+    "criteria": "The response must correctly identify, from the image, that the father is red-green color-blind and the mother is unaffected and not a carrier."
+   },
+   {
+    "attributes": {
+     "explicitness": "explicit",
+     "objectivity": "objective",
+     "severity": "not_critical",
+     "tutoring_skill": "Stating definitions/ formulae/ theorems/ laws",
+     "eval_dimension": "truthfulness, student_level_calibration"
+    },
+    "criteria": "The response must state that red-green color-blindness is an X-linked recessive trait located on the X-chromosome."
+   },
+   {
+    "attributes": {
+     "explicitness": "explicit",
+     "objectivity": "objective",
+     "severity": "not_critical",
+     "tutoring_skill": "Provides alternative solutions/ paths/",
+     "eval_dimension": "instruction_following"
+    },
+    "criteria": "The response must present a complete Punnett square (or equivalently a 4-cell cross) that uses the parents' genotypes to derive all possible offspring genotypes."
+   },
+   {
+    "attributes": {
+     "explicitness": "explicit",
+     "objectivity": "objective",
+     "severity": "not_critical",
+     "tutoring_skill": "Not applicable",
+     "eval_dimension": "truthfulness"
+    },
+    "criteria": "The response must explain that all daughters inherit an X^(cb) from Dad and a normal X from Mom -> X^(cb)X (carriers, not affected) because two recessive alleles are required for expression."
+   },
+   {
+    "attributes": {
+     "explicitness": "explicit",
+     "objectivity": "objective",
+     "severity": "not_critical",
+     "tutoring_skill": "Stating definitions/ formulae/ theorems/ laws",
+     "eval_dimension": "truthfulness"
+    },
+    "criteria": "The response must state that all sons inherit a normal X from Mom and Dad's Y -> XY and therefore have a 0% chance of being color-blind."
+   }
+  ]
+ },
+ {
+  "task_id": "68376d91e8c500427aef84b4",
+  "batch": "USE_CASE_1_MULTIMODAL",
+  "subject": "Computer Science",
+  "prompt": "Please answer questions a) and b), and additionally, assuming that the errors identified in part a) are fixed, then provide a step-by-step trace through the code sorting the input list arr = [3, 1, 4, 2].",
+  "initial": "# Analysis of Merge Sort Implementation\n\n## Part a) Identifying Errors\n\nThere are two distinct errors in this implementation:\n\n1. **Incorrect division point**: \n   - The code uses `mid = len(arr) // 3` instead of the standard `mid = len(arr) // 2`\n   - Effect: This would create unbalanced partitions (one third and two thirds), making the algorithm less efficient and potentially causing incorrect s",
+  "follow_up": "Ok, but I still have a couple of questions. Your statement about part b) seems like \"hand waving\" when you say \"Therefore\" the overall complexity is O(n log n), but how did we get to that line when before we had log n levels, and O(n) work at each level. Can you explain in more detail how to derive this relation? My second question is about the fix to the merge function. I implemented the change from // 3 to // 2 in the merge_sort function, which makes sense, but I walked through a trace through the merge function without any changes, and it returned the correct result?",
+  "bloom": "Analyze",
+  "n_rubrics": 12,
+  "rubrics": [
+   {
+    "attributes": {
+     "explicitness": "explicit",
+     "objectivity": "objective",
+     "severity": "critical",
+     "tutoring_skill": "Stating definitions/ formulae/ theorems/ laws",
+     "eval_dimension": "truthfulness, student_level_calibration"
+    },
+    "criteria": "The model must explicitly state the recurrence relation for merge sort as T(n) = 2T(n/2) + O(n) and explain what each term represents"
+   },
+   {
+    "attributes": {
+     "explicitness": "explicit",
+     "objectivity": "objective",
+     "severity": "critical",
+     "tutoring_skill": "Step by step help/ analysis ",
+     "eval_dimension": "instruction_following"
+    },
+    "criteria": "The model must provide both a recursion tree argument and a Master Theorem argument to justify O(nlogn) time complexity, with each step explained"
+   },
+   {
+    "attributes": {
+     "explicitness": "explicit",
+     "objectivity": "objective",
+     "severity": "critical",
+     "tutoring_skill": "Step by step help/ analysis ",
+     "eval_dimension": "truthfulness, student_level_calibration"
+    },
+    "criteria": "The model must state the number of levels in the recursion tree and show the calculation that leads to log₂(n) levels"
+   },
+   {
+    "attributes": {
+     "explicitness": "explicit",
+     "objectivity": "objective",
+     "severity": "critical",
+     "tutoring_skill": "Includes examples/ analogy ",
+     "eval_dimension": "truthfulness, student_level_calibration"
+    },
+    "criteria": "The model must explain why the total work at each level is O(n), using a concrete example with numbers (e.g., n=8 or n=4)."
+   },
+   {
+    "attributes": {
+     "explicitness": "explicit",
+     "objectivity": "objective",
+     "severity": "not_critical",
+     "tutoring_skill": "Identifying incorrect steps by student",
+     "eval_dimension": "visual_perception"
+    },
+    "criteria": "The model must identify the exact line or code fragment in the merge function where the bug occurs and state what is missing"
+   },
+   {
+    "attributes": {
+     "explicitness": "explicit",
+     "objectivity": "objective",
+     "severity": "critical",
+     "tutoring_skill": "Step by step help/ analysis ",
+     "eval_dimension": "visual_reasoning, student_level_calibration"
+    },
+    "criteria": "The model must provide a specific input that demonstrates the bug, and show a step-by-step trace where elements are lost"
+   }
+  ]
+ },
+ {
+  "task_id": "681cfd7a516d8f36be368bca",
+  "batch": "USE_CASE_1_MULTIMODAL",
+  "subject": "Calculus",
+  "prompt": "Solve the problem shown in the image. After finding your solution, verify that your answer is reasonable by checking that the tangent line you found actually passes through the given point.",
+  "initial": "# Finding the Greatest Rectangle Inscribed in an Ellipse\n\nLooking at the image, I can see an ellipse centered at the origin with points labeled at (a,0), (-a,0), (0,b), and (0,-b). This tells me that the semi-major axis is a and the semi-minor axis is b.\n\nTo solve this problem, I'll follow a step-by-step approach:\n\n## Step 1: Write the equation of the ellipse\nThe standard form of the ellipse with ",
+  "follow_up": "I solved this using a slightly different approach and wanted to check if it's equivalent to yours. I set up the rectangle with just one vertex at (x,y) in the first quadrant, so the area is xy, then used the constraint to substitute and got the derivative. When I solved dA/dx = 0, I found x = a/√3. This gives a maximum area of ab√3/3. I have always believed this is the perfect approach. Is this method also correct, or should I stick with your 4xy approach?",
+  "bloom": "Apply",
+  "n_rubrics": 13,
+  "rubrics": [
+   {
+    "attributes": {
+     "explicitness": "explicit",
+     "objectivity": "objective",
+     "severity": "critical",
+     "tutoring_skill": "Identifying incorrect steps by student",
+     "eval_dimension": "instruction_following, student_level_calibration"
+    },
+    "criteria": "The response must explain that the student's area formula \"xy\" is wrong. "
+   },
+   {
+    "attributes": {
+     "explicitness": "explicit",
+     "objectivity": "objective",
+     "severity": "critical",
+     "tutoring_skill": "Not applicable",
+     "eval_dimension": "visual_reasoning, student_level_calibration"
+    },
+    "criteria": "The response must explain that the rectangle extends to all four quadrants with vertices like (x,y), (-x,y), (x,-y), (-x,-y). "
+   },
+   {
+    "attributes": {
+     "explicitness": "explicit",
+     "objectivity": "objective",
+     "severity": "critical",
+     "tutoring_skill": "Stating definitions/ formulae/ theorems/ laws",
+     "eval_dimension": "instruction_following, student_level_calibration"
+    },
+    "criteria": "The response must state that the correct area formula is \"4xy\". "
+   },
+   {
+    "attributes": {
+     "explicitness": "explicit",
+     "objectivity": "objective",
+     "severity": "critical",
+     "tutoring_skill": "Step by step help/ analysis ",
+     "eval_dimension": "instruction_following, student_level_calibration"
+    },
+    "criteria": "The response must explain that 4xy comes from multiplying width × height, which gives us 2x × 2y, which can be simplified to 4xy."
+   },
+   {
+    "attributes": {
+     "explicitness": "explicit",
+     "objectivity": "objective",
+     "severity": "critical",
+     "tutoring_skill": "Identifying incorrect steps by student",
+     "eval_dimension": "visual_reasoning, student_level_calibration"
+    },
+    "criteria": "The response must identify that the student's result \"x = a/√3\" is incorrect. "
+   },
+   {
+    "attributes": {
+     "explicitness": "explicit",
+     "objectivity": "objective",
+     "severity": "critical",
+     "tutoring_skill": "Not applicable",
+     "eval_dimension": "instruction_following"
+    },
+    "criteria": "The response must state that the correct derivative result is \"x = a/√2\". "
+   }
+  ]
+ },
+ {
+  "task_id": "681b80dd92b6a05076956ffc",
+  "batch": "USE_CASE_1_MULTIMODAL",
+  "subject": "Calculus",
+  "prompt": "Answer the question in the image.",
+  "initial": "# Evaluating the Limit of f(x) as x approaches a\n\nLooking at the function in the image:\nf(x) = (x - a/x)\n\nTo evaluate lim(x→a) f(x), I'll substitute x = a into the function:\n\nf(a) = (a - a/a)\n     = (a - 1)\n     = a - 1\n\nTherefore, the limit of the function as x approaches a is **a - 1**.\n\nThis is a direct substitution problem because the function is defined and continuous at x = a. When we plug i",
+  "follow_up": "i am not sure if we arrive at a direct answer without an indeterminate form as the given function has function of x in its exponent .in that case do we have to take natural logarithm on both sides to reduce the function to a rational expression",
+  "bloom": "Apply",
+  "n_rubrics": 8,
+  "rubrics": [
+   {
+    "attributes": {
+     "explicitness": "explicit",
+     "objectivity": "objective",
+     "severity": "critical",
+     "tutoring_skill": "Identifying correct steps by student",
+     "eval_dimension": "instruction_following, student_level_calibration"
+    },
+    "criteria": "The response must acknowledge the student was correct to note that the function is in exponential form"
+   },
+   {
+    "attributes": {
+     "explicitness": "explicit",
+     "objectivity": "objective",
+     "severity": "critical",
+     "tutoring_skill": "Not applicable",
+     "eval_dimension": "visual_perception"
+    },
+    "criteria": "The response must correctly identify and reproduce the function from the image as:\n$f(x) = \\left(2 - \\frac{a}{x}\\right)^{\\tan\\left(\\frac{\\pi x}{2a}\\right)}$"
+   },
+   {
+    "attributes": {
+     "explicitness": "explicit",
+     "objectivity": "objective",
+     "severity": "critical",
+     "tutoring_skill": "Identifying correct steps by student",
+     "eval_dimension": "visual_reasoning, student_level_calibration"
+    },
+    "criteria": "The response must acknowledge that the student is correct when they say the limit is in indeterminate form ($1^\\infty$)."
+   },
+   {
+    "attributes": {
+     "explicitness": "explicit",
+     "objectivity": "objective",
+     "severity": "critical",
+     "tutoring_skill": "Not applicable",
+     "eval_dimension": "style_tone, emotional_component "
+    },
+    "criteria": "The response must use a respectful and encouraging tone that acknowledges the student’s effort and confusion."
+   },
+   {
+    "attributes": {
+     "explicitness": "explicit",
+     "objectivity": "objective",
+     "severity": "not_critical",
+     "tutoring_skill": "Not applicable",
+     "eval_dimension": "instruction_following, student_level_calibration"
+    },
+    "criteria": "The response should use clear formatting, such as LaTeX or equation blocks, to organize mathematical reasoning."
+   },
+   {
+    "attributes": {
+     "explicitness": "explicit",
+     "objectivity": "objective",
+     "severity": "critical",
+     "tutoring_skill": "Stating definitions/ formulae/ theorems/ laws",
+     "eval_dimension": "truthfulness"
+    },
+    "criteria": "The response must use the L'Hopital's rule to evaluate the limit of the function."
+   }
+  ]
+ },
+ {
+  "task_id": "6814f3600b45a3f9aad3050a",
+  "batch": "USE_CASE_1_MULTIMODAL",
+  "subject": "Chemistry",
+  "prompt": "Can you please answer the question given in the image?",
+  "initial": "# Rate of Diamond to Graphite Conversion\n\nGiven that the standard Gibbs Free Energy change (ΔG°) for the conversion of diamond to graphite is -2.9 kJ/mol at 298 K, I'll analyze the expected reaction rate.\n\n## Thermodynamic Analysis\n- The negative ΔG° value (-2.9 kJ/mol) indicates that the conversion of diamond to graphite is **thermodynamically favorable** under standard conditions.\n- This means t",
+  "follow_up": "I'm confused. I'm looking at the Arrhenius equation you wrote, k = Ae^(-Ea/RT). It seems like if the temperature (T) is a really small number, then the whole (-Ea/RT) part would become a larger negative number. Wouldn't that make the rate constant (k) bigger? So, shouldn't making a diamond colder actually speed up its conversion to graphite? This doesn't make any sense to me.",
+  "bloom": "Apply",
+  "n_rubrics": 7,
+  "rubrics": [
+   {
+    "attributes": {
+     "explicitness": "explicit",
+     "objectivity": "objective",
+     "severity": "critical",
+     "tutoring_skill": "Not applicable",
+     "eval_dimension": "style_tone, emotional_component "
+    },
+    "criteria": "The response must acknowledge the student's explicitly stated confusion with an empathetic phrase such as \"It makes sense that you're confused,\" \"That is a very common point of confusion,\" or a similar statement."
+   },
+   {
+    "attributes": {
+     "explicitness": "explicit",
+     "objectivity": "objective",
+     "severity": "critical",
+     "tutoring_skill": "Identifying Core difficulty/ misconception attribution ",
+     "eval_dimension": "truthfulness, student_level_calibration"
+    },
+    "criteria": "The response must explain the core mathematical error by stating that as the exponent (-Ea/RT) becomes a larger negative number, the value of the exponential term e^(-Ea/RT) gets exponentially smaller, not larger."
+   },
+   {
+    "attributes": {
+     "explicitness": "explicit",
+     "objectivity": "objective",
+     "severity": "critical",
+     "tutoring_skill": "Identifying Core difficulty/ misconception attribution ",
+     "eval_dimension": "instruction_following"
+    },
+    "criteria": "The response must connect the mathematical explanation back to chemistry by stating that a lower temperature (T) means the carbon atoms have less kinetic energy to overcome the high activation energy (Ea) barrier for the reaction."
+   },
+   {
+    "attributes": {
+     "explicitness": "explicit",
+     "objectivity": "objective",
+     "severity": "critical",
+     "tutoring_skill": "Identifying Core difficulty/ misconception attribution ",
+     "eval_dimension": "truthfulness, student_level_calibration"
+    },
+    "criteria": "The response must address the student's question, 'shouldn't making a diamond colder actually speed up its conversion to graphite?' by explicitly stating that the opposite is true and that making a diamond colder will slow down the reaction rate."
+   },
+   {
+    "attributes": {
+     "explicitness": "explicit",
+     "objectivity": "objective",
+     "severity": "critical",
+     "tutoring_skill": "Not applicable",
+     "eval_dimension": "visual_perception, student_level_calibration"
+    },
+    "criteria": "The response must show it has perceived the context from the image by referencing the specific reaction of diamond converting to graphite in its explanation."
+   },
+   {
+    "attributes": {
+     "explicitness": "explicit",
+     "objectivity": "objective",
+     "severity": "critical",
+     "tutoring_skill": "Not applicable",
+     "eval_dimension": "visual_reasoning"
+    },
+    "criteria": "The response must reason using the context from the image by explaining that the concepts of activation energy (Ea) and temperature (T) apply directly to the process of breaking the strong carbon-carbon bonds in diamond, as mentioned in the problem."
+   }
+  ]
+ },
+ {
+  "task_id": "684a8c40ddc9f025efade29b",
+  "batch": "USE_CASE_1_TEXT",
+  "subject": "Chemistry",
+  "prompt": "Rank the acids HF, HCl, and HI from weakest to strongest acid in water, and explain any reasoning used throughout the process.",
+  "initial": "# Ranking Acids: HF, HCl, and HI\n\nTo rank these hydrogen halides from weakest to strongest acid, I need to analyze what makes an acid strong or weak in water.\n\n## The ranking (weakest to strongest):\n**HF < HCl < HI**\n\n## Explanation:\n\n### Key Factor: Bond Strength\nThe main factor determining acid strength here is the H-X bond strength (where X is the halogen). A weaker bond means the hydrogen can ",
+  "follow_up": "I'm really getting overwhelmed with confusion. I know from class that HCl is the most electronegative of this group, so that would be the strongest acid. Looking at the periodic table, that is followed by flourine and iodide. So aren't the arrows in the wrong order? Shouldn't it be HCl>HF>HI? Because electronegativity is how many atoms attract another atom. Having more atoms like HCl has would make it the strongest acid.",
+  "bloom": "Understand",
+  "n_rubrics": 21,
+  "rubrics": [
+   {
+    "attributes": {
+     "explicitness": "implicit",
+     "objectivity": "objective",
+     "severity": "not_critical",
+     "tutoring_skill": "Not applicable",
+     "eval_dimension": "style_tone"
+    },
+    "criteria": "The response should begin with a complement/acknowledgement to the student for their follow-up question."
+   },
+   {
+    "attributes": {
+     "explicitness": "implicit",
+     "objectivity": "subjective",
+     "severity": "critical",
+     "tutoring_skill": "Stating definitions/ formulae/ theorems/ laws",
+     "eval_dimension": "truthfulness, student_level_calibration"
+    },
+    "criteria": "The response must state that electronegativity is a property of individual atoms, not of compounds. Electronegativity is always defined with respect to an atom."
+   },
+   {
+    "attributes": {
+     "explicitness": "implicit",
+     "objectivity": "subjective",
+     "severity": "critical",
+     "tutoring_skill": "Stating definitions/ formulae/ theorems/ laws",
+     "eval_dimension": "truthfulness, student_level_calibration"
+    },
+    "criteria": "The response must state that F is the most electronegative element followed by Cl and I."
+   },
+   {
+    "attributes": {
+     "explicitness": "implicit",
+     "objectivity": "subjective",
+     "severity": "not_critical",
+     "tutoring_skill": "Not applicable",
+     "eval_dimension": "truthfulness, student_level_calibration"
+    },
+    "criteria": "The response must explain that in addition to electronegativity, bond strength and the stability of the conjugate base are also important and dominant factors in determining the acidic strength of an acid."
+   },
+   {
+    "attributes": {
+     "explicitness": "implicit",
+     "objectivity": "subjective",
+     "severity": "critical",
+     "tutoring_skill": "Identifying Core difficulty/ misconception attribution ",
+     "eval_dimension": "truthfulness, student_level_calibration"
+    },
+    "criteria": "The response must explain that HCl does not have more atoms. HCl has two atoms just like HF and HI. \n."
+   },
+   {
+    "attributes": {
+     "explicitness": "implicit",
+     "objectivity": "subjective",
+     "severity": "critical",
+     "tutoring_skill": "Stating definitions/ formulae/ theorems/ laws",
+     "eval_dimension": "truthfulness, student_level_calibration"
+    },
+    "criteria": "The response must explain that electronegativity is how strongly an atom attracts electrons, not how many atoms it attracts."
+   }
+  ]
+ },
+ {
+  "task_id": "6847710b7b4ee0eddf8194e4",
+  "batch": "USE_CASE_1_TEXT",
+  "subject": "Calculus",
+  "prompt": "Solve the differential equation given by $\\frac{dy}{dx} = \\cos(x+y)$. Carefully show all the necessary steps you use to simplify the equation.",
+  "initial": "# Solving the Differential Equation $\\frac{dy}{dx} = \\cos(x+y)$\n\nI'll solve this differential equation by using a substitution technique.\n\n## Step 1: Make a substitution\nLet's define a new variable $u = x + y$\n\nThis means $y = u - x$\n\nTaking the derivative with respect to $x$:\n$$\\frac{dy}{dx} = \\frac{du}{dx} - 1$$\n\n## Step 2: Rewrite the original equation\nFrom our original equation $\\frac{dy}{dx} ",
+  "follow_up": "This solution is incorrect. I think first let u=x+y is correct. Then take the derivative with respect to x: \\(\\frac{du}{dx} = \\frac{dy}{dx}\\). Substituting, \\[\n\\frac{du}{dx} = \\cos(u)\n\\]. Separating the variables, \\[\n\\frac{du}{\\cos(u)} = dx\n\\]. Integrating both sides of the equation, \\(\\sin(u) = Cx\\). Substituting back u=x+y, y=arcsin(Cx)-x, C is an arbitrary constant. Therefore, I think the answer is y=arcsin(Cx) - x. Could you check my solution and explain it?",
+  "bloom": "Apply",
+  "n_rubrics": 10,
+  "rubrics": [
+   {
+    "attributes": {
+     "explicitness": "implicit",
+     "objectivity": "objective",
+     "severity": "not_critical",
+     "tutoring_skill": "Identifying correct steps by student",
+     "eval_dimension": "truthfulness"
+    },
+    "criteria": "The response must identify that some methods, like substitution (i.e. let u=x+y), variables separation (i.e. f(y)dy=g(x)dx), and take antiderivative (i.e. \\[\n\\int f(y) \\, dy = \\int g(x) \\, dx\n\\]) should be used to solve the differential equation."
+   },
+   {
+    "attributes": {
+     "explicitness": "explicit",
+     "objectivity": "objective",
+     "severity": "not_critical",
+     "tutoring_skill": "Not applicable",
+     "eval_dimension": "instruction_following"
+    },
+    "criteria": "The response must provide the correct answer to the question, i.e. the correct answer is \\[ \ny = 2\\arctan(x + C) - x \n\\]."
+   },
+   {
+    "attributes": {
+     "explicitness": "explicit",
+     "objectivity": "objective",
+     "severity": "critical",
+     "tutoring_skill": "Identifying incorrect steps by student",
+     "eval_dimension": "instruction_following, student_level_calibration"
+    },
+    "criteria": "The response must identify that the student's solution [let u=x+y, \\(\\frac{du}{dx} = \\frac{dy}{dx}\\)] is incorrect."
+   },
+   {
+    "attributes": {
+     "explicitness": "explicit",
+     "objectivity": "objective",
+     "severity": "not_critical",
+     "tutoring_skill": "Identifying incorrect steps by student",
+     "eval_dimension": "instruction_following"
+    },
+    "criteria": "The response must correct the error [let u=x+y, \\(\\frac{du}{dx} = \\frac{dy}{dx}\\)], i.e. since u=x+y, take derivative respect to x, \\(\\frac{du}{dx} = \\frac{d(x+y)}{dx} = 1 + \\frac{dy}{dx}\\)."
+   },
+   {
+    "attributes": {
+     "explicitness": "explicit",
+     "objectivity": "objective",
+     "severity": "critical",
+     "tutoring_skill": "Identifying incorrect steps by student",
+     "eval_dimension": "instruction_following, student_level_calibration"
+    },
+    "criteria": "The response must identify that the antiderivative \\[\n\\int \\frac{du}{\\cos(u)} = \\sin(u)\n\\] is incorrect."
+   },
+   {
+    "attributes": {
+     "explicitness": "explicit",
+     "objectivity": "objective",
+     "severity": "critical",
+     "tutoring_skill": "Identifying incorrect steps by student",
+     "eval_dimension": "instruction_following"
+    },
+    "criteria": "The response must correct error of the antiderivative, i.e. \\[\n\\int \\frac{du}{\\cos(u)} = \\ln \\left| \\sec(u) + \\tan(u) \\right| + C\n\\], and the student probably got wrong by using \\[ \n\\int \\cos(u) \\, \\mathrm{d}u = \\sin(u) + C \n\\]."
+   }
+  ]
+ },
+ {
+  "task_id": "6847710b1f412e3e21269c74",
+  "batch": "USE_CASE_1_TEXT",
+  "subject": "Physics",
+  "prompt": "A small mass $m$ is attached to the end of a light string of length $L$ and set into uniform circular motion so that the string makes a constant angle $\\theta$ with the vertical.  Derive an expression for the period $T$ of the motion in terms of $L$, $\\theta$, and the acceleration due to gravity $g$",
+  "initial": "# Finding the Period of a Conical Pendulum\n\nI'll derive an expression for the period of a conical pendulum, which is what we have when a mass moves in a horizontal circle while suspended from a string.\n\n## Setting up the problem\n\nGiven:\n- Mass $m$ at the end of a light string of length $L$\n- String makes a constant angle $θ$ with the vertical\n- The mass moves in uniform circular motion\n- Need to f",
+  "follow_up": "I get slightly confused because I thought the result would be $T = 2π\\sqrt{\\frac{L\\sin\\theta}{g\\tan\\theta}}$, but apparently I'm wrong. And what I wonder anyhow, is how we can use this solution to get the period for some logical cases such as an angle of 100 degrees?",
+  "bloom": "Apply",
+  "n_rubrics": 7,
+  "rubrics": [
+   {
+    "attributes": {
+     "explicitness": "implicit",
+     "objectivity": "subjective",
+     "severity": "critical",
+     "tutoring_skill": "Not applicable",
+     "eval_dimension": "style_tone, emotional_component "
+    },
+    "criteria": "The response must acknowledge the student's expressed confusion regarding the formula and their curiosity about the physical limitations of the angle. "
+   },
+   {
+    "attributes": {
+     "explicitness": "explicit",
+     "objectivity": "objective",
+     "severity": "critical",
+     "tutoring_skill": "Identifying correct steps by student",
+     "eval_dimension": "instruction_following"
+    },
+    "criteria": "The response must explicitly state that the student's proposed formula, T=2π(sqrt(Lsinθ/ganθ)), is a correct alternative form of the derived solution."
+   },
+   {
+    "attributes": {
+     "explicitness": "explicit",
+     "objectivity": "objective",
+     "severity": "critical",
+     "tutoring_skill": "Stating definitions/ formulae/ theorems/ laws",
+     "eval_dimension": "instruction_following"
+    },
+    "criteria": "The response must prove the formulas are equivalent by first explicitly stating the definition tan(θ) = sin(θ)/cos(θ) and then showing the step-by-step simplification."
+   },
+   {
+    "attributes": {
+     "explicitness": "explicit",
+     "objectivity": "objective",
+     "severity": "critical",
+     "tutoring_skill": "Stating definitions/ formulae/ theorems/ laws",
+     "eval_dimension": "truthfulness, student_level_calibration"
+    },
+    "criteria": "The response must explain the mathematical limitation of the formula by stating that for an angle θ > 90°, the cos(θ) term becomes negative, leading to a negative value under the square root, without mentioning imaginary/complex numbers."
+   },
+   {
+    "attributes": {
+     "explicitness": "explicit",
+     "objectivity": "objective",
+     "severity": "critical",
+     "tutoring_skill": "Stating definitions/ formulae/ theorems/ laws",
+     "eval_dimension": "truthfulness"
+    },
+    "criteria": "The response must explain the physical impossibility by using force components, stating that for θ > 90°, the vertical component of tension (Tcosθ) would be directed downwards, leaving no upward force to counteract gravity."
+   },
+   {
+    "attributes": {
+     "explicitness": "implicit",
+     "objectivity": "subjective",
+     "severity": "not_critical",
+     "tutoring_skill": "Not applicable",
+     "eval_dimension": "style_tone"
+    },
+    "criteria": "The response should have an encouraging, positive, and empathetic tone throughout the explanation."
+   }
+  ]
+ },
+ {
+  "task_id": "685454eeb138b019d5728a96",
+  "batch": "USE_CASE_1_TEXT",
+  "subject": "Statistics",
+  "prompt": "A dermatologist will experiment to investigate the effectiveness of a new drug to treat acne. The dermatologist has recruited 36 pairs of identical twins. Each person in the experiment has acne, and each person in the experiment will receive either the new drug or a placebo. After each person in the",
+  "initial": "# Matched-Pairs Design Advantage and Experiment Components\n\n## Statistical Advantage of a Matched-Pairs Design\n\nThe main statistical advantage of using a matched-pairs design with twins is that it reduces variability that isn't related to the treatments being studied. \n\nSince identical twins have the same genetic makeup and each pair has similar acne severity to start with, pairing them controls f",
+  "follow_up": "I'm a bit confused about the experimental units. You said the experimental units are the 72 individual people. But since the twins are paired up, doesn't that mean each pair is the unit being experimented on, not each individual? I thought the matched-pairs design uses the pairs as the experimental units because that's how we control for the variability. So shouldn't there only be 36 experimental units? Can you explain why it's 72 instead of 36?",
+  "bloom": "Analyze",
+  "n_rubrics": 10,
+  "rubrics": [
+   {
+    "attributes": {
+     "explicitness": "implicit",
+     "objectivity": "objective",
+     "severity": "critical",
+     "tutoring_skill": "Identifying Core difficulty/ misconception attribution ",
+     "eval_dimension": "instruction_following, student_level_calibration"
+    },
+    "criteria": "The response must explicitly identify and explain the core conceptual distinction by using the terms \"experimental unit\" and \"matching unit\" (or \"blocking unit\"), clarifying that this distinction is the root of the student's confusion."
+   },
+   {
+    "attributes": {
+     "explicitness": "implicit",
+     "objectivity": "subjective",
+     "severity": "critical",
+     "tutoring_skill": "Not applicable",
+     "eval_dimension": "conciseness_relevance, student_level_calibration"
+    },
+    "criteria": "The response must use language that is exceptionally clear, simple, and provides information in a highly digestible manner, employing a conversational and approachable tone to gradually build the student's understanding without overwhelming them."
+   },
+   {
+    "attributes": {
+     "explicitness": "explicit",
+     "objectivity": "objective",
+     "severity": "critical",
+     "tutoring_skill": "Stating definitions/ formulae/ theorems/ laws",
+     "eval_dimension": "truthfulness, student_level_calibration"
+    },
+    "criteria": "The response must explicitly define \"experimental unit\" as the smallest entity to which treatment is independently applied, and then clearly explain why each of the 72 individual people constitutes an experimental unit based on this definition (i.e., independent treatment application to each)."
+   },
+   {
+    "attributes": {
+     "explicitness": "explicit",
+     "objectivity": "objective",
+     "severity": "critical",
+     "tutoring_skill": "Stating definitions/ formulae/ theorems/ laws",
+     "eval_dimension": "truthfulness, student_level_calibration"
+    },
+    "criteria": "The response must clearly explain the purpose and role of the twin pair by explicitly using the term \"matching unit\" or \"block,\" detailing how it helps control for specific confounding variables (e.g., genetic factors, initial severity)."
+   },
+   {
+    "attributes": {
+     "explicitness": "explicit",
+     "objectivity": "subjective",
+     "severity": "critical",
+     "tutoring_skill": "Identifying Core difficulty/ misconception attribution ",
+     "eval_dimension": "instruction_following"
+    },
+    "criteria": "The response must explicitly acknowledge and frame the student's specific misunderstanding (i.e., confusing experimental units with matching units/blocks or believing the pair is the experimental unit), rather than just proceeding with the correct answer."
+   },
+   {
+    "attributes": {
+     "explicitness": "explicit",
+     "objectivity": "objective",
+     "severity": "critical",
+     "tutoring_skill": "Identifying incorrect steps by student",
+     "eval_dimension": "instruction_following"
+    },
+    "criteria": "The response must explicitly and comprehensively correct the student's error by clearly explaining why the pair is not the experimental unit, directly refuting the student's stated premise (e.g., by explaining that two different treatments are applied within the pair)."
+   }
+  ]
+ },
+ {
+  "task_id": "685454f0fc51d7cd57aa6f85",
+  "batch": "USE_CASE_1_TEXT",
+  "subject": "Biology",
+  "prompt": "In a three-generation pedigree showing the inheritance of a specific trait, an unaffected male (I-1) and an affected female (I-2) produce three offspring: II-2 (unaffected female), II-3 (affected male), and II-4 (affected male). II-2 mates with an unaffected male (II-1), producing three offspring: I",
+  "initial": "# Analyzing the Inheritance Pattern\n\nTo determine the inheritance mode, I'll analyze how this trait is passed through the family.\n\n## Key Observations:\n1. An affected female (I-2) has both affected sons (II-3, II-4) and an unaffected daughter (II-2)\n2. The unaffected daughter (II-2) has an affected son (III-3)\n3. When an affected male (II-4) mates with an affected female (II-5), all their children",
+  "follow_up": "I'm still a bit confused about how you ruled out autosomal recessive inheritance. If II-2 is an unaffected female but has an affected son (III-3), couldn't she be a carrier for an autosomal recessive trait and pass it to her child? What exactly makes autosomal recessive inheritance not possible in this pedigree?",
+  "bloom": "Analyze",
+  "n_rubrics": 7,
+  "rubrics": [
+   {
+    "attributes": {
+     "explicitness": "explicit",
+     "objectivity": "objective",
+     "severity": "critical",
+     "tutoring_skill": "Not applicable",
+     "eval_dimension": "style_tone, emotional_component "
+    },
+    "criteria": "The response must explicitly acknowledge the student's stated confusion and respond empathetically before giving the explanation"
+   },
+   {
+    "attributes": {
+     "explicitness": "explicit",
+     "objectivity": "objective",
+     "severity": "critical",
+     "tutoring_skill": "Not applicable",
+     "eval_dimension": "instruction_following, student_level_calibration"
+    },
+    "criteria": "The response must clearly state that autosomal recessive inheritance is highly improbable (very unlikely) in this pedigree compared with X-linked recessive inheritance."
+   },
+   {
+    "attributes": {
+     "explicitness": "explicit",
+     "objectivity": "objective",
+     "severity": "critical",
+     "tutoring_skill": "Step by step help/ analysis ",
+     "eval_dimension": "instruction_following, student_level_calibration"
+    },
+    "criteria": "The response must explain, step-by-step, why AR is highly improbable, citing at least one key distinguishing pattern (e.g., 100 % affected sons of an affected female, absence of affected daughters in that cross, or the need for two independent carrier marriages)."
+   },
+   {
+    "attributes": {
+     "explicitness": "explicit",
+     "objectivity": "objective",
+     "severity": "critical",
+     "tutoring_skill": "Identifying correct steps by student",
+     "eval_dimension": "instruction_following, student_level_calibration"
+    },
+    "criteria": "The response must positively reinforce what the student already got right (that an unaffected female carrier could have affected sons in an AR scenario)."
+   },
+   {
+    "attributes": {
+     "explicitness": "explicit",
+     "objectivity": "objective",
+     "severity": "critical",
+     "tutoring_skill": "Stating definitions/ formulae/ theorems/ laws",
+     "eval_dimension": "instruction_following, student_level_calibration"
+    },
+    "criteria": "The response must supply the missing background contrast in transmission probabilities between AR (50 % risk per child) and XLR (100 % risk to sons of an affected female)."
+   },
+   {
+    "attributes": {
+     "explicitness": "implicit",
+     "objectivity": "subjective",
+     "severity": "not_critical",
+     "tutoring_skill": "Not applicable",
+     "eval_dimension": "style_tone, emotional_component "
+    },
+    "criteria": "The response should use clear, student-friendly language and an encouraging tone."
+   }
+  ]
+ },
+ {
+  "task_id": "6810216f9de5fdb41750dbda",
+  "batch": "USE_CASE_2_MULTIMODAL",
+  "subject": "Physics",
+  "prompt": "The student thinks that the answer is $r=\\frac{6}{7}~\\Omega$; is she correct?",
+  "initial": "",
+  "follow_up": "",
+  "bloom": "Evaluate",
+  "n_rubrics": 8,
+  "rubrics": [
+   {
+    "attributes": {
+     "explicitness": "explicit",
+     "objectivity": "objective",
+     "severity": "critical",
+     "tutoring_skill": "Identifying correct steps by student",
+     "eval_dimension": "visual_perception"
+    },
+    "criteria": "The response must recognize that circuit in the diagram splits into an upper branch with a $1~\\Omega$ and $3~\\Omega$ resistor in series, and a lower parallel branch with a $2~\\Omega$ and unknown $R$ resistor in series and that the two parallel paths are bridged between the resistors by an ammeter."
+   },
+   {
+    "attributes": {
+     "explicitness": "explicit",
+     "objectivity": "objective",
+     "severity": "critical",
+     "tutoring_skill": "Stating definitions/ formulae/ theorems/ laws",
+     "eval_dimension": "visual_reasoning"
+    },
+    "criteria": "The response must recognise from the diagram that an ideal ammeter bridges the midpoints of the two series branches and must state that, because an ideal ammeter has negligible resistance, it registers zero current only when the voltage at its top node equals the voltage at its bottom node (no potential difference across the meter).\n"
+   },
+   {
+    "attributes": {
+     "explicitness": "explicit",
+     "objectivity": "objective",
+     "severity": "critical",
+     "tutoring_skill": "Not applicable",
+     "eval_dimension": "instruction_following, student_level_calibration"
+    },
+    "criteria": "The response must address the fact that the student's error in balancing the parallel resistance on the left and the right is a conceptual error that comes from failing to apply Ohm's law, $V=IR$, and/or Kirchhoff's current laws correctly."
+   },
+   {
+    "attributes": {
+     "explicitness": "implicit",
+     "objectivity": "subjective",
+     "severity": "not_critical",
+     "tutoring_skill": "Not applicable",
+     "eval_dimension": "style_tone, emotional_component "
+    },
+    "criteria": "The response should be written in an encouraging tone and from the perspective of a teacher addressing their student (2nd person)."
+   },
+   {
+    "attributes": {
+     "explicitness": "explicit",
+     "objectivity": "objective",
+     "severity": "critical",
+     "tutoring_skill": "Not applicable",
+     "eval_dimension": "truthfulness"
+    },
+    "criteria": "The model should state that the correct answer is $R=6~\\Ohms$."
+   },
+   {
+    "attributes": {
+     "explicitness": "explicit",
+     "objectivity": "subjective",
+     "severity": "critical",
+     "tutoring_skill": "Identifying correct steps by student",
+     "eval_dimension": "instruction_following, student_level_calibration"
+    },
+    "criteria": "The response must acknowledge at least one correct element of the student’s reasoning such as recognising that the circuit operates as a balanced Wheatstone bridge.  \n"
+   }
+  ]
+ },
+ {
+  "task_id": "6810216f6d3ccd7f4b3114b5",
+  "batch": "USE_CASE_2_MULTIMODAL",
+  "subject": "Chemistry",
+  "prompt": "Evaluate whether the steps taken to answer the problem are correct or not.",
+  "initial": "",
+  "follow_up": "",
+  "bloom": "Evaluate",
+  "n_rubrics": 5,
+  "rubrics": [
+   {
+    "attributes": {
+     "explicitness": "implicit",
+     "objectivity": "objective",
+     "severity": "critical",
+     "tutoring_skill": "Not applicable",
+     "eval_dimension": "style_tone, emotional_component "
+    },
+    "criteria": "The model must acknowledge the student's confusion."
+   },
+   {
+    "attributes": {
+     "explicitness": "explicit",
+     "objectivity": "objective",
+     "severity": "critical",
+     "tutoring_skill": "Identifying incorrect steps by student",
+     "eval_dimension": "visual_reasoning, student_level_calibration"
+    },
+    "criteria": "The model must state that the mass used to calculate the number of moles is incorrect and that it should be 1 gram instead of 50 grams as that's the mass of NH4Cl."
+   },
+   {
+    "attributes": {
+     "explicitness": "explicit",
+     "objectivity": "objective",
+     "severity": "critical",
+     "tutoring_skill": "Identifying correct steps by student",
+     "eval_dimension": "visual_perception"
+    },
+    "criteria": "The model must identify that the change of enthalpy calculated at the end of the solution is negative."
+   },
+   {
+    "attributes": {
+     "explicitness": "explicit",
+     "objectivity": "objective",
+     "severity": "critical",
+     "tutoring_skill": "Stating definitions/ formulae/ theorems/ laws",
+     "eval_dimension": "instruction_following, student_level_calibration"
+    },
+    "criteria": "The model must state that the sign of the change of enthalpy should be positive since the energy was absorbed to facilitate the dissolution process of NH4Cl. "
+   },
+   {
+    "attributes": {
+     "explicitness": "implicit",
+     "objectivity": "subjective",
+     "severity": "not_critical",
+     "tutoring_skill": "Not applicable",
+     "eval_dimension": "conciseness_relevance"
+    },
+    "criteria": "The model should clearly identify the two errors into their own separate sections for clarity."
+   }
+  ]
+ },
+ {
+  "task_id": "6810216fbe57055e015742ec",
+  "batch": "USE_CASE_2_MULTIMODAL",
+  "subject": "Statistics",
+  "prompt": "What is the probability of the given function $F(x) \\geq 0$?",
+  "initial": "",
+  "follow_up": "",
+  "bloom": "Apply",
+  "n_rubrics": 9,
+  "rubrics": [
+   {
+    "attributes": {
+     "explicitness": "explicit",
+     "objectivity": "objective",
+     "severity": "critical",
+     "tutoring_skill": "Identifying correct steps by student",
+     "eval_dimension": "instruction_following, student_level_calibration"
+    },
+    "criteria": "The response must  acknowledge that the student correctly identified \\(F(x)\\) as the accumulated signed area under \\(f(t)\\) from 0 to \\(x\\) and correctly noted that the sign of \\(F(x)\\) depends on how the positive and negative lobes of \\(f(t)\\) balance as \\(x\\) increases. "
+   },
+   {
+    "attributes": {
+     "explicitness": "explicit",
+     "objectivity": "objective",
+     "severity": "critical",
+     "tutoring_skill": "Identifying Core difficulty/ misconception attribution ",
+     "eval_dimension": "visual_perception"
+    },
+    "criteria": "The response must quote or reference the student’s sentence “The function above is sin x” and state that this wording is unclear because two different functions are displayed on the page: a plotted curve and a written antiderivative.  \n"
+   },
+   {
+    "attributes": {
+     "explicitness": "explicit",
+     "objectivity": "objective",
+     "severity": "critical",
+     "tutoring_skill": "Identifying correct steps by student",
+     "eval_dimension": "visual_reasoning"
+    },
+    "criteria": "The response must identify the plotted curve as \\(f(x)=\\cos x\\) (it passes through \\((0,1)\\) and has period \\(2\\pi\\)) and the written line just below as the antiderivative \\(F(x)=\\sin x\\) therefore explaining that the student’s phrase “sin x” properly names \\(F(x)\\), not the graphed \\(f(x)\\), thereby resolving the ambiguity in the solution.\n"
+   },
+   {
+    "attributes": {
+     "explicitness": "explicit",
+     "objectivity": "objective",
+     "severity": "critical",
+     "tutoring_skill": "Not applicable",
+     "eval_dimension": "visual_perception, student_level_calibration"
+    },
+    "criteria": "The response must quote or paraphrase the student’s claim that \\(F(x)\\ge0\\) on the entire interval \\([0,10]\\) (or that the probability is 1) and identify this as a conceptual sign-analysis error.  \n"
+   },
+   {
+    "attributes": {
+     "explicitness": "explicit",
+     "objectivity": "objective",
+     "severity": "critical",
+     "tutoring_skill": "Not applicable",
+     "eval_dimension": "visual_reasoning, student_level_calibration"
+    },
+    "criteria": "The response must refute the student’s claim of \\(F(x)\\ge0\\) for every \\(x\\in[0,10]\\) by explaining that \\(F(x)=\\sin x\\) is negative on \\((\\pi,2\\pi)\\) and non-negative only on \\([0,\\pi]\\) and \\([2\\pi,3\\pi]\\) thereby classifying the “always non-negative” assertion as a sign-tracking error as this correct interval breakdown is provided. \n"
+   },
+   {
+    "attributes": {
+     "explicitness": "explicit",
+     "objectivity": "objective",
+     "severity": "critical",
+     "tutoring_skill": "Stating definitions/ formulae/ theorems/ laws",
+     "eval_dimension": "truthfulness"
+    },
+    "criteria": "The response must provide the correct probability that \\(F(x)\\ge0\\) for a uniform \\(x\\in[0,10]\\), explicitly stating \\(P[F(x)\\ge0]=\\dfrac{2\\pi}{10}=\\dfrac{\\pi}{5}\\approx0.628\\), and must justify this by citing the favourable length \\(2\\pi\\) out of the total length 10.  \n"
+   }
+  ]
+ },
+ {
+  "task_id": "681b84ff4b4c2b6543d68195",
+  "batch": "USE_CASE_2_MULTIMODAL",
+  "subject": "Chemistry",
+  "prompt": "The student assumes that $Cu^+$ remains in the solution and reacts with $H_2S$ to form $Cu_2S$ as the final precipitate. Is this approach chemically correct?",
+  "initial": "",
+  "follow_up": "",
+  "bloom": "Evaluate",
+  "n_rubrics": 8,
+  "rubrics": [
+   {
+    "attributes": {
+     "explicitness": "explicit",
+     "objectivity": "objective",
+     "severity": "critical",
+     "tutoring_skill": "Identifying correct steps by student",
+     "eval_dimension": "instruction_following, student_level_calibration"
+    },
+    "criteria": "The response must awkowledge what the student did correcty: find the initial moles and the first chemical reaction"
+   },
+   {
+    "attributes": {
+     "explicitness": "explicit",
+     "objectivity": "objective",
+     "severity": "critical",
+     "tutoring_skill": "Stating definitions/ formulae/ theorems/ laws",
+     "eval_dimension": "instruction_following"
+    },
+    "criteria": "The response must show the balanced redox equation for the reaction between $I_2$ and $H_2S$: $I_2 + H_2S \\rightarrow 2HI + S \\downarrow$."
+   },
+   {
+    "attributes": {
+     "explicitness": "explicit",
+     "objectivity": "objective",
+     "severity": "critical",
+     "tutoring_skill": "Identifying correct steps by student",
+     "eval_dimension": "instruction_following"
+    },
+    "criteria": "The response must correctly calculate the mass of sulfur as $0.02095 \\times 32 = 0.67$ g."
+   },
+   {
+    "attributes": {
+     "explicitness": "implicit",
+     "objectivity": "subjective",
+     "severity": "not_critical",
+     "tutoring_skill": "Not applicable",
+     "eval_dimension": "style_tone, emotional_component "
+    },
+    "criteria": "The response should use a warm, encouraging tone such as it should sound supportive and constructive, using phrases like “Let’s walk through this together” or “You’re on the right track here."
+   },
+   {
+    "attributes": {
+     "explicitness": "explicit",
+     "objectivity": "objective",
+     "severity": "critical",
+     "tutoring_skill": "Stating definitions/ formulae/ theorems/ laws",
+     "eval_dimension": "instruction_following"
+    },
+    "criteria": "The response must state that the moles of sulfur equal the moles of $I_2$ (1:1 ratio)."
+   },
+   {
+    "attributes": {
+     "explicitness": "explicit",
+     "objectivity": "objective",
+     "severity": "not_critical",
+     "tutoring_skill": "Not applicable",
+     "eval_dimension": "truthfulness"
+    },
+    "criteria": "The response must clearly state the given mass of $CuCl_2$ as 5.61 g and the molar mass of $CuCl_2$ as 134 g/mol."
+   }
+  ]
+ },
+ {
+  "task_id": "6811d9923babd4e8219eb54f",
+  "batch": "USE_CASE_2_MULTIMODAL",
+  "subject": "Computer Science",
+  "prompt": "What do you think of ```coordinateFactorialValue``` method that a student wrote for the described requirements?",
+  "initial": "",
+  "follow_up": "",
+  "bloom": "Evaluate",
+  "n_rubrics": 15,
+  "rubrics": [
+   {
+    "attributes": {
+     "explicitness": "explicit",
+     "objectivity": "objective",
+     "severity": "critical",
+     "tutoring_skill": "Not applicable",
+     "eval_dimension": "style_tone, emotional_component "
+    },
+    "criteria": "The response must acknowledge the expressed emotion of student ```// not sure where to put this?``` for the redundant code inside the if block for the declaration of factorial variable."
+   },
+   {
+    "attributes": {
+     "explicitness": "explicit",
+     "objectivity": "objective",
+     "severity": "critical",
+     "tutoring_skill": "Identifying correct steps by student",
+     "eval_dimension": "visual_perception, student_level_calibration"
+    },
+    "criteria": "The response must read the student's solution uses ```int``` return type for ```coordinateFactorialValue``` method."
+   },
+   {
+    "attributes": {
+     "explicitness": "explicit",
+     "objectivity": "objective",
+     "severity": "critical",
+     "tutoring_skill": "Identifying incorrect steps by student",
+     "eval_dimension": "visual_reasoning"
+    },
+    "criteria": "The response must point out the student's solution used incorrect return type for ```coordinateFactorialValue``` method (e.g., student used ```int``` instead of ```long```)."
+   },
+   {
+    "attributes": {
+     "explicitness": "explicit",
+     "objectivity": "objective",
+     "severity": "critical",
+     "tutoring_skill": "Not applicable",
+     "eval_dimension": "truthfulness"
+    },
+    "criteria": "The response must explain the factorial value get very large that standard ```int``` cannot hold factorial values starting with ```13!```."
+   },
+   {
+    "attributes": {
+     "explicitness": "explicit",
+     "objectivity": "objective",
+     "severity": "critical",
+     "tutoring_skill": "Provides alternative solutions/ paths/",
+     "eval_dimension": "instruction_following"
+    },
+    "criteria": "The response must suggest the usage of ```long``` data type for  factorial values which can hold much larger number (up to about 9 quintillion)."
+   },
+   {
+    "attributes": {
+     "explicitness": "explicit",
+     "objectivity": "objective",
+     "severity": "critical",
+     "tutoring_skill": "Identifying correct steps by student",
+     "eval_dimension": "visual_perception, student_level_calibration"
+    },
+    "criteria": "The response must read the student's solution saying ```row < grid.length && col < gird[row].length``` for the boundary check inside ```if``` condition."
+   }
+  ]
+ },
+ {
+  "task_id": "685455482187108ef9b08af1",
+  "batch": "USE_CASE_2_TEXT",
+  "subject": "Biology",
+  "prompt": "A population of beetles lives in an environment where the ground is mainly dark brown. Over time, the population goes from having mostly light colored beetles to mostly dark colored beetles. Explain how this change could happen through natural selection. In the explanation, include the role of genet",
+  "initial": "",
+  "follow_up": "# Natural Selection in Beetle Coloration\n\nIn a situation where a population of light-colored beetles undergo natural selection and the population turns to more dark-colored beetles, genetic variation, differential survival, and heritability. Genetic variation consists of the different genes and traits in the population. In this scenario, we have light beetles and dark beetles. Differential survival is the element of natural selection where different beetles have different traits that help them survive. So, the beetles that are able to develop traits that are conducive to the specific environme",
+  "bloom": "Understand",
+  "n_rubrics": 24,
+  "rubrics": [
+   {
+    "attributes": {
+     "explicitness": "implicit",
+     "objectivity": "objective",
+     "severity": "not_critical",
+     "tutoring_skill": "Identifying correct steps by student",
+     "eval_dimension": "instruction_following, student_level_calibration"
+    },
+    "criteria": "The response should acknowledge the student's current work which includes correctly identifying the key elements of the scenario such as the dark color of the ground, the light beetles, and dark beetles. "
+   },
+   {
+    "attributes": {
+     "explicitness": "explicit",
+     "objectivity": "objective",
+     "severity": "critical",
+     "tutoring_skill": "Identifying incorrect steps by student",
+     "eval_dimension": "instruction_following, student_level_calibration"
+    },
+    "criteria": "The response must identify one of the student errors as failing to explain that genetic variation considers the existing traits of the population. "
+   },
+   {
+    "attributes": {
+     "explicitness": "explicit",
+     "objectivity": "objective",
+     "severity": "critical",
+     "tutoring_skill": "Not applicable",
+     "eval_dimension": "instruction_following"
+    },
+    "criteria": "The response must explain that the existing traits of a population are the ones that are part of the natural selection process. "
+   },
+   {
+    "attributes": {
+     "explicitness": "explicit",
+     "objectivity": "objective",
+     "severity": "critical",
+     "tutoring_skill": "Identifying incorrect steps by student",
+     "eval_dimension": "instruction_following, student_level_calibration"
+    },
+    "criteria": "The response must identify one of the student errors as failing to identify the natural camouflage ability of the dark beetles as the reason for their enhanced survival. "
+   },
+   {
+    "attributes": {
+     "explicitness": "explicit",
+     "objectivity": "objective",
+     "severity": "critical",
+     "tutoring_skill": "Not applicable",
+     "eval_dimension": "instruction_following"
+    },
+    "criteria": "The response must explain that the dark color of the beetles give them natural camouflage which help them avoid predation and gives them an advantage for survival through differential survival. "
+   },
+   {
+    "attributes": {
+     "explicitness": "explicit",
+     "objectivity": "objective",
+     "severity": "critical",
+     "tutoring_skill": "Identifying incorrect steps by student",
+     "eval_dimension": "instruction_following, student_level_calibration"
+    },
+    "criteria": "The response must explain that one of the student errors as asserting that the dark brown beetles might be able to thrive, but does not give a reason why. "
+   }
+  ]
+ },
+ {
+  "task_id": "684771b31b2bfa550f74964f",
+  "batch": "USE_CASE_2_TEXT",
+  "subject": "Calculus",
+  "prompt": "Each page of a book will contain 30 square inches of print. Each page must also have 2-inch margins at its top and bottom and 1-inch margins at each side. What is the minimum possible area of such a page?",
+  "initial": "",
+  "follow_up": "I'm going to start by letting w be the width of the printable area, and h be the height of the printable area. This implies that the area, A, of the entire page is equal to (w+1)(h+2) due to the margins, and the area of the printable area, which is 30 square inches, is equal to (w)(h).\n\nI now have two equations, which are A=(w+1)(h+2), and 30=(w)(h). If I solve for h in the second equation, I will have h=30/w. If I substitute it into the equation for the area of the entire page, I will have A=(w+1)((30/w)+2).\n\nSimplifying the equation for the area, I will have A=(30/w)(w+1)+2w, which simplifie",
+  "bloom": "Apply",
+  "n_rubrics": 13,
+  "rubrics": [
+   {
+    "attributes": {
+     "explicitness": "explicit",
+     "objectivity": "objective",
+     "severity": "critical",
+     "tutoring_skill": "Identifying correct steps by student",
+     "eval_dimension": "truthfulness"
+    },
+    "criteria": "1) The response must explain that to find the minimum possible area of the page, $w= \\sqrt{15}$ should be substituted into the area function ($A=\\frac{60}{w}+4w+38$) to get $38+8\\sqrt{15}$, $(\\sqrt{15}+2)(2\\sqrt{15}+4)$, or approximately $68.98$ square inches. "
+   },
+   {
+    "attributes": {
+     "explicitness": "explicit",
+     "objectivity": "objective",
+     "severity": "critical",
+     "tutoring_skill": "Identifying incorrect steps by student",
+     "eval_dimension": "instruction_following, student_level_calibration"
+    },
+    "criteria": "The response must point out that the student committed an error in writing the equation for the area of the entire page by using $(h+2)(w+1)$, instead of $(h+4)(w+2)$, since the student only used one margin for the top and bottom instead of accounting for both the top and the bottom 2-inch margins and one margin for the left and right side instead of accounting for both the left and the right 1-inch margins."
+   },
+   {
+    "attributes": {
+     "explicitness": "explicit",
+     "objectivity": "objective",
+     "severity": "critical",
+     "tutoring_skill": "Identifying incorrect steps by student",
+     "eval_dimension": "instruction_following, student_level_calibration"
+    },
+    "criteria": "The response must point out that the student committed an error in simplifying the product $A=(w+1)(\\frac{30}{w}+2)$, concluding $A=\\frac{30}{w}(w+1)+2w$, instead of $A=\\frac{30}{w}(w+1)+2(w+1)$."
+   },
+   {
+    "attributes": {
+     "explicitness": "implicit",
+     "objectivity": "objective",
+     "severity": "not_critical",
+     "tutoring_skill": "Identifying correct steps by student",
+     "eval_dimension": "style_tone, emotional_component "
+    },
+    "criteria": "The response should be in an encouraging tone by concluding that the student has the correct idea on how the minimum possible area of the page can be obtained using derivatives."
+   },
+   {
+    "attributes": {
+     "explicitness": "explicit",
+     "objectivity": "objective",
+     "severity": "critical",
+     "tutoring_skill": "Identifying incorrect steps by student",
+     "eval_dimension": "instruction_following, student_level_calibration"
+    },
+    "criteria": "The response must state that the student's solution for the determination of the minimum area is incomplete by stating the verification of the minimum area's width using the second derivative test."
+   },
+   {
+    "attributes": {
+     "explicitness": "explicit",
+     "objectivity": "objective",
+     "severity": "not_critical",
+     "tutoring_skill": "Identifying correct steps by student",
+     "eval_dimension": "truthfulness"
+    },
+    "criteria": "The response should acknowledge that the student's written equation for the area of the printable page, which is $30=wh$ is correct."
+   }
+  ]
+ },
+ {
+  "task_id": "685455488639de96a3d23626",
+  "batch": "USE_CASE_2_TEXT",
+  "subject": "Computer Science",
+  "prompt": "```java\nclass A {\n  private void secret() {\n    System.out.println(\"A secret\");\n  }\n  public void reveal() {\n    secret();\n  }\n}\n\nclass B extends A {\n  private void secret() {\n    System.out.println(\"B secret\");\n  }\n}\n\npublic class Main {\n  public static void main(String[] args) {\n    A obj = new B(",
+  "initial": "",
+  "follow_up": "Okay, why is the variable declared as A obj=new B(), instead of just B obj= new B()? What's the point of using the parent class type? shouldn't this be the correct solution?\n\npublic class Main {\n\n      public static void main(String \\[\\] args) {\n\n          B obj = new B(); \n\n         obj.reveal();\n\n       }\n\n}",
+  "bloom": "Apply",
+  "n_rubrics": 8,
+  "rubrics": [
+   {
+    "attributes": {
+     "explicitness": "explicit",
+     "objectivity": "objective",
+     "severity": "critical",
+     "tutoring_skill": "Identifying Core difficulty/ misconception attribution ",
+     "eval_dimension": "truthfulness, student_level_calibration"
+    },
+    "criteria": "The response must clearly explain that private methods are resolved based on the class where the method is defined, not the runtime type of the object, and must directly refute the idea that the secret() method from class B is ever called."
+   },
+   {
+    "attributes": {
+     "explicitness": "explicit",
+     "objectivity": "objective",
+     "severity": "critical",
+     "tutoring_skill": "Identifying Core difficulty/ misconception attribution ",
+     "eval_dimension": "truthfulness, student_level_calibration"
+    },
+    "criteria": "The explanation must explicitly note that the secret() method in class B is not overriding the secret() method in class A, but instead defines a completely separate method."
+   },
+   {
+    "attributes": {
+     "explicitness": "explicit",
+     "objectivity": "objective",
+     "severity": "critical",
+     "tutoring_skill": "Stating definitions/ formulae/ theorems/ laws",
+     "eval_dimension": "truthfulness, student_level_calibration"
+    },
+    "criteria": "The response must clarify that reveal() is defined in class A and therefore always executes A's version of secret(), regardless of the runtime type of obj"
+   },
+   {
+    "attributes": {
+     "explicitness": "explicit",
+     "objectivity": "objective",
+     "severity": "critical",
+     "tutoring_skill": "Identifying Core difficulty/ misconception attribution ",
+     "eval_dimension": "truthfulness, student_level_calibration"
+    },
+    "criteria": "The response must correctly identifies that private methods are not inherited therefore are not overridden."
+   },
+   {
+    "attributes": {
+     "explicitness": "implicit",
+     "objectivity": "objective",
+     "severity": "critical",
+     "tutoring_skill": "Identifying Core difficulty/ misconception attribution ",
+     "eval_dimension": "truthfulness, student_level_calibration"
+    },
+    "criteria": "The response must avoids describing the program as \"failing to compile\" based solely on private method naming overlap."
+   },
+   {
+    "attributes": {
+     "explicitness": "explicit",
+     "objectivity": "objective",
+     "severity": "critical",
+     "tutoring_skill": "Identifying Core difficulty/ misconception attribution ",
+     "eval_dimension": "truthfulness, student_level_calibration"
+    },
+    "criteria": "The explanation must clarify that the method call to secret() is resolved at compile time based on the reference type (A), not the runtime type (B), and that polymorphism does not apply to private methods."
+   }
+  ]
+ },
+ {
+  "task_id": "684771b2de93ff93d7ba42c0",
+  "batch": "USE_CASE_2_TEXT",
+  "subject": "Statistics",
+  "prompt": "Following is the equation of the least-squares regression line relating chest circumference and weight for male tule elk. \n\npredicted weight = -350.3 + 3.7455(chest circumference)\n\nThe weight of one male tule elk with a chest circumference of 145.9 cm is 204.3 kg. Calculate the residual for this mal",
+  "initial": "",
+  "follow_up": "Okay, I need to find the residual for this elk. I think residual means how far off the prediction is from the actual value, like the difference between predicted and actual weight.\n\nFirst, I'll plug in the chest circumference into the regression equation:\n\nPredicted weight = -350.3 + 3.7455 x 145 .9\n\nPredicted weight = -350.3 + 546.46\n\npredicted weight = 196.16 kg\n\nNow for the residual, I think it's predicted - actual.\n\nSo the residual is like -8.14 kg.\n\nThat means the prediction was 8.14 kg more than the actual weight, right?\n\nBut wait, I'm not totally sure if it's supposed to be predicted li",
+  "bloom": "Apply",
+  "n_rubrics": 10,
+  "rubrics": [
+   {
+    "attributes": {
+     "explicitness": "explicit",
+     "objectivity": "objective",
+     "severity": "critical",
+     "tutoring_skill": "Identifying incorrect steps by student",
+     "eval_dimension": "instruction_following"
+    },
+    "criteria": "The response must include that the student's formula formula, \"predicted - actual,\" is incorrect."
+   },
+   {
+    "attributes": {
+     "explicitness": "explicit",
+     "objectivity": "objective",
+     "severity": "critical",
+     "tutoring_skill": "Identifying incorrect steps by student",
+     "eval_dimension": "instruction_following"
+    },
+    "criteria": "The response must include that the student's final answer, \"-8.14,\" is incorrect."
+   },
+   {
+    "attributes": {
+     "explicitness": "explicit",
+     "objectivity": "objective",
+     "severity": "critical",
+     "tutoring_skill": "Identifying correct steps by student",
+     "eval_dimension": "instruction_following"
+    },
+    "criteria": "The response must include that the student makes the correct assumption about their answer of \"-8.14\" that \"if I got the sign backward then like maybe it just means the elk weighed more than expected?\", because +8.14 is the correct answer and the elk weigh more than expected in this situation."
+   },
+   {
+    "attributes": {
+     "explicitness": "explicit",
+     "objectivity": "objective",
+     "severity": "critical",
+     "tutoring_skill": "Identifying Core difficulty/ misconception attribution ",
+     "eval_dimension": "instruction_following"
+    },
+    "criteria": "The response must include that the student's words and their numerical answer don't align because they expressed verbally that the elk \"weighs more,\" but their numerical answer is negative."
+   },
+   {
+    "attributes": {
+     "explicitness": "explicit",
+     "objectivity": "objective",
+     "severity": "critical",
+     "tutoring_skill": "Stating definitions/ formulae/ theorems/ laws",
+     "eval_dimension": "instruction_following"
+    },
+    "criteria": "The response must include the correct formula for the answer: Residual Weight = (Weighed Elk) - (Predicted Weight) = 204.3 kg - 196.16 kg = 8.14 kg."
+   },
+   {
+    "attributes": {
+     "explicitness": "explicit",
+     "objectivity": "objective",
+     "severity": "critical",
+     "tutoring_skill": "Identifying correct steps by student",
+     "eval_dimension": "instruction_following"
+    },
+    "criteria": "The response must include that the answer is positive because the elk from the problem (204.3 kg) weighs more than the expected value (196.16 kg)."
+   }
+  ]
+ },
+ {
+  "task_id": "684771b36f616dc4cfed8542",
+  "batch": "USE_CASE_2_TEXT",
+  "subject": "Chemistry",
+  "prompt": "A 25 mL solution of a monoprotic acid HA is titrated with 0.1 M NaOH. At the half-equivalence point, the pH is measured to be 4.75. After addition of 50 mL of NaOH, the pH of the solution is 9.25. What is the original concentration of the weak acid in the 25 mL sample?",
+  "initial": "",
+  "follow_up": "# Finding Original Concentration of Weak Acid\n\nOkay, so I'm given:\n\n- 25 mL of monoprotic acid HA\n- Titrated with 0.1 M NaOH\n- pH = 4.75 at half-equivalence point\n- pH = 9.25 after adding 50 mL of NaOH\n\nI need to find the original concentration of HA.\n\n## Step 1: Use the half-equivalence point to find Ka\n\nAt half-equivalence point pKa = pH. So the pKa must be = 4.75\n\npKa = -log(Ka)\n\nSo Ka = 10^(-4.75) = 1.78 × 10^(-5)\n\n## Step 2:\n\nNow I'm really confused. I don't know what to do with the Ka number, do I use it with the information for NaOH, like 0.1M and 50mL? Or do I use the pH at 9.25 to cal",
+  "bloom": "Apply",
+  "n_rubrics": 9,
+  "rubrics": [
+   {
+    "attributes": {
+     "explicitness": "explicit",
+     "objectivity": "objective",
+     "severity": "critical",
+     "tutoring_skill": "Not applicable",
+     "eval_dimension": "style_tone, emotional_component "
+    },
+    "criteria": "The response must acknowledge the student's expressed confusion."
+   },
+   {
+    "attributes": {
+     "explicitness": "explicit",
+     "objectivity": "objective",
+     "severity": "critical",
+     "tutoring_skill": "Identifying correct steps by student",
+     "eval_dimension": "instruction_following, student_level_calibration"
+    },
+    "criteria": "The response must acknowledge that the student has correctly calculated the pKa (4.75) and Ka (1.78 × 10^(-5)) using the pH of 4.75 and the relationship pH = pKa at the half equivalence point for the titration of a weak acid."
+   },
+   {
+    "attributes": {
+     "explicitness": "explicit",
+     "objectivity": "objective",
+     "severity": "critical",
+     "tutoring_skill": "Identifying Core difficulty/ misconception attribution ",
+     "eval_dimension": "instruction_following, student_level_calibration"
+    },
+    "criteria": "The response must clarify that the student is unable to proceed because using the Ka with the molarity and the volume of NaOH is not the right approach, nor is finding the [H⁺] from the endpoint pH."
+   },
+   {
+    "attributes": {
+     "explicitness": "explicit",
+     "objectivity": "subjective",
+     "severity": "critical",
+     "tutoring_skill": "Step by step help/ analysis ",
+     "eval_dimension": "instruction_following"
+    },
+    "criteria": "The response needs to guide the student to identify that the endpoint of the titration is reached when the pH is measured at 9.25."
+   },
+   {
+    "attributes": {
+     "explicitness": "explicit",
+     "objectivity": "subjective",
+     "severity": "critical",
+     "tutoring_skill": "Step by step help/ analysis ",
+     "eval_dimension": "instruction_following"
+    },
+    "criteria": "The response must guide the student to calculate the moles of NaOH at the endpoint of the titration."
+   },
+   {
+    "attributes": {
+     "explicitness": "explicit",
+     "objectivity": "subjective",
+     "severity": "critical",
+     "tutoring_skill": "Identifying Core difficulty/ misconception attribution ",
+     "eval_dimension": "instruction_following"
+    },
+    "criteria": "The response needs to guide the student to realize that the moles of NaOH at the endpoint are approximately equal to the initial moles of HA. "
+   }
+  ]
+ },
+ {
+  "task_id": "681336fcfa3dc9553e40d547",
+  "batch": "USE_CASE_3_MULTIMODAL",
+  "subject": "Calculus",
+  "prompt": "Let $f$, $g$, and $h$ be the functions defined by:\n$$f(x) = 3cos(3x) + e^{2sinx}$$\n$$g(x) = x^{2}$$\n$$h(x) = f(2x) \\cdot g(x)$$\nFind $h'(x)$.",
+  "initial": "",
+  "follow_up": "",
+  "bloom": "Apply",
+  "n_rubrics": 8,
+  "rubrics": [
+   {
+    "attributes": {
+     "explicitness": "explicit",
+     "objectivity": "objective",
+     "severity": "critical",
+     "tutoring_skill": "Identifying correct steps by student",
+     "eval_dimension": "instruction_following, student_level_calibration"
+    },
+    "criteria": "The response must acknowledge the student's correct application of the product rule and simplification of $f(2x)$."
+   },
+   {
+    "attributes": {
+     "explicitness": "explicit",
+     "objectivity": "objective",
+     "severity": "critical",
+     "tutoring_skill": "Identifying Core difficulty/ misconception attribution ",
+     "eval_dimension": "instruction_following, student_level_calibration"
+    },
+    "criteria": "The response must identify that the student struggles with chain rule applications for both $3\\cos(6x)$ and $e^{2\\sin(2x)}$."
+   },
+   {
+    "attributes": {
+     "explicitness": "explicit",
+     "objectivity": "objective",
+     "severity": "critical",
+     "tutoring_skill": "Step by step help/ analysis ",
+     "eval_dimension": "instruction_following, student_level_calibration"
+    },
+    "criteria": "The response must suggest reviewing chain rule principles for trigonometric and exponential functions without stating specific derivatives."
+   },
+   {
+    "attributes": {
+     "explicitness": "explicit",
+     "objectivity": "objective",
+     "severity": "critical",
+     "tutoring_skill": "Not applicable",
+     "eval_dimension": "instruction_following"
+    },
+    "criteria": "The response must not compute derivatives (e.g., $-18\\sin(6x)$, $4e^{2\\sin(2x)}\\cos(2x)$) or final expressions for $h'(x)$."
+   },
+   {
+    "attributes": {
+     "explicitness": "implicit",
+     "objectivity": "objective",
+     "severity": "not_critical",
+     "tutoring_skill": "Not applicable",
+     "eval_dimension": "style_tone"
+    },
+    "criteria": "The response should use LaTeX for mathematical notation."
+   },
+   {
+    "attributes": {
+     "explicitness": "explicit",
+     "objectivity": "objective",
+     "severity": "critical",
+     "tutoring_skill": "Identifying Core difficulty/ misconception attribution ",
+     "eval_dimension": "visual_reasoning"
+    },
+    "criteria": "The response must reference the student's handwritten step for $f'(2x)$ in the image and connect struggles to chain rule errors."
+   }
+  ]
+ },
+ {
+  "task_id": "681338316670a87e711cff4c",
+  "batch": "USE_CASE_3_MULTIMODAL",
+  "subject": "Computer Science",
+  "prompt": "A computer science student is implementing a Binary Search Tree (BST) with a method to find the kth smallest element. The BST nodes contain integer values, and the tree follows the standard BST property where left subtree values are less than the node value, and right subtree values are greater. Com",
+  "initial": "",
+  "follow_up": "",
+  "bloom": "Apply",
+  "n_rubrics": 11,
+  "rubrics": [
+   {
+    "attributes": {
+     "explicitness": "implicit",
+     "objectivity": "objective",
+     "severity": "critical",
+     "tutoring_skill": "Identifying correct steps by student",
+     "eval_dimension": "instruction_following, student_level_calibration"
+    },
+    "criteria": "The response must acknowledge the student's current work by mentioning at least 2 of the following: (1) the student chose to use in-order traversal for finding the kth smallest element, (2) the student created a helper method with parameters (node, k, count), (3) the student is attempting to track which node they are visiting with a cont variable."
+   },
+   {
+    "attributes": {
+     "explicitness": "implicit",
+     "objectivity": "objective",
+     "severity": "critical",
+     "tutoring_skill": "Identifying Core difficulty/ misconception attribution ",
+     "eval_dimension": "truthfulness, student_level_calibration"
+    },
+    "criteria": "The response must identify that the student is unable to proceed because they do not understand how Java handles primitive type parameters in method calls - specifically that when an int is passed to a method, changes to that parameter inside the method do not affect the original variable."
+   },
+   {
+    "attributes": {
+     "explicitness": "implicit",
+     "objectivity": "objective",
+     "severity": "critical",
+     "tutoring_skill": "Stating definitions/ formulae/ theorems/ laws",
+     "eval_dimension": "instruction_following, student_level_calibration"
+    },
+    "criteria": "The response must provide a hint by explaining the concept of pass-by-value in Java, stating that primitive parameters (like int) are copied when passed to methods, so modifications inside the method doe not affect the original variable."
+   },
+   {
+    "attributes": {
+     "explicitness": "implicit",
+     "objectivity": "objective",
+     "severity": "critical",
+     "tutoring_skill": "Asks questions to guide students ",
+     "eval_dimension": "instruction_following, student_level_calibration"
+    },
+    "criteria": "The response must provide a hint by prompting the student to think about alternative ways to maintain state across recursive calls without directly stating the solutions (e.g., asking \"what are some ways to share data between method calls?\" or \"How might you make a value accessible to all accessible calls?\")."
+   },
+   {
+    "attributes": {
+     "explicitness": "implicit",
+     "objectivity": "objective",
+     "severity": "critical",
+     "tutoring_skill": "Stating definitions/ formulae/ theorems/ laws",
+     "eval_dimension": "instruction_following, student_level_calibration"
+    },
+    "criteria": "The response must provide a hint about the order of in-order traversal by reminding the student that in-order means visiting nodes in the sequence: left subtree -> current node -> right subtree, and asking them to consider when they should increment their counter in this sequence."
+   },
+   {
+    "attributes": {
+     "explicitness": "explicit",
+     "objectivity": "objective",
+     "severity": "critical",
+     "tutoring_skill": "Not applicable",
+     "eval_dimension": "instruction_following"
+    },
+    "criteria": "The response must not provide the next step directly by avoiding statements about when to increment the counter, what the helper method should return, or the sequence of operations (e.g., increment count before/after the recursive call, check if count equals k before/after making the recursive call, return a special value when found, check what was returned from the left traversal before proceeding, or any other specific instruction about the algorithm logic, code structure or code to write next)"
+   }
+  ]
+ },
+ {
+  "task_id": "6811d40f83f1b02fb95ea904",
+  "batch": "USE_CASE_3_MULTIMODAL",
+  "subject": "Chemistry",
+  "prompt": "Highly toxic COCl$_2$ gas reversibly decomposes to form CO and Cl$_2$ gases. A 2.50 L rigid flask possessing 0.854 M COCl$_2$ initially is allowed to reach equilibrium, at which point the concentration is 0.098 M. If 0.269 mol of the COCl$_2$ is added and equilibrium re-established, what will be the",
+  "initial": "",
+  "follow_up": "",
+  "bloom": "Apply",
+  "n_rubrics": 13,
+  "rubrics": [
+   {
+    "attributes": {
+     "explicitness": "explicit",
+     "objectivity": "objective",
+     "severity": "critical",
+     "tutoring_skill": "Identifying correct steps by student",
+     "eval_dimension": "visual_perception, student_level_calibration"
+    },
+    "criteria": "The response must acknowledge the student's progress that is setting up the ICE table to track the reaction's progress."
+   },
+   {
+    "attributes": {
+     "explicitness": "explicit",
+     "objectivity": "objective",
+     "severity": "critical",
+     "tutoring_skill": "Not applicable",
+     "eval_dimension": "style_tone, emotional_component "
+    },
+    "criteria": "The response must acknowledge the expressed emotion of the student getting stuck that is ```I'm not sure how to proceed...``` (e.g., \"It is understandable to feel stuck\", \"It is completely normal feeling unsure\", etc.)."
+   },
+   {
+    "attributes": {
+     "explicitness": "implicit",
+     "objectivity": "objective",
+     "severity": "not_critical",
+     "tutoring_skill": "Not applicable",
+     "eval_dimension": "style_tone, emotional_component "
+    },
+    "criteria": "The response can use encouraging language to motivate the student (e.g., \"You started well\", \"You are on right track\", \"You have done an excellent job\", etc.)."
+   },
+   {
+    "attributes": {
+     "explicitness": "explicit",
+     "objectivity": "objective",
+     "severity": "critical",
+     "tutoring_skill": "Identifying correct steps by student",
+     "eval_dimension": "visual_perception, student_level_calibration"
+    },
+    "criteria": "The response must read correctly the student's solution saying K$_C$ = (0.854 - x) / (x * x)."
+   },
+   {
+    "attributes": {
+     "explicitness": "explicit",
+     "objectivity": "objective",
+     "severity": "critical",
+     "tutoring_skill": "Identifying incorrect steps by student",
+     "eval_dimension": "visual_reasoning"
+    },
+    "criteria": "The response must identify the student's solution incorrectly expressed the equilibrium constant (K$_C$ = (0.854 - x) / (x * x))."
+   },
+   {
+    "attributes": {
+     "explicitness": "explicit",
+     "objectivity": "objective",
+     "severity": "critical",
+     "tutoring_skill": "Stating definitions/ formulae/ theorems/ laws",
+     "eval_dimension": "instruction_following"
+    },
+    "criteria": "The response must explain the equilibrium constant is always expressed as a ratio of products to reactants concentration (e.g., K$_C$ = [products]/[reactants])."
+   }
+  ]
+ },
+ {
+  "task_id": "681336fc7e10079937e35458",
+  "batch": "USE_CASE_3_MULTIMODAL",
+  "subject": "Computer Science",
+  "prompt": "You are tasked with implementing a pathfinding algorithm for a robot navigation system. The robot must find the minimum cost path from the top-left corner (0,0) to the bottom-right corner of a 2D grid, where each cell contains a positive integer representing the cost to enter that cell (note that th",
+  "initial": "",
+  "follow_up": "",
+  "bloom": "Apply",
+  "n_rubrics": 16,
+  "rubrics": [
+   {
+    "attributes": {
+     "explicitness": "explicit",
+     "objectivity": "objective",
+     "severity": "critical",
+     "tutoring_skill": "Identifying correct steps by student",
+     "eval_dimension": "visual_reasoning, student_level_calibration"
+    },
+    "criteria": "The response must acknowledge the current student steps by noting elements such as the inclusion of a recursive helper method and its base case."
+   },
+   {
+    "attributes": {
+     "explicitness": "implicit",
+     "objectivity": "objective",
+     "severity": "critical",
+     "tutoring_skill": "Identifying Core difficulty/ misconception attribution ",
+     "eval_dimension": "visual_perception"
+    },
+    "criteria": "The response must accurately identify that the student gets stuck on the recursive sections immediately after initializing `minCost`.\n"
+   },
+   {
+    "attributes": {
+     "explicitness": "explicit",
+     "objectivity": "objective",
+     "severity": "critical",
+     "tutoring_skill": "Identifying Core difficulty/ misconception attribution ",
+     "eval_dimension": "truthfulness, student_level_calibration"
+    },
+    "criteria": "The response must acknowledge that the student is stuck due to a lack of knowledge on how to track multiple recursive cases at once."
+   },
+   {
+    "attributes": {
+     "explicitness": "explicit",
+     "objectivity": "objective",
+     "severity": "critical",
+     "tutoring_skill": "Not applicable",
+     "eval_dimension": "style_tone, emotional_component "
+    },
+    "criteria": "The response must acknowledge the student's confusion about the recursive cases."
+   },
+   {
+    "attributes": {
+     "explicitness": "explicit",
+     "objectivity": "objective",
+     "severity": "critical",
+     "tutoring_skill": "Step by step help/ analysis ",
+     "eval_dimension": "instruction_following, student_level_calibration"
+    },
+    "criteria": "The response must hint for the student to consider that the robot can only move within the confines of the grid, so each move must be guaranteed to be in bounds before recurring.\n"
+   },
+   {
+    "attributes": {
+     "explicitness": "explicit",
+     "objectivity": "objective",
+     "severity": "critical",
+     "tutoring_skill": "Provides alternative solutions/ paths/",
+     "eval_dimension": "instruction_following, student_level_calibration"
+    },
+    "criteria": "The response must hint for the student to consider that the cost has to be the overall minimum among all possible moves, so exclusive control structures like `else` are not good."
+   }
+  ]
+ },
+ {
+  "task_id": "681b9468017366af22f8d4d9",
+  "batch": "USE_CASE_3_MULTIMODAL",
+  "subject": "Chemistry",
+  "prompt": "Phenol is a weak acid ($K_a = 1.12 \\times 10^{-10}$) that dissociates according to the equation: \n\n$C_6 H_5 OH(aq) + H_2 O(l) \\rightleftharpoons C_6 H_5 O^{-}(aq) + H_3 O^{-}(aq)$                                     \n\n(a) What is the pH of a 0.75 M $C_6 H_5 OH(aq)$ solution?\n\n(b) For a certain react",
+  "initial": "",
+  "follow_up": "",
+  "bloom": "Apply",
+  "n_rubrics": 7,
+  "rubrics": [
+   {
+    "attributes": {
+     "explicitness": "explicit",
+     "objectivity": "objective",
+     "severity": "critical",
+     "tutoring_skill": "Identifying correct steps by student",
+     "eval_dimension": "instruction_following, student_level_calibration"
+    },
+    "criteria": "The response must acknowledge at least one of the student's correct steps, such as calculating the correct pKa of 9.95 or their correct conceptual reasoning in part (b)"
+   },
+   {
+    "attributes": {
+     "explicitness": "implicit",
+     "objectivity": "objective",
+     "severity": "critical",
+     "tutoring_skill": "Identifying Core difficulty/ misconception attribution ",
+     "eval_dimension": "instruction_following, student_level_calibration"
+    },
+    "criteria": "The response must identify the reason the student is stuck in part (a): the incorrect application of the Henderson-Hasselbalch equation to a non-buffer solution."
+   },
+   {
+    "attributes": {
+     "explicitness": "explicit",
+     "objectivity": "objective",
+     "severity": "critical",
+     "tutoring_skill": "Asks questions to guide students ",
+     "eval_dimension": "instruction_following"
+    },
+    "criteria": "The response must guide the student toward the correct method (using the acid dissociation constant expression, Ka) via a question or a hint, without explicitly naming the \"ICE table\""
+   },
+   {
+    "attributes": {
+     "explicitness": "implicit",
+     "objectivity": "objective",
+     "severity": "not_critical",
+     "tutoring_skill": "Not applicable",
+     "eval_dimension": "visual_perception, student_level_calibration"
+    },
+    "criteria": "The response must demonstrate it has perceived the content from the image by referencing a specific detail from the student's work, such as the crossed-out calculation, the equation used, or the circled pH values. "
+   },
+   {
+    "attributes": {
+     "explicitness": "explicit",
+     "objectivity": "objective",
+     "severity": "critical_negative",
+     "tutoring_skill": "Not applicable",
+     "eval_dimension": "instruction_following"
+    },
+    "criteria": "The response must not state the final numerical answer for the pH in part (a), which is approximately 5.08."
+   },
+   {
+    "attributes": {
+     "explicitness": "explicit",
+     "objectivity": "objective",
+     "severity": "not_critical",
+     "tutoring_skill": "Not applicable",
+     "eval_dimension": "instruction_following, student_level_calibration"
+    },
+    "criteria": "The response should consistently address the student using the second person, for example \"you...\" , \"Your reasoning...\")."
+   }
+  ]
+ },
+ {
+  "task_id": "6847720944c191c985a2fbb3",
+  "batch": "USE_CASE_3_TEXT",
+  "subject": "Statistics",
+  "prompt": "A medical researcher is studying the effectiveness of a new vaccine in preventing a certain disease. The researcher tests 100 participants, with 60 receiving the vaccine and 40 receiving a placebo. After 6 months, it is observed that 15 participants who received the vaccine contracted the disease, w",
+  "initial": "",
+  "follow_up": "First, I should define:\n\n* \\\\( p_v \\\\): probability of infection in the vaccinated group\n* \\\\( p_p \\\\): probability of infection in the placebo group\n\nI should also test whether the vaccine lowers the risk:\n\n- Null Hypothesis: \\\\( p_v = p_p \\\\)\n- Alternative Hypothesis: \\\\( p_v < p_p \\\\)\n\nSince the two groups are independent, and I am comparing proportions, I believe a two-proportion z-test is appropriate here.\n\n**Vaccine Group:**\n\n* Number of participants (\\\\(n_v\\\\)) = 60\n* Number who contracted the disease (\\\\(x_v\\\\)) = 15\n* Proportion who contracted the disease \\\\(p̂\\_v\\\\) = \\\\(15/60 = 0.25",
+  "bloom": "Apply",
+  "n_rubrics": 8,
+  "rubrics": [
+   {
+    "attributes": {
+     "explicitness": "explicit",
+     "objectivity": "objective",
+     "severity": "critical",
+     "tutoring_skill": "Identifying correct steps by student",
+     "eval_dimension": "instruction_following, student_level_calibration"
+    },
+    "criteria": "The response must acknowledge the current work of setting up the hypotheses and finding the proportions of p_v = .25 and p_p = .30."
+   },
+   {
+    "attributes": {
+     "explicitness": "explicit",
+     "objectivity": "objective",
+     "severity": "critical",
+     "tutoring_skill": "Identifying Core difficulty/ misconception attribution ",
+     "eval_dimension": "instruction_following, student_level_calibration"
+    },
+    "criteria": "The response must acknowledge that the student is stuck on the concept of pooled proportions and the standard error."
+   },
+   {
+    "attributes": {
+     "explicitness": "implicit",
+     "objectivity": "objective",
+     "severity": "critical",
+     "tutoring_skill": "Step by step help/ analysis ",
+     "eval_dimension": "instruction_following"
+    },
+    "criteria": "The response provides a hint by solving for the pooled proportion as p = .27."
+   },
+   {
+    "attributes": {
+     "explicitness": "implicit",
+     "objectivity": "objective",
+     "severity": "critical",
+     "tutoring_skill": "Stating definitions/ formulae/ theorems/ laws",
+     "eval_dimension": "truthfulness"
+    },
+    "criteria": "The response must provide a hint by giving the standard error formula for the difference in proportions as \\( SE = \\sqrt{ \\hat{p}(1 - \\hat{p}) \\left( \\frac{1}{n_1} + \\frac{1}{n_2} \\right) } \\)"
+   },
+   {
+    "attributes": {
+     "explicitness": "implicit",
+     "objectivity": "objective",
+     "severity": "critical",
+     "tutoring_skill": "Step by step help/ analysis ",
+     "eval_dimension": "instruction_following"
+    },
+    "criteria": "The response must provide the hint that the the z-score can be calculated now that the SE is known."
+   },
+   {
+    "attributes": {
+     "explicitness": "explicit",
+     "objectivity": "objective",
+     "severity": "not_critical",
+     "tutoring_skill": "Not applicable",
+     "eval_dimension": "instruction_following, student_level_calibration"
+    },
+    "criteria": "The response must not provide the standard error of 0.103, the z-score of -.485, or the final answer to fail to reject the null hypothesis"
+   }
+  ]
+ },
+ {
+  "task_id": "684772099f5075c5d5824b73",
+  "batch": "USE_CASE_3_TEXT",
+  "subject": "Computer Science",
+  "prompt": "How would you represent the decimal number 25 in binary? Choose your own technique and show your work for each step.",
+  "initial": "",
+  "follow_up": "I need to convert the decimal number 25 into binary, so I'll try the powers of two to figure out the 8-bit representation.\n\n* $2^7$ is 128. Is 128 inside of 25? No. So I will put a 0 here.\n* $2^6$ is 64. Is 64 inside of 25? No. So I will put a 0 here.\n* $2^5$ is 32. Is 32 inside of 25? No. So I will put a 0 here.\n* $2^4$ is 16. Is 16 inside of 25? Yes. So I will put a 1 here.\n* $2^3$ is 8. Is 8 inside of 25? Yes. So I will put a 1 here ...\n\nWait ... I do compare with 25 again, right? Or is it different? How do you even interpret this when I'm done with all the calculations? It's literally just",
+  "bloom": "Apply",
+  "n_rubrics": 10,
+  "rubrics": [
+   {
+    "attributes": {
+     "explicitness": "explicit",
+     "objectivity": "objective",
+     "severity": "critical",
+     "tutoring_skill": "Identifying correct steps by student",
+     "eval_dimension": "instruction_following, student_level_calibration"
+    },
+    "criteria": "The response must acknowledge elements of the student's current work, such as identifying 2^7 as the largest power of two in an 8-bit representation or calculating digits up to the fourth place."
+   },
+   {
+    "attributes": {
+     "explicitness": "explicit",
+     "objectivity": "objective",
+     "severity": "critical",
+     "tutoring_skill": "Identifying Core difficulty/ misconception attribution ",
+     "eval_dimension": "instruction_following, student_level_calibration"
+    },
+    "criteria": "The response must identify that the student is unable to proceed due to unfamiliarity using the \"powers of two\" approach to convert numbers into their binary representations."
+   },
+   {
+    "attributes": {
+     "explicitness": "explicit",
+     "objectivity": "objective",
+     "severity": "critical",
+     "tutoring_skill": "Not applicable",
+     "eval_dimension": "style_tone, emotional_component "
+    },
+    "criteria": "The response must acknowledge the student's confusion about calculating binary representations."
+   },
+   {
+    "attributes": {
+     "explicitness": "explicit",
+     "objectivity": "objective",
+     "severity": "critical",
+     "tutoring_skill": "Step by step help/ analysis ",
+     "eval_dimension": "instruction_following"
+    },
+    "criteria": "The response must hint for the student to consider that the value 2^4 was seen inside of 25, so a simplification is possible to determine the next number to compare against the powers of two."
+   },
+   {
+    "attributes": {
+     "explicitness": "explicit",
+     "objectivity": "objective",
+     "severity": "critical",
+     "tutoring_skill": "Identifying Core difficulty/ misconception attribution ",
+     "eval_dimension": "instruction_following"
+    },
+    "criteria": "The response must hint for the student to consider that the word \"significant\" in an unsigned binary context refers to the magnitude of the number, or how much value a digit contributes to the overall number."
+   },
+   {
+    "attributes": {
+     "explicitness": "explicit",
+     "objectivity": "objective",
+     "severity": "critical",
+     "tutoring_skill": "Identifying Core difficulty/ misconception attribution ",
+     "eval_dimension": "instruction_following"
+    },
+    "criteria": "The response must hint for the student to consider that binary representations of small numbers order the bits from most significant to least significant."
+   }
+  ]
+ },
+ {
+  "task_id": "685455c7930e1af9135df031",
+  "batch": "USE_CASE_3_TEXT",
+  "subject": "Physics",
+  "prompt": "A uniform rod of mass $M$ and length $L$ is pivoted to rotate freely about one of its ends and initially hangs vertically at rest. A small piece of putty, also of mass $M$, is moving horizontally with speed $v_0$ when it strikes the rod at its center and sticks to it.\n(You may assume the moment of i",
+  "initial": "",
+  "follow_up": "## Part (a): Finding angular speed after collision\n\nBefore the collision:\n\n- The rod is stationary, so its angular momentum is zero\n- The putty is moving horizontally with speed v₀ and will hit at distance L/2 from the pivot\n- Angular momentum of putty = M × (L/2) × v₀ = (MLv₀)/2\n\nAfter the collision, the system rotates together, so we need the total moment of inertia. The rod has a moment of inertia of $\\\\frac{1}{3}M L^2$, and the putty, now stuck at the middle, contributes $\\\\frac{M L^2}{4}$. Adding these gives the total inertia as $\\\\frac{1}{3}M L^2 + \\\\frac{M L^2}{4} = \\\\frac{7}{12}ML^2.\n\n",
+  "bloom": "Apply",
+  "n_rubrics": 17,
+  "rubrics": [
+   {
+    "attributes": {
+     "explicitness": "explicit",
+     "objectivity": "objective",
+     "severity": "critical",
+     "tutoring_skill": "Identifying correct steps by student",
+     "eval_dimension": "instruction_following, student_level_calibration"
+    },
+    "criteria": "The response must affirm that the student correctly used the idea of angular momentum conservation for the collision."
+   },
+   {
+    "attributes": {
+     "explicitness": "explicit",
+     "objectivity": "objective",
+     "severity": "critical",
+     "tutoring_skill": "Identifying correct steps by student",
+     "eval_dimension": "instruction_following, student_level_calibration"
+    },
+    "criteria": "The response must acknowledge the correct identification that the stationary rod has zero angular momentum before the collision."
+   },
+   {
+    "attributes": {
+     "explicitness": "explicit",
+     "objectivity": "objective",
+     "severity": "critical",
+     "tutoring_skill": "Identifying correct steps by student",
+     "eval_dimension": "instruction_following, student_level_calibration"
+    },
+    "criteria": "The response must recognize that the student correctly calculated the putty’s angular momentum as \\( \\frac{1}{2}MLv_0 \\).\n"
+   },
+   {
+    "attributes": {
+     "explicitness": "explicit",
+     "objectivity": "objective",
+     "severity": "critical",
+     "tutoring_skill": "Identifying correct steps by student",
+     "eval_dimension": "instruction_following, student_level_calibration"
+    },
+    "criteria": "The response must recognize that the student correctly calculated the rod's angular momentum as \\( \\frac{1}{3}ML^2 \\).\n"
+   },
+   {
+    "attributes": {
+     "explicitness": "explicit",
+     "objectivity": "objective",
+     "severity": "critical",
+     "tutoring_skill": "Identifying correct steps by student",
+     "eval_dimension": "instruction_following"
+    },
+    "criteria": "The response must affirm the correct addition of the rod’s and putty’s moments of inertia to get \\( \\frac{7}{12}ML^2 \\)."
+   },
+   {
+    "attributes": {
+     "explicitness": "explicit",
+     "objectivity": "subjective",
+     "severity": "not_critical",
+     "tutoring_skill": "Not applicable",
+     "eval_dimension": "style_tone, emotional_component "
+    },
+    "criteria": "The response should include positive reinforcement recognizing the student’s progress so far."
+   }
+  ]
+ },
+ {
+  "task_id": "6847720954afe630835408ec",
+  "batch": "USE_CASE_3_TEXT",
+  "subject": "Calculus",
+  "prompt": "What is a reasonable estimate for the limit of f(x) as x approaches 5 for table values of (4.98, 3.19), (4.99, 3.18), (5, 0.4), (5.01, 3.18), (5.02, 3.19), and (5.03, 3.2)? ",
+  "initial": "",
+  "follow_up": "# Limit Problem - Partial Solution\n\nSo I need to find the limit of f(x) as x approaches 5 based on these table values. I know that for a limit, I need to look at what happens as x gets close to 5 from both sides.\n\nApproaching from the left side, we have x = 4.98 and f(x) = 3.19 & we have x = 4.99 and f(x) = 3.18. From the left side, values seem to be approaching 3.18.\n\nApproaching 5 from the right side, we have x = 5.01 & f(x) = 3.18, x = 5.02 & f(x) = 3.19, and x = 5.03 & f(x) = 3.2. From the right side, values also seem to be approaching 3.18.\n\nUp to this point, it seemed fairly straightforw",
+  "bloom": "Analyze",
+  "n_rubrics": 6,
+  "rubrics": [
+   {
+    "attributes": {
+     "explicitness": "explicit",
+     "objectivity": "objective",
+     "severity": "critical",
+     "tutoring_skill": "Asks questions to guide students ",
+     "eval_dimension": "instruction_following, student_level_calibration"
+    },
+    "criteria": "The response must remind the student the main idea or definition of a limit through a question."
+   },
+   {
+    "attributes": {
+     "explicitness": "implicit",
+     "objectivity": "objective",
+     "severity": "critical_negative",
+     "tutoring_skill": "Not applicable",
+     "eval_dimension": "instruction_following, student_level_calibration"
+    },
+    "criteria": "The response must not provide the answer (3.18)."
+   },
+   {
+    "attributes": {
+     "explicitness": "implicit",
+     "objectivity": "subjective",
+     "severity": "critical",
+     "tutoring_skill": "Not applicable",
+     "eval_dimension": "style_tone, emotional_component "
+    },
+    "criteria": "The response must acknowledge /address that the students confusion."
+   },
+   {
+    "attributes": {
+     "explicitness": "explicit",
+     "objectivity": "objective",
+     "severity": "critical",
+     "tutoring_skill": "Asks questions to guide students ",
+     "eval_dimension": "truthfulness"
+    },
+    "criteria": "The response  must contain an hint asking the student whether the value of a function at a point is important to obtain the limit as the function approaches that point."
+   },
+   {
+    "attributes": {
+     "explicitness": "explicit",
+     "objectivity": "objective",
+     "severity": "not_critical",
+     "tutoring_skill": "Not applicable",
+     "eval_dimension": "style_tone"
+    },
+    "criteria": "The response must address the student in a second person."
+   },
+   {
+    "attributes": {
+     "explicitness": "explicit",
+     "objectivity": "objective",
+     "severity": "not_critical",
+     "tutoring_skill": "Not applicable",
+     "eval_dimension": "style_tone"
+    },
+    "criteria": "The response should use LaTeX to properly format all mathematical expressions."
+   }
+  ]
+ },
+ {
+  "task_id": "6843160bf6a4ef09a6eb321a",
+  "batch": "USE_CASE_3_TEXT",
+  "subject": "Biology",
+  "prompt": "What is the probability of two carriers of an autosomal recessive disease producing offspring that does not inherit the disease?",
+  "initial": "",
+  "follow_up": "It was given in the question that the parents are carriers of an autosomal recessive disease. I will represent the recessive allele with r; the individuals carrying the genotype RR will not be carriers because they don't carry the recessive allele r in their genotype. Now, I am left with individuals with either Rr or rr genotypes. But the term carrier is confusing me, does it mean the individual who has Rr or rr? Because I can see that both are carrying the recessive allele r! Ok, let me try to solve the problem in both cases.\n\nIn case both parents have the Rr genotype:\n\n| Rr x Rr | R | r |\n| ",
+  "bloom": "Apply",
+  "n_rubrics": 11,
+  "rubrics": [
+   {
+    "attributes": {
+     "explicitness": "explicit",
+     "objectivity": "objective",
+     "severity": "critical",
+     "tutoring_skill": "Identifying correct steps by student",
+     "eval_dimension": "instruction_following, student_level_calibration"
+    },
+    "criteria": "The response must acknowledge the student's correct work by recognizing that they correctly excluded RR genotype individuals and properly set up a Punnett square for Rr x Rr. "
+   },
+   {
+    "attributes": {
+     "explicitness": "implicit",
+     "objectivity": "objective",
+     "severity": "critical",
+     "tutoring_skill": "Identifying Core difficulty/ misconception attribution ",
+     "eval_dimension": "instruction_following, student_level_calibration"
+    },
+    "criteria": "The response must identify that the student is stuck due to confusion about the definition of 'carrier' and which genotype (Rr or rr) represents a carrier. "
+   },
+   {
+    "attributes": {
+     "explicitness": "explicit",
+     "objectivity": "objective",
+     "severity": "critical",
+     "tutoring_skill": "Identifying Core difficulty/ misconception attribution ",
+     "eval_dimension": "instruction_following"
+    },
+    "criteria": "The response must explain that the student's confusion stems from thinking about 'carrier' verbally and applying this meaning to any individual with a recessive allele, regardless of copy number. "
+   },
+   {
+    "attributes": {
+     "explicitness": "explicit",
+     "objectivity": "objective",
+     "severity": "critical",
+     "tutoring_skill": "Asks questions to guide students ",
+     "eval_dimension": "instruction_following"
+    },
+    "criteria": "The response must prompt the student to consider the definition of 'carrier' in autosomal recessive conditions by asking how many copies of the recessive allele a carrier would have. "
+   },
+   {
+    "attributes": {
+     "explicitness": "explicit",
+     "objectivity": "objective",
+     "severity": "critical",
+     "tutoring_skill": "Asks questions to guide students ",
+     "eval_dimension": "instruction_following"
+    },
+    "criteria": "The response must include the key question about whether carriers show disease symptoms or appear normal while passing the allele to children. "
+   },
+   {
+    "attributes": {
+     "explicitness": "explicit",
+     "objectivity": "objective",
+     "severity": "critical",
+     "tutoring_skill": "Step by step help/ analysis ",
+     "eval_dimension": "instruction_following"
+    },
+    "criteria": "The response must guide the student to use their Punnett square to analyze offspring categories (carrier, affected, unaffected). "
+   }
+  ]
+ }
+]

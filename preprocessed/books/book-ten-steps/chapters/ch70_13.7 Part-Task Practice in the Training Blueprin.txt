@@ -1,0 +1,80 @@
+Step 10: Design Part-Task Practice  271
+13.7  Part-Task Practice in the Training Blueprint
+Two guidelines help connect part-task practice to the training blueprint.
+First, part-task practice should always be provided in a fruitful cognitive con-
+text, meaning that learners must already be able to relate and integrate it to
+required whole-task performance. This could be reached by first presenting
+modeling examples or other learning tasks that allow learners to understand
+how the part-task fits into the whole task. Part-task practice without an
+appropriate cognitive context, such as extensive part-task practice in advance
+of whole-task training or drill courses prior to the actual training program,
+are likely to be ineffective. This principle is clearly illustrated in a study by
+Carlson, Khoo, and Elliot (1990), who found no positive effect of 8,000
+items for Boolean functions that were practiced before the whole task of
+troubleshooting logical circuits; but the practice items for Boolean functions
+did have a positive effect on the fluency of whole-task performance when
+they were practiced after exposure to a simple version of the whole task.
+Second, part-task training is best distributed over time in sessions that
+are alternated with learners working on learning tasks in intermixed training
+(see Figure 13.3). Further, if part-task practice is provided for more than
+one recurrent aspect of the whole skill, both different part-task practice
+sessions and working on the whole learning tasks are best intermixed to
+promote integration (Schneider, 1985). Intermixed training might also be
+very useful for the training of double-classified skills (see Section 5.3). In
+this case, extensive part-task practice is provided even though it is known
+that the developed routines are not powerful enough to cope with all situa-
+tions the learner might encounter. The learning tasks are then used to create
+occasional impasses which confront the learners with situations where the
+routines do not work and which train them to switch from an automatic to
+a problem-solving mode. The learners are then trained to ‘switch cognitive
+gears’ (Louis & Sutton, 1991) or to ‘cognitively slow down’ when the situa-
+tion requires that (Moulton et al., 2010).
+To conclude this chapter, Table 13.5 presents one of the task classes from
+a training blueprint for the moderately complex skill ‘searching for research
+literature’ (you may refer back to Table 6.2 for a description of the other
+task classes). A specification of part-task practice has been added to this task
+Figure 13.3 
+Intermixing practice on learning tasks and part-task practice for
+two selected recurrent task aspects.
+
+Table 13.5 
+Preliminary training blueprint for the moderately complex skill ‘searching for relevant research literature.’ For one task
+class, a specification of part-task practice has been added to the blueprint.
+Task Class 3
+Learners are confronted with situations where the concepts in the to-be-searched domain are not clearly defined. Identical
+terms are used for different concepts, and identical concepts are described with different terms. A large amount of articles
+is written about the subject, and articles are written in several fields of research. Therefore, next to searching on titles of
+articles, the search also needs to be performed on abstracts and texts. In addition, databases from different fields of research
+have to be searched. Many search terms need to be interconnected with Boolean operators to make sure that all relevant
+articles (using different terminology) are found and that irrelevant articles (using the same terminology as relevant ones) are
+excluded.
+Supportive Information: Presentation of cognitive strategies
+SAP for determining the number of databases to search and whether to also search on abstracts and full texts.
+Supportive Information: Presentation of mental models
+• 
+Structural model of templates of search queries describing Boolean combinations of search terms that can be used to search
+for articles about ill-defined subjects.
+• 
+Conceptual model of different types of databases for different fields of study, describing structure, special search
+requirements, etc.
+Learning Task 3.1: Completion + Reverse
+Learners receive a research question and
+an elaborate search query. They have
+to predict which databases should be
+used and then perform the query. They
+then have to refine the query and select
+relevant articles.
+Procedural Information
+Procedures for searching specific
+databases
+Part-task practice
+Applying Boolean operators
+Learning Task 3.2: Conventional
+Learners receive a research question. They
+have to perform a literature search for
+the ten most relevant articles.
+Procedural Information
+Procedures for searching specific
+databases (fading)
+Supportive Information: Cognitive feedback
+Learners receive feedback on their approach to solve the problem in Learning Task 3.2.

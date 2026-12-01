@@ -1,0 +1,294 @@
+135
+14    PROBLEM-SOLVING
+14 PROBLEM-SOLVING
+PROBLEM-SOLVING
+
+136
+III
+WHICH LEARNING ACTIVITIES SUPPORT LEARNING
+PAPER
+“Human problem solving”1
+PROBLEM-SOLVING
+How to find a needle in a haystack
+14
+QUOTE
+“Problem solving was regarded by many, at that time, as a mystical,
+almost magical, human activity – as though the preservation of
+human dignity depended on man’s remaining inscrutable to himself,
+on the magic-making processes remaining unexplained”.
+Why you should read this article
+Back in the 1980s, every kid in my neighbourhood had a Rubik’s cube.
+I can remember often picking one up and having several attempts at
+various solutions but I don’t remember ever solving it. The challenge
+was both simple and complex: twist the cube until every face had nine
+panels of the same colour. Sounds straightforward until you learn that
+the cube had 3 billion combinations but only one solution as a 1980s TV
+commercial claimed.2 How then could a child (or adult for that matter)
+solve such a problem with seemingly impossible odds?
+As popular as the cube itself were the guides on how to solve it. In
+1981, three of the top ten best-selling books in the US were books on how
+to solve the Rubik’s cube (Singmaster, 1994). The solution cannot be
+found randomly and requires two key elements: first knowing where to
+start and second knowing what to do. A decade before, Newell and Simon
+came up with their theory of how people solve problems, using computer
+simulated problems which began to lift the lid on the mystical nature of
+problems like the Rubik’s cube. They posited that people have “problem
+spaces”, an internalised representation of the problem that looks very
+different than the external representation of the problem. What is so
+important about their work is that they managed to shine a light on those
+inner processes and demystify a lot of the “magic” of problem-solving.
+1
+
+NEWELL, A., & SIMON, H. A. (1972). HUMAN PROBLEM SOLVING. ENGLEWOOD CLIFFS. NJ:
+PRENTICE-HALL.
+2
+
+TELEVISIONARCHIVES (OCTOBER 23, 2008). RUBIK’S CUBE COMMERCIAL 1981. RETRIEVED APRIL 10,
+2019 – VIA YOUTUBE.
+PROBLEM SPACE
+Internal
+conceptualisation of
+a problem
+
+137
+14    PROBLEM-SOLVING
+Abstract of the article (abridged)
+Instead of tracing history here, we should like to give a brief account
+of the product of the history, of the theory of human problem-solving
+that has emerged from the research. The theory makes reference to an
+information-processing system, the problem solver, confronted by a task.
+The task is defined objectively (or from the viewpoint of an experimenter,
+if you prefer) in terms of a task environment. It is defined by the problem
+solver, for purposes of attacking it, in terms of a problem space. The shape
+of the theory can be captured by four propositions (Newell & Simon, 1972):
+1. A few, and only a few, gross characteristics of the human informa-
+tion-processing system are invariant over task and problem solver.
+2. These characteristics are sufficient to determine that a task environ-
+ment is represented (in the information-processing system) as a prob-
+lem space, and that problem-solving takes place in a problem space.
+3. The structure of the task environment determines the possible struc-
+tures of the problem space.
+4. The structure of the problem space determines the possible programs
+that can be used for problem-solving.
+These are the bones of the theory.
+The article
+Until relatively recently, the process of human problem-solving was
+largely a mystery. Behaviourists contended that problem-solving was
+reproductive in nature; in other words, people will reproduce something
+which worked before to solve a problem. Gestalt psychologists saw
+problem-solving in a very different way. For them the process is
+characterised by individuals reconstituting or shifting around elements
+of the problem mentally until they have a “Eureka!” moment where
+they suddenly “get it”. However, in the early 1970s, Allen Newell and
+Herbert Simon explored the nature of problem-solving using computer
+programmes (simulations) and found that humans solve problems in
+somewhat surprising ways.
+A central idea in their work is the idea of “problem spaces”. When
+encountering a problem to be solved, humans will represent this as a
+range of different solutions to be searched in internal memory (i.e. their
+long-term memory). This is distinct from the task environment, which is
+the way the problem looks externally. Essentially, when encountering a
+problem, we will represent the present state, the goal state, and a range of
+possibilities in between. However, problem spaces can be very large and
+searching through an index of possible problem solutions can be near
+impossible.
+Problem solver
+is an information
+processing system
+GESTALT
+PSYCHOLOGY
+Holistic view of
+behaviour and the
+mind
+
+138
+III
+WHICH LEARNING ACTIVITIES SUPPORT LEARNING
+Consider the Hanoi Tower problem (Figure 14.1) where there are a
+number of circular blocks and three pegs and the aim is to move all the
+blocks to the right peg in their current order but only moving one block at
+a time, and the final kick in the teeth; you cannot put a bigger block on top
+of a smaller one. If there are four blocks, most humans can eventually solve
+this problem through trial and error. However if there are five or more
+blocks, the problem space contains a range of variables that are simply too
+large to search through, unless you have the right heuristic or “key” to use.
+FIGURE 14.1
+THE TOWER OF
+HANOI PROBLEM3
+However, a key element of success in solving this problem is not
+searching the entire problem space, but rather searching within a
+smaller, pre-defined area that is much more manageable and likely to
+produce a solution. In other words, knowing where to look is as important
+as what to look for. As Newell and Simon put it, “We need not be
+concerned with how large the haystack is, if we can identify a small part
+of it in which we are quite sure to find a needle” (p. 151).
+Within these so-called knowledge spaces there are differing sources of
+information and structure. “Structure” as defined by Newell and Simon
+is the opposite of randomness. The presence or absence of random
+structures determine whether an individual will blindly search for an
+answer, trying every possible eventuality, or whether they search for a
+solution in a systematic way. The key difference here in terms of success
+is the ability to predict which areas to look at so you can search selectively
+rather than randomly.
+Each knowledge state or “step” is defined as a node; for example having
+three blocks on the left peg is the starting node for the Hanoi Tower problem.
+The action one can take to reach the next node is defined as the “operator”.
+So essentially there are two options available to the problem solver: where to
+begin solving the problem (node) and how to solve it (operator). A common
+method of achieving this is through means–end analysis.
+An important point made by the authors is to do with representation
+and language. If we accept that a problem has both an internal
+representation and an external one, and that the human problem
+Structure is the
+opposite of
+randomness
+3
+
+WWW.MATHCS.EMORY.EDU/~CHEUNG/COURSES/170/SYLLABUS/13/HANOI.HTML (ACCESSED APRIL
+11, 2019).
+
+139
+14    PROBLEM-SOLVING
+solver needs information in the form of text or images to encode and
+decode the problem, then a problem arises when trying to evaluate that
+translation process. In other words, it’s very difficult to know the exact
+internal process of problem-solving, or as the authors put it: “It is a little
+like building a program to translate from English to Language X, where
+no one will tell us anything about Language X” (p. 157). The authors
+contend that this translation process or “Language X” will eventually be
+researched and explained.
+Conclusions/implications of the work for educational
+practice
+A key ability to solve problems is a heightened search ability that is
+largely determined by the presence or absence of knowledge – if you
+don’t know what you’re looking for, then how do you know what to look
+for and how do you know when you find it? As the authors point out,
+A. D. de Groot (1965) made an interesting observation of choice in chess
+players where the tree of move sequences did not look like a “bushy
+growth” but rather a “bundle of spindly explorations”. After exploring
+each possibility, expert players would return to the base position to
+evaluate further possibilities for exploration, a process de Groot referred
+to as “progressive deepening”. This method is intrinsically human in
+nature and accounted for by the limitations of working memory. This is
+an important difference between human problem-solving and computer
+programmes which have a near infinite search functionality of different
+permutations. Taking into account the limitations of working memory
+(see Chapter 2, Take a load off me) it’s clear that having a strong mental
+representation of a problem to be solved is useful for students and
+rather like the best-selling guides on how to solve the Rubik’s cube,
+this means an expert giving explicit guidance to a novice. Encouraging
+students to “discover” a solution to the Rubik’s cube might be fun for
+10 minutes but will not allow them to solve it (unless they have 30,000
+hours to randomly stumble across it). Similarly, having students work in
+groups to find a solution will be just as useless unless one of them has an
+internalised “problem space” with the solution.
+How to use the work in your teaching
+When showing students how to solve a particular problem, it’s vital that
+they have the opportunity to independently solve that problem to put
+into practice what they have learned. This approach is often criticised as
+a “drill and kill” approach which can demotivate students but as Simon
+would later point out, this view is not supported by evidence:
+A problem solver
+must encode and
+decode a problem
+PROGRESSIVE
+DEEPENING
+When chess masters
+work out a series
+of moves and
+possibilities internally
+
+140
+III
+WHICH LEARNING ACTIVITIES SUPPORT LEARNING
+A good example of this is the multiplication times tables. By committing
+these to memory from a young age, students can free up their cognitive
+bandwidth to creatively attack problems and find solutions. Furthermore,
+by using worked examples (see Chapter 17, Why discovery learning is
+a bad way to discover things) of how to solve particular problems and
+giving them plenty of time to practice them, instructors can endow
+students with internalised problem spaces that are invaluable when
+encountering new problems with similar underlying structures.
+In addition, it is hugely important that students are searching for
+solutions selectively rather than randomly. In this sense, the teacher
+needs to monitor whether or not students have the right amount of
+knowledge to begin creatively exploring a problem. If their internal
+problem space is not sufficient, then they will be merely guessing; in
+other words, making sure that learners have the prerequisite prior
+knowledge (see Chapter 6, What you know determines what you see).
+This might work for a simple problem with limited combinations but is
+useless for more complex problems. Modelling to students (see Chapter
+24, Making things visible) where to start working on a problem is hugely
+important – asking students to find the proverbial needle in a haystack
+would be cruel, but narrowing where to begin and then a range of possible
+actions allows them a way to be successful and become more motivated
+in the future. An expert can see where they have taken a wrong turn, a
+novice can’t; so when teaching someone such experiments in chemistry
+or physics, it’s helpful to signpost the path for students so if they become
+lost, they can return to a particular node and start again from there.
+“DRILL AND KILL”?
+[THE] CRITICISM OF PRACTICE (called “drill and kill”, as
+if this phrase constituted empirical evaluation) is prominent in
+constructivist writings. Nothing flies more in the face of the last
+20 years of research than the assertion that practice is bad. All
+evidence, from the laboratory and from extensive case studies
+of professionals, indicates that real competence only comes
+with extensive practice (e.g. Hayes, 1985; Ericsson, Krampe, &
+Tesche-Romer, 1993). In denying the critical role of practice
+one is denying children the very thing they need to achieve real
+competence. The instructional task is not to “kill” motivation by
+demanding drill, but to find tasks that provide practice while at
+the same time sustaining interest.
+(Anderson, Reder, & Simon, 1999, p. 21)
+The importance of
+practice
+
+141
+14    PROBLEM-SOLVING
+Takeaways
+■
+■Problems to be solved are represented differently in our internal world
+than they look in the external world.
+■
+■Knowing where to start with a problem can be as important as knowing
+how to solve it.
+■
+■Having mental models of similar problems can help problem-solving.
+The teacher is the person best suited to model it.
+■
+■You can help novices by breaking down larger problems into smaller
+steps.
+■
+■Students are successful when they can search problem spaces selec-
+tively rather than randomly.
+References
+ANDERSON, J. R., REDER, L. M., & SIMON, H. A. (1999). APPLICATIONS AND MISAPPLICATIONS
+OF COGNITIVE PSYCHOLOGY TO MATHEMATICS EDUCATION. TEXAS EDUCATION REVIEW, 1, 29–49.
+DE GROOT, A. D. (1965). THOUGHT AND CHOICE IN CHESS (2ND ED.). THE HAGUE AND THE
+NETHERLANDS: MOUTON PUBLISHERS.
+ERICCSON, K. A., KRAMPE, R. T., & TESCHE-ROMER, C. (1993). THE ROLE OF DELIBERATE
+PRACTICE IN THE ACQUISITION OF EXPERT PERFORMANCE. PSYCHOLOGICAL REVIEW, 100, 363–406.
+HAYES, J. R. (1985). THE PROBLEMS IN TEACHING GENERAL SKILLS. IN J. SEGAL, S. CHIPMAN, & R.
+GLASER (EDS.), THINKING AND LEARNING, VOL. 2. HILLSDALE, NJ: ERLBAUM.
+NEWELL, A., & SIMON, H. A. (1972). HUMAN PROBLEM SOLVING. ENGLEWOOD CLIFFS, NJ:
+PRENTICE-HALL.
+SINGMASTER, D. (1994). THE UTILITY OF RECREATIONAL MATHEMATICS. IN R. K. GUY AND R.
+E. WOODROW (EDS.), THE LIGHTER SIDE OF MATHEMATICS: PROCEEDINGS OF THE EUGÈNE STRENS
+MEMORIAL CONFERENCE ON RECREATIONAL MATHEMATICS AND ITS HISTORY. CAMBRIDGE, MA:
+CAMBRIDGE UNIVERSITY PRESS.
+TELEVISION ARCHIVES. (OCTOBER 23, 2008). RUBIK’S CUBE COMMERCIAL 1981. RETRIEVED
+APRIL 10, 2019 – VIA YOUTUBE.
+Suggested readings and links
+ANDERSON, J. R. (1993). PROBLEM SOLVING AND LEARNING. AMERICAN
+PSYCHOLOGIST, 48(1), 35–44.
+A GOOD INTRODUCTION TO PROBLEM-SOLVING WITH USEFUL
+EXAMPLES IS
+AVAILABLE FROM HTTP://PSYCHOLOGICALRESOURCES.BLOGSPOT.
+COM/2011/01/PROBLEM-SOLVING.HTML.
+A BRIEF OVERVIEW OF NEWELL AND SIMON’S GPS (GENERAL
+PROBLEM-SOLVER) PROGRAMME IS
+AVAILABLE FROM WWW.INSTRUCTIONALDESIGN.ORG/THEORIES/
+GENERAL-PROBLEM-SOLVER/.
+AN INTERACTIVE VERSION OF THE HANOI TOWER PROBLEM IS
+AVAILABLE FROM WWW.MATHSISFUN.COM/GAMES/TOWEROFHANOI.
+HTML.

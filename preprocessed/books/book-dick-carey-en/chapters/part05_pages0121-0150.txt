@@ -1,0 +1,2089 @@
+Name
+parts of
+the head
+1.0
+Name
+parts of
+the arm
+2.0
+Name
+parts of
+the hand
+3.0
+Name
+parts of
+the trunk
+4.0
+Name
+parts of
+the foot
+6.0
+Name:
+Name:
+Name:
+Name:
+Name:
+Name:
+Front
+1.1 scalp
+2.1 armpit
+3.1 back
+4.1 shoulder
+5.1 thigh
+6.1 heel
+1.2 hair
+2.2upperarm
+3.2 palm
+4.2 collarbone
+5.2 knee
+6.2 arch
+1.3 ear
+2.3 elbow
+3.3 finger
+4.3 chest
+5.3 calf
+6.3 sole
+1.4 forehead
+2.4 forearm
+3.4 thumb
+4.4 breast
+5.4 shin
+6.4 toe
+1.5 eyebrows
+2.5 wrist
+3.5 knuckle
+4.5 rib cage
+5.5 ankle
+6.5 toe joint
+1.6 eyes
+3.6 fingertip
+4.6 ribs
+6.6 toe nail
+1.7 eyelids
+3.7 fingernail
+4.7 waist
+1.8 cheeks
+3.8 identifying
+4.8 navel
+pattern
+1.9 nose
+(print)
+4.9 hip bones
+1.10 nostrils
+4.10
+hip joint
+1.11 mouth
+Back
+1.12
+|i
+4.11 shoulder
+“12 lips
+blades
+1.19 teeth
+4.12 rib cage
+1,14 tongue
+4.13 waist
+1.15 jaw
+4.14 hips
+1.16 neck
+1.17 Adam's
+apple
+.
+fi g UTE)
+Cluster Analysis of a Verbal Information Task
+Goal: Name the various parts of the human body.
+Type of Learning: Verbal information
+4.13
+Loughner, P., & Moller, L. (1998). The use of task analy-
+sis procedures by instructional designers. Performance
+Improvement Quarterly, 11(3), 79-101.
+Mager, R. (1997). Goal analysis: How to clarify your goals
+so you can actually achieve them. Atlanta, GA: The
+Center for Effective Performance.
+Merrill, P. F. (1987). Job and task analysis. In R. M. Gagné
+(Ed.), Instructional technology: Foundations. Hillsdale,
+NJ: Lawrence Erlbaum Associates.
+Reigeluth, C. M. (1983). Current trends in task analysis:
+learning outcomes. Educational Technology Research
+and Development, 45(1), 65-94. This paper includes a
+step-wise look at approaches to solving well-structured
+and ill-structured problems that can be used during in-
+structional analysis.
+Jonassen, D. H., Tessmer, M., & Hannum, W. (1999).
+Task analysis procedures for instructional design.
+Mahwah, NJ: Lawrence Erlbaum Associates. Excellent
+overview and “how to” guide to instructional design
+applications of a wide range of techniques for job and
+task analysis. This book is currently available as an
+e-book through netLibrary.
+Lee,
+J., & Reigeluth, C. M. (2003). Formative research on
+the heuristic task analysis process. Educational
+Technology Research and Development, 51(4), 5-24.
+The integration of task analysis and instructional de-
+sign. Journal of Instructional Development, 6(4), 24-35.
+Describes integration of task analysis into the instruc-
+tional design process.
+89
+
+chapter
+FIVE
+Conduct
+Instructional
+Analysis
+~d hs sngadsncenies a mediate chic waceiabiiinianalerskbics prostenecareerannrnaneresennenanarannananacnane
+Revise
+nn anten =
+!
+i
+Instruction
+’
+i
+Identify
+Write
+!
+Develop
+Instructional
+Performance
+| emmancaca a
+Assessment
+Goal(s)
+Objectives
+Instruments
+he
+5M
+TR Sa
+Analyze
+Learners and
+Contexts
+» Name the general characteristics of a target population that are important to consider
+when developing instruction.
+» Name contextual characteristics of the eventual setting in which acquired skills will be
+performed.
+» Name contextual characteristics of the instructional setting.
+» For a given instructional goal and context, describe methods and sources for obtaining
+information about the target population, performance setting, and instructional setting.
+» Analyze and describe the general characteristics of a target population.
+» Analyze and describe the contextual characteristics of the eventual performance and in-
+structional settings.
+» Review instructional analysis work in light of learner and context information and revise
+as indicated.
+
+s Analyzing Learners
+and Contexts
+’
+Develop
+—~—
+Instructional
+Strategy
+’
+é
+’
+Design and
+Develop
+sig
+Conduct
+|
+and Select
+;
+:
+Formative
+j
+Instructional
+:
+:
+Evaluation
+Materials
+'
+of Instruction
+Design and
+Conduct
+'
+Summative
+Evaluation
+.
+Background
+he previous chapters have focused on identifying the skills and knowledge to be
+taught. From a needs assessment a goal was identified that, in turn, was analyzed
+to determine the specific steps included in the goal. Additional analysis was used
+to identify (1) the subordinate skills that must be included in the instruction and
+(2) the entry skills that learners must have to begin the instruction.
+Not only must the designer determine what is to be taught but also the charac-
+teristics of the learners, the contexts in which the instruction will be delivered, and
+the contexts in which the skills will eventually be used. We refer to these types of
+analyses as learner analysis and context analysis. They provide the details that help
+shape both what is taught and, especially, how it is taught.
+What do we need to know about the people we are instructing? Answers vary
+greatly on this question. One approach is to learn as much as possible in order to de-
+sign instruction that is most appropriate for the learners. However, data collection
+can be expensive and time consuming, and it may yield information that is not very
+useful. Another approach is to assume that as designers we already know enough
+about the learners to forgo collecting information about them. For some designers,
+this may be true, but for others who are designing for new learner populations, as-
+sumptions about learners may be inaccurate, causing significant problems when the
+instruction is delivered.
+91
+
+92
+Chapter 5 Analyzing Learners and Contexts
+Historically, educational psychologists have examined an array of individual dif-
+ference variables and their relationship to learning. Studies of intelligence and per-
+sonality traits fill the literature. From an instructional design perspective, we want to
+know which variables significantly affect the achievement of the group of learners
+we will instruct, since designers create instruction for groups of learners having com-
+mon characteristics. In this chapter we identify a set of variables indicated by research
+to affect learning. By describing your learners in terms of these variables, you can mod-
+ify your instructional strategy to enhance learning.
+Of equal importance at this point in the design process are analyses of the con-
+text in which learning will occur and the context in which learners will use their
+newly acquired skills. In some instances, a learner is taught a skill in a classroom,
+demonstrates mastery on a posttest, and that is the end of the matter. Likewise, a stu-
+dent may use the mathematics skill learned this year in a mathematics class next year.
+In these situations, the context for learning and the context for using the skill are es-
+sentially the same.
+In contrast, consider a course on interpersonal skills for managers. These skills
+may be taught and practiced in a training center, yet used in a variety of corporate
+settings. These different contexts should be reflected in the media selected for in-
+struction, in the instructional strategy, and in evaluations of the learners.
+Another reason for the designer to analyze the learners and contexts is that these
+analyses cannot be done in one’s office. Designers should talk with learners, in-
+structors, and managers; they should visit classrooms, training facilities, and the learn-
+ers’ workplace to determine the circumstances in which learners will be acquiring
+and using their new skills. All of these experiences significantly enhance designers’
+understanding of what is being taught and how it will be used.
+As noted in Chapters 3 and 4, the instructional analysis steps and analyses of
+learners and contexts are often performed simultaneously instead of sequentially, so
+that information gathered from each informs the other.
+In this chapter, we will first discuss what we need to know about learners (learner
+analysis), then next what we need to know about the setting in which learners will
+apply their new skills (performance context analysis), and finally what we need to
+know about the setting in which learners will acquire their new skills (learning con-
+text analysis).
+Concepts
+Learner Analysis
+Let’s begin by considering the learners for any given set of instruction, referred to as
+the target population—the ones you want to “hit” with the appropriate instruction.
+Sometimes the target population is also referred to as the target audience or target
+group. It is described by such identifiers as age, grade level, topic being studied, job
+experience, or job position. For example, a set of materials might be intended for sys-
+tems programmers, fifth-grade reading classes, middle managers, or high school prin-
+cipals. These examples are typical of the descriptions usually available for
+instructional materials. But the instructional designer must go beyond these general
+descriptions and be much more specific about the skills required of the learners for
+whom the materials are intended.
+It is important to make a distinction between the target population and what
+we will refer to as tryout learners. The target population is an abstract representa-
+tion of the widest possible range of users, such as college students, fifth graders, or
+adults. Tryout learners, on the other hand, are learners available to the designer
+while the instruction is being developed. It is assumed that these tryout learners are
+members of the target population—that is, they are college students, fifth graders,
+
+and adults, respectively. But the tryout learners are specific college students, fifth
+graders, or adults. While the designer is preparing the instruction for the target pop-
+ulation, the tryout learners will serve as representatives of that group in order to
+plan the instruction and to determine how well the instruction works after it is
+developed.
+What information do designers need to know about their target population?
+Useful information includes (1) entry skills, (2) prior knowledge of the topic area,
+(3) attitudes toward content and potential delivery system, (4) academic motivation,
+(5) educational and ability levels, (6) general learning preferences, (7) attitudes to-
+ward the organization giving the instruction, and (8) group characteristics. The fol-
+lowing paragraphs elaborate each of these categories.
+Entry Skills
+Prior to beginning instruction, target population members must have
+already mastered certain skills (i.e., entry skills) associated with the learning goal. The
+research literature also discusses other characteristics of learners, categorized as ei-
+ther specific or general in nature, that relate to learners’ knowledge, experience, and
+attitudes. These also influence the outcome of instruction. Interested readers may
+want to consult the work of Richey (1992) for a detailed review of this research.
+Prior Knowledge of Topic Area
+Much of the current learning research emphasizes
+the importance of determining what learners already know about the topic that will
+be taught; rarely are they completely unaware or lacking in at least some knowledge
+of the subject. Further, they often have partial knowledge or misconceptions about
+the topic. When we teach, learners may try to interpret what is being said in light of
+the associations they can make with their prior learning. They construct new knowl-
+edge by building on their prior understanding; therefore, it is extremely important for
+the designer to determine the range and nature of prior knowledge.
+Attitudes toward Content and Potential Delivery System
+Learners may have im-
+pressions or attitudes about the topic that will be taught and perhaps even how it might
+be delivered. For example, the target population may have no interest in mastering
+the rules and techniques required for keeping an electronic day planner because they
+have no interest in entering their old paper and pencil day planner into their desk-
+top computer. They might, however, be interested in learning the new skills if the com-
+pany provides them with a personal digital assistant (PDA) that will synchronize files
+with their desktop computer. The designer should determine, from a sample set of
+learners, the range of prior experience, knowledge, and attitudes toward the content
+area that will be covered in the instruction. Designers also should determine learn-
+ers’ expectations regarding how the instruction might be delivered.
+Academic Motivation (ARCS)
+Many instructors consider the motivation level of
+learners the most important factor in successful instruction. Teachers report that
+when learners have little motivation or interest in the topic, learning is almost im-
+possible. Keller (1987) developed a model of the different types of motivation neces-
+sary for successful learning, and he suggested how to use this information to design
+effective instruction. Called the ARCS model (attention, relevance, confidence, and
+satisfaction), the model will be discussed in detail in the chapter on instructional
+strategies (Chapter 8); it will be used here to show how to obtain information from
+learners during the learner analysis.
+Keller suggests asking learners questions such as these: How relevant is this in-
+structional goal to you? What aspects of the goal interest you most? How confident
+are you that you could successfully learn to perform the goal? How satisfying would
+it be to you to be able to perform the goal? The answers to these questions will pro-
+vide insight into the target population and into potential problem areas in the design
+of instruction. Do not assume that learners are very interested in the topic, find it
+Concepts
+93
+
+94
+Chapter 5 Analyzing Learners and Contexts
+relevant to their interests or job, feel confident that they can learn it, and will be
+satisfied when they do. These assumptions are almost never valid. It is important to
+find out how learners feel before you design the instruction rather than while it is be-
+ing delivered. We will discuss the implications of learners’ academic motivation and
+describe procedures for collecting motivational data after considering more general
+characteristics of the learners.
+Educational and Ability Levels
+Determine the achievement and general ability lev-
+els of the learners. This information will provide insight into the kinds of instruc-
+tional experiences they may have had and perhaps their ability to cope with new and
+different approaches to instruction.
+General Learning Preferences
+Find out about the target population’s learning skills
+and preferences and their willingness to explore new modes of learning. In other
+words, are these learners seemingly fixated on the lecture/discussion approach to
+learning, or have they experienced success with seminar-style classes, case studies,
+small-group problem-based learning, or independent web-based courses? Much has
+been written about “learning styles” and assessing a student’s personal learning style
+so that instruction can be adapted for maximum effectiveness. Research indicates that
+personal styles can be identified, but such styles are often derived from learners’ ex-
+pressions of personal preferences for listening, viewing, reading, small-group discus-
+sion, and so forth, rather than measurement of psychological traits that will predict
+how a student will learn best. We will treat learning styles as an aspect of learning
+preferences until a body of research emerges that confirms practical gains in learn-
+ing efficiency, effectiveness, and attitudes through individualizing instruction based
+on identification of learning styles.
+Attitudes toward Training Organization
+Determine the target population’s atti-
+tudes toward the organization providing the instruction. Do they have a positive, con-
+structive view of both management and their peers, or are they somewhat cynical
+about senior leadership and their ability to provide appropriate training? Researchers
+have indicated that such attitudes are substantial predictors of the success of in-
+struction in terms of the likelihood of newly learned skills being used on the job. Those
+with positive attitudes about the organization and their peers are more likely to use
+the skills.
+Group Characteristics
+A careful analysis of the learners will provide two additional
+kinds of information that can be influential in the design of instruction. The first is
+the degree of heterogeneity within the target population on important variables.
+Obviously, finding ways to accommodate diversity is important. The second kind of
+information is an overall impression of the target population based on direct inter-
+actions with them. This is not simply accepting a stereotypical description or a man-
+agement description of the learners; this requires interaction with learners in order
+to develop an impression of what they know and how they feel.
+These learner variables will be used to select and develop the objectives for in-
+struction, and they will especially influence various components of the instructional
+strategy. They will help the designer develop a motivational strategy for the instruc-
+tion and will suggest various types of examples that can be used to illustrate points,
+ways in which the instruction may (or may not) be delivered, and ways to make the
+practice of skills relevant for learners.
+Data for Learner Analysis
+There are various ways to collect data about learners. One method would involve a
+site visit for structured interviews with managers, instructors, and learners. These
+
+Concepts
+95
+interviews might yield valuable information about learners’ entry skills, personal
+goals, attitudes about the content and training organization, and self-reported skill
+levels. During the site visit, the designer could also observe learners in the performance
+and instructional contexts. Either on site or using distance technology, designers could
+administer surveys and questionnaires to obtain similar information about learners’
+interests, goals, attitudes, and self-reported skills. In addition to self-report and
+supervisor judgment, designers could administer pretests in order to identify learn-
+ers’ actual entry skills and prior knowledge and skills.
+Output
+The results of a learner analysis include a description of the learners’
+(1) entry skills and prior knowledge of the topic, (2) attitudes toward the content and
+potential delivery system, (3) academic motivation, (4) prior achievement and abil-
+ity levels, (5) learning preferences, (6) general attitudes toward the organization pro-
+viding training, and (7) group characteristics. Good instruction that precisely fits the
+learners’ needs and characteristics will be in vain, however, if the performance con-
+text does not enable and support application of the new skills.
+Performance Context Analysis
+The designer must be concerned about the characteristics of the setting in which
+the skills and knowledge will be used. Instruction should be part of satisfying a need
+that has been derived from a needs assessment, which should be based on identi-
+fying performance problems that can be solved through instruction or opportuni-
+ties that instruction can provide for an organization. The instruction must
+contribute to meeting an identified need by providing learners with skills and atti-
+tudes that will be used, if not in the workplace, certainly somewhere other than the
+classroom. Seldom is something learned simply for the purpose of demonstrating
+mastery on a test at the end of the instruction; therefore, as designers it is impor-
+tant for us to know the environment in which our learners will be using their new
+skills. From a constructivist perspective, a careful context analysis is critical for aid-
+ing the designer in creating appropriate elements of the learning environment and
+enabling the learner to build optimal conceptual frameworks for learning and re-
+membering. Accurate analysis of the performance context should enable the de-
+signer to develop a more authentic learning experience, thereby enhancing the
+learners’ motivation, sense of instructional relevance, and transfer of new knowl-
+edge and skills to the work setting. In fact, the reason for analyzing the performance
+context before the learning context is to ensure, to the greatest extent possible, that
+requirements for applying the new skills are present while new skills are being
+learned.
+Managerial or Supervisor Support
+We must learn about the organizational sup-
+port that learners can expect to receive when using the new skills. Research indi-
+cates that one of the strongest predictors of use of new skills in a new setting (called
+transfer of training) is the support received by the learner. If managers, supervisors,
+or peers ignore or punish those using new skills, then use of the new skills will cease.
+If personnel recognize and praise those using new skills and emphasize how the
+skills are contributing to progress within the organization, then skills will be used,
+and hopefully their use will address the problem identified in the original needs
+assessment.
+:
+If management support is not present, then the designer (or the training organi-
+zation) has an added problem associated with this project, namely recruiting their sup-
+port. It is often helpful to include managers in project planning, ask them to serve as
+subject-matter experts, and perhaps ask them to serve as mentors or coaches for the
+learners when they return to the workplace.
+
+96
+Chapter 5 Analyzing Learners and Contexts
+Physical Aspects of the Site
+The second aspect of the context analysis is to assess the
+physical context in which the skills will be used. Will their use depend on equipment,
+facilities, tools, timing, or other resources? This information can be used to design
+the training so that skills can be practiced in conditions as similar as possible to those
+in the workplace.
+Social Aspects of the Site
+Understanding the social context in which skills are to
+be applied is critical for designing effective instruction. In analyzing social aspects,
+some relevant questions to ask include the following: Will learners work alone or as
+team members? Will they work independently in the field, or will they be present-
+ing ideas in staff meetings or supervising employees? Are the skills to be learned al-
+ready used proficiently by others in the organization, or will these learners be the
+first?
+Relevance of Skills to Workplace
+To ensure that new skills meet identified needs,
+we should assess the relevance of the skills to be learned by employees currently work-
+ing in the performance site. This is a reality check to ensure that instruction really
+will be the solution, or part of a solution, to the needs that were originally identified.
+Designers should assess whether physical, social, or motivational constraints to the
+use of the new skills exist. Physical constraints might include lack of work space, out-
+dated equipment, inadequate time or scheduling, or too few personnel. For example,
+it would do little good to provide customer service training for a receptionist who has
+a constant stream of customers, all four telephone lines lit, and a thirty-minute delay
+for customers with appointments. Likewise, training in new instructional software
+is irrelevant for teachers who have severely outdated computers in their classrooms
+that won’t run current software applications.
+Data for Performance Context Analysis
+Although some instructional analyses can be done in the office, context analyses re-
+quire designers to observe in the appropriate setting. These observations influence
+the entire future course of the project because they provide critical information not
+only for direct input to the project but also for enhancing the skills and knowledge
+of designers.
+On-site visits for purposes of context analysis should be planned well in advance,
+and one or more visits should be made. Ideally these visits should occur at the same
+time that instructional analysis is being conducted. The sites will be situation spe-
+cific, and some may have been identified in the needs assessment.
+The purpose for the visits is to gather data from potential learners and managers
+and to observe the work environment where the new skills will be used. The basic
+data-gathering procedures include interviews and observations. The interviews should
+be conducted using written questions that focus on the issues presented in this chap-
+ter. Answers to the questions are situation or project specific and depend on the
+unique nature of each setting.
+Output
+The major outputs of this phase of the study are (1) a description of the
+physical and organizational environment where the skills will be used, and (2) a list
+of any special factors that may facilitate or interfere with the learners’ use of the new
+skills.
+Learning Context Analysis
+There are two aspects to the analysis of the learning context that determine what is
+and what should be. The what is is a review of the setting in which instruction will
+take place. This might be only one site, such as a corporate training center, or it could
+
+be one of many sites that a client has available. The what should he is facilities, equip-
+ment, and resources that adequately support the intended instruction.
+In the learning context analysis, the focus is on the following elements: (1) the
+compatibility of the site with instructional requirements, (2) the adaptability of the
+site for simulating aspects of the workplace or performance site, (3) the adaptability
+of the site for using a variety of instructional strategies and training delivery ap-
+proaches, and (4) the constraints present that may affect the design and delivery of
+instruction. The following paragraphs briefly elaborate each of these areas.
+Compatibility of Site with Instructional Requirements
+In the instructional goal
+statement prepared in the first step of the model, the tools and other support items
+required to perform the goal were listed. Does the learning environment that you are
+visiting include these tools? Can it accommodate them if they are provided? The most
+common “tool” today is probably a computer. Are computers available? Are they com-
+patible with the computers in the training organization? And, of great importance,
+are they compatible with those in other training sites that may be used for the
+instruction?
+Adaptability of Site to Simulate Workplace
+Another issue is the compatibility of
+the training environment with the work environment. In training, an attempt must
+be made to simulate those factors from the work environment that are critical to per-
+formance. Will it be possible to do so in the designated training context? What would
+have to be changed or added?
+Adaptability for Delivery Approaches
+The list of tool requirements from the goal
+statement indicates the what should be with regard to the learning context and, obvi-
+ously, for the performance context as well. There may be other limitations or re-
+quirements that should be noted at this point in the analysis. These relate to
+organizational mandates that have been placed on your instruction. The organization
+may have decided that the instruction must be deliverable in typical corporate train-
+ing centers in the United States, that the instruction must be deliverable by web to
+employees’ desktops worldwide, or that the instruction is intended for the “typical”
+fourth-grade classroom. Determine what delivery approach can be used in the pro-
+posed instructional sites.
+Learning Site Constraints Affecting Design and Delivery
+For whatever reason, an
+upfront decision may have been made that this instruction will be computer-based
+and self-instructional. The decision may not have been made on the basis of an analy-
+sis of the capability of a computer system to deliver the desired instruction. In such
+cases, the context analysis of the learning environment becomes critically important.
+The designer may find that the computers in various training sites or on employees’
+desks are incompatible, and it will triple the cost of the project to provide compatible
+computers. Or the organization may recognize the benefit of compatible delivery sys-
+tems and use this opportunity to conform. The major point is that the development
+of the instruction should never be initiated before addressing such matters. Most ex-
+perienced designers have, at one time or another, regretted the omission of constraints
+analysis in the design process.
+In an ideal situation, the location of the training and the means of delivering it
+would be decided on the basis of an analysis of the requirements for teaching the in-
+structional goal. In the extreme, some argue that training should not be delivered un-
+til the individual has need of it. It should be delivered just in time where needed in
+the workplace, not in a group setting in a classroom. Traditional practice is a long way
+from that vision. An instructor teaching twenty to twenty-four learners in a class-
+room is still the predominant method of corporate training. Public education is
+teacher-led with typically twenty to forty students. However, more e-learning is being
+Concepts
+SF
+
+98
+Chapter 5 Analyzing Learners and Contexts
+accessed from the web at home or at a workstation. The instruction can be individ-
+ualized or can be set in a virtual learning community using real-time interaction with
+other students, a group leader, or an instructor. The new skills being learned may even
+be supported by performance support software on the student’s desktop in the job
+site. Such systems are a very real part of current training technology and make sys-
+tematic design principles even more applicable for the development of efficient, ef-
+fective instruction.
+Data for Learning Context Analysis
+The analysis of the learning context is similar, in many ways, to that of the work-
+place. The major purpose of the analysis is to identify available facilities and limita-
+tions of the setting. The procedure for analyzing the learning context is to schedule
+visits to one or more training sites and schedule interviews with instructors, man-
+agers of the sites, and learners, if appropriate. As with performance context analysis,
+have interview questions prepared in advance. If the learners are similar to those who
+will be taking your instruction, they may be able to provide valuable information about
+their use of the site. It is also important to observe the site in use and to imagine its
+use for your instruction. Additionally, determine any limitations on your use of the
+site and the potential impact on your project.
+Output
+The major outputs of the learning context analysis are (1) a description of
+the extent to which the site can be used to deliver training on skills that will be re-
+quired for transfer to the workplace and (2) a list of any limitations that may have
+serious implications for the project.
+Public School Contexts
+Before summarizing this section, it is worth reviewing learner and context analysis
+from the perspective of the designer who will be developing instruction for public
+schools. Designers who support learner and learning environment analyses may be-
+lieve they are already familiar with them in the public school sector, and no further
+analysis is necessary. We encourage you to renew your experience base by doing the
+proposed analyses with learners, teachers, and typical classrooms. We also encourage
+you to think beyond the accepted textbook and curriculum guide approach to public
+schooling, which has led to the criticism that most public education emphasizes fac-
+tual recall over conceptual understanding and textbook problems over authentic ap-
+plication. Constructivist theorists have been justifiably sharp in their criticism of
+teaching/learning activities that are abstracted from, and thus not relevant to, authentic
+physical, social, and problem contexts. This leads not only to diminution of student
+motivation but also to inability to transfer learning for application in meaningful, real-
+life problem situations outside the school walls.
+The importance cannot be overemphasized of analyzing the context in which
+skills learned in school classrooms will ultimately be used. Those who work in vo-
+cational education see the immediate relevance of this step to their design efforts. They
+want to provide vocational graduates with skills that can be used and supported in
+the workplace. However, consider something like fifth-grade science instruction. What
+is the “performance site” for skills learned in such a course? One way to answer the
+question is to identify where the skills will be used next in the curriculum and talk
+with those teachers about the contexts in which the skills are used and about how
+well prepared students have been in these skills in the past.
+Another analysis of the performance context relates to the use of the skills and
+knowledge outside the school. Why are the students learning these skills? Do they have
+any application in the home or the community, in hobby or recreational interests, or
+
+Concepts
+99
+in vocational or higher educational pursuits? If so, carefully note performance con-
+text applications and bring them to the instructional strategy stage of design. These
+applications are exactly what is needed to boost motivation, provide context for new
+content and examples, and design practice activities that are seen as relevant by
+students. In essence, we believe the learner and context analysis step in the in-
+structional design model is just as important to the public school designer as it is
+to one who will be working with adult populations in diverse training and work
+environments.
+Evaluation and Revision of the Instructional Analysis
+Most designers review and revise design analyses before the first draft of instruction
+is created. One component of the design process for which a preliminary tryout can
+be made is the instructional analysis. The reason we are discussing the tryout in this
+chapter, rather than in Chapter 10, is that the tryout can occur at the same time the
+designer is conducting the learner and context analyses. Those analyses bring the de-
+signer into contact with potential learners, or recent learners, who can review the in-
+structional analysis with the designer.
+The instructional analysis diagram indicates the goal, the steps required to per-
+form the goal, the subordinate skills, and the required entry skills. In order to review
+the reasonableness of your analysis, select several people who have the characteris-
+tics of the target population. Sit with each person and explain what the analysis means.
+State the goal and explain what someone would do if he or she were able to do it. You
+might provide an example in which you go through the steps. Then explain how each
+of the sets of subskills supports one or more of the steps in the goal. Explain what is
+meant by entry skills, and ask whether the person knows or can do each of the entry
+skills you have listed for your instruction.
+What is the purpose of this explanation? You hear yourself explaining your
+ideas as you have represented them in the analysis. Sometimes just the act of ex-
+plaining the analysis will lead to insights about duplications, omissions, unclear
+relationships, illogical sequences, or unneeded information. Almost without regard
+to what the learner says during the explanation, you may find changes you want
+to make.
+In addition to your personal reactions, you need to see how a learner from the
+target population reacts to the skills you will be teaching. You will be “explaining”
+and not “teaching,” but you will want to stop occasionally to ask questions of
+the learner. Does the learner understand what you are talking about? How would
+the learner describe it in his or her own words? Can the learner perform the entry
+skills? These questions focus on the task, but you can include learner analysis ques-
+tions as well, asking if he or she understands the relevance of the skills, has knowl-
+edge of the topic area, or sees how learning and using the skills will alleviate a
+problem or need.
+If you do this review with several learners, perhaps somewhat divergent in their
+backgrounds and experiences but still members of the target population, you will gain
+information to refine the instructional analysis.
+You might also explain your materials to supervisors in the work setting to ob-
+tain their input. Supervisors can provide insights from both content-expert and
+context-feasibility perspectives. Input from target learners and supervisors will aid
+revising the instructional analysis before you begin the next phase of the design
+process, writing performance objectives and assessments, which depend entirely
+on information from the instructional analysis.
+This description of an early review and revision of instructional analysis work
+highlights the iterative nature of the ID process. Recall that in a system the compo-
+nents interact; a change in inputs from one component affects the outputs of another
+
+100
+Chapter5 Analyzing Learners and Contexts
+component. As instructional designers do their work, they frequently “circle back”
+to fine-tune earlier decisions based on new information discovered as they progress
+through the ID process.
+Examples
+Sop b
+dentifying learner characteristics and the contextual characteristics of the per-
+formance and learning settings are important early steps in designing instruc-
+tion. In this section we illustrate how learner characteristics, the performance
+context, and the learning context can be described using a two-dimensional matrix
+format, which allows designers to record a lot of information in a limited amount
+of space and to find it readily as they work on various aspects of the instruction.
+Table 5.1 is an example form for analyzing learner characteristics; Table 5.2 is an
+example form for analyzing the performance context; and Table 5.3 is an example
+form for analyzing the learning context. The first and second columns of each table
+list suggestions for categories of information and data sources that could be useful
+in your analyses, which could be more or less important in your analyses depend-
+ing on the learners and contexts under consideration. For specific examples of how
+these forms would be filled out, see the case study that follows and the one in
+Appendix D.
+Example Form for Analyzing Learner Characteristics
+Information
+Categories
+1. Entry skills
+Data Sources
+Learner Characteristics
+Interview target learners,
+supervisors; Pretest
+2. Prior knowledge
+of topic area
+Interview target learners,
+supervisors; Observe in
+performance setting; Pretest
+impressions
+3. Attitudes toward
+Interviews
+content
+Questionnaires
+Observations
+4. Attitudes toward
+Interviews
+potential delivery
+Questionnaires
+system
+Observations
+5. Motivation for
+Interviews
+instruction (ARCS)
+Questionnaires
+Observations
+6. Educational and
+Interviews
+ability levels
+Questionnaires
+Observations
+7. General learning
+Interviews
+preferences
+Questionnaires
+Observations
+8. Attitudes toward
+Interviews
+training
+Questionnaires
+organization
+Observations
+9. General group
+Interviews
+characteristics
+Questionnaires
+a. Heterogeneity
+Records
+b. Size
+c. Overall
+
+table
+Be
+=f
+Example Form for Analyzing Performance Context
+Information
+Categories
+1. Managerial/
+supervisory
+support
+2. Physical
+aspects
+of site
+3. Social
+aspects
+of site
+4. Relevance
+of skills to
+workplace
+Data Sources
+Interviews:
+Current persons holding
+position, supervisors,
+administrators
+Organization Records:
+Interviews:
+Current persons holding
+position, supervisors,
+administrators
+Observations:
+Observe one to three sites
+considered typical
+Interviews:
+Current persons holding
+position, supervisors,
+administrators
+Observations:
+Observe typical person per-
+forming skills at sites selected
+Interviews:
+Current persons holding
+position, supervisors,
+administrators
+Observations:
+Observe typical person per-
+forming skills at sites selected
+Performance Site
+Characteristics
+Reward system (intrinsic—personal
+growth opportunities; extrinsic—
+financial, promotion, recognition)
+Amount (time) and nature of
+direct supervision
+Evidence of supervisor commit-
+ment (time, resources)
+Facilities:
+Resources:
+Equipment:
+Timing:
+Supervision:
+Interaction:
+Others effectively using skills:
+Meet identified needs:
+Current applications:
+Future applications:
+Example Form for Analyzing Learning Context
+Information
+Categories
+1. Number/
+nature of
+sites
+2. Site compati-
+bility with
+instructional
+needs
+3. Site compati-
+bility with
+learner needs
+4. Feasibility
+for simulating
+workplace
+Data Sources
+Interviews:
+Managers
+Site visits:
+Observations:
+Interviews:
+Managers, instructors
+Site visits:
+Observations:
+Interviews:
+Managers, instructors,
+learners
+Site visits:
+Observations:
+Interviews:
+Managers, instructors,
+learners
+Site visits:
+Observations:
+Learning Site
+Characteristics
+Number:
+Facilities:
+Equipment:
+Resources:
+Constraints:
+Other:
+Instructional strategies:
+Delivery approaches:
+Time:
+Personnel:
+Other:
+Location (distance):
+Conveniences:
+Space:
+Equipment:
+Other:
+Supervisory characteristics:
+Physical characteristics:
+Social characteristics:
+Other:
+101
+
+102
+Chapter5 Analyzing Learners and Contexts
+Case Study: Group Leadership Training
+earner and context analyses are critical in instances where heterogeneous groups
+1
+Be learners who are not known to the instructional designer will be learning in
+unfamiliar contexts and performing their new skills in self-regulated contexts. This
+is the case in the group leadership training example in this case study. You may want
+to refer back to the Case Study section of Chapter 2 in order to refresh your memory
+of the Neighborhood Crime Watch scenario.
+Learner Analysis
+Information
+Categories
+Data Sources
+iN
+a
+4.
+Table 5.4 contains an example of a learner analysis for new Neighborhood Crime
+Watch leaders. The first column of the table names the categories of information con-
+sidered, the second column names data sources for obtaining the information, and
+the third column contains information specific to the
+NCW leaders as they enter the
+group leadership instruction. Notice, as you read through the categories, how you be-
+gin to form a picture of the group of
+NCW leaders.
+Description of Learner Characteristics for Newly Appointed Neighborhood Crime Watch
+(NCW) Leaders
+Learner Characteristics
+Entry skills
+Interviews and Observations:
+Performance Setting:
+Three current and three newly
+Learners have no prior experience as Neighborhood
+elected NCW chairs; the county
+Crime Watch chairpersons, and most have no prior
+NCW supervisor; three police
+experience in serving as the leader in problem-solving
+liaison officers
+discussions.
+ear?
+Learners have served as members in work- or
+community-related committee meetings; however,
+Posttest performance from group
+Sete
+‘
+;
+-s
+most have had no formal training in problem solving
+membership training
+through interactive discussions.
+Learning Setting:
+Learners have successfully completed our training for
+group members in problem-solving, interactive
+discussions.
+Prior knowledge
+Interviews and Observations:
+Learners have general knowledge of the group leader-
+of topic area
+Same as above
+ship area from participating as members in group
+discussions and from observing different leaders they
+have had through the years. As adults who have
+interacted more-or-less successfully with colleagues,
+they possess, at least at an awareness level, many of
+the skills required to be effective discussion leaders.
+.
+Attitudes to-
+Interviews and Observations:
+Learners believe the group problem-solving skills they
+ward content
+Same as above
+will learn are beneficial and will help them become
+good, contributing members of team efforts. They also
+believe that acquiring the upcoming group leadership
+skills will help them ensure that their committee meet-
+ings will be effective and productive.
+Attitudes toward
+Interviews and Observations:
+Learners have experience learning through live lectures,
+potential deliv-
+Same as above
+web-based instruction, and live group problem-solving
+ery system
+simulations as a result of the prior instruction: They
+liked the convenience of the web-based instruction, and
+they believe that the simulations were helpful.
+
+table
+Continued
+5.4
+Information
+Categories
+5. Motivation for
+instruction
+(ARCS)
+6. Educational and
+ability levels
+7. General learning
+preferences
+8. Attitudes to-
+ward training
+organization
+9. General group
+characteristics
+a. Heterogeneity
+b. Size
+c. Overall
+impressions
+Data Sources
+Interviews and Observations:
+Same as above
+Questionnaires:
+Sent to all current NCW chairper-
+sons in the county
+Interviews and Observations:
+Same as above
+Records:
+Biographical data from NCW
+Chairperson Application Form
+Test Data:
+Posttest performance from group
+membership training
+Attitude Data:
+Questionnaire from group mem-
+bership training
+Interviews and Observations:
+All 16 learners in group member-
+ship training session
+Interviews:
+NCW supervisor, police liaison of-
+ficers, current NCW leaders
+Interviews:
+NCW supervisor, police liaison
+officer
+NCW Records:
+Needs assessment, history with
+NCW leaders, biographical forms
+for leaders
+Observations:
+Three current NCW leaders
+conducting neighborhood
+meetings
+Learner Characteristic
+Learners are positive about their selection of leaders,
+and are anxious to develop/refine their leadership
+skills. They believe the leadership skills are relevant to
+their jobs as Neighborhood Crime Watch chairpersons,
+and they are confident they can become effective group
+discussion leaders. These factors, along with the inter-
+active nature of the instruction, should help ensure
+that learners are attentive during instruction.
+Education Levels:
+Learners vary in their formal education with some
+completing high school, some college, and some gradu-
+ate degrees.
+Ability Levels:
+Besides academic progress, learners’ interpersonal
+skills are a concern. Based on experiences in the prior
+“group member” training, it seems that learners are
+heterogeneous with some high in interpersonal skills,
+some moderate, and some low.
+Learners are experienced with a variety of learning
+formats; however, they prefer not to be publicly “put
+on the spot” until they are completely clear about
+trainer and group expectations and the skills they are
+to demonstrate in a group setting. In workshop set-
+tings, they prefer a short cycle of (1) presentation
+(What do you expect of me?), (2) private rehearsal
+(How can I best accomplish this?), and then (3) inter-
+active “on the spot” simulations (Can I manage group
+interaction/progress with real people and problems?).
+They like simulations and like to be involved.
+Respondents have positive feelings about the organiza-
+tion developing the materials, about web-based instruc-
+tion, and about the county learning center they used
+during prior training. All think the training is a good
+idea for helping new NCW leaders plan and manage
+their organizations. They also believe the training is
+helping them become acquainted with other NCW
+leaders from across the county and that these relation-
+ships will help them build an interpersonal network of
+support.
+Heterogeneity:
+Learners are extremely heterogeneous in that they come
+from various neighborhoods throughout a county;
+come from a wide variety of work settings and areas of
+expertise; have varying years of work experience; and
+represent a mix of age, gender, and cultural backgrounds.
+Size:
+There will be a total of twenty learners per training
+site to maximize learning efficiency for live group
+interactive work.
+Overall impressions:
+Instruction will need to be efficient, effective, and con-
+venient or “volunteer” participants may choose not to
+read materials, complete computer-based activities in-
+dependently, or attend all group sessions.
+103
+
+104
+Chapter5 Analyzing Learners and Contexts
+table
+ag
+Performance Context Analysis
+A performance context analysis is shown in Table 5.5. Again, information categories are
+listed in column 1, data sources are included in column 2, and performance site charac-
+teristics are described in column 3. Gathering such information about the arena in which
+NCW leaders work will aid designers in choosing the best instructional strategies to use
+Description of Performance Context for Neighborhood Crime Watch (NCW) Leaders
+Information
+Categories
+1. Managerial/
+supervisory
+support
+2. Physical
+aspects of site
+3. Social aspects
+of site
+4. Relevance of
+skills to
+workplace
+Data Sources
+Interviews:
+Three current Neighborhood
+Crime Watch (NCW) chairper-
+sons; 3 police support/liaison
+persons; and the county NCW
+program administrator
+Records:
+Studied NCW charter and liter-
+ature; studied records for NCW
+leaders (function, duties, etc.)
+Interviews:
+Same as above
+Observations:
+Attended 3 NCW meetings in
+different regions of the county
+Interviews:
+Same as above
+Observations:
+Same as above
+Interviews:
+Same as above
+Observations:
+Same as above
+Records:
+Reviewed needs assessment
+study describing characteristics
+of effective/ineffective NCW
+leaders
+Performance Site Characteristics
+Supervision of NCW chairpersons is minimal. Supervision
+mainly takes the form of providing current information. For
+example, they receive organizational bulletins, materials, and
+information from NCW web site. They receive immediate no-
+tification of current crimes committed in their neighborhoods,
+details of those crimes, and statistical summaries of local and
+area crimes on NCW web site from assigned police liaison
+person. Police liaison person also serves as on-call resource
+person for chairpersons seeking information, and attends
+NCW meetings as resource person for total group questions.
+Facilities: There are no facilities provided by NCW
+Association or police for scheduled NCW meetings. Meetings
+typically occur within the neighborhood in a committee mem-
+ber’s home or in a neighborhood association facility.
+Resources: No money is provided for NCW member meet-
+ings. Any resources required (meeting announcements, mate-
+rials distributed to attendees, refreshments, etc.) for operating
+the meetings are sponsored by participating NCW members.
+Equipment: No particular equipment is required for the
+NCW meetings.
+Timing: Meetings are typically scheduled by the chairperson
+two to three times per year and at additional times if a partic-
+ular situation warrants it.
+Supervision: The chairperson has no supervision during the
+conduct of the meeting.
+Interaction: The chairperson is actively interacting with
+community members who attend the NCW meetings. This in-
+teraction is as a leader to manage the work of the group. The
+chairperson has a police officer at meetings to serve as a con-
+tent expert on crime and the law, and can invite other experts
+to meetings as the topic to be discussed warrants.
+Others effectively using skills: There are no others effectively
+using discussion leadership skills in the meetings because the
+chairperson is the single designated NCW leader for the commu-
+nity. Others in the group may have discussion leadership skills
+developed in the workplace or in other community settings.
+Meet identified needs: The leadership training should meet
+NCW’s identified needs of improving the effectiveness of
+NCW chairpersons in the problem solving/solutions meet-
+ings. New chair persons will be able to use the skills for their
+first neighborhood meeting session, and the skills will serve
+them well in the future meetings.
+
+Case Study: Group Leadership Training
+105
+for maximizing the transfer of
+skills to the performance site. In this case, the leaders will
+be working in a public arena gathering information, organizing meetings and programs,
+and performing group management tasks during formal and informal meetings. They
+are unsupervised and receive little support except for the county
+NCW coordinator and
+the assigned local police support person. Providing these support individuals with in-
+formation and strategies for supporting the NCW leaders in their communities could
+prove very beneficial for enhancing each leader’s effectiveness in the community.
+Learning Context Analysis
+Table 5.6 contains a learning context analysis for the group leadership instructional
+goal. A list of the information categories appears in the first column, the data sources
+in the second column, and learning context characteristics in the third column. From
+this information, we can infer that the design team has a very good instructional sit-
+uation. The importance of the neighborhood crime problem and the political/social
+priority currently attached to it has created the financial and professional resources,
+facilities, equipment, and personnel to provide quality instructional products and
+training sessions. The only apparent limitations placed on the designers are those re-
+lated to balancing learning efficiency and cost effectiveness. For the school curricu-
+lum example see the analysis of learners and contexts in Appendix D.
+table
+5.6
+Description of Learning Context for Neighborhood Crime Watch (NCW) Leaders
+Information
+Categories
+Data Sources
+Learning Site Characteristics
+1. Number/
+Interviews:
+Number: One site per county in each of fifty counties across state.
+nature of sites
+Managers
+Facilities: The web-based instruction will be delivered directly
+Site Visits:
+into the new NCW leaders’ homes.
+Observations:
+The group instruction is to occur in each county’s government
+training facility. Typical facilities across the state contain one
+lecture hall for eighty to one hundred persons; three to five class-
+rooms for twenty to twenty-five persons; one conference room
+for sixteen to twenty persons; one learning center open 8:00 a.m.
+until 8:00 p.m. with one to two managers available for materials
+distribution, equipment assistance, and learner guidance; one
+administrative office. Depending on scheduling conflicts; all
+facilities are available for the NCW chairperson training.
+Equipment: Typical centers contain whiteboards, overhead pro-
+jection screens and projectors, LCD projector for computer dis-
+play projection onto screens, newsprint pads and stands, five to
+six multimedia computer workstations.
+Resources: A state grant is provided to create centrally the web-
+based instruction that will be distributed statewide. In addition,
+the grant will fund for each county a group instructor, instruc-
+tional materials, mailings, and secretarial assistance (scheduling/
+communication).
+Constraints:
+1. The learning center is busy. Scheduling instruction may be diffi-
+cult; however, there is less use evenings and weekends when
+planned training will occur for community volunteers.
+2. The regular instructors available in each site are not content
+experts in group discussion leadership. Instructor training will
+need to be developed and implemented, One expert trainer
+may need to be available for troubleshooting across the sites.
+(continued )
+
+106
+Chapter5 Analyzing Learners and Contexts
+table
+50
+Continued
+Information
+Categories
+Data Sources
+Learning Site Characteristics
+2. Site compati-
+Interviews:
+Instructional strategies: A variety of instructional strategies
+bility with
+Managers,
+can be employed including self-study print materials, computer-
+instructional
+Instructors
+based instruction, classroom presentations and discussion,
+needs
+and simulated, small-group discussion sessions in conference
+3. Site compati-
+bility with
+learner needs
+4. Feasibility for
+simulating
+workplace
+Site Visits:
+Observations:
+Interviews:
+Managers,
+Instructors,
+Learners
+Site Visits:
+Observations:
+Interviews:
+Managers,
+Instructors,
+Learners
+Site Visits:
+Observations:
+rooms.
+Delivery approaches: Support is available for production and
+use of all typical print and nonprint materials. Support is also
+available for Internet-based instruction and other computer based,
+multimedia formats. The training center is also equipped for local
+area and wide area telecommunications, teleconferencing, and
+synchronous interaction via the web.
+Time: Instructional time in the center is limited to fifteen hours
+for project due to constraints placed by volunteer NCW leaders.
+This time is typically divided into ten weekly, ninety-minute peri-
+ods. Independent study time is possible off site between these
+scheduled sessions.
+Personnel: Each site has an administrator, several trainers,
+technicians, and secretaries. There are no trainers present who
+have provided small-group leadership instruction for NCW vol-
+unteers, although they have provided leadership training for city
+and county government employees.
+Location (distance): The learning centers are located centrally
+within each county area, making transportation for group ses-
+sions convenient.
+Conveniences: Restaurants are located in the areas, and there is
+a coffee shop within most of the centers.
+Space: The classrooms can be used for group simulations and
+the conference rooms for smaller group “meeting” rehearsals.
+Equipment: If needed, the five to eight computer workstations
+can be scheduled to avoid time conflicts with NCW leaders.
+Supervisory characteristics: This cannot be simulated
+since leaders will have no supervision and little support in their
+neighborhoods (county NCW coordinator and local police
+officer).
+Physical characteristics: The physical characteristics can be
+simulated since volunteers typically meet in neighborhood
+homes and community centers.
+Social characteristics: Within the neighborhood, learners will
+work as the leaders of Neighborhood Crime Watch interactive
+group discussions. These discussions with learners as leaders
+can readily be simulated in the centers.
+
+Rubric for Evaluating Analysis of Learners and Contexts
+107
+SUMMARY
+ei
+To begin this stage of instructional design, you should
+have completed or be working on the goal analysis and
+the subordinate skills analysis including the identifi-
+cation of entry skills. You should also have general
+ideas about the target population for which instruction
+will be developed, using general descriptions such as
+kindergarten children, seventh graders, college fresh-
+men, ambulance drivers, or automobile operators con-
+victed of reckless driving following a serious accident.
+The first task is to identify the general character-
+istics that members of the target population bring to
+the instruction, such as reading levels, attention span,
+previous experience, motivation levels, attitudes to-
+ward school or work, and performance levels in pre-
+vious instructional situations. Another important
+characteristic is the extent and context of related
+knowledge and skills that members of the target pop-
+ulation already possess. One outcome from these tar-
+get group analysis activities is a description of learner
+characteristics that will facilitate later design consid-
+erations such as appropriate contexts, motivational in-
+formation and activities, materials formatting, and the
+amount of material to be presented at one time.
+The second task is to describe the performance
+context, or environment, where learners will assume
+their natural roles as students, employees, citizens, or
+clients and actually use the information and skills pre-
+scribed in the instructional goal. Performance site fea-
+tures that are important to describe include whether
+the learner will receive managerial or supervisory
+support in the performance context, the physical and
+social aspects of the performance site, and the rele-
+vance of the information and skills to be learned to
+the performance site.
+The final task in this section is to describe the
+learning context. Critical issues in the learning con-
+text are discovered through a review of resources
+that could support instruction and constraints that
+could inhibit instruction or limit instructional op-
+tions. Both resources and constraints are usually an-
+alyzed in categories such as finances, personnel,
+time, facilities, equipment, and local culture. In ad-
+dition, you should describe the compatibility of the
+learning site with your instructional needs and the
+_
+learners’ needs. Finally, you should describe the fea-
+sibility of simulating the performance site within
+the learning site. The closer you can simulate the
+performance site, the more likely learners will be
+able to transfer and implement newly acquired
+skills.
+RUBRIC FOR EVALUATING ANALYSIS OF LEARNERS AND CONTEXTS
+The following rubric is a summary of the criteria you can use to evaluate statements of learners’ characteristics
+(achievement, experience, and attitudes), performance, and instructional contexts.
+Designer note: If an element is not relevant for your project, mark NA in the No column.
+$
+Some _ Yes
+A. Achievement and Ability
+Does the description include relevant information for instruction
+related to goal, subordinate skills, and entry behaviors, for:
+1. Age?
+2. Grade/education level?
+3. Achievement level?
+4. Ability level?
+B. Experience
+Does the description include a summary of learners’:
+1. Current job?
+2. Prior experience?
+3. Entry behaviors?
+4. Prior knowledge of topic area?
+C. Attitudes
+Does the description include a summary of learners’:
+1. Attitudes toward content?
+2. Attitudes toward delivery system?
+3. Academic motivation (attention, relevance, confidence, satisfaction)?
+4. Expectations for instruction?
+5. Learning preferences?
+6. Attitude about training organization?
+7. Group characteristics (heterogeneity, overall impression)?
+te
+as
+a
+
+108
+Chapter5 Analyzing Learners and Contexts
+No
+Some
+Yes_
+D. Performance Context
+Does the analysis include whether:
+. Goal is based on needs assessment and identified problem or opportunity?
+.
+Project has managerial support?
+.
+Physical aspects are positive (or a constraint)?
+.
+Social aspects of site are positive (or a constraint)?
+. Goal and skills are relevant to target group and managers in the workplace?
+. Other
+earning Context
+Does the analysis include whether site:
+Is compatible with instructional requirements?
+Can be adapted to simulate workplace?
+Can be adapted to accommodate planned delivery approaches?
+Has constraints that will affect instructional design and delivery?
+Other
+1
+2
+eS
+4+
+5
+6
+E. L
+i
+2.
+3
+4,
+Di
+With the analyses of learners, performance context, and learning context complete, you are ready to begin the
+next design phase: writing performance objectives appropriate for the prescribed skills, learners, and contexts.
+oe
+PRACTICE
+The main instructional design concepts in this chap-
+8. Attitudes of managers toward instruc-
+ter are learner analysis, performance context analysis,
+tional content
+learning context analysis, and the evaluation/revision
+of the instructional analysis. In the exercises that fol-
+low, the purposes for each of these design activities are
+eee
+9, Relevance of skills to workplace
+10. Prior knowledge and experiences
+named, data to be gathered for each are described, and
+_____ 11. Number and nature of training sites
+data-collection procedures are identified. For each of
+12. Attitudes of supervisors and managers
+the analysis statements, identify the related type(s) of
+toward learners
+analysis. If the element named is associated with more
+than one analysis type, place the letters of all types in-
+volved in the space preceding the element. If it is not
+associated with any, place the letter d in the space.
+____— 14. Supervisors or managers
+a. Learner analysis
+15. Directors, trainers, or teachers
+b. Performance context analysis
+c. Learning context analysis
+d. None of these
+Persons Involved in Analysis
+13. Instructional designers
+16. Learners
+17. Assume that you have been hired by a large
+school district as an instructional designer. Your
+Purposes for Analysis
+first project is to create the Internet-based writ-
+1. Identify facilities, resources, and limita-
+ing instruction for sixth-grade students described
+tions of site
+in Appendixes A through C. Imagine a typical set
+2. Examine relevance of skills to workplace
+of sixth-grade students in a very large school dis-
+gbiescribe learnena entry wldlls
+trict and develop a table of learner characteristics
+oe ae
+for the project.
+4. Review instructional equipment and
+ayhvertis
+18. Create an analysis table to describe the perfor-
+mance and learning contexts. These are typically
+5. Describe social aspects of site
+the same in a middle school setting.
+6. Describe learners’ motivation for
+learning
+Information Gathered for Analysis
+7. Skills and experience of trainers and
+teachers
+i
+
+References and Recommended Readings
+109
+FEEDBACK
+ee
+&
+4.c¢
+7. &
+10. a
+2.b
+sae
+8. b
+AS
+a. 2
+6. a
+9.b
+72.6
+13-16. All the individuals named could be involved
+in each of the three types of analysis.
+17. Compare your learner characteristics with those
+in Appendix D, section 1.
+18. Compare your performance/learning context with
+the one in Appendix D, section 2. Remember, your
+analyses are expected to differ in some ways be-
+cause this is an ill-structured problem.
+REFERENCES AND RECOMMENDED READINGS
+Duffy, T. M., Lowyck, J., & Jonassen, D. H. (Eds.).
+(1993).
+Designing environments for constructive
+learning. Berlin: Springer-Verlag. Describes various
+learning environments, with special attention to con-
+structivism and its implications for instruction and
+learning.
+Holton, E. F., & Baldwin, T. T. (Eds.). (2003) Improving
+learning transfer in organizations. San Francisco:
+Jossey-Bass.
+Keller, J. M. (1987). Strategies for stimulating the moti-
+vation to learn. Performance and Instruction, 26(8), 1-7.
+Useful framework for considering characteristics of
+learners.
+Mager, R. F., & Pipe, P. (1997). Analyzing performance
+problems (3rd ed.). Atlanta: GA: CEP Press. The deci-
+sion flowchart in the text is useful for deciding what
+_
+aspects of the performance context to include in an
+analysis.
+McCombs, B. L. (1982). Transitioning learning strategies
+research and practice: Focus on the student in techni-
+cal training. Journal of Instructional Development, 5(2),
+10-17. This research stresses the importance of con-
+sidering the entry knowledge and learning skills that
+learners bring to the instructional setting.
+Pershing, J. A., & Lee, H. K. (2004). Concern matrix:
+Analyzing learner’s needs. In A. M. Armstrong (Ed.),
+Instructional design in the real world (pp. 1-10). Hershey,
+PA: Information Science Publishing (IGI Global). This
+chapter focuses on analyzing learners’ values and needs.
+Richey, R. (1992). Designing instruction for the adult
+learner. London: Kogan Page. Excellent analysis of the
+impact of motivation on instructional effectiveness.
+Rothwell, W., & Kazanas, H. C. (1992). Mastering the in-
+structional design process. San Francisco: Jossey-Bass,
+83-95. Excellent set of questions to ask about delivery
+and application environments.
+Schuble, L., & Glaser, R. (1996). Innovations in learning:
+New environments for education. Mahwah, NJ: Lawrence
+Erlbaum Associates. This text describes the impact of
+learning environments on instructional design.
+Tessmer, M., & Harris, D. (1993). Analyzing the instruc-
+tional setting. London: Kogan Page. A complete process
+for examining the environment in which learning will
+take place.
+Tobias, S. (1987). Learner characteristics. In R. M. Gagné
+(Ed.), Instructional technology: Foundations. Hillsdale,
+NJ: Lawrence Erlbaum Associates. Summarizes areas
+of research on learner characteristics.
+
+|
+(oil « iar: Wl on a
+a
+Conduct
+:
+~q Se Oe Se SRE ee eee
+grrcsrerananantestnansnanrcnyameencctmewannontas
+Revise
+ssgSXKX——r
+Instructional
+}
+:
+Instruction
+Analysis
+ae
+en
+Y
+Identify
+Write
+Develop
+Instructional
+Performance
+|
+Assessment
+Goal(s)
+(0) 5) (aah
+Instruments
+Analyze
+Learners and
+Contexts
+ee sia saat ae
+‘
+Henan wennravasnemesa stennwotnanernianinn ee dkesseiemansnn svcb~ntsnaRads eseneenanhn cha ngenaatsaineestaesaranssskwerctcqpshannsenshwsmasannnncncneemesla nee +
+objectives
+» Differentiate among the terms instructional goal, terminal objective, subordinate skill,
+subordinate objective, behavioral objective, performance objective, and instructional
+objective.
+» Name and describe the parts of a properly written performance objective.
+» Write a terminal objective that includes relevant information about the instructional
+context and/or the performance context.
+» Write performance objectives for skills that have been identified in an instructional
+analysis. These objectives should include the conditions under which the skill will
+be performed, the skill to be performed, and the criteria to be used to assess learner
+performance.
+
+>
+Writing Performance
+Objectives
+¢
+'
+Design and
+'
+Develop
+Develop
+Conduct
+:
+and Select
+:
+I
+Instructional
+:
+-—__
+Formative
+Instructional
+—
+;
+Strategy
+Evaluation
+;
+Materials
+of Instruction
+aes
+an
+Design and
+Conduct
+:
+Summative
+;
+Evaluation
+Background
+pasate the best-known part of the instructional design model is the writing of
+performance objectives, or, as they are often called, behavioral objectives. Since
+publication of his book on objectives in 1962, Robert Mager has influenced the edu-
+cational community through his emphasis on the need for clear, precise statements
+of what students should be able to do when they complete their instruction. The term
+behavioral objective became familiar to many educators in the 1960s.
+During that time, workshops were set up for public school teachers throughout
+the country. Thousands of teachers were trained to write behavioral objectives in or-
+der to become accountable for their instruction. Two major difficulties emerged, how-
+ever, when the process of defining objectives was not included as an integral part of
+a total instructional design model.
+First, without such a model it was difficult for instructors to determine how to
+derive objectives. Although instructors could master the mechanics of writing an
+objective, there was no conceptual base for guiding the derivation of objectives. As a
+result, many teachers reverted to the tables of content in textbooks to identify topics
+for which they would write behavioral objectives.
+111
+
+112.
+Chapter6 Writing Performance Objectives
+The second and perhaps more critical concern was what to do with the objec-
+tives after they were written. Many instructors were simply told to incorporate
+objectives into their instruction in order to become better teachers. In reality, most
+objectives were written and then placed in desk drawers, never to affect the instruc-
+tional process.
+Researchers have investigated whether using objectives makes any difference in
+learning outcomes, In almost all the research studies, this question has been asked in
+the context of an operational instructional setting. In a typical experiment, one group
+of students receives a sequence of instruction preceded by statements of what they
+should be able to do when they complete the instruction. A control group receives
+the same instructional materials, but without the statements of the instructional ob-
+jectives. The results have been ambiguous. Some studies have shown significant dif-
+ferences in learning for those students who receive objectives; other studies have
+shown no differences. Summary analyses of the research findings indicate a slight but
+significant advantage for students who are informed of the objectives for their
+instruction.
+Although these investigations are of interest, they do not address the importance
+of objectives in the process of designing instruction. Objectives guide the designer in
+selecting content and developing the instructional strategy and assessment process.
+Objectives are critical to the design of instruction, regardless of whether they are pre-
+sented to learners during instruction.
+Statements of what learners should be able to do when they complete instruction
+are useful not only to designers but also to students, instructors, curriculum super-
+visors, and training administrators. If objectives for a unit or course are made avail-
+able to students, they have clear-cut guidelines for what is to be learned during the
+course and tested afterward. Few students are likely to be lost for long periods of time,
+and more are likely to master the instruction when they know what they are supposed
+to be learning. Informing students of the purpose for instruction from the outset is
+congruent with current notions of learner-centered instruction. Knowledge of in-
+tended outcomes aids students in linking new knowledge and skills to their current
+knowledge and experiences.
+Objections to the use of behavioral objectives have been raised. For example,
+detractors can point to the seemingly trivial objectives in some instructional mate-
+rials. However, these objectives typically are not based on a carefully conducted
+instructional analysis illustrating the relationship of each new skill to ones previ-
+ously acquired, Similarly, many educators acknowledge that writing objectives in
+areas such as humanities or interpersonal relations is more difficult than in other
+disciplines. However, because instructors in these disciplines usually are required
+to assess learner performance and communicate acceptability (e.g., grades and
+personnel evaluations), the development of objectives supports these instructors by
+taking them through the following tasks: (1) specifying the skills, knowledge,
+and attitudes they will teach, (2) determining the strategy for instruction, and
+(3) establishing criteria for evaluating student performance when instruction
+ends.
+Although some instructors might see objectives as detrimental to free-flowing
+classroom discussion, they actually serve as a check on the relevance of discussion.
+Objectives also can increase the accuracy of communication among instructors who
+must coordinate their instruction, Statements describing what learners should be able
+to do when they complete their instruction provide a clear framework for what should
+be covered, thus helping to prevent instructional gaps or duplication. Objectives can
+also indicate to parents or supervisors what students or employees are being taught.
+General course goals, which are often used for this purpose, may sound interesting
+and challenging, but seldom indicate what it is that learners will know or be able to
+do when instruction is completed,
+
+Concepts
+113
+Concepts
+Performance Objective
+This chapter’s most important concept is the performance objective—a detailed de-
+scription of what students will be able to do when they complete a unit of instruc-
+tion. First, it should be pointed out that three terms are often used synonymously
+when describing learner performance. Mager (1997) first used the term behavioral
+objective in 1975 to emphasize that it is a statement describing what the student will
+be able to do. Some educators have strongly objected to this orientation. Other, per-
+haps more acceptable, terms have been substituted for behavioral. You will therefore
+see in the literature the terms performance objective, learning objective, and instructional
+objective. When you see these you can assume that they are synonymous with be-
+havioral objective. You should not be misled to think that an instructional objective
+describes what an instructor will be doing. It describes instead the kinds of knowl-
+edge, skills, or attitudes that the students will be learning.
+We have said previously that the instructional goal describes what learners will
+be able to do when they complete a set of instructional materials. It describes what
+learners will be able to do in a real-world context, outside the learning situation, us-
+ing the skills and knowledge. When the instructional goal is converted to a perfor-
+mance objective, it is referred to as the terminal objective. The terminal objective
+describes exactly what the student will be able to do when he or she completes a unit
+of instruction. The context for performing the terminal objective is created within
+the learning situation, not the real world. Similarly, the skills derived through an analy-
+sis of the steps in a goal are called subordinate skills. The objectives describing the skills
+that pave the way to the achievement of the terminal objective are referred to as
+subordinate objectives. Though this paragraph may seem to be filled with jargon, these
+terms will become meaningful as you use the instructional design model. In summary,
+the goal is a statement of what students will be able to do in the performance context
+that you described in Chapter 5. The goal is rephrased as a terminal objective de-
+scribing what students will be able to do in the learning context, and subordinate ob-
+jectives describe the building-block skills that students must master on their way to
+achieving the terminal objective.
+Performance objectives are derived from the skills in the instructional analysis.
+One or more objectives should be written for each of the skills identified in the in-
+structional analysis. Sometimes, this includes writing objectives for the skills identi-
+fied as entry skills. Why should objectives be written for entry skills if they are not
+included in instruction? Most importantly, objectives for entry skills form the basis
+for developing test items to determine whether students actually have the entry skills
+you assumed they would have, which helps ensure the appropriateness of given in-
+struction for particular students. In addition, these objectives will be useful for the
+designer should it be determined necessary to develop instruction for previously as-
+sumed entry skills not actually possessed by the target population.
+Table 6.1 contains a summary of how performance objectives are derived. It links
+the steps in the ID process to their results and their related type of objective.
+The Function of Objectives
+Objectives serve a variety of purposes, not just as statements from which test items
+and tasks are derived. Objectives have quite different functions for designers, in-
+structors, and learners, and it is important to keep these distinctions in mind. For the
+designer, objectives are an integral part of the design process, the means by which the
+skills in the instructional analysis are translated into complete descriptions of what
+students will be able to do after completing instruction. Objectives serve as the input
+
+114
+Chapter6 Writing Performance Objectives
+table
+6.1
+Derivation of Performance Objectives
+Step in the ID Process
+Goal Identification
+(Chapter 2)
+Goal Analysis
+(Chapter 3)
+Subordinate Skills Analysis
+(Chapter 4)
+Subordinate Skills Analysis
+(Chapter 4)
+Results of the Step
+Instructional Goal or Goals
+Major Steps and/or Clusters
+of Information Required to
+Master the Goal
+Subskills
+Entry Skills
+Name When Stated
+as an Objective
+Terminal Objective or
+Objectives
+Subordinate Objectives
+Subordinate Objectives
+Subordinate Objectives
+Pe or Ne TREN a7 on pen, ea a
+documentation for the designer or test construction specialist as they prepare the test
+and the instructional strategy. It is important that designers have as much detail as
+possible for these activities.
+After the instruction has been prepared for general use, the objectives are used
+to communicate to both the instructor and learners what may be learned from the
+materials. To accomplish this, it is sometimes desirable to either shorten or reword
+the objectives to express ideas that are clear to learners based on their knowledge
+of the content. Designers should be aware of this shift in the use of objectives and
+reflect this distinction in the materials they create.
+Consider how a comprehensive list of objectives created during the design process
+can be modified for inclusion in instructional materials. How do these modified ob-
+jectives differ from those used by designers? First, few objectives for subordinate skills
+used during the development of materials are included. Generally only major objec-
+tives are provided in the course syllabus, textbook introduction, or main web page.
+Second, the wording of objectives appearing in such materials is modified. The con-
+ditions and criteria are often omitted to focus learners’ attention on the specific skills
+to be learned, resulting in better communication of this information. Finally, students
+are more likely to attend to three to five major objectives than to a lengthy list of sub-
+ordinate objectives.
+Parts of an Objective
+How are objectives written for the goal statement, steps in the goal, subordinate skills,
+and entry skills? The work of Mager continues to be the standard for the develop-
+ment of objectives. His model for an objective is a statement that includes three major
+parts. The first part describes the skill identified in the instructional analysis, de-
+scribing what the learner will be able to do. This component contains both the action
+and the content or concept. In the distance estimation problem described in Figure 4.3
+(p. 62), the skill or behavior is to “identify the location of a point on the scale in dec-
+imal form by estimating between 2 tenth divisions to the nearest hundredth.”
+The second part of an objective describes the conditions that will prevail while
+a learner carries out the task. Will learners be allowed to use a computer? Will they
+be given a paragraph to analyze? These are questions about what will be available to
+learners when they perform the desired skill. In the distance estimation problem, the
+conditions are “given a scale marked off in tenths.”
+The third part of an objective describes the criteria that will be used to evaluate
+learner performance. The criterion is often stated in terms of the limits, or range, of
+acceptable answers or responses, indicating the tolerance limits for the response. The
+criterion may also be expressed in terms of a qualitative judgment, such as the inclu-
+sion of certain facts in a definition or a physical performance judged to be acceptable
+
+Concepts
+115
+Parts of a Performance Objective
+6.2
+Parts of an Objective
+Description of Parts
+Example of Parts
+Conditions (CN)
+A description of the tools
+1. In a work-team meeting (CN)
+and resources that will be
+2. Using a web search engine
+available to the learner
+(CN)
+when performing the skill
+3. From memory (CN)
+Behavior (B)
+A description of the skill
+1. Manage the line of
+that would include actions,
+discussion (B)
+content, and concepts
+2. Use Boolean operators (B)
+3. Describe the emergency
+response procedure when a
+gas detection indictor goes
+off (B)
+Criteria (CR)
+A description of acceptable
+1. So the meeting stays on track
+performance of the skill
+(CR)
+2. To narrow the number of rele-
+vant hits by half (CR)
+3. Exactly as detailed in the com-
+pany policy manual (CR)
+by an expert. In the distance estimation problem, the criterion for an acceptable an-
+swer is “report the reading to within +.01 units.”
+The following statement contains all three parts of the objective: “Given a scale
+marked off in tenths, identify the location of a point on the scale in decimal form by
+estimating between 2 tenth divisions to the nearest hundredth, and report the read-
+ing to within +.01 units.”
+Sometimes an objective may not convey any real information, even though it may
+meet the formatting criteria for being an objective. For example, consider the follow-
+ing objective: “Given a multiple-choice test, complete the test and achieve a score of
+at least nine out of ten correct.” Although this may be a slightly exaggerated exam-
+ple, it can be referred to as a universal objective in the sense that it appears to meet
+all the criteria for being an objective and is applicable to almost any cognitive learn-
+ing situation. It says nothing, however, in terms of the actual conditions or the be-
+havior that is to be learned and evaluated. You should always make sure that your
+objectives are not universal objectives. Table 6.2 summarizes the parts of a perfor-
+mance objective with some more examples.
+Derivation of Behaviors
+It has been stated that objectives are derived directly from the instructional analysis;
+thus, they must express precisely the types of behavior already identified in the analy-
+sis. If the subskill in the instructional analysis includes, as it should, a clearly iden-
+tifiable behavior, then the task of writing an objective becomes simply the addition
+of criteria for assessment and description of the conditions under which the behav-
+ior must be performed. For example, if the subskill is “divides a scale into tenths,”
+then a suitable objective might be stated: “Given a scale divided into whole units, di-
+vide one unit into tenths. The number of subunits must be ten, and the size of all
+units must be approximately the same.”
+Sometimes, however, the designer may find that subskill statements are too
+vague to write a matching objective. In this circumstance, the designer should care-
+fully consider the verbs that may be used to describe behavior. Most intellectual
+skills can be described by such verbs as identify, classify, demonstrate, or generate.
+These verbs, as described by Gagné, Wager, Golas, and Keller (2004), refer to such
+specific activities as grouping similar objects, distinguishing one thing from another,
+
+116
+Chapter6 Writing Performance Objectives
+or solving problems. Note that Gagné et al. have not used the verbs know, understand,
+or appreciate because they are too vague. When these words are used (inappropri-
+ately) in objectives, know usually refers to verbal information, understand to intel-
+lectual skills, and appreciate to attitudes. These vague terms should be replaced by
+more specific performance verbs.
+The instructor must review each objective and ask, “Could I observe a learner
+doing this?” It is impossible to observe a learner “knowing” or “understanding.” Often
+these verbs are associated with information that the instructor wants the students to
+learn. To make it clear to students that they are supposed to learn certain skills, it is
+preferable to state in the objective exactly how students are to demonstrate that they
+know or understand the skills. For example, the learner might be required to state that
+New York and California are approximately 3,000 miles apart. If students are able to
+state (or write) this fact, it may be inferred that they know it.
+Objectives that relate to psychomotor skills usually are easily expressed in terms
+of a behavior (e.g., running, jumping, or driving). When objectives involve attitudes,
+the learner is usually expected to choose a particular alternative or sets of alterna-
+tives. On the other hand, it may involve the learner making a choice from among a
+variety of activities.
+Derivation of Conditions
+With the knowledge, skill, or attitudinal part of the objective clearly identified, you
+are ready to specify the conditions part of the objective. Conditions refer to the exact
+set of circumstances and resources that will be available to the learner when the ob-
+jective is performed. In selecting appropriate conditions you need to consider both
+the behavior to be demonstrated and the characteristics of the target population. You
+should also consider the purposes that the conditions serve in an objective. These pur-
+poses include specifying (1) whether a cue will be provided that learners will use to
+search the information stored in their memory, (2) the characteristics of any resource
+material required to perform the task, (3) the scope and complexity of the task, and
+(4) relevant or authentic contexts for the real-world performance setting.
+Cue or Stimulus
+Consider first the cue or stimulus provided for learners. This is an
+especially important consideration for testing verbal information tasks. Suppose you
+wanted to ensure that learners could associate a particular concept with its definition,
+or vice versa. It is common to find the conditions for this type of task simply written
+as, “From memory, define ... ,” or as, “Given a paper and pencil test, define...”
+Neither of these examples identifies the cue or stimulus the learners will use to search
+their memory or schema for the related information.
+There are several conditions that could be used to describe the stimuli learners
+will be given to aid their recall of verbal information. Consider the following list of
+stimuli (conditions) and behaviors, each of which could enable learners to demon-
+strate that they know or can associate the concept with the definition.
+Condition
+Behavior
+Given the term,
++ SSS SS SSE
+write the definition.
+Given the term and a set of
+alternative definitions,
+.——#>
+select the most precise definition.
+Given an illustration of the
+concept,
+name and define the concept
+illustrated.
+Given the term,
+eS
+list its unique physical
+characteristics.
+Given the term,
+—_——______»
+list its functions or roles.
+
+Although each of these conditions is “from memory,” it more clearly specifies the
+nature of the stimulus material or information that learners will be given in order to
+search their memory for the desired response. Each condition could also imply a pa-
+per and pencil test, a computer touch screen, or an online interactive form, but merely
+specifying the method by which the test will be administered as the condition leaves
+the issue of an appropriate stimulus undefined.
+Resource Materials
+The second purpose for including conditions in an objective is
+to specify any resource materials that are needed to perform a given task. Such resource
+materials might include the following: (1) illustrations such as tables, charts, or graphs;
+(2) written materials such as reports, stories, or newspaper articles; (3) physical ob-
+jects such as rocks, leaves, slides, machines, or tools; and (4) reference materials such
+as dictionaries, manuals, databases, textbooks, or the web. Besides naming the resources
+required, the conditions should specify any unique characteristics the resources should
+possess.
+Control Task Complexity
+The third purpose for conditions is to control the com-
+plexity of a task in order to tailor it to the abilities and experiences of the target pop-
+ulation. Consider how the following conditions control the complexity of a
+map-reading objective.
+1. Given a neighborhood map containing no more than six designated places, .
+.
+.
+2. Given a neighborhood map containing no more than twelve designated places that
+are spaced more than one inch apart, a locator grid and index, and a scale with
+one inch equal to one mile, ...
+3. Given a commercial map of a city, .
+Such conditions limit or expand the complexity of the same task to make it appro-
+priate for a given target group.
+Aiding Transfer
+The fourth purpose is aiding the transfer of knowledge and skill
+from the instructional setting to the performance setting. The conditions element is
+used to specify the most real-world, authentic, or relevant materials and contexts pos-
+sible given the resources in the instructional setting.
+In deciding the conditions that should be specified, the primary considerations
+should be the performance and instructional contexts, the nature of the stimulus ma-
+terial, and the characteristics of the target population. Special resources required in
+either of the two contexts and limitations on task complexity are both conditions that
+are directly related to the nature of appropriate stimuli and the capabilities of the
+group.
+Although the preceding examples have focused on intellectual skills and verbal
+information, conditions appropriate for demonstrating psychomotor skills and atti-
+tudinal choices should also be considered carefully. For psychomotor tasks, you will
+need to consider the nature of the context in which the skill will be performed and
+the availability of any required equipment for performing the task. For example, if
+learners are to demonstrate that they can drive an automobile, you need to consider
+whether they will be required to maneuver a subcompact, an SUV, or both. You also
+need to consider whether the driving demonstration will involve inner-city freeways,
+interstate highways, downtown streets, two-lane country roads, or all of these. Such
+decisions will influence the equipment required, the nature of instruction, the time
+required for practicing the skills, and the nature of the driving test.
+Specifying the conditions under which learners will demonstrate that they pos-
+sess a certain attitude also requires careful consideration. Three important issues are
+the context in which the choice will be made, the nature of the alternatives from which
+the learner will choose, and the maturity of the target population. These considera-
+tions are important because choices may be situation-specific. For example, choosing
+Concepts
+117
+
+118
+Chapter6 Writing Performance Objectives
+to demonstrate good sportsmanship during a tennis match may depend on the im-
+portance of the match in terms of the consequences for winning or losing. It may also
+depend on the player’s sense of freedom to “act out” feelings of frustration and anger
+without negative repercussions. It will also depend on the age and corresponding emo-
+tional control of the players. Demonstrating the true acquisition of a sportsmanlike
+attitude would require a competitive match where attitudes could be expressed with-
+out fear of reprisal. Simply stating the appropriate behavior on a pencil and paper test
+or demonstrating it under the watchful eye of the coach will not suffice.
+Specifying conditions for both psychomotor skills and attitudinal choices can be
+tricky. An appropriate set of conditions may be difficult to implement in the in-
+structional and testing setting. For this reason, simulations are sometimes required.
+When they are, the designer must remember that the actual demonstration of the at-
+titude has been compromised.
+The conditions associated with an objective will shape the instruction every bit
+as much as the behavior in the objective. For example, does the learner have to mem-
+orize the information in the objective? Why does it have to be memorized? Can the
+information be looked up in a reference manual, or will there not be time for that?
+In this particular example, if learners only need to be able to find the information,
+then the instruction will consist of opportunities, with feedback, to look for various
+bits of information related to the objective. If information must be immediately avail-
+able in a crisis situation, however, then the focus of the practice will be on ways to
+store and quickly retrieve the information from memory without taking time to look
+it up in notes or reference materials.
+How does the designer decide exactly what the conditions should be? Sometimes
+it is simply a matter of SME judgment. Often the designer can use the context analy-
+sis as the basis for describing conditions of performance. After all, the context analysis
+describes the situations under which the desired behavior will occur, and that is what
+we want to describe in the conditions of an objective.
+Derivation of Criteria
+The final part of the objective is the criterion for judging acceptable performance of
+the skill. In specifying logical criteria, you must consider the nature of the task to be
+performed. Some intellectual skill and verbal information tasks have only one response
+that would be considered correct. Examples include balancing a ledger sheet, match-
+ing the tense or number of subjects and verbs, and stating a company safety policy.
+In such instances, the criteria are that learners can produce the precise response. Some
+designers add the word correctly to this type of objective, whereas others state no cri-
+terion and assume that it is implicit in the conditions and behavior. However you
+choose to treat such objectives, you should keep in mind that specifying the number
+of times that learners are to perform the task (e.g., two out of three times or correctly
+80 percent of the time) does not indicate the objective criterion. The question of “how
+many times” or “how many items correct” and similar statements are questions of
+mastery. The designer must determine how many times a behavior must be demon-
+strated in order to be sure that learners have mastered it. This decision is usually made
+when test items are developed. The important point is that the criterion in the
+objective describes what behavior will be acceptable or the limits within which a be-
+havior must fall.
+Some intellectual skills and verbal information tasks do not result in a single an-
+swer, and learners’ responses can be expected to vary. Examples include dividing a
+line into equal parts and estimating distance using a scale. In these instances the cri-
+teria should specify the tolerance allowed for an acceptable response. Other tasks that
+result in a variety of responses include designing a solution to a business problem,
+writing paragraphs, answering essay questions on any topic, or producing a research
+report. The criteria for such objectives should specify any information or features that

@@ -1,0 +1,36 @@
+第四章识别下位技能和起点行为·
+9
+Ⅱ．将你的层级分析结果与图4.16进行比较。对你的练习与图4.16之间的差
+异进行分析，并尝试做出解释。
+Ⅲ．将你的言语信息目标聚类分析与图4.17进行比较。
+IV.a.对于高中生来说，有关更换轮胎的教学分析中，没有可以作为起点行为的
+下位技能。
+b．在地图阅读目标的教学分析中，只有两种下位技能可作为起点行为：下位技
+能4.8整数乘法和下位技能4.10分数乘法。对于既不能进行整数乘法，又不能进行
+分数乘法的学生，要么在他们的教学中排除步骤4，要么修改教学，只用加法来计算
+距离。
+c．为言语信息目标聚类分析所确定的起点行为是对头、胳膊、躯干、腿和脚进行
+区分的能力。因为教学中包含了教授这些词汇的正确拼写，所以这些词汇的正确拼
+写不是起点行为。
+Briggs,L. ,& Wager, W. ( 1981 ). Handbook of procedures for the design of instruction (2nd ed. ).
+EnglewoodCliffs，HU：EducationalTechnologyPublications.这是一本关于教学设计的经典教材，详
+尽地介绍了教学设计过程中的每一步骤。
+Gagne,R.(1985). Conditions of Learning (4th ed. ). New York: Holt, Rinehart and Winston. 本书介
+绍了教学设计的各个方面，包括学习领域与层级分析。
+Gagne,R. M. ,Wager, W. W. ,Goals , K. C. ,& Keller. J. M. (2004). Principles of instructional design
+（5thed.）.Belmont，CA：Wadsworth/Thomsonlearning.本书为智力技能层级分析的运用提供了许
+多实例。
+Jonassen, D. H. ( 1997). Instructional design models for well structured and illstructured problem-solving
+learning outcomes. Educational Technology Research and Development , 45(1）,65—-94. 提供了开发、
+设计结构良好的与结构不良的问题解决教学的实例与程序。
+Jonassen ,D. H. ,Tessmer , M. ,& Hannum , W. ( 1999). Task analysis procedures for instructional design.
+Mahwah , NJ : Lawrence Erlbaum. Excellent overview and “how to" guide to instructional design applica-
+tions of a wide range of techniques for job and task analysis.本书通过网上图书馆可以找到在线电子
+书。
+Jonassen ,D. H. ,Hannum, W. ,& Tessmer , M. ( 1989). Handbook of task analysis procedures. New York:
+97
+Prager.
+Loughner ,P. ,& Moller, L. (1998 ). The use of task analysis procedures by instructional designers.
+Perfomance Improvement Quarterly , 11 (3) ,79--101.
+Mager,R. F. (1997). Making instruction work. Belmont,CA:David S. Lake Publishers. 本书讨论了
+目标分析，介绍了如何运用流程图阐明目标。

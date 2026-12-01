@@ -1,0 +1,84 @@
+Step 3: Sequence Learning Tasks  139
+6.5  Summary of Guidelines
+•
+If you sequence classes of learning tasks, then you need to start with
+‘whole’ tasks that are representative of the easiest tasks a professional
+might encounter in the real world.
+•
+If you sequence task classes for tasks that occur in simple and more
+complex versions, then you need to identify all conditions that simplify
+task performance and specify the task classes using those simplifying
+conditions.
+•
+If you sequence task classes for tasks that do not occur in simple and
+more complex versions, then you need to consider the use of empha-
+sis manipulation, where the first task class emphasizes relatively sim-
+ple aspects and later task classes emphasize increasingly more complex
+aspects of the task.
+•
+If you want to refine an existing sequence of task classes, then you need
+to try to identify a progression of cognitive strategies (Step 5, Chap-
+ter 8) or a progression of mental models (Step 6, Chapter 9) enabling
+the learner to perform the tasks within increasingly more complex task
+classes.
+•
+If you fill a task class with learning tasks, then you need to apply vari-
+ability of practice as well as scaffolding, which results in a saw-tooth
+pattern of support/guidance throughout the training program.
+•
+If you are sequencing task classes and it proves to be impossible to find
+a class of whole tasks that is simple enough to start the training with,
+then you need to identify a small number of skill clusters or meaning-
+fully interrelated sets of constituent skills (i.e., parts) and sequence these
+clusters using the backward-chaining with snowballing approach.
+•
+If you combine whole-task sequencing with part-task sequencing for
+learning tasks that require much coordination, then you need to apply
+whole-part sequencing rather than part-whole sequencing.
+•
+If you want to design individualized learning trajectories, then you need
+to apply a cyclical process in which a learner performs a task, perfor-
+mance is assessed, and the assessment is stored in a development portfo-
+lio that guides the selection of the next task.
+•
+If you want to assess learner performance in order to update a devel-
+opment portfolio and select new tasks, then apply multiple assessment
+instruments and include multiple assessors (e.g., teacher, clients, peers,
+self-assessments).
+•
+If you want to gather and store vertical and horizontal assessment results as
+a basis for task selection, then the protocol portfolio scoring can be used.
+•
+If you want the learner to develop self-directed learning skills, then the
+responsibility for task selection must be gradually transferred from the
+teacher or another intelligent agent to the learner (i.e., second-order
+scaffolding which requires shared control of system and learner).
+
+140  Step 3: Sequence Learning Tasks
+•
+If you apply built-in task support for second-order scaffolding, then
+you can limit the number of learning tasks from which the learner may
+choose and gradually increase this number as the learner’s self-directed
+learning skills develop.
+•
+If you apply problem-solving guidance for second-order scaffolding,
+then you can use portfolio-based coaching sessions to give learners
+advice on how to assess their own performance and how to plan oppor-
+tunities for future learning, and gradually decrease the frequency and
+level of detail of the advice as the learner’s self-directed learning skills
+develop.
+Glossary Terms
+Backward chaining; Emphasis manipulation; Forward chaining; Knowledge
+progression; Learner control; Metadata; Part-task sequencing; Part-whole
+sequencing; Peer assessment; Protocol portfolio scoring; Second-order scaf-
+folding; Self-assessment; Self-directed learning; Sequencing; Shared con-
+trol; Simplifying conditions; Skill cluster; Snowballing; System control; Task
+selection; Whole-part sequencing; Whole-task sequencing
+
+Chapter 7
+Step 4
+Design Supportive Information
+Necessity
+Supportive information is one of the four principle design components,
+helping learners perform the nonrecurrent aspects of the learning tasks. It is
+strongly recommended to perform this step.

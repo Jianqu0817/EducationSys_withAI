@@ -1,0 +1,50 @@
+{
+ "book_id": "book-greenhalgh",
+ "title": "How to Read a Paper (Greenhalgh & Dijkstra)",
+ "source_file": "How to Read a Paper The Basics of Evidence-Based Healthcare (Trisha Greenhalgh, Paul Dijkstra) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+ "format": "pdf",
+ "pages": 347,
+ "mean_chars_per_page_mid": 2683.5,
+ "text_layer": true,
+ "toc_entries": 8,
+ "chapters": [
+  {
+   "seq": 1,
+   "level": 2,
+   "title": "Exercises based on this chapter",
+   "start_page": 46,
+   "end_page": 223,
+   "file": "chapters/ch01_Exercises based on this chapter.txt",
+   "chars": 460683
+  },
+  {
+   "seq": 2,
+   "level": 2,
+   "title": "Exercises based on this chapter",
+   "start_page": 224,
+   "end_page": 252,
+   "file": "chapters/ch02_Exercises based on this chapter.txt",
+   "chars": 78741
+  },
+  {
+   "seq": 3,
+   "level": 2,
+   "title": "Exercises based on this chapter",
+   "start_page": 253,
+   "end_page": 308,
+   "file": "chapters/ch03_Exercises based on this chapter.txt",
+   "chars": 147285
+  },
+  {
+   "seq": 4,
+   "level": 2,
+   "title": "Exercises based on this chapter",
+   "start_page": 309,
+   "end_page": 347,
+   "file": "chapters/ch04_Exercises based on this chapter.txt",
+   "chars": 83199
+  }
+ ],
+ "total_chars": 769908,
+ "status": "OK"
+}

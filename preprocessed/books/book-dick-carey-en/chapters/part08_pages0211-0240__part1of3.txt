@@ -1,0 +1,821 @@
+Concepts
+179
+E.
+Follow-through activities
+1. Memory aids for retention
+2. Transfer considerations
+Note that components B and C are repeated for each instructional objective or clus-
+ter of objectives. Components B and C are also repeated in summary form for the ter-
+minal objective. Components A and D are repeated selectively as needed for objectives
+or clusters of objectives based on the content, lesson length, flow of the instruction,
+needs of learners, and so forth.
+Learning Components for Learners of Different
+Maturity and Ability Levels
+Before beginning a discussion of instructional strategies for various learning outcomes
+we will take a moment to consider different learners’ needs for instructional strate-
+gies. First, recall that the learning components of an instructional strategy are intended
+to guide learners’ intellectual processing through the mental states and activities that
+foster learning. Ideally, all learners could manage their own intellectual processing;
+that is, they would be independent learners or we could say that they had “learned
+how to learn.” Indeed, this is an outcome of schooling that is now found in many mis-
+sion statements for public, private, elementary, secondary, and postsecondary educa-
+tional institutions.
+This ideal exists, to a lesser or greater extent, in all of us. Generally speaking,
+younger students and less able students cannot manage their learning processes as
+well as older students and more able students. There is thus a greater need to provide
+the former the learning components in an instructional strategy, whereas older stu-
+dents and more able students can provide many of their own learning components.
+The learning components of an instructional strategy should be planned selectively
+rather than being provided slavishly for all learners in all instructional settings.
+Instruction for a first-grade student learning the concept of fractions should include
+all learning components. In contrast, a one-day in-service seminar for electrical en-
+gineers on the latest materials for circuit boards might include only content presen-
+tation with examples, practice, and feedback in the form of live question and answer
+discussion sessions. In this situation, a transfer activity might be conducted after the
+seminar in work group problem discussions using groupware on the company intranet.
+The intent in planning instructional strategies should be to match learning compo-
+nents with the amount of guidance needed by the intended learners.
+This same consideration is critical when designing instruction for distance stu-
+dents. Moore and Kearsley’s (1996) theory of transactional distance is a “pedagogi-
+cal” theory to be used as guidance for developing a distance course that will meet the
+needs of the intended student population. The implications of the theory are illus-
+trated in Table 8.1; that is, more autonomous distance learners can manage greater
+transactional distance, thus requiring less course structure and course dialogue (mean-
+ing student interaction) for an effective course experience. The opposite is true for
+less autonomous learners. It can be seen that one would not provide a low-structure,
+low-dialogue course for students who are not self-directed. On the other hand, any
+combination of structure and dialogue can work quite well for independent learners.
+Structure makes intellectual content acquisition manageable and predictable whereas
+dialogue personalizes the student’s experience and facilitates learner participation.
+Although not synonymous with our description of learning components, it is clear
+that course structure and dialogue are important vehicles for carrying the learning
+components of an instructional strategy. The value of course structure and learner
+interaction is supported in studies of distance learning students’ perceptions of what
+works for them in distance courses (Moore & Kearsley, 1996).
+
+180
+Chapter8 Developing an Instructional Strategy
+table
+Sau
+The Structure and Dialogue Dimensions of Moore
+and Kearsley’s Theory of Transactional Distance
+SR
+EA
+I
+A
+TS
+Suitability
+Level of
+Level of
+Transactional
+for Learner
+Course Structure
+CourseDialogue
+Distance
+Autonomy Level
+Low: a flexible course
+Low: little interactive
+Greater
+Highly autonomous
+in which student has
+communication with
+learner
+control of course
+the instructor
+management
+High: a rigid course
+High: \ots of interac-
+Lesser
+Less autonomous
+in which student con-
+forms to a detailed
+course structure
+tive communication
+and guidance from
+instructor (or
+learner who has
+not “learned how
+to learn”
+through tutor, class-
+Wy
+mate, course materi-
+als, computer, etc.)
+Any range of
+learner autonomy
+up to and including
+the most indepen-
+dent learner
+Learning Components for Various Learning Outcomes
+The basic learning components of an instructional strategy are the same regardless
+of whether you are designing instruction for an intellectual skill, verbal information,
+a motor skill, or an attitude. They can thus be used as an organizing structure for your
+design. Within each component, however, there are distinctions you should consider
+for each type of learning outcome. These are noted in the sections that follow.
+Developing strategies to help ensure that material is motivational is omitted from this
+discussion because it was presented earlier in this chapter.
+Intellectual Skills
+Each of the five learning components should be considered when
+designing instruction for intellectual skills.
+Preinstructional Activities. In addition to considering motivation, informing
+the learner of objectives, and promoting recall of prerequisites, the designer should
+be aware of both the way learners may have organized their entry knowledge in
+memory and the limits of their ability to remember new content. The strategy should
+provide ways for the learner to link new content to existing prerequisite knowledge
+in memory. When the links may not be obvious to the learner, direct instruction
+about the links and relationships between existing knowledge and new skills should
+be provided.
+Content Presentation and Learning Guidance. In presenting content for in-
+tellectual skills, it is important to recall the hierarchical nature of intellectual skills
+in determining the sequence for presentation. Subordinate skills should always come
+first. It is also important to point out the distinguishing characteristics of concepts
+that make up rules, which may include physical characteristics or role and rela-
+tionship characteristics. It is also important to focus learners’ attention on irrelevant
+characteristics that may be present, as well as on common errors that learners make
+in distinguishing among concepts or in applying rules. These “prompts,” however,
+must eventually disappear from instruction in ill-defined problem solving, because
+the nature of this type of learning requires that students be able to make their own
+decisions about the relevance and interrelatedness of various components of the prob-
+lem being solved.
+
+In selecting examples and nonexamples of a concept, the designer should select
+both clear and questionable examples and nonexamples to illustrate gross and fine
+distinctions. Direct information about why the examples fit or do not fit the defini-
+tion may need to be provided. You should also ensure that the examples and illustra-
+tions selected are familiar to the learner. Teaching an unknown using an unfamiliar
+example unnecessarily increases the complexity of the skill for the learner; thus, you
+should select instances and examples likely to be contained in the learner’s experi-
+ence and memory. To enhance transfer, you could progress from familiar examples
+to less familiar ones and to new instances. When students are learning to solve ill-
+defined problems, the new examples will usually take the form of case studies, prob-
+lem scenarios, and student-selected examples that can be carried over into practice
+and feedback activities.
+The strategy should also provide the learner with ways of organizing new skills
+so they can be stored along with relevant existing knowledge and thus be recalled more
+easily. This is particularly critical when students are learning to solve ill-structured
+problems for which they must “pull together” and synthesize a range of new and old
+learning to develop solution strategies.
+Often at the end of presentation activities, designers say, “I taught all the sub-
+ordinate skills, and I taught each of the steps in the goal. What is left to teach?” Yes,
+learners have been taught each of the steps, but they have not typically put them all
+together at one time. The content presentation for the terminal objective should there-
+fore be at least a review of all of the steps that are required to perform the goal and
+an example of complete, correct performance of the goal.
+Learner Participation. There are several important considerations when de-
+signing practice exercises for intellectual skills. One is the congruence of the practice
+to the conditions and behaviors prescribed in the objectives and covered in the in-
+struction. This criterion helps separate relevant practice from busywork. Others are
+ensuring the link between prerequisite knowledge and new skills and progressing from
+less difficult to more complex problems. Yet another is providing a familiar context
+within which the skill can be rehearsed. Imagine having to practice analyzing an in-
+structional goal in an unfamiliar skill area or having to write a paragraph on a topic
+you know nothing about. When you are skilled in performing the instructional goal,
+you are able to focus on the goal analysis process; when you are familiar with the para-
+graph topic, you are able to concentrate on the structure of the paragraph and the de-
+sign of the message. As with designing the presentation of new content and examples,
+structuring practice exercises using unfamiliar contexts may unnecessarily increase
+the complexity of the skill for the learner.
+There are three caveats regarding the complexity of practice exercises. First, prac-
+tice toward the end of instruction should replicate conditions found in the perfor-
+mance context for optimum transfer. If this authentic practice seems too unfamiliar
+to learners, then additional practice (and perhaps content) is required to engage learn-
+ers in increasingly less familiar contexts until the performance context can be ap-
+proximated. A second, and related, caveat is that practice for learning to solve
+ill-defined problems must eventually be in unfamiliar contexts, because that is the only
+way that learners will be able to try out the problem-solving strategies they are learn-
+ing in a way that enables transfer out of the classroom and into real-world applica-
+tions. The third is that the learner should be given the opportunity to practice the
+terminal objective and to receive corrective feedback before the posttest.
+The nature of feedback to learners is also important. It should be balanced in fo-
+cusing on both the successes and failures in students’ practice. Focusing only on er-
+rors may cause learners to perceive that nothing they did was meritorious, which is
+seldom the case. When errors are committed, learners should be provided with in-
+formation about why their responses were inadequate. Learners tend to perceive cor-
+rective feedback as information rather than criticism, especially when they can use
+Concepts
+181
+
+182
+Chapter8 Developing an Instructional Strategy
+the feedback to improve their performance. As learners move from lower-level to
+higher-level intellectual skills the nature of feedback will change from pointing out
+features that make practice responses “right” or “wrong” to a combination of guid-
+ance for students on their responses and on the process that they used to arrive at
+their responses.
+Assessment. The strategy for assessing learners’ performance of intellectual skills
+involves determining when and how to test the skills. In order to make these deci-
+sions, the designer should consider how the test results will be used by both the de-
+signer and the learner. Premature testing, or tests administered prior to learners’
+readiness for them, can be more damaging than beneficial, because they tend to dis-
+courage learners and to provide incorrect information about the adequacy of the in-
+struction. In designing tests for complex intellectual skills, it is often desirable to test
+whether learners have mastered concepts and relationships and can describe the cor-
+rect steps for performing a procedure prior to asking them to perform the terminal
+objective. For example, you might want to test whether students can describe the char-
+acteristics of a good paragraph and the criteria for judging paragraph quality prior to
+asking them to write paragraphs. Practicing incorrect constructions will not improve
+students’ ability to write. Testing their writing skills prior to their mastery of subor-
+dinate skills will yield paragraphs that require a great amount of feedback from the
+instructor and frustration for the students.
+Just as damaging as premature testing is applying inappropriate standards for judg-
+ing the quality of intellectual skill products and performances. You should carefully
+consider levels of performance that reflect outstanding work, acceptable work, and
+unacceptable work for a given target group. Setting these standards is somewhat ar-
+bitrary, but they must be based on a realistic conception of what is possible for a par-
+ticular age or ability group in a given situation. Remember that the standard for
+judging the quality of students’ solutions to ill-structured problems cannot be a sin-
+gle correct answer, because by their nature ill-structured problems can have more than
+one correct solution. Solutions are usually judged using a rubric that accounts for how
+well the students’ solution process identifies and handles the components of the prob-
+lem as well as how closely the answer embodies the characteristics of an adequate so-
+lution to the problem.
+Follow-Through. It is critical to consider the requirements for retention and
+transfer of learning for hierarchically related skills, especially when the skills from
+one instructional unit are subordinate to those in a subsequent one. You must con-
+sider whether corrective feedback following the posttest will suffice or whether ad-
+ditional instruction with practice and feedback will be required. You should also use
+-
+data from the posttest to target additional instruction on specific subordinate skills
+where it is needed.
+The review of the strategy for memory and transfer requirements is extremely
+important with intellectual skills. Where will the skill eventually be used, and has
+there been sufficient preparation for transfer to occur? Have learners been given
+authentic tasks to perform and a variety of tasks similar to those that will be en-
+countered in the workplace? If the skill must be used from memory in the perfor-
+mance context, have sufficient cues been provided in the instructional practice? Is
+it appropriate to create a job aid that enables, for example, animated pop-up expla-
+nations for each of the icons in the toolbar of a new computer interface, or could
+the steps for calibrating a quality-control instrument be listed on a card for use as
+needed? What about the environment in which the skills will be used? Has this been
+reproduced, both physically and interpersonally, in the instruction? And, finally,
+is the performance site prepared to support the learner? Are managers and super-
+visors aware of what is being taught and how the learners will expect to use the
+skills? Are teachers familiar with the performance context, and have they included
+instruction on how to integrate new skills into the work environment? Prompting
+
+the organization to encourage and reward the new skills of learners is a critical as-
+pect of the overall instructional strategy. You can begin this part of the process, if
+it hasn’t already been done, when you begin to try out the instruction.
+A critical transfer requirement for higher-order intellectual skills is learning not
+only strategies for solving problems but also the ability to reflect on, evaluate, and im-
+prove the manner in which one derives and manages those strategies. This ability to
+monitor and direct one’s own cognitive processes is the heart of “learning how to
+learn” and requires attention throughout all five learning components of an instruc-
+tional strategy. Briefly, the tactic in all five learning components is to gradually trans-
+fer the responsibility for structuring the learning experience from the teacher and
+materials to the learner. This is the ultimate goal of transfer. Our wish for all students-
+become-citizens is that they have learned to regulate their own learning and profit
+from their experiences. For further study, readers are referred to constructivist psy-
+chology where the term reflexivity is used to describe self-regulated learning and strate-
+gies are described for fostering habits of reflexive thought during instruction. Kolb’s
+(1984) theory of experiential learning also emphasizes the role of observation and re-
+flection in self-regulation of the learning process.
+Verbal Information
+This section considers each learning component in relation to
+verbal information goals and subordinate skills.
+Preinstructional Activities. Designing preinstructional activities is important
+for verbal information outcomes. When informing learners of the objectives, you
+should consider how the objectives can be summarized using organizational struc-
+tures. You could also consider advising learners on ways to use the information.
+Presentation Activities. In presenting verbal information, the context for stor-
+ing and recalling it when needed is extremely important. Strategies linking new in-
+formation to knowledge currently stored in memory will improve the effectiveness
+of the instruction. This linking process is referred to as elaboration and the more
+detailed the elaboration or linking procedure, the greater likelihood that learners
+will store new information in a logical place and recall it later. Elaboration strate-
+gies include providing analogies or asking learners to use an imaginary image
+or example from their own experience for facilitating storage and recall of new in-
+formation. These contextual links form the cues learners will use to recall the
+information.
+Another recommended strategy for presenting verbal information is to group like
+information in subsets and to provide direct instruction relating items in the subset
+and among different subsets, referred to as organization. Procedures recommended
+for aiding students in organizing new information include providing them with an
+outline or table that summarizes information by related subsets.
+When information is entirely new and unrelated to prior learning, then the strat-
+egy should include a memory device, or mnemonic, to aid the learner in recalling the
+information. In developing mnemonics, however, those logically related to the mate-
+rial to be recalled are recommended. Cueing letters that form a familiar word or an
+easily recalled acronym and that are logically related to the information to be re-
+membered can work well. [llogical mnemonics, however, can be as difficult to recall
+as the information they are designed to help retrieve.
+Learner Participation. What does it mean to “practice” verbal information?
+Rote repetition of unrelated facts has limited effectiveness in helping learners recall
+information over time. Designing practice activities that strengthen elaborations and
+cues and that better establish an organizational structure are believed to be better.
+Practice in generating new examples, in forming mental images that cue recall, and
+in refining the organizational structure should also help. Focusing the exercise on
+meaningful contexts and relevant cues is another consideration for the strategy.
+Concepts
+183
+
+184
+cChapter8 Developing an Instructional Strategy
+Just as with intellectual skills, feedback about the accuracy of verbal information
+recalled should be provided. Whenever possible the feedback should include the cor-
+rect response and information about why a given response is incorrect.
+Assessment.
+In testing verbal information you will want to be sure to provide
+learners with cues that will be available in the performance context for recalling the
+information. You may also want to sequence verbal information items near related
+intellectual skills, motor skills, or attitudes to provide a relevant context for recalling
+the information. As noted previously, such a sequencing strategy for tests would sug-
+gest that all test items related to definitions and facts not be placed in a separate sec-
+tion at the beginning or end of the test.
+Follow-Through. Facilitating memorization of verbal information can be prob-
+lematic, involving additional elaboration and organization strategies. However, it may
+also require a better motivational strategy. You may need to create something for learn-
+ers to “do” with the information to hook them into learning it. Your strategy might
+include such activities as crossword puzzle contests for teams of learners that are not
+only fun but allow them to aid each other in recalling information. Such a team ap-
+proach may provide them with practice in recalling for themselves as they coach their
+teammates. Fun for learners, it can enrich elaborations and help ensure that the ad-
+ditional cues provided by teammates are based on prior knowledge and are meaningful
+to them.
+Because this is a verbal information goal, the assumption is that consideration
+has been given to why the learner must achieve it. With such goals, the learner does
+not use a job aid or other provided reference material. The motivation of the learner
+and the adequacy of practice are therefore critical. Also review the context in which
+the information will be used. Is the application context adequately represented in the
+learning context?
+Motor Skills
+‘The learning of a motor skill usually involves several phases. Initial
+learning concerns the development of an “executive routine,” which consists of the “di-
+rections” that the learner is to follow. ‘The mental statement of each step in the rou-
+tine is followed by the performance of that step. With repeated practice and appropriate
+feedback, the steps in the routine begin to smooth out, there is less hesitation between
+each step, the mental rehearsal of the executive routine decreases, and the skill begins
+to assume its final form. Expert performance is often represented by the absence of
+dependency on the executive routine and an automatic execution of the skill. What
+are the implications of this description of the learning of a typical motor skill for the
+presentation of content, examples, practice, and feedback? One very apparent impli-
+cation is the requirement of some form of visual presentation of the skill. Obviously
+video can be used to capture movement, but often sequences of photos or drawings
+can be used, at least at the initial stages of learning a motor skill. The categories of con-
+tent and examples in a strategy usually take the form of a verbal description of the skill
+followed by an illustration.
+|
+Preinstructional Activities.
+It is typically easier to gain learners’ attention and
+motivate them prior to receiving instruction on a motor skill than other types of
+learn-
+ing. Motor skills are concrete and can be demonstrated; thus, learners do not need to
+be “told” what they are going to learn. They can see for themselves. This ability to
+observe what is to come can be very motivational. Additionally, they can be shown
+persons they admire performing the skill and receiving praise or coveted rewards. Most
+of us work very hard for praise, medals,
+and ribbons. One caution in this situation is
+how to motivate less able learners who have learned that they do not want to perform
+psychomotor skills publicly.
+.
+Presentation Activities.
+It is important to determine an effective way to group
+information on a motor skill. It is not unusual to cluster meaningful parts of the skill,
+
+which can later be integrated into the complete skill. In our earlier example of learn-
+ing how to putt a golf ball, we showed that this skill can be broken down into lining
+up the ball with the cup, the backswing, hitting the ball, and follow-through. Whether
+to present the skill as a whole or in parts may depend on the skill level of the learn-
+ers, the complexity of the skill, and the time available for learners to master the skill.
+Participation. Practice and feedback are the hallmarks of psychomotor skills.
+Research has shown that learners can benefit from mentally visualizing the perfor-
+mance of a skill before they physically engage in it. Actual practice of a skill should
+be repetitious. Immediate feedback on correct execution of the skill is very important,
+since incorrect rehearsal will not promote skill improvement.
+A special problem with a motor skill involving the use of equipment is deciding
+when the learner should interact with the equipment. At one extreme all instruction
+is received before the learner practices on the actual equipment. Logistically this is
+the easiest approach, but it puts a great burden on the student to remember all the
+details of the instruction. The other extreme is to have the learner interact with the
+equipment at each step in the instruction. Although there is less of a memory prob-
+lem, this approach can require one piece of equipment per learner.
+One solution to this instructional problem, which may later become a performance
+problem, is to provide the learner with a job aid. For example, perhaps the learner must
+enter a coded number into a piece of equipment to make it operate in a particular way.
+If there is no reason to require the learner to memorize all the possible codes, they could
+instead be listed on a plate on the equipment or on a card that the learner could eas-
+ily review. Job aids can also include lists of steps to be executed or criteria to be used
+to evaluate a product or performance. If the designer chooses to incorporate a job aid
+into the training, obviously the learner must be taught how to use it.
+Assessment. The ultimate question in testing any motor skill is “Can the learner
+execute the skill that has been taught?” To answer this, they must demonstrate the
+skill with the intended equipment and environment. Performances are public, as-
+sessment is quick, and learners can be quite ego involved in the situation. If other
+learners are present during the performance, they must be quiet and supportive of
+the individual performing or they will negatively impact the performance and moti-
+vation to participate.
+Follow-Through. Transfer of learning must also be addressed with motor skills.
+What are the conditions under which this skill must be performed? If possible, re-
+quirements found in the performance context should be present as the skill is prac-
+ticed during instruction and should also be present for the posttest. Learners should
+also be encouraged to continue rehearsal following instruction. For example, few if
+any musicians or athletes become expert following instruction if they do not have the
+motivation to continue rehearsal on their own.
+Attitudes
+Researchers believe our attitudes consist of three components: feelings,
+behaviors, and cognitive understandings. Feelings, in this case, can be described as
+pleasures or displeasures that are expressed through our tendency to approach or avoid
+a situation. This tendency is thought to depend on our success or failure in prior sim-
+ilar situations or our observation of others in these situations. This is the key to a
+successful instructional strategy for an attitude.
+Preinstructional Activities. Designing preinstructional activities is also im-
+portant for attitudes. Similar to psychomotor skills, motivation for acquiring an atti-
+tude may best be accomplished through firsthand observation by the-learners. For
+attitudes, however, the observation should evoke empathic identity with the charac-
+ter observed so that learners experientially feel the emotion of the character. In terms
+of informing the learners of the objectives, it is possible that the objective is commu-
+nicated through the film or video. In other situations it may be best to state the
+Concepts
+185
+
+186
+Chapter8 Developing an Instructional Strategy
+objectives directly prior to the video or following it. Likewise, linking the upcoming
+learning to the learner’s current feelings, skills, and knowledge may be accomplished
+through the characters in a carefully crafted or selected video. It may also be helpful
+to have a recap discussion of the video where learners reflect on and discuss similar
+situations and people in their lives.
+Presentation Activities. The content and example portion of the strategy should
+be delivered by someone or by an imaginary character who is respected and admired
+by the learners. This “human model” should display the behaviors involved in the at-
+titude and indicate why this is an appropriate attitude. If possible, it should be obvi-
+ous to the learner that the model is being rewarded or takes personal satisfaction in
+displaying this attitude.
+The substance of the instruction for an attitude consists of teaching the behav-
+ior that is to be demonstrated by the learner, such as personal cleanliness, as well as
+the supporting information about why this is important. The behaviors should be
+demonstrated under the conditions described in the performance objectives.
+You may also need to consider in your strategy whether you are developing an
+attitude or reshaping one. For existing negative behaviors (and attitudes) such as un-
+restrained public emotion or anger as a response to frustration, you may need to fo-
+cus instruction on self-awareness and teaching alternative ways of behaving in the
+circumstance. Creating simulations that evoke emotions that can lead to damaging be-
+haviors may be required. Guiding learners to more positive behaviors as responses to
+the same emotions can be difficult. You may wish to consider strategies such as video
+recording them as they respond in context and then working with them as they ana-
+lyze how they felt and reacted. You may want them to hear how others in the situa-
+tion judged their reactions. You may want them to observe someone they admire react
+positively in a similar circumstance and, through remaining calm, direct the conclu-
+sion of the interaction to the anticipated outcome.
+Undoubtedly the strategy you choose for instruction related to an attitude hinges
+on multiple factors. In addition to attempting to develop or reshape an attitude, sev-
+eral questions should be considered. Are the learners volunteers for the program be-
+cause they perceive a need and wish to change? Are they satisfied with themselves
+but have been directed or “sentenced” to the program by a supervisor, school ad-
+ministrator, or judge? Are the attitude and behaviors ones the learners care little about,
+or do they represent strong convictions or sensitive feelings? How free can you be in
+delivering instruction, creating simulations, and providing feedback? Will group in-
+struction suffice, or will individualized instruction be required? The answers to all
+such questions should have been obtained in the learner and context analyses and
+should be considered in designing an instructional strategy for attitudes.
+Learner Participation. How can the learner practice an attitude? First, prac-
+tice and feedback should be provided for any information, intellectual skills, and mo-
+tor skills that are part of the attitude. Making inappropriate or ineffective choices
+that are followed by ineffective or even positive feedback will not help the learner
+make better choices. Practice, therefore, must incorporate opportunities to choose
+followed by consistent feedback (rewards/consequences/rationales) to help ensure
+that a given behavior becomes associated with a given response. Role playing is fre-
+quently used because of the difficulty in recreating the performance context for at-
+titudes within an instructional setting. Opportunities for verbal testimonials
+regarding the desired choices can enhance the effectiveness of role playing. The feed-
+back should include information about what the learner did right and what the
+learner did wrong. Related to inappropriate responses, information about more ap-
+propriate responses should be provided.
+Because attitudes can be learned vicariously, mental rehearsals may prove bene-
+ficial for practicing them. Such rehearsals might include dramatic scenes that present
+respected models who are faced with alternatives. Following the presentation of
+
+Concepts
+187
+alternatives, the learners can observe the model reacting in positive ways and can ob-
+serve the model receiving extrinsic rewards or expressing intrinsic satisfaction con-
+sidered positive and relevant by the learners. Additionally, other models could be
+observed reacting in negative ways and receiving negative consequences. These story
+simulations are especially useful because characters affected by the negative model’s
+attitudes and behaviors can be observed by learners. When respected characters are
+injured, insulted, or angered by the “bad” model, the learner can associate or em-
+pathize with these reactions, helping the learner rehearse associating the attitude and
+behavior with the unpleasant consequences. These reactions of the respected char-
+acters constitute feedback to the learner. Reactors can be seen discussing the behav-
+ior of the negative model, and they can provide informative feedback by describing
+alternative ways the model should have behaved.
+Assessments. As discussed previously, an important consideration when de-
+signing tests for attitudes is whether learners will know they are being observed. Other
+considerations include tests of verbal information related to knowledge of the expected
+behaviors and the potential rewards and consequences for behaving in certain ways.
+The assessment strategy should also encompass any intellectual or motor skills re-
+quired for exhibiting the required behaviors. For example, it would be difficult to
+demonstrate positive attitudes toward safe driving if one could not drive a car, could
+not state the rules of the road, and could not solve safety problems encountered while
+driving. Although this is an extreme example, it illustrates the point.
+You may want to design questionnaires with situations and questions for the
+learners about how they would react to hypothetical circumstances. However, you
+should be aware that research demonstrates little relationship between our professed
+attitudes in a hypothetical situation and our actual behavior when confronted with
+a similar situation in real life. To the extent possible, the designer should try to cre-
+ate hypothetical situations that simulate those in which the attitude would influence
+learner choices and behaviors.
+Follow-Through. Perhaps the most important consideration in the instructional
+strategy for teaching an attitude is the adequacy of the components that will promote
+transfer. Rarely are we interested in a demonstration of an attitude in the presence
+of an instructor other than to show that the learner has mastered the skill associated
+with the attitude. We want the skill to be chosen by the learner as the desired behav-
+ior in situations when the instructor is not present. It is therefore critical to provide
+the learner with practice contexts that are similar to those in which we hope to see
+the attitude occur. The learner should also be provided with valid feedback to this at-
+titude as part of the practice activity.
+Learning Components for Constructivist Strategies
+Overview
+Less-prescriptive learner-centered approaches to education and construc-
+tivist theories can have valuable roles in the design and management of instruction.
+After looking at a radical constructivist view that there is no objective reality, that
+knowledge is constructed internally and individually by learners and is therefore un-
+predictable, an instructional designer might ask, “How can instructional designers de-
+termine what students need, prescribe instructional activities, and assess learning
+outcomes?” The answer is that it can be done, but it must be done differently.
+As described in Chapter 1, the Dick and Carey model is rooted in cognitive psy-
+chology, and we have called it a cognitive model. Constructivism also has roots in cog-
+nitive psychology and has two branches: cognitive constructivism and social
+constructivism. In common usage it is referred to just as constructivism, and we will
+follow that convention. Several information-processing assumptions of cognitive psy-
+chology conflict with the assumptions of pure constructivist thinking. Designers on
+the extreme ends of the continuum between cognitive and constructive theories would
+
+188
+Chapter8 Developing an Instructional Strategy
+choose to reject, out of hand, the design of instruction using the other theory; how-
+ever, we believe that a blending of these theories can be a productive path for effec-
+tive instruction and learning. Our experience as professors working with hundreds
+of university students and their instructional design projects, as instructional de-
+signers and developers of our own courses, and as designers, evaluators, and observers
+of ID projects in school, university, business, military, and government contexts has
+convinced us that selected constructivist practices can effectively overlay the learn-
+ing components of a cognitive ID model. Constructivist psychologists have been par-
+ticularly effective in describing instructional
+strategies for learning to solve
+ill-defined problems, and it is for this domain of learning that a blending of con-
+structivist practices deserves serious consideration.
+Carey (2005) and Ertmer and Newby (1993) provide balanced analyses of how as-
+pects of a constructivist approach can be compatible with aspects of a cognitive approach
+for specified types of learners and learning outcomes. Moreover, Dede (2008) suggests
+that in many situations, a combination top-down (cognitive) and bottom-up (con-
+structive) approach might be the instructional strategy of choice. Anyone familiar with
+the work of master teachers has observed the beneficial and seamless meshing of these
+two approaches in the classroom. Readers should be clear about our intent in this dis-
+cussion of constructivism. It is not to set aside the cognitive model and provide a com-
+prehensive explanation of constructivist instructional design; that has been done well
+by Jonassen (1999) and others. Our purpose is, rather, to describe aspects of construc-
+tivist practice that we believe can be blended effectively into the cognitive ID model.
+Our approach will be to compare the elements of a generic cognitive ID process with
+planning practices in the design of constructivist learning environments (CLEs). Then
+we will comment on blending CLEs into the Dick and Carey design model and sum-
+marize some of the critical aspects of constructivist theory that must be maintained to
+be faithful to that pedagogy. We will finish this section with a brief review of consider-
+ations for designing and managing CLEs. A succinct working definition of constructivist
+learning environments for beginning this discussion is “learners in collaborative groups
+with peers and teachers consulting resources to solve problems.” Discovery learning,
+inquiry-based learning, and problem-based learning are instructional strategies that are
+roughly synonymous with constructivist learning environments.
+Cognitive ID Models and Constructivist Planning Practices
+Table 8.2 provides a com-
+parison of the steps in a cognitive ID model with constructivist planning practices. A
+careful look at the table makes two points very clear. First, constructivism is not an easy
+way out of the planning process required in cognitive ID. If CLEs are the instructional
+strategy of choice because designers seek the constructivist learning outcomes predicted
+by relevant theory, then there will still be planning tasks regarding goals, content, learn-
+ers, contexts, and so forth. Learner-centered instruction does not remove the instruc-
+tor from planning or participation. The roles still exist; they are just different.
+A second observation illustrated in Table 8.2 is that a designer following the Dick
+and Carey model through Chapter 7 on the design of assessment will have completed
+the planning useful for designing CLEs. There are some theoretical issues in con-
+structivist design that dictate how to use the planning work that has been done for
+goals, content and objectives, and assessments, and we will discuss those momentarily.
+The point here is that the analysis and design work has been accomplished and can
+be used, so this is an effective place in the Dick and Carey Model to introduce a blend
+with constructivism. Next we will describe how to manage some theoretical issues in
+blending CLEs into a cognitive model.
+Theoretical Considerations A theoretical difference pervading comparisons of cog-
+nitive and constructivist views is rooted in the roles of content and the learner. The
+cognitive assumption is that the content drives the system whereas the learner is the
+driving factor in constructivism. The former focuses more on products and outcomes,
+
+table
+SoZ
+Concepts
+Cognitive ID Models and Constructivist Practices
+Cognitive
+Dick and Carey
+ID Phases
+1D Processes
+Analyze
+Needs
+Goals
+Content
+Learners
+Learning Context
+Performance Context
+Design
+Objectives
+Assessments
+Instructional Strategies
+¢ Content clustering and
+sequencing
+e Learning components
+e Student groupings
+© Delivery system/media
+Develop
+Instructional materials
+Assessments
+Course management
+Constructivist Planning Practices
+Places learning within the mission and require-
+ments of the organization.
+Maintains focus during preparation prior to stu-
+dent engagement and process during student en-
+gagement. Includes process outcomes that may
+not be present in cognitive strategies.
+Assembles and references domain knowledge re-
+sources that will be needed by students in the
+learning environment; seldom done in the detail
+of a hierarchical subordinates skills analysis.
+Places learners in zone of proximal social, cul-
+tural, and intellectual development (matching
+learning environment to learners).
+Emphasizes situated learning (authentic social,
+cultural, physical attributes) in constructivist
+learning environments (CLEs).
+Usually written but fewer than cognitive frame-
+works and not stated as formal three-part objec-
+tives. Sometimes broken into learning objectives
+and process objectives because of requirements
+for learners’ collaboration and task manage-
+ment in CLEs.
+Mandatory joint responsibility of teacher,
+learner, and other learners assessing progress,
+products, and process. More holistic with less
+focus on testing subskills. No single correct so-
+lution, so criteria describe properties of
+an adequate solution.
+The CLE is the instructional strategy. Learners
+in collaborative groups with peers and teachers
+consult resources to solve problems. Group meet-
+ings can be face to face or computer mediated in
+synchronous or asynchronous time or in virtual
+spaces. Resources must be accessible, pertinent,
+and sufficient. Problems must be complex, rele-
+vant, and situated in the real world. Learners
+must be actively engaged, reflective, and aware.
+Teachers must motivate and encourage learners,
+manage group process/progress, and provide
+adaptive learning guidance including scaffolding,
+coaching (tutoring, feedback, and direct instruc-
+tion), modeling, and mentoring.
+Focuses less on prescriptive print or mediated in-
+structional materials; focuses more on inquiry,
+access, and resource-based learning. Carefully
+describes for students goal, problem scenario,
+group process, milestones, and resources.
+Assessments are usually rubrics and portfolios
+with guidance on process for collaborative
+evaluation.
+Prescriptive instructor’s guide is replaced by
+document describing learning context, intended
+learners, goal and objectives, content domain
+and problem scenario, process/activities
+overview, required tools/resources/scaffolding,
+and assessment instruments/processes.
+189
+
+190
+Chapters Developing an Instructional Strategy
+whereas the latter focuses more on process. These assumptions cause differences in
+how cognitivists and constructivists view goals, content and objectives, and assess-
+ment, and these differences must be taken into account if one plans to blend CLEs
+into cognitive ID with theoretical integrity.
+Planning and documentation for CLEs always includes goals regarding the con-
+tent domain that will be explored, and just as in cognitive models, these goals should
+reflect the needs and learning priorities of the organization. The CLE is an instruc-
+tional strategy, however, that by definition includes goals for learners that spring from
+the inquiry process instead of from the content domain. These goals are inseparable
+from constructivist theory and part of the CLE strategy even if not written out in doc-
+umentation under the heading of “Goals.” Driscoll (2005) describes five aspects of
+constructivism that should be considered in ID. These desired outcomes (goals) of
+learner-centered inquiry when supported by adaptive learning guidance are (1) rea-
+soning, critical thinking, and problem solving; (2) retention, understanding, and use;
+(3) cognitive flexibility; (4) self-regulation; and (5) mindful reflection and epistemic
+flexibility. Numbers 3, 4, and 5 collectively can be called metacognition and are the
+capabilities that Gagné described as cognitive strategies. The designer who chooses to
+blend CLEs into the cognitive model should recognize these constructivist goals, make
+them explicit in project documentation, and account for them in design of the CLE
+and the assessments. The most compelling reason for choosing CLEs is when the orig-
+inal goal is learning to solve ill-defined problems and develop cognitive strategies; how-
+ever, the authors have seen many instances in which creative designers have chosen
+to blend a CLE into the design as a motivational vehicle for other learning outcomes.
+Content analysis is completed down through the subordinate skills level in cog-
+nitive design to discover the structure of the content, enabling the designer to decide
+what must be learned in order to master the goal and whether there is a required se-
+quence for learning it. After the analysis, objectives are written that mirror the struc-
+ture of the content. This objective view of reality becomes a theoretical problem when
+blending CLEs into a cognitive model. Hannafin et al. (1997, p. 109) make this dif-
+ference between cognitive and constructivist views clear.
+For constructivists objects and events have no absolute meaning; rather, the individual
+interprets each and constructs meaning based on individual experience and evolved be-
+liefs. The design task, therefore, is one of providing a rich context within which mean-
+ing can be negotiated and ways of understanding can emerge and evolve. Constructivists
+tend to eschew the breaking down of context into component parts in favor of [learn-
+ing] environments wherein knowledge, skill, and complexity exist naturally.
+If choosing CLEs as the instructional strategy, cognitive designers need not alter the
+content analysis that has been completed; rather, they must alter the way the content
+analysis is used. The CLE should not be shaped by imposing a content structure on
+it; instead, the CLE should be structured so that learners find the content structure
+within it as part of the process of guided inquiry. The designer can, however, use the
+content analysis as a resource for selecting a robust problem scenario and providing
+access to content resources sufficient for solving the problem therein. Another use
+for the subordinate skills analysis in CLEs is for tutoring and scaffolding in ill-defined
+problem solving when students need guidance for putting together relationships
+among concepts, rules, and principles. The content analysis can also be used for de-
+signing tutorials as resource material for students in CLEs, following Jonassen’s (1997)
+description of cognitive strategies for teaching well-defined problems. Because ob-
+jectives mirror the goal analysis and subskills analysis in cognitive design, they are
+subject to the same theoretical problem denoted in Hannafin’s comment above. As
+such, subordinate objectives could be reserved for use in developing tutorials or job
+aids as resources for learners in the CLE but would not be distributed to learners to
+guide their progress or process.
+
+As mentioned previously, the cognitive model is content driven and the result is a
+parallel relationship among skills, objectives, and assessments. This relationship imposes
+a structure on the instruction that does not exist in CLEs and influences the nature of
+assessment. The assessments developed in cognitive design can be used to inform the
+assessment of constructivist learning but cannot be the assessment of outcomes in CLEs.
+Ill-structured problems have many correct solutions, so designers choosing to blend CLEs
+into a cognitive design must create a description of the functional characteristics of cor-
+rect solutions instead of a description of the correct solution. Designers must also cre-
+ate assessment strategies that address the explicit inquiry goals found in constructivist
+theory. That requires authentic assessment, characterized by learners performing real-
+istic tasks that typically result in a product of some type (e.g., a problem solution, a jour-
+nal article, a dramatic video, or a computer program) or performances of skills and
+procedures (e.g., demonstrating steps used to develop a software solution, managing
+progress of a work team, diagnosing illnesses, or producing a newsletter).
+A second characteristic of authentic assessment is an interactive, joint evaluation
+of the resulting product or process by the learner and instructor. This evaluation could
+also include others such as experts in the field or peer work team members. Interactive
+evaluative discussions typically include illuminating first the features of the product
+or performance that are well done, and from that positive perspective, discussions of
+other parts of the work that need to have additional refining.
+Finally, these assessments should involve the joint determination of the criteria
+that will be used to evaluate the quality of students’ work. One of the goals of edu-
+cation is for learners to (1) acquire information about the qualities of objects or per-
+formances (e.g., form, function, aesthetics, parsimony), (2) use these criteria in
+judging the work of others, (3) apply the criteria during their own work, and (4) use
+them in judging the results of their work. The self-assessment aspect moves assess-
+ment from being a test of the learner to being a learning outcome. Self-assessment is
+key to cognitive flexibility, self-regulation, and reflection.
+Now we turn our attention
+to some details of designing and managing CLEs.
+Designing Constructivist Learning Environments
+Five theory-based goals of all CLEs
+were described in the section on theoretical considerations. The five goals can be viewed
+as a set of minimum specifications or requirements for designing CLEs. They are re-
+peated below with relevant constructivist learning conditions suggested by Driscoll
+(2005). The discussion follows the pattern of organization used by Chieu (2005).
+The goal of reasoning, critical thinking, and problem solving is best supported by
+planning CLEs that are complex, realistic, and relevant. Complexity is required in the
+problem scenarios used in CLEs if students are to transfer learning experiences to life
+experiences; however, the range of complexity available within the problem must chal-
+lenge students of different achievement and ability without inducing undue frustration.
+The CLE must situate students in a realistic, relevant problem scenario. Situated learn-
+ing requires a context with which students can identify for motivation and transfer. The
+context should include realistic elements of the physical, social, and cultural world in
+which the students operate but need not be “the real world.” Learning can be situated
+effectively in such contexts as play-acted fairy tales, mock court trials, computer simu-
+lations, or computer-based micro worlds. A problem scenario should be relevant on two
+levels. First, problem scenarios must be planned such that students are able to discern
+pattern and structure in the problem through their inquiry process; otherwise, the prob-
+lem has little relevance to the desired learning of reasoning and critical thinking skills.
+The second level of relevance is in the generalizability of the problem-solving process and
+strategies that are being learned. Odd, one-of-a-kind problems may be interesting and in-
+structive in some ways but essentially irrelevant for the desired transfer to applying and
+practicing problem-solving strategies in a variety of unencountered circumstances.
+Retention, understanding, and use are best accomplished by providing for inter-
+action among learners, peers, and teachers. The interaction should be integral to the
+Concepts
+191
+
+192
+cChapter8 Developing an Instructional Strategy
+inquiry process such that students are placed in positions where they need to probe,
+consider, defend, refine, and perhaps reconceptualize their construction of new knowl-
+edge. This social interaction provides opportunities for the practice and feedback that
+promote retention and understanding. Social interaction needs to be managed to main-
+tain a productive balance between what is purely social and what is task oriented,
+whether organized in face-to-face settings or mediated in chat rooms, blogs, wikis,
+discussion forums, or electronic mailing lists.
+Cognitive flexibility is the ability to adapt and change one’s mental organization
+of knowledge and mental management of solution strategies for solving new, unex-
+pected problems. Cognitive flexibility is engendered when students are exposed to mul-
+tiple representations of the content domain and multiple solution strategies for the
+same problem and when students are challenged to examine and evaluate their own
+strategies for solving a problem. CLEs should provide opportunities for confronting
+dissimilar problems that require reorganization of content domain knowledge and ex-
+ploration of alternative solutions. Self-assessment and collaborative assessment are
+critical for developing cognitive flexibility, as they provide opportunities for low-threat
+encounters with disparate perspectives and opportunities for formative attempts at

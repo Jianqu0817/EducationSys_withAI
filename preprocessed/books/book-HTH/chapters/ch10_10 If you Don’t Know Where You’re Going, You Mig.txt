@@ -1,0 +1,490 @@
+10    If you Don’t Know Where You’re Going
+103
+DOI: 10.4324/9781003228165-12
+IF YOU DON’T KNOW WHERE
+YOU’RE GOING, YOU MIGHT
+WIND UP SOMEPLACE ELSE
+1
+ROBERT MAGER ON LESSON OBJECTIVES
+1
+YOGI BERRA: WWW.NOTABLE-QUOTES.COM/B/BERRA_YOGI.HTML
+10
+
+104
+2
+Curriculum Development/Instructional Design
+10
+IF YOU DON’T KNOW
+WHERE YOU’RE GOING,
+YOU MIGHT WIND UP
+SOMEPLACE ELSE
+BOOK
+Preparing Instructional Objectives2
+QUOTE
+“Instruction is successful, or effective, to the degree that it
+accomplishes what it sets out to accomplish.” 
+3
+Why You Should Read This Book
+Imagine you’re setting out with five friends on a day-long trek across
+unfamiliar terrain. You’re the more seasoned trekker of the group so you
+volunteer to take the lead on navigation. You print out detailed maps of
+the journey ahead, complete with staging posts and estimated timings for
+each leg, hand them out to the members of your party, and set out in high
+spirits.
+Fast forward eight hours and the mood has changed for the worse:
+you and your fellow trekkers are tired, frustrated, and very, very lost.
+The day has been filled with argument and contradiction, and at every
+point along the way your friends have either been confused by your
+choice of direction or downright adamant that you’re heading the
+wrong way.
+With the sun quickly setting, you decide to call it a day and set up
+camp – at which point you realise what had been going wrong all along:
+when first handing out the maps at the start of the day, you had somehow
+managed to mix up the copies to such an extent that everyone on the
+team was operating from an ever-so-slightly-different version to one
+another. The journey was destined for failure because everyone in the
+2
+MAGER, R. F. (1962). PREPARING INSTRUCTIONAL OBJECTIVES. FEARON.
+3
+IBID., P. 1
+
+105
+10    If you Don’t Know Where You’re Going
+group had subtle but significant differences in their sense of where they
+were going and how you intended to get there.
+Now imagine if this same phenomenon were to play out in a
+classroom – with the teacher as “trek leader” and the various competing
+maps standing in for the varying perceptions of the learning that was
+about to take place. How would you know that your directions for
+that learning were the same as the ones the learner had in their head?
+What would be the implications for learning if there existed competing
+depictions of the journey to come?
+As you can see, beginning an instructional journey without drawing
+an accurate picture of the stuff of instruction can land learners and
+teachers in all kinds of trouble. Exploring the importance of instructional
+objectives so that learning doesn’t get lost before it has been found is
+the purpose of Robert F. Mager’s seminal work: Preparing Instructional
+Objectives.
+Abstract of the Book
+Instructional objectives are the cornerstone of successful instruction.
+When written well, they enable you to identify appropriate content for
+your instruction, organise your instruction in the best way possible,
+and create tools to accurately determine if instruction is achieving
+your goals. Preparing Instructional Objectives is a systematic guide to
+identifying, selecting, and writing objectives that create the foundation
+for instructional success.
+The Book
+Why Instructional Objectives Matter
+Mager begins his book by stating the case for instructional objectives in
+the clearest possible terms: “Instruction is successful, or effective, to the
+degree that it accomplishes what it sets out to accomplish” (p. 1). This
+might sound disarmingly straightforward but there’s a fair amount going
+on here that can easily get overlooked if we don’t attend to it.
+For Mager, instruction is successful whenever it is “Changing
+students . . . in desired directions . . . and not in undesired directions”
+(p. 1). Therefore, in order to ensure that enacted learning doesn’t
+stray from its original intent, it’s imperative that we name precisely
+what is to be learned and done. The alternative, in Mager’s eyes, is
+akin to buying a bus ticket without knowing where you’re going,
+building a factory without knowing what you’re intending to
+manufacture, or throwing a pie without knowing whom you intend to
+hit (p. 13).
+
+106
+2
+Curriculum Development/Instructional Design
+More concrete and useful for our understanding, Mager then lays out
+the utility of well-defined instructional objectives as follows (pp. 14–19):
+
+Q It helps you pick the right tools for the job – A surgeon wouldn’t select
+their instruments before they knew the aim of the surgery. Mager puts
+it like this: “If you don’t know where you’re going, how will you know
+which road to take to get there?”
+
+Q It helps you play with variations around your main approach to the
+learning – Jazz musicians get to improvise not because of an absence of
+musical structure but because there exists a tune around which they
+can riff. Mager puts it like this: “The existence of the objectives can
+free instructors to be creative and flexible”.
+
+Q It helps you achieve consistent results – If you’re teaching a group of
+students to perform the triple jump, it’s clear that some will jump
+further than others. but if you clarify from the start that everyone
+will at least be able to hop, skip, and jump by the end of the session,
+you would have set clear and achievable expectations. This resonates
+with the idea that formative assessment can clarify the objectives
+of learning – which we discuss in Chapter 26 of this book on Bloom
+et al. Mager puts it like this: “Some will learn more or reach a higher
+performance level than the objectives require, of course, but everyone
+can be expected to at least accomplish each objective”.
+
+Q It helps you measure the results of learning – The only way to demonstrate
+the instructional objective “Be able to ride a bike” is to have that person
+attempt to ride a bike. If the objective was instead, “Understand bike
+riding” then the means of demonstration would become unclear. Mager
+puts it like this: “Without clear objectives, it simply isn’t possible to decide
+which measuring instrument will tell you what you want to know”.
+
+Q It helps learners organise for learning – Setting out on a days-long hike
+without knowing what the weather has in store would mean having
+to make shot-in-the-dark choices about clothing and equipment –
+all of which could either weigh you down unnecessarily or leave
+you dangerously unprepared. Mager puts it like this: “When the
+instructional intent has been clarified – and revealed to the students –
+it is no longer necessary for them to guess what an instructor might
+have in mind for them to accomplish.
+
+Q It helps you streamline and direct your instruction – If you spent a series
+of lessons teaching car mechanics how to spot the signs of a faulty
+gear box and then set them the task of fixing one – you shouldn’t be
+surprised if they failed in their task. This is because you will have
+taught them how to spot symptoms, not how to solve problems.
+By noticing such distinctions, you can do away with redundancy.
+Mager puts it like this: “When good objectives have been derived,
+Well-defined
+instructional
+objectives
+Right tools
+Variation in
+approach
+Consistent results
+Measure learning
+Learner organisation
+Streamline
+instruction
+
+107
+10    If you Don’t Know Where You’re Going
+existing instruction can be drastically shortened . . . [or] sometimes be
+eliminated altogether”.
+A WORD ON THE APPLICATIONS AND LIMITATIONS
+OF INSTRUCTIONAL OBJECTIVES
+SOME ASPECTS OF MAGER’S work on instructional
+objectives have been subject to “toxic mutations” in recent years.
+In particular, the reasoning behind the triple-jump example above
+is reminiscent of an approach to objective setting which many
+saw as contributing to the workload crisis affecting the profession.
+Specifically, an over-interpretation of Mager’s approaches by
+some schools saw teachers spending countless hours articulating
+continuums of expectation (“some will do this, most will do
+this, all will do this”) that could be mapped onto the perceived
+ability levels of their students. This, I’m sure we’d all agree, is a
+misapplication of the approach and a misuse of teachers’ time.
+In addition to the rise in paperwork that came from taking
+Mager too far, there’s also cause for concern about the form
+that instructional objectives take. Since language is often too
+ambiguous and slippery to faithfully articulate exactly what a
+teacher wants their students to know and be able to do, we
+run the risk of things getting lost in translation. Mager would
+likely argue that this is precisely why we need to concentrate
+on language we use in the first place – but Michael Polanyi’s
+work on Tacit Knowledge and Donald Schon’s assertion that
+our knowing is in our action (Chapter 6 of this book) underline
+the problems that can arise when we attempt to articulate the
+ineffable aspects of learning. More recently, we’ve seen how
+modelling in the form of worked examples (Zhu & Simon, 1987)
+and the comparison of examples and non-examples (Richland
+et al., 2007) help convey gradations of expected quality in ways
+that are less reliant on the ambiguities of language – both of
+which are vital contributions to this conversation and one of
+which (worked examples) we cover in Chapter 15 of this book.
+The Qualities of Useful Objectives
+As with the trekking mishap described at the beginning of this chapter,
+one of the key challenges of setting instructional objectives relates to
+clarity in communication. Ambiguity can affect both the teacher and
+the learner, for even when we think we’ve described an instructional
+Clarity in
+communicating
+instructional
+objectives
+
+108
+2
+Curriculum Development/Instructional Design
+objective in unequivocal terms, the extent to which it remains open to
+interpretation can even surprise its author. This is why, as Mager puts
+it, “the best statement is the one that excludes the greatest number of
+possible meanings other than your intent”.
+To help build instructional objectives that say exactly what we mean
+them to say, Mager sets out three important characteristics: Performance,
+Conditions and Criterion.
+Performance
+Mager defines “performance” as, “What the learner is expected to be able
+to do” (p. 51) before breaking that down into two performance types: overt
+and covert.
+Overt demonstrations of performance are the more straightforward
+of the two and have already been captured in our “be able to ride a bike”
+example. But there are the less-clear-cut demonstrations of performance
+that risk muddying the waters. Which is where one of Mager’s many
+useful aphorisms comes into play: “If a statement does not include a visible
+performance, it isn’t yet an objective” (p. 52). He illustrates what he means
+with the following two examples (p. 55):
+1. Be able to write a news article.
+2. Be able to develop an appreciation of music.
+Since we can tell when someone is successfully writing a news article,
+that satisfies the definition of a “visible performance”; since we can’t
+tell when (or whether) someone is developing an appreciation of
+music, that doesn’t. The key here is to concentrate on those verbs that
+indicate demonstrable action, not their opposite. So, “stating, writing,
+drawing, listing” are preferable to “developing, valuing, appreciating,
+and internalizing” (p. 63). The latter describes a process of knowing,
+while the former describes something a person will be able to show
+once they know.
+So far, so overt. But what happens when the overt becomes covert?
+Mager points out that “not all performances are visible to the naked
+eye” so an extra step is required. This is where we get to enjoy another of
+Mager’s missives: “Whenever the performance stated in an objective is covert,
+add a performance indicator” (p. 77).
+To illustrate, Mager explains how an objective like, “Recognise tactless
+statements” isn’t a visible performance since a person could do it without
+anyone being able to tell. So, what happens if we change it to, “Be able
+to recognise tactless statements by ringing a bell every time you hear
+one”? Then this becomes performance that can be seen in action. Mager’s
+reminder that we need to “see” learning-in-performance is critical
+Performance
+Overt performance
+Covert performance
+
+109
+10    If you Don’t Know Where You’re Going
+because it makes explicit those aspects of learning that would otherwise
+remain shrouded from view.
+THE VARIOUS USES OF “PERFORMANCE”
+THE TERM “PERFORMANCE” has come to mean slightly
+different things, depending on which educational theorist you ask.
+Mager’s use of the term “predominantly” means to carry
+out or accomplish something. This is why he often speaks in the
+language of what a learner should “be able to do” as a result of
+what they’ve learnt.
+Elizabeth and Robert Bjork (2011) see performance more
+as being able to do something immediately after having studied
+it. For them, it is that which we can observe or measure during
+instruction and is the means by which we infer the nature of
+the learning taking place.
+You can see traces of both interpretations in the conditions
+of overt and covert performance described in the above section.
+Conditions
+Mager defines this component as, “The conditions under which the
+performance is expected to occur” (p. 51). To illustrate what can be lost
+when the conditions of an instructional objective are not stated, Mager
+offers the difference between, “Be able to run the hundred-yard dash”
+and “Be able to run the hundred-yard dash barefoot up a slippery slope”
+(p. 85).
+To help guard against the critical absence of “conditions” Mager offers
+a three-point guide as follows (p. 87):
+1. What will the learner be expected to use when performing (e.g., tools,
+forms, etc.)?
+2. What will the learner not be allowed to use while performing (e.g.,
+checklists or other aids)?
+3. What will be the real-world conditions under which the performance
+will be expected to occur (e.g., on top of a flagpole, under water, in
+front of a large audience, in a cockpit, etc.)?
+We could add to this list the possibility that no context would be required
+for certain objectives, such that “Be able to ride a bicycle . . .” would likely
+not need to be concluded with the phrase, “. . . on a bicycle” but might
+well need to be concluded with “on a mountain path” if that’s the setting
+in which it will take place.
+Performance
+conditions
+
+110
+2
+Curriculum Development/Instructional Design
+Criterion
+Mager defines “criterion” as, “How well someone would have to perform
+to be considered competent” (p. 51). He argues that whenever we add
+information describing “the yardstick by which accomplishment of the
+objective will be measured” it can have significant and enhancing effects,
+including these (p. 110):
+1. You will have a standard against which to test the success of the
+instruction.
+2. Students will know how to tell when they have met or exceeded the
+performance expectations.
+3. You will have the basis for proving that your students can, in fact, do
+what you set out to teach them.
+On the last of these points, Mager pushes back on the argument that
+certain aspects of certain subjects are “intangible” and therefore
+“resist simple definition in the form of criteria”. He argues that
+teachers already have a sense of what it means to achieve expertise
+in their domain (since they have done so) and that they “already
+make decisions about whether or not students can or cannot perform
+to your satisfaction”. The only thing missing in such cases is the
+naming of the basis for that satisfaction – otherwise known as success
+criteria.
+Speed
+How long someone has to do something will have a qualitative impact
+on how they go about doing it. Consider giving someone thirty seconds
+to draw a self-portrait. Or three hours? What about three weeks? Each
+of those time frames confer something about how one might go about
+the work. Of course, it would still be important to state other terms (its
+Performance and Conditions aspects) but time would play its own part in
+communicating expectation.
+To help us make sense of the role speed and timing play, Mager offers
+three considerations to bear in mind, all of which affect the terms of the
+task at hand (p. 119):
+1. Consider how fast something has to be done (e.g., within five
+seconds).
+2. Consider what has to be done before another event begins (e.g., before
+the red light comes on).
+3. Consider how often something must be done per unit of time (e.g.,
+must fire at least three rounds within two seconds).
+Criteria of
+competency
+Speed, sequence,
+and rate of task
+
+111
+10    If you Don’t Know Where You’re Going
+Accuracy
+Doing something and doing something accurately are two very different
+things. The prompt, “Kick a football” is a far cry from, “Kick a football
+over a wall of defenders into the top-right hand corner of the goal
+avoiding the outstretched arm of the goalkeeper”. That said, prompts for
+greater accuracy don’t necessarily make a task more difficult, as shown
+by Mager’s examples, which should all feel familiar (p. 123):
+ . . . and solutions must be accurate to the nearest whole number.
+ . . . with materials weighed accurately to the nearest gram.
+ . . . correct to at least three significant figures.
+In this regard, details stating expectations of accuracy can have a similar
+effect to the establishment of Conditions within the objective. Sometimes the
+specificity with which the task is bound can have a clarifying and simplifying
+effect, and knowing exactly what’s needed in one aspect can free up students’
+attention to concentrate on other components of their performance.
+Quality
+If someone was judging a cooking competition, it’s unlikely they’d pay
+much mind to the speed with which contestants prepared the dish
+(unless that was a stated factor as in The Great British Bake-Off) or the
+accuracy with which they followed the cooking instructions (unless that
+affected the final product). More important, and an ever-present criterion
+for success, would be the quality of the dish they cooked.
+Even though quality can be difficult to determine, it’s possible. Mager
+defines how Quality criteria work by mismatching an example with an
+Accuracy criterion in the following objective: “Be able to compose a sonata
+with 90 percent accuracy”. Such an objective strikes us as inherently
+bizarre because determining what it would take to compose a sonata is so
+obviously reliant on quality rather than accuracy. The challenge therefore
+becomes this: How would you articulate the necessary qualities of a
+sonata, such that someone preparing to compose one would understand
+what “good” looked like for the purposes of the exercise? In this case,
+defining such qualitative criteria would be more useful for the student-
+composer than any expectations of accuracy or speed.
+Conclusions
+One of the most popular advertisements coming out of the UK in the
+early 1990s was for a wood stain called Ronseal. The tagline of the
+Freeing up student
+attention
+Quality
+Accuracy
+
+112
+2
+Curriculum Development/Instructional Design
+commercial quickly became a household phrase for anything that
+delivered on its promise without fuss: “Ronseal quick-drying wood stain.
+It does exactly what it says on the tin”. This refreshingly honest piece of
+marketing works so well because doesn’t say anything other than what
+Ronseal actually does. It stains wood and dries quickly – no more, no less.
+If we are to take anything from this chapter, it’s that the same can be said
+for the power of an effective instructional objective.
+As mentioned earlier, there have been no shortage of reactions to
+Mager’s work in recent years – after all, what seminal work hasn’t been
+wrestled with, subject to (un)successful refutation, or applied in troubling
+ways at one time or another. We don’t think Mager’s work should mutate
+into teachers filling out lengthy Learning Objective forms, and we agree
+with recent thinking that there is a powerful utility to showing as well as
+telling students what excellence looks like. Nevertheless, we believe that
+there is still much to learn from Mager when it comes to the thoughtful
+articulation of objectives – particularly the belief that an effective
+objective is one that passes the Ronseal Test by “doing exactly what it says
+on the tin”.
+Takeaways
+
+Q Instruction is successful when it accomplishes what it sets out to
+accomplish.
+
+Q Stating what you expect learners to know and be able to do as a result
+of your instruction provides an important roadmap for the instruction
+to come, and helps learners organise for learning.
+
+Q High-quality instructional objectives pay close attention to
+Performance (What the learner is expected to be able to do); Conditions
+(The conditions under which the performance is expected to
+occur); and Criteria (How well someone would have to perform to be
+considered competent).
+
+Q Any instructional objective worth its salt should do exactly what it says
+on the tin.
+References
+BJORK, E., & BJORK, R. (2011). MAKING THINGS HARD ON YOURSELF, BUT IN A GOOD WAY:
+CREATING DESIRABLE DIFFICULTIES TO ENHANCE LEARNING. PSYCHOLOGY AND THE REAL WORLD:
+ESSAYS ILLUSTRATING FUNDAMENTAL CONTRIBUTIONS TO SOCIETY, 56–64.
+MAGER, R. F. (1962). PREPARING INSTRUCTIONAL OBJECTIVES. FEARON.
+RICHLAND, L. E., ZUR, O., & HOLYOAK, K. J. (2007). COGNITIVE SUPPORTS FOR ANALOGIES IN
+THE MATHEMATICS CLASSROOM. SCIENCE, 316(5828), 1128–1129.
+ZHU, X., AND SIMON, H. (1987). LEARNING MATHEMATICS FROM EXAMPLES AND BY DOING.
+COGNITIVE INSTRUCTION, 4, 137–166.
+
+113
+10    If you Don’t Know Where You’re Going
+Suggested Readings and Links
+BLOOM, B. S. (1965). TAXONOMY OF EDUCATION OBJECTIVES: THE CLASSIFICATION
+OF EDUCATIONAL GOALS. DAVID MCKAY.
+GRONLUND, N. E. (1970). STATING BEHAVIORAL OBJECTIVES FOR CLASSROOM
+INSTRUCTION. MACMILLAN.
+VIDEOS
+THIS VIDEO OFFERS A CONCISE OVERVIEW OF THE STRUCTURE
+OF INSTRUCTIONAL OBJECTIVES AND BUILDS OUT EXAMPLES/
+NON-EXAMPLES IN REAL TIME.
+AVAILABLE VIA WWW.YOUTUBE.COM/WATCH?V=OLOSOL0YPL4
+THIS VIDEO EXPLORES WHAT MAKES AN OBJECTIVE
+MEASURABLE, WITH REFERENCE TO BLOOM’S TAXONOMY.
+AVAILABLE VIA WWW.YOUTUBE.COM/WATCH?V=TDXDHT9BQ58
+WEBSITES
+A PRACTICAL RESOURCE COVERING THE FEATURES OF
+INSTRUCTIONAL OBJECTIVES, WITH GUIDED STEPS FOR
+CREATING YOUR OWN.
+AVAILABLE VIA WWW.WKU.EDU/STE/OBJECTIVES/INDEX.PHP
+A GUIDE FOR CRAFTING INSTRUCTIONAL OBJECTIVES, SET
+WITHIN THE WIDER CONTEXT OF DESIGNING A COURSE OF
+STUDY.
+AVAILABLE VIA WWW.CMU.EDU/TEACHING/DESIGNTEACH/DESIGN/
+LEARNINGOBJECTIVES.HTML
+
+3     Teaching Techniques
+115
+DOI: 10.4324/9781003228165-13
+We know from Kierkegaard that even though life is lived forwards, it
+must be understood backwards. This distinction between our experience
+of life and how we make sense of it after the fact is particularly striking
+when it comes to learning something for the first time.
+One definition of learning is the bringing together of previously
+disorganised information into a coherent, recognisable, and retrievable
+form. Organising knowledge in this way can often lead us to mis-
+characterise the act of learning itself as something that was similarly
+ordered and straightforward when this is far from the case.
+For instance, any memory you have of learning to ride a bike or speak
+a new language might feel like it was a natural, consistent trajectory of
+progression but that’s almost certainly a case of revisionist history. In
+reality, learning is a messy and counterintuitive process that must be
+broken down in order for it to be fully understood.
+Just as this is true of learning, so is it true of teaching. Indeed, one of the
+problems we often encounter with teaching is the assumption that it, too,
+is intuitive, predictable, and forever adhering to a natural order that “just
+happens” rather than requiring a well-thought-out design and thoughtful
+enactment. All of which can lead to the meme on the next page.
+The reason this meme makes us chuckle is due to the assumptions we
+sometimes make about the linear inevitability of teaching. It is as though
+teaching is prone to a brand of magical thinking that leaves out or skips
+over the very components that make it work in the first place. Thankfully,
+there are plenty of ways to think about how teaching and teaching
+techniques actually work which we will explore in this chapter.
+To get at these ideas, we ask among other things: What is Direct
+Instruction and how does it differ from di? What is explicit instruction
+and how does it differ from chalk-and-talk? And we know that learning
+isn’t and shouldn’t be passive, but how do we make it generative?
+TEACHING TECHNIQUES
+SECTION 3
+
+116
+3
+Teaching Techniques

@@ -1,0 +1,164 @@
+Step 10: Design Part-Task Practice  259
+all situations that may be encountered in the real world, including unfamil-
+iar situations for which no known approaches are available. In other words,
+divergence helps learners using rules or procedures; variability helps learners
+finding rules or procedures.
+13.2 
+Part-Task Sequencing for
+Part-Task Practice
+Thus far, we have only discussed practice items that require the learner to
+perform the complete recurrent constituent skill. For long, multibranched
+procedures or large sets of rules, however, it may be necessary to decompose
+the procedure or rule sets into parts. Learners are then extensively trained
+in separately carrying out parts of the procedure or subsets of rules before
+they begin to practice the complete recurrent skill. Under highly excep-
+tional circumstances, part-task sequencing is also applied to whole learn-
+ing tasks (see Section 6.3). An important difference here is that part-task
+sequencing for learning tasks preferably uses a backward chaining approach,
+so that the learners are confronted with useful examples and models right
+from the beginning of the training program. In contrast to this, forward-
+chaining approaches are more effective for part-task practice, because the
+performance of each step or the application of each rule then creates the
+conditions that prompt the next step or action. Thus, rule automation is
+facilitated because learners must repeatedly perform a step or action under
+the appropriate conditions.
+Table 13.2 presents three traditional sequencing techniques that are suit-
+able for part-task practice, namely segmentation, simplification, and frac-
+tionation. These techniques use a forward-chaining approach based on
+a natural-process order. If instructional time is severely limited, you may
+decide to train the parts only in a separate fashion. However, if it is possible,
+it is better to use forward chaining in combination with snowballing. For
+training a task consisting of the parts A, B, and C, practice items would then
+first practice A, then A plus B, and finally A plus B plus C.
+The forward-chaining approaches listed in Table 13.2 all result in a low
+contextual interference of practice items: Practice items are grouped or
+‘blocked’ for one part of the task so that learners practice only one set of—
+more-or-less—similar practice items at the same time. This is in contrast
+to learning tasks, which are best ordered in a random fashion yielding a
+high contextual interference (i.e., ‘interleaving’; Birnbaum et al., 2013). Then,
+each learning task differs from its surrounding learning tasks on dimensions
+that also differ in the real world, which is believed to facilitate the construc-
+tion of mental models and cognitive strategies. Yet for practice items, each
+item should be similar to its surrounding items, because the repeated prac-
+tice of the same things facilitates the desired automation of cognitive rules
+in a process of strengthening (see Box 13.1).
+
+260  Step 10: Design Part-Task Practice
+Box 13.1  Strengthening and Part-Task
+Practice
+Well-designed part-task practice makes it possible for learners to per-
+form a recurrent or routine aspect of a complex skill after it has been
+separately trained at a very high level of automaticity. Part-task prac-
+tice should provide the repetition needed to reach this. Together with
+rule formation (see Box 10.1), which always precedes it, strengthening
+is a major learning process responsible for rule or schema automation.
+Accumulating Strength
+It is usually assumed that each cognitive rule has a strength associated
+with it that determines the chance that it applies under the specified
+conditions, as well as how rapidly it then applies. While rule formation
+leads to domain-specific rules that are assumed to underlie accurate
+performance of the skill, those rules still are not strong. Thus, perfor-
+mance is not fully stable because weak rules may simply fail to apply
+under appropriate conditions. Moreover, while it is fairly fast in com-
+parison with weak-method or even schema-based problem solving, it
+Table 13.2 
+Techniques for sequencing practice items for procedures with many
+steps/decisions or large sets of rules (Wightman & Lintern, 1985).
+Sequencing
+technique
+Description
+Example
+Easy to use for
+Segmentation Break the
+procedure
+down in distinct
+temporal or
+spatial parts.
+For repairing a flat
+tire, first give
+practice items to
+remove the tire,
+then to repair the
+puncture, and finally
+to replace the tire.
+Linear order
+of steps
+resulting from a
+behavioral task
+analysis.
+Simplification Break the
+procedure
+down in parts
+that represent
+increasingly
+more complex
+versions of the
+procedure.
+For subtracting
+numbers, first
+give practice
+items without
+borrowing, then
+with borrowing, and
+finally with multiple
+borrowing.
+Branched order
+of steps and
+decisions (a
+flowchart)
+resulting from
+an information-
+processing
+analysis.
+Fractionation Break the
+procedure down
+in different
+functional parts.
+For touch-typing, first
+give practice items
+for the index fingers,
+then for the middle
+fingers, and so on.
+Set of if-then rules
+resulting from
+a rule-based
+analysis.
+
+Step 10: Design Part-Task Practice  261
+could still benefit from large improvements in speed. Strengthening is
+a straightforward learning mechanism which simply assumes that rules
+accumulate strength each time they are successfully applied. Only after
+further practice will the skill become fully automatic.
+The Power Law of Practice
+The improvement that results from strengthening requires long periods
+of training. The power law of practice characterizes strengthening and the
+development of automaticity. This law predicts that the log of the time
+to complete a response will be a linear function of the log of the num-
+ber of successful executions of that particular response. For instance, the
+power law predicts that if the time needed to add two digits decreased
+from 3 seconds to 2 seconds over the first 100 practice items, it will take
+1.6 seconds after 1,000 items, 1.3 seconds after 10,000 items, and about
+1 second to add two digits after 100,000 trials! In addition to adding
+digits, the power law has been found to be a good predictor for a variety
+of recurrent skills such as editing texts, playing card games, performing
+choice reaction tasks, detecting letter targets, and rolling cigars.
+Rule Formation Versus Strengthening
+Both rule formation and strengthening are elementary cognitive pro-
+cesses that are not subject to strategic control but are mainly a function
+of the quantity and quality of practice. The power law makes clear that
+the time it takes to compile a rule (which may even be a one-trial
+process) is very modest in comparison to the time needed to reach
+full skill automaticity. Strengthening may account for the continued
+improvement of a skill long after the point where it can be accurately
+performed. In an old study, Crossman (1959) reported on the develop-
+ment of skill in rolling cigars. While it typically takes only a few hun-
+dred trials to reach accurate performance of this skill, his participants
+showed improvement after 3 million trials and two years! It should
+thus be clear that ample amounts of overlearning are necessary to
+reach full automaticity.
+Further Reading
+Crossman, E. R. F. W. (1959). A theory of the acquisition of speed-skill.
+Ergonomics, 2, 153–166.
+Palmeri, T. J. (1999). Theories of automaticity and the power law of
+practice. Journal of Experimental Psychology: Learning, Memory, and
+Cognition, 25, 543–551.

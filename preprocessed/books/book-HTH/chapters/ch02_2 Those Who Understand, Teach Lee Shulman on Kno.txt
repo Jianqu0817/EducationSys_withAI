@@ -1,0 +1,479 @@
+2   Those Who Understand, Teach
+13
+DOI: 10.4324/9781003228165-3
+LEE SHULMAN ON KNOWLEDGE GROWTH IN TEACHERS
+THOSE WHO UNDERSTAND,
+TEACH
+2
+FORMS OF KNOWLEDGE
+PE
+R
+S
+P
+E
+C
+TI
+V
+E
+S
+O
+N
+K
+N
+O
+W
+LE
+D
+G
+E
+
+14
+2
+1
+Teacher Effectiveness, Development, Growth
+THOSE WHO UNDERSTAND,
+TEACH
+ARTICLE	Those who understand: Knowledge growth in teaching
+1
+QUOTE
+“Mere content knowledge is likely to be as useless pedagogically as
+content free skill.” 
+2
+Why You Should Read This Article
+What is a teacher? To really answer this question, we need to take a step
+back (in history) to when teaching was a highly honoured profession
+which took many years to join. Originally, at least in the Parisian model
+(Ong, 1958), becoming a master (in law) or a doctor (in other areas)
+gave you formal entrance to the guild of teachers. “A physician whom
+a university faculty certifies as a practitioner of medicine is called a
+‘doctor’ of medicine, as though he [sic] were going to teach medicine,
+just as in some countries, one trained to practice the law is also called
+‘master’ or its equivalent” (pp. 153–154). When you graduated to master
+or doctor, you did this via a commencement
+3 or inceptìon.
+4 It was, literally,
+the beginning of a teaching career. The doctoral examination, in the
+Netherlands called a defence, requires candidates to demonstrate that
+they possess the highest levels of subject matter competence in the
+domain AND are able to teach the subject. They present a brief oral
+synopsis of their thesis and then defend it in dialogue with examiners/
+opponents, paralleling two modes of teaching: lecture and disputation.
+This oral examination is the ultimate test of subject matter expertise; it
+examines the candidate’s ability to teach the subject by employing the
+1
+SHULMAN, L. S. (1986). THOSE WHO UNDERSTAND TEACH: KNOWLEDGE GROWTH IN TEACHING.
+EDUCATIONAL RESEARCHER, 15(2), 4–14. HTTPS://DOI.ORG/10.3102/0013189X015002004
+2
+IBID., 8
+3
+LATE 13C., “A BEGINNING, ACT OR FACT OF COMING INTO EXISTENCE,” FROM OLD FRENCH
+COMENCEMENT “BEGINNING, START” (MODERN FRENCH COMMENCEMENT), FROM COMENCIER
+“TO BEGIN, TO START” (WWW.ETYMONLINE.COM/)
+4
+EARLY 15C., “A BEGINNING, A STARTING,” FROM OLD FRENCH INCEPTION AND DIRECTLY
+FROM LATIN INCEPTIONEM (NOMINATIVE INCEPTIO) “A BEGINNING; AN UNDERTAKING” (WWW.
+ETYMONLINE.COM/)
+
+15
+2   Those Who Understand, Teach
+dual method of lecture and discussion. Lee Shulman, in his Presidential
+Address at the 1985 annual meeting of the American Educational
+Research Association, tried to determine whether anno 1985 teachers still
+need to meet those standards. Read further for the answer.
+Abstract of the Article
+“He who can, does.
+He who cannot, teaches.”
+I don’t know in what fit of pique George Bernard Shaw wrote that
+infamous aphorism, words that have plagued members of the
+teaching profession for nearly a century. They are found in “Maxims
+for Revolutionists”, an appendix to his play Man and Superman. “He
+who can, does. He who cannot, teaches” is a calamitous insult to our
+profession, yet one readily repeated even by teachers. More worrisome,
+its philosophy often appears to underlie the policies concerning the
+occupation and activities of teaching.
+Where did such a demeaning image of the teacher’s capacities
+originate? How long have we been burdened by assumptions of
+ignorance and ineptitude within the teaching corps? Is Shaw to be treated
+as the last word on what teachers know and don’t know, or do and can’t
+do?
+The Article
+Lee Shulman, then Professor of Education and Affiliate Professor
+of Psychology at the School of Education, Stanford University, after
+lamenting George Bernard Shaw’s disparaging characterisation of
+teachers, began by looking at what was covered in the California State
+Board examination for elementary school teachers from March 1875.
+The topics that the exam covered were as follows:
+1.	Written Arithmetic
+2.	Mental Arithmetic
+3.	Written Grammar
+4.	Oral Grammar
+5.	Geography
+6.	History of the United States
+7.	Theory and Practice of Teaching
+8.	Algebra
+9.	Physiology
+10.	Natural Philosophy (Physics)
+11.	Constitution of the US and California
+Teacher
+requirements 1875
+
+16
+1
+Teacher Effectiveness, Development, Growth
+12.	School Law of California
+13.	Penmanship
+14.	Natural History (Biology)
+15.	Composition
+16.	Reading
+17.	Orthography
+18.	Defining (Word Analysis, Vocabulary)
+19.	Vocal Music
+20.	Industrial Drawing
+Typical questions – and remember that this was for elementary school
+teachers – on the exam were:
+
+Q Find the cost of a draft on New York for $1,400 payable 60 days after
+sight, exchange being worth 102.5% and interest being reckoned at a
+rate of 7% per annum. (Written Arithmetic, one of ten items.)
+
+Q Divide 88 into two such parts that shall be to each other as 2/3 is to 4/5.
+(Mental Arithmetic, one of ten items.)
+
+Q Name and illustrate five forms of conjugation. Name and give four ways
+in which the nominative case may be used. (Grammar, two of ten items.)
+
+Q What is adhesion? What is capillary attraction? Illustrate each. (2 of 10
+items from Natural Philosophy.)
+
+Q Name five powers vested in Congress.
+And with respect to pedagogy (which was admittedly a little
+underrepresented in the exam) there were questions like these:
+
+Q What course would you pursue to keep up with the progress in teaching?
+
+Q How do you succeed in teaching children to spell correctly the words
+commonly misspelled?
+
+Q How do you interest lazy and careless pupils? Answer in full (!).
+Fast forward to 1985 when Shulman gave his address. The categories for
+teacher review and evaluation being proposed then were as follows:
+
+Q Organisation in preparing and presenting instructional plans.
+
+Q Evaluation.
+
+Q Recognition of individual differences.
+
+Q Cultural awareness.
+
+Q Understanding youth.
+
+Q Management.
+
+Q Educational policies and procedure.
+The big question here is this: where did the subject matter go? Shulman
+muses that anno 1985 perhaps Shaw was correct. The next question
+is this: how did it happen that content disappeared in favour of an
+Teacher
+requirements 1985
+
+17
+2   Those Who Understand, Teach
+emphasis on procedures? In Shulman’s words, policymakers justified this
+“by referring to the emergent research based on teaching and teaching
+effectiveness. They regularly define and justify these categories by the
+extremely powerful phrase ‘research-based teacher competencies’.
+In what sense can it be claimed that such a conception of teaching
+competence is research based?” (p. 6; question mark is his, not ours). The
+categories and standards chosen were based on research on teaching
+relating to teaching effectiveness, process-product studies, or teacher
+behaviour research, meant to identify patterns of teacher behaviour
+that led to improved learner performance. He laments that these policy
+makers grasped at research in which “in their necessary simplification
+of the complexities of classroom teaching, investigators ignored one
+central aspect of classroom life: the subject matter” (p. 6) and refers to
+the educational researchers’ neglect of focus on subject matter as the
+“missing paradigm” problem whose consequences “are serious, both for
+policy and for research” (p. 6).
+Shulman goes on to note that the research programs that arose “in
+response to the dominance of process-product work [researchers] accepted
+its definition of the problem and continued to treat teaching more or
+less generically, or at least as if the content of instruction were relatively
+unimportant” (p. 6). Even when teacher cognition was studied, it looked at
+teacher planning or interactive decision making neglecting how content
+knowledge was organised in general, but primarily in the teachers’ heads.
+Process-product
+SKILLS WITHOUT KNOWLEDGE
+AT THIS MOMENT, and arguably for the past 50 years,
+schools are placing great emphasis on technical reading
+and comprehension skills. Learners are drilled in skills like
+“recognising” the main points, discriminating those words or
+letter types (italics, underlined) which clue the reader to either
+what’s important or relationships between concepts, and so
+forth. Unfortunately, this emphasis on process/product skills,
+doesn’t help when it comes to understanding what you read.
+Here’s a small clipping we came across:
+In the sixth over, Nagesh took the first wicket from the Schiedammers
+5
+and ended his game with beautiful numbers: 7 overs – 12 runs – 1
+wicket – 3 maidens! Haney, too, noted some important points in the
+5
+SCHIEDAM IS A CITY IN THE NETHERLANDS.
+(Continued)
+
+18
+1
+Teacher Effectiveness, Development, Growth
+score book: 4-15-1-0. And in the last overs of the game, Umer showed
+that he should certainly not be written off as a bowler: 2-7-1-0.
+Without knowledge of cricket, it just as well could have read:
+Real ale gobsmacked meat and two veg scouser sling one’s hook Victo­
+ria sponge cake odds and sods pork dripping Northeners, bow ties are
+cool crumpets have a butcher’s at this hadn’t done it in donkey’s years
+bossy britches pigeons in Trafalgar Square off-shop.
+But content (what is taught) and pedagogy (how it is taught) are part
+of one indistinguishable body of teachers’ understanding! As we saw
+in Chapter 1, the expert teacher has deep knowledge of and skills in the
+domain being taught (the subject matter), the intricacies of teaching (the
+pedagogy), and how learners learn (human cognition).
+The Missing Paradigm
+This clear dichotomy between knowledge and pedagogy is not historical,
+but rather, a more recent development from the last third of the 20th
+century. In Shulman’s words,
+The pendulum has now swung, both in research and in policy circles.
+The missing paradigm refers to a blind spot with respect to content that
+now characterizes most research on teaching and, as a consequence,
+most of our state-level programs of teacher evaluation and teacher certi­
+fication . . . What we miss are questions about the content of the lessons
+taught, the questions asked, and the explanations offered. (pp. 7–8)
+Ultimately, the question is “What pedagogical prices are paid when
+the teacher’s subject matter competence is itself compromised by
+deficiencies of prior education or ability?” (p. 8)
+A Perspective on Teacher Knowledge
+To deal with this missing paradigm/problem, Shulman suggests that in
+teacher education and training we distinguish between three categories
+of content knowledge, namely these:
+
+Q Subject matter content knowledge: The amount and organisation of
+knowledge in the mind of the teacher in their domain of teaching.
+Missing paradigm
+Subject matter
+content knowledge
+(Continued)
+
+19
+2   Those Who Understand, Teach
+This requires going beyond the simple knowledge of a domain towards
+understanding its intricacies and structures.
+
+Q Pedagogical Content Knowledge: Knowing and understanding the
+subject matter for teaching. This includes understanding what makes
+certain things easy or difficult to learn, knowing the conceptions,
+preconceptions, and even misconceptions that different learners bring
+with them to the lessons.
+Pedagogical
+content knowledge
+OTHER FORMS OF PEDAGOGICAL CONTENT
+KNOWLEDGE?
+SHULMAN adds in an endnote that there is also a type of
+pedagogical knowledge which relates to teaching itself: in other
+words, teaching as distinct from subject matter – which is also
+terribly important. He defines this as “the knowledge of generic
+principles of classroom organization and management and the
+like that has quite appropriately been the focus of study in most
+recent research on teaching” (p. 14).
+
+Q Curricular knowledge: Knowledge of the full range of how to teach
+the content at a certain level, the instructional materials available,
+and when, why, and how to use or not use certain things in certain
+circumstances. Shulman distinguishes here between lateral
+curricular knowledge: what is being taught at that point in the year
+in other subject areas and how what you’re doing now relates to
+those other subjects and vertical curricular knowledge: what has
+been taught and what will be taught in your own subject area and
+how what you’re doing now relates to that.
+Curricular
+knowledge
+Subject matter
+content knowledge
+Pedagogical
+content
+knowledge
+Curricular
+knowledge
+FIGURE 2.1
+PERSPECTIVES
+ON TEACHER
+KNOWLEDGE. THE
+INTERSECTION OF
+SUBJECT MATTER
+KNOWLEDGE,
+PEDAGOGICAL
+CONTENT
+KNOWLEDGE,
+AND CURRICULAR
+KNOWLEDGE.
+
+20
+1
+Teacher Effectiveness, Development, Growth
+Forms of Knowledge
+A second aspect is what Shulman calls forms of teacher knowledge which
+too is broken down into three forms:
+
+Q Propositional knowledge: The evidence-informed (Shulman speaks of
+research-based) propositions relating to good teaching and instruction
+in terms of
+• Principles: theoretical claims derived from empirical research (e.g.,
+instruction before problem solving leads to better learning than
+discovery),
+• Maxims: practical claims (e.g., Never smile until Christmas), and
+• Norms: ideological claims or philosophical commitments (e.g.,
+justice, fairness, equity, . . .).
+
+Q Case knowledge: Knowledge of specific, well-documented, and richly
+described events which usually illuminate the theoretical and/or
+practical in the form of
+• Prototypes which exemplify theoretical principles,
+• Precedents which capture and convey principles of practice or
+maxims, and
+• Parables which convey norms or values.
+
+Q Strategic knowledge: Knowing what to do when confronted with a
+situation or problem where principles “collide and no simple solution
+is possible” (p. 13). Here one must be metacognitively aware in order to
+reflect and make professional judgments.
+Conclusions
+If we look at what teachers needed to know and be able to do at the end
+of the 19th century and what they needed to know and be able to do at
+the end of the twentieth, we can see a large discrepancy. This discrepancy
+is what Lee Shulman called the missing paradigm: having knowledge
+of general pedagogical strategies without the necessary concomitant
+knowledge of the content area being taught is insufficient for good
+teaching. His message was that to be a good teacher, one needs both
+subject matter knowledge and pedagogical content knowledge. Putting
+this all together, what teachers know should be based upon and teacher
+training should be organised around the matrix found in Table 2.1.
+We’ll end this chapter with a final quote from the article (p. 14):
+We reject Mr. Shaw and his calumny. With Aristotle we declare that
+the ultimate test of understanding rests on the ability to transform
+one’s knowledge into teaching.
+Those who can, do. Those who understand, teach.
+Propositional
+knowledge
+Case knowledge
+Strategic knowledge
+
+21
+2   Those Who Understand, Teach
+Takeaways
+
+Q Having knowledge of general pedagogical strategies without the
+necessary concomitant knowledge of the content area being taught is
+insufficient for good teaching.
+
+Q Any curriculum for teachers should contain a complete mix of three
+categories of content knowledge and three forms of knowledge.
+
+Q Research-based programs of teacher education need to be designed
+which expand and change to accommodate conceptions of both
+process and content.
+
+Q Teachers cannot be adequately assessed by observing their teaching
+performance without reference to the content being taught (Shulman,
+1987, p. 20).
+References
+ONG, W. J. (1958). RAMUS, METHOD AND THE DECAY OF DIALOGUE. HARVARD UNIVERSITY PRESS.
+SHULMAN, L. S. (1986). THOSE WHO UNDERSTAND TEACH: KNOWLEDGE GROWTH IN
+TEACHING. EDUCATIONAL RESEARCHER, 15(2), 4–14.
+SHULMAN, L. S. (1987). KNOWLEDGE AND TEACHING: FOUNDATIONS OF THE NEW REFORM.
+HARVARD EDUCATIONAL REVIEW, 57(1), 1–23.
+Forms of Knowledge
+Propositional
+Case
+Strategic
+Subject
+Principles
+Prototypes
+reflection
+Matter
+Maxims
+Precedents
+Professional
+norms
+Parables
+judgement
+Content
+Perspectives
+Pedagogical
+Principles
+Prototypes
+reflection
+on
+Content
+Maxims
+Precedents
+Professional
+Knowledge
+norms
+Parables
+judgement
+Curricular
+Principles
+Prototypes
+reflection
+Maxims
+Precedents
+Professional
+norms
+Parables
+judgement
+TABLE 2.1 
+THE TEACHER
+KNOWLEDGE
+MATRIX. THE
+RELATIONSHIPS
+BETWEEN THE
+THREE FORMS
+OF KNOWLEDGE
+(PROPOSITIONAL,
+CASE, STRATEGIC)
+AND THE THREE
+PERSPECTIVES
+ON KNOWLEDGE
+(SUBJECT MATTER,
+PEDAGOGICAL
+CONTENT,
+CURRICULAR).
+Suggested Readings and Links
+SHULMAN, L. S. (1987). KNOWLEDGE AND TEACHING: FOUNDATIONS OF
+THE NEW REFORM. HARVARD EDUCATIONAL REVIEW, 57(1), 1–23.
+In this article, which is also highlighted in this book (see Chapter 16), Shulman
+discusses and answers the four questions: What are the sources of the knowledge
+base for teaching? In what terms can these sources be conceptualised? What are
+the processes of pedagogical reasoning and action? and What are the implications
+for teaching policy and educational reform?
+AVAILABLE VIA HTTPS://PEOPLE.UCSC.EDU/~KTELLEZ/SHULMAN.PDF
+
+22
+1
+Teacher Effectiveness, Development, Growth
+VIDEOS
+A THREE-MINUTE VIDEO ON WHAT MAKES TEACHERS SPECIAL?
+PEDAGOGICAL CONTENT KNOWLEDGE
+What does a teacher need to know? What is the most important thing a new
+teacher needs to develop? Teachers have a very particular type of knowledge. The
+old saying that if you can’t do, teach, sells short what teachers know. Pedagogical
+Content Knowledge described the knowledge teachers develop about how to
+teach particular subjects to particular people. This concept was developed by Lee
+Shulman in 1986, but is just as relevant for teachers today.
+AVAILABLE VIA WWW.YOUTUBE.COM/WATCH?V=PTM9RZC-PQ8
+PCK SUMMIT KEYNOTE: DR. LEE SHULMAN
+The PCK Summit was held to explore the potential for a common model for
+how PCK research is understood, conducted, and interpreted.
+AVAILABLE VIA WWW.YOUTUBE.COM/WATCH?V=NZJMYVFRYSE
+WEBSITES
+BLOG: SHULMAN, 
+KNOWLEDGE GROWTH IN TEACHING (1986)
+AVAILABLE VIA HTTPS://DLAVERTYDOTCOM.WORDPRESS.COM/2012/01/14/
+SHULMAN-KNOWLEDGE-GROWTH-IN-TEACHING-1986/

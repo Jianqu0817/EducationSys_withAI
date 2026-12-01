@@ -1,0 +1,42 @@
+Ten Steps  49
+updating those materials and linking them to the appropriate learning tasks.
+Steps 8 and 9 can then be skipped. But if the procedural information needs
+to be designed from scratch, it may be helpful to perform Step 8, where the
+cognitive rules that drive routine behaviors are analyzed in IF-THEN rules
+or procedures, and Step 9, where the knowledge prerequisite to a correct
+use of these IF-THEN rules or procedures is analyzed. The results of the
+analyses in Steps 8 and 9 then provide the basis for the design of procedural
+information. Finally, depending on the nature of the task and the knowledge
+and skills needed to carry it out, it may be necessary to perform the tenth
+and final step:
+•
+Step 10: Design Part-task Practice
+Under certain circumstances, additional practice may be necessary to develop
+a very high level of automaticity for selected to-be-automated recurrent
+aspects of a complex skill. This, for example, may be the case for recurrent
+constituent skills that are critical because their incorrect performance could
+cause danger to life and limb, loss of expensive or hard-to-replace materi-
+als, or damage to or loss of equipment. It might also be important for those
+recurrent constituent skills that require split-second or fluent performance.
+If part-task practice needs to be designed, the analysis results of Step 8 (i.e.,
+the IF-THEN rules or procedures) provide useful input. The remaining
+chapters of this book will discuss each of the Ten Steps in detail (see Appen-
+dix 1 for a brief description of the Ten Steps).
+3.4 Ten Steps Within an ISD Context
+The Ten Steps will often be applied in the context of instructional sys-
+tems design (ISD). ISD models have a broad scope and typically divide
+the instructional design process into five phases: (a) analysis, (b) design,
+(c) development, (d) implementation, and (e) summative evaluation (Van
+Merriënboer, 2013a). In this so-called ADDIE model, formative evalua-
+tion is conducted during all phases. The Ten Steps is narrower in scope and
+focuses on the first two phases of the instructional design process, namely
+task and content analysis and design. In particular, the Ten Steps concen-
+trates on the analysis of a to-be-trained complex skill or professional com-
+petency in an integrated process of task and content analysis (also called
+cognitive task analysis; Clark et al., 2008) and the conversion of the results
+of this analysis into a training blueprint that is ready for development and
+implementation. The Ten Steps is best applied in combination with an
+ISD model in order to support activities not treated in the Ten Steps, such
+as needs assessment and analysis, development of instructional materials,
+implementation and delivery of materials, and summative evaluation of the
+implemented program.

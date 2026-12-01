@@ -1,0 +1,85 @@
+298  Programs of Assessment
+between the assessment of cognitive strategies and the assessment of men-
+tal models, and ‘progress testing’ is described as an approach nicely fitting
+the Ten Steps. Section 4 discusses the assessment of part-task performance
+and procedural information. Assessments of part-tasks should focus on to-be-
+automated recurrent skills; the assessment of all other types of part-tasks has
+serious drawbacks. In section 5, assessments of domain-general skills central
+in the Ten Steps, such as task selection, information literacy, and deliberate
+practice, are discussed. The chapter ends with a brief summary.
+15.1  Miller’s Pyramid and the Four Components
+Miller’s pyramid (1990) makes a distinction between four levels in a program
+of assessment: (1) knows, (2) knows how, (3) shows how, and (4) does. The
+lowest level (knows) refers to assessing the learner’s factual and conceptual
+knowledge. The next level (knows how) assesses whether a learner can explain
+how to work with this knowledge, how to apply it to problems or authentic
+tasks. The next level (shows how) assesses whether a learner is actually able
+to perform complex tasks in a simulated task environment. Typically this is
+what happens in so-called assessment centers: The tasks are complex but the
+situation is not entirely authentic. Only when task performance is assessed
+in the real-life setting do we speak of the final and highest level of Miller’s
+pyramid (does).
+Figure 15.1 links the four blueprint components of the Ten Steps to the
+four levels in Miller’s pyramid. Learning tasks and part-task practice are on
+the ‘shows how’ and ‘does’ levels, and procedural information and supportive
+information are on the ‘knows’ and ‘knows how’ levels. Furthermore, the
+basic distinction between recurrent and nonrecurrent task aspects splits the
+pyramid into two halves:
+•
+Procedural information is located in the left, recurrent half of the pyra-
+mid on the ‘knows’ level (i.e. prerequisite knowledge—Where is the
+on/off button located on this piece of equipment?) and the ‘knows how’
+level (i.e. cognitive rules—Can you tell me how to start up this piece of
+equipment?).
+•
+Supportive information is in the right, nonrecurrent half of the pyra-
+mid, also on the ‘knows’ level (i.e. mental models—Can you explain
+the internal workings of this piece of equipment?) and the ‘knows how’
+level (i.e. cognitive strategies—How could you use this piece of equip-
+ment to produce product X?).
+•
+Part-task practice, like procedural information, is located in the left,
+recurrent half of the pyramid, but it is on the ‘shows how’ level. It can
+never be on the ‘does’ level, because performing only one part of the
+whole task in real life would not make any sense.
+
+Programs of Assessment  299
+•
+Learning tasks are located on the ‘shows-how’ and ‘does’ level. Here,
+the distinction between recurrent and nonrecurrent task aspects is no
+longer relevant because learning tasks appeal, by definition, to both of
+them.
+•
+In addition, supported/guided learning tasks performed in a simulated
+task environment are on the ‘shows how’ level, while unsupported/
+unguided learning tasks performed in a real-life task environment (the
+workplace or daily life) are on the ‘does’ level.
+The Ten Steps described in this book clearly worked from the top to the
+bottom of Miller’s pyramid. It began in Step 1 with the identification of
+real-life tasks as a basis for the design of learning tasks, followed in Step 2 by
+the formulation of performance objectives including standards of acceptable
+performance for both unsupported/unguided tasks (does) and supported/
+guided tasks (shows how). Thus, assessment was limited to performance assess-
+ment of whole tasks and, moreover, it was only formative, with the aim of
+improving learning. In most educational programs, this is the only thing
+actually needed: When learners can demonstrate they are able to perform
+ROUTINE
+KNOWS
+Procedural Information
+Part-Tasks
+(Learning) Tasks
+Supportive Information
+KNOWS HOW SHOWS HOW
+DOES
+NON-ROUTINE
+unsupported
+Supported
+Cognitive
+rules
+Cognitive
+strategies
+Prerequisite
+knowledge
+Mental
+models
+Figure 15.1  Four components in Miller’s pyramid.

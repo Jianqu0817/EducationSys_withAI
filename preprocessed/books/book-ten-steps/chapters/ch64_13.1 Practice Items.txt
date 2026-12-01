@@ -1,0 +1,206 @@
+254  Step 10: Design Part-Task Practice
+learners are not explicitly offered part-task practice but must independently
+identify part-tasks in order to improve their whole-task performance. Sec-
+tion 6 discusses suitable media for providing part-task practice. The position-
+ing of part-task practice in the training blueprint is discussed in section 7.
+The chapter concludes with a brief summary of guidelines.
+13.1  Practice Items
+If the instructional design prescribes part-task practice, this means that
+extensive numbers of practice items need to be made available to the learn-
+ers. The basis for the design of practice items is provided by the rules and/or
+procedures resulting from the analysis of cognitive rules in Step 8. It applies,
+however, only to a small subset of these rules and procedures, namely for
+aspects of the whole task that were classified in Step 2 as to-be-automated
+recurrent constituent skills, or even more exceptionally, double-classified con-
+stituent skills (cf. Table 5.2; for other recurrent constituent skills, the provi-
+sion of procedural information during the performance of learning tasks
+suffices and part-task practice is unnecessary). Thus, performance objectives
+for the parts that are separately practiced describe fully automated routines,
+and sometimes also the ability to recognize when these automated routines
+do not work in the context of whole tasks.
+Well-known examples of part-task practice are drilling addition, subtrac-
+tion, and multiplication tables, practicing musical scales, or practicing a tennis
+serve or penalty kick—all of which are skills requiring speed and accuracy. In
+training design, part-task practice also is often applied for recurrent constitu-
+ent skills that are critical to safety, because their incorrect performance may
+cause danger to life and cause loss of materials or damage to equipment. For
+instance, part-task practice may be provided for giving intravenous injections
+to patients or for executing emergency shutdown procedures in a chemical
+factory. Moreover, if instructional time allows, part-task practice may also
+be used for recurrent constituent skills with relations in the skill hierarchy
+indicating that they:
+•
+Enable performing many other skills higher in a skill hierarchy. Addi-
+tional practice with the order of letters in the alphabet with elementary
+school children could be enacted, because this skill enables the search
+skills needed for using dictionaries, telephone books, and other alpha-
+betically ordered materials.
+•
+Are performed simultaneously with other coordinate skills in the hier-
+archy. Detection of dangerous situations on a radar screen in air ­traffic
+control is the object of additional practice because it is performed
+simultaneously with communicating with pilots and labeling new air-
+craft entering the airspace.
+
+Step 10: Design Part-Task Practice  255
+Types of Practice Items
+Compared to the specification of learning tasks, the specification of practice
+items for part-task practice is a very straightforward process. The criterion
+for specifying practice items for part-task practice is that there is only one
+relevant recurrent constituent skill whose effective performance can algorith-
+mically be described as a procedure or set of IF-THEN rules, resulting from
+Step 8. A distinction between a problem-solving process and a solution, or
+between guidance and task support, is not relevant, because correctly per-
+forming the procedure or applying the IF-THEN rules (cf. the problem-
+solving or task-execution process) simply is the solution! For this reason,
+some people do not call it problem solving; but it is equally justified to call
+it the most effective type of problem solving one can think of.
+Practice items should invite learners to perform the recurrent constituent
+skill repeatedly, carrying out the procedural steps or applying the IF-THEN
+rules repeatedly. The saying ‘practice makes perfect’ is actually true for part-
+task practice because extensive numbers of practice items will lead to rou-
+tines that can be performed quickly, accurately, and without conscious effort.
+Unlike learning tasks, part-task practice will typically not be performed in a
+real or simulated high-fidelity task environment, but in a simplified environ-
+ment such as a ‘skills lab’ or a drill-and-practice computer program (e.g., a
+batting cage and a computer multiplication program, respectively). A con-
+ventional practice item, which is sometimes called a produce item (Gropper,
+1983), confronts the learner with a given situation and a goal and requires
+the learner to execute a procedure (see top row in Table 13.1; the algorithm
+has been explained in Figure 11.2). For instance, a practice item may ask the
+learner to compute the product of 3 times 4, label a situation as dangerous
+or safe by observing aircraft on a radar screen, play a musical scale, or give an
+intravenous injection.
+For part-task practice, the general recommendation is to use conventional
+practice items as quickly as possible. Special practice items should only be
+considered if (a) particular procedural steps or IF-THEN rules leave learners
+error-prone, (b) procedures are long and multibranched or the set of IF-
+THEN rules is very large, or (c) learners have difficulties recognizing which
+procedural step or IF-THEN rule to use because there are different alterna-
+tives for highly similar situations or highly similar alternatives for different
+situations. Table 13.1 includes two special types of practice items for learning
+to add two-digit numbers, namely, edit items and recognize items.
+Edit practice items ask learners to correct an incorrect solution by identi-
+fying the faulty step or steps or the incorrect IF-THEN rule or rules and
+providing the correct ones. They are especially useful to practice error-prone
+procedures when ‘typical errors’ are introduced that need to be detected
+and corrected by the learners. The example given in Table 13.1 illustrates
+the typical error that learners forget to carry the 10 when adding numbers.
+
+256  Step 10: Design Part-Task Practice
+Recognize practice items require learners to select a correct procedure from
+a set of options. Such items are especially useful if it is difficult to recognize
+which procedures or which IF-THEN rules need to be used for a particu-
+lar situation or goal. Pairing similar procedures may also focus the learn-
+ers’ attention on the conditions underlying the application of each of the
+procedures.
+Fading Support and Training Wheels
+Edit practice items and recognize practice items both provide learners with
+task support (refer back to Figure 4.4), because they give them—a part of—
+the solution. If part-task practice cannot immediately start with conven-
+tional items because they are too difficult for the learner, the best option is
+to start with items that provide high support and work as quickly as pos-
+sible toward items without support. A  well-known fading strategy is the
+Table 13.1 
+Examples of conventional, edit, and recognize practice items for
+adding two-digit numbers.
+Practice item
+Solution or
+procedure
+Example task description
+Produce/conventional item
+?execute
+Compute 43 + 29 = ?
+Edit practice item
+?edit
+Step 1: add 9 to 3 = 12
+Step 2: decrease 12 by 10 = 2
+Step 3: add 1 to 4 = 5
+Step 4: write 2 in right column
+Step 5a: add 2 to 4 = 6
+Step 6: write 6 in left column
+Which step is incorrect and why?
+Recognize practice item
+?name
+a. Addition without carrying
+Step 1: add 9 to 3 = 12
+Step 2: write 12 in right column
+Step 3: add 2 to 4 = 6
+Step 4: write 6 in left column
+b. Addition with carrying
+Step 1: add 9 to 3 = 12
+Step 2: decrease 12 by 10 = 2
+Step 3: add 1 to 4 = 5
+Step 4: write 2 in right column
+Step 5: add 2 to 5 = 7
+Step 6: write 7 in left column
+Which of the two procedures is
+correct and why?
+a This step is incorrect because the carried 1 is neglected.
+
+Step 10: Design Part-Task Practice  257
+recognize-edit-produce sequence (Gropper, 1983), which starts with items that
+require learners to recognize which steps or IF-THEN rules to apply, con-
+tinues with items where learners have to edit incorrect steps or incorrect
+IF-THEN rules, and ends with conventional items for which learners have
+to apply the steps or rules on their own in order to produce the solution.
+Problem-solving guidance is irrelevant for practice items, because per-
+forming the procedure correctly always yields the right solution. This pro-
+cess is algorithmic rather than heuristic, so that there is no need for the
+learner to try out mental operations to find an acceptable solution. This
+makes providing modeling examples, process worksheets, or other heuristic
+aids superfluous. For part-task practice, the procedural information should
+specify a straightforward way to perform the procedure or apply the rules
+(see Section 13.3 later in this chapter).
+Performance constraints, however, may be useful to support the learner
+performing long procedures or applying large sets of rules because such con-
+straints impede or prevent ineffective behaviors. Performance constraints for
+part-task practice often take the form of training wheels interfaces (Carroll &
+Carrithers, 1984), a term indicating a resemblance to using training wheels
+on a child’s bicycle. In the beginning of the training, the wheels are on the
+same plane as the rear wheel, which makes the bicycle very stable and pre-
+vents it from falling over. As the child’s sense of balance increases, the wheels
+are moved up above the plane so that the bicycle still cannot fall over, but if
+the child is in balance, then the wheels will not touch the ground. The child
+is actually riding on two wheels, except during the negotiation of curves
+where the child has to slow down, tends to lose balance, and would be prone
+to falling. Ultimately, the child can ride the bicycle and the training wheels
+are removed, often replaced by a parent running behind the child to ensure
+that (s)he does not fall.
+Thus, the basic idea behind the use of training-wheel interfaces is to ensure
+that actions related to ineffective procedural steps or rules are unreachable
+for learners. For instance, a training wheels interface in a word-processing
+course would first present only the minimum number of toolbars and menu
+options necessary for creating a document (i.e., the basics such as create,
+save, delete, et cetera). All other options and toolbars would be unavailable to
+the learner. New options and toolbars (e.g., for advanced formatting, draw-
+ing, making tables) only become available to the learners after they have
+mastered using the previous, basic, ones. Another example is provided in a
+touch-type course, where it is common to cover the typewriter keys so that
+the learner cannot see the key symbols. The ineffective or even detrimental
+behavior of ‘looking at the keys’ in order to find and use the correct key is
+blocked. The key covers are removed later in the training program. A final
+example may be found in the teaching of motor skills, where an instructor
+may be holding or steering the learner in such a way (see Figure 13.1) that
+the learner is forced to make a particular body movement. Again, holding
+
+258  Step 10: Design Part-Task Practice
+the learner prevents her or him from making ineffective, undesired, or even
+dangerous body movements.
+Divergence of Practice Items
+To conclude this section, it is important to note that the complete set of
+practice items used in part-task practice should be divergent, meaning that
+the items used are representative for all situations relevant to the procedure
+or IF-THEN rules. Divergence of practice items is necessary to develop
+a broad set of cognitive rules that allow for optimal rule-based process-
+ing in future problem situations. For instance, part-task practice for adding
+two-digit numbers should include both practice items with carrying the 10
+and items without carrying, and part-task practice for spelling words should
+include a broad set of practice items (i.e., words) requiring the learner to use
+all different letters from the alphabet in all different orders. Divergence of
+practice items is somewhat similar to variability of learning tasks, but diver-
+gence of practice items only claims that practice items must be representa-
+tive for all situations that can be handled by the procedure or by the set of
+IF-THEN rules. The divergent items never go beyond those rules. Variability
+of practice, in contrast, claims that learning tasks must be representative for
+Figure 13.1  Skydiving instructor providing training wheels to his student.

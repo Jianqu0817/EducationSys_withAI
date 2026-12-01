@@ -1,0 +1,2403 @@
+Examples
+329
+problems in the instruction in order to revise it. Summative evaluations are undertaken
+to locate both strengths and weaknesses in instruction and to document the findings
+for decision makers who must decide whether to maintain or adopt the materials.
+The second difference involves the stages of the evaluations. The formative eval-
+uation includes three stages—the one-to-one, small-group, and field trial—all con-
+ducted directly with target learners. During each stage, a great deal of time is spent
+observing and interviewing learners in order to understand the nature of problems
+they encounter with the instruction. The summative evaluation, conversely, contains
+only two stages: expert judgment and field trial. The expert judgment stage resem-
+bles evaluative decisions made by the designer and context expert during the design
+and development of materials. Target learners are not involved in this stage of sum-
+mative evaluation. The field trial stage is conducted with target learners, but little if
+any time is spent interviewing learners to determine why they did or did not succeed
+with particular objectives in the instruction. Data are typically obtained through un-
+obtrusive observations, questionnaires, and criterion-referenced tests, both at the end
+of instruction and in the performance context.
+The materials subjected to formative and summative evaluations typically have
+different developmental histories. Instruction subjected to formative evaluations usu-
+ally has been systematically designed and developed, and thus holds promise for be-
+ing effective with target learners. Conversely, materials included in a summative
+evaluation may or may not have been developed following systematic design proce-
+dures. Those for which field trials are conducted, however, should have many of the
+characteristics of systematically designed instruction and thus should also hold
+promise for being effective with target learners.
+Yet another difference between formative and summative evaluations is the num-
+ber of sets of instruction that are evaluated. Formative evaluations are conducted on
+only one set of materials. Summative evaluations may focus on either one set of
+materials or on competing sets of promising materials. Summative evaluations may
+involve one set of materials and groups with different characteristics or several sets
+of materials and groups with similar characteristics.
+Another contrast between formative and summative evaluations is the relation-
+ship of the evaluator to the materials. Typically, formative evaluators have a personal
+investment in the materials and thus seek valid judgments about the materials in or-
+der to produce the best materials possible. Evaluators with personal investments in
+the outcome of the evaluation are called internal evaluators. It is wise for summative
+evaluators not to have a personal investment in the materials being evaluated because
+such detachment helps them maintain objectivity in designing the evaluation and in
+describing both the strengths and weaknesses in the materials. Detached evaluators
+are commonly referred to as external evaluators.
+A final difference between formative and summative evaluations is the outcome.
+The results of a formative evaluation include prescriptions for revising the instruc-
+tion and the actual materials revisions between the three stages of the evaluation. The
+outcome of the summative evaluation is not a prescription for revisions. Instead it is
+a report for decision makers, which documents the strengths and weaknesses of the
+instruction that has been evaluated.
+Examples
+his section contains examples of the evaluation instruments for the expert judg-
+ment phase of the summative evaluation. Instrumentation and data analysis pro-
+cedures required for the field trial phase were described in detail in the chapter on
+formative evaluation and will not be repeated here. Basically, the instruments required
+for the expert judgment stage consist of information summary charts and product eval-
+uation checklists or rating scales to be completed by the evaluator.
+
+330
+12.4
+Chapter 12 Designing and Conducting Summative Evaluations
+Data Summary Form for the Congruence Analysis
+Table 12.4 contains an example information summary form for completing the con-
+gruence analysis. The left-hand column is used to describe the instructional needs of
+the organization, the entry skills and characteristics of the target group in the
+organization, and the organization’s resources for obtaining and implementing the
+instruction. Additional columns can be included to record related information about
+sets of potentially promising materials. Summarizing the information in this manner
+will enable both you and the decision makers to make judgments about the appro-
+priateness of candidate materials.
+Checklist for Content Analysis: Evaluating the Completeness
+and Accuracy of Materials
+A hypothetical goal framework and materials checklist are illustrated in Figure 12.2.
+The goal analysis appears in the top portion of the table, and the checklist appears in
+the lower portion. Using such a checklist, the completeness of the materials and tests
+as well as the sequence of information in the materials can be evaluated. You could de-
+velop any number of response formats to record your judgments. In the example, three
+response columns are used for each set of materials. The first is for indicating the pres-
+ence and sequence of subordinate skills in the instruction. The second and third columns
+are for indicating whether related test items are included in the pretest and posttest.
+After evaluating each set of materials for accuracy and completeness, you can tally
+the number of positive marks for each one in the bottom row of the table and then
+compare the relative value of the candidate materials. In the hypothetical example,
+candidate instruction 2 appears to be the most promising because it includes
+Congruence Analysis Information Summary Form
+Statements of
+Organization’s
+Candidate
+Candidate
+Candidate
+Characteristics
+Materials (Set1)
+Materials (Set 2)
+Materials (Set 3)
+Organization’s in-
+Stated goals and
+Ete.
+Etc.
+structional needs
+objectives in
+(goals and main
+materials
+objectives)
+Entry skills of orga-
+Stated entry skills for
+Ete.
+Ete.
+nization’s target
+learners
+group
+Characteristics
+Stated characteristics
+Ete.
+Ete.
+of organization’s
+of learners and
+target group
+contexts
+Characteristics
+of performance
+contexts
+Organization’s
+Costs of purchasing
+Ete.
+Ete.
+resources available
+and implementing
+for obtaining and
+materials
+implementing
+instruction
+Organization’s
+Facilities required to _— Etc.
+Etc.
+facilities and equip-
+ment available for
+implementing
+instruction
+implement materials
+(learning centers,
+equipment)
+
+Goal statement...
+Total skills=22
+Subordinate
+Candidate 1
+Candidate 2
+Candidate 3
+Skill Statements
+MAT PRE POST
+MAT PRE POST | MAT PRE POST
+, as
+z
+0
+oo.
+x
+2.0
+GAC
+ie
+ay
+eee
+3.0
+pas
+Ses
+ie
+os
+4.2
+ere a
+s
+Totals
+16
+J
+11
+22
+«616
+22
+4
+4
+4
+Note: MAT = Instructional materials content; PRE & POST = test item contents; X = skill
+addressed in materials or tests
+fi gure)
+AFramework for Evaluating the Accuracy and Completeness
+of Candidate Instructional Materials and the Content Validity
+a br Ape 4
+of Accompanying Tests
+instruction on all twenty-two steps and subordinate skills identified by content
+experts. The accompanying tests also appear to be the most thorough in measuring
+the prescribed skills. Comprehensiveness, however, is only the second criterion for
+summatively evaluating instructional materials.
+Following your data analysis, you may wish to use the data to answer questions
+about the instruction from a systematic instructional design perspective. Sample ques-
+tions might include the following:
+1. How clear are the goal(s) and the main objectives of this instruction?
+2. How accurate and current is the information included in the instruction?
+Examples
+331
+
+332
+Chapter12 Designing and Conducting Summative Evaluations
+3. How logical is the sequence of information in the instruction?
+4. How appropriate is the instruction for the entry skills and characteristics of target
+learners (skills; contexts; understandings; gender, racial, cultural bias)?
+5. Are measures of performance (paper and pencil tests and rubrics) congruent with
+the goals and objectives in the instruction and the target learners’ characteristics?
+Checklists for Design Analysis: Evaluating the Learning
+and Instructional Strategies in Materials
+Instructional designers who are conducting a summative evaluation of their own ma-
+terials are keenly aware of the principles of learning and instruction foundations for
+their materials. Independent evaluators who were not involved in the production of
+the materials should determine whether these principles were employed in the cre-
+ation of the instruction.
+Effective instruction, regardless of whether it is for learning verbal information,
+intellectual skills, attitudes, or motor skills, has certain characteristics that are based
+on the research of cognitive and constructive psychologists and learning specialists.
+Quality instruction should gain the attention of the learner. It should also help the
+learner focus on the relevant aspects of what is learned, store the information logically
+in memory, and efficiently recall the information and skill at a later time. The sum-
+mative evaluator should be aware of the current principles for designing effective
+instruction and transfer these design principles to criteria and standards for the eval-
+uation of the materials. Areas of instructional principles that should be used in de-
+signing summative evaluations should at least include those from motivation, types
+of learning (i.e., intellectual skills, verbal information, attitudes, and motor skills),
+and the instructional strategy.
+Motivation
+You should particularly focus on the potential of the instruction for mo-
+tivating learners and learners’ perceptions of how interested they were in learning
+the information and skills presented. The ARCS model (Keller, 1987) provides a help-
+ful summary of the motivational principles that can be used by designers in produc-
+ing instructional materials and by evaluators in determining the quality of existing
+instruction. ARCS represents the principles for (1) gaining and then maintaining
+learner attention through instruction that is (2) perceived by the learners to be relevant
+for their personal needs and goals (3) at the appropriate level of difficulty so that learn-
+ers are confident they can succeed if they try, and (4) perceived by learners as satisfying
+in terms of rewards for their investments. The concepts in this principle of motiva-
+tion can be converted to complementary summative evaluation questions such as the
+ones presented in Table 12.5.
+Types of Learning
+‘The principles of instruction for different types of learning can
+be used as anchors for focusing the expert judgment phase of a summative evalua-
+tion. Table 12.6 contains a checklist based on principles of instruction for intellec-
+tual skills, verbal information, attitudes, and motor skills. The questions contained
+in the checklist are not intended to exhaust the list of learning principle—based ques-
+tions that could be posed. Instead, they are intended to illustrate the role of these prin-
+ciples in the design of a summative evaluation. Readers who want more information
+on these principles or their derivation and use in instruction should consult texts on
+the principles of instruction.
+Instructional Strategies
+‘Table 12.7 on page 336 contains a checklist for evaluating
+the instructional strategies contained in the candidate materials. The left-hand col-
+umn contains the parts of the instructional strategy, excluding pretests and posttests.
+Space is provided for two response columns for each set of materials. The first can
+
+table
+sy
+a
+ARCS
+Question Areas
+Motivation
+for Summative
+Model
+Evaluation
+Attention:
+1. Are strategies used to gain
+and maintain the learn-
+ers’ attention (e.g., emo-
+tional or personal appeals,
+questions, thinking chal-
+lenges, human interest
+examples, etc.)?
+Relevance:
+2. Is the instruction relevant
+for given target groups
+and how are learners
+informed and convinced
+of the relevance (e.¢.,
+information about new
+requirements for gradua-
+tion, certification, em-
+ployment, advancement,
+self-actualization, etc.)?
+Confidence:
+3. Are learners likely to be
+confident at the outset
+and throughout instruc-
+tion so that they can
+succeed (e.g., learners
+informed of purposes and
+likely to possess prerequi-
+sites; instruction pro-
+gresses from familiar to
+unfamiliar, concrete to
+abstract; vocabulary, con-
+texts, and scope appropri-
+ate; challenges present
+but realistic; etc.)?
+Satisfaction:
+4. Are learners likely to be
+satisfied from the learn-
+ing experience (e.g., rele-
+vant external rewards
+such as free time, employ-
+ment, promotion, recogni-
+tion; actual intrinsic
+rewards such as feelings
+of success, accomplish-
+ment, satisfaction of
+curiosity, intellectual
+entertainment, etc.)?
+Summative Evaluation Questions from Principles of Motivation
+(Attention, Relevance, Confidence, Satisfaction)
+Instruction
+Instruction
+rl
+2
+Examples
+Etc.
+YES
+NO
+YES
+NO
+YES
+NO
+be used to judge the presence or absence of each strategy component, and the second,
+marked Attention, can be used to judge the perceived motivational value of each com-
+ponent for the intended learners. Remember that the motivational value depends on
+the relevance of the material for the learners’ interests and needs, their confidence
+that they can succeed, and the satisfaction they will gain from learning the skills and
+knowledge. You may choose to check each criterion separately instead of holistically,
+as formatted in the example. You might also prefer to use a rating scale instead of a
+Yes-—No checklist.
+333
+
+334
+Chapter12 Designing and Conducting Summative Evaluations
+table
+Checklist for Examining Characteristics of Instruction Based on Principles of Instruction
+for Intellectual Skills, Verbal Information, Attitudes, and Motor Skills
+7
+en Ma
+a
+Instruction
+Instruction
+1
+2
+Etc.
+|. Intellectual Skills
+YES
+NO
+YES
+NO
+YES
+NO
+1. Are learners reminded of prerequisite knowledge they have
+stored in memory?
+REx
+ge
+pee
+=
+a
+2. Are links provided in the instruction between prerequisite
+skills stored in memory and new skills?
+woes,
+St Sp Ae es MNF Soe ee
+ec
+3. Are ways of organizing new skills presented so they can be
+recalled more readily?
+ee
+|.
+a
+ee
+4. Are the physical, role, and relationship characteristics of
+concepts clearly described and illustrated?
+a
+yee
+es, ay eee
+5. Are application procedures clearly described and illustrated
+for rules and principles?
+eS ee ES
+een
+snk)
+ee
+eee
+6. Are quality criteria (characteristics) directly addressed and
+illustrated for judging adequate versus inadequate results such
+as answers, products, or performances?
+Sabha 9) ee
+eee
+7. Are obvious but irrelevant physical, relational, and quality
+characteristics and common errors made by beginners directly
+addressed and illustrated?
+YU
+IREE Me ee
+ao EW SUE
+ye
+8. Do the examples and nonexamples represent clear specimens
+of the concept or procedure described?
+eA Wor he ee Rey
+neg
+Se Ee
+ae
+9. Are examples and contexts used to introduce and illustrate a
+concept or procedure familiar to the learners?
+seas et) bat Mole Dade a
+ee
+eS
+10. Do examples, contexts, and applications progress from simple
+to complex, familiar to unfamiliar, and/or concrete to abstract?
+——
+_—__
+pelt Se
+he
+eee
+11. Do practice and rehearsal activities reflect application of the
+intellectual skills or merely recall of information about the
+performance of the skill?
+Bed FER 9 ge te
+a
+ee
+12. Does feedback to learners provide corrective information and
+examples, or does it merely present a correct answer?
+aoe
+PRE RS
+ee
+ee
+13. When appropriate, are follow-through activities such as
+advancement, remediation, and enrichment present and logical
+(e.g., address prerequisites, focus on improved motivation,
+provide additional examples and contexts)?
+eons)
+SAS. Sea pee
+ne arenes Bas
+Instruction
+Instruction
+1
+2
+Etc.
+Il. Verbal Information
+YES
+NO
+YES
+NO
+. Is new information presented in a relevant context?
+2. Are strategies provided for linking new information to related
+information currently stored in memory (e.g., presentation of
+familiar analogies, requests for learners to imagine something,
+or to provide examples from their own experiences)?
+—
+3. Is information organized into subsets, and are the relationships
+of elements within and among subsets explained?
+4. Are lists, outlines, tables, or other structures provided for
+organizing and summarizing information?
+5. Are logical mnemonics provided when new information
+cannot be linked to anything stored in memory?
+6. Does rehearsal (practice) include activities that strengthen
+elaborations and cues (e.g., generating new examples, forming
+images that will cue recall, refining organizational structure)?
+
+table
+es th
+Continued
+Ill. Attitudes
+YES
+NO
+. Are the desired feelings clearly described or inferred?
+—
+IV. Motor Skills
+YES
+NO
+ite
+Instruction
+1
+YES
+NO
+. Does feedback contain information about the correctness
+of a response as well as information about why a given response
+is considered incorrect?
+. Does remediation include additional motivational strategies
+as well as more rehearsal for recall cues?
+Instruction
+a:
+. Are the desired behaviors clearly described or inferred?
+. Is the link (causality) between the desired feelings and
+behaviors and the link between them and the subsequent
+positive consequences clearly established?
+. Is the link between the undesirable feelings and behaviors
+and the link between them and the subsequent negative
+consequences clearly established?
+. Are the positive and negative consequences that are presented
+true and believable from the learners’ perspective?
+. Are the positive and negative consequences that are presented
+ones that are likely to be considered important by target
+learners?
+. If vicarious learning is involved, are the target learners likely
+to generate emotions such as admiration, scorn, empathy, or
+pity for characters and situations presented to tap these
+emotions?
+. If vicarious learning is involved, are the contexts and
+situations presented familiar and relevant to target learners?
+. In the feedback, are the positive and negative consequences
+promised for specific actions experienced either directly or
+vicariously by learners?
+Instruction
+i
+Does the instruction address similar skills the learner can
+already perform?
+. Does the instruction include a visual presentation of the motor
+skill that illustrates its sequence and timing?
+. Are complex skills broken down into logical parts for learners’
+analysis, experimentation, and rehearsal?
+. Is there provision for integrating the logical parts into
+performance of the complete skill?
+. Are common errors and strategies for avoiding them directly
+addressed?
+. Is repetitive practice provided to enable learners to smooth
+out the routine and automate the skill?
+. Is immediate feedback provided to help learners avoid
+rehearsing inaccurate executions?
+Examples
+335
+Instruction
+2
+Etc.
+YES
+NO
+YES
+NO
+Instruction
+2
+Etc.
+YES
+NO
+YES
+NO
+Instruction
+2
+Etc.
+YES
+NO
+YES
+NO
+
+336
+Chapter12 Designing and Conducting Summative Evaluations
+Checklist for Evaluating the Learning Components of the Instructional Strategies
+in Candidate Materials
+dN elt |
+Candidate 1
+Candidate 2
+Candidate 3
+Learning Component
+PRESENT ATTENTION
+PRESENT ATTENTION
+PRESENT ATTENTION
+I. Preinstructional
+A. Initial motivation
+xX
+x
+Xx
+xX
+B. Objectives
+x
+xX
+Xx
+x
+C. Entry skills
+1. Described
+x
+xX
+xX
+x
+2. Sample items
+Xx
+Xx
+Xx
+xX
+II. Information Presentation
+A. Organizational structures
+1. Headings
+x
+x
+x
+x
+ve
+BC
+2. Tables and illustrations
+xX
+xX
+xX
+xX
+xX
+x
+B. Elaborations
+1. Analogies/synonyms
+x
+xX
+xX
+xX
+2. Prompts to imagine/consider
+Xx
+X
+x
+Xx
+3. Examples and nonexamples
+x
+Xx
+xX
+x
+xX
+4. Relevant characteristics of examples
+X
+x
+».4
+Xx
+5. Summaries/reviews
+x
+xX
+xX
+x
+xX
+Il. Learner Participation
+A. Relevant practice
+Xx
+Xx
+x
+x
+x
+x
+B. Feedback
+1. Answers
+x
+Xx
+Xx
+x
+Xx
+x
+2. Example solutions
+x
+x
+x
+xX
+3. Common errors and mistakes
+X
+x
+x
+Xx
+IV. Follow-Through Activities
+A. Memory aids
+Xx
+Xx
+x
+X
+B. Transfer strategy
+Xx
+xX
+x
+x
+TOTALS
+ye
+INE
+17
+17
+6
+4
+A summary row is included at the bottom of the checklist to tally the number of
+positive responses given for each set of materials. Comparing the candidate materi-
+als in this way (Tables 12.4 through 12.7), you can begin to make recommendations
+about which set of materials appears to be most promising for the organization.
+Form for Utility and Feasibility Analysis: Expert Judgment
+Table 12.8 contains a form for summarizing and comparing expert judges’ percep-
+tions of the utility of the candidate materials. The elements to be judged for each set
+of materials are listed in the left-hand column, and space for noting the characteris-
+tics of each set of materials is included in subsequent columns. The particular ele-
+ments you choose
+to compare across
+sets of materials will depend on the
+organization’s stated needs and resources. The information you record about each set
+of materials will tend to be descriptive rather than a check indicating the presence or
+absence of an element or a rating of the quality of the element.
+Form for Current Users’ Analysis
+Information collected about competing materials from current users is similar to that
+collected during a field trial. The difference is that most of these data are attitudinal
+rather than performance-based. Table 12.9 contains a summary of the types of in-
+formation you may wish to gather from users.
+The factors to consider are again listed in the left-hand column. The evaluator
+response format you use will differ from the previous ones for this data-gathering
+
+Examples
+337
+table
+Form for Documenting and Comparing the Utility of Competing Materials
+tb?
+desk
+Candidate 1
+Candidate 2
+USERS’
+USERS’
+Feasibility Questions
+MATERIALS
+SATISF.
+MATERIALS
+—_SATISF.
+ETC.
+I. Characteristics of materials
+Yes
+No
+Yes
+No_
+Yes
+No
+Yes
+No
+A. Do materials contain:
+1. Learner guides/syllabi?
+ee Pane ee) Ce lt ie 2s i SO
+2. Instructor’s manual?
+A
+aR
+eae ee SP
+a
+Re eh -
+Se
+3. Test items or item bank?
+pute A RN eee Se” eM ey,
+Sn Ch
+ere,
+B. Can the materials be:
+4. Individually paced?
+ee
+ye a
+ee ee a ee Se ee
+5. Group paced?
+ea
+pene oe PS ke eta,
+-aF ek
+es
+6. Used in a traditional classroom?
+es
+ee eS
+7. Used in a learning center?
+eee
+ee Pe he ea
+ee aay at Fle
+8. Used at home or in library?
+eG
+Pee EP EL
+Beets a es Ga
+ee
+C. Do the materials require:
+9. Special instructor capabilities?
+cy is Es a
+SS oe
+EER
+peer
+ears |b
+LS.
+10. Special equipment?
+a Ey 5 Ee i ER RE
+ee ee ee
+kB
+11. Special environments?
+SEE Re ee US BE. A eae,
+ee)
+ahs RE SES
+D. How long does it typically take to:
+12. Complete one study session?
+ee
+ee ee
+tee Cs
+ee eee
+13. Complete one unit?
+eae A
+eee Fp
+ered 1.
+en eerae 5)
+SR nes
+eee
+14. Complete the instruction?
+Seti
+eee es 6
+ee eee
+15. Complete the test?
+Eero
+NS ee ag ee ee eee
+E. (Current users’ opinions)
+Do the materials lead to:
+16. Expected achievement level?
+peleseeh,.
+ear Pee Ge
+sles §,
+Meare
+Se, eT
+17. Expected attitude and motivation?
+ee a ys
+Pe a ee
+19. Accomplished goals and mission?
+cee
+er gee ee aa a
+es ee
+peees
+EF. Costs
+hae a De ee Je
+Information Gathered from Current Users of the Materials
+sh
+Candidate 1
+Candidate 2
+Candidate 3
+USER1
+USER2
+USER1
+USER2
+USER1
+USER2
+. Instructional needs for which materials are
+used?
+. Entry skills of target learners?
+. Characteristics of target learners?
+. Achievement level of learners on pretests?
+. Achievement level of learners on posttests?
+. Achievement of learners in the performance
+context?
+. Attitudes of learners about materials?
+. Setting in which materials are used?
+. Current satisfaction with materials?
+. Plans for continuing use of materials?
+an
+£
+©
+oonaon
+activity. You will need space to record the opinions of multiple users for each set of
+materials. Space for the responses for two users of each set of materials is included
+on the form in Table 12.9.
+The reader will note that there is no Case Study: Group Leadership Training sec-
+tion in this chapter. The training program completed as part of the group leadership
+
+338
+Chapter12 Designing and Conducting Summative Evaluations
+project would be a one-of-a-kind product for the Neighborhood Watch context, and
+thus would not be a candidate for any logical comparative analysis. The case study
+did, however, assume
+grant funding from the state
+to develop training for
+Neighborhood Crime Watch leaders, and most grants of this type would include re-
+quirements for project evaluation and reporting. One of the purposes for such an eval-
+uation requirement would undoubtedly be documentation of the effectiveness of the
+training program. Summative evaluation methodology would be required, but lack-
+ing comparative analyses, would largely take the form of extended field trials within
+geographical locations and among trainee populations that were representative of
+training that occurred throughout the state. Evaluation procedures, therefore, would
+be similar to the field trial methodology described in Chapter 11.
+Summative evaluations are conducted to make deci-
+sions about whether to maintain or adopt instruction.
+The primary evaluator in a summative evaluation is
+rarely the designer or developer of the instruction; the
+evaluator is frequently unfamiliar with the materials,
+the organization requesting the evaluation, or the set-
+ting in which the materials are evaluated. Such eval-
+uators are referred to as external evaluators; these
+evaluators are preferred for summative evaluations
+because they have no personal investment in the in-
+struction and are likely to be more objective about the
+strengths and weaknesses of the instruction.
+Instructional designers make excellent summa-
+tive evaluators because of their understanding of the
+instructional design process, the characteristics of
+well-designed instruction, and the criteria for evalu-
+ating instruction. These skills provide them with the
+expertise for designing and conducting the expert
+judgment as well as the field trial phases of the sum-
+mative evaluation.
+The design of the expert judgment phase of sum-
+mative evaluation is anchored in the model for sys-
+tematically designing instruction. Similar to initially
+designing instruction, the materials evaluator begins
+by judging the congruence between the instructional
+needs of an organization and the goals for candidate
+instructional materials. Inappropriate materials are
+rejected, and promising materials are further evalu-
+ated. Next, the completeness and accuracy of the con-
+tent presented in the materials are evaluated. The
+standard for this evaluation is an instructional goal
+analysis with required subordinate skills. Content ex-
+perts are involved in either producing or verifying the
+quality of the skills diagram. Again, inappropriate
+materials are rejected, and promising materials are
+further evaluated. These materials are then evaluated
+for the quality of their instructional strategies, their util-
+ity, and their influence on current users. Materials
+that appear sound following these evaluation activi-
+ties are then subjected to a field trial.
+During the field trial phase, the instruction is
+evaluated for its effectiveness with the target group in
+the intended setting. Following the evaluation, both
+the strengths and the weaknesses of the instruction
+are documented in the areas of learner performance
+and attitudes, instructor attitudes, and implementa-
+tion requirements. The report should be designed and
+written with the readers’ needs in mind.
+RUBRIC FOR EVALUATING SUMMATIVE EVALUATIONS
+The following is a rubric designers can use to review summative evaluation procedures. The evaluation should
+include the expert judgment analysis (if one was conducted), the field trial phase of the evaluation, and an ex-
+amination of the final evaluation report submitted to the organization.
+Designer note: If an element is not relevant for your project, mark NA in the No column.
+No
+Some _ Yes
+A. Expert Judgment Phase
+Are the following analyses included:
+1. Congruency (instructional goals, organizational needs, and resources)?
+2. Content analysis (complete, accurate, and current)?
+3. Design analysis (instructional strategy and motivation)?
+
+Feedback
+339
+No
+Some
+4. Feasibility analysis (materials convenient, durable, cost-effective, appropriately paced, and
+acceptable to learners)?
+5. Current user (target learners achievement/attitudes, instructors’ skills/attitudes, resources,
+materials feasibility, problems, and plans)?
+6. Clear data summaries and analyses in report to organization?
+B. Field Trial Phase (Outcomes Analysis)
+instructional impact:
+Are the following areas examined for their
+. Learners’ achievement and attitudes?
+. Transfer of skills to performance context?
+. Organization better meeting mission and goals?
+. Management attitudes concerning utility, feasibility, and resources?
+. Instructors needed and training required?
+. Procedures needed (equipment, personnel, facilities, schedules)?
+. Data summaries and descriptions in a summary report?
+NOP
+WH
+C. Reports to Organization
+Do reports contain clear:
+1. Descriptions of evaluation procedures used?
+2. Data summaries?
+3. Impact analysis and conclusions?
+D. Other
+iF
+2.
+PRACTICE
+Name two different types of analyses conducted
+during the second phase of a summative evalua-
+tion and the procedures used to collect informa-
+tion for each type.
+Contrast the purposes for formative and summa-
+tive evaluations.
+1. What is the main purpose of a summative
+6.
+evaluation?
+2. What are the two main phases of a summative
+evaluation?
+3. Why is the first phase of a summative evaluation
+7.
+often necessary?
+4.
+Name five different types of analyses conducted
+8.
+Contrast the position of the evaluator in forma-
+during the first phase of a summative evaluation
+and the types of instruments used to collect the
+information.
+What is the main decision made following the sec-
+ond phase of a summative evaluation?
+tive and summative evaluations.
+Contrast the final products of formative and sum-
+mative evaluations.
+FEEDBACK
+. Purpose: to document the strengths and weak-
+nesses of instruction
+. Phases: expert judgment and field trial
+. Expert judgment: to determine the potential of
+candidate instruction for meeting the needs of the
+organization
+. Types of analyses conducted during expert judg-
+ment phase:
+¢ Congruence analysis—information summary
+form
+e Content analysis—product checklist or rating
+scale
+e Design analysis—product checklist or rating
+scale
+¢ Utility and feasibility analysis—information
+summary form, product checklist, or rating scale
+e Current users’ analysis—information sum-
+mary form, product checklist, or rating scale
+. Field trial: to document the effectiveness of in-
+struction with target learners in the intended
+setting
+
+340
+Chapter12 Designing and Conducting Summative Evaluations
+6. Types of analyses conducted during the field trial:
+¢ Outcomes analysis (instructional impact on
+learner, job, organization)—criterion-referenced
+tests, attitude questionnaires, interviews, ob-
+servations, company records
+e Management analysis (attitudes satisfactory,
+implementation feasible, costs reasonable?)—
+questionnaire, interview, observation, company
+records
+7. Purpose:
+e Formative evaluation: To collect data in order
+to revise instruction
+e Summative evaluation: To collect data in order
+to document the strengths and weaknesses of
+the instruction
+Alexander, M. E., & Christoffersen, J. (2006). The total
+evaluation
+process:
+Shifting
+the mental
+model.
+Performance Improvement, 45(7), 23-28. The authors
+argue for establishing return on investment consider-
+ations during initial performance analysis work and
+then addressing considerations throughout design, de-
+velopment, and implementation.
+Campbell, P. B., Perlman, L. K., & Hadley, E. N. (2003).
+Recommendations and voices from the field: Thoughts
+from the CLASS summative evaluation. In R. Bruning,
+C. A. Horn, & L. M. PytlikZillig (Eds.), Web-based
+learning: What do we know? Where do we go? Greenwich,
+CT: Information Age Publishing. Focus on learner per-
+spectives in web-based instruction.
+Carey, L. M., & Dick, W. (1991). Summative evaluation.
+In L. J. Briggs, K. L. Gustafson, & M. H. Tillman (Eds.),
+Instructional
+design: Principles and applications.
+Englewood
+Cliffs,
+NJ:
+Educational
+Technology
+Publications. Summary of summative evaluation
+procedures.
+Cronbach, L., & Associates. (1980). Toward reform of pro-
+gram evaluation. San Francisco: Jossey-Bass. This book
+takes the position that the evaluator serves in a sup-
+portive role in the instructional design process.
+Draper, S. W. (1997). The prospects for summative eval-
+uation of CAI in HE. Association of Learning Technology
+Journal, 5(1), 33-39. Draper describes the utility of
+summative evaluation and some strategies for evaluat-
+ing instructional software for computer assisted learn-
+ing. His article can be accessed at the following web
+address: www.psy.gla.ac.uk/~ steve/summ.html.
+__ REFERENCES AND RECOMMENDED READINGS
+8. Evaluator Position:
+e Formative evaluation: Evaluators are typically
+designers with a personal investment in the
+improvement of the instruction
+¢ Summative evaluation: Evaluators are external
+personnel who can objectively evaluate the
+quality of instruction produced by others
+9, Final Products:
+¢ Formative evaluation: Prescriptions for the
+revision of materials and revised materials
+e Summative evaluation: An evaluation report for
+decision makers that documents the purpose,
+procedures, results, and recommendations from
+the study
+Fitzpatrick, J. L., Sanders, J. R., & Worthen, B. R. (2004).
+Program evaluation: Alternative approaches & practical
+guidelines (3rd ed.). Boston: Allyn & Bacon. Standards-
+and procedures-oriented, the focus of the text is pro-
+gram rather than instructional materials evaluation, al-
+though transfers can be made.
+Gagné, R. M., Wager, W. W., Golas, K. C., & Keller, J. M.
+(2004). Principles of instructional design (5th ed.).
+Belmont, CA: Wadsworth/Thomson Learning. This
+test includes a brief description of the summative eval-
+uation process from the instructional designer’s point
+of view.
+Keller, J. M. (1987). The systematic process of motiva-
+tional design. Performance and Instruction, 26(9), 1-8.
+Focus on attention, relevance, confidence, and satis-
+faction from learners’ perspective.
+Kirkpatrick, D. L. (2006). Evaluating training programs:
+The four levels (3rd ed.). San Francisco: Berrett-Koehler.
+In Kirkpatrick’s model, evaluation is the 10th of 10 steps
+that resemble the Dick & Carey ID process. The four
+levels of evaluation are reaction, learning, behavior, and
+results. The third edition describes the levels, includes
+considerations for e-learning and transfer of learning,
+discusses a fictitious model case, and provides case stud-
+ies of a wide range of successful applications.
+Morrison, G. R., Ross, S. M., & Kemp, J. E. (2007).
+Designing effective instruction (5th ed.). Hoboken, NJ:
+Wiley. This edition covers designs, data display’s, and
+interpretations for summative evaluation.
+Phillips, J. J. (14997). Handbook of training evaluation and
+measurement methods (3rd ed.). Houston, TX: Gulf
+
+Publishing. Includes procedures for data management
+and has several chapters on analysis of return on train-
+ing investment.
+Phillips,
+J. J.; & Stone, R. D. (2002). How to measure train-
+ing results: A practical guide to tracking the six key indi-
+cators. New York: McGraw-Hill. Data analysis for
+relating six types of measures to an organization’s bot-
+tom line and strategic goals.
+Smith, M. E., & Brandenburg, D. (1991). Summative eval-
+uation. Performance Improvement Quarterly, 4(2),
+35-58. Summary of summative evaluation issues.
+Stake, R. E. (2004). Standards-hased and responsive eval-
+uation. Thousand Oaks, CA: Sage Publications. Design,
+References and Recommended Readings
+341
+conduct, synthesis, and interpretation in evaluation
+studies. Also addresses ethics in evaluation.
+Stufflebeam, D. L. (2001). Evaluation models: New direc-
+tions for evaluation.
+San Francisco: Jossey-Bass.
+Reviews twenty-two evaluation models. Stufflebeam’s
+CIPP model is the one now predominantly used in ed-
+ucational evaluation.
+Stufflebeam, D. L., & Shinkfield, A. J. (2007). Evaluation
+theories, models, and applications.
+San Francisco:
+Jossey-Bass. A comprehensive evaluation resource that
+includes application of the Joint Committee Program
+Evaluation Standards to implementations.
+
+ine |
+?
+‘ x
+=
+min,
+-
+=
+,
+’
+oa
+Bis,
+d
+i
+pf
+:
+a
+i)
+»
+5
+{Pes
+.
+‘
+i
+:
+ie lay i
+aa
+@
+°
+'
+2. peer Tyee eee
+:
+os
+:
+’
+age? «
+eg pf
+‘oe
+"
+-
+7
+>
+7 pS
+a
+a
+;
+-
+=
+a
+-
+Fadch ey
+r
+:
+oy
+irs
+es _
+- i>
+7
+®
+>
+ae
+.
+5. ew
+ae
+7 : rs
+|
+>>
+4
+% sy bn ' 7
+4
+;
+a
+:
+and Pas
+ee
+aro
+2%
+a a
+oar,
+o¢
+Ait aiing
+i
+a
+D
+TG
+is
+7
+_
+apy
+sag
+
+APPENDIXES
+MM readers of this textbook are educators using this book as a resource for de-
+veloping their own instruction. The examples in this section relate to school
+curriculum to aid in applying the Dick and Carey Model to school learning. We thought
+it would be helpful for all readers to see abbreviated example products from each step
+in the design model collected together in one place. It should benefit those of you who
+are required to document your design process and develop materials as a course pro-
+ject. The following list will help you locate materials in the Appendixes.
+Appendix A
+Appendix B
+Appendix C
+Appendix D
+Appendix E
+Appendix F
+Appendix G
+Appendix H
+Appendix |
+Appendix J
+Appendix K
+Appendix L
+Appendix M
+Design Decisions from Front-End Analysis and Instructional Goal
+for Writing Composition
+Goal Analysis of the Instructional Goal on Writing Composition
+Hierarchical Analysis of Declarative Sentence Portion of Writing
+Composition Goal with Entry Skill Lines
+Analysis of Learner Characteristics, Performance Context, and
+Learning Context
+Design Evaluation Chart for Subordinate Skills, Performance
+Objectives, and Parallel Test Items
+Instructional Strategy for Cognitive Instruction: The Objective
+Sequence and Clusters, Preinstructional Activities, and
+Assessment Activities
+Instructional Strategy for Content Presentation, Student
+Participation, and Lesson Time Allocation Based on the
+Strategy
+Plans for a Constructivist Learning Environment
+Session 1: Motivational Materials, Unit Objectives, and
+Assessment for Entry Skills
+Note: The case study progresses from this point with only direct
+instruction to illustrate creation of materials rather than
+prescriptions for teacher-led or interactive teacher-student learning.
+These latter two formats of instruction cannot be illustrated in this
+medium. We recommend that designers begin with direct instruction
+that requires them to be responsible for all aspects of the instruction
+created.
+Session 2: Pretest: Writing Newsletter Article and Using Rubric to
+Evaluate Article
+Session 3: Pretest and Instruction in Subordinate Skills 5.6
+through 5.11
+Group’s and Individual’s Achievement of Objectives and Attitudes
+about Instruction
+Materials Revision Matrix Analysis
+—
+343
+
+344
+AppendixA
+Appendix A
+Design Decisions from Front-End Analysis and
+Instructional Goal for Writing Composition
+Front-End Analysis
+Design Decisions
+I.
+ite
+II.
+VI.
+Vi.
+Needs Assessment
+Instructional goal and
+relationship to needs
+Clarifying the instructional
+goal
+. General description of the
+intended learners
+General description of the
+performance context
+General description of the
+learning context, if different
+Description of any tools the
+learners will need to accomplish
+the goals
+During a middle school faculty meeting called to discuss problems of students’
+written composition, teachers decided to conduct a needs assessment study. Each
+teacher assigned a short essay for his or her students to be written on a common
+topic. A newly formed evaluation team of teachers from across the school district
+reviewed the themes to identify possible common problems. They reported that
+students typically use one type of sentence—namely, simple declarative sentences—
+to communicate their thoughts rather than varying their sentence structure by
+purpose or complexity. Additionally, punctuation other than periods and commas
+was absent from students’ work, and commas were rare.
+Teachers decided to design special instruction that focused students on
+e Writing a variety of sentence types based on sentence purpose
+¢ Writing using a variety of sentence structures that vary in complexity
+e Using a variety of punctuation to match sentence type and complexity
+Through instruction focused directly on the problems identified in the needs
+assessment, they hoped to change the current pattern of simplistic similarity found
+in students’ compositions.
+They decided to create two units of instruction with the following goals. In written
+composition, students will
+1. Use a variety of sentence types and accompanying punctuation based on the
+purpose and mood of the sentence
+2. Use a variety of sentence types and accompanying punctuation based on the
+complexity or structure of the sentence
+The composition units with their special emphasis on sentence variety were judged
+most appropriate for sixth-grade classes that contain students presently achieving
+at average and above-average levels of language expression. These groups will be
+very heterogeneous in their current writing skill; therefore, instruction on writing
+sentence types as well as on using sentence types in compositions should be
+included in the materials.
+The performance context is the school regardless of the subject area, any
+community group or organization where students may need to produce written
+work, and jobs they may have that require it.
+The learning context is the school classroom and web-based instruction that can be
+accessed by students in the classroom, in the school media center/library, and at
+home.
+Students will need a personal computer with word processing to practice their
+writing skills, and they will need an instructional system (such as Blackboard) that
+delivers and manages instruction and assessments. Personal computers were
+loaned to all sixth-grade students in the district at the beginning of the year. Most
+schools in the district have wireless Internet connections within the upper grades
+classrooms, the learning center/libraries, and the teachers’ workrooms. The district
+also has acquired Blackboard to enhance instruction within the schools and
+support student access to instruction from home.
+
+AppendixB
+345
+Appendix B_
+Goal Analysis of the Instructional Goal on Writing
+Composition
+Select main
+Select order
+points to be
+for main points
+included
+to be
+presented
+(outline form)
+4
+Select idea or
+Determine
+topic
+length/scope
+of story
+Prescribe best
+Prescribe best
+Write draft of
+sentence types
+sentence types
+story using
+to introduce/
+for transition
+outline and
+develop each
+between main
+sentence type
+main point
+points
+prescriptions
+5
+6
+vA
+buns cas ence webnecnounddusccccecconcedsdeccwccclcocncensucvedcccnescbuaccscwsdscanaugeessceeednacutswanveahJccessvensiuucscnssceccenvosecassecsensieed
+Prepare final
+Is draft of story
+copy of story
+satisfactory?
+)
+
+346
+Appendix C
+Hierarchical Analysis of Declarative Sentence Portion
+of Writing Composition Goal with Entry Skill Lines
+Appendix C
+Nn
+|<
+Prescribe best
+sentence types to
+introduce/develop
+each main point
+5
+A
+Select best sentence type to convey
+specified mood or emphasis
+5.32
+|
+Write a declarative
+sentence using
+correct closing
+punctuation
+Sail
+Recognize a
+declarative sentence
+with correct closing
+punctuation
+5.10
+Select the
+punctuation to close a
+declarative sentence
+5.9
+Classify a complete
+sentence asa
+declarative sentence
+5.7
+Classify complete and
+incomplete sentences
+Classify subjects and
+predicates in
+sentences
+5.3
+Write an exclamatory
+sentence using
+Write an interrogative
+sentence using
+correct punctuation
+Write an imperative
+sentence using
+correct punctuation
+correct punctuation
+5.17
+5.24
+5.31
+State rule that periods
+are used to close
+declarative sentences
+5.8
+State the purpose of
+a declarative
+sentence: to convey
+information
+5.6
+Entry skill line for target group
+State that a complete
+sentence includes
+both a subject and a
+predicate
+5.4
+Define a predicate:
+says something about
+a topic
+
+Appendixb
+347
+Appendix D
+Analysis of Learner Characteristics, Performance
+Learner Characteristics for Sixth-Grade Students in Writing Instruction
+Information
+Categories
+I. Abilities
+A. Entry skills
+B. Prior knowledge of
+topic area
+C. Educational and
+ability levels
+D. General learning
+preferences
+Il. Attitudes
+A. Attitudes toward
+content
+B. Attitudes toward
+potential delivery
+system
+C. Motivation for
+instruction
+(ARCS)
+D. Attitudes toward
+training
+organization
+Ill. General group
+characteristics
+Context, and Learning Context
+Data Sources
+Needs assessment data from
+students’ writing tests
+Interviews with teachers
+Needs assessment data from
+students’ writing tests
+Interviews with teachers
+Permanent records
+Interviews with teachers
+Interviews with teachers and
+students
+Interviews with teachers and
+tryout students
+Interviews with teachers and
+tryout students
+Interviews with teachers and
+students
+Interviews with teachers and
+students
+Overall impressions
+Learner Characteristics
+Students tend
+¢ To write using simple, declarative sentences
+¢ To use only periods and commas to punctuate their work
+Students have completed five grades in school in which sentence
+types, structure, and punctuation have been covered in regular
+instruction.
+Students in the group are average and above average in their
+abilities (e.g., stanines 4-9 and percentile scores 27-99),
+Teachers indicate that all students in the group are very capable
+of learning and rehearsing the writing skills,
+Students enjoy working with the computer and enjoy learner
+participation activities. They like working in class rather than
+being asked to complete large writing assignments as
+homework.
+Teachers report that students vary widely in their receptivity to
+writing instruction and their willingness to practice their
+writing in journals and other writing assignments,
+Students interviewed verified this diverse opinion. For some it
+was their favorite subject, whereas for others it was their least
+favorite and a chore.
+Teachers believe that the web-based instruction as well as the
+laptops students have for their writing assignments will be
+good motivators for students, ‘They also think that an
+additional motivator or “hook” will be needed to motivate all
+of the students.
+Students want to be selected for the new writing program to gain
+access to computers in the classroom,
+Students expect to pay attention to the computer.
+Most would like to write better (some said faster).
+They think they can learn to use sentence variety.
+Some think that learning to write better would make others
+respect them more.
+Teachers again indicate a diverse group with some students well
+motivated and others not motivated at all.
+Varied perceptions of the effectiveness of the teachers and
+school. Most students are very positive while some appear
+negative and disgruntled with both school and teachers.
+Group very heterogeneous in achievement and motivation,
+All in group can learn and improve their writing skills,
+Students need a writing vehicle (story, etc.), that is motivational
+and that will enable students to learn skills and practice in
+short rather than long writing assignments.
+
+348
+Appendix D
+Performance and Learning Contexts for Writing Composition
+Reader note: In this school, the learning and performance contexts are the same so no separate analysis of the performance
+context is required.
+Performance Site Characteristics
+Information
+Categories
+Data Sources
+1. Managerial/
+Interviews with:
+supervisory
+Principals
+support
+Teachers
+Parents
+2. Physical aspects
+Interviews with:
+of the site
+Students
+Teachers
+Media/library center
+directors
+Parents
+District director,
+Learning Support
+Center
+3. Social and
+Interviews with:
+learning aspects
+Students
+of site
+Teachers
+Media/library center
+directors
+4. A description of any
+tools the learners
+will have to
+accomplish the goals
+All are pleased with the use of computer-based, individualized
+instruction and the word processors as part of an overall program
+to improve students’ writing skills.
+The principal has suggested creating a sixth-grade newsletter as a
+motivational tool and an outlet for students’ writings, as long as all
+sixth graders are allowed to participate. She also suggested that the
+“newsletter” be distributed via the Blackboard system, perhaps as
+an “organization” space, thereby eliminating the costs of printing
+and distribution and initiating a “green” activity for the school.
+Parents are pleased with the new emphasis on writing, and they are
+willing to support their children’s and the school’s efforts.
+The PTA has agreed to fund a sixth-grade newspaper if articles are
+written by sixth graders but available to all grades in the school
+(supporting reading and writing).
+The leadership can be described as very positive and supportive of
+the planned writing initiative.
+All sixth-grade students were loaned personal computers at the
+beginning of the year. About 90 percent of the computers are working at
+any one time.
+Schools within the district, including the classrooms and learning
+centers, are wireless.
+The district Learning Support Center provides the Blackboard
+teaching/learning system to teachers and students throughout the
+district and provides regularly scheduled training for teachers in
+using the system and managing students receiving instruction
+through the system. Teachers are expected to teach their students
+how to use their computers, how to access the instructional
+system, and how to use the system. They are also expected to
+support students and provide elaboration when necessary.
+Students can work individually in Blackboard to access the direct
+instruction using their laptops. They can access the instruction
+from their classrooms, the media/library centers, and from home
+if they have a computer and Internet access. The direct instruction
+will provide
+¢ Preinstructional information including motivational material,
+performance objectives, and information about prerequisites
+¢ Presentation with examples and nonexamples
+¢ Rehearsal with feedback
+e Assessment to check whether students have acquired the skills
+at least at a basic level
+Laptops (personal or school loaned)
+eS
+eee
+eee
+
+AppendixE
+349
+AppendixE
+Design Evaluation Chart for Subordinate Skills,
+Performance Objectives, and Parallel Test Items
+Instructional Goal:
+In written composition, students will (1) use a variety of sentence types and
+accompanying punctuation based on the purpose and mood of the sentence and (2) use a variety of
+sentence types and accompanying punctuation based on the complexity or structure of the sentence.
+Terminal Objective:
+In written composition, use a variety of sentence types and accompanying
+punctuation based on the purpose, mood, and complexity of the sentence. Sentences will be judged on
+format for sentence type, punctuation, sentence type by sentence purpose, and sentence variety within
+paragraphs.
+Parallel Test Item:
+Write a one-page description or story that includes different kinds of sentences to
+hold your readers’ interest. In your story, remember to use
+1. At least two of each of the following types of sentences: declarative, interrogative, imperative, and
+exclamatory
+2. Only complete sentences
+3. Correct punctuation based on the type of sentence and mood
+4. The best type of sentences to convey the idea you wish
+Subordinate Skills
+5.1 Define subject.
+Performance Objectives
+5.1 Given the term subject,
+define the term by purpose.
+Parallel Test Items
+if Define the subject part of a sentence.
+2. What does the subject part of a sentence do? The subject
+O Shows the sentence is beginning
+O Is capitalized
+O Shows action
+O Names the topic
+5.2 Define predicate.
+5.2 Given the term predicate,
+1. Define the predicate part of a sentence.
+define the term. The
+2. What does the predicate part of a sentence do? The predicate
+definition must include that
+tells something about the
+the predicate says something
+O Subject
+about the subject or topic.
+O Verb
+O Adjectives
+O Prepositions
+5.3 Classify subjects
+5.3 Given several complete
+1. Is the subject or the predicate underlined in these sentences?
+and predicates in
+simple declarative sentences,
+If neither is underlined, choose Neither.
+complete sentences.
+locate all the subjects and
+a. The carnival was a roaring success.
+predicates.
+O Subject
+O Predicate
+O Neither
+b. The soccer team was victorious this season.
+O Subject
+O Predicate
+O Neither
+c. Susan got an after-school job weeding flower beds.
+O Subject
+O Predicate
+O Neither
+5.4 State that a
+5.4 Given the term complete
+1. A complete sentence contains both a(n)
+and a(n)
+complete statement
+sentence, define the concept.
+'
+includes both a
+The definition must name
+2. What is a complete sentence? A complete sentence contains
+subject and a
+both the subject and the
+a
+2
+predicate.
+predicate.
+O A subject
+OA
+predicate
+O Neither a subject nor a predicate
+O Both a subject and a predicate
+continued
+
+350
+Appendix e
+Subordinate Skills
+Performance Objectives
+Parallel Test Items
+5.5 Classify complete
+5.5.1 Given several complete
+1. Are these sentences complete or incomplete?
+and incomplete
+and incomplete declarative
+a. John closely followed the directions.
+sentences.
+sentences, locate all those
+O Complete
+O Incomplete
+that are complete.
+b. The team that was most excited.
+5.6 State the purpose
+of a declarative
+sentence.
+5.7 Classify a
+complete sentence as
+a declarative
+sentence.
+5.8 State that periods
+are used to close
+declarative
+sentences.
+5.9 Select the
+punctuation used to
+close a declarative
+sentence.
+O Complete
+O Incomplete
+c. The dog sled bumped over the frozen land.
+O Complete
+O Incomplete
+d. Found the lost friends happy to see her.
+O Complete
+O Incomplete
+5.5.2 Given several complete
+2. Are these sentences missing a subject or a predicate? If they
+and incomplete declarative
+have both a subject and predicate, mark Have both.
+sentences, locate all missing
+a. John closely followed the directions.
+subjects and missing
+O Subject
+O Predicate
+O Have both
+predicates.
+b. The team that was most excited.
+O Subject
+O Predicate
+O Have both
+c. The dog sled bumped over the frozen land.
+O Subject
+O Predicate
+O Have both
+d. Found the lost friends happy to see her.
+O Subject
+O Predicate
+O Have both
+5.6 Given the terms
+1. The purpose of a declarative sentence is to
+declarative sentence and
+;
+purpose, state the purpose of
+2. What purpose does a declarative sentence serve? A declarative
+a declarative sentence. The
+sentence
+something.
+purpose should include to
+O Tells
+convey/tell information.
+O Asks
+O Commands
+O Exclaims
+5.7 Given several complete
+1. Tell whether these sentences are declarative.
+simple sentences that include
+a. Are you hungry
+declarative, interrogative,
+O Declarative
+O Not Declarative
+and exclamatory sentences
+b. Put down your pencils please
+that are correctly or
+O Declarative
+O Not Declarative
+incorrectly closed using a
+c. The woods looked quiet and peaceful
+period, locate all those that
+O Declarative
+O Not Declarative
+are declarative.
+d. Wow, look at that huge fire
+O Declarative
+O Not Declarative
+5.8 Given the terms
+1. The closing punctuation used with a declarative sentence is
+declarative sentence and
+called a
+;
+closing punctuation, name the
+2. Declarative sentences are closed using what punctuation
+period as the closing
+mark?
+punctuation.
+O Quotation mark
+O Exclamation point
+O Question mark
+O Period
+5.9 Given illustrations of a
+1. Circle the closing punctuation used to end a declarative
+period, comma, exclamation
+sentence.
+point, and question mark
+ee
+aS
+and the terms declarative
+2. Which one of the following punctuation marks is used to end
+sentence and closing
+a declarative sentence?
+punctuation, select the
+ON
+Or
+kh
+NOy
+STO
+Ree
+vay
+©
+period.
+
+Subordinate Skills
+5.10 Recognize a
+declarative sentence
+with correct closing
+punctuation.
+5.11 Write
+declarative sentences
+with correct closing
+punctuation.
+Performance Objectives
+5.10 Given several simple
+declarative sentences with
+correct and incorrect
+punctuation, select all the
+declarative sentences with
+correct closing punctuation.
+5.11 Write declarative
+sentences on: (1) selected
+topics and (2) topics of
+student choice. Sentences
+must be complete and closed
+with a period.
+Appendixe
+351
+Parallel Test Items
+1. Which of these sentences have the correct ending punctuation
+mark?
+a. John likes to read space stories?
+O Correct
+O Incorrect
+b. I ride two miles to school on the bus.
+O Correct O Incorrect
+c. Sometimes I go skate boarding!
+O Correct O Incorrect
+. Write five declarative sentences that describe today’s school
+assembly.
+Choose an event that happened in our class during the last
+two weeks. Write five declarative sentences about the event
+that could be used in a “news” story.
+
+352
+Appendix F
+Appendix F_
+Instructional Strategy for Cognitive Instruction:
+The Objective Sequence and Clusters, Preinstructional
+Activities, and Assessment Activities
+Objective Sequence and Clusters
+Six lessons (each column below) with objectives clustered by lesson and sequenced within and across
+lessons. Allow one hour for each lesson
+1
+2
+3
+4
+5
+6
+5.6
+512
+5.18
+D209
+Sil
+2.32
+Sail
+Sills)
+aay)
+5.26
+On
+5.8
+5.14
+220
+Sade
+5.24
+Se)
+Sls)
+Seal
+5.28
+al
+5.10
+5.16
+O22
+3.29
+Sollil
+Sy ail
+3:20
+Bye)
+5.24
+Syaa)!!
+Preinstructional Activities
+Motivation
+1. Learning Environment: The class will begin a school newsletter to be distributed throughout the
+school and perhaps the district using the district’s Blackboard organization site. Sixth-grade students
+will plan for and manage the newsletter, and they will write the articles for it.
+2. Writing Different Types of Sentences: A newsletter article will be used as an introduction. It will
+be on a topic of high interest to sixth graders, and it will contain all four sentence types to illustrate
+the point of variety and increased interest of the article through varying sentence type.
+Objectives
+Each of the four types of sentences in the sample story will be highlighted and described in the intro-
+duction. The purpose of the unit, learning to write stories that contain a variety of sentence types, will
+be included.
+Entry Skills
+1. Newsletter: Students will be reminded of the classes’ problem-solving steps applied on previous as-
+signments and use them for planning and developing the newsletter (clarify problem, look for so-
+lutions, try out and refine solutions, and monitor effectiveness).
+2. Writing: Since there are several entry skills noted in the instructional analysis, a test including en-
+try skills will be developed and administered to determine whether students have the required pre-
+requisite skills.
+Assessment
+Entry Skills
+The test will be short and consist of items covering skills 5.1, 5.2, 5.3, 5.4, and 5.5. If some learners do
+not have the prerequisites, then they will be directed to instruction for them as the first lesson (indi-
+vidualized through Blackboard). The assessment will be developed and administered through Blackboard.
+Pretest
+The pretest will have two parts. Students will be asked to write a short newsletter article using the four
+types of sentences, and their articles will be assessed using a scoring rubric. Each lesson (e.g., declara-
+tive sentences) will also have an objective test within Blackboard that is administered just prior to the
+lesson, and it will include only the subskills for that lesson.
+This assessment can eventually function as
+
+AppendixF
+353
+a branching mechanism for students who have previously mastered the skills. This test will be referred
+to using terms such as recap or review in directions to students.
+Embedded Tests
+An embedded test will be administered immediately following each lesson, and it will cover the subor-
+dinate skills from the lesson. These tests will be used to diagnose problems students may be having with
+these subordinate skills, and they will eventually become practice or rehearsal with feedback. In dis-
+cussions with students, these assessments will also be referred to using terms such as recap or review in
+directions to students.
+Posttests
+Students will be administered two forms of posttests. One will be administered after instruction is com-
+pleted for the unit, it will be objective in format, and it will enable checking whether students have the
+basic skills mastered. The second will be an alternative assessment format in the form of a newsletter
+article (monitor effectiveness step from problem-solving strategy). The instructor, young author, and
+young colleagues will review the article(s) and provide (1) praise for validation and (2) suggestions for
+improvement for each student. This particular review will focus on the use of the four sentence types.
+The article assessment will occur many times over the year and focus on a variety of writing skills (e.¢.,
+paragraphs, complex sentences, transition, sequence, elaboration, narratives, various sentence struc-
+tures). The articles along with the reviews will become part of the students’ writing portfolios. These
+portfolios will enable the teacher, student, and parents to monitor writing progress over the year.
+Follow-Through Activities
+Memory Aid
+Students will develop a checklist of criteria for judging sentence types and articles they can use to eval-
+uate their stories and articles. The teachers will provide the first simple rubric based on the lesson and
+students will modify it for their work. Students will be reminded to use the checklist in reviewing and
+editing their stories and in assisting their colleagues.
+Transfer Strategy
+There are two transfer strategies used: (1) applying their problem-solving strategy from a previous unit
+in this new newsletter environment and (2) reinforcing writing for reasons other than “the teacher
+assigned it.”
+
+354
+Appendix G
+Appendix G
+Instructional Strategy for Content Presentation,
+Student Participation, and Lesson Time Allocation
+Based on the Strategy
+Content Presentation
+CONTENT
+EXAMPLES AND NONEXAMPLES
+Objective 5.6
+State Purpose of Declarative Sentence
+Declarative
+sentences are
+used to convey
+information, to
+tell the reader
+something.
+Objective 5.7
+Use declarative simple sentences on the
+topics of interest students named in
+their newsletter interest inventory.
+Make all the example sentences on the
+same topic with a beginning, middle,
+and end sequence. For example:
+(1) Tom really enjoys space stories.
+(2) He has a subscription to a space
+fiction magazine. (3) He can’t wait for
+each edition to come in the mail each
+month. (4) He reads it cover to cover
+before he will do anything else.
+Classify a Complete Sentence As Declarative
+Declarative
+sentences are
+used to convey
+information to
+tell the reader
+something.
+Objective 5.8
+Use declarative simple sentences on the
+topics of interest students named in
+their newsletter interest inventory.
+Make all the example sentences on the
+same topic with a beginning middle,
+and end sequence. (See previous
+example in 5.6.)
+Use interrogative, imperative, and
+exclamatory sentences as nonexamples
+and point out why each is not an
+example without teaching about them.
+Stay focused on declarative sentences.
+For example: (1) What does Tom like
+to read? (2) Where does he get his
+stories? (3) What does he get in the
+mail? (4) Tom, stop reading right now.
+State Periods Used to Close Declarative Sentences.
+Periods are
+used to close
+declarative
+sentences.
+Use three to five declarative simple
+sentences with their periods highlighted
+(e.g., bold print, color) on the topics of
+interest students named in their
+newsletter interest inventory. Make all
+the example sentences on the same
+topic with a beginning, middle, and end
+sequence. (See previous example in
+56)
+Student Participation
+PRACTICE ITEMS
+FEEDBACK
+Direct students to tell what
+a declarative sentence does
+and what each of the
+sentences presented tells
+them. For example, What
+does a declarative sentence
+do? What does Tom like to
+read? Where does he get his
+information?
+Give students a list of
+sentences on the same topic
+and have them classify the
+declarative ones. Use
+interrogative, imperative,
+and declarative sentences
+in the set. Remove the
+punctuation from the
+sentences so they must
+classify using only the
+message as a clue.
+Have students name period
+or select the name from
+among a list of punctuation
+mark names. For example:
+(1) What punctuation
+mark is used to close
+declarative sentences?
+(2) Does a period, comma,
+or exclamation point close
+a declarative sentence?
+Tell again that a declarative
+sentence is used to convey
+information and point out
+what each of the sentences
+tells the reader.
+Restate rule for declarative
+sentences and show why
+sentences presented are or
+are not declarative
+sentences.
+Restate that the period is
+used to close declarative
+sentences.
+
+CONTENT
+Objective 5.9
+Content Presentation
+EXAMPLES AND NONEXAMPLES
+Select Punctuation to Close Sentence
+Periods are
+used to close
+declarative
+sentences.
+Objective 5.10
+Same format as subordinate skill 5.8
+but different examples.
+Repeat the example sentences but
+replace the punctuation marks with
+punctuation from other sentence types
+and point out the mismatch between
+sentence content and incorrect
+punctuation mark.
+AppendixG
+355
+Student Participation
+PRACTICE ITEMS
+Present three to five
+declarative simple
+sentences on the topics of
+interest with their periods
+omitted. Make all the
+example sentences on the
+same topic with a
+beginning, middle, and end
+sequence. (See previous
+example in 5.6.) Have
+students select the
+punctuation mark—period
+(.), question mark (?), or
+exclamation mark (!)—to
+close the sentences.
+Recognize Declarative Sentences with Correct Punctuation
+Only periods
+are used to
+close
+declarative
+sentences.
+Use three to five declarative simple
+sentences with their periods highlighted
+(e.g., bold print, color) on the topics of
+interest students named in their
+newsletter interest inventory. Make all
+the example sentences on the same topic
+with a beginning, middle, and end
+sequence. (See previous example in 5.6.)
+Present another set of simple
+declarative sentences on the same topic
+with correct and incorrect ending
+punctuation. Explain why each of the
+sentences is or is not correct.
+Content Presentation
+CONTENT
+Objective 5.11
+Write a Declarative Sentence with Correct Punctuation
+The content for this skill was
+covered in its subordinate skills.
+At this point, students should
+be encouraged to write on a
+topic they know about. Figuring
+out what to write is a very
+different skill than recognizing
+correctly written declarative
+sentences. The content will be
+the directions of what to do.
+PRACTICE ITEMS
+Provide an additional set of
+simple declarative
+sentences on one topic of
+interest with correct and
+incorrect ending
+punctuation. Have students
+select the correctly
+punctuated declarative
+sentences.
+Student Participation
+Practice 1: Have students convert other types of
+sentences to declarative sentences. In their
+conversions, students should stay with the same topic
+but expand the meaning and add content as needed to
+change the format. Examples might be:
+Directions to students: Change the following
+sentences to declarative ones. Keep with the same
+topic, but expand or change the information in the
+sentence as you need to in order to convert the
+sentence to a declarative one.
+a. How did (somebody they know from film, or
+literature) look?
+b. Where did (somebody they know from town,
+class, story or literature) go?
+c. Watch out for lightening!
+d. Finish your chores before you go outside.
+FEEDBACK
+State that periods should be
+used to close all the
+declarative sentences.
+Show correct punctuation
+for illustration sentences.
+Indicate why declarative
+sentences with incorrect
+punctuation are incorrect.
+FEEDBACK
+Show examples of how
+sample sentences can be
+rewritten as declarative
+sentences. Remember to
+tell them that there are
+many ways to convert the
+sentences correctly.
+
+356
+Appendix G
+Content Presentation
+CONTENT
+Objective 5.11 (continued)
+Lesson Allocation Based
+on Instructional Strategy
+Session 1
+Session 2
+Session 3
+Session 4
+Session 5
+Session 6
+Session 7
+Session 8
+Session 9
+Student Groupings
+Student Participation
+PRACTICE ITEMS
+FEEDBACK
+Practice 2: Have students write a series of three to five
+Provide students with a
+declarative sentences on one topic of their choice.
+brief list of criteria they can
+Topics they have chosen for their newsletter columns
+use to evaluate their
+would be a good list of topics from which to choose.
+sentences as they write
+Another writing idea may be to describe events or
+them. For example, Do
+places around the classroom or school.
+your sentences
+e have a subject?
+e have a predicate?
+tell something to the
+reader?
+e have a period at the
+end?
+e all describe the same
+topic?
+Minutes
+Activity
+Planned
+Introductory, motivational materials
+Entry skills assessment
+35
+Newsletter article writing pretest
+Pretest and instruction on objectives 5.6—-5.11, declarative sentences
+55
+Pretest and instruction on objectives 5.12—-5.17, interrogative sentences
+55
+Pretest and instruction on objectives 5.18—-5.24, imperative sentences
+55
+Pretest and instruction on objectives 5.25-5.31, exclamatory sentences
+55
+Review of objectives 5.11, 5.17, 5.24, and 5.31, all four sentence types
+55
+Instruction on objective 5.32, selecting best sentence type for a
+55
+particular purpose or mood
+Objective posttest on objectives 5.6-5.32
+60
+Students will work individually using their laptops, and they may work with teacher or small
+group for question/answer, extra practice, and customized feedback.
+Consolidation of Media Selection and Choice of Delivery System for Main Steps
+The primary medium will be individualized web-based instruction, but the teacher will be
+prepared with extra examples, nonexamples, and practice to support small-group work when
+needed.
+
+AppendixH
+357
+Appendix H
+Plans for a Constructivist Learning Environment
+Planning the Learning Environment
+Designs and Materials Needed to Launch the CLE
+Goal: Improved writing composition using a variety of sentence types
+Learning Objectives: Main step 5: Prescribe best sentence types to introduce/develop each main point
+(in article)
+Rationale: During a middle school faculty meeting called to discuss problems of students’ written com-
+position, teachers decided to conduct a needs assessment study. Each teacher assigned students a short
+essay to be written on a common topic. A newly formed evaluation team of teachers from across the
+school district reviewed the themes to identify possible common problems. They reported that students
+typically use one type of sentence—simple declarative sentences—to communicate their thoughts rather
+than varying their sentence structure by purpose or complexity. Additionally, punctuation other than
+periods and commas was absent from students’ work, and commas were rare. Teachers decided to design
+special instruction that focused students on (1) writing a variety of sentence types based on sentence
+purpose, (2) writing using a variety of sentence structures that vary in complexity, and (3) using a variety
+of punctuation to match sentence type and complexity. Through instruction focused directly on the
+problems identified in the needs assessment, they hoped to change the current pattern of simplistic sim-
+ilarity found in students’ compositions.
+Constructivist Focus: Reasoning, critical thinking, problem solving, retention, understanding, and use
+Pedagogical Model: Project-based learning
+Scenario: The newsletter (suggested earlier by the needs assessment team and principal) will be used
+to create the desired learning environment. Students will work in cooperative teams to plan and produce
+their newsletters for student colleagues throughout the school and perhaps the district. The newsletter
+will provide opportunities for
+e Natural motivation or a reason for practicing their writing skills
+e Student-centered learning as students plan and manage their newsletter as well as plan what to write
+and how to write their articles (e.g., sports, nature, school events, community events, student heroes,
+health)
+e Practicing, applying, and assessing sentence and paragraph construction skills in an authentic per-
+formance context
+e Applying the classes’ problem-solving strategies from earlier instructional units (i.e., prerequisite
+skills: clarify problem, seek solutions, try out ideas, refine, monitor effectiveness)
+e Working cooperatively with their student colleagues and teacher advisors
+e Applying criteria from multiple perspectives to judge their writing (e.g., format, content, interest,
+aesthetics, values or appropriateness, legal considerations)
+Learning Resource Materials
+¢ Structure for student activity for managing the newsletter (see section 2 following matrix)
+¢ List of newsletter columns (topics) selected by students
+e Individualized web-based instruction on writing various types of sentences (simple, complex, and
+compound), paragraphs, and articles
+e Policies for use of the site to disseminate information established by district’s legal personnel,
+administrators, and parents’ advisory team including
+e Legal considerations the district has in providing the site
+¢ Individuals/groups given access to the site (e.g., students in class, across school, across district;
+teachers, parents, administrators)
+
+358
+Appendix H
+e Types of access groups/individuals have (e.g., authorship; site leader for loading, editing, and delet-
+ing submitted materials; reader only)
+e Content permitted in district disseminated materials (e.g., age appropriate, lacks bias, meets com-
+munity and school values)
+e Job aids for
+e Sample middle school-level newsletters and newsletter articles on topics selected by students
+e Other products as identified during the production of the newsletter
+Learner Groupings: There will be two different categories of work teams: the newsletter management
+teams (e.g., content, graphic design, editorial, production) and the column content (creative) teams (e.g.,
+sports, science, school events). All students may choose to serve on one or more of the management
+teams based on their interest, and they may switch management teams for new experiences or colleagues.
+All members of the class will serve as writers on one or more of the column content (creative) teams.
+Students will monitor the monthly newsletter’s progress to see whether they have the teams necessary
+for the tasks that evolve.
+Delivery System, Media, and Personnel:
+¢ Blackboard organization site for disseminating the newsletter created by district’s Learning Support
+Center
+e E-learning portal to deliver individualized web-based instruction on various types of sentences and
+composition
+e Students’ laptops for content research for articles
+e Library/media specialists for assisting with topic research
+e Sixth-grade language arts teachers
+e District instructional designers and instructional technologists
+e The teachers and students will identify other school personnel who want to become involved (e.¢.,
+art teachers for graphic design, physical education teachers for the sports column, social studies
+teachers for the history group, science teachers for the space group, music/drama/language arts
+teachers for the arts column, library/media specialists for content research and technology, and so
+forth).
+Planning for Learner Engagement
+Procedures and Activities Anticipated during Engagement
+Engage: Engagement will be initiated by discussion within the classes about a middle school group who
+last year created and published their own newsletter. Positive benefits of the existing newsletter will be
+discussed, and the teacher will raise questions about whether the class would like to start their own
+newsletter this year. When, through their discussion with the teachers, the group decides to seek more
+information about publishing a newsletter, each class will choose one sixth-grade representative from
+each school to take a field trip to the county office to seek more information. At the school district office,
+the representatives will meet with the director of Learning and Technology and request permission for
+sixth graders to produce and publish their own newsletter. The representatives will report the content
+of the meeting to their classmates, and the classes will then wait one week to learn the verdict (pre-
+arranged) of the director’s agreement to support the newsletter. Official letters will be sent from the
+director to the student representative, who will read the letters to their classmates.
+Explore: Students seek information about the types of management teams that will be necessary to
+produce and publish the newsletter and the reading interests of sixth-grade students (columns and
+articles). They also seek information about the appearance of other student newsletters (graphics,
+distribution format) and the types of articles produced in them (e.g., topics, length, tone). They will
+also explore the types of articles they would like to write (e.g., sports, science, arts, school events,
+town history).

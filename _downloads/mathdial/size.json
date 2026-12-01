@@ -1,0 +1,49 @@
+{
+ "size": {
+  "dataset": {
+   "dataset": "eth-nlped/mathdial",
+   "num_bytes_original_files": 9039609,
+   "num_bytes_parquet_files": 3111094,
+   "num_bytes_memory": 8414543,
+   "num_rows": 2861,
+   "estimated_num_rows": null
+  },
+  "configs": [
+   {
+    "dataset": "eth-nlped/mathdial",
+    "config": "default",
+    "num_bytes_original_files": 9039609,
+    "num_bytes_parquet_files": 3111094,
+    "num_bytes_memory": 8414543,
+    "num_rows": 2861,
+    "num_columns": 11,
+    "estimated_num_rows": null
+   }
+  ],
+  "splits": [
+   {
+    "dataset": "eth-nlped/mathdial",
+    "config": "default",
+    "split": "train",
+    "num_bytes_parquet_files": 2487497,
+    "num_bytes_memory": 6687412,
+    "num_rows": 2262,
+    "num_columns": 11,
+    "estimated_num_rows": null
+   },
+   {
+    "dataset": "eth-nlped/mathdial",
+    "config": "default",
+    "split": "test",
+    "num_bytes_parquet_files": 623597,
+    "num_bytes_memory": 1727131,
+    "num_rows": 599,
+    "num_columns": 11,
+    "estimated_num_rows": null
+   }
+  ]
+ },
+ "pending": [],
+ "failed": [],
+ "partial": false
+}

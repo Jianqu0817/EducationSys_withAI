@@ -1,0 +1,275 @@
+{
+ "book_id": "book-HLH",
+ "title": "How Learning Happens (Kirschner & Hendrick)",
+ "source_file": "How Learning Happens Seminal Works in Educational Psychology and What They Mean in Practice (Paul A. Kirschner, Carl Hendrick) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+ "format": "pdf",
+ "pages": 329,
+ "mean_chars_per_page_mid": 1950.0,
+ "text_layer": true,
+ "toc_entries": 280,
+ "chapters": [
+  {
+   "seq": 1,
+   "level": 2,
+   "title": "1. A novice is not a little expert",
+   "start_page": 22,
+   "end_page": 31,
+   "file": "chapters/ch01_1. A novice is not a little expert.txt",
+   "chars": 20832
+  },
+  {
+   "seq": 2,
+   "level": 2,
+   "title": "2. Take a load off me",
+   "start_page": 32,
+   "end_page": 41,
+   "file": "chapters/ch02_2. Take a load off me.txt",
+   "chars": 18249
+  },
+  {
+   "seq": 3,
+   "level": 2,
+   "title": "3. How deep is your processing?",
+   "start_page": 42,
+   "end_page": 51,
+   "file": "chapters/ch03_3. How deep is your processing.txt",
+   "chars": 16738
+  },
+  {
+   "seq": 4,
+   "level": 2,
+   "title": "4. An evolutionary view of learning",
+   "start_page": 52,
+   "end_page": 59,
+   "file": "chapters/ch04_4. An evolutionary view of learning.txt",
+   "chars": 16609
+  },
+  {
+   "seq": 5,
+   "level": 2,
+   "title": "5. One picture and one thousand words",
+   "start_page": 60,
+   "end_page": 71,
+   "file": "chapters/ch05_5. One picture and one thousand words.txt",
+   "chars": 19857
+  },
+  {
+   "seq": 6,
+   "level": 2,
+   "title": "6. What you know determines what you learn",
+   "start_page": 72,
+   "end_page": 83,
+   "file": "chapters/ch06_6. What you know determines what you learn.txt",
+   "chars": 22767
+  },
+  {
+   "seq": 7,
+   "level": 2,
+   "title": "7. Why independent learning is not a good way to\nbecome an independent learner",
+   "start_page": 84,
+   "end_page": 93,
+   "file": "chapters/ch07_7. Why independent learning is not a good way to.txt",
+   "chars": 20309
+  },
+  {
+   "seq": 8,
+   "level": 2,
+   "title": "8. Beliefs about intelligence can affect intelligence",
+   "start_page": 94,
+   "end_page": 103,
+   "file": "chapters/ch08_8. Beliefs about intelligence can affect intelli.txt",
+   "chars": 18302
+  },
+  {
+   "seq": 9,
+   "level": 2,
+   "title": "9. … thinking makes it so",
+   "start_page": 104,
+   "end_page": 115,
+   "file": "chapters/ch09_9. ... thinking makes it so.txt",
+   "chars": 24841
+  },
+  {
+   "seq": 10,
+   "level": 2,
+   "title": "10. How you think about achievement is more\nimportant than the achievement itself",
+   "start_page": 116,
+   "end_page": 123,
+   "file": "chapters/ch10_10. How you think about achievement is more impo.txt",
+   "chars": 15207
+  },
+  {
+   "seq": 11,
+   "level": 2,
+   "title": "11. Where are we going and how do we get there?",
+   "start_page": 124,
+   "end_page": 135,
+   "file": "chapters/ch11_11. Where are we going and how do we get there.txt",
+   "chars": 21282
+  },
+  {
+   "seq": 12,
+   "level": 2,
+   "title": "12. Why scaffolding is not as easy as it looks",
+   "start_page": 136,
+   "end_page": 143,
+   "file": "chapters/ch12_12. Why scaffolding is not as easy as it looks.txt",
+   "chars": 16795
+  },
+  {
+   "seq": 13,
+   "level": 2,
+   "title": "13. The holy grail: whole class teaching and\none-to-one tutoring",
+   "start_page": 144,
+   "end_page": 153,
+   "file": "chapters/ch13_13. The holy grail whole class teaching and one.txt",
+   "chars": 20568
+  },
+  {
+   "seq": 14,
+   "level": 2,
+   "title": "14. Problem-solving: how to find a needle in a haystack",
+   "start_page": 154,
+   "end_page": 161,
+   "file": "chapters/ch14_14. Problem-solving how to find a needle in a ha.txt",
+   "chars": 14817
+  },
+  {
+   "seq": 15,
+   "level": 2,
+   "title": "15. Activities that give birth to learning",
+   "start_page": 162,
+   "end_page": 173,
+   "file": "chapters/ch15_15. Activities that give birth to learning.txt",
+   "chars": 20477
+  },
+  {
+   "seq": 16,
+   "level": 2,
+   "title": "16. Zooming out to zoom in",
+   "start_page": 174,
+   "end_page": 183,
+   "file": "chapters/ch16_16. Zooming out to zoom in.txt",
+   "chars": 20308
+  },
+  {
+   "seq": 17,
+   "level": 2,
+   "title": "17. Why discovery learning is a bad way to discover\nthings/Why inquiry learning isn’t",
+   "start_page": 184,
+   "end_page": 193,
+   "file": "chapters/ch17_17. Why discovery learning is a bad way to disco.txt",
+   "chars": 21247
+  },
+  {
+   "seq": 18,
+   "level": 2,
+   "title": "18. Direct instruction",
+   "start_page": 194,
+   "end_page": 205,
+   "file": "chapters/ch18_18. Direct instruction.txt",
+   "chars": 23046
+  },
+  {
+   "seq": 19,
+   "level": 2,
+   "title": "19. Assessment for, not of learning",
+   "start_page": 206,
+   "end_page": 215,
+   "file": "chapters/ch19_19. Assessment for, not of learning.txt",
+   "chars": 20414
+  },
+  {
+   "seq": 20,
+   "level": 2,
+   "title": "20. Feed up, feedback, feed forward",
+   "start_page": 216,
+   "end_page": 225,
+   "file": "chapters/ch20_20. Feed up, feedback, feed forward.txt",
+   "chars": 16302
+  },
+  {
+   "seq": 21,
+   "level": 2,
+   "title": "21. Learning techniques that really work",
+   "start_page": 226,
+   "end_page": 239,
+   "file": "chapters/ch21_21. Learning techniques that really work.txt",
+   "chars": 24409
+  },
+  {
+   "seq": 22,
+   "level": 2,
+   "title": "22. Why context is everything",
+   "start_page": 240,
+   "end_page": 249,
+   "file": "chapters/ch22_22. Why context is everything.txt",
+   "chars": 23334
+  },
+  {
+   "seq": 23,
+   "level": 2,
+   "title": "23. The culture of learning",
+   "start_page": 250,
+   "end_page": 259,
+   "file": "chapters/ch23_23. The culture of learning.txt",
+   "chars": 19795
+  },
+  {
+   "seq": 24,
+   "level": 2,
+   "title": "24. Making things visible",
+   "start_page": 260,
+   "end_page": 269,
+   "file": "chapters/ch24_24. Making things visible.txt",
+   "chars": 19387
+  },
+  {
+   "seq": 25,
+   "level": 2,
+   "title": "25. It takes a community to save $100 million",
+   "start_page": 270,
+   "end_page": 281,
+   "file": "chapters/ch25_25. It takes a community to save $100 million.txt",
+   "chars": 19987
+  },
+  {
+   "seq": 26,
+   "level": 2,
+   "title": "26. Did you hear the one about the kinaesthetic learner … ?",
+   "start_page": 282,
+   "end_page": 291,
+   "file": "chapters/ch26_26. Did you hear the one about the kinaesthetic.txt",
+   "chars": 22064
+  },
+  {
+   "seq": 27,
+   "level": 2,
+   "title": "27. When teaching kills learning",
+   "start_page": 292,
+   "end_page": 301,
+   "file": "chapters/ch27_27. When teaching kills learning.txt",
+   "chars": 20506
+  },
+  {
+   "seq": 28,
+   "level": 2,
+   "title": "28. The medium is NOT the message",
+   "start_page": 302,
+   "end_page": 313,
+   "file": "chapters/ch28_28. The medium is NOT the message.txt",
+   "chars": 24400
+  },
+  {
+   "seq": 29,
+   "level": 2,
+   "title": "29. The ten deadly sins in education",
+   "start_page": 314,
+   "end_page": 329,
+   "file": "chapters/ch29_29. The ten deadly sins in education.txt",
+   "chars": 30171
+  }
+ ],
+ "total_chars": 593020,
+ "status": "OK"
+}

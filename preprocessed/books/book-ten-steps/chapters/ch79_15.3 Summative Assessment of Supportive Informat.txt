@@ -1,0 +1,120 @@
+302  Programs of Assessment
+summative assessment. The learner is then allowed to perform these tasks
+without supervision.
+EPAs are often coupled to graded workplace supervision; for example:
+•
+Observing the activity performed by others
+•
+Acting with direct supervision available in the room
+•
+Acting with direct supervision available in a few minutes
+•
+Acting without any supervision (EPA)
+Figure 15.3 shows how EPAs and levels of supervision can be placed in a
+training blueprint that is developed according to the Ten Steps and imple-
+mented in the workplace. The advantage of this approach is that a training
+program has ‘milestones’ making progress at different levels of complexity
+visible: At a particular point in time (i.e., the vertical line in Figure 15.3),
+the learner can be fully responsible for carrying out tasks at one particular
+level of complexity, while still being supervised while carrying out tasks at
+a higher level of complexity, and only observing others carrying out tasks
+at even higher levels of complexity. Thus, the educational blueprint is used
+in a flexible way: The learner can be working on tasks from more than one
+task class at the same time, but with different levels of workplace supervision.
+15.3 
+Summative Assessment of
+Supportive Information
+Assessment of supportive information at the two bottom layers of Miller’s
+pyramid is meant to assess strategic and conceptual knowledge. This type of
+Figure 15.3 
+Entrustable professional activities (EPAs) at different levels of
+complexity and supervision.
+
+Programs of Assessment  303
+assessment has a very long history in education and is dominant in many
+educational sectors (Shumway  & Harden, 2003). While it mainly makes
+use of written assessments, it can take other forms such as an oral exam.
+A distinction can be made between assessments measuring cognitive strate-
+gies (What would you do in situation X?) and assessments measuring men-
+tal models (How can X be described? How is X structured? How does
+X work?). Finally, progress testing is an approach fully consistent with the
+Ten Steps because it aims to assess the growth of multidisciplinary knowl-
+edge throughout the educational program.
+Assessing Cognitive Strategies
+For the assessment of cognitive strategies, a combination of cases and open-
+ended questions may be used. The cases used will describe real-life situations
+including all relevant information and details necessary to answer the open-
+ended questions. Questions may include: What would you do in this situa-
+tion? Why would you do this? Are there particular rules of thumb that might
+help you to reach an acceptable solution in this situation? What are common
+mistakes made in this situation? Questions can be interspersed with the
+description of the case or they can be posed at the end of the case descrip-
+tion. In general, it is better using a larger number of varied short cases with a
+limited number of questions dealing with essential decisions that need to be
+made than using only one large case with a large number of questions. The
+use of more cases with ‘critical’ questions increases the reliability and validity
+of the assessment, and varying the cases allows for the assessment situations
+to vary enough to reliably determine whether the learner has learned all that
+should have been learned. For all questions, it will be necessary to develop
+a scoring system, and ideally multiple raters are used for scoring the answers
+to the questions.
+The use of closed rather than open questions may help simplify scoring.
+Examples are the situational judgment test and the script concordance test.
+In a situational judgment test, the learner is confronted with a set of real-life
+scenarios. After the explanation of each scenario, a number of possible reac-
+tions is given (usually about five). The learners must evaluate the scenario
+and select one or more appropriate reactions. Situational judgment tests
+can, for example, be used to measure professional behavior (Schubert et al.,
+2008). Script concordance tests place those being assessed in written but authen-
+tic clinical situations in which they have to interpret data to make decisions
+(Charlin et al., 2000). They are designed to measure reasoning and decision
+making in ambiguous and uncertain situations, probing the multiple judg-
+ments made by the learner in this process. Scoring reflects the degree of
+concordance of the judgments made by the learner to the judgments made
+by a panel of reference experts. Script concordance tests can, for example,
+be used in the health-professions domain to measure clinical reasoning and
+decision making (Dory et al., 2012).
+
+304  Programs of Assessment
+Assessing Mental Models
+Essays and open-ended questions are most commonly used for assessing
+mental models. The open questions here do not ask the learner how to
+approach a particular situation, as was the case for cognitive strategies, but
+rather to describe phenomena or ideas (conceptual models); how things
+are organized, structured or built (structural models); or how processes or
+machines work or function (causal models). The focus is thus not on the
+assessment of factual knowledge but on knowledge of how things are inter-
+related; the methods described in Tables 7.1 and 7.2 highlighted the kinds
+of relationships the learner must be able to explain. A further distinction
+can be made between short-answer, long-answer, short-essay questions, and
+full essays. An advantage of full essays and short-essay questions, as opposed
+to short- and long-answer open-ended questions, is that they can easily be
+combined with information sources, so that not only domain knowledge
+but also domain-general academic skills can be assessed (e.g., writing, analyz-
+ing, synthesizing, reflective thinking, etc.). Yet another method for assessing
+mental models is asking the learner to draw up a concept map of a knowl-
+edge domain. This is a time-efficient alternative to writing essays or answer-
+ing short-essay questions, and the quality of concept maps may also be easier
+to score (see, e.g., Turns, Atman, & Adams, 2000).
+When assessing mental models, the use of closed rather than open ques-
+tions may help simplify the scoring, but the development of good closed
+questions is far from easy. The most common format is the multiple-choice
+test, with one correct answer that must be chosen from a number of possible
+answers (typically three or four); another format is the extended-matching-
+questions test, where more correct answers must be chosen from a num-
+ber of possible answers (typically 10–25). The two main problems with the
+development of closed questions for measuring conceptual knowledge are
+to formulate questions truly measuring understanding and comprehension
+rather than factual knowledge and to formulate unacceptable answer alter-
+natives that are still credible. This is also the reason that the use of true/false
+questions is not recommended for the assessment of mental models.
+Progress Testing
+Progress testing is a form of assessing supportive information that nicely
+fits the Ten Steps. It was first introduced in the context of problem-based
+learning (Van der Vleuten, Verwijnen, & Wijnen, 1996). A progress test is a
+comprehensive test sampling knowledge across all subjects or disciplines,
+reflecting the final attainment level of the whole curriculum and not just of a
+part of it (e.g., a block or a course). This is in line with the idea of supportive
+information as defined in the Ten Steps: the whole, multidisciplinary body
+of knowledge allowing learners to perform real-life tasks. For example, in an
+engineering curriculum in which knowledge of mathematics, mecha(tro)

@@ -1,0 +1,149 @@
+8  A New Approach to Instruction
+The reason for this increase of transfer is that a random schedule invites
+learners to compare and contrast the different errors with each other and
+thus construct knowledge that is general and abstract rather than entirely
+bound to the three concrete, specific errors. This allows learners to better
+diagnose new, not earlier encountered, errors. This phenomenon—where
+the methods that work the best for reaching isolated, specific objectives
+are often not the methods that work best for reaching integrated objec-
+tives and increasing transfer of learning—is known as the transfer paradox
+(Helsdingen, van Gog, & van Merriënboer, 2011a, 2011b; Van Merriënboer,
+de Croock, & Jelsma, 1997). A holistic design approach takes the transfer
+paradox into account and is always directed toward more general objectives
+that go beyond a limited list of highly specific objectives. The differentiation
+between different types of learning processes should ensure that learners
+who are confronted with new problems not only have specific knowledge
+to perform the familiar aspects of those problems but, above all, have the
+necessary general and abstract knowledge to deal with the unfamiliar aspects
+of those problems.
+To recapitulate, traditional design models usually follow an atomistic
+approach and, as a result of this, are not very successful in preventing com-
+partmentalization and fragmentation or dealing with the transfer paradox.
+A holistic approach, in contrast, offers alternative ways for dealing with com-
+plexity. Most holistic approaches introduce some notion of modeling to attack
+this problem. A  powerful two-step approach to modeling first develops
+­simple-to-complex models of reality or real-life tasks and then ‘models these
+models’ from a pedagogical perspective to ensure that they are presented in
+such a way that learners can actually learn from them (Achtenhagen, 2001).
+In this view, instruction should begin with a simplified but ‘whole’ model of
+reality, which is then conveyed to the learners according to sound pedagogi-
+cal principles. The Ten Steps offers a broad range of instructional methods to
+deal with complexity without losing sight of whole, real-life tasks.
+1.3  Four Components and Ten Steps
+The Ten Steps is a practical, modified, and—as strange as it may sound—­
+simplified version of the 4C/ID model (four-component instructional
+design; Van Merriënboer, 1997; Van Merriënboer, Clark, & de Croock, 2002;
+Van Merriënboer, Jelsma, & Paas, 1992). Previous descriptions of this model
+had an analytic-descriptive nature, emphasizing the cognitive-psychological
+basis of the model and the relationships between design components and
+learning processes. The Ten Steps, in contrast, is mainly prescriptive and aims
+to provide a version of the model that is practicable for teachers, domain
+experts involved in training design, and instructional designers. The focus of
+this book is on design rather than on learning processes. But for interested
+readers, some of the chapters include text boxes in which the psychological
+foundations for particular design principles are briefly explained.
+
+A New Approach to Instruction  9
+The Ten Steps can be seen as a model of instructional design specifically
+directed toward programs of vocational and professional education (both at
+the secondary and higher education level), profession-oriented university
+programs (e.g., medicine, business administration, law), and competency-
+based training programs in business, industry, government, and military
+organizations. Yet applications of the model are also appearing in general
+secondary education and even primary education for teaching complex skills
+in both traditional school subjects (e.g., Melo & Miranda, 2015) and specific
+skills (e.g., Linden et al., 2013). The model will typically be used to develop
+training programs of substantial duration—ranging from several weeks to
+several years. In terms of curriculum design, the model will typically be used
+to design a—substantial—part of a curriculum for the development of one
+or more professional competencies or complex skills.
+The basic assumption that forms the basis of both 4C/ID and the Ten
+Steps is that blueprints of educational programs for complex learning can
+always be described by four basic components, namely: (a) learning tasks, (b)
+supportive information, (c) procedural information, and (d) part-task prac-
+tice (see the left-hand column of  Table 1.1).
+Table 1.1  Four blueprint components of 4C/ID and the Ten Steps.
+Blueprint Components of 4C/ID
+Ten Steps to Complex Learning
+Learning Tasks
+  1.  Design Learning Tasks
+  2.  Design Performance Assessments
+  3.  Sequence Learning Tasks
+Supportive Information
+  4.  Design Supportive Information
+  5.  Analyze Cognitive Strategies
+  6.  Analyze Mental Models
+Procedural Information
+  7.  Design Procedural Information
+  8.  Analyze Cognitive Rules
+  9.  Analyze Prerequisite Information
+Part-Task Practice
+10.  Design Part-Task Practice
+The term learning task is used here in a very generic sense: A learning task
+may refer to a case study that must be studied by the learners, a project that
+must be carried out, a problem that must be solved, a professional task that
+must be performed, and so forth. The supportive information helps learn-
+ers perform nonroutine aspects of learning tasks that often involve problem
+solving, decision making and reasoning (e.g., information about the teeth,
+mouth, cheeks, tongue, and jaw helps a student in dentistry with clinical rea-
+soning; Postma & White, 2015, 2016). The procedural information enables
+learners to perform the routine aspects of learning tasks, that is, those aspects
+of the learning task that are always performed in the same way (e.g., how-to
+
+10  A New Approach to Instruction
+instructions for measuring blood pressure help a medical student with con-
+ducting physical examinations). Finally, part-task practice pertains to addi-
+tional practice of routine aspects in order to help learners develop a very
+high level of automaticity of these aspects and so improve their whole-task
+performance (e.g., practicing cardiopulmonary resuscitation (CPR) helps a
+nurse to be better prepared for dealing with emergency situations).
+As indicated in the right-hand column of Table  1.1, the four blue-
+print components directly correspond with four design steps: the design
+of learning tasks (Step 1), the design of supportive information (Step 4),
+the design of procedural information (Step 7), and the design of part-task
+practice (Step 10). The other six steps are auxiliary to these design steps
+and are only performed when necessary. In Step 2, performance assessments
+are designed based on objectives and standards for acceptable performance.
+Step 3 organizes learning tasks in simple-to-complex levels, ensuring that
+learners work on tasks that are simple (i.e., not complex) in the beginning
+and then smoothly increase in complexity. Steps 5 and 6 may be necessary
+for in-depth analysis of the supportive information that would be helpful for
+learning to carry out the nonroutine aspects of learning tasks. Steps 8 and 9
+may be necessary for in-depth analysis of the procedural information needed
+for performing routine aspects of learning tasks.
+It should be noted that real-life design projects are never a straightforward
+progression from Step 1 to Step 10. New results and decisions will often
+require the designer to reconsider previous steps, causing iterations in the
+design process. One may design a few learning tasks, in a process of rapid
+prototyping, before designing the complete educational program. In addi-
+tion, particular steps may be superfluous for particular design projects. As a
+result, zigzagging (see Section 3.2) between the Ten Steps is common. Then,
+it is the trick of the trade to keep a good overview of all—­intermediate—
+design and analysis products as well as their relations to the ultimate train-
+ing blueprint. Computer-based tools will be very helpful to carry out
+larger design projects, as they facilitate the systematic development of an
+educational blueprint and help designers to keep the required overview of
+the whole project—even when they zigzag between different steps (Van
+­Merriënboer & Martens, 2002).
+The remainder of this book describes the Ten Steps in 16 chapters. Chap-
+ters 2 and 3 provide an introduction to the four blueprint components and
+the ten steps, respectively. Chapters 4 to 13 make up the main part of this
+book. Each chapter contains a detailed explanation of one of the ten steps.
+Chapters 14 and 15 describe, in order, how domain-general skills can be
+taught in educational programs designed with the Ten Steps and how pro-
+grammatic assessment can be applied in those programs. Chapter 16 dis-
+cusses future directions in the field of complex learning.
+
+When an architect designs a house or an industrial designer designs a prod-
+uct, (s)he—after consulting with the client and determining the program of
+requirements—makes a blueprint for the final house or product. The blue-
+print for Leonardo da Vinci’s ‘flying machine’ here is an example. Such a
+blueprint is not just a schematic drawing of the final product but is rather a
+detailed plan of action, scheme, program, or method worked out beforehand
+to achieve an objective. This is also the case for the instructional designer.
+Having globally discussed a holistic approach to design and the Ten Steps
+in Chapter 1, this chapter proceeds to describe the four main components
+of a training blueprint, namely (a) learning tasks, (b) supportive information,
+(c) procedural information, and (d) part-task practice. After a brief description
+Chapter 2
+Four Blueprint Components

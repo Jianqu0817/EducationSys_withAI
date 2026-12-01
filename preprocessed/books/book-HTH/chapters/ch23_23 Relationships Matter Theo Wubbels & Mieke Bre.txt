@@ -1,0 +1,696 @@
+251
+23    Relationships Matter
+DOI: 10.4324/9781003228165-28
+THEO WUBBELS & MIEKE BREKELMANS ON THE
+IMPORTANCE OF RELATIONSHIPS
+RELATIONSHIPS MATTER
+23
+
+252
+5
+In the Classroom
+23
+RELATIONSHIPS MATTER
+ARTICLE
+Two decades of research on teacher-student relation­
+ships in class1
+QUOTE “One cannot not communicate when in the presence of someone else.”  2
+Why You Should Read This Article
+At the beginning of F. Scott Fitzgerald’s The Great Gatsby we’re introduced
+to the novel’s eponymous character by narrator Nick Carraway, who says
+of Gatsby, “If personality is an unbroken series of successful gestures,
+then there was something gorgeous about him” (Fitzgerald, 2019,
+p. 2). Putting aside Nick’s unreasonable admiration of Gatsby, there’s
+nevertheless an intriguing idea bound up within his observation: the
+perceptions people have of us are the result of the accumulated impact of
+all the gestures we have ever made in their presence.
+This concept is perhaps truer for teaching than many professions,
+since the net effect of the innumerable gestures and behaviours
+demonstrated by a teacher over time serve as the influencing factor
+in how students will perceive them and, by extension, the learning
+environment more broadly. The question of how teachers should
+“present” to their students is what gives rise to the “Don’t smile ’til
+Christmas” brand of advice that has long been offered to those new to
+the profession. These words ring true because they’re rooted in the same
+direct-line relationship between teacher behaviours, student perceptions,
+and resulting teacher-student relationships, as well as the innumerable
+knock-on effects borne of that relational dynamic.
+Compelling as this idea is, there’s little more to be said about the
+specificity of its application to teaching, unless we understand the
+relational dynamics of the classroom in greater detail. To get at that level
+of nuance, we might ask this: What would be revealed if we could map the
+1
+
+WUBBELS, T.,  & BREKELMANS, M. (2005). TWO DECADES OF RESEARCH ON TEACHER-STUDENT
+RELATIONSHIPS IN CLASS. INTERNATIONAL JOURNAL OF EDUCATIONAL RESEARCH, 43, 6–24.
+2
+IBID., P. 7.
+
+253
+23    Relationships Matter
+modes of communication employed by teachers, understand their effect
+on the teacher-student relationship, and demonstrate the impact all that
+can have on student outcomes? That was the tall-order question Theo
+Wubbels and Mieke Brekelmans set about answering in their fascinating
+paper: two decades of research on teacher-student relationships in class.
+Synopsis of the Article
+Based on a 25-year program of study, this paper describes the nature of
+teacher-student relationships in terms of teacher behaviour. Student
+and teacher perceptions on teacher-student relationships are explored
+through data collected using the Questionnaire on Teacher Interaction
+(QTI). The paper reviews studies showing that high degrees of teacher
+influence and proximity towards students are conducive with high
+student outcomes. The paper also draws conclusions about non-verbal
+behaviour and spatial positioning of teachers, recommending that
+beginning teachers communicate the persona of an experienced teacher
+when addressing whole-class groups.
+The Article
+As Teachers, We Cannot Not Communicate
+Theo Wubbels and Mieke Brekelmans begin their paper by laying out
+the “communicative systems approach” that informs their study. They
+draw on the work of Watzlawick et al. (1967) in assuming that “every
+behavior that someone displays in the presence of someone else is
+communication” and since “teaching is a form of communication” (p. 7)
+it, too, is ripe for a “systems approach” in which all teacher behaviours,
+regardless of their intent, should be seen as subject to inference by
+students, impactful on the relational dynamic, and therefore open to
+systematic analysis.
+So, what does a systematised, analytical approach for understanding
+the complex relational dynamics of classrooms look like in practice? To
+answer this, we must first ground some terms that define the parameters
+of Wubbels and Brekelmans’ investigation. The authors delineate two
+aspects of communication: a content aspect (what is said/done by a
+teacher) and a relation aspect (how it is said/done by a teacher). They
+then distinguish between two levels of communication: a message level
+(individual instances of communication) and a pattern level (those habits
+of communication that forge the relational dynamic over time). The
+pattern level is what we mean by the aggregated impact of all the gestures
+and behaviours enacted by a teacher and the general perception that
+forms in the eyes of their students.
+Communicative
+systems approach
+Teaching is
+communication
+Two aspects of
+communication:
+content & relation
+Two levels of
+communication:
+message & pattern
+
+254
+5
+In the Classroom
+Content aspect
+Relation aspect
+(What is said/done)
+(How it is said/done)
+Message
+Your answer is wrong; it should be . . .
+disapproving/Strict
+level
+that’s not the answer i expected. try to
+directive/didactic
+solve it this way.
+encouraging/
+How did you come to that answer? can
+empathetic
+you think of a different approach?
+Pattern
+continual critical or disapproving
+deprecatory
+level
+comments about student(s).
+Understanding/Patient
+caring that the student(s) didn’t
+Metacognitive/
+understand a concept, leading to new
+encouraging
+explanations or tutoring of specific
+students.
+challenging comments to the students or
+class where they’re encouraged to think
+differently or more deeply.
+A Model for Mapping Teacher-Student Relationships
+The teacher actions and resultant student perceptions described
+above can be mapped and represented within a Model for Interpersonal
+Teacher Behavior (MITB), (Wubbels et al., 1985). The model relies on two
+dimensions: Influence (expressed on a continuum from Dominance to
+Submission) and Proximity (expressed on a continuum from Opposition
+to Cooperation). These axes can be seen in Figure 23.1.
+P R O X I M I T Y
+I N F L U E N C E
+S
+SUBMISSION
+OPPOSITION
+COOPERATION
+D
+S
+O
+C
+DOMINANCE
+Typical questions to map student perceptions of a teacher can be found
+below. Here, a 5‑point Likert scale is used to capture from the students’
+perspective where their teacher lands on the dominance-to-submission
+and cooperation-to-opposition axes.
+Model for
+Interpersonal
+Teacher Behavior
+FIGURE 23.1
+TWO-
+DIMENSIONAL
+COORDINATE
+SYSTEM OF THE
+MODEL FOR
+INTERPERSONAL
+TEACHER
+BEHAVIOUR.
+ADAPTED FROM
+WUBBELS AND
+BREKELMANS
+(2005).
+
+255
+23    Relationships Matter
+FIGURE 23.2
+MODEL FOR
+INTERPERSONAL
+TEACHER
+BEHAVIOUR.
+Dominance (D)
+Submission (S)
+The teacher determines the
+The students’ can determine
+5-4-3-2-1
+student’s activities
+their own activities
+Cooperation (C)
+Opposition (O)
+The teacher shows approval
+The teacher shows disapproval
+of the students and their
+5-4-3-2-1
+of the students and their
+behaviour
+behaviour
+These questions and how they map patterns of student perceptions
+over time allow for the categorising of typical teacher behaviours that
+flesh out the model (see Figure 23.2).
+Submission
+Opposition
+Dominance
+Cooperation
+keep
+a low
+profile,
+apologise,
+wait and see
+how the wind
+blows, admit
+one is in the wrong
+listen
+with
+interest,
+empathise,
+show confi-
+dence and un-
+derstanding,
+accept apologies,
+look for ways to
+settle differences,
+be patient, be open
+As you can see, a seemingly simple set of axes describing student
+perceptions of teacher behaviours quickly becomes a more comprehensive
+model for mapping teacher-student relational types, once you begin
+asking the right kinds of questions. In this case, Wubbels and Brekelmans
+call on the Questionnaire on Teacher Interaction (QTI; Wubbels et al., 1985),
+a 77‑item scale subdivided according to the eight teacher behaviour
+types in Figure 23.2. Though the authors point out that less research has
+been carried out on student perceptions at the message level (capturing
+individual instances of communication), the extent of the research base at
+the pattern level (capturing mutual perceptions of the relational dynamic
+Tools: Questionnaire
+on Teacher
+Interaction
+
+256
+5
+In the Classroom
+developed over time) is more extensive, allowing for an even more
+nuanced understanding of teacher-student dynamics.
+Building Teacher-Student Relationship Profiles
+Wubbels and Brekelmans explore this nuance by identifying relational
+profiles, essentially categorical teacher types identified by noting patterns
+in the QTI which can be mapped onto the Model for Interpersonal Teacher
+Behavior. The authors describe how, “a profile is the particular combination
+of eight scale scores resulting from the administration of the QTI” (p. 11)
+and offer eight pattern types within the MITB model: Authoritative,
+Directive, Drudging, Tolerant, Repressive, Tolerant/Authoritative,
+Uncertain/Aggressive, and Uncertain/Tolerant. For instance, a Tolerant/
+Authoritative profile would come from students perceiving a teacher as
+relatively high on both the cooperation and dominance scales, while an
+Uncertain/Aggressive profile would land instead within the opposition
+and submission quadrant of the model (see Figure 23.3).
+Teacher-Student
+Relationship Profiles
+with eight pattern
+types
+FIGURE 23.3
+MAIN POINTS OF
+THE EIGHT TYPES
+OF PATTERNS OF
+INTERPERSONAL
+RELATIONSHIPS.
+A= AUTHORITATIVE,
+DI=DIRECTIVE,
+DR=DRUDGING,
+T=TOLERANT,
+R=REPRESSIVE,
+TA=TOLERANT/
+AUTHORITATIVE,
+UA=UNCERTAIN/
+AGGRESSIVE,
+UT=UNCERTAIN
+TOLERANT.
+ADAPTED FROM
+WUBBELS AND
+BREKELMANS
+(2005)
+P R O X I M I T Y
+I N F L U E N C E
+R
+Dr
+UA
+UT
+T
+Di
+A
+TA
+S
+SUBMISSION
+OPPOSITION
+COOPERATION
+D
+S
+O
+C
+DOMINANCE
+P R O X I M I T Y
+I N F L U E N C E
+R
+Dr
+UA
+UT
+T
+Di
+A
+TA
+S
+SUBMISSION
+OPPOSITION
+COOPERATION
+D
+S
+O
+C
+DOMINANCE
+
+257
+23    Relationships Matter
+The Link Between Teacher-Student Relationships
+and Student Outcomes
+Why does it matter that we can map the relational dynamic between
+teachers and students? What difference does it make without a
+connection to what this actually means for student outcomes?
+To address these questions, the authors refer to a study of Physics
+teachers (Brekelmans, 1989) that uses the identified relationship patterns
+in Figure 23.3, to investigate “the relationship between student outcomes
+and students’ perceptions of teacher-student relationships”. That study
+draws the following “on average” conclusions:
+
+Q Teachers seen as Repressive have the highest student achievement
+outcomes.
+
+Q In disorderly classrooms, the Uncertain/Tolerant, Uncertain/Aggressive,
+and Drudging teachers reflect relatively low student achievement
+outcomes, whereas Directive, Authoritative, and Tolerant teachers have
+relatively high outcomes.
+
+Q Authoritative and Directive teachers have the highest student attitude
+scores.
+
+Q Students of Drudging, Uncertain/Aggressive, and Repressive teachers
+have the worst attitudes toward their subject.
+This study offers a telling insight into the impact of teacher-student
+relational dynamics, with Wubbels and Brekelmans pointing out how,
+“teacher influence was the most important variable at the class level” and
+that “the higher a teacher was perceived in the Influence dimension, the
+higher the outcomes of students on a Physics test” (p. 13).
+They identify similar trends in the Proximity dimension as those seen
+in Influence, citing another study in which “the more teachers were
+perceived as cooperative, the higher students’ scores on cognitive tests”
+(p. 41). An example of what this looks like at the level of individual
+teachers can be seen in Figure 23.4.
+High and low achievement
+On the affective dimension, they note and even more consistent
+pattern connecting teacher-student relationships to student affect.
+The effect of
+Influence
+The effect of
+proximity
+FIGURE 23.4
+INTERPERSONAL
+PROFILES OF
+TEACHERS WITH
+RELATIVELY
+HIGH AND
+LOW STUDENT
+OUTCOMES.
+
+258
+5
+In the Classroom
+FIGURE 23.5
+INTERPERSONAL
+PROFILES OF
+TEACHERS WITH
+RELATIVELY
+HIGH AND
+LOW STUDENT
+ATTITUDES
+TOWARDS
+THE LEARNING
+ENVIRONMENT.
+NOTE: HIGH
+STUDENT
+ATTITUDES
+EQUATE TO HIGH
+MOTIVATION
+FOR LEARNING
+A GIVEN SUBJECT
+WHILE LOW
+STUDENT
+ATTITUDES
+EQUATE TO
+LOW STUDENT
+MOTIVATION FOR
+LEARNING THAT
+SUBJECT.
+Their investigation shows that “all studies find a positive relationship of
+both influence and proximity with affective outcome measures, usually
+measured in terms of subject-specific motivation” and that “generally,
+effects of proximity are somewhat stronger than effects of influence”. The
+headline conclusion here is that “the higher the perception of proximity,
+the higher the motivation of the students is” (p. 14) as seen in Figure 23.5.
+High and low attitudes
+These conclusions are significant because they draw that all-important
+connection between teacher-student relations and student performance.
+Even though positive teacher-student relationships are an absolute good
+in their own right, understanding how they impact learning adds an
+even more consequential dimension to that dynamic. By breaking down
+the factors influencing teacher-student relations in the ways described,
+Wubbels and Brekelmans shed light on the all-too-often a black box of
+classroom practice: the effect of teacher behaviour on the teacher-student
+dynamic and its impact on students’ learning experiences and outcomes.
+Comparing Teachers’ and Students’ Perceptions
+As well as capturing student perceptions, the Questionnaire on Teacher
+Interaction (QTI) can also be taken by teachers to rate themselves, as well
+as to capture their ideal perception – that is to say, how a teacher would
+like to be perceived. Measuring gaps between the teacher ideal, teacher
+self-perception, and student perception sheds important light on the
+overlapping interpretations of classroom dynamics.
+Barring a few exceptions, most studies on Influence and Proximity find
+important differences between how teachers see themselves and how
+students see them. Wubbels and Brekelmans note that, “on average,
+teachers reported higher ratings of their own leading, helpful/friendly and
+understanding behaviour than did their students, whereas they reported
+lower perceptions of their own uncertain, dissatisfied and admonishing
+behaviour on their students” and other studies which reported, “higher
+teacher than student perceptions of strict and lower teacher than student
+perceptions of student freedom and responsibility” (p. 19). Clearly
+students often see their teachers differently than teachers see themselves.
+Comparing teachers’
+and students’
+perceptions
+
+259
+23    Relationships Matter
+They go on to note an important connection between these disparities
+of teacher-student perception and student outcomes. Teacher behaviours
+scoring higher in self-perception than student perception (e.g., teachers
+who see themselves as more helpful/friendly, or understanding than
+their students do) are positively related to student achievement and
+motivation; whereas behaviours scoring higher in student perception
+than teacher self-perception (e.g., teachers whose students see them as
+more uncertain or admonishing than they see themselves) are negatively
+associated to student achievement and motivation.
+In other words, teachers tend to judge the learning environments
+they create more favourably than their students. This may help explain
+why reflecting on practice, watching back over their own instruction,
+or reacting to student climate surveys can be particularly difficult for
+teachers. After all, holding a mirror up to classroom dynamics from the
+students’ perspective appears to highlight a gap between what teachers
+think is happening and what students actually experience.
+Comparing Teachers’ Perceptions With Their “Ideal”
+When considering differences between the teacher ideal, teacher self-
+perception, and student perceptions along the eight scales as Wubbels
+et al. (1992) did in a subsequent study, we see the widest gap between the
+teacher ideal and student perceptions. For what it’s worth, there’s also a
+gap between teachers’ self-perception and their ideal but it isn’t as wide.
+In the same study, they categorised two types of teachers: the first,
+visible in two-thirds of the teachers sampled, found teacher self-
+perception to occupy “a position between the teacher’s ideal about the
+teacher-student relationship and the students’ perceptions” (p. 19). An
+example of what this looks like can be found in Figure 23.6.
+Teacher
+ideal
+Teacher self
+perception
+Students’
+perception
+Wubbels et al. refer to this as the “wishful thinking” example, since
+“these teachers see their behaviour more like their ideal than their
+students”. Drawing on the work of Leon Festinger (1957), they suggest
+FIGURE 23.6
+TEACHER IDEAL,
+SELF-REPORT
+AND STUDENTS’
+PERCEPTIONS OF
+ONE TEACHER.
+THE SELF-REPORT
+OCCUPIES
+A POSITION
+BETWEEN
+STUDENTS’
+PERCEPTIONS
+AND IDEAL.
+
+260
+5
+In the Classroom
+that such wishful thinking “may function to reduce cognitive dissonance”
+(p. 20). In other words, some teachers may unwittingly immunise
+themselves against confronting the competing perceptions of classroom
+dynamics by assuming that things are better than they really are.
+COGNITIVE DISSONANCE
+LEON FESTINGER posited in his Theory of Cognitive
+Dissonance (1957), that we strive for internal psychological
+consistency to function in the real world. When we experience
+inconsistency between our perception of something and
+reality, we tend to become psychologically uncomfortable and
+are motivated to reduce the ensuing cognitive dissonance. In
+other words, when two actions or ideas aren’t psychologically
+consistent with each other, we do all that we can do to change
+them until they become consistent.
+For example, though we know that smoking is unhealthy,
+many people who’ve tried and failed to quit (in other words,
+there’s a dissonance between what they know they should do
+and what they do) rationalise their failure by adjusting either
+their functional beliefs (e.g., “Smoking calms me down”, “Smoking
+helps me concentrate”) or their risk-minimising beliefs (e.g., “The
+medical evidence is exaggerated” or “Smoking is no more risky
+than many other things we do”) to better correspond with their
+actions and reduce their dissonance (Fotuhi et al., 2013).
+Cognitive dissonance
+Another segment of teachers, constituting one-third of the sample,
+are referred to as the “protection against disappointment” group (see
+Figure 23.7) since “the self-report is lower than the students’ perceptions
+of the actual behaviour, whereas the ideal is higher than both actual
+behaviour and self-report” (p. 20).
+Teacher
+ideal
+Teacher self
+perception
+Students’
+perception
+FIGURE 23.7
+TEACHER IDEAL,
+SELF-REPORT
+AND STUDENTS’
+PERCEPTIONS OF
+ONE TEACHER.
+THE TEACHER’S
+SELF-PERCEPTION
+IS FURTHER
+AWAY FROM
+THE IDEAL THAN
+THE STUDENTS’
+PERCEPTIONS.
+
+261
+23    Relationships Matter
+Here, the immunisation is even more prominent. Something Wubbels
+points out when he suggests that such a configuration would “protect the
+teacher against potential disappointment resulting from confrontation
+with more negative students’ perceptions” (p. 20).
+Teacher-student Relationships and Students’ Learning Activities
+One of the more interesting findings of the research into student
+perceptions of the teacher-student relationship is that it even extends
+to the perception students have of the tasks and activities in which they
+engage. A study by Brekelmans et al. (2001) examined how students
+perceived those moments when teachers invited them to initiate learning
+by themselves. The authors found that students reacted more positively
+to an invitation to own their learning when their overall perception of
+the teacher was higher on the Influence scale. Wubbels and Brekelmans
+note how this dynamic might seem surprising at first glance but conclude
+that, “To give students appropriate freedom and responsibility during
+group and independent work, it appeared to be important for a teacher to
+be a strong leader in central lesson segments. The learning environment
+they create in central moments extends to individual work” (p. 15).
+This is a telling finding which calls into question the “student-centred
+learning” narratives that have become widespread over the last few
+decades. Rather than seeing student ownership of learning in absolute
+terms, it seems students respond better to opportunities for independent
+learning when the teacher has first established their influence as the
+principal leader of learning in the classroom (an idea we discuss in
+Chapter 22 of this book on teacher authenticity). Indeed, the higher this
+perceived influence is, the more positively students react when their
+teacher affords them greater autonomy in their learning.
+Conclusion
+The concepts explored in this chapter reinforce the idea that perceptions
+and relationships matter in teaching and learning. Specifically, the way
+students and teachers perceive patterns of communication are significant
+in shaping their experience of the student-teacher relationship – all of
+which have important implications for classroom dynamics and the
+learning that follows. Understanding how classroom dynamics are
+formed is important because it allows teachers to shed light on the
+difference between “how things are going” from their perspective and
+“how things are really going” for their students.
+This is not to say that student perceptions should serve as the solitary
+driver for the choices teachers make; nor should we infer that there exists
+a mystical “sweet-spot” on the Model for Interpersonal Teacher Behavior
+
+262
+5
+In the Classroom
+towards which every teacher should aspire, or else. Rather, this paper
+reminds us that teachers have agency and can make thoughtful choices
+about how they come across to their students. Wubbels and Brekelmans’
+term for engaging in these ideas is “meta-communication”. That is to say,
+“communication about how teacher and students communicate with
+each other” (p. 20). Their work offers a useful pathway towards this meta-
+communicative approach and helps us better understand the impact
+teacher behaviours have on student perceptions, classroom dynamics,
+and what students learn and do as a result.
+Takeaways
+
+Q All teaching is communication of one form or another.
+
+Q By exploring the communication patterns in classrooms across
+teacher self-report, the teacher ideal and student perceptions, we can
+arrive at a picture of teacher-student relationships and connect those
+dynamics to student outcomes.
+
+Q Even though there is no hard-and-fast rule for how a teacher should
+present to their students, teachers who score higher on the influence
+and proximity metrics on the QTI tend to cultivate teacher-student
+relationships that are relatively more conducive for high student
+outcomes.
+
+Q Students respond better to opportunities for independent learning
+when the teacher has first established influence as the principal leader
+of learning within the relational dynamic.
+
+Q Since novice teachers are less likely to engage in behaviours that promote
+perceptions of influence and dominance than more experienced teachers,
+there is scope for mentorship that concentrates on how such behaviours
+can be incorporated into novice teachers’ classroom practice.
+
+Q Students often see their teachers differently than teachers see themselves.
+
+Q The higher the students’ perception of proximity, the higher their
+motivation.
+
+Q Engaging in a meta-communicative approach (communicating
+about communication) helps teachers better understand how certain
+classroom dynamics are created and maintained.
+References
+BREKELMANS, M. (1989). INTERPERSONAL TEACHER BEHAVIOUR IN THE CLASSROOM. W.C.C. (IN
+DUTCH).
+BREKELMANS, M., SLEEGERS, P., & FRASER, B. (2001). TEACHING FOR ACTIVE LEARNING. IN R.
+J. SIMONS, J. VAN DER LINDEN, & T. DUFFY (EDS.), NEW LEARNING (PP. 227–242). KLUWER ACADEMIC
+PUBLISHERS.
+FESTINGER, L. (1957). A THEORY OF COGNITIVE DISSONANCE. ROW, PETERSON.
+
+263
+23    Relationships Matter
+FITZGERALD, F. S. (2019). THE GREAT GATSBY. WORDSWORTH EDITIONS.
+FOTUHI, O., FONG, G. T., ZANNA, M. P., BORLAND, R., YONG, H. H., & CUMMINGS,
+K. M. (2013). PATTERNS OF COGNITIVE DISSONANCE-REDUCING BELIEFS AMONG SMOKERS:
+A LONGITUDINAL ANALYSIS FROM THE INTERNATIONAL TOBACCO CONTROL (ITC) FOUR
+COUNTRY SURVEY. TOBACCO CONTROL, 22(1), 52–58.
+WATZLAWICK, P., BEAVIN, J. H., & JACKSON, D. (1967). THE PRAGMATICS OF HUMAN
+COMMUNICATION. NORTON.
+WUBBELS, T., & BREKELMANS, M. (2005). TWO DECADES OF RESEARCH ON TEACHER-
+STUDENT RELATIONSHIPS IN CLASS. INTERNATIONAL JOURNAL OF EDUCATIONAL RESEARCH, 43, 6–24.
+WUBBELS, T., BREKELMANS, M., & HOOYMAYERS, H. P. (1992). DO TEACHER IDEALS
+DISTORT THE SELF-REPORTS OF THEIR INTERPERSONAL BEHAVIOR? TEACHING AND TEACHER
+EDUCATION, 8, 47–58.
+WUBBELS, T., CRÉTON, H. A., & HOOYMAYERS, H. P. (1985). DISCIPLINE PROBLEMS OF
+BEGINNING TEACHERS, INTERACTIONAL TEACHER BEHAVIOR MAPPED OUT. ABSTRACTED IN
+RESOURCES IN EDUCATION, 20(12), 153. ERIC DOCUMENT 260040.
+Suggested Readings and Links
+WUBBELS, T., DEN BROK, P., VAN TARTWIJK, J., & LEVY, J. (2012).
+INTERPERSONAL RELATIONSHIPS IN EDUCATION AN OVERVIEW OF CONTEMPORARY
+RESEARCH. SENSE PUBLISHERS.
+AVAILABLE VIA HTTPS://TINYURL.COM/WVWPP3W7
+WUBBELS, T., LEVY, J., & BREKELMANS, M. (1997, APRIL). PAYING
+ATTENTION TO RELATIONSHIPS. EDUCATIONAL LEADERSHIP, 54(1), 82–86.
+TEACHERS’ INTERPERSONAL SKILLS ARE ESSENTIAL TO CREATING A POSITIVE
+CLASSROOM CLIMATE. THE QUESTIONNAIRE FOR TEACHER INTERACTION –
+DEVELOPED IN THE NETHERLANDS, THE U.S., AND AUSTRALIA – PROVIDES A
+ROADMAP FOR PROFESSIONAL IMPROVEMENT.
+AVAILABLE VIA HTTPS://TINYURL.COM/4DC3HNVR
+WUBBELS, T., BREKELMANS, M., DEN BROK, P., LEVY, J., MAINHARD,
+T., & VAN TARTWIJK, J. (2012). LET’S MAKE THINGS BETTER: DEVELOPMENTS
+IN RESEARCH ON INTERPERSONAL RELATIONSHIPS IN EDUCATION. IN
+T. WUBBELS, P. DEN BROK, J. VAN TARTWIJK, & J. LEVY (EDS.), INTERPERSONAL
+RELATIONSHIPS IN EDUCATION (PP. 225–250). SENSE PUBLISHERS.
+AVAILABLE VIA HTTPS://TINYURL.COM/58PW9VS7
+VIDEOS
+
+THIS IS PART OF THE VODCAST SERIES PRODUCED BY PROF. SUSAN
+RODRIGUES. IN THIS VODCAST PROF THEO WUBBELS (PHD) TALKS ABOUT
+HIS RESEARCH ON INTERPERSONAL INTERACTIONS BETWEEN THE
+STUDENT AND TEACHERS AND THE IMPACT IN HAS ON BEHAVIOUR IN THE
+CLASSROOM.
+AVAILABLE VIA WWW.YOUTUBE.COM/WATCH?V=XW2-UK9G0JS&T=7S
+INSTITUTE OF EDUCATION SCIENCES: STRENGTHENING RELATIONSHIPS
+WITH STUDENTS FROM DIVERSE BACKGROUNDS.
+AVAILABLE VIA WWW.YOUTUBE.COM/WATCH?V=2HW0DBXOMJQ
+
+264
+5
+In the Classroom
+WEBSITES
+
+EDUCATION NORTHWEST: RESOURCES FOR BUILDING TEACHER-STUDENT
+RELATIONSHIPS.
+AVAILABLE VIA HTTPS://EDUCATIONNORTHWEST.ORG/RESOURCES/
+RESOURCES-BUILDING-TEACHER-STUDENT-RELATIONSHIPS
+THE NATIONAL CENTER ON SAFE SUPPORTIVE LEARNING ENVIRONMENTS
+(NCSSLE): INFORMATION AND TECHNICAL ASSISTANCE FOR STATES,
+DISTRICTS, SCHOOLS, INSTITUTIONS OF HIGHER LEARNING, AND
+COMMUNITIES FOCUSED ON IMPROVING SCHOOL CLIMATE AND
+CONDITIONS FOR LEARNING
+AVAILABLE VIA HTTPS://SAFESUPPORTIVELEARNING.ED.GOV/

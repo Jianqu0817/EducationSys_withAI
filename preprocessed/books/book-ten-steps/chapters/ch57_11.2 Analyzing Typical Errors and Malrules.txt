@@ -1,0 +1,52 @@
+234  Step 8: Analyze Cognitive Rules
+general in nature. It merely provides a description of the goals that must be
+reached and the heuristics that may be helpful for reaching those goals. It can
+never ensure that the problem will be solved, because the goals are not at the
+entry level of the target group and the heuristics are merely rules of thumb
+that may help reach these goals. Learners instructed according to the SAP
+are provided with ‘direction’ in problem solving, and this might shorten the
+long and arduous process of arriving at this general plan themselves—but it
+does not necessarily do so. In summary, SAPs serve as a heuristic guide to the
+nonrecurrent task aspects, while IF-THEN rules and flowcharts resulting
+from an information-processing analysis yield an algorithmic prescription
+for performing recurrent aspects of the task correctly.
+11.2  Analyzing Typical Errors and Malrules
+The Ten Steps focuses on a rational analysis of correct IF-THEN rules and
+procedures. This provides the basis for telling learners how the recurrent
+aspects of the task should be performed. In addition, an empirical analysis
+can and should be performed to find out which typical errors learners tend
+to make when applying particular rules or performing particular procedural
+steps. At the start of a training program, learners often make these typical
+errors intuitively or based upon their prior experiences. The typical errors
+must be analyzed because this enables the specification of error recovery
+information, telling the learner how to recover from an error before apply-
+ing the correct rule. Table 11.1 provides some examples of typical errors.
+Table 11.1 
+Examples of typical errors, which might evolve into malrules if not
+properly corrected.
+Typical error/malrule
+Correct rule
+If you want to switch the values of
+variables A and B, then state A = B
+and B = A
+If you want to switch the values of
+variables A and B, then state C = A,
+A = B, and B = C
+If you want to switch off the
+computer, then press the power
+button
+If you want to shut down the
+computer, then click <Windows
+icon>, then click <Power>, and then
+click <Shut Down>
+If you want to expand the
+expression (x + y)2, then just
+square each term (i.e., x2 + y2)
+If you want to expand the expression
+(x + y)2, then multiply x + y by x + y
+(i.e., x2 + 2xy + y2)
+Typical errors often reflect the intention to apply the correct rule but still
+having things go wrong. It is especially important to identify errors related
+to rules or procedural steps that are difficult to apply, dangerous to perform,
+or easily omitted by the learners in the target group. For instance, for the rule
+“If you want to select a word, then place the cursor on it and double-click

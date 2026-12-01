@@ -1,0 +1,863 @@
+ing yourself about the justice of your case. Terminating an intervention trial
+prematurely for ethical reasons when participants in one arm are faring par-
+ticularly badly is different, and is discussed elsewhere [9].
+Going back and raking over your data to look for ‘interesting’ or
+‘unplanned’ results (retrospective subgroup analysis or, more colloquially,
+data dredging) is known as data-­dredging bias and can lead to false conclu-
+sions [10,11]. In an early study on the use of aspirin in the prevention of
+stroke in predisposed patients, the results showed a significant effect in both
+sexes combined, and a retrospective subgroup analysis appeared to show that
+the effect was confined to men [12]. This conclusion led to aspirin being
+withheld from women for many years until the results of other studies
+
+Statistics for the non-­statistician  71
+Chapter 5
+(including a large meta-­analysis  [13]) showed this subgroup effect to be
+spurious.
+This and other examples are given in a paper by Oxman and Guyatt [14],
+‘A consumer’s guide to subgroup analysis’, which reproduces a useful check-
+list for deciding whether apparent differences in subgroup response are real.
+Paired data, tails and outliers
+Were paired tests performed on paired data?
+Students often find it difficult to decide whether to use a paired or unpaired
+statistical test to analyse their data. There is, in fact, no great mystery about this.
+If you measure something twice on each participant (e.g. lying and standing
+blood pressure), you will probably be interested not just in the average differ-
+ence in lying versus standing blood pressure in the entire sample but also in how
+much each individual’s blood pressure changes with position. In this situation,
+you have what are called paired data, because each measurement in one posi-
+tion is paired with a measurement on the same person in a different position.
+In this example, it is having the same person on both occasions that
+makes the pairings, but there are other possibilities (e.g. any two measure-
+ments made of bed occupancy of the same hospital ward). In these situa-
+tions, it is likely that the two sets of values will be significantly correlated
+(e.g. my blood pressure next week is likely to be closer to my blood pressure
+last week than to the blood pressure of a randomly selected adult last week).
+In other words, we would expect two randomly selected ‘paired’ values to
+be closer to each other than two randomly selected ‘unpaired’ values.
+Unless we allow for this, by carrying out the appropriate ‘paired’ sample
+tests, we can end up with a biased estimate of the significance of our results.
+Was a two-­tailed test performed whenever the effect of an
+intervention could conceivably be a negative one?
+Reflecting a possible general aversion to statistics, the concept of a test with
+tails might cause some researchers to think of devils or snakes. In fact, the
+term tail refers to the extremes of the distribution  –­ the dark areas in
+Figure 5.1. Let’s say that a graph represents the diastolic blood pressures of a
+group of individuals of which a random sample are about to be put on a low-­
+sodium diet. If you assume that a low-­sodium diet has a significant lowering
+effect on blood pressure, subsequent blood pressure measurements on these
+participants would be more likely to lie within the left-­hand ‘tail’ of the graph.
+Hence, we would analyse the data with one-­tailed statistical tests because we
+assumed a fall in diastolic blood pressure.
+But on what grounds might we assume that a low-­sodium diet could only
+conceivably put blood pressure down but could never put it up? Even if there
+
+72  How to read a paper
+Chapter 5
+are valid physiological reasons why that might be the case in this particular
+example, it is certainly not good science always to assume that you know the
+direction of the effect that your intervention will have. A new drug intended to
+relieve nausea, for example, might actually exacerbate it; and an educational
+leaflet intended to reduce anxiety might increase it. Hence, your statistical
+analysis should, in general, test the hypothesis that either high or low values in
+your outcome variable dataset have arisen by chance. In the language of the
+statisticians, this means you need a two-­tailed statistical test unless you have
+very convincing evidence that the difference can only be in one direction.
+Were ‘outliers’ analysed with both common sense
+and appropriate statistical adjustments?
+Unexpected results may reflect idiosyncrasies in the participant (e.g. unusual
+metabolism), errors in measurement (e.g. faulty equipment), errors in inter-
+pretation (e.g. misreading a meter reading) or errors in calculation (e.g. mis-
+placed decimal points). Only the first of these is a ‘real’ result that deserves to
+be included in the analysis. A result that is many orders of magnitude away
+from the others is less likely to be genuine, but it may be. A few years ago,
+while doing a research project, Trisha measured a number of different hor-
+mone levels in about 30 participants. One participant’s growth hormone levels
+came back about 100 times higher than everyone else’s. Trisha assumed that
+this result was a transcription error, so she moved the decimal point two places
+to the left. Some weeks later, she met the technician who had analysed the
+specimens and he asked ‘Whatever happened to that chap with acromegaly?’.
+A right course of action should have been to contact the lab technician and
+to verify the accuracy of the data from the original source. Outliers are easily
+detected using graphs such as histograms and box plots. This often leads to
+skewed distribution of data and you are inclined to use non-­parametric sta-
+tistical tests. However, some transformations (such a log transformation or
+reciprocal as mentioned before) can convert the same data to appear nor-
+mally distributed. We can then use parametric statistical tests.
+Statistically correcting for outliers (e.g. to modify their effect on the overall
+result) is quite a sophisticated statistical manoeuvre. If you are interested, try
+the relevant section in your favourite statistics textbook.
+Correlation, regression and causation
+Has correlation been distinguished from regression, and has the
+correlation coefficient (r-­value) been calculated and interpreted
+correctly?
+For many non-­statisticians, the terms correlation and regression are synony-
+mous and refer vaguely to a mental image of a scatter plot with dots sprinkled
+
+Statistics for the non-­statistician  73
+Chapter 5
+messily along a diagonal line sprouting from the intercept of the axes. You
+would be right in assuming that, if two things are not correlated, it will be
+meaningless to attempt a regression. But regression and correlation are both
+precise statistical terms that serve different functions [4].
+The r-­value (or to give it its official name, ‘Pearson’s product–­moment correla-
+tion coefficient’) is among the most overused statistical instruments in the book.
+Strictly speaking, the r-­value is not valid unless certain criteria are fulfilled:
+1. The data (or, more accurately, the population from which the data are
+drawn) should be normally distributed. If they are not, non-­parametric
+tests of correlation should be used instead (see Table 5.1).
+2. The two variables should be structurally independent (i.e. one should not
+be forced to vary with the other). If they are not, a paired t or other paired
+test should be used instead.
+3. Only a single pair of measurements should be made on each participant,
+as the measurements made on successive participants need to be statisti-
+cally independent of each other if we are to end up with unbiased esti-
+mates of the population parameters of interest.
+4. Every r-­value should be accompanied by a p-­value, which expresses how
+likely an association of this strength would be to have arisen by chance, or
+(better) a confidence interval, which expresses the range within which the
+‘true’ R-­value is likely to lie. (Note that lower case ‘r’ represents the corre-
+lation coefficient of the sample, whereas upper case ‘R’ represents the cor-
+relation coefficient of the entire population; p-­values and confidence
+intervals are discussed in more detail below).
+Remember, too, that even if the r-­value is an appropriate value to calculate
+from a set of data, it does not tell you whether the relationship, however
+strong, is causal.
+The term regression refers to a mathematical equation that allows one varia-
+ble (the target variable) to be predicted from another (the independent variable).
+Regression, then, implies a direction of influence, although, as the next section
+will argue, it does not prove causality. In the case of multiple regression, a far
+more complex mathematical equation (which, thankfully, usually remains the
+secret of the computer that calculated it) allows the target variable to be pre-
+dicted from two or more independent variables (often known as covariables).
+The simplest regression equation, which you may remember from your
+school days, is y = a + bx, where y is the dependent variable (plotted on the
+vertical axis), x is the independent variable (plotted on the horizontal axis),
+a is the y-­intercept and b is a constant. Not many biological variables can be
+predicted with such a simple equation. The weight of a group of people, for
+example, varies with their height, but not in a linear way. In the first edition
+
+74  How to read a paper
+Chapter 5
+of this book, Trisha gave the example, ‘I am twice as tall as my son and three
+times his weight, but although I am four times as tall as my newborn
+nephew I am much more than six times his weight’. Both son and nephew
+now tower over Trisha, but the example will hold. Weight probably varies
+more closely with the square of someone’s height than with height itself, so
+a quadratic rather than a linear regression would be more appropriate.
+Even when you have fed sufficient height–­weight data into a computer for
+it to calculate the regression equation that best predicts a person’s weight
+from their height, your predictions would still be pretty poor, as weight and
+height are not all that closely correlated. There are other things that influence
+weight in addition to height, and we could, to illustrate the principle of mul-
+tiple regression, enter data on age, sex, daily calorie intake and physical activ-
+ity level into the computer and ask it how much each of these covariables
+contributes to the overall equation (or model).
+The elementary principles described here, particularly the numbered points
+earlier, should help you spot whether correlation and regression are being
+used correctly in the paper you are reading. A more detailed discussion on the
+subject can be found in statistical textbooks listed at the end of this chapter [5–­7]
+and in the fourth article in the Basic Statistics for Clinicians series [4].
+Have assumptions been made about the nature and
+direction of causality?
+Remember the ecological fallacy: just because a town has a large number of
+unemployed people and a very high crime rate, it does not necessarily follow
+that the unemployed are committing the crimes! In other words, the pres-
+ence of an association between A and B tells you nothing at all about either
+the presence or the direction of causality. To demonstrate that A has caused
+B (rather than B causing A, or A and B both being caused by C), you need
+more than a correlation coefficient. Box 5.2 gives some criteria, originally
+developed by Sir Austin Bradford Hill  [15], which should be met before
+assuming causality. We explore these criteria further in Chapter 18.
+Probability and confidence
+Have p-­values been calculated and interpreted appropriately?
+One of the first values a student of statistics learns to calculate is the p-­value;
+that is, the probability that any particular outcome would have arisen by
+chance. Standard scientific practice, which is essentially arbitrary, usually
+deems a p-­value of less than 1 in 20 (expressed as p < 0.05 and equivalent to
+a betting odds of 20 to 1) as ‘statistically significant’ and a p-­value of less than
+1 in 100 (p < 0.01) as ‘statistically highly significant’.
+By definition, then, 1 chance association in 20 (this must be around one
+major published result per journal issue) will appear to be significant when it
+
+Statistics for the non-­statistician  75
+Chapter 5
+isn’t, and 1 in 100 will appear highly significant when it is really what Trisha’s
+children call a ‘fluke’. Hence, if the researchers have made multiple compari-
+sons, they ought to make a correction to try to allow for them. The most
+widely known procedure for doing this is probably the Bonferroni test
+(described in most standard statistical textbooks), although a reviewer of
+earlier editions of this book described this as ‘far too severe’ and offered sev-
+eral others. Rather than speculate on tests that we don’t personally under-
+stand, we recommend asking a statistician’s advice if the paper you are
+reading makes multiple comparisons.
+A result in the statistically significant range (p < 0.05 or p < 0.01, depending
+on what you have chosen as the cutoff) suggests that the authors should reject
+the null hypothesis (i.e. the hypothesis that there is no real difference between
+two groups). But as we have argued earlier (see section ‘Were preliminary sta-
+tistical questions addressed?’), a p-­value in the non-­significant range tells you
+that either there is no difference between the groups or there were too few par-
+ticipants to demonstrate such a difference if it existed. It does not tell you which.
+The p-­value has a further limitation. Guyatt and colleagues [1] conclude
+thus, in the first article of their ‘Basic Statistics for Clinicians’ series on
+hypothesis testing using p-­values:
+Why use a single cut-­off point [for statistical significance] when the
+choice of such a point is arbitrary? Why make the question of whether a
+treatment is effective a dichotomy (a yes–­no decision) when it would be
+more appropriate to view it as a continuum?
+For this, we need confidence intervals, which are considered next.
+Box 5.2  Tests for causation
+1 Is there evidence from true experiments in humans?
+2 Is the association strong?
+3 Is the association consistent from study to study?
+4 Is the temporal relationship appropriate (i.e. did the postulated cause
+­precede the postulated effect)?
+5 Is there a dose–­response gradient (i.e. does more of the postulated effect
+follow more of the postulated cause)?
+6 Does the association make epidemiological sense?
+7 Does the association make biological sense?
+8 Is the association specific?
+9 Is the association analogous to a previously proven causal association?
+Source: Adapted from Hill [15].
+
+76  How to read a paper
+Chapter 5
+Have confidence intervals been calculated and do the authors’
+conclusions reflect them?
+A confidence interval, which a good statistician can calculate on the result
+of just about any effect size of interest (proportion, the r-­value, the odds
+ration [OR], the absolute risk reduction [ARR], the number needed to treat
+and the sensitivity, specificity and other key features of a diagnostic test),
+allows you to estimate for both ‘positive’ trials (those that show a statisti-
+cally significant difference between two arms of the trial) and ‘negative’
+ones (those that appear to show no difference), whether the strength of the
+evidence is strong or weak, and whether the study is definitive (i.e. obviates
+the need for further similar studies). The calculation of confidence inter-
+vals has been covered with great clarity in the classic book Statistics with
+Confidence  [16] and their interpretation has been covered by Guyatt
+et al. [2] and Sedgwick [17].
+If you repeated the same clinical trial hundreds of times, you would not
+obtain exactly the same result each time. But, on average, you would estab-
+lish a particular level of difference (or lack of difference) between the two
+arms of the trial. In 90% of the trials, the difference between two arms would
+lie within certain broad limits, and in 95% of the trials, it would lie between
+certain, even broader, limits.
+Now, if, as is usually the case, you only conducted one trial, how do you
+know how close the result is to the ‘real’ difference between the groups? The
+answer is that you don’t. But by calculating, say, the 95% confidence interval
+around your result, you will be able to say that there is a 95% chance that the
+‘real’ difference lies between these two limits. The sentence to look for in a
+paper should read something like this one:
+In a trial of the treatment of heart failure, 33% of the patients randomised
+to ACE inhibitors died, whereas 38% of those randomised to hydralazine
+and nitrates died. The point estimate of the difference between the groups
+[the best single estimate of the benefit in lives saved from the use of an
+ACE inhibitor] is 5%. The 95% confidence interval around this difference
+is −1.2% to +12%.
+More likely, the results would be expressed in the following shorthand: ‘The
+ACE inhibitor group had a 5% (95% CI −1.2 to +12) higher survival’.
+In this particular example, the 95% confidence interval overlaps zero
+­difference and, if we were expressing the result as a dichotomy (i.e. is the
+hypothesis ‘proven’ or ‘disproven’?), we would classify it as a negative trial. Yet, as
+Guyatt and colleagues argue [2], there probably is a real ­difference, and it prob-
+ably lies closer to 5% than either −1.2% or +12%. A more useful conclusion
+from these results is that ‘all else being equal, an  angiotensin-­converting
+
+Statistics for the non-­statistician  77
+Chapter 5
+enzyme (ACE) inhibitor is probably the appropriate choice for patients with
+heart failure, but the strength of that inference is weak’ [2].
+As section ‘Ten questions to ask about a paper that claims to validate a
+diagnostic or screening test’ in Chapter 8 argues, the larger the trial (or the
+larger the pooled results of several trials), the narrower the confidence inter-
+val, and, therefore, the more likely the result is to be definitive.
+In interpreting ‘negative’ trials, one important thing you need to know is
+‘would a much larger trial be likely to show a significant benefit?’. To answer
+this question, look at the upper 95% confidence interval of the result. There
+is only one chance in 40 (i.e. a 2.5% chance, as the other 2.5% of extreme
+results will lie below the lower 95% confidence interval) that the real result
+will be this much or more. Now ask yourself: ‘Would this level of difference
+be clinically significant?’ and if it wouldn’t, you can classify the trial as not
+only negative but also definitive. If, on the other hand, the upper 95% confi-
+dence interval represented a clinically significant level of difference between
+the groups, the trial may be negative but it is also non-­definitive.
+Until fairly recently, the use of confidence intervals was relatively uncom-
+mon in medical papers. Fortunately, most trials in journals that follow
+Consolidated Standards of Reporting Trials or CONSORT guidelines (see
+Chapter 6) now include these routinely, but even so, many authors do not
+interpret their confidence intervals correctly. You should check carefully in
+the discussion section to see whether the authors have correctly concluded:
+(i) whether and to what extent their trial supported their hypothesis, and (ii)
+whether any further studies need to be done.
+The bottom line (quantifying the chance of benefit
+and harm)
+Have the authors expressed the effects of an intervention
+in terms of the likely benefit or harm that an individual patient
+can expect?
+It is all very well to say that a particular intervention produces a ‘statistically
+significant difference’ in outcome but if you were being asked to take a new
+medicine, you would want to know how much better your chances would be
+(in terms of any particular outcome) compared with your chances if you
+didn’t take the new medicine. Three simple calculations (and we promise you
+they are simple: if you can add, subtract, multiply and divide you will be able
+to follow this section) will enable you to answer this question objectively and
+in a way that means something to the non-­statistician. The calculations are
+the relative risk reduction, the ARR and the number needed to treat.
+To illustrate these concepts, and to persuade you that you need to know
+about them, let us tell you about a survey that Fahey and his colleagues [18]
+
+78  How to read a paper
+Chapter 5
+conducted a few years ago. They wrote to 182 board members of district
+health authorities in England (all of whom would be in some way responsible
+for making important health service decisions) and put the following data to
+them about four different rehabilitation programmes for heart attack vic-
+tims. They asked which one they would prefer to fund:
+•• Programme A –­ which reduced the rate of deaths by 20%.
+•• Programme B –­ which produced an absolute reduction in deaths of 3%.
+•• Programme C –­ which increased patients’ survival rate from 84% to 87%.
+•• Programme D –­ which meant that 31 people needed to enter the pro-
+gramme to avoid one death.
+Of the 140 board members who responded, only 3 spotted that all
+4  ­‘programmes’ in fact related to the same set of results. The other 137
+­participants all selected one of the programmes in preference to one of the
+others, thus revealing (as well as their own ignorance) the need for better
+basic training in epidemiology for healthcare policymakers. In fact,
+‘Programme A’ is the relative risk reduction; ‘Programme B’ is the ARR;
+‘Programme C’ is another way of expressing the ARR and ‘Programme D’ is
+the number needed to treat.
+Let’s continue with this example, which Fahey and colleagues reproduced
+from a study by Yusuf and colleagues [19]. We have expressed the figures as
+a two by two table giving details of which treatment the patients received in
+their randomised trial and whether they were dead or alive 10 years later
+(Table 5.2).
+Simple maths tells you that patients on medical therapy have a 404/1325 =
+0.305 or 30.5% chance of being dead at 10 years. This is the absolute risk of
+death for the control (medical therapy) group: let’s call it x. Patients ran-
+domised to coronary artery bypass grafting (CABG) have a 350/1324 = 0.264
+or 26.4% chance of being dead at 10 years. This is the absolute risk of death
+for the intervention (CABG) group: let’s call it y.
+The relative risk of death in patients treated with CABG compared with
+medical intervention controls –­ is y/x or 0.264/0.305 = 0.87 (87%).
+Table 5.2  Data from a trial of medical therapy versus coronary artery bypass
+grafting (CABG) after heart attack [18,19]
+Outcome at 10 years
+Total number of patients
+randomised in each group
+Treatment
+Dead
+Alive
+Medical therapy
+404
+921
+1325
+CABG
+350
+974
+1324
+
+Statistics for the non-­statistician  79
+Chapter 5
+The relative risk reduction (i.e. the amount by which the risk of death is
+reduced in the CABG group compared with the control group) is 100 − 87%
+(1 − y/x) = 13%.
+The ARR (or risk difference)  –­ that is, the absolute amount by which
+CABG reduces the risk of death at 10 years –­ is 30.5 − 26.4% = 4.1% (0.041).
+The number needed to treat (i.e. how many patients need a CABG to pre-
+vent, on average, one death by 10 years) is the reciprocal of the ARR, 1/ARR
+= 1/0.041 = 24. In other words, while CABG was more effective than medical
+therapy, 24 people would need to have one to prevent one additional death.
+The general formulae for calculating these ‘bottom line’ effects of an inter-
+vention are reproduced in Appendix 2. For a discussion on which of these
+values is most useful in which circumstances, see Jaeschke and colleagues’
+article in the ‘Basic Statistics for Clinicians’ series [3].
+Summary
+It is possible to be seriously misled by taking the statistical competence (and/
+or the intellectual honesty) of authors for granted. Statistics can be an intimi-
+dating science, and understanding its finer points often calls for expert help.
+But we hope that this chapter has shown you that the statistics used in most
+medical research papers can be evaluated –­ at least up to a point –­ by the non-­
+expert using a simple checklist such as that in Appendix 1. In addition, you
+might like to check the paper you are reading (or writing) against the com-
+mon errors given in Box 5.1. If you are hungry for more on statistics and their
+issues and misinterpretation, and guidelines for statistical reporting, try
+these three papers: (1) the classic paper ‘Statistical tests, P values, confidence
+intervals, and power: a guide to misinterpretations’ by Sander Greenland and
+colleagues  [20]; (2) Riley and colleagues’ paper on the 12  most common
+issues encountered during statistical peer review in the BMJ  –­ ‘On the
+12th day of Christmas, a statistician sent to me. . .’ [21]; and (3) Assel and
+colleagues’ ‘Guidelines for reporting of statistics for clinical research in
+­urology’ [22]. It is very likely that these guidelines could be transferable to
+research in other healthcare fields.
+Exercises based on this chapter
+1. Take a current clinical journal and select four or five (perhaps all the
+research papers in one issue) that describe an intervention trial. Now, tak-
+ing each paper in turn, list all the statistical tests used in the study. Can
+you justify why each test was used? What value did each test add?
+2. Using the same set of papers, find the estimate of benefit and the estimate
+of harm from each treatment. Express these as number needed to treat. If
+this figure is not given in the paper, try to calculate it from the raw data.
+
+80  How to read a paper
+Chapter 5
+3. Go back to the section on non-­parametric (rank order) statistics. Now,
+find a paper which uses one of the non-­parametric tests in Table 5.1. Why
+did the authors choose a non-­parametric test instead of a more powerful
+parametric test?
+References
+1. Guyatt G, Jaeschke R, Heddle N, et al. Basic statistics for clinicians: 1. Hypothesis
+testing. CMAJ 1995; 152: 27–­32.
+2. Guyatt G, Jaeschke R, Heddle N, et al. Basic statistics for clinicians: 2. Interpreting
+study results: confidence intervals. CMAJ 1995; 152: 169–­73.
+3. Jaeschke R, Guyatt G, Shannon H, et al. Basic statistics for clinicians: 3. Assessing
+the effects of treatment: measures of association. CMAJ 1995; 152: 351–­7.
+4. Guyatt G, Walter S, Shannon H, et al. Basic statistics for clinicians: 4. Correlation
+and regression. CMAJ 1995; 152: 497–­504.
+5. Altman DG. Practical Statistics for Medical Research. 2nd edn. London: Chapman
+& Hall; 2020.
+6. Bland M. An Introduction to Medical Statistics. 4th edn. Oxford: Oxford University
+Press; 2015.
+7. Kirkwood BR, Sterne JAC, Kirkwood BR. Essential Medical Statistics. 2nd edn.
+New Malden, MA: Blackwell Science; 2003.
+8. Casals M, Finch CF. Sports biostatistician: a critical member of all sports science
+and medicine teams for injury prevention. British Journal of Sports Medicine 2018;
+52: 1457–­61.
+9. Pocock SJ. When (not) to stop a clinical trial for benefit. JAMA 2005; 294:
+2228–­30.
+10. Erasmus A, Holman B, Ioannidis JPA. Data-­dredging bias. BMJ Evidence-­Based
+Medicine 2022; 27: 209–­11.
+11. Delgado-­Rodriguez M, Llorca J. Bias. Journal of Epidemiology and Community
+Health 2004; 58: 635–­41.
+12. Canadian Cooperative Study Group. A randomized trial of aspirin and sulfin-
+pyrazone in threatened stroke. New England Journal of Medicine 1978; 299: 53–­9.
+13. Antiplatelet Trialists’ Collaboration. Secondary prevention of vascular disease by
+prolonged antiplatelet treatment. British Medical Journal 1988; 296: 320–­31.
+14. Oxman AD, Guyatt GH. A consumer’s guide to subgroup analyses. Annals of
+Internal Medicine 1992; 116: 78–­84.
+15. Hill AB. The environment and disease: association or causation? Proceedings of
+the Royal Society of Medicine 1965; 58: 295–­300.
+16. Altman DG, Machin D, Bryant TN, et  al., eds. Statistics With Confidence:
+Confidence intervals and statistical guidelines. 2nd edn. London: BMJ Books; 2011.
+17. Sedgwick P. Understanding confidence intervals. BMJ 2014; 349: g6051.
+18. Fahey T, Griffiths S, Peters TJ. Evidence based purchasing: understanding results
+of clinical trials and systematic reviews. BMJ 1995; 311: 1056–­9.
+19. Yusuf S, Zucker D, Passamani E, et  al. Effect of coronary artery bypass graft
+­surgery on survival: overview of 10-­year results from randomised trials by the
+
+Statistics for the non-­statistician  81
+Chapter 5
+Coronary Artery Bypass Graft Surgery Trialists Collaboration. Lancet 1994; 344:
+563–­70.
+20. Greenland S, Senn SJ, Rothman KJ, et al. Statistical tests, P values, confidence
+intervals, and power: a guide to misinterpretations. European Journal of
+Epidemiology 2016; 31: 337–­50.
+21. Riley RD, Cole TJ, Deeks J, et al. On the 12th day of Christmas, a statistician sent
+to me. . . BMJ 2022; 379: e072883.
+22. Assel M, Sjoberg D, Elders A, et  al. Guidelines for reporting of statistics for
+­clinical research in urology. BJU International 2019; 123: 401–­10.
+
+How to Read a Paper: The Basics of Evidence-Based Healthcare, Seventh Edition.
+Trisha Greenhalgh and Paul Dijkstra.
+© 2025 John Wiley & Sons Ltd. Published 2025 by John Wiley & Sons Ltd.
+Papers that report clinical
+trials of simple interventions
+Chapter 6
+What is a clinical trial?
+This chapter is about papers that report clinical trials, specifically trials of
+simple interventions –­ interventions that are well demarcated (see Chapter 7
+to find out about complex interventions, which aren’t). A clinical trial is
+­usually (but not always) a randomised controlled trial (RCT), a key study
+design that we introduced in Chapter 3 (see section ‘What are randomised
+controlled trials and why do they matter?’) and explained more about in
+Chapter 4 (see subsection ‘Sources of bias in randomised controlled trials’).
+Here, we build on those introductory sections and discuss the most common
+kind of simple intervention trial, the RCT of drug therapy. We also consider
+how to make a decision about therapy and the curse of surrogate endpoints.
+Finally, we introduce the Consolidated Standards of Reporting Trials
+(CONSORT) statement, which lists what information you should expect to
+find in a paper reporting an RCT of simple intervention.
+As mentioned in the introductory sections on RCTs in Chapters 3 and 4,
+clinical trials compare the effects of one treatment with another. They may
+involve patients, healthy people, or both [1]. Many clinicians and researchers
+consider clinical trials to be the gold standard method for evaluation of
+healthcare interventions, with inherent advantages over non-­randomised
+observational studies [2]. Clinical trials aim to generate high-­quality ­evidence
+about the most effective treatment or preventative strategy for patients with
+a specific condition (such as established coronary heart disease) or people
+with risk factors (such as high serum cholesterol levels) who are at risk of
+developing a condition in the future. Clinical trials are generally expensive,
+lengthy and complicated. Unnecessary clinical trials (e.g. ones that repeat
+definitive studies already in the literature) are therefore wasteful of scarce
+human and monetary resources (not to mention a waste of everyone’s time,
+including the patients who volunteer for the study). The first –­ and probably
+
+Papers that report clinical trials of simple interventions  83
+Chapter 6
+most important –­ question you should ask is whether the trial reported in the
+paper you are reading was really necessary. Did the state of knowledge and
+uncertainty about the condition actually merit a new trial at the time of this
+study was commenced?
+Drug trials: ‘evidence’ and marketing
+If you are a clinical doctor, nurse practitioner or pharmacist (i.e. if you pre-
+scribe or dispense drugs), the pharmaceutical and medical devices industries
+are interested in you, and spend a proportion of their multimillion pound
+annual advertising budget trying to influence you (Box 6.1); however, as a
+past editor of the BMJ, Fiona Godlee states in this editorial:
+it takes two to tango. It’s time for the profession to take a lead. This means
+saying no to gifts and hospitality, ensuring that research and clinical col-
+laborations are transparent and unbiased in their design and reporting,
+refusing to be a guest or ghost author, declining the role of paid opinion
+leader, paying our way for information and education, and refusing
+industry support unless it is entirely transparent and in patients’ or the
+public’s best interests [3].
+Even if you are a mere patient, the industry might, in some countries
+where it is legal, target you directly through direct-­to-­consumer advertising
+(DTCA) [4]. Robert Shmerling has described how DTCA could ‘hook us’; he
+gives examples of advertising words that should sound alarm bells [5]. When
+Trisha wrote the first edition of this book in 1995, the standard management
+of vaginal thrush (Candida infection) was for a doctor to prescribe clotrima-
+zole pessaries. By the time the second edition was published in 2001, these
+pessaries were available over the counter in pharmacies. For the past 15 years,
+clotrimazole has been advertised on prime-­time TV –­ thankfully after the
+nine o’clock watershed –­ and more recently the manufacturers of this and
+other powerful drugs are advertising directly to consumers via the Internet
+and social media [6]. In case you were wondering, such advertising is often
+biased; for example, it tends to place more emphasis on benefits than risks
+and it tends to imply that the condition isn’t going to get better on its own [7].
+One of the most effective ways of changing the prescribing habits of a cli-
+nician is still via a pharmaceutical sales representative (known to most of us
+in the UK as the ‘drug rep’ and to our North American colleagues as the
+‘detailer’), who travels round with a briefcase full of ‘evidence’ in support of
+their wares [8]. Indeed, as we discuss in more detail in Chapters 14 and 15,
+the evidence-­based medicine movement has learnt a lot from the drug indus-
+try in recent years about changing the behaviour of physicians, and now uses
+
+84  How to read a paper
+Chapter 6
+the same sophisticated techniques of persuasion in what is known as
+­academic detailing of individual health professionals [9]. Interestingly, DTCA
+often works by harnessing the persuasive power of the patient, who effec-
+tively becomes an unpaid ‘rep’ for the pharmaceutical industry. If you think
+you’d be able to resist a patient more easily than a real rep, you’re probably
+wrong –­ as Becker and Midoun’s systematic review of DTCA in ­psychiatric
+conditions showed [10]. Pharmaceutical companies also know the significant
+DTCA potential of big sport events like the Super Bowl, as Gray and col-
+leagues’ study illustrates [11].
+Before you agree to meet a pharmaceutical rep (or when a patient attends
+with a newspaper article, Internet download or a ChatGPT summary
+Box 6.1  Ten tips for the pharmaceutical industry: how to present
+your product in the best light
+1 Think up a plausible physiological mechanism for why the drug works and
+become slick at presenting it. Preferably, find a surrogate endpoint that is
+heavily influenced by the drug (see section ‘Making decisions about
+therapy’).
+2 When designing clinical trials, select a patient population, clinical features
+and trial length that reflect the maximum possible response to the drug.
+3 If possible, compare your product only with placebos. If you must com-
+pare it with a competitor, make sure the latter is given at a sub-­therapeutic
+dose.
+4 Include the results of pilot studies in the figures for definitive studies, so it
+looks as if more patients have been randomised than is actually the case.
+5 Omit mention of any trial that had a fatality or serious adverse drug
+­reaction in the treatment group. If possible, don’t publish such studies.
+6 Have your graphics department maximise the visual impact of your
+­message. It helps not to label the axes of graphs or say whether scales are
+linear or logarithmic. Make sure you do not show individual patient data
+or confidence intervals.
+7 Become master of the hanging comparative (‘better’ –­ but better than
+what?).
+8 Invert the standard hierarchy of evidence so that anecdote takes
+­precedence over randomised trials and meta-­analyses.
+9 Name at least three local opinion leaders who use the drug and offer
+‘starter packs’ for the doctor to try.
+10 Present a ‘cost-­effectiveness’ analysis which shows that your product,
+even though more expensive than its competitor, ‘actually works out
+cheaper’ (see section ‘The great guidelines debate’).
+
+Papers that report clinical trials of simple interventions  85
+Chapter 6
+­recommending the drug or device), remind yourself of some basic rules of
+research design. As Chapter 3 argued, questions about the benefits of therapy
+should ideally be addressed with RCTs. But preliminary questions about
+pharmacokinetics (i.e. how the drug behaves while it is getting to its site of
+action), particularly those relating to bioavailability, require a straight dosing
+experiment in healthy (and, if ethical and practicable, sick) volunteers.
+Similarly, a medical device needs to go through a careful design phase to
+optimise its functionality and usability before being tested in a clinical trial.
+This is also the case for artificial intelligence (AI) systems as we discuss in the
+chapter on AI.
+In relation to drugs, common (and hopefully mild) adverse reactions
+may be picked up, and their incidence quantified, in the RCTs undertaken
+to demonstrate efficacy. But rare (and usually more serious) adverse drug
+reactions require both pharmacovigilance surveys (collection of data pro-
+spectively on patients receiving a newly licensed drug) and case–­control
+studies (see section ‘What are cohort studies?’ in Chapter  3) to establish
+­association. Ideally, individual rechallenge experiments (where the patient
+who has had a reaction considered to be caused by the drug is given the
+drug again in ­carefully supervised circumstances) should be performed to
+establish causation [12].
+Pharmaceutical reps do not tell nearly as many lies as they used to
+(drug marketing has become an altogether more sophisticated science),
+but as Goldacre [13] has shown in his book Bad Pharma, they probably
+still provide information that is at best selective and at worst overtly
+biased. It often helps their case, for example, to present the results of
+uncontrolled trials and express them in terms of before-­and-­after differ-
+ences in a particular outcome measure. Reference to the section ‘What are
+cross-­sectional surveys?’ in Chapter  3 and the literature on placebo
+effects  [14,15] should remind you why uncontrolled before-­and-­after
+studies are the stuff of teenage magazines, not hard science. In fact, they
+are discouraged [16].
+The late Dr Andrew Herxheimer, who edited the Drug and Therapeutics
+Bulletin for many years, undertook a survey of ‘references’ cited in adver-
+tisements for pharmaceutical products in the leading UK medical journals.
+He once told Trisha that a high proportion of such references cite ‘data on
+file’ and many more refer to publications written, edited and published
+entirely by the industry. Evidence from these sources has sometimes
+(although by no means invariably) been shown to be of lower scientific
+quality than that which appears in independent, peer-­reviewed journals.
+And let’s face it, if you worked for a drug company that had made a major
+scientific breakthrough, you would probably submit your findings to a
+publication such as the Lancet or the New England Journal of Medicine
+
+86  How to read a paper
+Chapter 6
+before publishing them in-­house. In other words, you don’t need to ‘trash’
+papers about drug trials because of where they have been published,
+but you do need to look closely at the methods and statistical analysis of
+such trials.
+Making decisions about therapy
+Sackett and colleagues [12], in their classic textbook Clinical Epidemiology:
+A basic science for clinical medicine, argued that before starting a patient on a
+drug, the doctor should:
+1. Identify for this patient the ultimate objective of treatment (cure, preven-
+tion of recurrence, limitation of functional disability, prevention of later
+complications, reassurance, palliation, symptomatic relief, etc.).
+2. Select the most appropriate treatment using all available evidence (this
+includes addressing the question of whether the patient needs to take any
+drug at all).
+3. Specify the treatment target (how will you know when to stop treatment,
+change its intensity or switch to some other treatment?).
+For example, in the treatment of high blood pressure, the doctor might
+decide that:
+1. the ultimate objective of treatment is to prevent (further) target organ
+damage to brain, eye, heart, kidney and so on (and thereby prevent serious
+complications such as stroke and, ultimately, death)
+2. the choice of specific treatment is between the various classes of antihyper-
+tensive drugs selected on the basis of randomised, placebo-­controlled and
+comparative trials –­ as well as between non-­drug treatments such as salt
+restriction; and
+3. the treatment target might be a phase V diastolic blood pressure (right
+arm, sitting) of less than 90 mmHg, or as close to that as tolerable in the
+face of drug adverse effects.
+Note that in some situations (e.g. terminal care), the ultimate objective of
+treatment may not be to prolong life but, whatever it is, it should be stated
+and the drug regimen organised to achieve it. If Sackett et al.’s three steps are
+not followed, therapeutic chaos can result. For example, in old (> 74 years)
+adults, unless your patient has type 2 diabetes, statin treatment will likely not
+reduce atherosclerotic cardiovascular disease or all-­cause mortality [17]. In a
+veiled slight on surrogate endpoints (see below), Sackett and his team remind
+us that the choice of specific therapy should be determined by evidence of
+
+Papers that report clinical trials of simple interventions  87
+Chapter 6
+what does work, and not on what seems to work or ought to work. ‘Today’s
+therapy’, they warn, ‘when derived from biologic facts or uncontrolled
+­clinical experience, may become tomorrow’s bad joke’ [12].
+Surrogate endpoints
+If you are a practising (and non-­academic) clinician, your main contact with
+research papers might not be through peer reviewed journals but through
+what gets fed to you by industry: ‘industry reps’, DTCA or indeed industry-­
+sponsored trials with surrogate endpoints. Industry is a slick player at the
+surrogate endpoint game, and we make no apology for labouring the point
+that such outcome measures must be evaluated very carefully.
+We will define a surrogate endpoint as:
+a variable which is relatively easily measured and which predicts a
+rare or distant outcome of either a toxic stimulus (e.g. pollutant) or a
+therapeutic intervention (e.g. drug, surgical procedure, piece of advice),
+but which is not itself a direct measure of either harm or clinical benefit.
+The growing interest in surrogate endpoints in medical research reflects
+two important features of their use:
+•• They can considerably reduce the sample size, duration and, therefore, cost,
+of clinical trials.
+•• They can allow treatments to be assessed in situations where the use of
+primary outcomes would be excessively invasive or unethical.
+In the evaluation of pharmaceutical products, commonly used surrogate
+endpoints include:
+•• pharmacokinetic measurements (e.g. concentration–­time curves of a drug
+or its active metabolite in the bloodstream)
+•• in vitro (i.e. laboratory) measures such as the mean inhibitory concen-
+tration of an antimicrobial against a bacterial culture on agar
+•• macroscopic appearance of tissues (e.g. gastric erosion seen at
+endoscopy)
+•• change in levels of (alleged) ‘biological markers of disease’ (e.g. microalbu-
+minuria in the measurement of diabetic kidney disease)
+•• radiological appearance (e.g. shadowing on a chest x-­ray or, in a more
+­contemporary setting, functional magnetic resonance imaging).
+Surrogate endpoints have a number of drawbacks. First and foremost, the
+surrogate endpoint may not closely reflect the treatment target –­ in other
+words, it may not be valid or reliable. Second, a change in the surrogate
+
+88  How to read a paper
+Chapter 6
+­endpoint does not itself answer the essential preliminary questions: ‘What is
+the objective of treatment in this patient?’ and ‘What, according to valid and
+reliable research studies, is the best available treatment for this condition?’
+Third, the use of a surrogate endpoint has the same limitations as the use of
+any other single measure of the success or failure of therapy –­ it ignores all the
+other measures! Over-­reliance on a single surrogate endpoint as a measure of
+therapeutic success usually reflects a narrow or naïve clinical perspective.
+Finally, surrogate endpoints are often developed in animal models of dis-
+ease because changes in a specific variable can be measured under controlled
+conditions in a well-­defined population. However, extrapolation of these
+findings to human disease is liable to be invalid [18], for these reasons:
+•• In animal studies, the population being studied has fairly uniform biologi-
+cal characteristics and may be genetically inbred.
+•• Both the tissue and the disease being studied may vary in important char-
+acteristics (e.g. susceptibility to the pathogen, rate of cell replication) from
+the parallel condition in human subjects.
+•• The animals are kept in a controlled environment, which minimises the
+influence of lifestyle variables (e.g. diet, exercise, stress) and concomitant
+medication.
+•• Giving high doses of chemicals to experimental animals may distort the
+usual metabolic pathways and thereby give misleading results. Animal
+species best suited to serve as a surrogate for humans vary for different
+chemicals.
+The ideal features of a surrogate endpoint are shown in Box 6.2. If the ‘rep’
+who is trying to persuade you about the value of the drug or modality cannot
+justify the endpoints used, you should challenge them to produce additional
+evidence [19].
+If you are interested in pursuing some real examples of surrogate end-
+points that led to misleading practices and recommendations, try these:
+•• The controversial granting of accelerated approval by the US Food and
+Drug Administration (FDA) in June 2021 to aducanumab for treating
+Alzheimer’s disease, based on a surrogate end point: the drug’s amyloid-­
+reducing effects  [20]. This was despite evidence that shrinkage of
+β-­amyloid protein plaques does not predictably delay cognitive impair-
+ment in patients [21]. As a result of this approval, three advisors to the
+FDA resigned [22]. In December 2021, the European Medicines Agency
+(EMA) rejected aducanumab for medical use in the European Union [23].
+Biogen has since withdrawn its application for a marketing authorization
+of aducanumab for the treatment of Alzheimer’s disease [24].
+
+Papers that report clinical trials of simple interventions  89
+Chapter 6
+•• A study of a new ‘cure’ for vaginal dryness, whose efficacy was measured in
+terms of proportion of parabasal cells in the ‘vaginal maturation index’,
+along with vaginal pH [25]. The parabasal cell index perked up and vagi-
+nal pH improved in the intended direction, allowing the researchers to
+claim that the drug was effective, but in reality the women in the study
+didn’t feel significantly less dry (we were not surprised to find that the
+study was funded by the drug’s manufacturer). In another industry-­
+sponsored study using the same surrogate endpoints and patient outcome
+for vaginal dryness, women did feel significantly less dry [26]. Interestingly,
+the authors argued that the ‘most bothersome symptom’ (MBS; an FDA-­
+recommended patient-­reported endpoint for clinical trials) ‘may not
+Box 6.2  Ideal features of a surrogate endpoint
+1 The surrogate endpoint should be reliable, reproducible, clinically availa-
+ble, easily quantifiable, affordable and exhibit a ‘dose–­response’ effect (i.e.
+the higher the level of the surrogate endpoint, the greater the probability
+of disease).
+2 It should be a true predictor of disease (or risk of disease) and not merely
+express exposure to a covariable. The relationship between the surrogate
+endpoint and the disease should have a biologically plausible
+explanation.
+3 It should be sensitive –­ that is, a ‘positive’ result in the surrogate endpoint
+should pick up all or most patients at increased risk of adverse outcome.
+4 It should be specific –­ that is, a ‘negative’ result should exclude all or most
+of those without increased risk of adverse outcome.
+5 There should be a precise cut-­off point between normal and abnormal
+values.
+6 It should have an acceptable positive predictive value –­ that is, a ‘positive’
+result should always or usually mean that the patient thus identified is at
+increased risk of adverse outcome (see section ‘Ten questions to ask about
+a paper describing a complex intervention’).
+7 It should have an acceptable negative predictive value –­ that is, a ‘negative’
+result should always or usually mean that the patient thus identified is not
+at increased risk of adverse outcome (see section ‘Ten questions to ask
+about a paper describing a complex intervention’).
+8 It should be amenable to quality control monitoring.
+9 Changes in the surrogate endpoint should rapidly and accurately reflect
+the response to therapy –­ in particular, levels should normalise in states of
+remission or cure.
+
+90  How to read a paper
+Chapter 6
+­adequately evaluate or address the multiple symptoms associated with vul-
+vovaginal atrophy (VVA) in postmenopausal women.’ They continued
+‘MBS is a subjective, patient-­reported endpoint that may be influenced by
+a greater placebo effect than more objective endpoints.’ Their ‘objective
+endpoints’ are actually surrogate endpoints!
+•• The use of ECG findings instead of clinical outcomes (syncope, death) in
+deciding the efficacy and safety of anti-­arrhythmia drugs [27].
+•• The use of albuminuria instead of the overall clinical benefit–­harm
+­balance to evaluate the usefulness of dual renin–­angiotensin blockade in
+hypertension [28,29]. In this example, the intervention was based on a
+hypothetical argument that blocking the renin–­angiotensin pathway at
+two separate stages would be doubly effective, and the surrogate marker
+confirmed that this seemed to be the case, but the combination was also
+doubly effective at producing the potentially fatal adverse effect of
+hypokalaemia!
+It would be unsporting to suggest that the pharmaceutical industry always
+develops surrogate endpoints with the deliberate intention of misleading the
+licensing authorities and health professionals. In early research into HIV and
+AIDS, for example, a surrogate endpoint (the CD4 count) was used instead
+of mortality to accelerate the introduction of highly effective anti-­HIV drugs
+into clinical practice, thereby saving thousands of lives [30]. But this rush to
+‘save lives’ in potentially fatal diseases can lead to an overuse of surrogate
+endpoints and premature licensing of dubious drugs, as a balanced review of
+the use of surrogate endpoints in cancer research showed [31]. Walia and
+colleagues’ 2022 review warned that oncological drugs approved on the basis
+of surrogate outcomes that are not associated with clinically meaningful out-
+comes can cause significant harm to patients [32]. In short, the industry has
+a vested interest in overstating its case on the strength of these endpoints [13],
+so use caution when you read a paper whose findings are not based on hard,
+patient-­relevant outcomes.
+There is currently no guideline for the reporting of RCTs using surrogate
+endpoints; the SPIRIT/CONSORT-­SURROGATE project group aims to
+change this. They are developing SPIRIT (Standard Protocol Items:
+Recommendations for Interventional Trials) and CONSORT extensions to
+improve the reporting of these trials [33]. You can follow their work on the
+project website [34]. Surrogate endpoints are only one of many ways in which
+industry-­sponsored trials may give a misleading impression of the efficacy of
+a drug. Other subtle (and not so subtle) influences on research design, such
+as framing the question in a particular way or selective reporting of findings,
+have been described in a 2017 Cochrane review of how industry-­sponsored
+trials tend to favour industry products [35].
+
+Papers that report clinical trials of simple interventions  91
+Chapter 6
+What information to expect in a paper describing
+a randomised controlled trial: the CONSORT statement
+Drug trials are an example of a ‘simple intervention’; that is, an intervention
+that is well demarcated (i.e. it’s easy to say what the intervention comprises)
+and lends itself to an ‘intervention on’ versus ‘intervention off’ research
+design. In Chapters 3 and 4, we gave some preliminary advice on assessing
+the methodological quality of research studies. Here’s some more detail. In
+1996, an international working group produced a standard checklist, known
+as CONSORT, for reporting RCTs in medical journals, which has now been
+updated several times, the latest in 2010 [36].There is now also a CONSORT
+statement for non-­drug treatments  [37], for interventions involving AI
+(CONSORT-­AI) [38] and the reporting of harms in randomised trials [39].
+Without doubt, the use of such checklists has increased the quality and con-
+sistency of reporting of trials in the medical literature [40]. A checklist based
+on the CONSORT statement is reproduced in Table 6.1. Please do not try to
+learn this table off by heart (we certainly couldn’t reproduce it ourselves from
+memory) but do refer to it if you are asked to critically appraise a paper to
+which it applies or if you are planning on writing up a randomised trial
+yourself.
+Incidentally, one important way to reduce bias in drug marketing is to
+ensure that every trial that is begun is also written up and published [41].
+Otherwise, the drug industry (or anyone else with a vested interest) could
+withhold publication of any trial that did not support their own belief in the
+efficacy and/or cost-­effectiveness of a particular product. Goldacre [13] cov-
+ers the topic of compulsory trial registration at inception (and the reluctance
+of some drug companies to comply with it) in his book.
+Getting worthwhile evidence from pharmaceutical
+representatives
+Any doctor who has ever given an audience to a ‘rep’ who is selling a non-­
+steroidal anti-­inflammatory drug will recognise the gastric erosion example.
+The question to ask them is not ‘what is the incidence of gastric erosion on
+your drug?’, but ‘what is the incidence of potentially life-­threatening gastric
+bleeding?’. Other questions to ask ‘drug reps’, based on an early article in the
+Drug and Therapeutics Bulletin [42], are listed here:
+1. See representatives only by appointment. Choose to see only those whose

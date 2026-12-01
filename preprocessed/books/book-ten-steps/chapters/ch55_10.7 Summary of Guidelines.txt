@@ -1,0 +1,69 @@
+224  Step 7: Design Procedural Information
+literature’ (you may refer back to Table 6.2 for a description of the other task
+classes). A specification of the procedural information has been added to the
+specification of the task class, the learning tasks, and the supportive informa-
+tion. As you can see, the procedural information is presented when learners
+work on the first learning task for which it is relevant. See Appendix 2 for
+the complete training blueprint. One final remark: procedural information is
+not only relevant to performing the learning tasks, but may also be relevant
+to part-task practice. Special considerations for connecting procedural infor-
+mation to part-task practice will be discussed in Chapter 13.
+10.7  Summary of Guidelines
+•
+If you design procedural information, then you need to make a distinc-
+tion between JIT information displays, demonstrations and instances,
+and corrective feedback.
+•
+If you design JIT information displays, then you need to use small self-
+contained units that spell out one rule or procedure and its prerequisite
+knowledge elements, use simple language, and physically integrate the
+displays with the task environment to prevent split attention.
+•
+If you exemplify JIT information displays with demonstrations of rules
+or procedures or instances of prerequisite knowledge elements, then you
+need to give those examples in the context of the whole learning tasks
+and make sure they are divergent.
+•
+If you present procedural information and there is an instructor avail-
+able, then you may use unsolicited JIT information presentation in
+which the instructor spells out how to perform the recurrent aspects
+during whole-task performance (i.e., contingent tutoring).
+•
+If you present procedural information and there is no instructor avail-
+able, then you may use unsolicited information presentation where JIT
+information displays are explicitly presented with the first learning task
+for which they are relevant (i.e., system-initiated help).
+•
+If you present procedural information and there is no control over the
+learning tasks, then you need to use solicited information presentation
+and make JIT information displays available in a (minimal) manual, help
+system, or job aid that can be readily consulted by the learners during
+task performance.
+•
+If you design corrective feedback, then help the learner to recognize
+that there is an error, explain the cause of the error, and give a hint for
+applying the correct rule.
+•
+If you use new media to present JIT information displays, then consider
+the use of media that can easily be consulted during task performance,
+such as smartphones, tablets, and other mobile technologies (e.g., aug-
+mented reality).
+
+Step 7: Design Procedural Information  225
+•
+If you specify procedural information in the training blueprint, then you
+need to couple it to the first learning task for which it is relevant and
+fade it away for subsequent learning tasks.
+Glossary Terms
+Contingent tutoring; Corrective feedback; Demonstration; Fading; Instance;
+Just-in-time (JIT) information display; Minimal manual; Modality prin-
+ciple; Signaling principle; Spatial split-attention principle; Split-attention
+effect; Temporal split-attention principle
+
+Chapter 11
+Step 8
+Analyze Cognitive Rules
+Necessity
+Analysis of cognitive rules provides the basis for the design of procedural
+information and, if applicable, part-task practice. This step should only be
+performed if this information is not yet available in existing materials.

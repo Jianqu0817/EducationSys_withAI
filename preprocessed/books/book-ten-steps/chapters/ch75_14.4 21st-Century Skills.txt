@@ -1,0 +1,111 @@
+Domain-General Skills  291
+•
+In a second phase, it is up to the learners to decide on doing part-task
+practice or not, but the teacher provides an overview of all opportuni-
+ties for part-task practice and gives advice and feedback on the learners’
+choices.
+•
+In a third phase, the teacher leaves it up to the learner when and how to
+use part-task practice. But in many professional environments (profes-
+sional sports, medicine, aviation etc.), supervisors or coaches will always
+be available for consultation.
+Intertwining Blueprints
+Secondary training blueprints for teaching deliberate practice skills can be
+combined with primary training blueprints for teaching domain-specific
+skills, in the same way as illustrated in Table 14.3 for information literacy
+skills and domain-specific skills. For deliberate practice skills, part-task prac-
+tice in the primary training blueprint needs to be replaced with learning
+tasks in the secondary blueprint; these (secondary) learning tasks require the
+learner to search for forms of part-task practice that may help to successively
+refine and/or fully automate recurrent aspects of performance. Similarly, pro-
+cedural information in the primary training blueprint can be replaced with
+learning tasks in the secondary blueprint; these (secondary) learning tasks
+require the learner to search for procedural information (e.g., superb demon-
+strations) that may help improve recurrent aspects of performance. Although
+the intertwining of blueprints for training domain-specific skills and training
+deliberate practice skills is essentially a rather straightforward process, the use
+of different techniques for scaffolding and simple-to-­complex sequencing in
+both blueprints creates a broad range of possibilities from which it is difficult
+to make a final selection.
+14.4  21st-Century Skills
+The term 21st-century skills is popular to refer to the domain-general skills
+people need to live, work and realize their potential in the contemporary
+world. It must be noted here that most of these skills (e.g., the ability to solve
+a problem, the ability of working with others, the ability to communicate,
+being creative, etc.) were also extremely necessary in the 20th, 19th, and
+even 18th centuries and are the drivers of our advancement as civilization
+since the Age of Enlightenment. The major differences are, first, that the
+tools for doing those things have changed (but have also changed before;
+e.g., from post to telegraph to telephone to fax to email to shared work-
+spaces). A  second major change, and possibly the only true 21st-­century
+skill, relates to information literacy and information management. The
+growth of available information, along with the growth of the number of
+reputable, but also disreputable, information sources requires skills that were
+
+292  Domain-General Skills
+not really needed before. There are many frameworks describing different
+types of 21st-­century skills. A common distinction can be made between
+(a) learning skills, (b) literacy skills, (c) thinking skills, and (d) social skills
+(see ­Figure 14.2). This chapter focused on learning skills, which relate to
+skills such as self-regulation, the selection of one’s own learning tasks, and
+deliberate practice; and literacy skills, which relate to skills such as searching
+one’s own learning resources and using ICT and new technologies. It should
+be noted that the Ten Steps sees information literacy skills as a type of self-
+directed learning skill and not as a distinct category.
+The Ten Steps also provides excellent opportunities for developing learn-
+ers’ thinking skills and social skills. The use of learning tasks based on real-life
+tasks and the focus on transfer of learning naturally stresses the development
+of problem-solving, reasoning, and decision-making skills. Tasks will typi-
+cally be ill-structured or even ‘wicked’ (Rittel & Webber, 1973), asking for
+innovation and creativity. Moreover, learning tasks will often require team-
+work and interprofessional work, providing good opportunities for practic-
+ing communication, cooperation, and interpersonal and cross-cultural skills
+(e.g., Claramita & Susilo, 2014; Susilo et al., 2013). Instructional methods for
+having learners study supportive information will also often be collabora-
+tive (e.g., group discussion, brainstorming, peer learning), giving even more
+opportunities for the development of social skills.
+Figure 14.2 Types of 21st-century skills.
+
+Domain-General Skills  293
+To summarize, the Ten Steps provides three general guidelines for devel-
+oping domain-general skills or 21st-century skills:
+1. Develop a ‘primary’ training blueprint for teaching the domain-specific
+skill in such a way that it also enables practicing desired domain-general
+skills. For example, if you want your learners to develop learning skills,
+let them select the tasks/topics they work on; if you want your learners
+to develop literacy skills, let them select their own learning resources;
+if you want your learners to develop thinking skills, let them work on
+tasks that require problem solving, critical thinking, and creativity; and
+if you want your learners to develop social skills, let them work on tasks
+that require teamwork, communication, and cooperation. This is a criti-
+cal requirement because the isolated training of domain-general skills
+will not work.
+2. Develop a ‘secondary’ training blueprint for teaching the domain-­
+general skill(s). This secondary blueprint is based on exactly the same
+design principles as the primary blueprint. Thus, it has a backbone of
+learning tasks, and the work on the learning tasks is sustained by sup-
+portive information, procedural information, and, if applicable, part-
+task practice. Learning tasks show high variability, and learners receive
+support and guidance, which gradually decrease in a process of second-
+order scaffolding. It may also be necessary to sequence learning tasks for
+domain-general skills in simple-to-complex task classes.
+3. Finally, the primary training blueprint for teaching the domain-specific
+skill and the secondary training blueprint for teaching the domain-­
+general skill need to be intertwined. For example, if students need to
+develop task-selection skills, learning tasks in the primary blueprint are
+replaced by (second-order) learning tasks in the secondary blueprint
+that ask students to select suitable (first-order) learning tasks; if students
+need to develop information literacy skills, supportive information in
+the primary blueprint is replaced by learning tasks in the secondary
+blueprint that ask students to search for learning resources; and if stu-
+dents need to develop deliberate practice skills, part-task practice in
+the primary blueprint is replaced by learning tasks in the secondary
+blueprint that ask learners to identify routine behaviors that need fur-
+ther practice in order to improve whole-task performance. Yet there are
+still many open questions on how to best intertwine the teaching of
+domain-specific and domain-general skills.
+If the Ten Steps is used to design educational programs that aim at the devel-
+opment of both domain-specific and domain-general skills, performance
+assessment of both types of skills will be required. One intertwined training
+blueprint is the basis for the design of the educational program, thus ide-
+ally also one integrated assessment instrument will be used to assess learner

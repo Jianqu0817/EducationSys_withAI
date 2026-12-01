@@ -1,0 +1,991 @@
+280 – 282; self-regulated learning (SRL)
+277 – 280; summative assessment of
+309 – 312; task selection as 276; teaching
+of 282 – 283
+domain models: and case studies 152;
+causal 149 – 150, 153, 164, 190 – 192;
+combining types of 192; conceptual
+147 – 149, 152, 184 – 188; defining 147;
+and design decisions 193 – 194; and
+experiential relationships 150 – 151;
+instructional methods for 148, 148,
+149, 168; mental models in 143;
+specifying 182 – 184; structural 149,
+152 – 153, 188 – 190, 192; and supportive
+information 42
+domain-specific learning skills 283 – 285,
+288, 291, 310, 322
+double-blended learning 36, 37
+double-classified constituent skills 98 – 99
+drill-and-practice computer-based
+training (CBT) 35, 270
+dual coding 250
+Dunning-Kruger effect 278
+dynamic task selection: control of
+28 – 32; cycle of 27; and individualized
+instruction 26; learner control 29;
+performance assessment in 27 – 28;
+support and guidance in 27 – 28;
+system control 29; task classes 26 – 27;
+variability in 27
+edit practice items 255
+educational software 35
+education and training: demand for 4;
+instructional design for 4; value of 3
+elaboration: and schema construction 20;
+strategies for 146b; and meaningful
+learning 145b – 146b; and structural
+understanding 146b; and tacit
+knowledge 146b – 147b
+elaboration theory 314
+Elaboration Theory (Reigeluth) 113
+e-learning 318 – 319
+electronic development portfolios
+107 – 108, 108, 138
+emotions 324
+emphasis manipulation method 114 – 117
+empirical analysis 176, 182, 193, 234, 240,
+248, 263, 266
+entrustable professional activities (EPAs)
+301 – 302, 302
+episodic memory 155
+epistemic feedback 159
+epistemic games 164 – 165
+error recovery 216
+errors: analysis of 234 – 235; feedback on
+218 – 219; in just-in-time information
+displays 237; learning from 217 – 218;
+and procedural information design 237
+evaluation phase 282
+experienced learners: expertise reversal
+effect 80; support and guidance for
+80 – 81
+experiential relationships 150 – 151, 187
+expertise reversal effect 80
+exploded views 246
+expository methods 150
+extraneous cognitive load 23b
+eye-movement modeling examples 75
+face-to-face learning 36
+facts 241, 244
+fading 79, 80, 201, 222
+fading support 256 – 257
+fault trees 191, 192
+feature lists 244 – 246, 250
+feedback by discovery 196
+feedback gathering 165
+fidelity: functional 58 – 60; high 62,
+64; low 62; physical 58 – 59, 59, 60;
+psychological 58 – 60
+Fingerspitzengefühl 147b
+first-order models 195
+first-order scaffolding 136
+first principles of instruction 2
+fixed procedures 39 – 40
+flipped classrooms 36, 316
+flowcharts 232, 232, 233
+formative assessment 101
+forward chaining 122 – 123, 124, 259
+four-component instructional design
+(4C/ID) see 4C/ID model
+fractionation 259, 260, 273
+fragmentation: avoiding 8, 12, 16 – 17;
+defining 6; and instructional design
+6 – 7; and learning 13
+fully guided discovery learning 157
+functional fidelity 58 – 60
+functional models 150, 191
+game-facilitated curriculum 319, 320
+general information positioning 166 – 167
+generalization 64b
+general practitioners (GPs) 318 – 319
+geographical maps 197
+germane cognitive load 23b
+goal directedness 216
+
+Subject Index  391
+goal-free problems 73 – 74
+group discussions 165
+guidance 17, 70, 75 – 76, 78 – 79, 119
+guided discovery methods 155, 157, 196
+heterarchical models 186
+heterarchical organizations 86
+heuristics 70, 143, 171 – 172
+higher-order skills 231
+high fidelity 53, 58 – 60, 62, 64
+hints 217 – 218, 224, 236, 266
+holistic design approach: defining 5; and
+integration of learning 6; and modeling
+8; and transfer of learning 4; and
+transfer paradox 8
+horizontal assessment 105, 133
+horizontal relationships 86 – 87
+how-to instruction 201
+hypermedia 162, 318
+IF-THEN rules: errors and malrules
+in 234, 234, 235; goals of 228; and
+part-task practice 49; and prerequisite
+knowledge 240 – 241; and recurrent
+skills 229; in rule-based analysis
+229 – 231; specifying 227 – 228
+ill-structured problems 54
+imitation tasks 73
+immediate corrective feedback 264
+implicit knowledge 147b
+implicit learning 65b – 66b
+independent part-task practice 30 – 31,
+268 – 270
+individualized instruction: control
+of 30 – 32; dynamic task selection
+in 26 – 31; learner control 29, 29;
+performance assessment in 27 – 28;
+system control 29, 29; training
+blueprints as a framework in 25 – 26
+individualized learning trajectories
+129 – 130, 130
+inductive-expository strategy 154 – 155, 196
+inductive-inquisitory strategies 155
+inductive learning 15; discrimination 65b;
+facilitation of 64; generalization 64b;
+implicit learning 65b – 66b; mindful
+abstraction 65b
+inductive presentation strategies 154 – 155,
+157, 166
+inductive reasoning 154
+information literacy skills: and general
+information 167; guidance in 284;
+intermixed training in 285, 286 – 287,
+288; and SAPs 284 – 285; in
+self-directed learning 281 – 283; skill
+hierarchy 311; task support in 283 – 284;
+teaching of 282 – 283; variability in 283
+information-processing analysis: defining
+229; and flowcharts 232 – 233; procedures
+in 231; and temporal order 231
+inquisitory methods 156
+instances 200, 210
+instant communication 323
+instructional analysis 236, 240
+instructional design: activities for 40 – 41,
+41, 42 – 43; atomistic 5, 8; backbone
+of learning tasks 46 – 47; challenges
+of 4; compartmentalization in 5 – 7;
+component knowledge 48 – 49;
+computer-based 325; and domain
+models 193 – 194; fragmentation in 6 – 7;
+holistic approach to 4 – 6; ISD context
+49 – 50; pebble-in-the-pond approach
+46 – 47, 47, 48 – 49; performance
+objectives in 89 – 90, 100; reuse of
+instructional materials 45 – 46; revival of
+325 – 326; task-centered learning 314;
+and teachers 316 – 317; toppling the
+approach of 315, 315, 316
+instructional systems design (ISD) 40,
+49 – 50, 325
+integrative goals 90
+interleaving 7
+intermixed training: in deliberate practice
+291; in domain-general skills 286 – 287,
+288, 291; in domain-specific skills 285,
+288, 291; in part-task practice 263, 271,
+271; in whole-task practice 263
+interprofessional education 55
+intrinsic cognitive load 23b – 24b
+intrinsic motivation 322 – 324
+intuitive cognitive strategies: analysis of
+171, 176 – 177, 180; diagnosis of 160
+intuitive mental models 192 – 196
+intuitive strategies: analysis of 176 – 177;
+depth-first approach 176; diagnosis
+of 160; identifying 179; refining task
+classes 179; and supportive information
+179 – 180
+ISD see instructional systems design (ISD)
+iteration 43 – 45
+JIT see just-in-time (JIT) information
+displays
+job aids 34 – 35, 48, 200 – 201, 215, 220,
+224, 227, 240, 249
+just-in-time (JIT) information displays:
+action-oriented writing in 206; and
+
+392  Subject Index
+closure 205; and cognitive rules
+201; and deductive-expository
+strategies 210; defining 200 – 201;
+and demonstrations 209 – 213; error
+recovery information in 237; examples
+of 205, 243, 269; exemplifying 209;
+formulating 206; goal-oriented
+vs. system-oriented titles 216; and
+instances 210; integrated/non-
+integrated 207, 208; and learning tasks
+222; and prerequisite information
+206; and prerequisite knowledge
+201; solicited 214 – 216; solicited
+information presentation 212; split
+attention prevention in 207, 209,
+211, 216; structure of 205 – 206;
+system-initiated help 212; and typical
+errors 218; unsolicited information
+presentation 211 – 214, 237
+kind-of relationships 185, 187
+Kirchov’s law 195
+knowledge: and complex learning 2 – 3,
+13; conceptual 5; and constituent skills
+14, 16; construction of 8; different
+use of the same 19; implicit 147b;
+integrated 4, 6, 15; and nonrecurrent
+skills 159; same use of the same 19; tacit
+146b – 147b
+knowledge progression methods 114,
+118 – 119, 178
+laws 150
+layers of necessity 45
+leading questions 155
+learner control 29, 30 – 32
+learning: cognitive apprenticeship 2;
+complex 3 – 4; integration of 6; and
+motivation 322 – 324; see also transfer of
+learning
+learning aids 20, 34, 220
+learning analytics 321
+learning by doing 314
+learning goals 85 – 86
+learning management systems 325
+learning networks 323
+learning objectives 7, 297
+learning processes 33
+learning task design: inductive learning 64,
+64b – 66b; necessity of 52 – 53; primary
+medium for 56, 57, 58; problem-solving
+guidance in 75 – 76, 77, 78 – 79;
+real-life tasks 53 – 56, 58; simulated task
+environments 56 – 60, 62, 63; support
+and guidance in 67 – 68, 70 – 71, 73 – 74,
+81; and teachers 316 – 317; variability of
+practice 64, 65b, 66, 66b, 67; for whole-
+task practice 41; zigzagging in 10
+learning tasks 9; adaptive learning
+29 – 30; and cognitive load theory 24b;
+completion tasks 74; control of 29;
+conventional 70 – 71, 73; defining 9,
+12; design of performance assessments
+42, 47; imitation tasks 73; and
+inductive learning 15; media for 32,
+33, 34; monitoring progress 103 – 104,
+278; with a nonspecific goal 73 – 74;
+on-demand education 29 – 30; real-life
+55 – 56, 324; representative 64; reverse
+tasks 73; scaffolding 18; sequencing of
+42, 47, 111 – 112; and standards 104,
+104, 105; structural features of 66;
+summative assessment of 300 – 301;
+support and guidance 17 – 18, 74; and
+supportive information 151; surface
+features of 66; task classes 16 – 17;
+variability of practice 15 – 16, 19
+librarians: cognitive strategies 18; constituent
+skills for 18 – 19; training programs for 14;
+variability of practice 15
+lifelike learning 318
+location-in-space relationships 188
+location-in-time relationships 188, 197
+low fidelity 58, 60, 62
+malrules 219, 234 – 235, 237
+mash-ups 45 – 46
+mass customization 319 – 321
+massed practice 268
+matching 264
+meaningful learning 145b – 146b
+means-ends analysis 80
+mechatronics 319, 320
+media: blended 36; for blueprint
+components 32, 33, 34 – 35; computer-
+based 34 – 35; help systems 220;
+hypermedia 162 – 163; multimedia
+161 – 166; and physical fidelity 32,
+34; for procedural information 220;
+selection of 36 – 37; smartphones and
+tablets 35, 220
+media nodes 163
+medicine and medical education: and
+assessment 301; development of 4;
+
+Subject Index  393
+diagnostic skills for 116, 160, 207;
+and emotions 324; history of 1 – 2;
+media for 34; and multidisciplinary
+tasks 54; and part-task practice 21, 31;
+and procedural information 215; and
+simulated task environments 57, 57, 58,
+60, 62; and variability of practice 66 – 67
+memorization 214
+mental image 246
+mental model progression 194, 194, 195
+mental models: assessment of 304; and
+cognitive feedback 160
+mental models analysis: and case studies
+195 – 196; causal models 190 – 191;
+cause-effect relationships 197; and
+cognitive feedback 195; vs. cognitive
+strategy analysis 196 – 197; combining
+models in 192; conceptual models
+184 – 188; document study in 183;
+and domain models 143, 182 – 194,
+197; and feedback by discovery 196;
+guided discovery methods in 196;
+guidelines for 197 – 198; inductive-
+expository strategy in 196; intuitive
+192 – 196; location-in-time relationships
+197; naïve models 193; necessity of
+181 – 182; and problem solving 42;
+refining task classes 194; and SAPs
+197; structural models 188 – 190; and
+supportive information 195 – 196
+metadata 129
+micro worlds 163 – 165
+Miller’s pyramid 298 – 299, 299, 300, 302
+mindful abstraction 65b
+minimalism 216
+minimal manuals 216, 224
+misconceptions 193, 248 – 250
+mnemonics 214
+modality principle 220 – 221, 221
+modeling: case study method 75 – 76;
+cognitive apprenticeship 75; eye-
+movement 75; in holistic design 8; in
+problem-solving 75 – 76; thinking-
+aloud 75
+modeling examples 151, 151, 152
+model tracing 218 – 219, 264 – 266
+model-tracing paradigm 265
+modular structure 215
+monitoring 277 – 278
+monitoring progress 103 – 106
+MOOC platforms 325
+motivation 322 – 324
+multidisciplinary tasks 54 – 55
+multimedia: defining 161; educational
+318 – 319; epistemic games 164 – 165;
+hypermedia 162 – 163; micro worlds
+163 – 165; principles for procedural
+information design 220 – 221, 221;
+principles of 161, 162; redundancy
+principle 162; segmentation principle
+161 – 162; self-pacing principle 161;
+social media 165 – 166
+multimedia principle 161, 162
+multiple representations 264
+multiple viewpoints 196
+naïve models 160, 193
+narrative reports 103
+natural-process relationships 188, 191
+non-integrated learning objectives 7
+nonrecurrent constituent skills 94, 96, 159
+nonrecurrent part-tasks: assessment of
+307 – 308; context of 308
+nonrecurrent skills: defining 19; and
+elaboration 20; and supportive
+information 20
+nonspecific goal tasks 72, 73 – 74
+novice learners 80
+objective structured clinical examinations
+(OSCE) 307 – 308, 308, 309
+objects 88, 89, 92
+Ohm’s law 195
+on-demand education 29 – 30, 136, 158, 324
+online learning 36, 323
+on-the-job performance assessments 131
+Open Educational Resources (OERs) 45
+open-ended questions 304
+orientation phase 282
+OSCE see objective structured clinical
+examinations (OSCE)
+overlearning 266 – 267
+paraphrasing 150
+parsimonious relationships 188
+participatory design 317
+partitioning 205
+part-of relationships 186 – 187
+partonomy 186
+part-task practice 9; assessment of
+297 – 298; and automaticity 21, 49;
+and cognitive load theory 25b; and
+cognitive rules 43, 236 – 237; control
+of 29; defining 10, 13; and deliberate
+
+394  Subject Index
+practice 290 – 291; dependent 30 – 31;
+independent 30 – 31; media for 33, 35;
+metacognitive prompts for 280; and
+procedural information 22, 224; and
+strengthening 21, 35, 237; summative
+assessment of 305 – 306
+part-task practice design: and attention
+focusing 263; and automaticity
+41 – 42, 49; changing performance
+criteria for 267; computer-based
+training (CBT) 270; and contingent
+tutoring 264; and corrective feedback
+264, 266; distributing practice over
+time 268; fading support 256 – 257,
+262; guidelines for 273; IF-THEN
+rules 255; independent 268 – 270;
+intermixed training in 263, 271,
+271; and matching 264; media for
+270; and model tracing 264 – 266;
+and multiple representations 264;
+necessity of 252 – 254; and overlearning
+266 – 267; part-task sequencing for
+259, 260, 262; performance constraints
+257; practice items 254 – 259; and
+procedural information 262 – 263;
+and simulated time compression
+267; and strengthening 260b – 261b;
+and subgoaling 263; in the training
+blueprint 271 – 273; training wheels
+interfaces 257 – 258
+part-task sequencing: backward chaining
+123 – 125, 259; combining methods
+for 125; defining 122; examples of
+121; forward chaining 122 – 123, 259;
+for part-task practice 259, 260; skill
+clusters in 122; snowballing 122 – 125;
+techniques and guidelines for 124
+part-whole sequencing 125 – 126, 126,
+127, 128
+path analysis 178
+pebble-in-the-pond approach 40, 46 – 47,
+47, 48 – 49
+pedagogical content knowledge 218
+peer assessment 132
+performance assessment: combining
+methods for 131; and complex learning
+42 – 43; development portfolios
+107 – 109; and dynamic task selection
+27 – 28; formats 130 – 131; horizontal
+105, 133; in individualized instruction
+27; monitoring progress 103 – 106;
+on-the-job 131; pebble-in-the-pond
+approach 47; protocol portfolio scoring
+132 – 133, 134 – 135; scoring rubrics
+101, 102, 103, 130; self-assessment
+131 – 132; and standards 101, 103 – 106,
+106; vertical 105, 133; see also
+performance assessment design
+performance assessment design:
+guidelines for 109; necessity of 83 – 84;
+performance objectives in 84, 89 – 101;
+skill decomposition in 85 – 89
+performance conditions 91 – 92
+performance constraints 78, 177 – 178, 257
+performance criteria 267
+performance deficiencies 88 – 89
+performance objectives: action verbs 91,
+93; classifying 94, 95, 96 – 100; elements
+of 90, 91 – 93; formulating 89 – 90, 93;
+guidelines for 109; for performance
+assessments 84; performance conditions
+91 – 93; standards in 92 – 93; terminal
+objective of 93 – 94; tools and objects
+92 – 93; using 100 – 101
+performance support 35, 79
+phases: identifying 173 – 174; in SAPs
+172 – 174
+physical fidelity 32, 34, 58, 59, 60
+physical models 206, 245 – 246, 246, 247
+planned information provision 30, 158
+plans 242 – 243, 248
+portfolios: and assessment 300 – 301,
+305, 309 – 311, 319 – 320; in coaching
+meetings 137; development 85,
+109 – 110, 129 – 130, 137, 297; electronic
+development 107 – 108, 138, 269, 280,
+294; examples of 108; protocol scoring
+132 – 133, 134 – 135, 136, 138
+power law of practice 261b
+practice items: conventional 255;
+divergent 258 – 259; edit 255; high
+contextual interference 259; low
+contextual interference 259; for part-
+task practice 254 – 255; recognize 256;
+types of 255, 256
+prerequisite knowledge: and cognitive
+rules 235 – 236; defining 240; in just-in-
+time information displays 201, 206
+prerequisite knowledge analysis: as
+combination analysis 240; and
+concepts, plans and principles
+242 – 246; and conceptual knowledge
+240 – 246; defining 43; and design
+decisions 249 – 250; and facts 244;
+
+Subject Index  395
+and feature lists 246; guidelines for
+250 – 251; hierarchical approach
+242, 247 – 248; IF-THEN rules
+240 – 241; as instructional analysis 240;
+misconceptions 248 – 250; necessity of
+239 – 240; and procedural information
+249; specifying 240 – 241
+prerequisite relationships 85, 187
+prescriptive principles 172
+presentation skills 60
+presentation strategies: deductive
+153 – 154, 156 – 157; inductive 154 – 155,
+157; for procedural information
+design 211 – 212; selection of 156 – 158;
+solicited 211 – 212; unsolicited 211 – 212
+Presentation Trainer, The 60
+presenters 317
+primary medium 56
+primary training blueprints 282 – 283, 285,
+291, 293 – 294, 322
+principles 150, 190, 242 – 244
+prior knowledge 142
+problem-based learning 32, 71, 79, 165,
+282, 314
+problem solving: framework of 68, 68, 69;
+task support 68, 68; see also systematic
+approaches to problem solving (SAPs)
+problem-solving guidance: built-in task
+support for 136; coaching meetings
+137 – 138; fading 79; and heuristics
+70; in information literacy learning
+tasks 284; and intuitive strategies
+179; modeling examples 75 – 76;
+performance constraints 78; phases in
+76, 77, 78; process worksheets 76, 78,
+177 – 178; rules of thumb 76, 77, 78; and
+scaffolding 79 – 80; tutor guidance 79
+procedural information 9; analysis of
+prerequisite knowledge 43; assessment
+of 306 – 307; and augmented reality 35,
+35; and cognitive load theory 24b – 25b;
+control of 29; defining 9, 12; and
+deliberate practice 289 – 290; IF-THEN
+rules 49; media for 33, 34 – 35;
+metacognitive prompts for 279 – 280;
+and part-task practice 22; and recurrent
+skills 20 – 21; solicited information
+presentation 30; unsolicited
+information presentation 30
+procedural information design: and
+cognitive rules 42 – 43; corrective
+feedback in 216 – 217; defining 41;
+and demonstrations 200, 209 – 210,
+212 – 213; diagnosis of malrules 219;
+errors and malrules in 237; and
+fading 222; guidelines for 224 – 225;
+instances in 200, 210; and just-in-time
+(JIT) information displays 200 – 201,
+205 – 207, 209 – 216, 222; learner
+errors in 217 – 219; and learning tasks
+222; media for 220 – 221; necessity
+of 199 – 200; and part-task practice
+224, 262 – 263; and prerequisite
+knowledge 42 – 43, 249; presentation
+strategies 211 – 212; and rule formation
+202b – 204b, 236; in small units
+205 – 206; split attention effect 207,
+209, 211, 216; steps for 48 – 49; and task
+classes 222, 223, 224; in the training
+blueprint 222, 224
+procedures 206, 231
+process-oriented support 179
+process simulation 164, 164
+process worksheets 76, 78, 177
+produce item 255
+production compilation 202b – 204b
+product-oriented support 195
+professional tasks 301 – 302
+progression of cognitive strategies 118
+progressive differentiation 166
+progress testing 304 – 305
+project-based learning 71, 314
+properties 184
+propositional nodes 244 – 245
+propositions 184, 242, 244, 245
+protocol portfolio scoring 132 – 133,
+134 – 135, 138
+psychological fidelity 58 – 60
+quantitative models 195
+rapid prototyping 44 – 45
+rational analysis 176, 192 – 193, 234, 248
+real-life tasks: defining 53 – 54;
+ill-structured problems 54;
+interprofessional education 55;
+and learning tasks 55 – 56, 324;
+multidisciplinary 54 – 55; and simulated
+task environments 56 – 60; team tasks 55
+real task environment 56, 57, 58, 60, 62
+reciprocal relationships 196 – 197
+recognize-act cycles 229
+recognize-edit-produce sequence 257
+recognize practice items 256
+
+396  Subject Index
+recurrent constituent skills 96 – 97
+recurrent skills: automating 97 – 98, 298,
+306; defining 19; and part-task practice
+21 – 22; and procedural information
+20 – 22; and rule-based practice 19 – 20;
+and rule formation 21; techniques for
+263
+recursivity 310 – 311
+redundancy principle 162, 162
+reflection 159 – 160
+reflective expertise 99
+rehearsal 214
+relatedness 323
+resource-based learning: and autonomy
+324; defining 158; and self-directed
+learners 166 – 167, 282
+retiary organizations 86 – 87
+reuse of instructional materials 45 – 46
+reverse tasks 73
+role playing 60
+rubrics 101, 102, 103
+rule automation 202b
+rule-based analysis: defining 229;
+IF-THEN rules 229 – 231
+rule-based instruction 201
+rule-based processes 19
+rule formation: and prerequisite knowledge
+241; and procedural information 21, 34,
+200, 202b, 236; production compilation
+202b – 204b; vs. strengthening 261b;
+weak methods 202b
+rules of thumb: analysis of 175 – 176;
+and cognitive feedback 167; and
+cognitive strategies 143, 197; and
+complex skills 77; as heuristics 172;
+identifying 174, 176; and instructional
+methods 145; intuitive 177; and
+performance constraints 78; and process
+worksheets 76, 78; in SAPs 143 – 144,
+168, 171 – 173; and scaffolding 80; for
+scoring rubrics 103; for task selection
+138; tutor guidance for 79
+SAP-charts 143, 144
+SAPs see systematic approaches to
+problem solving (SAPs)
+saw-tooth pattern of support 119, 121
+scaffolding 137; expertise reversal effect 80;
+fading 80; first-order 136; second-order
+32, 136, 284; in self-directed learning
+skills 31 – 32; support and guidance in 18,
+24b, 79; techniques for 80
+schema automation: media for 33; and
+procedural information 21
+schema-based processes 18 – 19
+schema construction: and cognitive
+feedback 159; media for 33; and
+supportive information 20
+scoring rubrics 101, 102, 103, 130
+script concordance tests 303
+scripts 149
+secondary training blueprint 283, 288,
+291, 293 – 294, 322
+second-order scaffolding 32, 136, 137, 284
+segmentation 260
+segmentation principle 161 – 162, 162
+self-assessment 131 – 132, 301
+self-determination theory (SDT)
+322 – 323, 323
+self-directed learners 158, 166 – 167, 268
+self-directed learning (SDL): and
+autonomy 324; deliberate practice skills
+281 – 282; information literacy skills
+281 – 282; learning and teaching skills
+for 280; monitoring and control in 277;
+relevant skills for 281; in resource-based
+learning 282
+self-directed learning skills: importance of
+31; second-order scaffolding 32
+self-explanation principle 146b
+self-pacing principle 161, 162
+self-regulated learning (SRL): cues in
+278; learning and teaching skills for
+277 – 280; monitoring and control in
+277 – 279, 279, 280
+self-study phase 282
+semantic networks 187
+sequencing: assessment formats 130 – 131;
+assessors 131 – 132; guidelines for
+139 – 140; individualized learning
+trajectories 129 – 130, 130; necessity
+of 111 – 112; part-task 121 – 125,
+259, 260; part-whole 125 – 126,
+127, 128; protocol portfolio scoring
+132 – 133, 134 – 135; second-order
+scaffolding 136 – 138; task-selection
+skills 136 – 138; whole-part 125 – 126,
+127 – 128; whole-task 113 – 119, 121,
+125, 129
+serious games 62
+shared control 136
+signaling principle 220 – 221, 221
+simplification 260
+simplifying conditions method 114 – 115
+
+Subject Index  397
+simulated task environments: computer-
+based 60, 61, 62, 63, 64; defining 56;
+fidelity of 58 – 60, 62, 63, 64; reasons for
+using 56 – 57, 57, 58; serious games 62
+simulated time compression 267
+simulation-based games 62
+simulation-based performance tests 131
+simultaneous relationships 86, 174
+situated practice 165
+situational judgment tests 130 – 131, 303
+skill clusters 122, 123, 126, 128
+skill decomposition: and constituent
+skills 84 – 85; skill hierarchy in 85 – 89;
+validation cycles in 88
+skill hierarchy: data gathering in 87 – 88;
+guidelines for 88 – 89; horizontal
+relationships 86 – 87; and learning
+goals 85 – 86; and performance
+assessment 105 – 106; relationships
+in 87; simultaneous relationships 86;
+temporal relationships 86; transposable
+relationships 86
+smartphones and tablets 35, 220
+snowballing 122 – 124, 124, 125 – 126
+social media 165 – 166
+social networks 323
+solicited information presentation 30,
+211 – 212, 214 – 216, 324
+solution-process guidance 17
+spaced practice 268
+spatial split-attention principle 220, 221
+spiral curriculum 166
+split attention effect 207, 209, 211, 216, 220
+standards: attitudes 93; consistent 103 – 104;
+criteria 92; and performance assessment
+101, 103 – 106, 106; values 93
+standards-task matrix 104, 104, 105
+step-by-step instruction 201
+strengthening: accumulating 260b; and
+learning processes 33; media for 32;
+and part-task practice 21, 25b, 35,
+260b – 261b; and power law of practice
+261b; and practice items 259; and
+procedural information 236 – 237; and
+rule formation 202b, 261b
+structural features 66
+structural models: and case studies
+152 – 153; defining 149; examples of
+190; identifying 188 – 190; and task
+domains 192
+structural understanding 146b
+subgoaling 263
+subordinate concepts 185, 185
+summative assessment: at the does level
+300 – 301; of domain-general skills
+309 – 312; of part-tasks 297, 305 – 306;
+and professional tasks 301 – 302;
+on the shows-how level 305; of
+supportive information 302 – 303;
+and test tasks 300; and unsupported/
+unguided tasks 300
+superordinate concepts 185, 185
+support 17, 67 – 68, 79
+supportive information 9; analysis of
+cognitive strategies 42; and case
+studies 151; and cognitive load theory
+24b; control of 29; defining 9, 12;
+in flipped classrooms 36; media for
+33, 34; metacognitive prompts for
+278 – 279; and modeling examples 151;
+and nonrecurrent skills 20; planned
+information provision 30; progress
+testing 304 – 305; summative assessment
+of 302 – 303
+supportive information design: and case
+studies 153; and cognitive feedback
+158 – 160, 167; and cognitive strategies
+42, 143; collaborative learning 165;
+defining 41; and domain models
+147 – 151, 168, 195; and elaboration
+145b – 147b; general information
+positioning 166 – 167; guidelines for
+167 – 169; and intuitive mental models
+196; and intuitive strategies 179 – 180;
+media for 161 – 166; and mental models
+42, 143; and modeling examples 152;
+necessity of 141 – 142; presentation
+strategies for 153 – 157, 157, 158,
+166 – 167; resource-based learning in
+158; and SAPs 143 – 145, 150 – 151, 168,
+178 – 179; for self-directed learners 158;
+steps for 48; in the training blueprint
+166 – 168, 168
+surface features 66
+systematic approaches to problem
+solving (SAPs): analysis of 175; and
+coaching meetings 138; and cognitive
+strategies 48, 75, 170 – 177; and design
+decisions 177 – 178; examples of 144,
+174; and experiential relationships
+150 – 151; heuristic 143, 171, 234; and
+information literacy learning 284 – 285,
+285; instructional methods for
+144 – 145, 168; knowledge progression
+
+398  Subject Index
+in 178; and modeling examples 152;
+nonlinear 174; performance constraints
+177 – 178; phases in 173 – 174; and
+process worksheets 78; and reflection
+159; and rules of thumb 143 – 144,
+175 – 176; success in 206; and
+supportive information 42, 143 – 145,
+178 – 179
+system control 29
+system dynamics: defining 43; iteration
+43 – 45; layers of necessity 45 – 46; zigzag
+design 46
+system-initiated help 212, 264
+tacit knowledge 146b – 147b
+task-centered learning 314
+task classes: and complex learning 16,
+118 – 119; defining 17; and dynamic
+task selection 26 – 27; refining 178 – 179,
+194; sequencing of 112 – 116, 116,
+117 – 119; simple-to-complex 114 – 115,
+117; skill clusters 128; specification
+of 119; support and guidance in 119,
+120 – 121
+task databases 129
+task domain: cognitive strategies for 18;
+and constituent skills 14; mental models
+in 143
+task environments: fidelity of 58 – 60, 62; real
+56, 57, 58, 60, 62; simulated 56 – 60, 62
+task selection 27
+task-selection skills: built-in task support
+for 136; in coaching meetings 138;
+shared control of 136; teaching 280
+task support: built-in 70 – 71, 73, 119, 136,
+137, 284; case study method 71, 72, 73;
+completion tasks 74; conventional tasks
+70 – 71; defining 17; imitation tasks 73;
+in information literacy learning tasks
+283; with a nonspecific goal 73 – 74;
+and problem solving 67 – 68, 68, 69;
+reverse tasks 73; saw-tooth pattern of
+119, 121; second-order scaffolding 284;
+worked-out tasks 71, 73
+tasks with a nonspecific goal 73 – 74
+taxonomy 185, 185, 186
+teachers: as Aloys 212, 220, 317; analyzing
+misconceptions 249; and assessment
+131 – 132, 310; as coaches 317; and
+coaching meetings 280; as designers
+316 – 317; and guidance 284; as instructors
+317; as presenters 317; and procedural
+information 24b – 25b; roles of 316 – 317;
+and social media 165; and supportive
+information 161; as tutors 317
+team tasks 55
+templates 189, 242, 314
+temporal relationships 86
+temporal split-attention principle 220, 221
+Ten Steps: applications of 9; assessment
+in 297 – 299; blended learning in
+318 – 319; blueprint components of 9;
+cognitive load theory (CLT) in 25b;
+and complex learning 9; defining 8;
+design activities 40 – 43; and emotions
+324; game-facilitated curriculum in
+319; individualized instruction in
+25 – 26; and instructional systems design
+(ISD) 49 – 50; learner control 29, 29;
+mass customization in 319 – 321; and
+motivation 322 – 324; progression of
+10; as a research-based model 317, 318;
+system control 29, 29; system dynamics
+of 43 – 49; as task-centered learning 314;
+task-first approach of 315
+terminal objectives 93 – 94
+theories 150, 191
+thinking-aloud 75, 172
+to-be-automated recurrent constituent
+skills 97 – 98, 298, 306
+tools 88, 89, 92
+training blueprints see blueprint
+components
+training wheels interfaces 257 – 258
+transfer of learning: holistic approach
+to 4, 7; and non-integrated learning
+objectives 7; and random practice 7 – 8
+transfer paradox 7 – 8, 18, 278
+transfer tasks 278
+transposable relationships 86, 174
+tricks-of-the-trade 147b
+tutor guidance 79
+tutors 317
+typical errors 218
+unidirectional relationships 235
+unsolicited information presentation 30,
+211 – 212
+unsolicited information presentation in
+advance 212 – 214
+Urban Science 165
+values 93
+variability 283, 309
+variability of practice: and contextual
+interference 67; and learning tasks
+
+Subject Index  399
+15 – 16, 64, 67; and mindful abstraction
+65b; and schema-based processes 19;
+and structural features 66; support and
+guidance in 119; and surface features 66
+verbal encoding 250
+vertical assessment 105, 133
+vicarious experience 165
+virtual companies 60
+virtual patients 60
+virtual reality (VR) 59
+visual encoding 250
+Web 2.0 applications 165
+Web 3.0 applications 165
+well-structured problems 54
+whole-part sequencing 125 – 126, 126,
+127, 128, 128
+whole-task practice: assessment of 297; in
+educational programs 297; importance
+of 35; intermixed training in 263;
+performance assessment of 101
+whole-task sequencing 126; combining
+methods for 119, 125; emphasis
+manipulation method 114 – 117;
+knowledge progression methods 114,
+118 – 119; and learner support 119,
+120 – 121; simplifying conditions
+method 114 – 115; of task classes
+113 – 114, 129
+worked-out tasks 71, 73
+working memory: in cognitive architecture
+23b – 24b; in cognitive load theory
+(CLT) 23b – 24b; and dual-mode
+presentation techniques 221; and ease of
+recall 278; and learning from feedback
+217 – 218; and multimedia presentations
+161; and prerequisite knowledge 244;
+and procedural information 211 – 213;
+and redundancy 162; and rule formation
+201; and specificity 233
+work sample tests 131
+World Wide Web 163
+written assessments 303
+zero-order models 195
+zigzag design 46
+zone of proximal development 79, 113
+zoom lens metaphor 113, 113

@@ -1,0 +1,328 @@
+Closing Remarks  317
+developments in the field than teachers, which is helpful for developing
+up-to-date and professionally relevant learning tasks.
+•
+Design teams can also be strengthened by including learners. In participa-
+tory design, learners—as stakeholders in the teaching/learning process—
+also participate in the design team and help shape their own education.
+This is important because discrepancies between teachers’ and learners’
+perspectives may inhibit the intended implementation of instructional
+methods (Könings, Seidel,  & van Merriënboer, 2014; Sarfo  & Elen,
+2007, 2008).
+After the development of the program, for realizing lessons, teacher roles in
+a program based on the Ten Steps will typically include those of (a) tutor,
+(b) presenter, (c) assistant looking over your shoulder (Aloys), (d) instructor,
+and (e) coach. As a tutor, the main role of the teacher is to provide guidance
+to learners who are working on learning tasks and give them cognitive feed-
+back. As a presenter, teachers will stick to their traditional role of explaining
+how a learning domain is organized but will also increasingly fulfill the role
+of expert model, showing how to approach real-life tasks systematically and
+how the application of rules of thumb may help overcome difficulties (Van
+Gog, Paas, & van Merriënboer, 2004, 2005). As Aloys, the teacher’s role is to
+present JIT how-to information on routine aspects of learning tasks or on
+part-task practice to learners and give them corrective feedback (Kester et
+al., 2001). As instructor, the teacher will provide part-task practice to learners
+and apply principles such as changing performance criteria and distributing
+practice. Finally, teachers will increasingly fulfill the role of coach, helping
+learners develop domain-general skills related to task selection, deliber-
+ate practice, information literacy, creativity, and/or teamwork (i.e., provide
+­second-order scaffolding). Obviously, all of these new teacher roles pose new
+requirements to the form and content of future teacher training programs,
+with a more intensive use of new technologies (Kirschner & Selinger, 2003;
+Yan, Xiao, & Wang, 2012) and knowledge communities that allow for the
+exchange of learning experiences (Kirschner & Wopereis, 2003).
+16.2  Future Directions
+The Ten Steps has a strong basis in research which has been conducted since
+the late 1980s. The main aim of this book is to provide a practical descrip-
+tion of the Ten Steps, not to discuss the research providing evidence for the
+instructional methods it prescribes. Nevertheless, a sketch of future directions
+must inevitably start from research questions, because they will drive the fur-
+ther development of the Ten Steps as a research-based model (Table 16.1).
+The five main questions relate to different ‘blends’ of learning, mass cus-
+tomization, and big data, intertwining the training of domain-general and
+
+318  Closing Remarks
+domain-specific skills, the role of motivation and emotion, and computer-
+based tools to support the instructional design process.
+Blended Learning and Game-Facilitated Curricula
+Many well-developed and attractive educational multimedia (e.g., simula-
+tions, games, animations, online video, etc.) and hypermedia (e.g., websites
+and e-learning applications including multimedia) are underused in educa-
+tion because they cannot easily be integrated in existing educational pro-
+grams. Teachers are usually required to adapt their teaching to the media rather
+than adopt the media in their teaching. Therefore, the Ten Steps promotes
+the integral design of educational programs in which technology-enhanced
+and face-to-face activities strengthen each other. Chapter 2 introduced the
+concept of ‘double-blended learning’ as a promising approach, combining
+both online and face-to-face activities and learning in the educational set-
+ting and the workplace. Vandewaetere et al. (2015) describe such a program
+for general practitioners (GPs) in training; the program consists of courses
+dealing with the real-life tasks a GP is confronted with (courses are: ‘patients
+with diabetes,’ ‘the tired patient,’ ‘sick children,’ ‘patients with lower-back
+pain,’ etc.). All courses include an e-learning application for lifelike learning
+that sets three types of learning tasks: (a) tasks that learners carry out in the
+e-learning environment itself, either individually or in small groups, (b) tasks
+that they need to prepare for face-to-face meetings at the educational insti-
+tute, and (c) tasks that they need to perform in the workplace, that is, in
+Table 16.1 
+Five research questions driving the further development of the
+Ten Steps.
+Question
+Topics
+How can we best integrate new
+educational technologies in
+programs based on the Ten Steps?
+Double-blended learning, game-
+facilitated curricula
+How can we deal with (very) large
+groups of learners in programs
+based on the Ten Steps?
+Mass customization, big data, learning
+analytics
+How can we integrate the teaching
+of 21st-century skills in programs
+based on the Ten Steps?
+Intertwining training blueprints,
+recursivity in design
+How can we maintain learner
+motivation and prevent negative
+emotions in programs based on the
+Ten Steps?
+Self-determination theory and Ten
+Steps, impact of emotions on
+learning
+How can we support designers with
+developing programs based on the
+Ten Steps?
+Computer-based ID tools,
+specification of individualized
+learning trajectories
+
+Closing Remarks  319
+the GP’s practice where they do their internships. The group meetings at
+the educational institute play a connecting role: Here, both the tasks that
+learners prepared online and the tasks they conducted in the workplace are
+discussed and evaluated in face-to-face group meetings, and, in a similar
+vein, the tasks that need to be conducted in the future period are planned
+and discussed. This double-blended approach forces learners to transfer the
+things they learn to the workplace.
+A somewhat similar example in senior vocational education can be found
+in CRAFT, a game-facilitated curriculum in the field of mechatronics based
+on the Ten Steps (Van Bussel, Lukosch, & Meijer, 2014). Mechatronics is a
+multidisciplinary field of science that includes a combination of mechanical
+engineering, electronics, computer engineering, telecommunications engi-
+neering, systems engineering, and/or control engineering. CRAFT con-
+tains a simulated workplace with virtual machines that students can use to
+build a variety of mechatronic products (see upper part of Figure 16.2), and
+an amusement park where they can build attractions from these products
+(see bottom part of Figure 16.2); these attractions can be shared with peer
+learners, friends, and family. The machines in the simulated workplace are
+built by analogy with the real machines they can use in the school or at the
+workplace (i.e., they have high functional fidelity). CRAFT, however, is not
+solely used as a serious game but primarily as a tool to run a game-facilitated
+curriculum because it sets learning tasks that students must perform: (a) in
+the simulated workplace in the game, (b) on real machines in the school
+setting, and (c) as interns at the workplace. These learning tasks are either
+automatically assessed by the game, by the teacher in the school setting, or
+by the supervisor at the workplace. All assessments are fed back into a devel-
+opment portfolio in the game. This allows for monitoring student progress
+and, based upon this, adapting the provision of learning tasks to individual
+student needs, yielding a highly flexible curriculum. It should be clear that
+research on double-blended learning and game-facilitated curriculums is
+scarcely out of the eggs and raises many specific questions for future research.
+Mass Customization and Big Data
+Due to societal changes, there is an increasing need for flexible educational
+programs that can serve heterogeneous target groups with learners who dif-
+fer greatly in age, prior education and experience, and cultural background.
+The Ten Steps makes it possible to develop such programs because it offers
+unique opportunities for sequencing learning tasks in individualized learning
+trajectories. Moreover, these programs offer the opportunity to help learn-
+ers develop lifelong learning skills by giving them increasingly more control
+over the selection of learning tasks and other resources as their self-directed
+learning skills develop. This, however, requires a form of second-order scaf-
+folding, for example in the form of a teacher/coach who uses a development
+
+320  Closing Remarks
+portfolio for each individual learner to monitor his or her performance
+and progress, identify points-of-improvement, and give advice on points to
+improve and new tasks to select. The teacher/coach will give the learner
+increasing control and responsibility as (s)he progresses. This approach works
+well for relatively small groups of learners, but the question then arises: How
+can we deal with (very) large groups of learners?
+Figure 16.2 
+CRAFT—a game-facilitated curriculum for mechatronics. In the
+game-part, students can construct products in a simulated work-
+place (top) and then use these products to build attractions in an
+amusement park (bottom).
+
+Closing Remarks  321
+A first part of the answer to this question may be provided by mass cus-
+tomization, which is the use of computer-aided systems that combine the low
+unit costs of mass production with the flexibility of individual customization
+(Schellekens et al., 2010a, 2010b). The basic principle is that in a group of
+ten learners, it may be very costly to offer one particular task to only one
+of the ten students; but in a group of 1,000 learners, there will be many
+more students needing this one task, which makes it much more economi-
+cally feasible to provide it. Thus, mass customization identifies sub groups
+of students that can be grouped together because they have the same needs
+and thus can work on the same learning task or be presented with the same
+information (i.e., it follows a service-oriented approach). A second part of
+the answer lies in big data and learning analytics (Edwards & Fenwick, 2016).
+If big data are available on learners’ background characteristics and perfor-
+mance assessments on a series of selected learning tasks (cf. development
+portfolio), learning analytics could make it possible to give individual learn-
+ers advice on the best tasks to select, or even to decide on the level of control
+that can be safely given to them. Future research should aim to develop the
+algorithms that make this possible and so relieve the tasks of a human coach.
+Intertwining Domain-General Skills in
+the Training Blueprint
+The importance of teaching domain-general skills has been acknowledged
+in education for a very long time. Nowadays, they are often called 21st-
+century skills (see Chapter 14), but the teaching of learning skills, literacy
+skills, thinking skills, and social skills (Figure 14.2) has been debated as long
+as formal education exists. Until today, the teaching of domain-general
+skills has not been very successful. One approach is to train the domain-
+general skills outside a particular domain, in an isolated fashion. Think of
+creativity courses claiming to teach creative skills; library courses claiming
+to teach information literacy skills; study-strategy courses claiming to teach
+self-directed learning skills; problem-solving courses claiming to teach gen-
+eral problem-solving skills; and the latest, courses claiming to teach learn-
+ers thinking skills! Research shows, at best, very limited success of those
+courses and very limited or no transfer of learning (Tricot & Sweller, 2014).
+Another, more dangerous, approach is to require learners to apply these
+skills in education without explicitly teaching the skills. Think of courses in
+which learners are expected to select their own learning tasks and end up
+with tasks that are much too easy or much too difficult for them, or courses
+in which learners are expected to search their own learning resources and
+end up with essays on Baconian science with texts about the 20th-century
+British artist Francis Bacon and on the problems that Martin Luther King Jr.
+had with Pope Leo X and Holy Roman Emperor Charles V (Kirschner &
+van Merriënboer, 2013).
+
+322  Closing Remarks
+The Ten Steps assumes that the teaching of domain-general skills can only
+be effective if three requirements are met. First, domain-general skills are
+only taught in the context of acquiring domain-specific skills. Thus, the
+‘primary’ blueprint for training the domain-specific skill or competency
+should enable learners to practice the domain-general skill: If learners must
+develop information literacy skills, they must be allowed to search for their
+own learning resources; if learners must develop team skills, they must be
+required to work in teams on complex team tasks; if learners must develop
+deliberate practice skills, they must be able to decide which routine behav-
+iors they want to further automate; and so forth (‘recursivity’; see Chap-
+ter 14). Second, domain-general skills must be trained according to exactly
+the same principles as domain-specific skills. Thus, the ‘secondary’ blueprint
+for training domain-general skills contains learning tasks based on real-life
+tasks, shows variability of practice, and applies second-order scaffolding of
+support and guidance—if necessary—on increasingly higher levels of com-
+plexity. In addition, learners must receive the necessary supportive informa-
+tion (including cognitive feedback), procedural information, and part-task
+practice. Third, the ‘primary training blueprint’ and the ‘secondary training
+blueprint’ need to be intertwined, so that learners can develop domain-­
+specific and domain-general skills simultaneously. It should be noted that
+these three requirements at the time of this writing have the status of
+hypotheses and not proven principles; future research is needed to establish
+how successful this approach to teaching domain-general skills really is. One
+piece of research on this is being prepared by Noroozi et al. (2017) on the
+presentation, scaffolding, support, and guidance for achieving the domain-
+general skill of argumentation. Furthermore, there are many different ways
+to intertwine blueprints, and research is also needed to investigate the effects
+of different options.
+Motivation and Emotion
+An important question is how to maintain learners’ motivation and deal
+with negative emotions in educational programs based on the Ten Steps.
+Systematic research on motivation and the Ten Steps is largely missing, but
+self-determination theory (SDT; Ryan & Deci, 2000) might offer a good
+starting point for doing such research. SDT distinguishes three basic human
+needs in relation to intrinsic motivation, namely, competence, relatedness,
+and autonomy (Figure 16.3). Competence refers to the need to be effective in
+dealing with the environment. In the Ten Steps, it is directly related to the
+complexity of learning tasks as well as available support and guidance. Learn-
+ing tasks that are challenging but that can nevertheless be successfully com-
+pleted thanks to available support and guidance will invite learners to invest
+effort in learning (Paas et al., 2005) and have positive effects on feelings of
+competence. In contrast, tasks that are far too difficult and constantly lead
+
+Closing Remarks  323
+to failure will have a negative effect on feelings of competence. Thus, one
+might expect positive effects on intrinsic motivation when individualized
+learning trajectories adapt complexity and available support and guidance of
+learning tasks to individual needs.
+Relatedness is the need to have close relationships with others, includ-
+ing teachers and peer learners. It stresses the importance of using learn-
+ing tasks that require group work as well as instructional methods for the
+study of supportive information that make use of collaborative learning.
+For educational programs that are largely realized online, it also stresses
+the importance of learning networks: “online social networks through which
+users share knowledge which each other and jointly develop new knowl-
+edge. This way, learning networks may enrich the experience of formal,
+school-based learning and form a viable setting for professional develop-
+ment” (Sloep  & Berlanga, 2011, p. 55). They do this through tools and
+processes such as instant communication (instant messaging, SMS, MMS,
+etc.), email and list-serves, blogs, wikis, feeds (RSS, Atom), podcasting and
+vodcasting, open educational learning resources, tags and social bookmark-
+ing, and so forth. A learning network is, thus, an online social network of
+individuals and information that makes use of tools and processes to stimu-
+late and promote the learning of those within the network. A strong learn-
+ing network will probably increase feelings of relatedness and thus increase
+intrinsic motivation.
+Relatedness
+Intrinsic
+motivation
+Autonomy
+Competence
+Having close
+relationships with
+others
+Controlling the
+course of your
+own life
+Being effective in
+dealing with the
+environment
+Figure 16.3  Self-determination theory and three basic needs.
+
+324  Closing Remarks
+The third need affecting intrinsic motivation is autonomy, the need to
+control the course of your own life. In the Ten Steps, it is directly related
+to offering opportunities for self-directed learning, such as is done in on-
+demand education (task-selection skills), resource-based learning (informa-
+tion literacy skills), and solicited information presentation in combination
+with independent part-task practice (deliberate practice skills; see Chap-
+ter 14). For one thing, giving learners some autonomy will clearly increase
+their intrinsic motivation and is thus a condition sine qua non for learning.
+But for another thing, giving them too much autonomy will lead to fre-
+quent failures in learning and performance, leading to a decrease in feelings
+of competence and thus lower intrinsic motivation. In short, there is a deli-
+cate balance between, on the one hand, autonomy, and, on the other hand,
+support and guidance. This balance needs to be carefully maintained in a
+process of second-order scaffolding. Often, it will be the teacher or other
+intelligent agent who needs to maintain the balance for each individual
+learner, but learning analytics and learning networks as described here may
+also contribute to it.
+In this light, one thing needs to be noted. Many people assume that moti-
+vation and success are reciprocal in nature and thus that motivation will
+lead to success and that success will lead to motivation. Garon-Carrier et al.
+(2016) carried out a longitudinal study on the relationship between intrinsic
+motivation and achievement in mathematics. They found that mathematics
+achievement had a significant positive effect on intrinsic motivation, but not
+the other way around; intrinsic motivation did not have any effect on math-
+ematics achievements whatsoever. The Ten Steps, in its use of task classes
+going from least to most complex along with its use of support and guid-
+ance, ensures success and thus that motivation will be positively affected.
+Finally, when students work on learning tasks based on real-life tasks,
+this may also affect their emotions, which may in turn affect or mediate
+both cognitive outcomes (e.g., learning and cognitive load) and noncogni-
+tive outcomes (e.g., motivation; Choi, van Merriënboer, & Paas, 2014). For
+example, Fraser et al. (2014) report research on the emotional and cognitive
+impact of unexpected patient death in simulation-based training of medical
+emergency skills. They found that the unexpected death of the mannequin
+yielded more negative emotions, higher cognitive load, and poorer learning
+outcomes. They hypothesized that negative emotions may limit human cog-
+nitive processing capacity, with negative effects on learning. Obviously, these
+findings have direct implications for the design of learning tasks; for example,
+one solution might be the online monitoring of physiological measures of
+cognitive load and adapting tasks accordingly (Gerjets et al., 2014). In any
+event, more research is needed on how to deal with averse emotional expe-
+riences, and emotions in general, during learning in simulated as well as real
+task environments.

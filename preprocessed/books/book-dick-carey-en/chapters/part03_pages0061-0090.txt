@@ -1,0 +1,2028 @@
+table
+elite
+Examples
+Friendly and Courteous Behaviors During Business Transactions
+with Customers
+Greeting the Customer
+DO
+1. Initiate greeting to customer (e.¢.,
+“Hello” or “Good morning.”).
+2. Say something to customer to make ser-
+vice appear personal: (a) use customer’s
+name whenever possible, (b) say, “It’s
+good to see you again,” or “We haven’t
+seen you for a while.”
+3. If you must complete a prior transac-
+tion before beginning work, smile, ver-
+bally excuse yourself, and say you will
+only need a moment to finish your cur-
+rent task.
+4. Inquire, “How may I help you today?”
+Transacting Business
+DO
+1. Attend to the customers currently wait-
+ing in your line. If you must leave your
+station, simply inform newly arriving
+customers that your line is closing and
+invite them to begin waiting in an alter-
+nate line.
+2. Listen attentively to customer as he or
+she explains problem or service desired.
+3. Keep customer’s business as the
+primary focus of attention during
+transaction.
+4. Complete any missing information on
+the form yourself, explaining to the cus-
+tomer what you have added and why.
+5. Give complete, clear instructions for ad-
+ditional forms that the customer should
+complete.
+Concluding Transaction
+DO
+1. Inquire whether they need any addi-
+tional services today.
+2. Thank the customer for his or her
+business.
+3. Verbally respond to any comments that
+the customer may have initiated (e.g.,
+the weather, a holiday or upcoming va-
+cation, your outfit or haircut, new deco-
+rations, etc.).
+4. Conclude with a wish for their well-
+being (e.g., “Take care,” “Have a nice
+trip,” “Have a nice day,” or “Hurry
+back.”).
+DON'T
+Ag Wait for customer to speak first.
+Treat customer like a stranger or some-
+one you have never seen before.
+Simply continue working on a task and
+fail to look up or acknowledge a cus-
+tomer until you are ready.
+Wait for customer to initiate conversa-
+tion about service needed.
+DON’T
+1. Shuffle customers to another line after
+they have waited in yours for a while.
+Interrupt customers, even though you
+believe you know what they are going to
+say and can see by the paperwork the
+type of transaction they wish.
+Chat with employees or other cus-
+tomers, thereby delaying current
+customer.
+. Simply inform customers they have in-
+correctly or incompletely filled out a
+form, thereby making it their problem.
+Simply say, “Complete these other forms
+and then come back.”
+DON’T
+ii
+2.
+Dismiss a customer by focusing your eyes
+on the next customer in line.
+Act like you have done him or her a favor
+by completing the transaction.
+Let customer-initiated comments drop as
+though unnoticed.
+Allow customers to walk away without
+a final comment or wish for their
+well-being.
+29
+
+30
+Chapter 2 Identifying Instructional Goals Using Front-End Analysis
+Final Goal
+e Personnel will demonstrate courteous, friendly behavior while greeting cus-
+tomers, transacting business, and concluding transactions by initiating conver-
+sation, personalizing comments, focusing attention, assisting with forms, and
+concluding with a “thanks” and a wish for the customer’s well-being.
+e Learners, contexts, and tools: The learners (personnel) are all bank employees who
+work directly with customers either in person, by telephone, or through written
+correspondence. The context is most typically the bank facility and spontaneous,
+interactive work with customers. Personnel will have no communication aids
+available to assist them in interacting with customers.
+Although the final goal reflects only a subset of the behaviors generated during
+the brainstorming process, those selected convey the basic intention of the instruc-
+tional goal. The complete list of courteous and discourteous behaviors that was gen-
+erated should be saved as input for subsequent instructional analysis activities.
+This example related to clarifying a fuzzy goal demonstrates that although tak-
+ing a first step toward goal clarification can result in a clearer instructional goal, it
+may still be open to interpretation by instructional designers or instructors. Sometimes
+the goal must be clarified further by defining the actual behaviors to be demonstrated
+within each of the general categories included in the instructional goal.
+A final concern when identifying instructional goals is the context in which the
+behavior will be performed. The instructional goal for bank personnel implies that
+the ultimate performance will be with customers in a bank. The performance con-
+text in which the goal is accomplished will have important implications for the in-
+structional strategy.
+Case Study: Group Leadership Training
+his case study on group leadership training will serve as a running example to
+help the reader put the ID process together and will be included toward the end
+of every chapter between the Examples section and the Summary. Training effective
+group leaders is a common need in organizations ranging from community volunteer
+groups to business, industry, military, gSovernment, and education. Regardless of the
+context, any course of action dependent on productive group process requires effec-
+tive group leadership. The setting for our case study is a community volunteer con-
+text wherein a need is found for preparing Neighborhood Crime Watch group leaders.
+The following paragraphs describe planning decisions based on needs assessment, the
+instructional goal, information for clarifying the instructional goal, and criteria for
+establishing instructional goals.
+Leading Group Discussions
+Performance Analysis
+In response to rising neighborhood crime rates, a task force
+was constituted by the state department of law enforcement to conduct an exten-
+sive statewide performance analysis of neighborhood policing. In the course of its
+analysis, the task force documented significant disparities between ideal commu-
+nity policing levels and the actual level of policing that local city and county de-
+partments were able to provide. Following a thorough analysis of resources available
+to local police departments and the constraints under which they operate, one pos-
+sible solution suggested for improving neighborhood policing services was in-
+creasing support for Neighborhood Crime Watch (NCW) organizations. It was noted
+that across the United States and England, active NCW communities bolstered the
+
+Case Study: Group Leadership Training
+effectiveness of
+local police, improved community—police communications, and re-
+duced the number of crimes committed within their neighborhoods. The panel
+studying this data called for finding ways to help neighborhoods better help them-
+selves and targeted the Neighborhood Crime Watch Association as an organization
+worthy of further support.
+Needs Assessment A second task force was appointed to conduct a needs assess-
+ment study for Neighborhood Crime Watch organizations to determine how to in-
+crease the number of active NCW organizations within an area and improve the
+effectiveness of existing organizations. This panel concluded that (1) the NCW leader
+was the key person in determining the effectiveness of NCW groups, (2) leaders of
+the most effective groups had well-developed group discussion leadership skills, and
+(3) there was a chronic deficit of effective NCW leaders.
+The state, on the recommendation of the two task forces, decided to sponsor a
+grant to develop training for NCW leader volunteers throughout the state. The in-
+struction was to focus on group discussion leadership skills, and training materials
+were to be provided to all counties within the state. Support would also be provided
+to the staffs of local county government in-service training centers who would recruit,
+manage, and deliver the instruction. Training stipends were provided for one group
+of twenty NCW leaders per county for each of three years.
+Clarifying the Instructional Goal
+The instructional goal is (1) a clear, general state-
+ment of learner outcomes that is (2) related to an identified problem and needs as-
+sessment and (3) achievable through instruction rather than some more efficient
+means such as enhancing motivation of employees.
+What is the instructional goal? In this instance, the instructional goal is for
+NCW leaders to demonstrate effective discussion group leadership skills in a neigh-
+borhood meeting. These discussions should be focused on encouraging neighbors to
+attend meetings, helping them identify crime problems in their community, and plan-
+ning programs to help reduce identified problems.
+What is the relationship between the goal and the needs assessment study?
+The instructional goal is directly linked to the law enforcement needs assessment
+study and to the task force recommendations about effective NCW leadership at the
+community level. It is also directly related to evidence that effective discussion group
+leadership was highly correlated with active NCW groups.
+Does instruction appear to be the most effective way to achieve the goal?
+Developing effective discussion group leadership skills is directly related to instruc-
+tion and practice, and these competencies are not likely to be developed through in-
+centive programs for community volunteers.
+Who are the learners? The learners are community volunteers who have agreed
+to provide leadership for their community NCW organization. They have attained
+varying levels of education, from high school diplomas to advanced college degrees,
+and they have developed varying group leadership skills, through community and
+church organizations, membership in quality teams at work, or formal employment
+as company owners, department chairs, managers, or supervisors. Most will have had
+no formal instruction in small-group leadership. They are representative of the citi-
+zens living throughout the state who choose to become involved in improving the qual-
+ity of life for their families and communities.
+In what context will the skills be used? NCW leaders will use their group
+discussion skills in planning for neighborhood
+NCW meetings and in providing
+31
+
+32
+Chapter 2 Identifying Instructional Goals Using Front-End Analysis
+leadership for the discussions that occur during the meetings. These meetings may
+occur in members’ homes or in community centers within the neighborhood.
+What tools are available to aid learners’ performance in the actual context?
+There are no formal tools available to the leaders. They do have access to neighbor-
+hood police officers, crime prevention experts with the police department, and na-
+tional, state, and local neighborhood-level crime statistics. Books are available that
+describe NCW groups, programs, and activities. There is, however, no formal support
+for further developing and refining discussion group leadership skills other than prac-
+tice, practice, practice.
+Criteria for Establishing Instructional Goals
+Instructional designers can use certain
+criteria to help ensure that instructional goals warrant the cost and effort of design-
+ing, developing, and field-testing instruction. The group leadership instructional goal
+is examined in the following paragraphs using these criteria.
+Is the instructional goal acceptable to administrators? In this instance, the
+design team interviewed local police agencies, county and state NCW association co-
+ordinators, and personnel in the county learning centers to determine their percep-
+tions of the importance for and the feasibility of the training. They also interviewed
+several local
+NCW leaders concerning their desire to participate in the NCW leader-
+ship training sessions. Positive responses about the possibility of the instruction were
+received from all interviewees.
+Are there sufficient resources (time, money, and personnel) to develop in-
+struction? The state grant appears to provide sufficient resources for the instructional
+development team to develop and field-test the materials. Resources are also available
+to support the county training centers in managing and delivering the instruction and
+for trainees to receive the instruction.
+Is the content stable? The content and skills underlying effective group dis-
+cussion leadership are very stable. In fact, traces of John Dewey’s 1910 book, How We
+Think, can be seen interwoven in modern texts on problem-solving discussions and
+productive teamwork in business, education, government, service, and recreation
+organizations.
+Are learners available? Learners are available for participating in both the de-
+velopment and implementation of the instruction. Most current NCW leaders have
+received no formal leadership training and would therefore provide good feedback to
+the designers on instructional effectiveness.
+NCW coordinators have agreed to iden-
+tify and contact NCW leaders for formative evaluation activities. They will also con-
+tact and select the new volunteer members within a county area who will receive the
+instruction each year.
+This case study example demonstrates that instructional goal definition and re-
+finement can be a lengthy, complex process that incorporates many people in the iden-
+tification of problems, performance analysis, needs assessment, and statements of clear
+instructional goals. However, if instruction is to address real problems faced by an or-
+ganization and reflect actual goals, then this process is necessary.
+Readers are reminded that a case study focused on school learning is available in
+the Appendixes. These materials are beneficial in part because they are collected to-
+gether rather than spread through the chapters of the text. Readers can easily progress
+from one design document to the next and see the progress of the design. Appendix
+A provides examples of front-end analysis and determination of instructional goals
+relevant to this chapter. For additional case studies in instructional design, readers
+are referred to Ertmer and Quinn’s ID Casebook (2003).
+
+Rubric for Evaluating Instructional Goals
+33
+SUMMARY
+|
+Instructional goals are clear statements of behaviors
+that learners are to demonstrate
+as a result of
+instruction. Typically derived through a front-end
+analysis process and intended to address problems
+that can be resolved
+most
+efficiently through
+instruction, instructional goals provide the founda-
+tion for all subsequent instructional design activities.
+Instructional goals are selected and refined
+through a rational process that requires answering
+questions about a particular problem and need,
+about the clarity of the goal statement, and about
+the availability of resources to design and develop
+the instruction.
+You should answer several questions about the
+problem and need:
+1. Is the need clearly described and verified?
+2. Is the need foreseeable in the future as well as
+currently?
+3. Is the most effective solution to the problem
+instruction?
+4. Is there logical agreement between the solution to
+the problem and the proposed instructional
+goals?
+5. Are the instructional goals acceptable to admin-
+istrators and managers?
+Questions you should answer related to the
+clarity of the instructional goal include the following:
+1. Do the behaviors reflect clearly demonstrable,
+measurable behaviors?
+2. Is the topic area clearly delineated?
+3. Is the content relatively stable over time?
+RUBRIC FOR EVALUATING JNSTRUCTIONAL GOALS
+Questions to be answered related to resources in-
+clude the following:
+1. Do you have expertise in the instructional goal
+area or reliable access to those who do?
+2. Are the time and resources required to complete
+the project available to you?
+3. Is a group of learners available during the devel-
+opment process in order for you to evaluate and
+refine your instruction?
+Frequently, the instructional goal will be a very
+general statement of behaviors and content that must
+be clarified before some of the preceding questions
+can be answered. The procedure recommended for
+clarifying instructional goals includes the following
+steps:
+1. Write down the instructional goal.
+2. Generate a list of all the behaviors the learners
+should perform to demonstrate that they have
+achieved the goal.
+3. Analyze the expanded list of behaviors and select
+those that best reflect achievement of the goal.
+4. Incorporate the selected behaviors into a state-
+ment or statements that describe what the learn-
+ers will demonstrate.
+5. Examine the revised goal statement and judge
+whether learners who demonstrate the behav-
+iors will have accomplished the initial broad
+goal.
+The rubric that follows contains a summary of the criteria you can use to evaluate and refine your instructional
+goals. It includes the main areas of congruence with the organization’s needs, the feasibility of the goal, and its
+clarity.
+Designer note: If an element is not relevant for your project, mark NA for not applicable in the No column.
+itl
+4 Bene
+aa
+>
+A. Congruence with Organization Needs
+_Is/are the instructional goal statement(s):
+1. Linked clearly to an identified problem in the organization?
+2. Linked clearly to documented performance gaps?
+3. Clearly a solution to the problem?
+4. Acceptable to those who approve the instructional effort?
+
+34
+Chapter 2 Identifying Instructional Goals Using Front-End Analysis
+No
+Some _ Yes
+B. Feasibility
+Does the plan include:
+1. Stable content/skills over time to warrant investment/resources?
+Q
+. Content clearly?
+. Intended learners?
+. Performance context?
+D.
+Other
+MPH
+O
+UWPWNE
+2. Sufficient designer expertise in instructional goal area?
+3. Sufficient people to design/develop/deliver instruction?
+4. Sufficient time to design/develop/deliver instruction?
+5. An adequate number of learners for development/delivery?
+. Clarity
+Do the instructional goal statement(s) describe the:
+. Actions of the learners (what they will do)?
+. Tools available to learners in performance context?
+An appropriate, feasible, and clearly stated instructional goal should be the product of these activities. Using
+this clarified statement of learner outcomes, you are ready to conduct a goal analysis, which is described in
+Chapter 3.
+PRACTICE
+The following list contains several instructional goals
+that may or may not be appropriate based on the cri-
+teria for writing acceptable instructional goals stated
+in this chapter. Read each goal and determine whether
+it is correct as written or should be revised. If you be-
+lieve it can be revised given the information available,
+revise it and compare your work with the revisions
+provided in the Feedback section that follows.
+1. The district will provide in-service training for
+teachers prior to the administration and inter-
+pretation of standardized tests.
+2. Students will understand how to punctuate a va-
+riety of simple sentences.
+3. Salespersons will learn to use time management
+forms.
+4. Teachers will assign one theme each week.
+5. Customers will understand how to balance a
+checkbook.
+The first step in developing a unit of instruction is to
+state the instructional goal. Several criteria can be
+used to help you select a suitable goal statement. From
+the following list of possible considerations for selec-
+tion, identify all those that are relevant to a designer’s
+selection of an instructional goal.
+6. Personal knowledge and skills in content
+area
+7. Stable content area
+8. Time required for writing instruction
+versus the importance of students pos-
+sessing that knowledge or skill
+9. Students available to try out materials
+for clarity and revision purposes
+10. Areas in which students have difficulty
+learning
+11. Few materials available on the topic
+though instruction is considered
+important
+12. Content area is fairly logical
+An instructional goal must be stated as clearly as pos-
+sible. From the following lists of considerations select
+all those within each section that are important for
+writing instructional goals.
+13. Clear statement of behavior
+a. Behavior required of the student is obvious
+in the goal.
+b. Behavior in the goal can be observed.
+c. Behavior in the goal can be measured to
+determine whether students have reached the
+goal.
+14. Clear versus fuzzy goals
+a. Instructional goal includes a clearly stated
+behavior.
+;
+b. Any limitations that will be imposed on the
+behavior are stated clearly.
+
+15. Time
+a. Approximate instructional time required for
+students to reach goal.
+b. Approximate time you can devote to develop-
+ing and revising instruction.
+16. Following a districtwide needs assessment on
+middle school students’ writing skills, teachers
+decided to design special instruction that focused
+students on:
+e Writing a variety of sentence types based on
+sentence purpose.
+e Using a variety of sentence structures that vary
+in complexity.
+Feedback
+35
+e Using a variety of punctuation to match sen-
+tence type and complexity.
+Through instruction focused directly on the problems
+identified in the needs assessment, they hoped to
+change the current pattern of simplistic similarity
+found in students’ compositions. Write an instruc-
+tional goal for the instruction that can be used in the
+special unit on writing composition.
+17. Write an instructional goal for which you would
+like to develop a unit of instruction.
+FEEDBACK
+Ga:
+1. The instructional goal should be revised because
+it describes what the district is expected to ac-
+complish rather than the teachers. The goal could
+be rewritten in the following way to reflect two
+units of instruction commonly provided by school
+districts. Notice the behavior to be exhibited by
+teachers has been clarified.
+e Teachers will administer selected standardized
+tests according to the procedures described in
+the test manual.
+e Teachers will interpret student performance
+on both individual and class profile sheets that
+are provided by the test maker.
+. The goal should be revised because the words “will
+understand” are too general. The goal could be
+rewritten to clarify exactly the behavior students
+will use to demonstrate that they understand how
+to punctuate sentences. Additionally, the specific
+punctuation marks to be included in the lesson and
+used by students are included in the goal.
+e Students will punctuate a variety of simple
+sentences using periods, question marks, and
+exclamation points.
+. “Learn to use” states the intended outcome of in-
+struction, but behavior used to describe what
+sales personnel will actually do might be clarified
+as follows:
+e Sales personnel will complete time manage-
+ment forms using daily, weekly, and monthly
+schedules.
+4. This is not an instructional goal but a description
+of the process teachers will use to enable students
+to practice composition skills; it totally ignores
+the nature of the skills students are expected to
+acquire during practice. Not enough information
+is included in the statement to enable the in-
+structional goal to be rewritten.
+5. The phrase “will understand” in the goal is im-
+precise. The instructional goal could be clarified
+as follows:
+¢ Customers will balance a checkbook using can-
+celed checks, a check register, and a monthly
+bank statement.
+6-12. If you selected all of the criteria, you are cor-
+rect. Each criterion is an important consideration
+in developing an instructional goal. With regard
+to personal knowledge of the topic, experienced
+instructional designers often work with SMEs
+from a variety of context areas in which the de-
+signer has no expertise.
+13-15. All of the considerations listed are important.
+16. Compare your instructional goal for writing com-
+position with this one: In written composition,
+students will: (1) use a variety of sentence types
+and accompanying punctuation based on the
+purpose and mood of the sentence and (2) use a
+variety of sentence types and accompanying
+punctuation based on the complexity or structure
+of the sentence. You will want to examine all the
+information related to the front-end analysis for
+the school curriculum case study located in
+Appendix A, which reflects the beginning point
+for a complete instructional design case study in
+a school context. Readers currently working in
+schools or planning to work in schools should
+benefit from this school-based example.
+17. Refer back to the criteria for evaluating instruc-
+tional goals listed in the rubric for evaluating
+
+36
+Chapter 2 Identifying Instructional Goals Using Front-End Analysis
+instructional goals shown earlier. Evaluate your
+topic using each criterion statement.
+¢ Does your goal meet each criterion?
+e
+If it does not meet a particular criterion, can
+it be revised to do so?
+e Ifit does not meet a particular criterion and
+cannot be revised to do so, you may want to
+write another instructional goal and try
+again.
+You may need help in determining whether
+your goal meets some of the criteria for topic se-
+lection such as need or interest, possibly by
+discussing these issues with colleagues and stu-
+dents. Libraries and the Internet are good sources
+for determining whether materials on your topic
+are available and the nature of the available ma-
+terials. Revise and rewrite your instructional goal
+as needed to meet the above criteria.
+You may check the clarity of your goal by ask-
+ing colleagues and intended learners to interpret
+verbally the instructional goal you have written.
+Do they interpret the goal and the required
+behavior exactly as you intended? You may need
+to revise.
+If your goal is too big for the instructional
+time available (thirty minutes, one hour, two
+hours, etc.), you may want to divide the goal into
+its logical major parts, reword each part as an in-
+structional goal, and then select the part most
+suited to your needs and time constraints.
+If your goal is too small for the amount of
+time you desire, consider the skills the student
+will need to enter your instruction and the skills
+the student will be ready to learn as a result of
+completing it. By considering skills related to
+your goal in this fashion, you can identify the ap-
+propriate instruction to include for a specific pe-
+riod of time. Of course you will want to revise
+your instructional goal to include more skills or
+information as required.
+Rewrite your instructional goal if necessary
+and begin Chapter 3 after you have developed a
+clear, behaviorally stated instructional goal that
+you estimate will fit the desired amount of in-
+structional time.
+=D READINGS
+Barbazette, J. (2006). Training needs assessment: Methods,
+tools, and techniques. San Francisco: Pfeiffer.
+Brannick, M. (2002). Job analysis: Methods, research, and
+applications for human resource management in the new
+millennium. Thousand Oaks, CA: Sage Publications.
+Thorough treatment of functions and methods of job
+analysis in the workplace.
+Brown, S. M., & Seidner, C. J. (Eds.). (1998). Evaluating
+corporate training: Models and issues. Boston: Kluwer
+Academic Publishers. This book contains a section on
+evaluation contexts and models that have relevance for
+front-end analysis.
+Chevalier, R. (Ed.). (2004). Human performance technol-
+ogy revisited. Silver Spring, MD: International Society
+for Performance Improvement. A selection of articles
+on performance technology compiled from the ISPI
+journal Performance Improvement.
+Educational Technology Magazine, 43(1). (2003). Special
+issue on perspectives on training and performance im-
+provement in business.
+Ertmer, P. A., & Quinn, J. (2003). The ID casebook: Case
+studies in instructional design (2nd ed.). Upper Saddle
+River, NJ: Merrill/Prentice Hall.
+Gagné, R. M., Wager, W. W., Golas, K. C., & Keller, J. M.
+(2004). Principles of instructional design (5th ed.).
+Belmont,
+CA:
+Wadsworth/Thomson
+Learning.
+Educational goals are related to instructional outcomes,
+especially as they relate to different categories of
+learning.
+Guidry, J. W., & Simmons, J. L. (2001). Needs assessment:
+Analyzing performance issues and determining solu-
+tions. In L. A. Burke (Ed.), High-impact training solu-
+tions: Top issues troubling trainers. Westport, CT:
+Quorum Books.
+Gupta, K., Sleezer, C. M., & Russ-Eft, D. F. (2007). A prac-
+tical guide to needs assessment (2nd ed.). San Francisco:
+Pfeiffer. Models and practical tips for ID practitioners
+in training and development.
+Jonassen, D. H., Tessmer, M., & Hannum, W. H. (1999).
+Task analysis methods for instructional design. Mahwah,
+NJ: Lawrence Erlbaum Associates. The book has a
+chapter on job task analysis.
+Kaufman, R. (1998). Strategic thinking: A guide to identi-
+fying and solving problems (revised). Arlington, VA, &
+Washington, DC: American Society for Training &
+Development and the International
+Society for
+Performance Improvement.
+Kaufman, R., Herman,
+J., & Watters, K. (2002). Educational
+planning. New York: Roman and Littlefield.
+Kaufman, R., Oakley-Brown, H., Watkins, R., & Leigh, D.
+(2003). Strategic planning for success. San Francisco:
+Jossey-Bass/Pfeiffer.
+Mager, R. F. (1997). Goal analysis (3rd ed.). Atlanta, GA:
+CEP Press. This brief book describes a process used by
+the author to help groups clearly identify goals for their
+instruction.
+Mager, R. F, & Pipe, P. (1997). Analyzing performance
+problems (3rd ed.). Atlanta: GA: CEP Press. Latest
+
+edition of a classic that describes an approach to
+determining if training is the solution to a perfor-
+mance problem, or if other solutions should be
+implemented.
+McConnell, J. (2003). How to identify your organization’s
+training needs: A practical guide to needs analysis. New
+York: AMACOM. This resource is available by Internet
+as a NetLibrary: e-book in affiliated libraries.
+Pershing, J. A. (Ed.). (2006). Handbook of human perfor-
+mance technology: Principles, practices, and potential
+(3rd ed.). San Francisco: Pfeiffer.
+Robinson, D. G., & Robinson, J. C. (1995). Performance
+consulting: Moving beyond training. San Francisco:
+Berrett-Koehler.
+Rosenberg, M. (1990, January). Performance technology:
+Working the system. Training, 43-48. One of the early
+defining articles on performance technology.
+Rossett, A. (1987). Training needs assessment. Englewood
+Cliffs, NJ: Educational Technology Publications. An
+excellent description of various needs assessment tech-
+niques and supporting tools.
+References and Recommended Readings
+37
+Rossett, A. (1999). First things fast. San Francisco: Jossey-
+Bass/Pfeiffer. Approaches to determining if a perfor-
+mance problem exists in an organization.
+Rothwell, W. J., & Kazanas, H. C. (1998). Mastering the
+instructional design process: A systematic approach. San
+Francisco: Jossey-Bass.
+Sink, D. L. (2002). ISD—Faster, better, easier. Performance
+Improvement, 41(7), 16-22.
+Stolovitch, H. D., & Keeps, E. J. (2004). Front end analysis
+and return on investment toolkit. San Francisco: Jossey-
+Bass/Pfeiffer. This toolkit facilitates analyzing training
+efforts on the front end as well as evaluating worth and
+return on investment (ROJ) on the back end of ISD.
+Van Tiem, D. M., Moseley, J. L., & Dessinger, J. C. (2005).
+Fundamentals of performance technology: A guide to im-
+proving people, process, and performance (2nd ed.). Silver
+Spring, MD: International Society for Performance
+Improvement.
+Wilmoth, F. S., Prigmore, C., & Bray, M. (2002). HPT mod-
+els: An overview of the major models in the field.
+Performance Improvement, 41(8), 16-24.
+
+chapter THREE
+Conduct
+Instructional
+Analysis
+diem nditta slain calamhnn kee alsin ean ee medeWamsieaiiae gretncnerarsesnnaanraretnenanarauenanvensnenmas
+Revise
+pevereasenn
+i
+Instruction
+’
+Y
+Identify
+Write
+Develop
+Instructional
+Performance
+-——____—_>-
+Assessment
+Goal(s)
+Objectives
+Instruments
+.
+'
+ogee ners
+creatine
+emaaral
+om
+Analyze
+Learners and
+Contexts
+i
+: ;
+caceidadimaanaidiaes eabuniaimmciemueal
+Napannenenntessenen eters enenenncmnnesnenennsaraneas thane anerapanenwernennyna sear seemenrnn vet n enemas an annannenen esas acer acemenencemenenernectanessasaenereesenes
+objectives
+» Classify instructional goals in the following domains: intellectual skill, verbal
+information, psychomotor skill, and attitude.
+» Perform a goal analysis to identify the major steps required to accomplish an
+instructional goal.
+
+gs Conducting a Goal Analysis
+oe
+’
+y
+'
+Design and
+i
+Develop
+caebh
+Conduct
+:
+and Select
+F
+Instructional
+.
+Formative
+Strate
+instructional
+Evaluation
+gy
+Materials
+of Instruction
+Design and
+Conduct
+Summative
+Evaluation
+Background
+A: we move from chapter to chapter in describing the instructional design process, note that
+the step being discussed is highlighted in the diagram of the model. Also, recall that we
+begin this step of the design process with a goal that has already been identified and stated. The
+goal could have been identified through performance analysis and needs assessment or by con-
+sulting a state’s school performance standards or federal workplace safety standards. However
+it was derived, the goal should be a clear statement of what learners will be able to do.
+The major purpose of instructional analysis is to identify the skills and knowledge that
+should be included in our instruction. Since this can be a complex process, we have separated
+it into two major substeps, each addressed in a separate chapter in this book. In this chapter
+we will discuss how the designer determines the major components of the instructional goal
+via the use of goal analysis. In the next chapter, we will describe how each step in the goal can
+be further analyzed to identify subordinate skills. In our experience, ID students are much more
+successful doing the subskills analysis if they have already worked their way through a successful
+goal analysis. The total process is referred to as instructional analysis.
+The first question for the designer, following the identification of an instructional goal, is
+“What exactly would learners be doing if they were accomplishing the goal successfully?”
+Examining instruction by asking such questions is in sharp contrast to creating instruction by
+first identifying topics or content areas and then determining what information should be in-
+cluded for each topic based on the current views of SMEs. The SME approach tends to stress
+39
+
+40
+Chapter 3 Conducting a Goal Analysis
+knowing, whereas the instructional design approach stresses doing. For example, can
+you imagine the frustrations of a group of employees at a two-week training session
+on developing and maintaining a web site after spending the first week studying the
+history and theory of the Internet? Not until the second week do they get to sit ata
+computer and begin to experience the excitement of learning to publish their own web
+page. This is an example of not only destroying learners’ motivation but also of not
+having a procedure for identifying the skills that are really required to achieve the in-
+structional goal.
+Likewise, rather than describing the content of a course on Shakespeare in terms
+of a list of the ten plays that a student will read, instructional designers would identify
+precisely what students will be able to do after completing the course, such as “compare
+and contrast the element of character development in three of Shakespeare’s comedies.”
+Through goal analysis, designers can move beyond simply stating what students will
+have read when they complete their course on Shakespeare. This chapter will focus on
+these goal analysis procedures.
+It should be stressed that the goal analysis approach is not the only way to iden-
+tify content that should be included in a set of instructional materials. Using this ap-
+proach, however, does result in the identification of skills that effectively lead to the
+achievement of an instructional goal.
+Concepts
+A instructional analysis is a set of procedures that, when applied to an instruc-
+tional goal, identifies the relevant steps for performing a goal and the subordi-
+nate skills required for a student to achieve the goal. A subordinate skill is a skill that
+must be achieved in order to learn some higher-level skill, by facilitating or provid-
+ing positive transfer for the learning of higher-level skills. This chapter focuses on
+goal analysis, saving the analysis of subskills for the next chapter.
+Goal analysis includes two fundamental steps. The first is to classify the goal state-
+ment according to the kind of learning that will occur. (The different categories of
+learning are referred to as domains of learning.) The second step is to identify and se-
+quence the major steps required to perform the goal or, for verbal information, iden-
+tify the major clusters of information that learners must recall.
+Review each of the following abbreviated goal statements:
+. Given a list of cities, name the state of which each is the capital.
+. Given a bank statement and a checkbook, balance the checkbook.
+. Set up and operate a digital video camera.
+. Choose to make lifestyle decisions that reflect positive lifelong health concerns.
+BP
+ODM
+RR
+Each of these goals might serve as the starting point for instructional design, and
+the question then becomes, “How do we determine what skills must be learned in or-
+der to achieve these goals?” The first step is to categorize the goal into one of Gagné’s
+(1985) domains of learning, which is done because of the implications for the goal
+analysis and the selection of the appropriate subordinate skills analysis techniques
+discussed in Chapter 4.
+Verbal Information
+The first of our sample goals requires the learner to name the state for which each of
+the cities is the capital. There are many ways to teach such a skill and several ways the
+learner might try to learn it. But basically there is only one answer for each question
+and only one basic way to ask each question. There is no symbolic manipulation—no
+problem solving or rule applying. In essence, verbal information goals require the learn-
+ers to provide specific responses to relatively specific questions.
+
+Concepts
+41
+You can usually spot a verbal information goal by the verb that is used. Often the
+learner must “state,” “list,” or “describe.” It is assumed that the information to be
+stated or listed will be taught in the instruction; therefore, the task for the learner
+is to store the information in memory during the instruction and remember it for
+the test or when needed for some related task.
+Intellectual Skills
+Now let’s consider goal 2, which deals with balancing a checkbook. By nearly anyone’s
+definition, this is a problem-solving task and is therefore classified as an intellectual
+skill, defined as skills that require the learner to do some unique cognitive activity—
+unique in the sense that the learner must be able to solve a problem or perform an
+activity with previously unencountered information or examples. The four most com-
+mon types of intellectual skills are making discriminations, forming concepts, applying
+rules, and solving problems. With these skills the learner can classify things accord-
+ing to labels and characteristics, can apply a rule, and can select and apply a variety
+of rules in order to solve problems. Any goal that requires a learner to manipulate
+symbolic information in some way will be an intellectual skill. So, in addition to our
+problem-solving goal, the following would also be classified as intellectual skills: be-
+ing able to apply the rule for computing sales tax and being able to classify a variety
+of creatures as either mammals or reptiles.
+It is important to be able to identify the various levels of intellectual skills.
+Discriminations are mostly simple, low-level learning by which we know whether
+things are the same or different. We actively teach young children to discriminate be-
+tween the same and different colors, shapes, textures, sounds, temperatures, tastes,
+and so forth. Discriminations are seldom taught as individual learning outcomes to
+older children and adults except in specialized instances such as sounds in foreign
+language and music, colors and odors in chemistry, and kinesthetic “feel” in athlet-
+ics. Discriminations are, however, important building blocks that we put together as
+we learn concepts. Just think of the important discriminations that are involved as a
+child learns the concept of “hot burner” and the rule “Don’t touch the burner if it
+is hot!”
+Learning concepts essentially means being able to identify examples as being
+members of a certain classification. If the concept is baseball equipment, then the
+learner would have to be able to determine whether various examples of equipment
+were baseball equipment. Note that the learner might be asked to identify an actual
+object or even a picture or description of the object. The learner would have to have
+mastered the concept by learning the characteristics of baseball equipment that dis-
+tinguish it from all other sporting equipment and from other objects as well.
+Concepts are combined to produce rules. An example of a rule is “a-squared plus
+b-squared equals c-squared.” In this rule, the learner has to have the concepts of a, b,
+and ¢, squaring, adding, and square root. The rule shows the relationships among these
+concepts. The knowledge of the rule is tested by giving the learner a variety of val-
+ues for a and b and asking for the value of c. The learner must follow a series of steps
+to produce the correct answer.
+The highest level of intellectual skill is problem solving, and there are two types
+of problems: well structured and ill structured. The more typical is the well-structured
+problem usually considered to be an application problem. The learner is asked to ap-
+ply a number of concepts and rules in order to solve a well-defined problem. Typically
+the learner (or problem solver) is given a lot of details about a situation, a suggestion
+of what rules and concepts might apply, and an indication of what the characteristics
+of the solution will be. There is a preferred way of going about determining what the
+solution should be. Algebra problems are a typical example of well-structured prob-
+lems that have a preferred process, involve a variety of concepts and rules, and have
+a “correct” answer.
+
+42
+Chapter 3 Conducting a Goal Analysis
+Researchers also classify some problems as ill structured, in which not all the data
+required for a solution are readily available to the learner or even the nature of the
+goal is not clear. Multiple processes can be used to reach a solution, and no one so-
+lution is considered the “correct” one, even though the general properties of an ade-
+quate solution may be known. There is no better example of an ill-structured problem
+than the instructional design process itself. Rarely do we know all the critical elements
+that pertain to the formulation of the need for the instruction or the learners who
+will receive the instruction. There are various methods of analysis and strategies for
+presenting the instruction, and there are a variety of ways to assess the effectiveness
+of the instruction.
+Most of the instruction created by instructional designers is in the domain of in-
+tellectual skills. It is important to be able to classify learning outcomes according to
+the various levels of skills and to determine whether the instructional goal could be
+improved or made more appropriate for learners by elevating it to a higher level of in-
+tellectual skill outcome. This is especially true when the designer is presented with
+an instructional goal in the domain of verbal information.
+Psychomotor Skills
+The third goal listed above—setting up and operating a digital video camera—would
+be classified as a psychomotor goal because it involves the coordination of mental and
+physical activity. In this case, equipment must be manipulated in a very specific way
+to successfully produce a quality video image.
+Psychomotor skills are characterized by learners executing physical actions, with
+or without equipment, to achieve specified results. In certain situations there may be
+a lot of “psycho” in the psychomotor goal. That is, there may be a great deal of men-
+tal or cognitive activity that must accompany the motor activity. However, for pur-
+poses of instructional analysis, if the learner must learn to execute new, nontrivial
+motor skills or performance depends on the skillful execution of a physical skill, we
+will refer to it as a psychomotor goal. Consider the following examples. Being able to
+throw a baseball is a psychomotor skill that requires repeated practice for mastery.
+Panning smoothly with a video camera to follow a moving object while maintaining
+correct lead space in the video frame requires practice for mastery; however, pro-
+gramming a VCR to automatically record a late-night program, in which the pushing
+of buttons is a trivial motor skill for adults, is essentially an intellectual skill. Extended
+practice in the pushing of buttons is not required for mastery and will not improve
+the ability to record the late-night program.
+Attitudes
+If we express a goal statement in terms of having learners choose to do something, as
+in the fourth example on choosing a healthy lifestyle, then that goal should be classi-
+fied as an attitudinal goal. Attitudes are usually described as the tendency to make
+particular choices or decisions. For example, we would like individuals to choose to
+be good employees, choose to protect the environment, and choose to eat nourishing
+food. Goal number 4 stated that learners would choose to make lifestyle decisions that
+reflect a positive lifelong concern for their health. To identify an attitudinal goal, de-
+termine whether the learners will have a choice to make and whether the goal indi-
+cates the direction in which the decision is to be influenced.
+Another characteristic of attitudinal goals is that they probably will not be
+achieved at the end of the instruction. They are quite often long-term goals that are
+extremely important but very difficult to evaluate in the short term. As you examine
+an attitudinal goal, you will find that the only way we can determine whether learn-
+ers have “achieved” an attitude is by having them do something. That something will
+be a psychomotor skill, intellectual skill, or verbal information; therefore, instructional
+
+Concepts
+43
+goals that focus on attitudes can be viewed as influencing the learner to choose, un-
+der certain circumstances, to perform an intellectual skill or psychomotor skill or to
+state certain verbal information. This view of attitudes aligns well with current
+thinking about teaching dispositions. In her description of dispositions as educational
+goals, Katz (1993) makes a clear distinction between knowing how to do something
+and choosing to do it. For example, knowing how to report bullying on the playground
+or illegal practices in mortgage loan processing is necessary but not sufficient for ac-
+tion; a disposition toward (i.e., a choice for) social conscience, fair play, and ethical
+behavior is also required.
+Cognitive Strategies
+Readers familiar with Gagné’s work know that he described a fifth domain of
+learning—cognitive strategies. We mention cognitive strategies here for completeness
+and to avoid confusion but have deliberately omitted the terminology from the chap-
+ters that follow because for our purposes cognitive strategies can be treated similarly
+to ill-structured problem solving and taught as intellectual skills. Cognitive strategies
+are the metaprocesses that we use to manage our thinking about things and manage
+our own learning. Some strategies are as straightforward as mentally repeating the
+name of new acquaintances several times while visualizing their faces so that you can
+call them by name the next time you meet them. A more complex cognitive strategy
+would be figuring out how to organize, cluster, remember, and apply new informa-
+tion from a chapter that will be included on a test. Now consider the very complex
+combination of ill-structured problems and cognitive strategies that a civil engineer
+might use in laying out a section of farmland for housing development:
+1. The engineer would need to have command of a vast array of physical and intel-
+lectual tools, such as computer-assisted design, geographic information system
+databases, land surveying, soil analysis, hydrology, and water, sewer, and electrical
+utilities systems.
+2. The engineer would need to have command of a variety of “textbook” engineer-
+ing strategies for the range of problems that would be encountered in a land de-
+velopment project.
+3. For a large project, the engineer would have to manage cooperative team efforts
+for in-house and consulting specialists in environmental, legal, and architectural
+matters.
+4. The engineer would have to organize, manage, and apply all of those tools, solution
+strategies, and collaboration skills in a formerly unencountered environment. Some
+tools would be useful; some would not. Some solutions would work; others would
+be rejected or modified. Some project team members would contribute quickly and
+reliably; others would require more direction and maintenance. In the end, the final
+site development would be a one-of-a-kind product of the engineer’s ability to or-
+chestrate a variety of resources toward the solution of a unique problem.
+The civil engineer in this example would be managing the internal thinking
+processes required to organize, attack, and solve the multidimensional problems in
+laying out the housing development, all the while learning new strategies for accom-
+plishing the work assigned. This civil engineer’s work can be compared directly with
+the description previously in this chapter of an instructional designer’s work. Both
+are engaged in solving ill-structured problems. For the instructional design processes
+described in this text, we will place cognitive strategies with problem solving at the
+top of the intellectual skills grouping.
+Bloom’s Domains of Learning Outcomes
+In the mid-1950s Benjamin Bloom (1956) and his colleagues published The
+Taxonomy of Educational Objectives as a framework for classifying student learning
+
+44 = Chapter 3 Conducting a Goal Analysis
+aarp!
+Types of Learning Required in Bloom’s Domains of Learning Outcomes
+Bloom
+THESE DOMAINS OF
+Cognitive Domain: Knowledge
+Cognitive Domain: Comprehension
+Cognitive Domain: Application
+Cognitive Domain: Analysis
+Cognitive Domain: Synthesis
+Gagné
+LEARNING OUTCOMES
+REQUIRE
+THESE TYPES OF LEARNING
+Psychomotor Domain
+Psychomotor Skills
+Affective Domain
+Attitude Skills
+Verbal Information Skills
+Intellectual Skills: Primarily concepts
+with some rules
+Intellectual Skills: Primarily rules with
+some problem solving
+Intellectual Skills: Primarily well-
+defined problem solving
+Intellectual Skills: Primarily ill-defined
+problem solving with some elements of
+cognitive strategies
+Intellectual Skills: Primarily ill-defined
+problem solving with some elements of
+cognitive strategies
+Cognitive Domain: Evaluation
+Note: Most of Bloom’s categories within the cognitive domain require combinations of skills.
+This table is intended to be illustrative rather than a definitive statement of the skills therein.
+outcomes according to his views on the complexity of different kinds of skills.
+Bloom’s taxonomy is a popular scheme for categorizing learning in both school and
+business settings, so we will include it here and compare it in Table 3.1 with Gagné’s
+types of learning. Those familiar with Bloom’s categories may want to use the table
+for translating from Bloom to Gagné. We will use Gagné’s scheme throughout the
+book because his categories provide guidance for how to analyze goals and subskills
+and how to develop instructional strategies that will be most effective in bringing
+about learning.
+Goal Analysis Procedures
+It is important to recognize that the amount of instruction required to teach an in-
+structional goal will vary tremendously from one goal to another. Some goals will rep-
+resent skills that can be taught in less than an hour, while others will take many hours
+for students to achieve. The smaller the goal, the easier it is to do a precise analysis of
+what is to be learned. After we identify the domain of the goal, it is necessary to be
+more specific in indicating what the learner will be doing when performing the goal.
+The best technique for analyzing a goal is to describe, in step-by-step fashion, ex-
+actly what a person would be doing when performing the goal. This is not as easy as
+it first may sound. The person may perform physical activities that are easy to ob-
+serve, as in a psychomotor skill. On the other hand, the person may process “mental
+steps” that must be executed before there is any overt behavior, as in an intellectual
+skill. For example, it would be quite easy to observe the psychomotor steps used to
+clean a paintbrush and spray equipment but almost impossible to observe directly all
+the intellectual steps that a person might follow to determine how much paint would
+be required to cover a building.
+As you go through the process of describing the exact steps that a person would
+take in performing your goal, you may find that one of the steps requires a decision
+followed by several alternate paths that can be pursued (and, therefore, must be
+
+learned). For example, in cleaning a paintbrush, you might find at one point in the
+cleaning process that the paint will not come out, so an alternative technique must
+be applied. Similarly, in attempting to solve the mathematics problems related to area
+and required paint, it may be necessary first to classify the problems as “type A”
+(smooth surface requiring less paint) or “type B” (rough surface requiring more paint).
+Based on that outcome, one of two very different techniques might be used to solve
+the problem. The point is that the learner has to be taught both how to make the de-
+cision and how to perform all of the alternative steps required to reach the goal.
+Goal analysis is the visual display of the specific steps the learner would do when
+performing the instructional goal. Each step is stated in a box as shown in the flow
+diagram below:
+Step
+Step
+Step
+Step
+Step
+1
+2
+3
+4
+5
+What this diagram indicates is that a learner who had the tools available as de-
+scribed in the goal statement could perform the goal by first doing step 1, which might
+be adding two numbers or it might be striking a particular key on a keyboard. After
+doing step 1, the learner would then perform step 2, then 3, 4, and 5. After doing step
+5, the process would be complete, and, if done properly, would be considered a demon-
+stration of the performance of the goal.
+This sounds straightforward, and it is until you start doing an analysis of your
+own goal. Then questions arise about how large a step should be. How much can be
+included in one step? The answer depends primarily on the learner. If the instruc-
+tion is for very young students or older students who have not “learned how to learn,”
+then the steps should be quite small. If the same topic were taught to older, more
+proficient learners, the same skills would be included, but they would likely be com-
+bined into larger steps. If you take a close look at the systems design model at the
+beginning of this chapter you will note that the “Conduct Instructional Analysis”
+step which we are now describing is depicted as a parallel activity with the “Analyze
+Learners and Contexts” step, rather than as a preceding or following activity. The
+process of analyzing learners is described in Chapter 5; however, it is important to
+recognize that elements of that step can be completed simultaneously with goal analy-
+sis and that using detailed knowledge of learners while doing a goal analysis will re-
+sult in more useful, realistic work. Remember that the chapter-by-chapter sequence
+found in this text is designed to lead you through the process of learning to use a
+systems design model. As you become proficient at instructional design you will gain
+a better feel for the sequential, parallel, and cyclical relationships among the steps
+in the model.
+Regardless of how large the steps should be, the statement of each step must in-
+clude a verb that describes an observable behavior. In our example, we used the verbs
+adding and striking. These are behaviors we can observe, or, in the case of adding, we
+can observe the answer written down. What we cannot see, for example, are people
+reading or listening; there is no direct result or product. If these are part of the goal,
+then the step should indicate what learners will identify from what they read or hear.
+Each step should have an observable outcome.
+Another behavior that we cannot observe directly is decision making. Obviously
+it is a mental process based on a set of criteria. The decision-making steps are often
+critical to the performance of a goal, and depending on what decision is made, a dif-
+ferent set of skills is used. If reaching the goal includes decision making, the decision
+step should be placed in a diamond with the alternate decision paths shown leading
+from the diamond.
+Concepts
+45
+
+46
+Chapter 3 Conducting a Goal Analysis
+Yes
+No
+Let’s walk through this diagram of the performance of a goal. The performer does
+step 1 and step 2 sequentially. Then a decision has to be made such as “Does the es-
+timate exceed $300?” or “Is the word spelled correctly on the screen?” If the answer
+is yes, then the learner continues with steps 4 and 5. Alternatively, if the answer is
+no, then the learner would do steps 6 and 7.
+Several important characteristics about decisions should be noted. First, a deci-
+sion can be a step in the goal analysis process. The decision is written out with an
+appropriate verb and displayed in a diamond in the diagram. Second, there have to
+be at least two different skills to be learned and performed based on the outcome of
+the decision. An example not requiring a decision diamond would be one in which a
+step required the learner to “select an apple” and the next step to “peel the apple.”
+The learner might be taught criteria to use for selecting an apple, but regardless of
+the apple selected, the next step is always to peel it. There are no alternative next steps,
+and no diamond would be used in the diagram.
+If we alter the apple example, the step in the diamond might be to distinguish be-
+tween ripe and unripe apples. After the distinction is made, the ripe apples might be
+treated in one manner and the unripe in another. Clearly the learner would have to
+be able to distinguish between the two types of apples and then be able to perform
+the appropriate procedure depending on the ripeness of the apple. Note that the ques-
+tion in the diamond would be “Is the apple ripe?” This implies learner ability to make
+this distinction. If it is likely that students can already do this, then no teaching will
+be required; they will simply be told to do this at the appropriate point in the in-
+struction. However, in some cases, it will be necessary to treat this as a skill—“The
+learner will be able to distinguish between ripe and unripe apples”—and eventually
+to provide instruction for this skill, just as you would for any other steps in the goal
+analysis process.
+Notice also that the numbers in the boxes do not necessarily indicate the se-
+quence in which all of the steps will be performed. In the example, if a person does
+steps 4 and 5 as a result of the decision made at 3, then the person would not do
+steps 6 and 7. The opposite would also be true. Also note that step 3, because it is
+in a diamond, must be a question. The answer to the question leads one to different
+steps or skills.
+Several other conventions about diagramming a goal are useful to know, such as
+what to do if you run out of space. Suppose you are working across the page and need
+room for more boxes. Obviously, you can turn the page on its side. Another solution,
+shown in the following diagram, is to use a circle after the last box on the line to in-
+dicate the point where the process breaks and then reconnects to the boxes after an
+identical lettered circle. The letter in the circle is arbitrary but should not be the same
+as any other letter used elsewhere in your analysis diagram. In our example, we have
+used the letter M. You do not have to draw any connecting lines from one circle with
+an M to the identical circle because the reader can locate easily the next circle with
+the same letter in it.
+
+et cerocti tor."
+Another solution to the space problem is to drop down to the next line with your
+boxes and proceed backward from right to left with the description and numbering.
+As long as the line and arrows indicate the direction of flow, this is acceptable. The
+arrows are critical to the interpretation of the diagram. Also note the use of the dot-
+ted line. This means that when the goal is being performed, it is possible to go back
+to any number of earlier steps and come forward through the sequence again. Examine
+the diagram carefully to see the logic of the process being described.
+As you analyze your goal, you may find that you have difficulty knowing exactly
+how much should be included in each step. As a general rule at this stage, you would
+typically have at least five steps but not more than fifteen for one to two hours of in-
+struction. If you have fewer than five, perhaps you have not been specific enough in
+describing the steps. If you have more than fifteen steps, then you have either taken
+too large a chunk to be analyzed or you have listed the steps in too much detail. A
+very general rule of thumb is to review and revise the steps until you have five to fif-
+teen steps for every one to two hours of instruction.
+We have stated that the first step in the goal analysis process is to identify the
+learning domain of the goal. For either intellectual skills or psychomotor skills, the
+“steps in a process” method just described is appropriate. However, for verbal infor-
+mation, you would begin the analysis process by thinking, “Now let’s see, what will
+the students be doing? I guess I will ask them to list the major bones in the body, to
+describe the major causes of bone injuries, and so forth. I’ll just ask them on a test to
+do this, and they’ll write down their answers.” In a sense, there is no intellectual or
+psychomotor procedure other than the presentation of a test question and the retrieval
+of the answer. There is no problem solving with the information nor any decision mak-
+ing required of the learner. Doing the goal analysis would be similar to preparing an
+outline of the topics contained in the goal, but there is no sequence of steps per se.
+Boxes could be used to indicate the major topics within the goal, but no arrows would
+be used to indicate a sequence of steps to be performed. The best sequence for verbal
+information skills is chronological when a natural chronology can be identified. When
+there is no natural ordering among the topics, then they should be sequenced based
+on the inherent relationships among them; for example, spatial, easy to complex, fa-
+miliar to unfamiliar, common content areas, and so forth.
+One special note should be made about the goal analysis of an attitudinal goal. If
+the goal is an attitude, then it is necessary to identify the behavior that will be ex-
+hibited when the attitude is demonstrated. Is it an intellectual skill or a psychomotor
+skill? If so, use the procedural flowchart process described previously. On the other
+hand, if the attitude demonstration constitutes verbal information, then your goal
+analysis will be a list of the major topics contained in the information.
+In summary, goal analysis for intellectual and psychomotor skills is an analysis
+of the steps to be performed, whereas for a verbal information goal, it is a list of the
+major topics to be learned; either approach can be used depending on the nature of
+an attitudinal goal.
+
+48
+Chapter 3 Conducting a Goal Analysis
+More Suggestions for Identifying Steps within a Goal
+If you cannot state your goal in terms of sequential steps, perhaps it has not been clearly
+stated in terms of the outcome behavior required. If it has and you still have difficulty,
+there are several procedures you can use to help identify the steps. First, describe for
+yourself the kind of test item or assessment you would use to determine whether the
+learners could perform your goal. Next, think about the steps that the learner would
+have to go through to respond to your assessment or test. Another suggestion is to “test”
+yourself; that is, observe yourself, both in the physical and mental sense, performing
+the goal. Note each of the steps you go through and the decisions you have to make.
+These are the steps you would record as the goal analysis. Although these procedures
+may produce a series of steps that seem very simple to you, remember that you are the
+SME; they probably will not be so simple or obvious to the uninformed learner.
+There are several other ways to conduct a goal analysis. In addition to recording
+your own steps in performing the goal, find others who you know can do it and ask
+them the steps they would follow. How do their steps compare with yours? Often there
+will be differences that you should consider in the final representation of the goal. It
+is sometimes possible to observe others performing your goal. What steps do they fol-
+low? It is also a good idea to consult written materials such as textbooks, technical
+reports, equipment manuals, software instructions, users’ guides, policies and pro-
+cedures booklets, and so forth to determine how the skills in your goal are described.
+In professional and technical training, the job site (what we call the “performance
+context” in Chapter 5) is a good place for observing experts performing the goal, for
+finding existing manuals that document job performance standards, and for talking
+with employees or supervisors who currently perform or manage performance of the
+goal. Remember that analyzing contexts is a parallel activity to conducting a goal analy-
+sis in the Dick and Carey Model and is very pertinent to the goal analysis.
+As an aside, refer for a moment to Figure 2.1 on page 17 and you will see a step
+right before the goals are identified, labeled “Conduct Job Analysis.” A detailed de-
+scription of the process is outside the scope of this text, but in professional and techni-
+cal training settings, the results of a job analysis might be available to the instructional
+designer for use in doing a goal analysis. Stated simply, the results of a job analysis would
+be a report of the findings from a very careful, detailed examination of the types of job
+performance information described in the previous paragraph. There are circumstances,
+however, in which detailed information for goal analysis simply will not be available
+when you are asked to begin developing instruction. Take for example the case when
+new training materials are being developed at the same time that a new piece of equip-
+ment or software is being developed, so that the manuals, training, and new product
+can be brought to market simultaneously. When time to market is critical for gaining a
+competitive advantage, a company will not want to delay product introduction while
+the training department completes the product package. This circumstance necessitates
+the “rapid prototyping” approach to instructional design described in Chapter 9.
+Doing a goal analysis obviously requires that the designer must either have ex-
+tensive knowledge about the goal or be working with someone who does. This need
+for knowledge may have a downside if the designer has already taught the topic or
+goal in a regular classroom setting. We have routinely observed that novice designers
+tend to list the steps they would follow in teaching a goal rather than the steps that a
+learner would use in performing the goal. Teaching and performing are somewhat dif-
+ferent. Verbs to watch for in your description of the steps in your goal analysis are
+describe, list, say, and so forth. These are almost never part of performing psychomo-
+tor, intellectual, or attitude goals but rather are words useful in describing how we
+would teach something. We will reach that point later in the instructional design
+process. For now we only want to portray, in graphic form, the steps that someone
+would follow if they were performing your goal.
+Another problem in conducting a goal analysis is the inclusion of skills and in-
+formation that are “near and dear” to the designer but are not really required for the
+
+Examples
+49
+performance of the goal. Designers with a lot of experience in a topic area may be
+subject to this problem or, more likely, it will arise when the designer is working with
+a SME who insists on including a certain topic, skill, or information. This becomes
+a political issue, which can be resolved only through negotiation.
+The main purpose of the goal analysis is to provide an unambiguous description
+of exactly what the learner will be doing when performing the goal. Once the goal
+analysis has been completed, the designer can identify the exact nature of each skill
+and any prerequisite skills that must be mastered.
+Examples
+he first phase of performing an instructional analysis involves two major steps:
+(1) classifying the goal into a domain of learning and (2) performing a goal
+analysis by identifying and sequencing the major steps required to perform the goal.
+Table 3.2 includes four sample instructional goals and a list of the four learning do-
+mains previously described. First, we will classify each goal into one of the domains
+and then identify and sequence the major steps required to perform the goal. The let-
+ter of the corresponding learning domain is written in the space provided to the left
+of each goal statement.
+Intellectual Skills Goals
+Examine the first goal listed in Table 3.2, determining distances between specified places
+ona
+state map. This goal is classified as an intellectual skill because learners will be re-
+quired to learn concepts, follow rules, and solve problems in performing the goal. With
+the goal classified, we should identify the major steps required to perform the goal
+and the best sequence for the steps. A good way for the designer to proceed is to iden-
+tify the type of test item that would be used to determine if a student could perform this
+skill. You could obtain a copy of a state map and review how this task can be accom-
+plished using the map as a reference. Checking the map, one sees that there are obvi-
+ously three separate and distinct ways to determine distance between specified places.
+One is to use a mileage table, another is to use a mileage scale, and yet another is to add
+miles printed along highways between the cities. If the student is to be able to use all
+three methods, then there will be three main methods included in the goal analysis.
+Another task would be to decide which of the three identified methods is most ap-
+propriate to use in a particular situation. This task implies that there is a decision to
+table
+Sample Instructional Goals and Learning Domains
+Sample Goals
+Learning Domain
+ae 5 at
+1. Determine the distance be-
+A. Verbal information—stating
+tween two specified places
+facts, providing specific informa-
+on a state map.
+tion (e.g., naming objects)
+Cc
+2. Putt a golf ball.
+B. Intellectual skills—making dis-
+pial BS
+3. Choose to maximize per-
+criminations, learning concepts,
+sonal safety while staying
+using rules, and solving problems
+in a hotel.
+C. Psychomotor skills—physical
+=i.
+4. Describe the five parts of a
+activity, which usually includes
+materials safety data sheet
+mental activity as well
+(MSDS) that are most im-
+D. Attitudes—making particular
+portant for job-site safety.
+choices or behaving in a manner
+that implies an underlying belief
+or preference
+
+50 = Chapter 3 Conducting a Goal Analysis
+Estimate
+Classify
+Use mileage
+size of
+large centers
+Are all
+table to
+specified
+as cities and
+specified
+locate
+population
+|——t|
+small centers
+places
+distance
+center
+as towns
+major cities?
+between
+cities
+il
+2
+4
+Use mileage
+Are
+scale to
+specified
+estimate
+places far
+distance
+apart?
+between
+places
+5
+6
+Use miles
+located
+along highways
+to calculate
+distance
+between
+places
+7
+fi gure
+Goal Analysis for an Intellectual Skill
+Goal: Determine distance between specified cities and towns on a state map.
+3.1
+Type of Learning: Intellectual skill
+be made; therefore, the criteria necessary to make the decision must be learned. Figure
+3.1 contains the major steps required to perform the goal. If learners need to deter-
+mine the distance between major cities within a state, they will perform tasks 1, 2, 3,
+and 4. If they need to determine the distance between distant towns or a city and a
+town, they will use tasks 1, 2, 3, 5, and 6. Similarly, if they need to determine the dis-
+tance between relatively close cities and towns, which would be the situation if the
+answer to the first two questions were no, they will do steps 1, 2, 3,5, and 7. Whena
+choice or decision must be made in order to perform a goal, then when and how to
+make the decision must be learned together with the other steps. Simply teaching
+learners to use each of the three procedures would not be adequate for this goal. At
+this point we have analyzed the instructional goal to provide a framework that will en-
+able us to identify the subordinate skills required to accomplish each major task.
+Psychomotor Skills Goals
+The second instructional goal presented in Table 3.2, putting a golf ball, should be
+classified as a psychomotor skill since both mental planning and physical execution
+of the plan are required to putt the ball into the cup. Neither banging the ball around
+the green nor simply “willing” the ball into the cup will accomplish the task. Rather,
+mental planning and calculating, combined with accurately executing the stroke based
+on mental calculations, are required.
+Now that we have the putting goal classified by domain, we should proceed to
+identify and sequence the major steps learners would take to execute the goal, shown
+
+Examples
+a!
+Plan the
+Assume a
+Grip the
+Execute
+Stroke
+Evaluate
+stroke
+stance
+club
+a practice
+the ball
+the plan
+required
+based
+stroke
+based
+and
+to putt
+on the
+based
+on the
+stroke
+the ball
+plan
+on
+plan
+based
+into the
+cup
+the plan
+on the
+ball's final
+location
+6
+fi gure
+Goal Analysis for a Psychomotor Skill
+Goal: Putt a golf ball.
+3 ‘ 2
+Type of Learning: Psychomotor
+in Figure 3.2. As we watch a golfer preparing to putt the ball, we notice some men-
+tal planning activities appear to occur. The steps that follow planning simply provide
+a broad overview of the complete task from beginning to end. The sequence we have
+at this point provides us with the framework we will need to identify the subordinate
+skills required to perform each of the steps already identified.
+Attitudinal Goals
+The third goal listed in Table 3.2, choosing to maximize personal safety while stay-
+ing in a hotel, is classified as an attitudinal goal because it implies choosing a course
+of action based on an underlying attitude or belief. What would learners be doing if
+they were exhibiting behavior demonstrating safety consciousness while staying in a
+hotel? The first step to building a framework for this goal would be to visit several
+hotels and inquire about safety features provided, which would probably result in iden-
+tifying the three main areas of concern:
+1. Hotel fires
+2. Personal safety while in hotel room
+3. Protection of valuable possessions
+Figure 3.3 shows the major steps for maximizing personal safety in relation to ho-
+tel fires. This series of steps reflects the actual behaviors performed by a person who
+chooses to maximize fire safety precautions while at a hotel. Each of these major steps
+Demonstrate fire
+Choose to follow
+safety precautions
+fire safety precautions
+while staying in a
+while staying in a
+hotel
+hotel
+Determine
+Identify
+Identify
+hotel's fire
+emergency
+emergency
+safety
+facilities
+exits
+procedures
+in hotel
+closest
+at check-in
+room
+to room
+1.1
+Ihe
+1.3
+fi g UTE|
+Goal Analysis for an Attitude Skill
+Goal: Choose to maximize personal safety while staying in a hotel.
+3.3
+Type of Learning; Attitude
+
+52
+Chapter 3 Conducting a Goal Analysis
+Describe
+Describe
+Describe
+Describe
+Describe
+fire and
+reactivity
+health
+precautions
+control
+explosion
+data
+hazard data
+for safe
+measures
+hazard data
+handling
+and use
+1
+4
+fi gure
+Goal Analysis for a Verbal Information Skill
+Goal: Describe the five parts of a materials safety data sheet.
+3 - 4
+Type of Learning: Verbal information
+could be broken down further, but, for now, they indicate what a person would be do-
+ing to perform the first part of this goal. A similar analysis would be done for the sec-
+ond and third components of the goal related to personal safety and protecting valuable
+possessions.
+Verbal Information Goals
+The fourth instructional goal in Table 3.2, describing the five parts of a materials safety
+data sheet (MSDS) that are most important for job-site safety, is classified as a verbal
+information goal, because learners are required to recall specific information about
+the contents of a document. An MSDS is a federally mandated information sheet pro-
+vided to customers by chemical manufacturers. Performing this goal requires knowl-
+edge of five topics, as illustrated in Figure 3.4. Note that for a verbal information goal
+these are not “steps” in the sense that one goes from one activity to the next. There
+is no mandated order inherent in the information. Thus, the goal analysis simply in-
+dicates the major topics of information that must be covered in the instruction.
+Typical First Approach to Goal Analysis
+When reading a text such as this, the instructional goal diagrams may appear to have
+simply flowed from the word processors of the authors. When the reader initially ap-
+plies the process, however, it does not always seem to work as smoothly and easily.
+It might be useful to show a typical “first pass” at goal analysis and to point out some
+of the problems that can be avoided.
+Examine Figure 3.5, which shows the analysis of a wordy goal related to the ini-
+tial use of a word processing program. It appears that the analyst did not say “How
+would I perform this goal?” but seemed to ask “How would I teach this goal?” We
+might want to explain some background information to begin the instruction.
+However, at this point we only want to list the steps in actually performing the goal.
+Performing the goal in Figure 3.5 does not require an explanation of operating sys-
+tems; thus, step 1 should be eliminated.
+Explain
+Walk
+Explore
+Explain
+Create,
+concept of
+through
+desktop
+application
+edit, and
+operating
+steps
+programs
+printa
+systems
+involved in
+using
+document
+turning on
+word
+PC
+processing
+as example
+4
+;
+Faulty Goal Analysis of an Intellectual Skill Related
+f 1 g UT @ | to Word Processing
+Goal: Students will be able to boot up PCs, describe operating systems, and
+3 .5
+create, edit, and print a document using a word-processing application.
+Type of Learning: Intellectual skill
+
+Case Study: Group Leadership Training
+Print a
+paragraph
+Edit a
+paragraph
+Create
+a file
+in program
+Turn on
+power
+and
+locate start
+menu
+Open word
+processing
+application
+in start
+menu
+2
+Enter a
+paragraph
+1
+fj gure
+Revised Goal Analysis for a Word-Processing Goal
+Goal: Students will be able to operate a word-processing application by
+entering, editing, and printing a brief document.
+3 = 6
+Type of Learning: Intellectual skill
+Step 2 appears to be a general step related to getting the system up and running.
+It should be revised to express what the learner would be doing—namely, turn on
+power and locate start menu. Step 3 should be eliminated because it is a general process
+for first-time users that would only appear as a substep.
+Concerning step 4, the expert who was performing the goal would never stop to
+explain what an application program is. This may be a subordinate skill somewhere
+in the instruction, but it doesn’t belong here; thus, it too should be eliminated. All we
+want to do is note the steps in getting the word processing application working.
+Moving on to step 5 puts us back on track, but what is meant by “use toolbars’? It
+should be dropped because the substance of the goal is included in step 6.
+The final step, step 6, includes writing, editing, and printing a document. This
+is much too large a step for a goal analysis. It should be broken down into the fol-
+lowing separate steps: create a file, enter a paragraph of prose, edit a paragraph, and
+print a paragraph.
+Given this analysis, we would rewrite the goal as follows: Operate a word-
+processing application by entering, editing, and printing a brief document. The
+revised steps are shown in Figure 3.6. It looks considerably different from the ini-
+tial analysis of Figure 3.5. Also note, as you review the steps necessary to carry
+out the goal, that no one step is equivalent to performing the goal; all the steps
+must be performed in sequence to demonstrate the ability to perform the goal.
+Case Study: Group Leadership Training
+4
+fin your attention to the instructional goal in Figure 3.7: “Demonstrate effec-
+tive discussion group leadership skills.” This goal identified in the Case Study
+section of Chapter 2 is now brought forward for goal analysis in this chapter. The goal
+Convene
+Introduce
+Summarize/
+agenda
+group
+task
+conclude
+discussion
+discussion
+Manage
+cooperative
+group
+interaction
+6
+1
+7
+fi gure
+Goal Analysis for an Intellectual Skill
+Goal: Demonstrate effective discussion group leadership skills.
+3 . 7
+Type
+of Learning: Intellectual skill
+
+54 = Chapter3 Conducting a Goal Analysis
+is classified as an intellectual skill since it requires learning concepts and rules as well
+as solving problems. The seven steps identified to perform this goal and the planned
+sequence are included in Figure 3.7. There is a natural flow of tasks from left to right
+because the product developed at each step becomes input for the subsequent one. This
+step-by-step explanation of the general instructional goal will make subsequent
+instructional analysis activities much easier. Readers interested in the school cur-
+riculum example should study the goal analysis from the case study on writing com-
+position that is included in Appendix B.
+The goal analysis process is begun only after you have
+a clear statement of the instructional goal. The first
+step in the goal analysis process is to classify the goal
+into one of the four domains of learning. It will either
+be an attitude, an intellectual skill, verbal information,
+or a psychomotor skill.
+The second step in goal analysis is to identify the
+major steps that learners must perform to demon-
+strate they have achieved the goal. These major steps
+should include both the skill performed and relevant
+content, and they should be sequenced in the most ef-
+ficient order. For intellectual skill and psychomotor
+of the steps to be taken is appropriate. An analysis of
+verbal information will usually result in a set of top-
+ics that can be organized by chronology or by other
+inherent relationships such as parts of a whole, sim-
+ple to complex, or familiar to unfamiliar. Remember
+that perfect frameworks of skills required for a goal
+are rarely created on the first attempt. Your initial
+product should be viewed as a draft and should be sub-
+jected to evaluation and refinement. Specific problems
+to look for during the evaluation include steps that are
+not a natural part of the process, too small or too large,
+or misplaced in the sequence.
+goals, as well as most attitudes, a sequential diagram
+RUBRIC FOR EVALUATING A GOAL ANALYSIS
+The following summary rubric can be used to evaluate the quality of your instructional goal analysis. It contains
+sections for rating the main steps, the diagramming strategy, and other criteria you may identify for your project.
+Designer note: If an element is not relevant for your project, mark NA in the No column.
+No
+Some
+Yes
+A.Steps Statements
+Is/are the:
+. Verb (behavior/action) included?
+. Outcomes visible/observable?
+. Content focused/clear?
+. Steps focused on learner actions rather than trainer/teacher actions?
+. Size chunks comparable in scope, appropriate for learners?
+Steps important/main step in goal?
+. Relationships between/among steps clear?
+. Relationships among steps reflected in the sequence?
+. Redundancy among/between steps avoided?
+. (Other)
+— SOeONAUN
+AWD
+B. Diagramming
+_Is/are the:
+1. Main steps placed in boxes, left to right on page?
+2. Decision points illustrated by a diamond, question, and branch answers
+(e.g., yes, no) with arrows illustrating next step?
+3. Sequencing clearly illustrated with:
+a. Arrows between steps?
+b. Numbering system for main steps indicating flow?
+c. Pairs of matching circles with matching letters for breaks in lines?
+
+Feedback
+55
+No
+Some _ Yes
+C. Other
+ie
+2.
+The final product of your goal analysis should be a diagram of skills that provides an overview of what learners
+will be doing when they perform the instructional goal. This framework is the foundation for the subordinate
+skills analysis described in Chapter 4.
+PRACTICE
+1. Table 3.3 contains a list of learning domains and
+3. Onaseparate sheet of paper, identify and sequence
+instructional goals. Read each goal in column two
+and classify it using the learning domains listed
+in column one. Space is provided in column three
+for you to write the rationale you used to classify
+each goal.
+2. On separate sheets of paper, identify and se-
+quence the major areas of activity implied by in-
+structional goals 1, 2, and 3 in Table 3.3.
+the major steps implied by the following instruc-
+tional goal: In written composition, students will
+(1) use a variety of sentence types and accompa-
+nying punctuation based on the purpose and mood
+of the sentence and (2) use a variety of sentence
+types and accompanying punctuation based on
+the complexity or structure of the sentence. Use the
+rubric to guide and evaluate your work.
+table
+3.3
+Classify Instructional Goals by Learning Domain
+Learning Domain
+Sample Instructional Goal
+Rationale
+A. Psychomotor Skill
+____ 1. Name parts of the human body
+B. Intellectual Skill
+using common terminology.
+C. Verbal Information
+___ 2. Separate an egg yolk from the egg
+D. Attitude
+white, using the shell as a tool.
+_____ 3. Choose to behave safely while fly-
+ing on airplanes.
+FEEDBACK
+1. Compare your work with the examples provided
+in Table 3.4.
+table
+3.4
+2. Compare your decisions about what constitutes
+the major steps and sequences for each of the
+Feedback for Classifying Instructional Goals
+:
+Sample Instructional Goal
+_C_ 1. Name parts of the human
+B. Intellectual Skill
+body using common
+name with a part of the
+C. Verbal Information
+terminology.
+body. Each part of the body
+D. Attitude
+has one name. It does not
+require anything but recall-
+ing labels or names.
+_A_ 2. Separate an egg yolk from
+Requires mental planning
+egg white, using the shell
+and accurate translation of
+as a tool.
+mental plans into physical
+actions.
+Behavior implies an under-
+lying attitude about safety.
+Rationale
+Requires associating a
+Learning
+Domain
+A. Psychomotor Skill
+_D_ 3. Choose to behave safely
+while flying on airplanes.
+
+56
+Chapter3 Conducting a Goal Analysis
+Name parts of the:
+1. Head
+2. Arm
+3. Hand
+4. Trunk
+5. Leg
+6. Foot
+fi QUTE!
+Goal Analysis for a Verbal Information Skill
+371.0
+Goal: Locate and label various parts of the human body.
+Estimate force of
+Rap egg to break
+Position thumbs
+rap and location
+shell
+on crack in shell
+of rap required
+and pull slowly
+to break eggshell
+apart
+into two equal
+halves
+{
+Tilt egg so that
+Determine angle
+Position shells
+half the shell
+of drop required
+and slowly pour
+Only
+traps yolk while
+to transfer yolk
+yolk from one to
+yolk
+the white
+into the other
+the other allowing
+remains
+escapes
+half shell
+the white to
+in shell?
+escape
+4
+5
+6
+Yes
+fi QurTe}
+Goal Analysis for a Psychomotor Skill
+3 9
+Goal: Using the shell as a tool, separate an egg yolk from the egg white.
+Carry out safety
+Choose to follow
+steps while traveling
+safety precautions
+on airplanes
+ey
+while traveling on
+airplanes
+Store gear
+Attend to
+Locate
+Remain
+Limit intake
+completely
+announce-
+safety
+in seat
+of alcohol
+to eliminate
+ments
+features:
+with
+to be
+loose
+over
+seat belts,
+belt
+clear-
+objects
+loudspeaker
+flotation
+fastened
+minded
+in case of
+emergency
+cushions,
+during
+oxygen
+flight
+masks,
+nearest exit
+1
+3
+fi GQUuTe!
+goal Analysis for an Attitudinal Skill
+e hies| 0
+Goal: Choose to follow safety precautions while traveling on airplanes.
+
+three instructional goals listed in Figures 3.8
+through 3.10. Your analyses will be slightly dif-
+ferent from ours because there usually is no one
+way to analyze the steps in a goal and the word-
+ing will always vary.
+The second goal, naming parts of the human
+body, did not have a chronology of events that
+could be used to develop a logical framework. An
+organizing method needed to be identified that
+would enable us to cluster or group information
+in a logical manner. We chose to organize the con-
+tent using a “parts of a whole” plan (i.e., main ar-
+eas of the body). We then selected a sequence for
+the areas by moving from the top to the bottom—
+for example, head, arms, hands, trunk, legs, and
+feet. Note that the words are not connected with
+arrows because these are not sequential steps that
+must be performed.
+The psychomotor skill required to crack an
+egg and separate the yolk from the white has a
+References and Recommended Readings
+57
+natural sequence of events. The shell could not
+be pulled apart until it was broken, and the egg
+white could not be separated until the shell was
+pulled apart. Like most psychomotor tasks, this
+one requires practice. The only way your mind
+can tell your hands how hard to tap the shell or
+how fast to pour the yolk is to practice the skill.
+Incorrect estimations and translations result in
+squashed shells and broken yolks.
+The instructional goal on airplane safety has a
+sequence of sorts that does help with this goal.
+Carry-on items are stored and then attention is
+given to safety announcements. The announce-
+ments will help in locating safety features on the
+plane. Then it is necessary to keep the seat belt
+* on and to limit one’s alcoholic intake.
+3. Compare your goal analysis for writing sentences
+with the one located in Appendix B.
+REFERENCES AND RECOMMENDED READINGS
+Bloom, B., Englehart, M., Furst, E., Hill, W., & Krathwohl,
+D. (1956). Taxonomy of educational objectives: The clas-
+sification of educational goals: Handbook 1; The cognitive
+domain. New York: W. H. Freeman.
+Gagné, R. (1985). Conditions of learning (4th ed.). New
+York: Holt, Rinehart and Winston. This book is a clas-
+sic in regard to many aspects of instructional design,
+including the domains of learning and hierarchical
+analysis.
+Gagné, R. M., Wager, W. W., Golas, K. C., & Keller, J. M.
+(2004). Principles of instructional design (5th ed.).
+Belmont, CA: Wadsworth/Thomson Learning. Provides
+a number of examples of the application of instruc-
+tional analysis to intellectual skills.
+Jonassen, D. H. (1997). Instructional design models for
+well-structured and ill-structured problem-solving
+learning outcomes. Educational Technology Research
+and Development, 45(1), 65-94. Provides definitions
+and examples of well-structured and ill-structured
+problem solving.
+Jonassen, D. H., Tessmer, M., & Hannum, W. (1999). Task
+analysis procedures for instructional design. Mahwah,
+NJ: Lawrence Erlbaum Associates. Excellent overview
+and “how to” guide to instructional design applications
+of a wide range of techniques for instructional analy-
+sis. This book is currently available as an e-book
+through netLibrary.
+Katz, L. G. (1993). Dispositions: Definitions and implica-
+tions for early childhood practices. Urbana, IL: ERIC
+Clearinghouse on Elementary and Early Childhood
+Education. An early article that lays the foundations
+for Katz’s writings on teaching dispositions in formal
+educational settings.
+Loughner, P., & Moller, L. (1998). The use of task analy-
+sis procedures by instructional designers. Performance
+Improvement Quarterly, 11(3), 79-101.
+Mager, R. (1997). Goal analysis: How to clarify your goals
+so you can actually achieve them. Atlanta, GA: The
+Center for Effective Performance.
+Mellon, C. (1997). Goal analysis: Back to the basics. Tech
+Trends, 42(5), 38-42.
+Reigeluth, C. M. (1983). Current trends in task analysis:
+The integration of task analysis and instructional de-
+sign. Journal of Instructional Development, 6(4), 24-30,
+35. Describes substantive and temporal integration of
+task analysis into the instructional design process.
+
+chapter
+FOUR
+oct
+RIRCIN
+TeRS Ss. 2" revice
+ieErcS ue
+i
+Instruction
+Analysis
+——
+v
+Y
+Identify
+Write
+i
+Develop
+Instructional
+Performance
+e——————-
+Assessment
+Goal(s)
+Objectives
+Instruments
+,
+|
+Ee
+a
+—
+Analyze
+Learners and
+Contexts
+|
+E
+i
+i
+5
+a daca
+7
+objectives
+» Describe approaches to subordinate skills analysis including hierarchical, procedural,
+cluster, and combination techniques.
+» Describe the relationships among the subordinate skills identified through subordinate
+skills analysis, including entry skills.
+» Apply subordinate skills analysis techniques to steps in the goal analysis and identify
+entry skills as appropriate.

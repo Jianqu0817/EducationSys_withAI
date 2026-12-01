@@ -1,0 +1,42 @@
+270  Step 10: Design Part-Task Practice
+form of a ‘cheat sheet’ that learners might consult when practicing Boolean
+operators.
+Independent part-task practice thus requires deliberate practice skills
+from the learners for finding both valuable practice opportunities and pro-
+cedural information that helps to profit from those opportunities, just like
+on-demand education does for selecting suitable learning tasks (see Sec-
+tion 6.4) and resource-based learning does for searching supportive infor-
+mation. Sometimes, it may be desirable to explicitly help learners develop
+these deliberate practice skills in a process of second-order scaffolding. This
+will be further discussed in Chapter 14.
+13.6  Media for Part-Task Practice
+Traditional media for part-task practice include paper-and-pencil for doing
+small exercises (e.g., simple addition, verb conjugation), part-task trainers
+in skills labs for practicing perceptual-motor skills (e.g., operating machin-
+ery, conducting physical examinations in medicine), and the real task envi-
+ronment (e.g., marching on the street, taking penalty kicks on the soccer
+field). The main reason for applying part-task practice is the component fluency
+hypothesis (Carlson, Khoo, & Elliott, 1990) which indicates that drill-and-
+practice on one or more routine aspects of a task may have positive effects
+on learning and performing the whole task. A very high level of automatic-
+ity for routine aspects frees up cognitive capacity for other processes because
+these automated aspects no longer require resources for conscious processing
+(Van Merriënboer, 2013b). As a result, all available cognitive capacity can be
+allocated to the problem-solving, reasoning, and decision-making aspects of
+whole-task performance.
+For part-task practice, the computer has proved its worth in the last dec-
+ades. Drill-and-practice computer-based training (CBT) is without doubt
+the most successful type of educational software produced. The computer
+is sometimes abused for its use of drill, but most critiques seem to miss the
+point. They contrast drill-and-practice CBT with educational software that
+focuses on rich, authentic learning tasks. According to the Ten Steps, how-
+ever, part-task practice never replaces meaningful whole-task practice. It
+merely complements work on rich learning tasks and is applied only when
+the learning tasks themselves cannot provide enough practice to reach the
+desired level of automaticity for selected routine aspects. If such part-task
+practice is necessary, the computer is a highly suitable medium because it can
+make drill effective and appealing through the presentation of procedural
+support, by compressing simulated time so that more exercises can be done
+than in real time, by giving knowledge of results and immediate feedback
+on errors, and by using multiple representations, gaming elements, sound
+effects—and it never gets tired of the constant repetition.

@@ -1,0 +1,200 @@
+theresultsin terms ofthedifference
+or peer group; and (d) the teacher
+fectsofseparablevariablesmaybe
+betweentheexperimentalandcon-
+and the teaching process.
+best combined.
+trol groups divided by the standard
+We have speculated that two vari-
+Inourwork sofar we have
+deviation of the control group.2
+ables involving different objects of
+restricted thesearchtotwo orthree
+the change process may, in some in-
+variables, each of which is likely to
+Ineach study,the reviewer also
+stances,be additive,whereas two
+have a.5sigmaeffectorgreater.
+analyzed theeffectsizeunder dif-
+variables involving the same object
+We suspect that the research,as
+ferent conditions,level of school,
+of the change process are less like-
+well as the applications to school
+sex of student,school subject,size
+ly to be additive(unless they occur
+situations, would get too complex if
+of sample,and so on.Such reviews
+at different times intheteaching-
+more than three alterablevariables
+are very useful in selecting alterable
+learning process). Our research is
+are used. In any case, our work has
+variables that are mostlikelyto con-
+intendedtodeterminewhenthese
+begun with variables in the top half
+tribute significantly to the 2 sigma
+rules are true and when they are
+of Table I.Perhaps asthe research
+solution.
+not.Several of the studies done so
+moves on, it will be necessary to in-
+Table I is adapted from a sum-
+far suggest that they may be true.
+clude some of thevariables in the
+mary ofeffectsizes ofkey variables
+Thus the ML process (which affects
+lower part of Table I.
+by Walberg (1984) who, with other
+the learner most directly),when
+In our research with two
+co-authors,has contributed greatly
+combined with changes in the
+variables,we have made use of a
+tothisliterature.InTableIhehas
+teaching process (which affects the
+2 × 2 randomized design with ML
+listedtheselectedvariablesinorder
+teacher most directly),yield ad-
+and one other variable.Sofar we
+of magnitude of effect size.(We
+ditive results. (See Tenenbaum, p.
+havenotdoneresearchwiththree
+have addedother variables and indi-
+13 of this article and Mevarech, p.
+variables.Where possible,we try to
+cated theequivalentpercentilefor
+14 of this article).Although we do
+replicatethestudywithatleasttwo
+eacheffectsize.)Thus,inthefirst
+notbelievethesetworules aremore
+subject fields,two levels of school-
+entry,tutorialinstruction,wehave
+thansuggestive atpresent,future
+ing,or some combination of subject
+indicated the effect size (2 sigma)
+research on this problem will un-
+fields and levels of schooling.We
+andindicatedthatundertutorialin-
+doubtedlyyielda stronger set of
+hope that others will take up this 2
+struction,the average student is
+generalizations about how the ef-
+sigma search and that some guide-
+above98%of thestudentsunder
+the control teaching conditions.A
+list of effect size studies appearsin
+theAppendix attheendof this
+TABLEI
+article.
+In our own attempts to solve the
+Effectofselectedalterablevariablesonstudentachievement
+2 sigma problem we assume that
+(seeAppendix)
+twoorthreealterablevariables
+Percentile
+must be used that together con-
+Effectsize
+equivalent
+tributemoretothelearning than
+any one of them alone.Because of
+Da
+Tutorialinstruction
+2.00
+98
+more than15yearsofexperience
+D
+Reinforcement
+1.20
+withMLatdifferentlevels of
+A
+Feedback-corrective(ML)
+1.00
+84
+educationand indifferentcoun-
+D
+Cuesandexplanations
+1.00
+tries, we have come to rely on ML
+(A)D
+Studentclassroomparticipation
+1.00
+as one of the possible variables to
+A
+Studenttimeontask
+1.00b
+becombinedwithselectedother
+A
+Improvedreading/studyskills
+1.00
+variables.ML(thefeedback-
+C
+Cooperativelearning
+.80
+79
+correctiveprocess)under good con-
+D
+Homework (graded)
+.80
+ditions yields approximately a 1
+D
+Classroommorale
+.60
+73
+sigma effect size.We have system-
+A
+Initial cognitiveprerequisites
+.60
+C
+Homeenvironmentintervention
+.50b
+69
+aticallytriedothervariableswhich,
+in combination with ML, might ap-
+D
+Peerandcross-ageremedial
+tutoring
+.40
+66
+proach the 2 sigma effect size.So
+D
+Homework (assigned)
+.30
+62
+far,we have not found any two
+D
+Higherorderquestions
+.30
+variablecombination that has ex-
+(D)B
+Newscience&mathcurricula
+.30b
+ceeded the 2 sigma effect. Thus,
+D
+Teacherexpectancy
+.30
+some of our present research
+C
+Peergroupinfluence
+.20
+58
+reachesthe2sigmaeffectbutdoes
+B
+Advanceorganizers
+.20
+not go beyond it.
+Socio-economic status
+(for contrast)
+.25
+60
+Wehaveclassifiedthevariables
+inTableIintermsofthedirectob-
+Note.ThistablewasadaptedfromWalberg(1984)byBloom.
+ject of the change process: (a) the
+aObject of change process—A-Learner; B-Instructional Material; C-Home en-
+learner;(b)theinstructional
+vironment or peer group; D-Teacher.
+material;(c)thehomeenvironment
+bAveraged or estimated from correlational data or from several effect sizes.
+6
+Educational Researcher

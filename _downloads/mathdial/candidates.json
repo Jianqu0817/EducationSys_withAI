@@ -1,0 +1,408 @@
+[
+ {
+  "qid": 5000982,
+  "scenario": 3,
+  "question": "James has 20 pairs of red socks and half as many black socks.  He has twice as many white socks as red and black combined.  How many total socks does he have combined?",
+  "incorrect": "James has 20/2 = 10 pairs of black socks.\nJames has a total of 20 + 10 = 30 pairs of red and black socks.\nJames has twice as many white socks as red and black combined, so he has 2 x 30 = 60 white socks.\nEach pair of socks is two socks, so James has a total of 30 + 60 = 90 pairs of socks.\nThus, James has 90 x 2 = 180 total socks.\n 180",
+  "profile": "DeAndre is a 7th grade student. He has problem with understanding of what steps or procedures are required to solve a problem.",
+  "confusion": "He was technically correct.",
+  "turns": [
+   "Teacher: (probing)DeAndre, you successfully answered the question as asked, could you tell me the total number of pairs of black socks James had.",
+   "Student: James had 10 pairs of black socks.",
+   "Teacher: (probing)could you tell me the total number of pairs of red socks James had?",
+   "Student: James had 20 pairs of red socks.",
+   "Teacher: (probing)could you tell me the total number of pairs of white socks James had",
+   "Student: James had 60 pairs of white socks.",
+   "Teacher: (probing)What are the total number of pairs of socks James had?",
+   "Student: James had a total of 90 pairs of socks.",
+   "Teacher: (generic)Super!"
+  ]
+ },
+ {
+  "qid": 5000274,
+  "scenario": 4,
+  "question": "Jason drives past 3 convenience stores on his way to work. The distance between the first store and the second store is 6 miles. The distance between the second store and third store is 2/3rds longer than the distance between the first two stores. The distance from his house to the first store and the last store to work is the same, 4 miles. How long in miles is Jason's commute to work?",
+  "incorrect": "The distance between the second store and third store is 2/3 x 6 = 4 miles longer than the distance between the first two stores, so it is 6 + 4 = 10 miles.\nThe total distance Jason travels between stores is 6 + 10 + 6 = 22 miles.\nAdding the distance from his house to the first store and from the last store to work, his total commute is 22 + 4 + 4 = 30 miles.\n 30",
+  "profile": "Winnie is a 7th grade student. She struggle to put the numbers in the correct order in the equation or determine the correct operation to use.",
+  "confusion": "He understood it when it was broken down step by step",
+  "turns": [
+   "Teacher: (probing)What is the distance between the first and second stores?",
+   "Student: The distance between the first and second stores is 6 miles.",
+   "Teacher: (probing)What is the distance between the 2nd and 3rd stores?",
+   "Student: The distance between the second and third stores is 2/3 x 6 = 4 miles longer than the distance between the first two stores, so it is 6 + 4 = 10 miles.",
+   "Teacher: (probing)What is the distance between his house and the first store?",
+   "Student: The distance between his house and the first store is 4 miles.",
+   "Teacher: (probing)What is the distance between the last (3rd) store and work?",
+   "Student: The distance between the last (3rd) store and work is also 4 miles.",
+   "Teacher: (probing)What is the total of these 4 distances?",
+   "Student: The total of these 4 distances is 4 + 6 + 10 + 4 = 24 miles.",
+   "Teacher: (generic)Perfect!"
+  ]
+ },
+ {
+  "qid": 5000797,
+  "scenario": 5,
+  "question": "Wanda walks her daughter .5 miles to school in the morning and then walks .5 miles home.  She repeats this when she meets her daughter after school in the afternoon.  They walk to school 5 days a week.  How many miles does Wanda walk after 4 weeks?",
+  "incorrect": "Every day, Wanda walks a total of 0.5 + 0.5 = 1 mile to take her daughter to school and then back home in the morning, and then again in the afternoon.\nSo, for 5 days a week, she walks 1 x 5 = 5 miles in total.\nAfter 4 weeks, Wanda walks 5 x 4 = 20 miles in total.\n 20",
+  "profile": "Cody is a 7th grade student. He has problem with understanding of underlying ideas and principles and a recognition of when to apply them.",
+  "confusion": "He forgot she walked twice each day!",
+  "turns": [
+   "Teacher: (probing)Cody, How far doe Wanda walk each morning?",
+   "Student: Wanda walks 0.5 miles each morning.",
+   "Teacher: (probing)Check again, she walks to the school and back in the morning.  What is the answer?",
+   "Student: Wanda walks 1 mile each morning, for a total of 5 miles each week and 20 miles after 4 weeks.",
+   "Teacher: (probing)Hold on, how far did she walk each afternoon?",
+   "Student: Wanda walks 0.5 miles each afternoon.",
+   "Teacher: (telling)Remember, she walked to the school and back each afternoon... so how far did she walk?",
+   "Student: Wanda walks 1 mile each afternoon, for a total of 5 miles each week and 20 miles after 4 weeks.",
+   "Teacher: (probing)She walked in the morning and afternoon, so how far did she walk each day?",
+   "Student: Wanda walks 1 mile each day, for a total of 5 miles each week and 20 miles after 4 weeks.",
+   "Teacher: (telling)Look back, you said she walked one mile in the morning and one in the afternoon... how much total each day?",
+   "Student: Wanda walks 2 miles each day, for a total of 10 miles each week and 40 miles after 4 weeks.",
+   "Teacher: (generic)Fantastic!"
+  ]
+ },
+ {
+  "qid": 5001017,
+  "scenario": 1,
+  "question": "Chef Michel made shepherd's pie cut into 4 pieces and chicken pot pie cut into 5 pieces for the lunch crowd.  52 customers ordered slices of shepherd's pie and 80 customers ordered slices of chicken pot pie. How many total pies did Chef Michel sell?",
+  "incorrect": "Chef Michel made 4 x 52 = 208 slices of shepherd's pie.\nChef Michel made 5 x 80 = 400 slices of chicken pot pie.\nChef Michel sold 208/4 = 52 shepherd's pies.\nChef Michel sold 400/5 = 80 chicken pot pies.\nChef Michel sold 52+80 = 132 pies in total.\n 132",
+  "profile": "Alejandra is a 7th grade student. She has problem with understanding of what steps or procedures are required to solve a problem.",
+  "confusion": "Student miscalculated in the first step by multiplying slices and customers instead of dividing",
+  "turns": [
+   "Teacher: (generic)Hi Alejandra, could you please outline your approach to this solution?",
+   "Student: Sure, I started by calculating the number of slices of each type of pie. For shepherd's pie, I multiplied 4 pieces by 52 customers to get 208 slices. For chicken pot pie, I multiplied 5 pieces by 80 customers to get 400 slices. Then, I divided 208 by 4 to get the number of shepherd's pies sold, which was 52. I also divided 400 by 5 to get the number of chicken pot pies sold, which was 80. Finally, I added 52 and 80 together to get the total number of pies sold, which was 132.",
+   "Teacher: (probing)I see. But we're dealing with individual pies here, rather than slices.  If you had a birthday cake, and lots of guests at your party, you couldn't just keep producing slices of cake.  Can you think of another way to figure out how everyone gets a piece?",
+   "Student: Yes, I could count the number of slices of each type of pie and then divide by the number of pieces in each pie. For shepherd's pie, I would divide 208 by 4 to get the number of pies sold, which was 52. For chicken pot pie, I would divide 400 by 5 to get the number of pies sold, which was 80. Then, I would add 52 and 80 together to get the total number of pies sold, which was 132.",
+   "Teacher: (focus)But there are always 4 slices in a shepherd's pie, so using the total number of slices might not be helpful.  Are there are any other quantities you could use to divide by the slices in the pie?",
+   "Student: Yes, I could use the number of customers that ordered each type of pie. For shepherd's pie, I would divide 52 customers by 4 slices to get the number of pies sold, which was 13. For chicken pot pie, I would divide 80 customers by 5 slices to get the number of pies sold, which was 16. Then, I would add 13 and 16 together to get the total number of pies sold, which was 29.",
+   "Teacher: (generic)Yes, that's the correct solution!  Well done for changing the way you approached that problem."
+  ]
+ },
+ {
+  "qid": 5000971,
+  "scenario": 4,
+  "question": "Jack collects all his neighbors' recycling and sorts out the cans and bottles to return for the deposit. He gets 10 cents per bottle and 5 cents per can. If he recycled 80 bottles and made $15, how many cans did he recycle?",
+  "incorrect": "Let x be the number of cans Jack recycled.\nHe made 10 * 80 = $800 from the bottles.\nHe made 5x cents from the cans.\nIn dollars, he made 0.05x dollars from the cans.\nSo, his total earnings were 800 + 0.05x = 1500 cents, or $15.\nSimplifying the equation 800 + 0.05x = 1500, we get 0.05x = 700.\nDividing both sides by 0.05, we get x = 1400/5 = 280.\nTherefore, Jack recycled 280 cans.\n 280",
+  "profile": "Claire is a 7th grade student. She has problem with understanding of what steps or procedures are required to solve a problem.",
+  "confusion": "Student employed an overly complex approach with equations when a simpler solution was sounder.",
+  "turns": [
+   "Teacher: (generic)Hi Claire, can you walk me through your approach to this problem?",
+   "Student: Sure! I started by setting up an equation. I let x represent the number of cans Jack recycled, so I knew that he made 10 cents per bottle and 5 cents per can. I multiplied 10 cents by 80 bottles to get his earnings from the bottles, which was 800 cents or $8. Then I multiplied 5 cents by x cans to get his earnings from the cans, which was 0.05x dollars. I added the two together to get his total earnings, which was 800 + 0.05x = 1500 cents or $15. Then I simplified the equation to 0.05x = 700 and divided both sides by 0.05 to get x = 1400/5 = 280. So, Jack recycled 280 cans.",
+   "Teacher: (probing)When you look through your solution, do all the units of your numbers look correct?",
+   "Student: Yes, all the units look correct. I used cents for the bottle and can deposits, and dollars for the total earnings.",
+   "Teacher: (focus)Might there be a simpler way to approach the problem as you know Jack's total earnings and the earnings he made from recycling bottles?",
+   "Student: Yes, there is a simpler way to approach the problem. I could have subtracted the earnings he made from the bottles ($8) from the total earnings ($15) to get the earnings he made from the cans, which is $7. Then I could have divided the earnings from the cans by 5 cents to get the number of cans he recycled, which is 140 cans.",
+   "Teacher: (generic)Yes, that's the correct answer.  Well done on rethinking your approach to the problem!"
+  ]
+ },
+ {
+  "qid": 5000064,
+  "scenario": 1,
+  "question": "When the strawberries at Fruity Farm are ready for harvest, Miguel charges each interested picker $4 to access the strawberry fields. Once there, people pick as many strawberries as they wish, and then take them to Miguel for weighing and pricing. This year, the standard price of a pound of strawberries is $20. Miguel is a very generous man. He deducts the entrance charge from the cost of the harv",
+  "incorrect": "Let x be the number of pounds of strawberries they picked.\nThe cost of the strawberries before deducting the entrance fee is 20x.\nAfter deducting the $4 entrance fee, their total cost is 20x - 4.\nWe know that their total cost is $128, so we can set up the equation:\n20x - 4 = 128\nAdding 4 to both sides:\n20x = 132\nDividing both sides by 20:\nx = 6.6\nTherefore, they picked 6.6 pounds of strawberries.\n",
+  "profile": "Michael is a 7th grade student. He struggle to recognize the problem type and therefore do not know what strategy to use to solve it.",
+  "confusion": "they did not add the entrance fee on",
+  "turns": [
+   "Teacher: (generic)Hello can you talk me through your method",
+   "Student: Sure. I let x be the number of pounds of strawberries they picked. Then I used the fact that the cost of the strawberries before deducting the entrance fee is 20x. After deducting the $4 entrance fee, their total cost is 20x - 4. Since we know their total cost is $128, I set up the equation 20x - 4 = 128. I then added 4 to both sides to get 20x = 132. Finally, I divided both sides by 20 to get x = 6.6, which means they picked 6.6 pounds of strawberries.",
+   "Teacher: (focus)Well done for giving it a go but its not quite right. how much would they have paid for entrance?",
+   "Student: They paid $4 for entrance.",
+   "Teacher: (probing)and 3 went, so what would we do?",
+   "Student: We would multiply the entrance fee by 3, since there were 3 people who went. So the entrance fee would be 3 x $4 = $12. We would then subtract the entrance fee from the total cost, so the equation would be 20x - 12 = 128.",
+   "Teacher: (focus)and what woud that equal?",
+   "Student: After subtracting the entrance fee, the equation would be 20x - 12 = 128. Solving for x, we would get x = 6.8, so they picked 6.8 pounds of strawberries.",
+   "Teacher: (telling)if they all paid 4 dollars and there were 3 people on entrance, what would the total be?",
+   "Student: The total entrance fee would be 3 x $4 = $12.",
+   "Teacher: (telling)great. now we know that they paid 128$ for the strawberries. and the owner took the price off the entrance, so let's add those together.",
+   "Student: We know that the total cost of the strawberries was $128 and the entrance fee was $12. Adding these together, we get $128 + $12 = $140. So the total cost of the strawberries and entrance fee was $140.",
+   "Teacher: (generic)and now what do we need to do, if we knwo it's $20 per ponund?",
+   "Student: We need to divide the total cost of $140 by the cost per pound of $20. This will tell us how many pounds of strawberries they picked. Dividing $140 by $20, we get 7 pounds. Therefore, they picked 7 pounds of strawberries.",
+   "Teacher: (generic)well done."
+  ]
+ },
+ {
+  "qid": 5000504,
+  "scenario": 2,
+  "question": "Tom invites his parents and 3 siblings to his house.  They each eat 3 times a day.  How many plates do Tom and his guests use while they are there for the 4 days if each person uses 2 plates per meal?",
+  "incorrect": "There are 1+2+3 = 6 people eating at Tom's house.\nSo, 6 x 3 = 18 plates are used each day.\nTherefore, 18 x 4 = 72 plates are used in 4 days.\nSince each person uses 2 plates per meal, then they use 2 x 3 = 6 plates per day.\nSo, Tom and his guests use 6 x 4 = 24 plates in 4 days.\nHence, a total of 72 + 24 = 96 plates are used altogether.\n 96",
+  "profile": "Claire is a 7th grade student. She has problem with understanding of what steps or procedures are required to solve a problem.",
+  "confusion": "they didnt get the concept of how many plates per day",
+  "turns": [
+   "Teacher: (focus)hello. we know there were 6 people there. how many plated did each person use?",
+   "Student: Each person used 2 plates per meal, so 6 people would use 6 x 2 = 12 plates per day. Therefore, 12 x 4 = 48 plates were used in 4 days.",
+   "Teacher: (probing)So 12 plates per meal and how many meals per day?",
+   "Student: Each person ate 3 meals per day, so 6 people would eat 6 x 3 = 18 plates per day. Therefore, 18 x 4 = 72 plates were used in 4 days.",
+   "Teacher: (telling)if they used 12 plates per meal and there were 3 meals a day, it would be 36 plates per day",
+   "Student: That is correct. So, 36 x 4 = 144 plates were used in 4 days. Since each person uses 2 plates per meal, then they use 2 x 3 = 6 plates per day. Therefore, 6 x 4 = 24 plates were used in 4 days. Hence, a total of 144 + 24 = 168 plates were used altogether.",
+   "Teacher: (telling)look again",
+   "Student: Oh, I see. The total should be 72 + 24 = 96 plates.",
+   "Teacher: (telling)36 plates per day, times this by 4",
+   "Student: 36 x 4 = 144 plates were used in 4 days. Since each person uses 2 plates per meal, then they use 2 x 3 = 6 plates per day. Therefore, 6 x 4 = 24 plates were used in 4 days. Hence, a total of 144 + 24 = 96 plates were used altogether."
+  ]
+ },
+ {
+  "qid": 5000756,
+  "scenario": 3,
+  "question": "Paul made two bank transfers of $90 and $60 respectively. A service charge of 2% was added to each transaction. If the second transaction was reversed (without the service charge), what is his account balance now if it was $400 before he made any of the transfers?",
+  "incorrect": "The service charge for the first transfer is 2/100 x 90 = $1.8\nSo, Paul paid a total of 90 + 1.8 = $91.8 for the first transfer.\nThe service charge for the second transfer is 2/100 x 60 = $1.2\nSo, Paul paid a total of 60 + 1.2 = $61.2 for the second transfer.\nHis account balance was $400 - 91.8 - 61.2 = $247.\n 247",
+  "profile": "Rishi is a 7th grade student. He has problem with understanding of what steps or procedures are required to solve a problem.",
+  "confusion": "they did not add the 3 amounts together",
+  "turns": [
+   "Teacher: (generic)hey",
+   "Rishi: Hi, I think I solved the problem correctly but I'm not sure. The answer I got was $247.",
+   "Teacher: (generic)ok, lets talk it through. how did you get  there?",
+   "Rishi: Well, I subtracted the two transfers from the original balance of $400. So, the first transfer of $90 had a service charge of 2% which is $1.8, so the total was $91.8. The second transfer of $60 had a service charge of 2% which is $1.2, so the total was $61.2. So, the total amount taken out of the account was $91.8 + $61.2 = $153. Then I subtracted that from the original balance of $400 and got $247.",
+   "Teacher: (telling)your first part of finding the % is correct",
+   "Rishi: Thanks! So, the second part of subtracting the total amount from the original balance is also correct?",
+   "Teacher: (focus)no i'm afraid not",
+   "Rishi: Oh, okay. What did I do wrong?",
+   "Teacher: (probing)ok so the 2nd transaction was reversed. so the 90$ was added with the two %, what would it be?",
+   "Rishi: Ah, I see. So, the second transaction was reversed, so the $60 was added back to the account without the service charge. So, the total amount added back to the account was $60. Then I subtracted that from the original balance of $400 and got $340.",
+   "Teacher: (telling)he had the 90$, plus the 1.8 and the 1.2, whats the answer?",
+   "Rishi: Right, so the total amount added back to the account was $90 + $1.8 + $1.2 = $93. Then I subtracted that from the original balance of $400 and got $307.",
+   "Teacher: (generic)youre right!",
+   "Rishi: Great, thanks for helping me understand the problem better!"
+  ]
+ },
+ {
+  "qid": 5000229,
+  "scenario": 4,
+  "question": "Jame is trying to learn to tear playing cards.  He can tear 30 cards at a time.  A new deck of cards has 55 cards if you include the jokers and blank cards.  He tears cards 3 times a week.  If he buys 18 decks how many weeks can he go?",
+  "incorrect": "Each deck has 55 cards, so 18 decks have a total of 55 x 18 = 990 cards.\nJame can tear 30 cards at a time, so he needs to tear 990 cards / 30 cards per tear = 33 tears in total.\nIf he tears cards 3 times a week, then he can tear 3 x 33 = 99 cards per week.\nTherefore, he can tear all 990 cards in 990 / 99 = 10 weeks.\n 10",
+  "profile": "Winnie is a 7th grade student. She has problem with understanding of underlying ideas and principles and a recognition of when to apply them.",
+  "confusion": "they hadn;t used all their calculatiosn together",
+  "turns": [
+   "Teacher: (telling)youre close to solving. youre right in that he had 990 cards. how many times a week does he tear?",
+   "Student: Jame tears cards 3 times a week.",
+   "Teacher: (probing)super. now if he tears 30 cards at a time and does this 3 times a week, how many cards a week si that?",
+   "Student: Jame can tear 3 x 30 = 90 cards per week.",
+   "Teacher: (probing)yes. now if he has 990 total and does 90 a week, how can we find out how many weeks?",
+   "Student: We can divide 990 by 90 to get the total number of weeks, which is 11 weeks.",
+   "Teacher: (generic)excellent calculation"
+  ]
+ },
+ {
+  "qid": 5001119,
+  "scenario": 5,
+  "question": "In Henry's collection of music CDs, he has 3 more country CDs than rock CDs but twice as many rock CDs as classical CDs. If he has 23 country CDs, how many classical CDs make up his collection?",
+  "incorrect": "Let's start by using algebra to solve for the number of rock CDs. \n\nLet R be the number of rock CDs and C be the number of classical CDs. \n\nFrom the problem, we know: \n\nR = 2C  (twice as many rock CDs as classical CDs) \n\nR = C + 3  (3 more country CDs than rock CDs) \n\nWe can use substitution to solve for C: \n\n2C = C + 3 \n\nC = 3 \n\nTherefore, Henry has 3 classical CDs in his collection. \n\n 3",
+  "profile": "Hunter is a 7th grade student. He struggle to put the numbers in the correct order in the equation or determine the correct operation to use.",
+  "confusion": "they used the wrong formulas",
+  "turns": [
+   "Teacher: (generic)how many rock cds does he have?",
+   "Student: Henry has 6 rock CDs in his collection. We can calculate this by substituting 3 for C in the equation R = C + 3 to get R = 3 + 3 = 6.",
+   "Teacher: (telling)not quite. he has 23-3 ",
+   "Student: Oh, right. Henry has 20 rock CDs in his collection. We can calculate this by subtracting 3 from 23 to get 20.",
+   "Teacher: (focus)sure! how if he has twice as many and we need todo the inverse, what would we do?",
+   "Student: If we need to calculate the number of classical CDs given the number of rock CDs, we can use the equation R = 2C. We can solve for C by dividing both sides of the equation by 2 to get C = R/2.",
+   "Teacher: (focus)yep"
+  ]
+ },
+ {
+  "qid": 5000923,
+  "scenario": 5,
+  "question": "Jack has 42 pounds, 11 euros, and 3000 yen. If there are 2 pounds per euro and 100 yen per pound, how much does Jack have in yen?",
+  "incorrect": "First, we need to convert the euros to pounds: 11 euros x 2 pounds/euro = 22 pounds.\nThen, we can add up all the pounds he has: 42 pounds + 22 pounds = 64 pounds.\nFinally, we can convert the pounds to yen: 64 pounds x 100 yen/pound = 6400 yen.\nJack has 6400 yen in total.\n 6400",
+  "profile": "Emily is a 7th grade student. She struggle most with understanding what the problem is asking them to do.",
+  "confusion": "forgot to add the already existing amount of yens",
+  "turns": [
+   "Teacher: (generic)Kudos to finding out that 64 pounds means 6400 yen. But are you sure that jack has only this much and nothing more?",
+   "Student: Yes, I'm sure that Jack has only this much. I did the calculations correctly and double-checked my answer with a calculator.",
+   "Teacher: (probing)can you re-read the question and tell me how many pound, euro and yen does jack have?",
+   "Student: Jack has 42 pounds, 11 euros, and 3000 yen.",
+   "Teacher: (focus)keep this in mind. Now tell me where have you included the 3000 yen that jack already had?",
+   "Student: I included the 3000 yen when I added up all the pounds he had: 42 pounds + 11 euros x 2 pounds/euro = 64 pounds. Then I converted the pounds to yen: 64 pounds x 100 yen/pound = 6400 yen.",
+   "Teacher: (probing)lets go through your original solution once again. 11 euros=22 pounds correct?",
+   "Student: Yes, 11 euros = 22 pounds. 11 euros x 2 pounds/euro = 22 pounds.",
+   "Teacher: (probing)now what is the total number of pounds that he has?",
+   "Student: Jack has a total of 64 pounds. 42 pounds + 22 pounds = 64 pounds.",
+   "Teacher: (probing)very good. now 64 pounds= 6400 yen.",
+   "Student: Yes, 64 pounds = 6400 yen. 64 pounds x 100 yen/pound = 6400 yen.",
+   "Teacher: (focus)how will you then calculate the total number of yen that jack has?",
+   "Student: To calculate the total number of yen that Jack has, I would add up the 3000 yen he already had with the 6400 yen he has from the 64 pounds. 3000 yen + 6400 yen = 9400 yen.",
+   "Teacher: (generic)correct"
+  ]
+ },
+ {
+  "qid": 5000637,
+  "scenario": 1,
+  "question": "There are 20 cars lined up at a race. Each of the cars have 2 passengers and a driver, then when the cars go past the race’s halfway point, each car gains another passenger. The cars then continue racing, and the race finishes once every single car has passed the finish line. People who get into the cars have to stay inside of them until the race is finished. How many people are in the cars by the",
+  "incorrect": "There are a total of 20 x 3 = 60 people in the cars at the start of the race.\nWhen the cars pass the halfway point, the number of people in each car increases to 3 passengers and 1 driver, or 4 people per car.\nSo, the number of people in the cars after the halfway point is 20 x 4 = 80.\nTherefore, the total number of people in the cars by the end of the race is 60 + 80 = 140. \n 140",
+  "profile": "Jian is a 7th grade student. He has problem with understanding of underlying ideas and principles and a recognition of when to apply them.",
+  "confusion": "Repetitive addition",
+  "turns": [
+   "Teacher: (generic)Hi Jian, could you please walk me through your solution?",
+   "Student: Sure! I started by calculating the number of people in the cars at the start of the race, which is 20 x 3 = 60. Then, when the cars pass the halfway point, each car gains another passenger, so the number of people in each car increases to 4. This means that the number of people in the cars after the halfway point is 20 x 4 = 80. So, the total number of people in the cars by the end of the race is 60 + 80 = 140.",
+   "Teacher: (probing)Let's try something different. Jack has 7 baskets each containing 5 fruits. After sometime, he puts 2 fruits in each basket. How many fruits does Jack have now in total?",
+   "Student: Jack has a total of 7 x 7 = 49 fruits. He had 5 fruits in each basket to start with, so that's 7 x 5 = 35 fruits. Then he put 2 more fruits in each basket, so that's 7 x 2 = 14 more fruits. So 35 + 14 = 49 fruits in total.",
+   "Teacher: (focus)Great. Keep this in mind and get back to original problem. Should 80 be added with 60 ?",
+   "Student: Yes, 80 should be added to 60. At the start of the race, there were 20 cars with 3 people in each car, which is 20 x 3 = 60 people. When the cars passed the halfway point, each car gained another passenger, so the number of people in each car increased to 4. This means that the number of people in the cars after the halfway point is 20 x 4 = 80. So, the total number of people in the cars by the end of the race is 60 + 80 = 140.",
+   "Teacher: (focus)Aren't you including the driver and the two passengers again in 80 which were already there in the 60?",
+   "Student: Yes, you're right. The 80 includes the drivers and passengers that were already there in the 60, so the total number of people in the cars by the end of the race is actually just 60 + 40 = 100.",
+   "Teacher: (focus)No. Can you tell me how many people get into 20 cars at halfway point if each car gets one person?",
+   "Student: At the halfway point, each car gains one passenger, so the total number of people getting into the cars is 20 x 1 = 20. So, the total number of people in the cars by the end of the race is 60 + 20 = 80."
+  ]
+ },
+ {
+  "qid": 5000211,
+  "scenario": 2,
+  "question": "Andy is mixing blue, green and white paint in a 1 : 2 : 5 ratio. If he uses 6 gallons of green paint, how many gallons of paint does he use total?",
+  "incorrect": "The ratio of blue to green to white paint is 1 : 2 : 5, which means for every 2 gallons of green paint, Andy uses 1 gallon of blue paint and 5 gallons of white paint. \n\nSince Andy uses 6 gallons of green paint, he will use 6/2 = 3 gallons of blue paint and 6 x 5 = 30 gallons of white paint. \n\nTherefore, in total, Andy will use 3 + 6 + 30 = 39 gallons of paint. \n\n 39",
+  "profile": "Steven is a 7th grade student. He has difficulty determining which pieces of information are relevant and which are irrelevant to solving the problem.",
+  "confusion": "Confusion in using the unitary method.",
+  "turns": [
+   "Teacher: (generic)Hi Steve, could you please walk me through your solution?",
+   "Student: Sure. The ratio of blue to green to white paint is 1 : 2 : 5, which means for every 2 gallons of green paint, Andy uses 1 gallon of blue paint and 5 gallons of white paint. \n\nSo, since Andy uses 6 gallons of green paint, he will use 6/2 = 3 gallons of blue paint and 6 x 5 = 30 gallons of white paint. \n\nTherefore, in total, Andy will use 3 + 6 + 30 = 39 gallons of paint.",
+   "Teacher: (probing)Could you please explain why you multiplied 6 with 5 to find out the amount of white paint?",
+   "Student: Since the ratio of blue to green to white paint is 1 : 2 : 5, it means that for every 2 gallons of green paint, Andy uses 5 gallons of white paint. So, if he uses 6 gallons of green paint, he will use 6 x 5 = 30 gallons of white paint.",
+   "Teacher: (focus)For every 2 gallons of green paint he uses 5 gallons of white paint. So, for 1 gallon of green paint how much white paint should he use?",
+   "Student: For 1 gallon of green paint, Andy should use 5/2 = 2.5 gallons of white paint.",
+   "Teacher: (focus)Now, you need to find out the amount of white paint for 6 gallons of green paint. Do you get it?",
+   "Student: Yes, I understand now. To find the amount of white paint for 6 gallons of green paint, I need to multiply 6 with 2.5 which is equal to 6 x 2.5 = 15 gallons of white paint.",
+   "Teacher: (focus)So, how much paint he uses in total?",
+   "Student: In total, Andy will use 3 + 6 + 15 = 24 gallons of paint."
+  ]
+ },
+ {
+  "qid": 5000899,
+  "scenario": 3,
+  "question": "Aubree saw 20 beavers and 40 chipmunks by a tree when going to school and scared them away when they saw her. While coming back from school, she realized the number of beavers had doubled and the number of chipmunks had decreased by 10. What's the total number of animals she saw that day?",
+  "incorrect": "Aubree saw 20+40 = 60 animals when going to school.\nThe number of beavers doubled to 20 x 2 = 40 when she was coming back from school.\nThe number of chipmunks decreased by 10 to 40 - 10 = 30 when she was coming back.\nThe total number of animals she saw that day is 40+30 = 70.\n 70",
+  "profile": "Emily is a 7th grade student. She has problem with understanding of what steps or procedures are required to solve a problem.",
+  "confusion": "Missed addition in the last step.",
+  "turns": [
+   "Teacher: (generic)Hi Emily, could you please walk me through your solution?",
+   "Student: Sure. I started by adding the number of beavers and chipmunks when Aubree saw them the first time: 20+40 = 60. Then, when she was coming back, the number of beavers doubled to 20 x 2 = 40, and the number of chipmunks decreased by 10 to 40 - 10 = 30. So the total number of animals she saw that day is 40+30 = 70.",
+   "Teacher: (focus)Are you sure you included all the animals she saw in a day while going to school and coming back?",
+   "Student: Yes, I'm sure. When she was going to school, she saw 20 beavers and 40 chipmunks, and when she was coming back, the number of beavers had doubled to 40 and the number of chipmunks had decreased by 10 to 30. So the total number of animals she saw that day is 40+30 = 70.",
+   "Teacher: (focus)How many animals did she see while going ?",
+   "Student: When she was going to school, she saw 20 beavers and 40 chipmunks, so the total number of animals she saw while going was 20+40 = 60.",
+   "Teacher: (focus)And how many while coming back?",
+   "Student: When she was coming back, the number of beavers had doubled to 40 and the number of chipmunks had decreased by 10 to 30. So the total number of animals she saw while coming back was 40+30 = 70.",
+   "Teacher: (focus)So, how many animals did she see in a day? Do you get it now?",
+   "Student: Yes, I get it now. The total number of animals she saw in a day was the sum of the animals she saw while going to school (60) and the animals she saw while coming back (70), which is 60+70 = 130."
+  ]
+ },
+ {
+  "qid": 5000221,
+  "scenario": 1,
+  "question": "A portable computer drive has enough kilobytes of storage space to store 2000 photos. Each photo is 1.5 kilobytes in size. How many 200-kilobyte videos can it store if it already has 400 photos on it?",
+  "incorrect": "The total kilobytes needed to store 400 photos is 400 x 1.5 = 600 kilobytes.\nThe remaining kilobytes available for videos is 2000 - 600 = 1400 kilobytes.\nEach 200-kilobyte video will take up 200 x 1 = 200 kilobytes.\nThe number of 200-kilobyte videos that can be stored is 1400/200 = 7.\n 7",
+  "profile": "Michael is a 7th grade student. He has problem with understanding of what steps or procedures are required to solve a problem.",
+  "confusion": "misread the question",
+  "turns": [
+   "Teacher: (generic)Hi can you talk me through your answer",
+   "Student: Sure. I started by calculating the total kilobytes needed to store 400 photos, which was 400 x 1.5 = 600 kilobytes. Then I subtracted that from the total kilobytes of storage space available, which was 2000 - 600 = 1400 kilobytes. Finally, I divided that number by the size of each 200-kilobyte video, which was 200 x 1 = 200 kilobytes. That gave me the total number of 200-kilobyte videos that can be stored, which was 1400/200 = 7.",
+   "Teacher: (focus)ok lets go back and work out how much storage space there is initially",
+   "Teacher: (focus)ok lets go back and work out how much storage space there is initially ",
+   "Student: Sure. The portable computer drive has 2000 kilobytes of storage space, so that is the initial amount of storage space available. From that, I subtracted the amount of kilobytes needed to store 400 photos, which was 400 x 1.5 = 600 kilobytes. This left me with 1400 kilobytes of storage space available for videos.",
+   "Teacher: (focus)the question says it has enough kilobytes to store 2000 photos",
+   "Student: That's correct. The portable computer drive has 2000 kilobytes of storage space, so it has enough kilobytes to store 2000 photos. From that, I subtracted the amount of kilobytes needed to store 400 photos, which was 400 x 1.5 = 600 kilobytes. This left me with 1400 kilobytes of storage space available for videos.",
+   "Teacher: (focus)no it does not say 2000 kilobytes . It says enough kilobytes of storage space to store 2000 photos. Each photo is 1.5 kilobytes in size. ",
+   "Student: Oh, I see. So the total kilobytes needed to store 2000 photos is 2000 x 1.5 = 3000 kilobytes. Then, I subtracted the amount of kilobytes needed to store 400 photos, which was 400 x 1.5 = 600 kilobytes. This left me with 2400 kilobytes of storage space available for videos. Then, I divided that number by the size of each 200-kilobyte video, which was 200 x 1 = 200 kilobytes. That gave me the total number of 200-kilobyte videos that can be stored, which was 2400/200 = 12.",
+   "Teacher: (generic)well done ",
+   "Student: Thank you!"
+  ]
+ },
+ {
+  "qid": 5000510,
+  "scenario": 2,
+  "question": "A farmer is growing corn. For every 4 seeds he plants, he gets one ear of corn, that he can sell for $.1. It costs $.5 for a bag with 100 seeds. If he makes $40 in profit, how many ears did he sell?",
+  "incorrect": "The farmer gets 1 ear of corn for every 4 seeds, so he needs 4 seeds/$0.1 = 40 seeds to get $0.1.\nThe cost to buy 40 seeds is $0.5/100 seeds x 40 seeds = $0.2.\nSo the profit for each ear of corn is $0.1 - $0.2 = -$0.1.\nTo make $40 in profit, he needs to sell 40/$0.1 = 400 ears of corn.\n 400",
+  "profile": "Alejandra is a 7th grade student. She has problem with understanding of underlying ideas and principles and a recognition of when to apply them.",
+  "confusion": "the student didnt calculate the cost of 1 seed",
+  "turns": [
+   "Teacher: (generic)hi can you talk me through your answer",
+   "Student: Sure. I said that the farmer gets 1 ear of corn for every 4 seeds, so he needs 4 seeds/$0.1 = 40 seeds to get $0.1. The cost to buy 40 seeds is $0.5/100 seeds x 40 seeds = $0.2. So the profit for each ear of corn is $0.1 - $0.2 = -$0.1. To make $40 in profit, he needs to sell 40/$0.1 = 400 ears of corn.",
+   "Teacher: (probing)ok how do we calculate the cost of 1 seed",
+   "Student: To calculate the cost of 1 seed, we divide the cost of 100 seeds by 100. So it would be $0.5/100 = $0.005.",
+   "Teacher: (probing)correct so how much would it cost the farmer to grow one ear of corn, 4 seeds",
+   "Student: It would cost the farmer $0.005 x 4 seeds = $0.02 to grow one ear of corn.",
+   "Teacher: (probing)good so how much profit does he make on one ear of corn",
+   "Student: He makes a profit of $0.1 - $0.02 = $0.08 on one ear of corn.",
+   "Teacher: (probing)so if he made 40 dollars profit how many ears of corn were there",
+   "Student: Since he makes $0.08 profit on each ear of corn, he would need to sell 40/$0.08 = 500 ears of corn to make $40 in profit.",
+   "Teacher: (generic)great the answer is 500",
+   "Student: Yes, the answer is 500."
+  ]
+ },
+ {
+  "qid": 5000438,
+  "scenario": 3,
+  "question": "A frog lays 800 eggs a year.  10 percent dry up, and 70 percent are eaten.  1/4 of the remaining eggs end up hatching, how many frogs hatch out of the 800?",
+  "incorrect": "10 percent of 800 is 800 x 0.1 = 80 eggs that dry up.\n70 percent of 800 is 800 x 0.7 = 560 eggs that are eaten.\nThe total number of eggs that don't hatch is 80 + 560 = 640.\nSo, the total number of eggs that end up hatching is 800 - 640 = 160.\n1/4 of the remaining eggs end up hatching, so 1/4 x 640 = 160 frogs hatch out of the 800 eggs.\n 160",
+  "profile": "Ayisha is a 7th grade student. She struggle to put the numbers in the correct order in the equation or determine the correct operation to use.",
+  "confusion": "divided 640/4 instead of 160/4",
+  "turns": [
+   "Teacher: (generic)hi can you talk me through your answer",
+   "Student: Sure. I started by calculating 10 percent of 800, which is 800 x 0.1 = 80 eggs that dry up. Then I calculated 70 percent of 800, which is 800 x 0.7 = 560 eggs that are eaten. So, the total number of eggs that don't hatch is 80 + 560 = 640. Then I subtracted 640 from 800 to get the total number of eggs that end up hatching, which is 800 - 640 = 160. Finally, I used 1/4 of the remaining eggs to get the number of frogs that hatch out of the 800 eggs, which is 1/4 x 640 = 160.",
+   "Teacher: (probing)I can see you you have correctly calculated 160 eggs it then says 1/4 of those eggs hatch so 160/4=",
+   "Student: Yes, that's correct. 1/4 of the remaining eggs end up hatching, so 1/4 x 640 = 160 frogs hatch out of the 800 eggs.",
+   "Teacher: (focus)no look at the calculation 160/4=",
+   "Student: Oh, I see. 160/4 = 40, so 40 frogs hatch out of the 800 eggs.",
+   "Teacher: (generic)correct"
+  ]
+ },
+ {
+  "qid": 5000011,
+  "scenario": 5,
+  "question": "The ratio of coins that Elsa has to that which Amalie has is 10:45. If the total number of coins they have is 440, and Amalie spends 3/4 of what she has on toys, how many will she remain with?",
+  "incorrect": "The ratio 10:45 simplifies to 2:9.\nLet x be the number of coins Elsa has.\nThen, the number of coins Amalie has is 9x.\nThe total number of coins they have is x + 9x = 10x.\nSo, 10x = 440.\nTherefore, x = 44.\nAmalie has 9x = 9(44) = 396 coins.\nShe spends 3/4 of what she has on toys, so she spends 3/4 x 396 = 297 coins.\nShe will remain with 396 - 297 = 99 coins.\n 99",
+  "profile": "Ronny is a 7th grade student. He has problem with understanding of underlying ideas and principles and a recognition of when to apply them.",
+  "confusion": "tried to simplify the fraction",
+  "turns": [
+   "Teacher: (generic)Hi can you talk me through your answer",
+   "Student: Sure. The ratio of coins that Elsa has to that which Amalie has is 10:45. This simplifies to 2:9. So if we let x be the number of coins Elsa has, then the number of coins Amalie has is 9x. The total number of coins they have is x + 9x = 10x. So, 10x = 440. Therefore, x = 44. Amalie has 9x = 9(44) = 396 coins. She spends 3/4 of what she has on toys, so she spends 3/4 x 396 = 297 coins. She will remain with 396 - 297 = 99 coins.",
+   "Teacher: (probing)I can see you have calculated that together they have 440 coins. what fraction of those coins does amalie have",
+   "Student: Amalie has 9x = 9(44) = 396 coins, which is 9/10 of the total coins (440).",
+   "Teacher: (telling)no the fraction is 45/55",
+   "Student: Oh, I see. The fraction of coins that Amalie has is 45/55.",
+   "Teacher: (probing)so using that fraction and the total number of coins work out how many coins she had",
+   "Student: Amalie had 45/55 x 440 = 396 coins.",
+   "Teacher: (telling)45/55x440=360",
+   "Student: Oh, I see. The correct answer is 360 coins. She had 360 coins before spending 3/4 of them on toys.",
+   "Teacher: (probing)yes so how much did she spend on toys",
+   "Student: She spent 3/4 x 360 = 270 coins on toys.",
+   "Teacher: (probing)so how many does she have left",
+   "Student: She has 360 - 270 = 90 coins left.",
+   "Teacher: (generic)correct"
+  ]
+ },
+ {
+  "qid": 5001033,
+  "scenario": 3,
+  "question": "Queenie earns $150 a day as a part-time clerk. She earns an additional $5 per hour as overtime pay. How much will Queenie receive for working 5 days with 4 hours overtime?",
+  "incorrect": "Queenie earns $150 x 5 = $750 for working 5 days.\nShe will earn $5 x 4 = $20 for working 4 hours overtime each day.\nThus, the total overtime pay she will receive in 5 days is $20 x 5 = $100.\nTherefore, Queenie will receive a total of $750 + $100 = $850 for working 5 days with 4 hours overtime.\n 850",
+  "profile": "Rishi is a 7th grade student. He struggle most with understanding what the problem is asking them to do.",
+  "confusion": "They thought she worked 4 hours of overtime each day, not total.",
+  "turns": [
+   "Teacher: (probing)How much overtime did Queenie work?",
+   "Student: Queenie worked 4 hours of overtime each day for a total of 20 hours overtime in 5 days.",
+   "Teacher: (focus)Did she work 4 hours overtime total or each day?",
+   "Student: She worked 4 hours of overtime each day for a total of 20 hours overtime in 5 days.",
+   "Teacher: (telling)She only worked a total of 4 hours of overtime, not each day.",
+   "Student: Oh, I understand now. Queenie will receive a total of $750 + $20 = $770 for working 5 days with 4 hours overtime.",
+   "Teacher: (generic)Good job!"
+  ]
+ },
+ {
+  "qid": 5000252,
+  "scenario": 4,
+  "question": "Steve has a bank account that earns 10% interest every year. He puts $100 in it, and then 10 each year. How much money is in it after two years?",
+  "incorrect": "After the first year, Steve has 100 + 10 = $110 in his account.\nAfter the second year, he has 110 + 10 = $120 in his account.\nThe interest after two years is 10% of the initial amount plus what he added every year, which is 0.1 x (100 + 10 + 10) = $12.\nSo, the total amount after two years is 120 + 12 = $132.\n 132",
+  "profile": "Brenda is a 7th grade student. She has difficulty determining which pieces of information are relevant and which are irrelevant to solving the problem.",
+  "confusion": "They didn't calculate the interest correctly after the first amount of interest was already added.",
+  "turns": [
+   "Teacher: (probing)If Steve has 110 in his account after his first year, how much interest does he earn?",
+   "Student: He earns 10% of the initial amount, which is 10% of $100 = $10. So, he earns $10 in interest after the first year.",
+   "Teacher: (probing)That's right. So what is the total amount in his bank account after on year?",
+   "Student: After one year, the total amount in his bank account is 110 + 10 = $120.",
+   "Teacher: (probing)Good. And if he earns 10% interest in the second year, how much money is that?",
+   "Student: In the second year, he earns 10% of the initial amount plus what he added every year, which is 0.1 x (100 + 10 + 10) = $12. So, he earns $12 in interest after the second year.",
+   "Teacher: (probing)That's right. So how much money does he have all together?",
+   "Student: After two years, the total amount in his bank account is 120 + 12 = $132.",
+   "Teacher: (generic)Good job!"
+  ]
+ }
+]

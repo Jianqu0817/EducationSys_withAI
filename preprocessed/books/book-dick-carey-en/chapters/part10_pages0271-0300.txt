@@ -1,0 +1,2013 @@
+Case Study: Group Leadership Training
+239
+Throughout America, we as citizens have
+good intentions of working together to
+make our neighborhoods safe for our
+families and us. We bond together in
+times of crisis, forming search parties
+for a missing neighbor or chaperoning
+schoolchildren to and from a bus stop.
+We always work relentlessly until the
+crisis is resolved.
+f i gure
+Graphic Example of How Preinstructional Text
+Material Can Be Converted Using Graphics for
+9.1
+Web-Based Delivery
+Figure 9.1 includes an illustration of how graphics and comic book characters can
+be used to convert these preinstructional activities scripts to web-based instructional
+materials. This sample of how the materials developer creates the web presentation
+is provided to spark your imagination and illustrate how scripts can be given person-
+ality and interest value. Imagine converting the remaining materials to web-based in-
+struction after you study the scripts, focusing on the nature of the content and its
+relationship to the components of the instructional strategy.
+Pretest
+The pretest for Session 10 covers only objective 6.4.2, “Given videos of
+staged NCW meetings, classify leaders’ actions that are likely to encourage or sti-
+fle member cooperation.” Objectives 6.3.1 and 6.4.1 are both subordinate to 6.4.2
+and are embedded in the pretest exercise for 6.4.2. Objective 6.5.1, the highest-level
+skill in this cluster, is not included in the pretest because it requires the learner to
+lead an actual interactive group meeting. Requiring a public demonstration of skill
+prior to instruction on the skills does not seem appropriate for this adult group of
+volunteers.
+Mediation of Pretest
+As prescribed in the objective and instructional strategy, the
+pretest consists of directions for learners, a learner response form, and a streaming
+video of a simulated NCW meeting. Learners print from the web site a “working copy”
+of the response form to use as they view the video. For the pretest, they can view the
+video only twice, marking their responses on the response form as they watch.
+Following the second viewing, they access the interactive pretest form on the web site
+and respond to questions about the number and type of leader and member actions
+they observed in the meeting. Figure 9.2 contains the directions and the learners’ re-
+sponse sheet.
+Content Presentation and Learning Guidance
+Mediation of Instruction
+We present in this chapter only a segment of the lengthy
+instruction needed for the objectives in Session 10. Assume that instruction for
+
+240
+Chapter9 Developing Instructional Materials
+fi Q UTE)
+Sample Pretest for Group Leadership Instructional Goal (Session 10,
+of
+Learning Component
+Pretest
+Example:
+Objective 6.4.2 in Table 8.10 and Instructional Strategy in Table 8.9)
+Pretest Directions
+Detecting leader behaviors that encourage or stifle
+group cooperation during meetings
+Directions: Print web form 6.1, then watch web
+video 6.1: Leader Behaviors that Encourage and Stifle
+Cooperative Learning. In the video, an NCW meeting
+is under way, and members are discussing neighbor-
+hood problems with vandalism. They are examining
+possible actions they can take to eliminate opportuni-
+ties for vandals and community actions that can
+lessen vandalism in the future.
+The form that you printed contains twelve specific
+leader actions that either encourage or stifle group
+members’ cooperation during a meeting. Study the
+list carefully. Can you pick out these actions used by
+the group leader in the meeting? As you watch the
+video presentations:
+1. Check all the purposeful actions that Eloise
+McLaughlin, the
+NCW leader, directly makes dur-
+ing the meeting to encourage her neighbors’ partici-
+pation and cooperation. She may exhibit some of
+the behaviors more than once and others not at all.
+Each time she exhibits an encouraging behavior,
+place a checkmark (W) in the “Do” column next to
+the behavior.
+2. Check in the “Don’t” column each time that Eloise
+takes one of the actions that stifles cooperation.
+For example, if Eloise uses questions as a way to
+suggest points of discussion five times, you should
+place a checkmark (W) in the “Do” column of your
+checklist each time she demonstrates this skill. On
+the other hand, if she directly tells the group what
+she wants them to discuss two times, you should
+place a checkmark in the “Don’t” column each
+time she directly tells the group what to discuss.
+Notice how her actions are recorded on the re-
+sponse form in the following example:
+ELOISE’S COOPERATION-
+ELOISE’S COOPERATION-
+DO TALLY
+ENCOURAGING ACTIONS
+STIFLING ACTIONS
+DON’T TALLY
+VSS
+Suggests points of
+Prescribes topics for
+Vv
+JJ
+discussion as questions __ the group to consider
+The NCW meeting segment you will watch runs for
+eight minutes. Watch the video meeting straight
+through; then watch it a second time. As you watch
+the meeting progress, use the form to record your
+judgments about the group management skills Eloise
+exhibits during the meeting. When you finish
+marking your checklist, go to web pretest 6.1. Use
+the form you have been working on to fill in the
+pretest and click the “send pretest” button when you
+are done.
+
+figure
+Oe52
+Continued
+ELOISE’S COOPERATION-
+DOTALLY
+ENCOURAGING ACTIONS
+1. Suggests points
+of discussion as
+questions.
+2. Uses an investiga-
+tive, inquiring tone
+3. Uses open terms
+such as perhaps
+and might
+4. Hesitates and pauses
+between speakers
+5. Willingly turns
+over the floor to
+group members
+who interrupt
+6. Encompasses total
+group with eyes,
+inviting all to par-
+ticipate freely
+7. Nonverbally (eyes,
+gestures) encourages
+speaker to address
+group
+8. Uses comments that
+keep discussion
+centered in the
+group
+9. Encourages volun-
+teerism (e.g.,
+“Who has experi-
+ence with. ..”)
+10. Refers to us, we, our
+11. Acknowledges group
+accomplishments
+12. Praises group effort
+and accomplishment
+Case Study: Group LeadershipTraining
+241
+ELOISE’S COOPERATION
+STIFLING ACTIONS
+Ie
+10.
+lial
+12.
+DON’T TALLY
+Prescribes topics
+for the group to
+consider
+. Uses an authorita-
+tive tone
+. Uses prescriptive
+terms such as
+must or should
+. Fills quiet gaps
+with personal
+points of view
+or solutions
+. Continues to talk
+over interrupting
+members or inter-
+rupts member
+. Focuses gaze on a
+few members
+. Holds speaker’s
+attention
+. Encourages discus-
+sion to flow through
+leader by evaluating
+member comments
+. Designates speak-
+ers and speaking
+order (e.g., “Beth,
+what do you think
+about. . .”)
+Refers to I, me,
+mine, or your
+Acknowledges own
+accomplishments or
+those of particular
+members
+Singles out particular
+people for praise
+objectives 6.1.1 through 6.2.2 is already complete and that we are developing in-
+struction only for objectives 6.3.1 and 6.4.1. Instruction is web-based and although
+intended for participants to access in their homes, those without home equipment
+can access the materials in the learning center’s computer laboratory, their local li-
+brary, or at another site more convenient to their homes. The web-based instruc-
+tion for these two objectives will be created using a comic book instructor and a
+conversational format such as illustrated in Figure 9.3 for objective 6.4.1, which
+
+242
+Chapter 9 Developing Instructional Materials
+I'm so pleased that so many of us can be here tonight. During
+our last meeting we discussed the problems
+we are having with graffiti and planned ways to
+reduce the amount of graffiti that we see.
+#6 Eyes group
+Inclusively
+#10 Uses group
+\
+ownership terms
+val
+‘\ 4
+OW)
++9
+Aw
+aad
+Tey
+f
+Sas
+B
+Ca
+=
+\
+fi gure
+Rough Example of Content Presentation Script in Table 9.4
+pe
+Converted for Web-Based Instruction
+roughly illustrates how the NCW committee members will appear in the web-based
+instruction. Jackson, the NCW leader in this example, is offering introductory com-
+ments to the group. Encouraging behaviors are highlighted for learners using call-
+out boxes and arrows.
+Instruction
+Figure 9.4 shows the content and learning guidance in session 10 for
+objectives 6.3.1 and 6.4.1, naming and recognizing leader actions that encourage
+or stifle cooperative interaction among members. Notice that for objective 6.4.1, an
+actual script of an NCW meeting is provided. The numbers beside each person’s
+comments during the meeting form a key that link the comments to the leader ac-
+tions presented in objective 6.3.1. This presentation exercise begins to link verbal
+information actions to interactive human actions during a meeting.
+Learner Participation
+Mediation of Learner Participation and Feedback
+‘The learner participation com-
+ponent will also be formatted for web-based instruction enabling learners to study
+independently and at home throughout the county. Learners can print the pages con-
+taining the script, locating and marking all instances of behavior directly on the
+printed pages. After completing the exercise, they can scroll down to the feedback sec-
+tion which repeats the meeting script with the behaviors enhancing and stifling
+marked. Learners can then compare their classification of the behaviors with those
+made by the designer, marking any discrepancies. These discrepancies can then be
+discussed in person at the learning center when NCW leaders come for the next in-
+teractive session,
+Learner Participation Script
+‘The learner participation script for the web-based ma-
+terials is illustrated in Figure 9.5 on pages 247-248. Only a part of the script is illus-
+trated; the actual script would continue until all twelve cooperation encouraging and
+corresponding stifling behaviors are illustrated. We stop before the end of the script
+because the nature of the student participation is established.
+
+Case Study: Group Leadership Training
+243
+Content Presentation and Learning Guidance for Group Leadership
+Instructional Goal
+9.4
+Session 10, Engendering Cooperative Member Behaviors: Content and
+Examples for Objective 6.3.1, When asked in writing to name leader
+actions that encourage or stifle member discussion and cooperation,
+name these actions
+As the discussion leader, there are many actions you can take to encourage co-
+operation among group members. All of these actions are designed to draw out
+members’ ideas and suggestions and to demonstrate the importance of their par-
+ticipation. Your actions during a discussion should place participating members
+in the foreground while placing yourself in the background. Your personal ideas,
+solutions, and conclusions are put on hold during the meeting; your job is to get
+all members actively involved in examining the problem, volunteering ideas and
+suggestions, weighing the strengths and weaknesses of ideas suggested, and set-
+tling on “best solutions” that will alleviate or minimize given problems in the
+community. Remember that good solutions identified in meetings are most likely
+to be carried out if group members participate in forming the solutions and have
+a personal commitment to them.
+Although many actions can encourage or stifle cooperative behavior during a
+discussion, let’s focus our attention on twelve key actions that enhance coopera-
+tion, each of which has a complementary stifling counterpart (e.g., do this [encour-
+aging] rather than that [stifling]. The twelve action pairs (encouraging and stifling)
+can be divided into four main categories with three pairs each, as illustrated by the
+following list.
+Leader actions that facilitate or stifle cooperative interaction
+(Notice that each encouraging and stifling action pair is bridged with the terms
+rather than.)
+I. Appearing open-minded and facilitating to group members rather than
+directive when introducing or changing the topic or suggesting paths the
+group might take. You can take specific actions during a meeting to achieve
+this impression:
+1. Suggesting points of discussion as questions rather than prescribing
+topics for the group to consider
+2. Using an investigative inquiring tone rather than an authoritative one
+3. Using open terms such as perhaps and might rather than prescriptive
+terms such as must or should
+Il. Demonstrating a genuine desire for others to contribute rather than treating
+them as providing you with an audience. Certain actions effectively leave
+this impression with your group members:
+4. Hesitating and pausing between speakers rather than filling quiet gaps by
+offering personal points of view or solutions
+5. Willingly turning over the floor to group members who interrupt you
+rather than continuing to talk over the interrupting member
+6. Encompassing total group with eyes, inviting all to participate freely, rather
+than focusing your gaze on a few members you know are ready contributors
+Ill. Helping group members focus on themselves, their needs, and their ideas
+rather than on you as the leader. You can achieve this objective through
+these actions:
+7. Nonverbally (eyes, gestures) encouraging speakers to address the group
+rather than addressing only you
+8. Using comments that keep discussion centered in the group rather than
+encouraging discussion to flow through you (e.g., “Are there any more
+thoughts on that idea?” rather than “I like that, Karen, tell me more
+about it”)
+9. Encouraging volunteerism rather than designating speakers and speaking
+order (e.g., “Who has experience with . . .” rather than “Beth, what do
+you think about . . .”)
+(continued)
+
+244
+Chapter9 Developing Instructional Materials
+figure
+9.4
+Continued
+IV. Moving ownership of ideas from individual contributors to the whole group.
+Ownership transfer can be accomplished in the following ways:
+10. Referring to us, we, our, rather than I, me, mine, or your
+11. Acknowledging group accomplishments rather than your own or those
+of particular members
+12. Praising group efforts and accomplishments rather than singling out
+particular people for praise
+When you consistently exhibit these twelve encouraging behaviors in leading
+group discussions, group members will be more productive and reach better de-
+cisions than if you use the alternative stifling behaviors.
+Session 10, Engendering Cooperative Member Behaviors: Content and
+Examples for Objective 6.4.1, Given written descriptions of a group
+leader’s actions during a meeting, indicate whether the actions are
+likely to encourage or stifle cooperative group interaction
+It may be helpful to examine an NCW leader using each of these twelve cooperation-
+encouraging actions while leading a group discussion. In the following NCW
+meeting script, Jackson, the leader, demonstrates each of the behaviors. The meet-
+ing script appears in the right column and the left column is used to highlight par-
+ticular actions. The actions are linked to the previous list by number (1-12).
+LEADER ACTIONS
+6. Eyes group inclusively
+10. Use of terms us, our, we
+11. Praises group for
+accomplishment
+12. Does not praise
+individuals
+4. Hesitates, waiting
+for others to join
+6. Eye contact with all
+10. We agreed
+1. Pose topic as question
+NEIGHBORHOOD WATCH MEETING SCRIPT
+Jackson: (Smiling, eyes encompassing whole
+group) \'m pleased that so many of us can be
+here tonight. During our last meeting, we
+discussed the problems we are having with
+graffiti and planned ways to try to reduce
+the amount of graffiti we see. Our three
+point program appears to be having an incred-
+ible impact; the old graffiti is gone, and we
+have fewer instances of new graffiti.
+Sam: (Addressing Jackson) I think the new paint
+on buildings and fences looks good. It
+dresses up the community.
+(Jackson does not verbally respond; he awaits other
+members’ comments.)
+Dorothy: | think we should send letters of ap-
+preciation to the businesses who contributed
+the paint and to the student—parent groups
+that volunteered their time through the
+school to paint out the graffiti that had been
+building for so...
+Frank: (Interrupting Dorothy) The letters have
+been sent.
+Dorothy: Good.
+Jackson: (Looking around group) Last meeting we
+agreed to invite Officer Talbot to talk with us
+about ways we can help protect ourselves
+from home burglaries. Is this still the area we
+wish to address this evening?
+
+Continued
+9.4
+LEADER ACTIONS
+9. Not designating speaker
+7. Nonverbal gesture for
+speaker to address
+group
+4. Hesitates
+8. No comment,
+evaluation
+Case Study: Group Leadership Training
+NEIGHBORHOOD WATCH MEETING SCRIPT
+(Jackson again looks around the group and hesitates
+without calling on a particular member.)
+Gwen: (Addressing Jackson) I want to talk about
+ways to protect ourselves from burglars. As I told
+you, our house was robbed last month while we
+were visiting John’s mother in Pittsburgh.
+(Jackson gestures with eyes and hands for Gwen to
+address her comments to the group.)
+Gwen: (Continuing to group) | thought we had
+done everything we needed to do by stop-
+ping the mail and newspaper, but obviously
+that wasn’t enough.
+(Jackson hesitates, awaiting other members’
+responses to Gwen.)
+Sam: (Looking at Jackson) I would like some in-
+formation on the nature of burglaries in our
+neighborhood.
+(Jackson does not comment; instead, he looks inquir-
+ingly at Officer Talbot, the resource officer.)
+Officer Talbot: During the past year, there were
+125 burglaries in our community, and over
+90 percent of them occurred between
+10:00 a.m. and 3:00 p.m. when you were at
+work and the children were at school. Most
+burglaries have been crimes of opportunities
+... we have made entering our homes rela-
+tively easy. The intruders entered homes
+through unlocked doors and windows,
+especially through garage doors, bathroom
+windows, and back doors and windows
+where they were less likely to...
+Gwen: (Interrupting Talbot) Our doors and
+windows were locked. Still they entered.
+They broke the kitchen window on the back
+porch and crawled in over the sink!
+Officer Talbot: It does happen, Gwen. I’m sure
+your intruders felt more safe entering your
+house from the back side. They are typically
+looking for cash or items they can readily
+sell for cash such as jewelry, electronic
+equipment, silver, guns, or other valuables
+easy to carry away. Typical burglars in this
+neighborhood are local male teenagers.
+Only 15 percent of our burglaries have been
+committed by individuals who are pros.
+Sam: Thank you.
+(continued)
+245
+
+246
+Chapter9 Developing Instructional Materials
+Continued
+9.4
+LEADER ACTIONS
+NEIGHBORHOOD WATCH MEETING SCRIPT
+2. Uses inquiring tone
+3. Uses terms perhaps,
+might
+5. Willingly turns over
+floor
+12. Doesn’t praise
+individual
+2. Inquiring tone and
+response
+3. Using term probably
+12. Not praising individual
+10. Moving ownership of
+survey from Frank to
+group with “our survey”
+friends in the community.
+Jackson: (Using inquiring tone) It seems that the
+majority of our crimes are opportunities.
+Perhaps we might consider ways of
+removing...
+Sam: (Interrupting Jackson) Exactly. How can we
+remove the opportunities?
+(Jackson turns interestedly to Sam.)
+Frank: I found a home security survey that
+helps homeowners locate areas where they
+might be lax.
+Officer Talbot: I have seen those. What areas
+does your survey cover?
+Frank: Let’s see. It covers examining windows,
+doors, garages, landscaping, exterior lights,
+and interior lights. It’s in a checklist format
+and would be easy for us to use and to share
+with all members of the neighborhood.
+Jackson: (Does not praise Frank, although he be-
+lieves that bringing the survey to the meeting
+was a good idea since it will provide a catalyst
+for further group discussion) May we make a
+copy of the survey to share around the
+group? Is it copyrighted?
+Officer Talbot: These surveys are typically pro-
+vided by public service groups, and citizens
+are encouraged to copy and use them.
+Frank: Yes. We can copy and distribute it. It is
+produced and distributed from the county
+sheriff's office. In fact, it gives a number
+here for obtaining more copies. I thought it
+was a good idea for our meeting this
+evening, so I brought enough copies for
+everyone. (He passes copies of the survey to
+members around the table.)
+Officer Talbot: I'll contact the office and get the
+extra copies. How many copies will we
+need?
+Jackson: We will probably want enough copies
+for all homes in our four-block area.
+(Turning to the group, without addressing
+or praising Frank) Well, what does our
+survey say?
+Notice that during Jackson’s meeting, he exhibited each of the twelve positive
+behaviors at least once. Each of these group-encouraging behaviors is so subtle
+that it often is unnoticed by group members. The behaviors taken together, how-
+ever, communicate clearly to group members that Jackson believes their input is
+valuable, he wants them to contribute, and he is not going to broker who gets to
+speak or when. Jackson’s actions demonstrate clearly that he does not perceive
+his neighbors to be an audience or backdrop for him and one or two of his
+
+figure
+955
+Case Study: Group LeadershipTraining
+247
+Learner Participation for the Group Leadership Instructional Goal
+Session 10, Engendering Cooperative Member Behaviors: Learner
+Participation for Objective 6.4.1
+Directions: Can you locate each time one of these twelve key interaction leader-
+ship actions occurs in the following NCW meeting? Darcy, the new NCW leader,
+is a law student who recently moved to a residence located in a high-crime area
+near the university. She has had several leadership roles in college, but this is her
+first community-based leadership activity. Young and inexperienced, she may
+commit errors or stifling actions as she manages her group’s interaction. Having
+completed communications courses and participated in problem-solving discus-
+sions in college, however, she will undoubtedly demonstrate several of the en-
+couraging actions as well. Each time Darcy demonstrates an encouraging action,
+write the number of the action with a plus sign (+ ) in the left column of the
+same line. If she uses the action incorrectly (stifling), write the action number
+with a minus sign (—). For example, if Darcy suggests a point of discussion as a
+question, you would place a + 1 in the left column of that line. On the other
+hand, if she tells the group what to discuss, you will place a —-1 in the left column
+preceding the line. Use a list of numbered leader actions identical to the one
+used in the pretest to aid your responses.
+MARK LEADER ACTIONS
+IN THIS COLUMN
+NEIGHBORHOOD WATCH MEETING SCRIPT
+Darcy: Thank you all for coming this morning.
+I am so pleased to see this many of you
+returning and also to see several new faces.
+Why don’t we begin by introducing
+ourselves? Some of you may want to share
+your reasons for joining us. Shall we start
+here on my left?
+(The fourteen neighbors in attendance begin to
+introduce themselves.)
+Darcy: At the conclusion of the last meeting,
+several of you suggested that we discuss
+ways to be more safe as we move about the
+neighborhood and campus. On this topic, I
+have invited Sharon Wright, who will share
+some of the strategies they use with stu-
+dents who come to the Victims’ Advocacy
+Center on campus.
+Darcy: (Turning to Sharon) Thank you for com-
+ing this morning, Sharon. Some of you may
+know Sharon. We are certainly lucky to
+have her with us. She has her Ph.D. in
+criminology with a master’s in counseling
+and victim advocacy.
+Sharon: Thank you, Darcy. I am very pleased to
+have been invited.
+Darcy: (Looking around total group, smiling) 1
+have also made a list of topics suggested in
+Mann and Blakeman’s book Safe Homes,
+Safe Neighborhoods on personal safety in
+the neighborhood.
+Darcy: (Continuing) Our basic plan this morn-
+ing is to generate information for a per-
+sonal safety tips brochure that we will stuff
+in all community mailboxes and that
+Sharon will distribute through the Victims’
+(continued)
+
+248
+Chapter9 Developing Instructional Materials
+Continued
+MARK LEADER ACTIONS
+IN THIS COLUMN
+NEIGHBORHOOD WATCH MEETING SCRIPT
+<=
+Advocacy Center on campus. I think we should
+begin with the issue of safety in the home since
+we are having such problems with robberies.
+Ben: | think that street safety is more problematic
+here, so...
+Darcy: (Interrupting Ben) That’s a very good idea,
+Ben, and we should get to street safety as well.
+(Darcy remains quiet, looking around room for other
+suggestions from group.)
+Sharon: We should perhaps discuss safety in public
+parking lots on campus and at the mall. There
+are several strategies we can use there to
+improve our chances of being safe.
+Darcy: That’s a good idea, Sharon. Well, that’s three
+good topics. Home safety, street safety, and
+parking lot safety. Let’s begin with these and see
+where they take us. Bob, you haven’t said
+anything yet. Where would you like to start?
+Bob: Like Ben, I understand there are a lot of prob-
+lems in our neighborhood with street crimes
+such as muggings, purse snatchings, and so
+forth. Let’s consider this area since most of us
+walk from campus down Third Street and across
+Garfield. Those are some of the most dangerous
+sidewalks in this city! ...
+The student participation script continues until all twelve cooperation and corre-
+sponding stifling behaviors are illustrated. We stop here because the nature of the
+student participation is established.
+Feedback
+Figure 9.6 illustrates feedback for a segment of the participation exercise.
+Learners would locate this feedback after completing the exercises in Figure 9.5. In
+Figure 9.6, the pluses and minuses shown in the left column indicate the designer’s
+classification for whether the action was seen as enhancing (+) or stifling (-).
+Learners compare their classifications with those of the instructor. The right-hand
+column repeats the script in Figure 9.5 so that learners are not required to scroll up
+and down the screen to match the participation and feedback materials. Learners con-
+tinue with the feedback material until they have compared all their responses and
+marked their inconsistent ratings for group discussion.
+Following the learner feedback for objective 6.4.1, participants will begin instruc-
+tion for objective 6.4.2, “Classifying leaders’ actions during interactive meetings.”
+A streaming video will be used in which learners observe segments of three NCW meet-
+ings in progress. The information presentation and example segments demonstrate each
+of the encouraging and discouraging behaviors as well as show how the leader could
+have molded each of the stifling actions into complementary, encouraging actions.
+As a participation activity, learners again classify all the encouraging actions
+the leader takes during the meeting session. In addition, for each stifling action en-
+countered, they prescribe the action the leader should have taken instead. The feed-
+back for this objective is also delivered using streaming video, with guided trips
+through the same meeting to revisit particular leader behaviors. During the feed-
+back trip, as each stifling action is revisited, the leader changes actions before the
+learner’s eyes, using complementary and encouraging behavior instead. Following
+instruction on objective 6.4.2, the learners finish session 10 with objective 6.5.1 |
+
+figure
+oo
+Case Study: Group Leadership Training
+Feedback for the Group Leadership Instructional Goal
+Session 10, Engendering Cooperative Member Behaviors: Feedback for
+Objective 6.4.1 (to illustrate feedback, only a segment of the exercise follows)
+Directions: Once you have finished analyzing Darcy’s cooperation enhancing
+and stifling actions, you should compare your marked script with the following.
+Each time your behaviors column does not match, circle the behavior on your
+script that differs from this script. Reread the script at the point of difference to
+see whether you wish to change your mind about the category. If not, we will
+discuss differences before moving on.
+MARK LEADER
+ACTIONS
+THIS COLUMN
+NEIGHBORHOOD WATCH MEETING
+Darcy: Thank you all for coming this morning. I am so
+pleased to see this many of you returning and also to see
++1
+several new faces. Why don’t we begin by introducing our-
++3, +10
+selves? Some of you may want to share your reasons for
++1
+joining us. Shall we start here on my left?
+(The fourteen neighbors in attendance begin to introduce
+themselves.)
+Darcy: At the conclusion of the last meeting, several members
++11, +10
+suggested that we discuss ways to be more safe as we move
+about the neighborhood and campus. On this topic, I have
+= 110)
+invited Sharon Wright, who will share some of the strate-
+gies they use with students who come to the Victims’
+Advocacy Center on campus.
+Darcy: (Turning to Sharon) Thank you for coming this
+morning, Sharon. Some of you may know Sharon. We are
+sallleale
+certainly lucky to have her with us. She has her Ph.D. in
+criminology with a master’s in counseling and victim
+advocacy.
+Sharon: Thank you Darcy. I am very pleased to have been
+invited.
++6
+Darcy: (Looking around total group, smiling) I have also made
+—10
+a list of topics suggested in Mann and Blakeman’s book
+Safe Homes, Safe Neighborhoods on personal safety in the
+—1, +10
+neighborhood. Our basic plan this morning is to generate
+information for a personal safety tips brochure that we
+will stuff in all community mailboxes and that Sharon
+—10, +10
+will distribute through the Victims’ Advocacy Center on
+a
+campus. I think we should begin with the issue of safety
++10
+in the home since we are having such problems with
+robberies.
+Ben: | think that street safety is more problematic here, so...
+=
+Darcy: (Interrupting Ben) That’s a very good idea, Ben, and we
++10, —-3
+should get to street safety as well.
++4
+(Darcy remains quiet, looking around room for other suggestions
+from group.)
+Sharon: We should perhaps discuss safety in parking lots on
+campus and at the mall. There are several strategies we
+can use there to improve our chances of being safe.
+-8
+Darcy: That’s a good idea Sharon. Well that’s three good top-
+=k
+ics. Home safety, street safety, and parking lot safety. Let’s
+begin with these...
+249
+
+250
+Chapter9 Developing Instructional Materials
+and lead a small-group discussion of their own during a face-to-face session at the
+community center.
+For a school curriculum example of developing instructional materials, see
+Appendixes I, J, and K in this book.
+You have the following resource materials for devel-
+oping your instruction:
+Instructional goal
+Instructional analysis
+Performance objectives
+Sample test items
+Characteristics of the target learners
+Characteristics of the learning and performance
+contexts
+e Instructional strategy that includes prescriptions
+for the following:
+¢ Cluster and sequence of objectives
+Preinstructional activities
+Assessments to be used
+Content presentation and learning guidance
+Learner participation (practice and feedback)
+Strategies for memory and transfer skills
+Activities assigned to individual lessons
+Student groupings and media selections
+Delivery system
+Some of your resources should be kept close at
+hand while writing materials. The performance ob-
+jectives in the design evaluation chart (see Tables 7.2
+and 7.3 and Figure 7.1 on pages 148 and 150) will
+help ensure congruence between the instruction cre-
+ated and the objective. Other critical resources include
+the learner analysis, the context analysis, and the in-
+structional strategy documents. Constant reference to
+these documents while you work will keep your ef-
+forts targeted and help avoid introducing interesting—
+but extraneous—information. Focus carefully on the
+conditions specified in the objectives as well as the
+characteristics and special needs of the learners.
+When you complete this phase of the instructional
+design, you should have a draft set of instructional ma-
+terials, draft assessments, and a draft instructor’s
+manual. Do not feel that any materials you develop on
+the first attempt will stand for all time. It is extremely
+important to consider the materials you develop as
+draft copies and expect review and revision based
+on feedback from learners, instructors, and subject-
+matter experts. You should not begin any elaborate and
+expensive production procedures and should instead
+rely on crude pictures or clip art rather than finished
+artwork, storyboards and “desktop” videos rather than
+studio-produced tapes, and PowerPoint rather than
+complex multimedia. Delay any expensive mediated
+materials until you have completed at least one revi-
+sion of your instruction.
+You can be assured that no matter how humble
+your materials at this point, there will be associated
+costs that should be minimized until the needed data
+is available to make correct decisions about the final
+version. We will have more to say about this in suc-
+ceeding chapters.
+RUBRIC FOR EVALUATING [INSTRUCTIONAL MATERIALS
+Criteria for evaluating instructional materials are included in the following rubric. This checklist is a useful job
+aid to evaluate the completed materials developed during this course. Despite the draft stage of your materials,
+the last section on technical criteria will be useful for selecting existing instructional materials.
+Designer note: If an element is not relevant for your project, mark NA in the No column.
+No
+Some _ Yes
+. Authoritative?
+. Accurate?
+. Current?
+aoumnh
+WN
+Re
+A. Goal-Centered Criteria
+Are the instructional materials:
+. Congruent with the terminal and performance objectives?
+. Adequate in content coverage and completeness?
+. Objective in presentations (lack of content bias)?
+
+Practice
+251
+No
+Some _ Yes
+B. Learner-Centered Criteria
+Are the instructional materials appropriate for learners’:
+1. Vocabulary?
+2. Developmental level (complexity)?
+3. Background, experience, environment?
+4. Experiences with testing formats and equipment?
+5. Motivation and interest?
+6. Cultural, racial, gender needs (lack bias)?
+C. Learning-Centered Criteria
+Do the materials include:
+. Preinstructional materials?
+. Appropriate content sequencing?
+. Presentations that are complete, current, and tailored for learners?
+. Practice exercises that are congruent with the goal?
+. Adequate and supportive feedback?
+. Appropriate assessments?
+. Appropriate sequence and chunk size?
+NON
+WD
+re
+D. Context-Centered Criteria
+Are/do the instructional materials:
+1. Authentic for the learning and performance sites?
+2. Feasible for the learning and performance sites?
+3. Require additional equipment/tools?
+4, Have congruent technical qualities for planned site (facilities/delivery system)?
+5. Have adequate resources (time, budget, personnel availability and skills)?
+E. Technical Criteria
+Do the instructional materials have appropriate:
+1. Delivery system and media for the nature of objectives?
+2. Packaging?
+3. Graphic design and topography?
+4. Durability?
+5. Legibility?
+6. Audio and video quality?
+7. Interface design?
+8. Navigation?
+9. Functionality?
+10. Other?
+PS
+rd
+|
+|
+|
+|
+PRACTICE
+1. What are the three major components of an in-
+Designers use five families of criteria to evaluate
+structional package?
+existing instructional materials. Match each of the
+2. What types of learning components would you
+following criteria with its family by placing the letter
+be most likely to include in the instructional
+of the family in the space before each criterion.
+materials?
+a. Goal-centered criteria
+b. Learner-centered criteria
+3. What would you be likely to include in the in-
+structor’s guide portion of course management
+Rete eee oh ig
+:
+;
+d. Context-centered criteria
+information?
+‘
+Ptr
+j
+‘
+e. Technical criteria
+4. Number the following materials showing your
+5.S
+ee
+r
+preferred order of development: () instructional
+certs
+epee ied
+materials, () assessments, and () instructor’s
+______
+6. Complexity of vocabulary
+guide. (There is no set answer to this question,
+7. Congruence with subordinate skills
+but with your developmental project in mind, it
+is time to give the developmental procedure some
+Soe.
+2
+thought. This will enable you to collect pertinent
+_______-«
+9. Authenticity for learning performance
+information at the proper time.)
+10. Content expert’s authority
+8. Feasibility for learning environment
+
+252
+Chapter 9 Developing Instructional Materials
+11. Navigation ease
+12. Adequacy feedback for learners
+Ly:
+Zs
+iy
+13. Audio or video quality
+14. Currency of content
+Although you are undoubtedly creating instruc-
+tional materials for your own project, it might
+be helpful for you to develop some instructional
+materials
+for the writing composition case
+study. Develop instructional materials for only
+the preinstructional activities prescribed in the
+following instructional strategy from Appendix
+F. Recall that the learning environment parts of
+the strategy were completed in Chapter 8. For
+this exercise, focus only on the writing skills
+described.
+e You are developing instruction for the sixth-
+grade target group.
+e The instruction will be delivered using an
+Internet-based instructional delivery system.
+e Students will access your instruction using
+their laptop computers.
+. Instructional materials, assessments, and course
+management information
+Instructional materials include:
+e Preinstructional activities, including objec-
+tives and review materials as well as motiva-
+tional materials and activities.
+¢ Content that must be presented to students to
+enable them to achieve your objectives, includ-
+ing examples and nonexamples of information,
+concepts, or skills that need to be learned
+¢ Participation activities that enable students to
+practice or to try out the concept or skills for
+themselves and feedback on students’ perfor-
+mance to enable reconsideration of their ideas
+or adjustment of their techniques
+e Assessments of learners’ mastery of new infor-
+mation and skills
+¢ Activities that enhance memory and transfer
+Instructors’ guide would include:
+¢ Information about the target population for
+the materials
+e Suggestions on how to adapt materials for
+older, younger, higher-achieving, or lower-
+achieving students
+Motivation: Writing Different Types of Sentences:
+A newsletter article will be used as an introduction.
+It will be on a topic of high interest to sixth graders,
+and it will contain all four sentence types to illus-
+trate variety and increasing interest in the article
+through varying sentence type.
+Objectives: Each of the four types of sentences
+in the sample story will be highlighted and de-
+scribed in the introduction. The purpose of the
+unit, learning to write stories that contain a va-
+riety of sentence types, will be included.
+Entry Skills: Since there are several entry skills
+noted in the instructional analysis, a test will be
+developed and administered to determine whether
+students have the required prerequisite skills.
+It may help you to use the script format used ear-
+lier to develop your material. Simply divide a sheet of
+paper into three sections and label each component
+and objective as you work. This format will help keep
+you on track. Of course you would not use this for-
+mat when field-testing your own instruction. The first
+two columns would be omitted.
+e Overview of the content
+e Intended learning outcomes of the instruction
+e Suggestions for using the materials in a certain
+context or sequence
+e Suggestions for a constructivist learning envi-
+ronment when appropriate (goals, learners,
+contexts, resources)
+e Suggestions for materials management for
+individualized learning, small-group learn-
+ing, learning-center activities, or classroom
+activities
+e Retention and transfer activities
+e Tests that can be used to evaluate students’
+performance on terminal objectives
+e Evidence of the effectiveness of the materials
+when used as suggested with the intended tar-
+get populations
+¢ Suggestions for evaluating student work and
+reporting progress
+e Estimation of time required to use the materi-
+als properly
+e Equipment or additional facilities needed for
+the materials
+
+4. No rigid pattern of development exists, though
+the following order shows an example of proce-
+dure suitable for an instructional strategy, a unit
+of instruction, or whole course (subject to con-
+straints on time, materials, and resources):
+e Assessments that were probably completed in
+a previous design step and may just need final
+formatting
+e Instructional materials
+¢ Course management information including
+the instructor’s guide and other information
+for implementing distance learning and self-
+paced instructional programs
+= Fal
+6. b
+7. a
+8. d
+9.d
+10. a
+i
+References and Recommended Readings
+253
+LAG
+13. e
+14. a
+15. See the preinstructional materials in Appendix I.
+Notice the use of peer teachers to present the in-
+formation and guide students through the infor-
+mation. They represent a purposeful attempt to
+balance gender and culture for the students. In
+addition
+to these preinstructional materials,
+readers will want to review the other instruc-
+tional materials developed for the case study in
+Appendixes K and L. It would be good to com-
+pare the materials illustrated in Appendixes I, J,
+and K with the instructional
+strategies in
+Appendixes F, G, and H. Readers should imag-
+ine the additional benefits of placing these ma-
+terials on the web site. The additional space,
+color, highlighting, and navigation
+in that
+medium increase the attractiveness and clarity of
+these materials many times over.
+REFERENCES AND RECOMMENDED READINGS
+Aldrich, C. (2005). Learning by doing: A comprehensive
+guide to simulations, computer games, and pedagogy in
+e-learning and other educational experiences. San
+Francisco: Jossey-Bass. Integrates content, simulations,
+games, and pedagogy.
+Barron, A., Ivers, K., Lilavois, N., & Wells, J. (2006).
+Technologies for education: A practical guide (5th ed.).
+Englewood, CO: Libraries Unlimited. A survey of tech-
+nologies for use in educational settings with guidance
+for effective utilization.
+Berg, G. A. (2003). Knowledge medium: Designing effective
+computer-based learning environments. Hershey, PA: IGI
+Publishing. Includes theory and practices, media the-
+ory, and film criticism.
+Brill, J. M., Bishop, M. J., & Walker, A. E. (2006). The
+competencies and characteristics required of an effec-
+tive project manager: A web-based Delphi study.
+Educational Technology Research and Development
+48(2), 115-140.
+Churchill, D. (2007). Towards a useful classification of
+learning objects. Educational Technology Research and
+Development, 55(5), 479-497.
+Clark, R. C., & Mayer, R. E. (2007). E-learning and the sci-
+ence of instruction: Proven guidelines for consumers and de-
+_ signers
+of multimedia learning (2nd ed.). San Francisco:
+Pfeiffer. E-learning in training and development settings.
+Driscoll, M. (2002). How to design self-directed and distance
+learning. San Francisco: Pfeiffer. Multimedia design
+based on a systematic ID process.
+Driscoll, M. (2005). Advanced web-based training strate-
+gies: Unlocking instructionally sound online learning.
+San Francisco: John Wiley & Sons.
+Educational Technology Magazine, 46(1). (2006). Special
+issue on learning objects.
+Educational Technology Magazine, 47(1). (2007). Special
+issue on the role of pedagogical agents in providing
+learning guidance. Pedagogical agents are the interface
+animations that come to life on the screen and provide
+information, suggestions, and guidance, or “peer bud-
+dies” that interact with the user in intelligent tutoring
+systems, or the interactive avatars in role playing
+games.
+Fenrich, P. (2005). Creating instructional multimedia so-
+lutions: Practical guidelines for the real world. Hershey,
+PA: Information Science Publishing. Includes informa-
+tion on design teams, authoring tools, and digital me-
+dia development.
+Fleming, M., & Levie, W. H. (Eds.). (1993). Instructional
+message design. Englewood Cliffs, NJ: Educational
+Technology Publications. Excellent chapters on con-
+cept learning, problem solving, psychomotor skills, at-
+titude change, and motivation.
+
+254
+Chapter9 Developing Instructional Materials
+Gibbons, A. S., & Fairweather, P. G. (1999). Computer-
+based instruction: Design and development. Englewood
+Cliffs, NJ: Educational Technology. Authoring tools, in-
+terface design, and message design for delivering in-
+struction by computer or web.
+Greer, M. (1992). ID project management: Tools and tech-
+niques for instructional
+designers and developers.
+Englewood
+Cliffs,
+NJ:
+Educational
+Technology
+Publications. Good guide to ID team organization and
+management with chapters on creating and testing
+rough draft materials.
+Gustafson, K. L., & Brance, R. M. (1997). Revisioning
+models of instructional development. Educational
+Technology Research and Development, 45(3), 73-89.
+This article includes commentaries on electronic per-
+formance support systems and rapid prototyping.
+Hannafin, M. J., & Peck, K. L. (1988). The design, devel-
+opment, and evaluation of instructional software. New
+York: Macmillan. This older text is still an excellent
+source for process of developing computer-based ma-
+terials from instructional strategy prescriptions.
+Hew, K. F.,, & Brush, T. (2007). Integrating technology into
+K-12 teaching and learning: Current knowledge gaps
+and recommendations for future research. Educational
+Technology Research and Development, 55(3), 223-252.
+Horton, W. (2000). Designing web-based training: How to
+teach anyone anything anywhere anytime. New York:
+John Wiley & Sons.
+Islam, K. A. (2007). Podcasting 101 for training and devel-
+opment: Challenges, opportunities, and solutions. San
+Francisco: Pfeiffer.
+Ivers, K. S., & Barron, A. E. (2002). Multimedia projects
+in education: Designing, producing, and assessing.
+Westport, CT: Libraries Unlimited. Focus on student
+and teacher multimedia production in PK-12 settings.
+Jonassen, D. H. (Ed.). (1982). The technology of text (Vol. 1).
+Englewood
+Cliffs,
+NJ:
+Educational
+Technology
+Publications. Principles for designing and displaying
+text.
+Jonassen, D. H. (Ed.). (1985). The technology of text (Vol.
+II). Englewood Cliffs, NJ: Educational Technology
+Publications. Special issue to examine theory, research,
+and practice on the design of instructional text.
+Jonassen, D. H. (1996). Computers in the classroom.
+Englewood Cliffs, NJ: Merrill/Prentice Hall.
+Jonassen, D. H., Peck, K. L., & Wilson, B. G. (1999).
+Learning with technology: A constructivist perspective.
+Upper Saddle River, NJ: Merrill/Prentice
+Hall.
+Focuses on the use of technology for engaging
+students in meaningful learning rather than the use
+of technology to deliver instructional content to
+learners.
+Jones, T. S., & Richey, R. C. (2000). Rapid prototyping
+methodology
+in action.
+Educational
+Technology
+Research and Development 48(2), 63-80.
+Lee, W. W., & Owens, D. L. (2004). Multimedia-based in-
+structional design: Computer-based training; web-based
+training; distance broadcast training; performance-based
+solutions (2nd ed.). San Francisco: Pfeiffer.
+Mann, S., & Blakeman, M. C. (1993). Safe homes, safe
+neighborhoods: Stopping crime where you live. Berkeley:
+Nolo Press.
+McConnell, D. (2000). Implementing computer supported
+cooperative learning. London: Kogan Page. Useful cov-
+erage of group work and computer conferencing in dis-
+tance education.
+Morrison, G. R., & Lowther, D. L. (2002). Integrating com-
+puter technology into the classroom (2nd ed.). Upper
+Saddle River, NJ: Merrill/Prentice Hall.
+Newby, T. J., Stepich, D. A., Lehman, J. D., & Russell,
+J. D. (2005). Instructional technology for teaching and
+learning (3rd ed.). Englewood Cliffs, NJ: Merrill/
+Prentice Hall. Focus on integrating instruction and
+technology for the classroom, including planning and
+developing instruction, grouping learners, selecting de-
+livery formats including distance learning, managing,
+and evaluating instruction.
+Rothwell, W. J., & Kazanas, H. C. (2004). Mastering the
+instructional design process: A systematic approach. San
+Francisco: Jossey-Bass. Part 5 of the book is a sequence
+of chapters on managing ID projects.
+Santos, S. A. (2006). Relationships between learning
+styles
+and
+online
+learning:
+Myth
+or
+reality?
+Performance Improvement Quarterly, 19(3), 73-88.
+The paper concludes that a student’s preferred way of
+learning does not relate to their success in online learn-
+ing, and using learning-style instruments to develop
+online accommodations or to advise students on tak-
+ing online courses is not recommended.
+Simpson, O. (2003). Student retention in online, open, and
+distance learning. London: Kogan Page.
+Sinclair, J. T., Sinclair, L. W., & Lansing, J. G. (2002).
+Creating web-based training: A step-by-step guide to de-
+signing effective e-learning. New York: AMACOM
+Books. Guide to managing web-based training projects
+using proprietary authoring programs in high-budget
+training and development settings.
+Slatkin, E. (1991). How to write a manual. Berkeley, CA:
+Ten Speed Press. This booklet is old but still available
+and provides good suggestions for writing and format-
+ting information.
+Smaldino, S. E., Lowther, D. L., & Russell, J. D. (2007).
+Instructional technology and media for learning (9th ed.).
+Upper Saddle River, NJ: Merrill/Prentice Hall. This
+standard reference in educational technology now in-
+cludes consideration of all current instructional strate-
+gies and media.
+Smith, P. J. (2007). Workplace learning and flexible deliv-
+ery. Review of Educational Research, (73) 1, 53-88. This
+review organizes research around cognitive conceptu-
+alizations of workplace learning and addresses the chal-
+lenges of delivering flexible learning programs therein.
+Tomei, L. A. (Ed.). (2007). Online and distance learn-
+ing: Concepts, methodologies, tools, and applications
+
+References and Recommended Readings
+255
+(Vols. 1-6). Hershey, PA: IGI Publishing. This six-
+Zettle, H. (2006). Television production handbook (9th ed.).
+volume set is a compilation of articles, research reports,
+Belmont, CA: Wadsworth. This edition of the standard
+case studies on web-based learning. The set is expen-
+in TV production includes the latest in analog and dig-
+sive and targeted for libraries and information centers.
+ital technologies.
+
+Conduct
+Instructional
+Analysis
+Identify
+Instructional
+Goal(s)
+Analyze
+Learners and
+Contexts
+objectives
+Write
+Performance
+Objectives
+Revise
+Instruction
+esis Aiateeaiame
+Y
+Develop
+Assessment
+Instruments
+poo
+eee
+» Describe the purposes for and various stages of formative evaluation of instructor-
+developed materials, instructor-selected materials, and instructor-presented instruction.
+» Describe the instruments used in a formative evaluation.
+» Develop an appropriate formative evaluation plan and construct instruments for a set of
+instructional materials or an instructor presentation.
+> Collect data according to a formative evaluation plan for a given set of instructional materi-
+als or instructor presentation.
+=
+
+>
+Designing and Conducting
+Formative Evaluations
+Y
+Y
+Design and
+Develop
+peeny
+Conduct
+Instructional
+ae nee
+| See
+Formative
+Strategy
+nSErSEEEnNS,
+|
+Evaluation
+Materials
+|
+'
+of Instruction
+———
+Design and
+Conduct
+Summative
+Evaluation
+'
+Annee naan enna hn Ane nen RAnn tan ens an Aerne nena
+na nanan naan ene nentan anne ne nnn nee nane nen anewnaneneaseneaeenesennennnennanent
+ee
+Background
+f you had been developing instructional materials forty years ago, it is likely that
+your initial draft, or perhaps a revised draft, of those materials would have been
+put into final production and distributed to the target population. The almost certain
+problems that would occur due to the limited effectiveness of first draft instructional
+materials would have probably been blamed on poor teaching and poor learning when,
+in fact, the materials were not sufficient to support the instructional effort.
+The problem of untested materials was magnified in the 1960s with the advent of
+large curriculum development projects. At that time the concept of evaluation tended
+to be defined as a comparison of the effectiveness of an innovation with other exist-
+ing products. When such studies were carried out, researchers often found a relatively
+low level of student achievement with the new curriculum materials. In reviewing this
+situation, Cronbach (1975) and Scriven, Tyler, and Gagné (1967) concluded that
+we must expand our concept of evaluation to what has come to be called formative
+evaluation—the collection of data and information during the development of in-
+struction that can be used to improve the effectiveness of the instruction.
+Studies have shown that thousands of the instructional products sold in the United
+States each year have not been evaluated with learners and revised prior to distribu-
+tion. Other studies have demonstrated that simply trying out materials with a single
+learner and revising the materials on the basis of that data can make a significant
+257
+
+258
+Chapter10 Designing and Conducting Formative Evaluations
+difference in the effectiveness of materials. This component of the instructional de-
+sign model therefore emphasizes the necessity of gathering data from members of the
+target population about the use and effectiveness of materials and using that infor-
+mation to make the materials even more effective.
+You should note that all of the design and development steps in the instructional
+design process are based on theory, research, and some common sense. At this point,
+you are about to become an evaluator as you collect data about the effectiveness of
+your own instructional materials. By following the instructional design model, you
+hope you have generated instructional materials that will produce significant achieve-
+ment for learners who initially cannot perform your terminal objective. You are now
+at the point of testing that assumption.
+Formative evaluation was originally used as a process to improve instruction after
+the first draft of instruction was developed. Experienced designers, however, found
+that it was better to try out earlier components of the design process, thereby avoid-
+ing a lot of problems that would otherwise not be discovered until after the draft of
+the instruction was complete.
+Recall we suggested that during the context analysis you use your instructional
+analysis to explain what you will be teaching to some learners from the target popu-
+lation. We also suggested a similar approach when you completed your instructional
+strategy—that you use it to “teach” some learners in an attempt to find the problems
+in the strategy prior to its use as a guide for developing the instruction. Both of these
+procedures can be referred to as formative evaluations in that you are gathering in-
+formation from learners in order to revise the materials before proceeding with the
+design process. Now you will be doing the same thing, in a more systematic manner,
+with the instruction that you have developed.
+A rather arbitrary division of content has been made between this chapter and
+the next. We typically think about formative evaluation and revision of instructional
+materials as one major step. For the sake of clarity and to emphasize the importance
+of reexamining the whole instructional design process when instructional materials
+are to be revised, we have separated the design and conduct of the formative evalua-
+tion study from the process of revising the instructional materials.
+In this chapter we will discuss how to apply formative evaluation techniques to
+newly developed materials, to selected and adapted materials, to instructor-delivered
+instruction, and to combinations of these three presentation modes. We will also show
+how to apply these techniques to instructional procedures as well as to instructional
+materials to ensure that instruction, regardless of the presentation mode, is properly
+implemented and managed.
+Concepts
+he major concept underlying this chapter is formative evaluation, which is the
+process designers use to obtain data for revising their instruction to make it more
+efficient and effective. The emphasis in formative evaluation is on the collection and
+analysis of data and the revision of the instruction. When a final version of the in-
+struction is produced, other evaluators may collect data to determine its effectiveness.
+This latter type of evaluation is often referred to as summative evaluation. It is sum-
+mative in that the instruction is now in its final form, and it is appropriate to com-
+pare it with other similar forms of instruction.
+There are three basic phases of formative evaluation. First in one-to-one or clin-
+ical evaluation, the designer works with individual learners to obtain data
+to revise
+the materials. The second stage of formative evaluation is a small-group evaluation.
+A group of eight to twenty learners representative of the target population study the
+materials on their own and are tested to collect the required data. The third stage of
+formative evaluation is usually a field trial. The number of learners is not of particular
+consequence; often thirty are sufficient. The emphasis in the field trial is on testing
+
+Concepts
+259
+procedures required for installing the instruction in a situation as close to the “real
+world” as possible. The three phases of formative evaluation are typically preceded
+by the review of instruction by interested specialists who are not directly involved in
+the instructional development project but have relevant expertise.
+Formative Evaluation Designs
+What frame of reference can you use to design the formative evaluation? Keeping in
+mind the purpose of formative evaluation is to pinpoint specific errors in the mate-
+rials in order to correct them, the evaluation design—including instruments, proce-
+dures, and personnel—needs to yield information about the location of and the
+reasons for any problems. Focusing the design only on the goals and objectives of the
+instruction would be too limited. Data on learners’ achievement of goals and objec-
+tives would be insufficient, though important, because these data will only provide
+information about where errors occur rather than why they occur. Similarly, a shot-
+gun approach to the collection of data would also be inappropriate. Although collecting
+data on everything you can imagine will produce a variety of information, it may yield
+some data that are irrelevant and incomplete.
+Perhaps the best anchor or framework for the design of the formative evaluation
+is the instructional strategy. Since the strategy was the foundation for creating the ma-
+terials, it is likely to hold the key to the nature of errors you made in producing them.
+Using the instructional strategy as the frame of reference for developing evaluation in-
+struments and procedures should help you avoid designing a formative evaluation that
+is either too narrowly focused or too broad.
+One way the instructional strategy can be used to aid the design of the formative
+evaluation is to create a matrix that lists the components of the instructional strategy
+along one side and the major categories of questions about the instruction along the
+other. In the intersecting boxes of the component-by-question matrix, you can gen-
+erate questions that should be answered in the evaluation related to each area and
+component. Using these questions, you can then plan the appropriate instruments and
+procedures to use and the appropriate audiences to provide the information.
+The different components of the strategy should be quite familiar to you by now.
+What general questions should be asked about each component of the materials?
+Although there are undoubtedly unique questions for a given set of materials, the five
+following areas of questions directly related to the decisions you made while devel-
+oping the materials would be appropriate for all materials.
+1. Are the materials appropriate for the type of learning outcome? Specific prescrip-
+tions for the development of materials were made based on whether the objectives
+were intellectual or motor skills, attitudes, or verbal information. You should be con-
+cerned whether the materials you produced are indeed congruent with suggestions
+for learning each type of capability. The best evaluator of this aspect of the mate-
+rials would undoubtedly be an expert in the type of learning involved.
+2. Do the materials include adequate instruction on the subordinate skills, and are
+these skills sequenced and clustered logically? The best evaluator for this area of
+questions would be an expert in the content area.
+3. Are the materials clear and readily understood by representative members of the
+target group? Obviously, only members of the target group can answer these ques-
+tions. Instructors familiar with target learners may provide you with preliminary
+information, but only learners can ultimately judge the clarity of the materials.
+4. What is the motivational value of the materials? Do learners find the materials
+relevant to their needs and interests? Are they confident as they work through
+the materials? Are they satisfied with what they have learned? Again, the most
+appropriate judges of these aspects of the materials are representative members
+of the target group.
+5. Can the materials be managed efficiently in the manner they are mediated? Both
+target learners and instructors would be appropriate to answer these questions.
+
+260
+cChapter10 Designing and Conducting Formative Evaluations
+Table 10.1 contains an example of the suggested framework for designing the
+formative evaluation. Using such a framework will help ensure that you include
+relevant questions about different components of the materials and that appropriate
+groups and individuals are included.
+Notice the two rows at the bottom of the matrix. The first indicates the individ-
+uals or groups most appropriate for evaluating each aspect of the materials. The sec-
+ond provides a reminder that you must consider how to gather each type of
+information needed from the evaluators. You may want to create a checklist or list of
+questions to accompany the materials for soliciting information from the specialists
+you choose. You may also want to interview them to determine why they believe par-
+ticular parts of the material are inadequate and to obtain their suggestions about how
+the materials might be improved.
+In designing instrumentation for gathering information from learners, you must
+consider the phase (i.e., one-to-one, small-group, and field trial), the setting (learn-
+ing or performance context), and the nature of the information you are gathering.
+In the one-to-one evaluations, the materials themselves make up one instrument.
+You will want learners to circle words or sentences and to write comments directly
+in the materials. The questions included in the intersecting blocks of the matrix
+should help you develop other instruments such as checklists to guide your obser-
+vations and questions to include in your interviews and questionnaires. It is im-
+portant to note that although different areas of questions about the materials are
+described separately here, it does not mean to imply that they must be on separate
+instruments. The instruments you produce should be efficient in gathering infor-
+mation from participants.
+table
+Example Framework for Designing a Formative Evaluation
+10.1
+Main Areas of Questions about Materials
+MAIN COMPONENTS
+TYPE OF
+OF MATERIALS
+LEARNING
+CONTENT
+CLARITY
+MOTIVATION
+MANAGEMENT
+Preinstructional
+Initial motivation
+Objectives
+Entry skills
+Presentation
+Sequence
+Size of unit
+Content
+Examples
+Participation
+Practice
+Feedback
+Assessment
+Pretests
+Posttests
+Performance
+context
+Who judges?
+‘
+Learning
+Content
+‘Target
+Target
+Target
+Specialists
+Expert
+Learners
+Learners
+Learners/
+Instructors
+How are data
+Checklist | Checklist
+Observations
+Observations
+Observations
+gathered?
+Interview
+Interview
+Interviews
+Interviews
+Interviews
+Tests
+Surveys
+Materials
+
+Concepts
+261
+At a minimum, the types of data you will probably want to collect include the
+following:
+e Reactions of the subject-matter expert. It is the responsibility of this person to
+verify that the content of the module is accurate and current.
+¢ Reactions of a manager or supervisor who has observed the learner using the skills
+in the performance context.
+e Test data collected on entry skills tests, pretests, and posttests.
+¢ Comments or notations made by learners to you or marked on the instructional
+materials about difficulties encountered at particular points in the materials.
+e Data collected on attitude questionnaires and/or debriefing comments in which
+learners reveal their overall reactions to the instruction and their perceptions
+of where difficulties lie with the materials and the instructional procedures in
+general.
+e The time required for learners to complete various components of the instruction.
+In the following sections the roles of subject matter, learning, and learner spe-
+cialists in formative evaluation are described. The three learner-oriented phases of
+formative evaluation are then elaborated.
+Role of Subject-Matter, Learning, and Learner Specialists
+in Formative Evaluation
+Although the formative evaluation process focuses on the acquisition of data from
+learners, it is also important to have the instruction reviewed by specialists. It is as-
+sumed that the designer is knowledgeable about the content area or is working with
+a content specialist and is also knowledgeable about the target population. Still, there
+are several good reasons to have the instruction reviewed by outside specialists.
+When the first draft of the instruction has been written, designers appear to ex-
+perience a “forest and trees” problem. They have seen so much that they cannot see
+anything; it is invaluable to the designer to get others to review what has been de-
+veloped. A type of reviewer outside the project who has special expertise in the con-
+tent area of the instruction, called a subject-matter expert (SME), should comment
+on the accuracy and currency of the instruction. Although many suggestions for im-
+provement may be received, the designer should give considerable thought before mak-
+ing any changes that are counter to the instructional strategy already developed.
+Another type of reviewer is a specialist in the type of learning outcome involved. A
+colleague familiar with the suggestions for instruction related to the type of learning
+might be able to critique your instructional strategy related to what is known about
+enhancing that particular type of learning.
+It is also helpful to share the first draft of the instruction with a person who is
+familiar with the target population—a person who can look at the instruction through
+the target population’s eyes and react. This specialist may be able to provide insights
+into the appropriateness of the material for the eventual performance context.
+The designer is not obligated to use the suggestions of these specialists. There may
+be some recommendations that the designer may want to consider after data from
+learners have been collected and summarized. At least the designer is sensitized to
+potential problems before learners become involved in the formative evaluation
+process.
+One-to-One Evaluation with Learners
+In this discussion of the three phases of formative evaluation of instruction, we will
+assume that the designer has developed original instruction. In subsequent sections
+we will discuss the differences in procedures when existing materials are used or when
+instructor-led instruction has been created.
+
+262
+Chapter10 Designing and Conducting Formative Evaluations
+The purpose of the first stage of formative evaluation, the one-to-one stage, is to
+identify
+and remove the most obvious errors in the instruction and to obtain initial
+performance indications and reactions to the content by learners. During this stage
+of direct interaction between the designer and individual learners, the designer works
+individually with three or more of learners who are representative of the target
+population.
+Criteria
+During the development of the instructional strategy and the instruction
+itself, designers and developers make a myriad of translations and decisions that link
+the content, learners, instructional format, and instructional setting. The one-to-one
+trials provide designers with their first glimpse of the viability of these links and trans-
+lations from the learners’ perspective. The three main criteria and the decisions de-
+signers will make during the evaluation are as follows:
+1. Clarity: Is the message, or what is being presented, clear to individual target learners?
+2. Impact: What is the impact of the instruction on individual learner’s attitudes
+and achievement of the objectives and goals?
+3. Feasibility: How feasible is the instruction given the available resources (time/
+context)?
+The one-to-one trials help verify whether the designers’ and developers’ hunches
+were correct or reflected misconceptions of the target group.
+Selecting Learners
+One of the most critical decisions by the designer in the forma-
+tive evaluation is the selection of learners to participate in the study. This is not an ex-
+periment; there is no need for random selection of large numbers of learners. Actually,
+the designer wants to select a few learners who represent the range of ability in the
+group because prior learning or ability is usually one of the major determiners of abil-
+ity to learn new skills and information. The designer therefore selects at least one
+learner from the target population who is above average in ability (but certainly not
+the top student), one who is average, and at least one learner who is below average.
+The designer then works on an individual basis with each learner. After the initial eval-
+uations with the three learners, the designer may wish to select more learners from the
+target population to work in a one-to-one mode, although three is usually sufficient.
+The designer should be aware of learner characteristics other than ability that
+may be highly related to achievement and therefore should be systematically repre-
+sented in the formative evaluation. As noted in Chapter 5, attitudes and previous ex-
+perience can be very important, and such variables should be a consideration during
+formative evaluation. For the one-to-one phase of the formative evaluation, the de-
+signer may wish to select one learner with a very positive attitude toward that which
+is being taught, one who is neutral, and one who is negative. Likewise, if experience
+on the job is an important factor, select someone who has been on the job ten or more
+years, one who has been there two to five years, and someone who has been there for
+less than a year. The point is that ability might not be the only critical factor in se-
+lecting learners for a formative evaluation. The designer will have to make this deci-
+sion for each particular instructional design situation.
+Data Collection
+‘The three main criteria and the decisions to be made during one-
+to-one trials help evaluators focus on the kinds of information that would be useful.
+Table 10.2 contains the types of information that can be obtained for comparisons
+with clarity, impact, and feasibility criteria. The lists in each criterion category are
+intended to be illustrative rather than exhaustive because the degree of relevance of
+each kind of information may differ by learner maturity, instructional content, and
+delivery method.
+For clarity of
+instruction,
+there are three main categories of illuminating
+information—message, links, and procedures. The first category, message, relates to how
+clear the basic message is to the learner determined by such factors as vocabulary,
+
+table
+at a
+Formative Evaluation Criteria for One-to-One Trials and the Types
+of Information for Each Criterion
+Criteria
+MESSAGE
+LINKS
+PROCEDURES
+Clarity of
+¢ Vocabulary level
+* Contexts
+¢ Sequence
+Instruction
+¢ Sentence complexity
+¢ Examples
+¢ Segment size
+¢ Message complexity
+¢ Analogies
+e Transition
+¢ Introductions
+¢ Illustrations
+¢ Pace
+¢ Elaborations
+¢ Demonstrations
+¢ Variation
+* Conclusions
+¢ Reviews
+¢ Transitions
+¢ Summaries
+ATTITUDES
+ACHIEVEMENT
+Impact on
+* Utility of the information — ¢ Clarity of directions
+Learner
+and skills (relevance)
+and items for posttests
+© How easy/difficult the
+¢ Scores on posttests
+information and skills
+are to learn (confidence)
+¢ Satisfaction with skills
+learned
+LEARNER
+RESOURCES
+Feasibility
+¢ Maturity
+¢ Time
+© Independence
+¢ Equipment
+* Motivation
+¢ Environment
+sentence complexity, and message structures. Regardless of whether the learner reads,
+hears, or sees the message, he or she must be able to follow it. The second category,
+links, refers to how the basic message is tailored for the learner, including contexts, ex-
+amples, analogies, illustrations, demonstrations, and so forth. When these links are also
+unfamiliar to the learner, the basic message will undoubtedly be more complex. The
+third area, procedures, refers to characteristics of the instruction such as the sequence,
+the size of segment presented, the transition between segments, the pace, and the vari-
+ation built into the presentation. The clarity of instruction may change for the learner
+when any one of these elements is inappropriate for her or him. The instruction can
+be so slow and iterative that the learner loses interest, or it can proceed so quickly that
+comprehension becomes difficult.
+Descriptive information rather than quantitative data will probably yield the best
+information about clarity for revising the instruction. If the instruction is delivered
+through print, whether on paper or on a computer screen, the learner can be directed
+to underline or highlight in some way all unfamiliar words and unclear examples,
+illustrations, and paragraphs, and to mark directions within any figures or tables that
+are confusing. The learner can be directed to jot down unclear terms and note con-
+fusing material when using a video or slides or directed to stop the equipment at any
+point in order to interact with the evaluator about confusing passages or terms.
+Regardless of the delivery format during a one-to-one trial, the learner can be asked
+about the procedural characteristics of the instruction such as segment size and pace.
+Information about the procedural characteristics can also be collected by observation
+as the learner listens to the instructor, reads the material, or watches a screen. Such
+observations can help the evaluator determine whether anxiousness, boredom, fatigue,
+or all three conditions become apparent at different points in the instruction.
+The second criterion in Table 10.2, impact on learner, relates to the learner’s at-
+titudes about the instruction and her or his achievement on specific objectives. The
+evaluator needs to determine whether the learner perceives the instruction as being
+(1) personally relevant to her or him, (2) accomplishable with reasonable effort, and
+Concepts
+263
+
+264
+Chapter10 Designing and Conducting Formative Evaluations
+(3) interesting and satisfying to experience. Related to achievement, posttests will help
+determine whether the individual can recall the information and perform the tasks.
+The format of these achievement measures will differ depending on the instructional
+delivery medium. Questions or directions for performance can be presented orally by
+the instructor. Learners can be asked to respond (1) using paper and pencil or key-
+board, (2) orally in response to the instructor’s questions, or (3) by developing or per-
+forming something requested.
+The third criterion in Table 10.2, feasibility, relates to management-oriented con-
+siderations that can be examined during the one-to-one trial, including the capabil-
+ity of the learner, the instructional medium, and the instructional environment.
+Examples of questions of interest include the following: (1) How will the maturity,
+independence, and motivation of the learner influence the general amount of time re-
+quired to complete the instruction? (2) Can learners such as this one operate or eas-
+ily learn to operate any specialized equipment required? (3) Is the learner
+comfortable in this environment? and (4) Is the cost of delivering this instruction rea-
+sonable given the time requirements?
+Procedures
+‘The typical procedure in a one-to-one evaluation is to explain to the
+learner that a new set of instructional materials has been designed and that you would
+like his or her reaction to them. You should say that any mistakes that learners might
+make are probably due to deficiencies in the material and not theirs. Encourage the
+learners to be relaxed and to talk about the materials. You should have the learners
+not only go through the instructional materials but also have them take the test(s)
+provided with the materials. You might also note the amount of time it takes a learner
+to complete the material.
+Instructional designers have found this process invaluable in preparing materials.
+When learners use the materials in this manner, they find typographical errors, omis-
+sions of content, missing pages, graphs that are improperly labeled, inappropriate links
+in their web pages, and other kinds of mechanical difficulties that inevitably occur.
+Learners often are able to describe difficulties that they have with the learning sequence
+and the concepts being taught. They can critique the tests in terms of whether they
+think they measure your objectives. You can use all of this information to revise your
+materials and tests and correct relatively gross problems as well as small errors.
+In contrast to the earlier stages of instructional design, which emphasize the an-
+alytical skills of the designer, the first critical hallmark of the one-to-one formative
+evaluation is its almost total dependence on the ability of the designer to establish rap-
+port with the learner and then to interact effectively. The learner has typically never
+been asked to critique instruction; the assumption has been made that if learning does
+not occur, it is the student’s fault. Learners must be convinced that it is legitimate to
+be critical of what is presented to them. This is sometimes particularly difficult for
+the young person who is being asked to criticize an authority figure. The designer
+should establish an atmosphere of acceptance and support for any negative comments
+from the learner.
+The second critical hallmark of the one-to-one approach is that it is an interactive
+process. The power of the process is greatly diminished when the designer hands the
+instruction to the learner and says, “Here, read this and let me know whether you
+have any problems.” Sitting diagonally beside the learner, the designer should read
+(silently) with the learner and, at predetermined points, discuss with the learner what
+has been presented in the materials. The dialogue may focus on the answers to prac-
+tice questions or may be a consideration of special points made in the content pre-
+sentation. Before each one-to-one session, the designer should formulate. a strategy
+about how the interaction will take place and how the learner will know when it is
+appropriate to talk with the evaluator.
+It is clear that a one-to-one session can take place with only one learner at a time.
+It is simply not feasible to do the process with two or more learners. As the designer
+proceeds with the evaluation, it is necessary to note the comments and suggestions
+
+made by the learner as well as any alternative explanations made by the designer that
+seem effective. These can be noted on one copy of the instruction, or a tape recorder
+can be used during the session, to which students seem to adapt quite readily.
+Assessments and Questionnaires
+After the students in the one-to-one trials have
+completed the instruction, they should review the posttest and attitude questionnaire
+in the same fashion. After each item or step in the assessment, ask the learners why
+they made the particular responses that they did. This will help you spot not only mis-
+takes but also the reasons for the mistakes, which can be quite helpful during the re-
+vision process. You will also find that some test items that appear to be perfectly clear
+to you will be totally misinterpreted by the learner. If these faulty items remain in the
+assessment for the small-group evaluation, there will be major problems in deter-
+mining whether only those items or the instruction is defective. Exert as much care
+in evaluating your assessment instruments as you do the instruction itself.
+Test directions and rubrics to evaluate performances and products should also be
+formatively evaluated before they are actually used to evaluate examinees’ work. Just
+as with paper and pencil tests, you must ensure that the directions are clear to the
+learner and that learners can follow the instructions to produce the anticipated per-
+formance or product.
+You must also evaluate the utility of the evaluation instrument, particularly the
+following elements: (1) the observability of each of the elements to be judged, (2) the
+clarity of the manner in which they are paraphrased, and (3) the efficiency of the se-
+quencing order. Related to the evaluator’s responding format, you should check
+whether the response categories and criteria are reasonable in terms of the number
+and type of judgments you need to make and the time available for you to observe,
+judge, and mark the judgment. If you are unable to keep up with the performer, then
+the accuracy of your judgments will be affected.
+The reliability of your judgments should be evaluated by rating the same perfor-
+mance or product two or more times with an intervening time interval. You can also
+check reliability by having two or more evaluators use the instrument to judge the
+same performance or product. When the multiple ratings obtained from a single eval-
+uator on a single product differ or the ratings of multiple evaluators differ for a sin-
+gle product, the instrument should be revised in such areas as the number of elements
+to be judged, the number of levels of judgments to be made, and the clarity of the cri-
+teria for each level. The number of elements to be observed and the number of judg-
+ment categories should be reduced to a point where consistency is obtained. This
+implies that several iterations of instrument evaluation are necessary to verify the util-
+ity of the instrument and the consistency of judgments made using it.
+Finally, you should evaluate your scoring strategy. Using the data you gather dur-
+ing the formative evaluation of the instrument, combine or summarize element-level
+scores as planned. Review these combined scores in terms of objective level and over-
+all performance. Are the scores logical and interpretable? Can they be used to evalu-
+ate particular parts of the instruction and performance? If not, then modify the rating
+and/or scoring procedure until usable data are obtained.
+LearningTime
+One design interest during one-to-one evaluation is determining the
+amount of time required for learners to complete instruction, which is a very rough
+estimate, because of the interaction between the learner and the designer. You can at-
+tempt to subtract a certain percentage of the time from the total time, but experience
+has indicated that such estimates can be quite inaccurate.
+One final comment about the one-to-one evaluation process is in order. Rarely
+are learners placed in such a vulnerable position and required to expose their igno-
+rance. Even adults must sometimes admit not knowing the meaning of a fairly com-
+mon word—they always meant to look it up in the dictionary but forgot. In the
+one-to-one stage, the designer is in control and thus has the responsibility for providing
+a comfortable working situation. Because learners may hesitate to reveal deficiencies
+Concepts
+265
+
+266
+Chapter10 Designing and Conducting Formative Evaluations
+in their current state of knowledge, every possible effort should be made to be both
+objective about the instruction and supportive of the learner. Without the learner,
+there is no formative evaluation.
+Data Interpretation
+The information on the clarity of instruction, impact on
+learner, and feasibility of instruction needs to be summarized and focused. Particular
+aspects of the instruction found to be weak can then be reconsidered in order to plan
+revisions likely to improve the instruction for similar learners. One caution about data
+interpretation from one-to-one trials is critical. Take care not to overgeneralize the
+data gathered from only one individual. Although ensuring that the participating tar-
+get learner is representative of the intended group will help ensure that reactions are
+typical of other target group members, there is no guarantee that a second target
+learner will respond in a similar manner. Differing abilities, expectations, and per-
+sonal abilities among members of the target group result in different data from each.
+Information gathered from the one-to-one trial should be viewed as a “first glimpse”
+that may or may not generalize. Gross errors in the instruction will likely become ap-
+parent during the trial and will lead to immediate, accurate revisions. Other areas of
+the instruction that are questionable may not be revised until after the instruction is
+retried with other individuals or with a small group.
+Outcomes
+The outcomes of one-to-one trials are instruction that (1) contains ap-
+propriate vocabulary, language complexity, examples, and illustrations for the par-
+ticipating learner; (2) either yields reasonable learner attitudes and achievement or
+is revised with the objective of improving learner attitudes or performance during sub-
+sequent trials; and (3) appears feasible for use with the available learners, resources,
+and setting. The instruction can be refined further using small group trials.
+In the next chapter, we will discuss how to summarize the information from the
+one-to-one trials and how to decide what revisions should be made. In this chapter,
+we will continue with our discussion of the next phase of formative evaluation, which
+takes place after the revisions from the one-to-one evaluation have been completed.
+Small-Group Evaluation
+There are two primary purposes for the small-group evaluation. The first is to deter-
+mine the effectiveness of changes made following the one-to-one evaluation and to
+identify any remaining learning problems that learners may have. The second pur-
+pose is to determine whether learners can use the instruction without interacting with
+the instructor. (At this point in our discussion, we are continuing to assume that the
+designer is creating some form of self-instructional materials.)
+CriteriaandData
+Typical measures used to evaluate instructional effectiveness include
+learner performance scores on pretests and posttests. Pretests typically encompass en-
+try skills as well as instructional objectives, and posttests measure learners’ performance
+on the subordinate and terminal objectives for the instruction. Besides learner perfor-
+mance levels, their attitudes about the instruction are obtained through an attitude ques-
+tionnaire and sometimes a follow-up interview. Information gathered about the feasibility
+of the instruction usually includes the following: (1) the time required for learners to
+complete both the instruction and the required performance measures, (2) the costs and
+viability of delivering the instruction in the intended format and environment, and (3)
+the attitudes of those implementing or managing the instruction.
+Selecting Learners
+For the small-group evaluation, you should select a group of ap-
+proximately eight to twenty learners. If the number of learners is fewer than eight,
+the data will probably not be very representative of the target population. On the other
+hand, if you obtain data on many more than twenty learners, you may find that you
+
+have more information than you need and that the data from additional learners does
+not provide a great deal of additional information.
+The selection of learners to participate in your small-group trial is important. The
+learners who evaluate the materials should be as representative of your target popula-
+tion as possible. In an ideal research setting, you would select the learners randomly,
+which would enable you to apply your findings generally to the entire target popula-
+tion. In typical school, industrial, and adult education settings, however, true random-
+ization is often impossible and perhaps not even desirable. When you cannot select your
+learners at random or when the group you have available to draw from is relatively small,
+you want to ensure that you include in your sample at least one representative of each
+type of subgroup that exists in your population, possibly including the following:
+¢ Low-, average-, and high-achieving students
+e Learners with various native languages
+e Learners who are familiar with a particular procedure (e.g., web-based instruc-
+tion) and learners who are not
+e Younger or inexperienced learners as well as more mature learners
+When your target group is homogeneous, these subgroups are not a problem. When
+the target population is made up of persons with varied skills and backgrounds, the
+designer should consider including representatives of each group in the small-group
+sample. For example, it is almost impossible to predict how a low-achieving learner
+will perform on your materials based on the efforts of a high-achieving learner. By
+selecting a representative sample, you will be able to be more insightful about changes
+you may need to make in your instruction.
+Small-group participants are sometimes a biased sample because they consist of
+people who participate more willingly than the group at large. The designer must be
+aware of this problem and obtain the most representative group possible, considering
+all the constraints usually present in obtaining participants for small-group trials. It
+is also important to note that while this stage is referred to as small-group evaluation,
+the term refers to the number of learners and not the setting in which the learners
+actually use the materials. For example, if your materials require the use of highly spe-
+cialized equipment, and you have access to only one piece of equipment, then you
+would attempt to obtain eight to twenty learners who would use your materials in an
+individualized setting. It is not necessary to get all the learners together in one room
+at one time to conduct a small-group evaluation.
+Procedures
+‘The basic procedures used in a small-group evaluation differ sharply
+from those in a one-to-one evaluation. The evaluator (or the instructor) begins by ex-
+plaining that the materials are in the formative stage of development and that it is
+necessary to obtain feedback on how they may be improved. Having said this, the in-
+structor then administers the materials in the manner in which they are intended to
+be used when they are in final form. Ifa pretest is to be used, then it should be given
+first. The instructor should intervene as little as possible in the process. Only in those
+cases when equipment fails or when a learner becomes bogged down in the learning
+process and cannot continue should the instructor intervene. Each learner’s difficulty
+and the solution should certainly be noted as part of the revision data.
+Assessments and Questionnaires
+Additional steps in small-group evaluation are the
+administration of an attitude questionnaire and, if possible, in-depth debriefings with
+some of the learners in the group. The primary purpose for obtaining learner reactions
+to the instruction is to identify, from their perceptions, weaknesses and strengths in the
+implementation of the instructional strategy. The questions should therefore reflect var-
+ious components of the strategy. The following questions would usually be appropriate:
+e Was the instruction interesting?
+¢ Did you understand what you were supposed to learn?
+Concepts
+267
+
+268
+cChapter10 Designing and Conducting Formative Evaluations
+Were the materials directly related to the objectives?
+Were sufficient practice exercises included?
+Were the practice exercises relevant?
+Did the tests really measure your knowledge of the objectives?
+Did you receive sufficient feedback on your practice exercises?
+Did you feel confident when answering questions on the tests?
+These questions might
+be included in an attitude questionnaire and then pursued
+at some depth in a discussion with learners. By using questions directed at compo-
+nents of the instructional strategy, such as those just described, it is possible to relate
+the learners’ responses directly to particular components of the instructional mate-
+rials or procedures. In the discussion with the learners after the materials have been
+completed, the instructor can ask questions about such features as the pacing, inter-
+est, and difficulty of the materials.
+Data Summary and Analysis
+Both the quantitative and descriptive information
+gathered during the trial should be summarized and analyzed. Quantitative data con-
+sist of test scores as well as time requirements and cost projections. Descriptive in-
+formation consists of comments collected from attitude questionnaires, interviews,
+or evaluator’s notes written during the trial.
+Outcomes
+The goal of the small-group trial and instructional revisions is refined
+instruction that should be effective with most target learners in the intended setting.
+Refinements required in instruction may be simple, such as changing examples and
+vocabulary in test items or increasing the amount of time allocated for study.
+Modifications might also require major changes in the instructional strategy (e.g., mo-
+tivational strategies, sequence of objectives, instructional delivery format) or in the
+nature of information presented to learners. Once instruction is adequately refined,
+the field trial can be initiated.
+In the next chapter, we will illustrate how to summarize this data and determine
+the implications they have for the revision process. In this chapter, we have focused
+our concern on the formative evaluation study and the collection of data.
+Field Trial
+In the final stage of formative evaluation the instructor attempts to use a learning con-
+text that closely resembles the intended context for the ultimate use of the instruc-
+tional materials. One purpose of this final stage of formative evaluation is to determine
+whether the changes in the instruction made after the small-group stage were effec-
+tive. Another purpose is to see whether the instruction can be used in the context for
+which it was intended—that is, is it administratively possible to use the instruction
+in its intended setting?
+In order to answer these questions, all materials, including the tests and the in-
+structor’s manual, should be revised and ready to go. If an instructor is involved in
+implementing the instruction, the designer should not play this role.
+Location of Evaluation
+In picking the site for a field evaluation, you are likely to
+encounter one of two situations. First, if the material is tried out in a class that is cur-
+rently using large-group, lockstep pacing, then using self-instructional materials may
+be a very new and different experience for the learners. It will be important to lay the
+groundwork for the new procedure by explaining to the learners how the materials
+are to be used and how they differ from their usual instruction. In all likelihood you
+will obtain an increase in interest, if not in performance, simply because of the break
+in the typical classroom instructional pattern. Second, if the materials are tried out
+in an individualized class, then it may be quite difficult to find a large enough group

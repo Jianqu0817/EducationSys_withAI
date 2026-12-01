@@ -1,0 +1,480 @@
+287
+26   The Many Faces and Uses of Assessment
+DOI: 10.4324/9781003228165-32
+BENJAMIN BLOOM AND COLLEAGUES ON DIFFERENT TYPES OF
+EVALUATION
+THE MANY FACES AND USES
+OF ASSESSMENT
+26
+
+288
+6
+Assessment
+THE MANY FACES AND USES
+OF ASSESSMENT
+26
+BOOK
+
+Handbook on formative and summative evaluation of
+student learning2
+QUOTE
+“Properly used, evaluation should enable teachers to make marked
+improvements in their students’ learning.”  3
+Why You Should Read This Book
+On August 17, 1960, five unknown musicians from Liverpool arrived
+in Hamburg to begin a 48-night gig at the Indra club, near the city’s
+Reeperbahn red-light district. The quintet – Pete Best, George Harrison,
+John Lennon, Paul McCartney, and Stuart Sutcliffe – were known as the
+Silver Beatles. They were contracted to play for four and a half hours
+each weekday night and for six hours on weekend nights for practically
+nothing.4 After the Indira closed (because of complaints about the
+noise), they moved to the Kaiserkeller and then continued to other clubs
+in the ensuing months. Their performance skills, to put it mildly, were
+rudimentary and their performances weren’t always met by positive
+reactions from the audience which at the beginning was primarily
+prostitutes and their clients, underworld types, and the people who
+inhabited the harbour city’s red light district. At one point, the club’s
+owner had to hire protection for the group on stage. Not only were their
+performance skills lacking, their repertoire was also minimal. According
+to John Lennon, to fill the sets songs lasted twenty minutes and had
+twenty solos in them. The crowd liked it as long as it was loud. The band
+and its members were being tested nightly and they were getting strong
+feedback. The owner would yell at them not to just stand there but give
+the customers a performance, and I don’t think it would be proper to
+2
+
+BLOOM, B. S., HASTINGS, J. T.,  & MADAUS, G. F. (1971). HANDBOOK ON FORMATIVE AND SUMMATIVE
+EVALUATION OF STUDENT LEARNING. MCGRAW-HILL.
+3
+IBID., P. V.
+4
+DM 30 ($7.19, £2.56 IN 1960) PER PERSON PER DAY.
+
+289
+26   The Many Faces and Uses of Assessment
+repeat what the customers said. And these daily evaluations went a
+long way towards forming the band. Paul McCartney once said that time
+in Hamburg was 800 hours in the rehearsal room which allowed the
+Beatles’ sound to develop.
+The harshness of the Hamburg music scene could have indicated to
+the Fab Four that they were bad and had failed as musicians . . . instead,
+it turns out that those conditions provided all-important feedback that
+helped shape them as a band. Had they seen it as the former, the world
+might never have known them (and with them the rest of the bands in
+the so-called British Invasion), heard their music, and experienced the
+revolution that they brought about in the music scene. Instead, the fab
+four saw their time in Hamburg as something they could use to help
+them develop. Benjamin Bloom, J. Thomas Hastings, and George Madaus
+would label the former (i.e., proof that they were bad) as summative and
+the latter (i.e., an impetus to get better) as formative evaluation. Just as
+John, Paul, George, and Ringo were a powerful force in changing music,
+Ben, Tom, and George with their Handbook on Formative and Summative
+Evaluation of Student Learning were a powerful force in changing our
+thinking about evaluation and assessment.
+Abstract of the Book
+This is a book about the “state of the art” of evaluating student learning. It
+is intended primarily for present and future classroom teachers. Properly
+used, evaluation should enable teachers to make marked improvements
+in their students’ learning. It is the improvement of student learning
+which is the central concern of this book.
+The busy teacher, responsible for large classes with a great variety
+of students, has been so concerned with the instructional process that
+he [sic] has given little time or attention to the evaluation process.
+Furthermore he has not been able to keep abreast of the growing
+literature on the art and science of evaluation. This handbook, by
+bringing together the best of evaluation techniques in general as well
+as in each of the major subject disciplines and levels of education, is
+intended to help the teacher use evaluation to improve both the teaching
+process and the learning process.
+The Book
+The year 1971 can be seen as a watershed moment in education. In
+that year, Benjamin Bloom, J. Thomas Hastings, and George Maddaus
+published their Handbook on Formative and Summative Evaluation of
+Student Learning. Of course, there were things leading up to this like
+Bloom’s 1956 the Taxonomy of Educational Objectives: The Classification of
+Taxonomies
+of educational
+objectives
+
+290
+6
+Assessment
+Educational Goals in the cognitive domain, followed by David Krathwol
+et al. in the affective domain (1964) and Elizabeth Simpson in the
+psychomotor domain (1966) or Robert Mager’s Preparing objectives for
+Programmed Instruction (1962).
+It’s impossible to go into detail for the rest of the book. We have about
+4,000 words per chapter and this handbook is 923 pages long! To this end
+we’ll just go into a few key points that we feel need to be emphasised. The
+first is that this handbook isn’t meant for linear reading (i.e., from cover
+to cover) and should be read when and where necessary. Of course, it’s a
+good idea to familiarise yourself with the basis in Part I.
+Second, the book is divided into two parts. Part I, divided into four
+sections, deals with the procedures just described in a general way
+and which all teachers are likely to encounter. The first section is on
+education and evaluation where the authors relate their philosophy of
+the shift of education from gatekeeper to developer of the individual. The
+second deals with using evaluation for making instructional decisions
+where the teacher is made aware of the different purposes of evaluation
+and how different types of evaluation instruments can be developed for
+and used in the classroom. Section 3 deals specifically with evaluation
+of cognitive and affective objectives and is organised around Bloom et
+al.’s (1956) and Krathwohl et al.’s (1964) taxonomies. The final section,
+evaluation systems, apprises the reader of how they can collaborate
+with specialists to reduce the work involved in all of this evaluation and
+improve the effectiveness of evaluation in the school.
+Part II provides readers – teachers of specific subject domains at
+specific levels – with illustrations of the procedures and techniques
+“which are likely to have the greatest practical value in each subject field
+or program” (p. 15). The second part wasn’t written by them, but rather
+by specialists from the different fields. The areas handled are preschool
+education with respect to socio-emotional, perceptual-motor, and
+cognitive development in one chapter and early language development
+in another and specific subject domains at the elementary and secondary
+school levels. The domains handled are language arts, social studies, art,
+science, mathematics, literature, writing, second language learning, and
+industrial education.
+Until this book, schools were primarily used for “selection purposes”
+while in Bloom et al.’s eyes, the primary function of the school was “the
+development of the individual” (p. 6). In their view, “the central task of
+the schools is to develop those characteristics in students that will enable
+them to live effectively in a complex society” (p. 6). Sound familiar? This
+is exactly what so-called progressive educators and 21st-century skills
+adepts are saying today, but Bloom and colleagues posed that the way to
+do this was to define the objectives clearly and behaviourally and then to
+Evaluation for
+selection
+
+291
+26   The Many Faces and Uses of Assessment
+rigorously use two types of assessment (i.e., formative and summative) to
+achieve this. Quite a difference!
+Summative evaluation is a form of assessment where the
+focus is on the outcome of a programme. The goal of this type
+of assessment is the evaluation of student learning at the end
+of a lesson, series of lessons, or a course or curriculum by
+comparing the students” results to a standard or benchmark.
+Formative evaluation encompasses a broad range of
+assessment procedures with the goal of allowing teachers
+to frequently assess both their learners’ progress and the
+effectiveness of their own practice. Teachers can and should
+use this during the learning process to modify their teaching
+and student learning activities to improve student learning.
+Formative and
+summative
+evaluation
+The authors note that education has for centuries been seen as a
+pyramid or ladder where few reach the top. As such, examinations were
+used as a way to make decisions about who is allowed to proceed to the
+next level. “As part of the process, the results of the examinations and
+teacher judgements have been turned into a grading system” with a
+“fixed curriculum, a graded set of learning tasks, and a mixed group of
+learners to be classified at each major time unit in the system . . . to make
+critical and often irreversible decisions about each student’s worth and
+his [sic] future in the education system” (p. 7) and entire career.
+With their book, the authors wanted to present a broader view of
+evaluation and of its place in education. They saw evaluation as a:
+1. method to acquire and process data needed to improve student
+learning and teacher teaching including evidence beyond the final
+examination for a course;
+2. way to clarify goals/objectives of teaching/learning/education;
+3. process for determining how students are developing towards the
+stated goals/objectives;
+4. system of quality control to see if the teaching-learning process is or
+isn’t effective, and if it isn’t to help determine how it can be changed
+to make it effective before it’s too late; and
+5. tool to ascertain if other procedures are equally effective (or not) to
+achieve the goals/objectives.
+In the book, the authors make clear the relation between (1) evaluation,
+(2) instructional decisions taken, and (3) the analysis of learners,
+instruction, and learning outcomes. With respect to the analysis of
+Five functions of
+evaluation
+Analysis of learners,
+instruction, and
+outcome
+
+292
+6
+Assessment
+learners, instruction, and learning outcomes it’s imperative to diagnose
+the relevant learner characteristics. At the beginning of a learning unit
+(this could be a single lesson, a part of a course, a whole course, or the
+curriculum as a whole), the teacher attempts to determine what the
+learner brings to the learning task. They also ascertain whether there are
+special problems for individual students or the class as a whole. Are they
+old enough, do they have the requisite prior knowledge, what has their
+prior experience within the subject been, and so further. The crux here
+is the interaction between learners, material, and instruction (i.e., the
+instructional process).
+With respect to instructional decisions, the teacher must, on the one
+hand, determine the state of the learner, their readiness for the tasks and
+objectives, and aspects of possible special preparation and orientation of
+the learners. On the other hand, they must decide on the structure and
+organisation of each learning unit or task, how best to sequence it, on the
+feedback on the learner’s progress at each step, and on a “prescription of
+alternative learning approaches and tasks as they are found necessary”
+(p. 14). Finally, the teacher must, keeping the objectives in mind, ascertain
+whether, and to what extent, the intended learning has taken place, whether
+the instructional process has been effective, and what changes are needed.
+For all of this, evaluation is essential! The authors distinguish between
+initial evaluation, formative evaluation, and summative evaluation.
+Initial evaluation, is based upon the students’ record of previous
+relevant achievement, diagnostic and placement testing, and aptitude
+tests relevant for making instructional choices. Formative evaluation
+encompasses “tests relevant to the structure of each learning unit or task,
+analysis and diagnosis of what still must be learned, [and] prescription
+of alternative learning materials and approaches needed” for mastery
+(p. 14). Finally, summative evaluation encompasses testing a sample of
+attainment the objectives/goals, analysis and diagnosis of the attainment
+of various parts of the intended learning, all of this with the aid of what
+they call a table of specifications.
+Objectives
+A
+B
+C
+D
+E
+Content
+1
+2
+3
+4
+5
+6
+Instructional
+decisions
+Three types
+of evaluation:
+Initial, Formative,
+Summative
+FIGURE 26.1 
+TABLE OF
+SPECIFICATIONS
+FOR MODEL
+OF OUTCOMES
+(ADAPTED FROM
+BLOOM ET AL.,
+1971, P. 14).
+
+293
+26   The Many Faces and Uses of Assessment
+While the book is titled Handbook on Formative and Summative
+Evaluation . . ., the authors constantly warn the reader that the
+distinction between a formative and a summative unit is not clear-
+cut. The major difference lies not in the amount of content cov­
+ered . . . but rather in the purpose. . . . If the evaluation is performed
+to determine how well students have mastered various elements in a
+postulated hierarchy so that decisions can be made on how instruc­
+tion should best proceed, then it is formative in nature. However,
+given the same amount of content material, if the purpose is simply
+to grade the student at the end of one unit before proceeding to the
+next, then the evaluation is summative. (p. 28)
+As their words clearly show, the goal is mastery (see also Chapter 13
+in HLH). The authors devote a whole chapter to learning for mastery.
+Grading is often based upon the normal curve (see Figure 26.2). This is in
+line with the pyramid or ladder function often found in education. Also,
+if “too many” students get an A, the teacher is seen as being too easy or if
+there are too many Fs the teacher is too hard. The authors posit a different
+approach. Teaching and grading on the curve effectively convinces
+students that it’s normal and that they “can only do C or D work” (p. 44).
+For Bloom and his colleagues, “[E]ducation is a purposeful activity, and we
+seek to have the students learn what we have to teach. If we are effective in
+our instruction, the distribution of achievement should be very different
+from the normal curve. In fact, we may even insist that our educational
+efforts have been unsuccessful to the extent that the distribution of
+achievement approximates the normal distribution” (p. 45).
+Mastery
+Grading on the
+curve
+Bell
+Curve
+Probability
+Sigma
+Prob. Density
+F
+C
+B
+A
+D
+0.400
+0.350
+0.300
+0.250
+0.200
+0.150
+0.100
+0.050
+0.000
+–3.50
+–3.00
+3.00
+3.50
+–2.50
+2.50
+–2.00
+2.00
+–1.00
+1.00
+–0.50
+0.50
+–0.00
+–1.50
+1.50
+6.68%
+6.68%
+24.17%
+24.17%
+38.30%
+FIGURE 26.2 
+GRADING ON THE
+CURVE.
+
+294
+6
+Assessment
+In line with this view, they propose teaching for mastery which
+requires taking heed of the variables that play a role in mastery
+learning strategies. They base this on John Carroll’s model of school
+learning (1963). Carroll made clear that if students’ aptitudes are
+normally distributed, then giving all students the same instruction will
+lead to exam results along the curve. Carroll, however, saw aptitude,
+and with it the variables for achieving mastery as (1) the amount
+of time that the learner needs to attain mastery of a learning task,
+(2) the quality of instruction as the “degree to which the presentation,
+explanation, and ordering the elements of the task to be learned
+approach the optimum for a given learner” (p. 47), and (3) the ability
+to understand instruction in terms of understanding the nature of
+the task and procedures that need to be followed in learning the task.
+Hence, if the kind and quality of instruction along with the amount of
+time available for learning are made appropriate to the characteristics
+and needs of each student, then the majority of students should
+achieve mastery.
+To this end, formative evaluation is a part of the learning process
+to achieve mastery. Frequent formative evaluation helps pace the
+instruction and motivates learners to persevere and put forth the
+necessary effort at the proper time. It ensures that the student who
+has mastered the learning is reinforced in their view that their way
+of studying is adequate (i.e., it provides them with metacognitive
+knowledge about their study approach). For the student who doesn’t
+achieve mastery, the frequent formative evaluation will reveal specific
+points of difficulty. This diagnosis, as they call it, should be accompanied
+by very specific prescriptions of what can be done about the difficulty.
+In other words, “[F]ormative evaluation tests should be regarded as
+part of the learning process, and should in no way be confused with
+the judgement of the student’s capabilities or included in the grading
+process” (p. 54).
+They conclude that
+If the system of formative evaluation (diagnostic-progress tests) and
+the summative evaluation (achievement examinations) informs the
+student of his [sic] mastery of the subject, he will come to believe in
+his own mastery and competence. He may be informed by the grad­
+ing system as well as by the discovery that he can adequately cope
+with the variety of tasks and problems in the evaluation instruments.
+When the student has mastered a subject and when he receives
+both objective and subjective evidence of the mastery, there are pro­
+found changes in his view of himself and of the outer world.
+Teaching for mastery
+Aptitude
+
+295
+26   The Many Faces and Uses of Assessment
+Perhaps the clearest evidence of affective change is the interest the
+student develops for the subject he has mastered. He begins to “like”
+the subject and to desire more of it. . . . Motivation for further learn­
+ing is one of the more important consequences of mastery. (p. 56)
+Conclusions
+Before this book, assessment and evaluation was primarily, if not
+exclusively, used for making low- and high-stakes decisions as to the
+qualifications of the person being assessed. It was used as a gateway
+to further study and determined what secondary school you might go
+to, what college, and what graduate school. If you passed the exam or
+got the right grade, then you were blessed with options for the future.
+If you failed, or if your grade was not up to snuff, then profitable paths
+disappeared and the educational journey ended. Bloom, Hastings,
+and Madaus showed us that assessment can stand for more than a
+means of determining a person’s future; they showed us that it can
+be used to help learners learn better and help teachers teach better.
+Just like the fab four had done for music, this was assessment’s Love
+me do moment, and it opened up an entirely new way of seeing and
+using evaluation as a force for good; for helping learners learn better
+and teachers teach better. Chapter 29 takes the use of assessment one
+step further, namely as a tool for learning (assessment as learning
+strategy).
+Takeaways
+
+Q There are two types of assessment. Summative evaluation focuses
+on the outcome of a programme while formative assessment allows
+teachers to assess both learners progress and the effectiveness of their
+own practice.
+
+Q The primary function of the school is to develop the individual
+and those characteristics in students that will enable them to live
+effectively in a complex society.
+
+Q The teacher needs to be aware of the relation between (1) evaluation,
+(2) instructional decisions taken, and (3) the analysis of learners,
+instruction, and learning outcomes.
+
+Q Our educational efforts have been unsuccessful to the extent that the
+distribution of achievement approximates the normal distribution;
+they’ve been successful when all those who can master what we teach
+do so.
+
+296
+6
+Assessment
+References
+BLOOM, B. S., ENGELHART, M. D., FURST, E. J., HILL, W. H., & KRATHWOHL, D. R. (1956).
+TAXONOMY OF EDUCATIONAL OBJECTIVES. THE CLASSIFICATION OF EDUCATIONAL GOALS, HANDBOOK I:
+COGNITIVE DOMAIN. DAVID MCKAY COMPANY, INC.
+BLOOM, B. S., HASTINGS, J. T., & MADAUS, G. F. (1971). HANDBOOK ON FORMATIVE AND
+SUMMATIVE EVALUATION OF STUDENT LEARNING. MCGRAW-HILL.
+CARROLL, J. (1963). A MODEL OF SCHOOL LEARNING. TEACHERS COLLEGE RECORD, 64, 723–733.
+KRATHWOHL, D. R., BLOOM, B. S., & MASIA, B. B. (1964). TAXONOMY OF EDUCATIONAL
+OBJECTIVES. THE CLASSIFICATION OF EDUCATIONAL GOALS, HANDBOOK II: AFFECTIVE DOMAIN. DAVID
+MCKAY COMPANY, INC.
+MAGER, R. F. (1962). PREPARING OBJECTIVES FOR PROGRAMMED INSTRUCTION. FEARON PUBLISHERS.
+SIMPSON, E. J. (1966). THE CLASSIFICATION OF EDUCATIONAL OBJECTIVES: PSYCHOMOTOR
+DOMAIN. ILLINOIS JOURNAL OF HOME ECONOMICS, 10(4), 110–144.
+Suggested Readings and Links
+BLACK, P.
+(1993). FORMATIVE AND SUMMATIVE ASSESSMENT BY TEACHERS.
+STUDIES IN SCIENCE EDUCATION, 21, 49–97.
+BLACK, P., & WILIAM, D.
+(1998). ASSESSMENT AND CLASSROOM LEARNING.
+ASSESSMENT IN EDUCATION: PRINCIPLES, POLICY & PRACTICE, 5(1), 7–74.
+AVAILABLE VIA HTTPS://TINYURL.COM/BB8PSNU5
+BLACK, P., & WILIAM, D. (2010). INSIDE THE BLACK BOX: RAISING
+STANDARDS THROUGH CLASSROOM ASSESSMENT. PHI DELTA KAPPAN, 92(1),
+81–90.
+AVAILABLE AT HTTPS://TINYURL.COM/6PB9M8VA
+DIXSON, D. D., & WORRELL, F. C. (2016). FORMATIVE AND SUMMATIVE
+ASSESSMENT IN THE CLASSROOM. THEORY INTO PRACTICE, 55(2), 153–159.
+AVAILABLE VIA HTTPS://TINYURL.COM/44ZEJAHP
+SHUTE, V. J. (2008). FOCUS ON FORMATIVE EVALUATION. REVIEW OF
+EDUCATIONAL RESEARCH, 78(1), 153–189.
+AVAILABLE VIA HTTPS://TINYURL.COM/4UAKS4UV
+VIDEOS
+
+WATCH AS DYLAN WILIAM REVIEWS THE NATURE OF FORMATIVE
+ASSESSMENT AND HOW TEACHERS CAN USE IT TO GAIN BETTER INSIGHTS
+INTO STUDENT LEARNING AND ACHIEVEMENT.
+AVAILABLE VIA WWW.YOUTUBE.COM/WATCH?V=SYDVE5O7KBE
+IN THIS VIDEO, 
+DYLAN WILIAM PROVIDES BOTH AN INTUITIVE AND AN
+EMPIRICAL RATIONALE FOR FORMATIVE ASSESSMENT, DISCUSSES WHAT IT IS,
+AND WHAT IT ISN’T, AND OUTLINES THE FIVE KEY STRATEGIES OF FORMATIVE
+ASSESSMENT: CLARIFYING, SHARING AND UNDERSTANDING LEARNING
+INTENTIONS; PROVIDING FEEDBACK THAT MOVES LEARNING FORWARD;
+ACTIVATING LEARNERS AS LEARNING RESOURCES FOR ONE ANOTHER; AND
+ACTIVATING LEARNERS AS OWNERS OF THEIR OWN LEARNING.
+AVAILABLE VIA WWW.YOUTUBE.COM/WATCH?V=ZZL6ZF5LMVW
+
+297
+26   The Many Faces and Uses of Assessment
+WEBSITES/BLOGS
+TOM SHERRINGTON’S BLOG TEACHERHEAD DISCUSSES DYLAN
+WILIAM’S FIVE “KEY STRATEGIES” THAT SUPPORT THE
+IMPLEMENTATION OF EFFECTIVE FORMATIVE ASSESSMENT.
+AVAILABLE VIA HTTPS://TINYURL.COM/KD39DFD

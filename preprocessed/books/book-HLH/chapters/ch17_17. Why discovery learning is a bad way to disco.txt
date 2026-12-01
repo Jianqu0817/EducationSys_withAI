@@ -1,0 +1,440 @@
+165
+17   WHY INQUIRY LEARNING ISN’T (LEARNING)
+17
+WHY DISCOVERY LEARNING
+IS A BAD WAY TO DISCOVER
+THINGS/WHY INQUIRY
+LEARNING ISN’T
+DISCOVERY LEARNING
+
+166
+IV
+THE TEACHER
+PAPER
+
+“Why minimal guidance during instruction does not
+work: an analysis of the failure of constructivist, discovery,
+problem-based, experiential, and inquiry-based teaching”1
+WHY DISCOVERY LEARNING
+IS A BAD WAY TO DISCOVER
+THINGS/WHY INQUIRY
+LEARNING ISN’T
+17
+QUOTE
+“Learning, simply stated, means that there has been a change made
+in one’s long-term memory”.
+Why you should read this article
+This paper poses a fundamental question, namely what do we mean by
+learning? Decades of evidence on how the brain actually works suggests
+that the answer is a relatively simple one: Learning, simply stated,
+means that there has been a change made in one’s long-term memory.
+Arising from this then is the question of how best to affect those changes
+through teaching. This seminal article makes the claim that if you use
+approaches where there is minimal guidance from the teacher and where
+students are encouraged to discover things for themselves, then you are
+ignoring the basic processes of human cognitive architecture. This article
+is important as it is one of the first to use developments in cognitive
+psychology to challenge a dominant orthodoxy in teaching, namely that
+direct instruction or teacher-led learning is a less effective approach than
+allowing learners to discover knowledge for themselves. This view has
+its roots in Rousseau’s model of learning where the child should discover
+things for themselves and when you try to teach them, their “shining,
+1
+
+KIRSCHNER, P. A., SWELLER, J., & CLARK, R. E. (2006). WHY MINIMAL GUIDANCE DURING
+INSTRUCTION DOES NOT WORK: AN ANALYSIS OF THE FAILURE OF CONSTRUCTIVIST, DISCOVERY,
+PROBLEM-BASED, EXPERIENTIAL, AND INQUIRY-BASED TEACHING. EDUCATIONAL PSYCHOLOGIST,
+46(2), 75–86.
+LEARNING
+A change in long-
+term memory
+
+167
+17   WHY INQUIRY LEARNING ISN’T (LEARNING)
+polished brain reflects, as in a mirror, the things you show them, but
+nothing sinks in”.2 By looking closely at recent research from cognitive
+psychology, specifically the claims of cognitive load theory and the
+limitations of working memory, this article has proven to be a cri de coeur
+for teachers who simply want to teach and students who want to learn.
+Abstract of the article
+Evidence for the superiority of guided instruction is explained in the
+context of our knowledge of human cognitive architecture, expert–novice
+differences, and cognitive load. Although unguided or minimally guided
+instructional approaches are very popular and intuitively appealing,
+the point is made that these approaches ignore both the structures that
+constitute human cognitive architecture and evidence from empirical
+studies over the past half-century, which consistently indicate that minimally
+guided instruction is less effective and less efficient than instructional
+approaches that place a strong emphasis on guidance of the student learning
+process. The advantage of guidance begins to recede only when learners have
+sufficiently high prior knowledge to provide “internal” guidance. Recent
+developments in instructional research and instructional design models that
+support guidance during instruction are briefly described.
+The article
+In this conceptual article, Paul A. Kirschner, John Sweller, and Richard
+E. Clark confront the concept of minimally guided instruction (i.e.
+constructivist, discovery, problem-based, experiential, and inquiry-
+based teaching) head on. They dispute the two main assumptions
+underlying teaching using minimal guidance, namely that (1) having
+learners construct their own solutions to “authentic” problems or acquire
+complex knowledge in information-rich settings leads to the most
+effective learning experience and (2) knowledge can best be acquired
+through experience based on the procedures of the discipline (i.e.
+seeing the pedagogic content of the learning experience as identical to
+the methods and processes or the way experts gain knowledge within
+the discipline being studied; Kirschner, 1992). In such programmes,
+minimal guidance is offered in the form of process- or task-relevant
+information that is available if learners choose to use it. Advocates
+of this approach imply that instructional guidance that provides or
+embeds learning strategies in instruction interferes with the natural
+processes by which learners draw on their unique, prior experience and
+2
+
+ROUSSEAU, J.-J. (1979). EMILE, OR ON EDUCATION. TRANS. ALLAN BLOOM. NEW YORK, NY: BASIC
+BOOKS.
+MINIMALLY
+GUIDED
+INSTRUCTION
+The learner
+discovers what
+should be learnt
+
+168
+IV
+THE TEACHER
+preferred learning approach to construct new, situated knowledge that
+will achieve their goals. They contrast the minimally guided approach
+with what they call explicit instructional guidance (also known as direct
+instructional guidance); an approach which provides information that
+fully explains the concepts and procedures that students are required to
+learn as well as learning strategy support that is compatible with human
+cognitive architecture.
+Explicit or direct
+instruction
+MINIMALLY GUIDED INSTRUCTION is when teachers
+offer partial or minimal guidance so that learners are expected
+to discover some or all of the concepts and skills they are
+supposed to learn on their own. This approach has been given
+various names, including discovery learning, problem-based
+learning, inquiry learning, experiential learning, and constructivist
+learning.
+EXPLICIT INSTRUCTIONAL GUIDANCE is when
+teachers fully explain the concepts and skills that students
+are required to learn. The provided guidance can be achieved
+through a variety of media, such as lectures, modelling, videos,
+computer-based presentations, and realistic demonstrations. It
+can also include class discussions and activities – if the teacher
+ensures that through the discussion or activity, the relevant
+information is explicitly provided and practised.
+Different types of
+instruction
+Their arguments are based on the premise that instructional procedures
+that ignore the structures that constitute human cognitive architecture
+are not likely to be effective or efficient. Human cognitive architecture
+is concerned with the manner in which our cognitive structures are
+organised, using Atkinson and Shiffrin’s (1968) sensory, working, and
+long-term memory model as its base. As sensory memory is not relevant
+here, they only consider the relations between working and long-term
+memory, in conjunction with the cognitive processes that support
+learning. Long-term memory is viewed as the central, dominant structure
+of our human cognitive architecture, whereby learning is defined as “a
+change in long-term memory”.
+Working memory – where conscious processing occurs – has two well-
+known characteristics: when processing novel information, it’s very limited in
+duration and in capacity. Almost all information stored in working memory
+and not rehearsed is lost within 30 seconds (Peterson & Peterson, 1959) and
+the capacity of working memory is limited to only a very small number of
+elements ranging from 7 according to Miller (1956) to 4±1 (Cowan, 2001).
+LONG-TERM
+MEMORY
+Where information
+is held indefinitely in
+schemata
+WORKING
+MEMORY
+Where new
+information is
+processed
+
+169
+17   WHY INQUIRY LEARNING ISN’T (LEARNING)
+These memory structures and their relations have direct implications
+for instructional design (e.g. Sweller, 1999; Sweller, van Merriënboer, &
+Paas, 1998). Inquiry- and problem-based instruction requires learners
+to search a problem space for problem-relevant information making
+heavy demands on working memory. This working memory load doesn’t
+contribute to the accumulation of knowledge in long-term memory
+because while working memory is being used to search for problem
+solutions, it is not available and cannot be used to learn.
+The article concludes that after about 50 years (now 60) of
+advocacy for minimally guided instruction, there is no real body of
+research supporting the approach. In so far as there is any evidence
+from controlled studies, it almost uniformly supports direct, strong
+instructional guidance rather than constructivist-based minimal
+guidance during the instruction of novice to intermediate learners.
+Even for students with considerable prior knowledge, strong guidance
+while learning is most often found to be equally effective as unguided
+approaches. Not only is unguided instruction normally less effective,
+there is evidence that it may have negative results when students acquire
+misconceptions or incomplete and/or disorganised knowledge.
+Conclusions/implications of the work for educational
+practice
+Based upon this article we can make a number of conclusions along with
+implications for teaching and learning.
+First, when designing lessons we need to be mindful of the possibilities
+and limitations of our human cognitive architecture, and specifically
+working memory, long-term memory, and the interactions between them.
+Working memory (short term memory) is extremely limited in both
+capacity and duration. Long-term memory stores a virtually unlimited
+amount of knowledge and skills on a more-or-less permanent basis,
+containing cognitive schemata that incorporate multiple elements of
+information into a single element.
+Related to this is cognitive load theory which holds that optimal
+learning can only occur when instruction is aligned with human
+cognitive architecture. It concerns itself with techniques to reduce the
+load on working memory so as to facilitate the changes in long-term
+memory associated with schema acquisition. Instrumental here is the
+reduction of a learning task’s extraneous load (i.e. the way the material
+is presented or the activities required of the learner) to allow optimal
+processing of a learning task’s intrinsic load (i.e. the complexity of the
+task as determined by the number of novel learning elements and the
+interaction between those elements, and the expertise of the learner).
+UNGUIDED
+INSTRUCTION
+Can lead to
+misconceptions
+COGNITIVE LOAD
+THEORY
+The amount of
+mental effort
+required to perform
+a task
+Intrinsic load versus
+extraneous load
+
+170
+IV
+THE TEACHER
+It’s also important to note that instructional methods should decrease
+extraneous cognitive load – that is, choosing an instructional approach
+that optimally supports and guides learning – so that the limited
+cognitive resources available can be devoted to effective and efficient
+learning. The support and guidance given minimises extrinsic load
+so that learners can focus their resources on the intrinsic demands of
+the learning.
+Constructivist, discovery, problem-based, experiential, and inquiry-
+based teaching, due to their inherent nature, tax working memory
+in such a way that it impedes effective and efficient learning. Such
+approaches require learners to search a problem space for problem-
+relevant information which makes heavy demands on working memory.
+Also, that working memory load doesn’t contribute to the accumulation
+of knowledge in long-term memory because while it’s being used to
+search for problem solutions, it’s not available and cannot be used
+to learn.
+The goal of instruction is not to have learners search for and discover
+information, but rather to give them specific support for guidance
+about how to cognitively manipulate information in ways that are
+consistent with a learning goal, and store the result in long-term
+memory. Approaches which achieve this are: modelling with and
+without explanations, worked/worked-out examples which are faded
+into partially worked examples and finally are faded into conventional
+tasks without support (see Van Merriënboer & Kirschner, 2018), process
+worksheets, and so forth.
+Finally, for students with considerable prior knowledge, strong
+support and guidance while learning is most often found to be equally
+effective to unguided and minimally guided approaches. And it’s not
+only the case that unguided instruction is less effective and/or efficient,
+but there is evidence that this way of teaching may have negative
+results when students acquire misconceptions or incomplete and/or
+disorganised knowledge.
+How to use the work in your teaching
+Start with worked-out examples of a task where a full solution is shown
+and which students then have to apply to a new task. In other words, they
+follow the sequence of steps. Then move to completion assignments –
+also known as partially worked-out examples – where a partial solution
+is given and students must carry out the “empty” steps themselves to
+complete it. Subsequently remove – one by one – the presented steps
+until the learner is, eventally, left with a problem that (s)he has to solve
+without any support. In other words, begin with a model (a complete
+Minimally guided
+instruction increases
+extraneous load
+WORKED
+EXAMPLES
+Solutions to
+problems explicitly
+shown in solution
+steps
+
+171
+17   WHY INQUIRY LEARNING ISN’T (LEARNING)
+example), gradually remove completed steps which the learner has to
+complete independently, and finally leave just the to-be-solved problem
+or task. This approach acts as a form of scaffolding. Below (Figure 17.1) is
+an example of a simple visual worked-out example.
+Maximum guidance is provided by modelling examples or process-
+oriented worked examples because they confront learners with how to
+carry out a task, simultaneously explaining why the task is being carried
+out the way it is. A modelling example is, thus, similar to a worked-out
+example studied and evaluated by the learner, but it also pays explicit
+attention to the processes needed to reach an acceptable solution.
+Breaking down the subject content, sequencing delivery so that sub-
+tasks are taught individually before being explained together as a whole.
+The idea is to not overwhelm a student too early on in the introduction
+of new work. An example is that if you want to teach someone to play
+squash, don’t instruct them to think about her/his footing, the way (s)
+he holds the racquet, the stroke of the racquet etc. all at once. Let her/
+him play first only concentrating on the footing. Once this has been
+mastered, shift the concentration to holding the racquet, and so forth.
+This is known as emphasis manipulation; learners carry out the whole
+task from beginning to the end, but different parts are emphasised as the
+learning progresses.
+A process worksheet provides learners with the phases to go through
+to carry out a learning task, heuristically guiding them through the
+process. The learner uses the process worksheet as a guide for carrying
+out the task. For each phase, rules-of-thumb are provided as to how to
+successfully complete the phase. These rules-of-thumb may be in the
+form of statements (e.g. when doing A, consider X, Y, and/or Z) or guiding
+questions (e.g. what aspect(s) of X, Y, and/or Z should you take into
+account doing A and why?). The latter form (also known as epistemic
+FIGURE 17.1
+A GEOMETRY
+WORKED-
+EXAMPLE
+DEMONSTRATING
+THE TANGENT-
+RADIUS PROPERTY
+EXAMPLE
+Emphasis
+manipulation
+PROCESS
+WORKSHEET
+Heuristic guidance
+through a task
+solution
+
+172
+IV
+THE TEACHER
+questions) had the advantage of triggering learners to think about what
+they need to do rather than just mechanically trying to carry out the
+instructions. An example of a process worksheet is the presentation of
+the series of steps (i.e. phases and sub-phases) that a student-chef needs
+to go through when planning a meal, along with rules-of-thumb such as:
+the amount of time needed to marinate and cook the meat is based on the
+surface area and not the weight.
+Simple ≠ Easy
+Complex ≠ Difficult
+SIMPLE IS NOT THE SAME AS EASY, AND COMPLEX
+IS NOT THE SAME AS DIFFICULT.
+Well-designed guided instruction ensures that learners are not
+overwhelmed by the complexity of a task. This means that the
+tasks are ordered from simple to complex with the necessary
+support and guidance given when needed. Important to note
+here is that simple is not the same as easy, and complex is not
+the same as difficult. The simplicity/complexity of a task is related
+to its intrinsic load; that is the number of new information
+elements contained in the task and the interactions between
+those elements. For example, a simple task in learning about
+electricity has few elements (one or two bulbs with a singular
+source of current either in series or parallel) whereas a complex
+task can have multiple elements combined in multiple ways.
+Takeaways
+■
+■Learning is a change in long-term memory.
+■
+■Working memory is where conscious processing occurs. It is severely
+limited in duration and capacity.
+■
+■Long-term memory is virtually unlimited. It contains huge amounts of
+information concerning the area organised in schemata.
+■
+■Any instructional procedure that ignores the structures that constitute
+human cognitive architecture is not likely to be effective.
+■
+■Minimally guided instruction challenges working memory and, thus,
+inhibits/hampers effective and efficient learning.
+■
+■Explicitly (guided) instruction takes human cognitive architecture
+into account and, thus, supports/facilitates effective and efficient
+learning.
+■
+■While there is a substantial body or research supporting explicitly
+guided instruction, more than a half-century of promotion of mini-
+mally guided learning has not produced a body of research supporting
+its use.
+
+173
+17   WHY INQUIRY LEARNING ISN’T (LEARNING)
+References
+ATKINSON, R., & SHIFFRIN, R. (1968). HUMAN MEMORY: A PROPOSED SYSTEM AND ITS
+CONTROL PROCESSES. IN K. SPENCE AND J. SPENCE (EDS.), THE PSYCHOLOGY OF LEARNING AND
+MOTIVATION (VOL. 2, PP. 89–195). NEW YORK, NY: ACADEMIC PRESS. AVAILABLE FROM WWW.RCA.
+UCSD.EDU/SELECTED_PAPERS/2_HUMAN%20MEMORY_A%20PROPOSED%20SYSTEM%20AND%20
+ITS%20CONTROL%20PROCESSES.PDF.
+COWAN, N. (2001). THE MAGICAL NUMBER 4 IN SHORT-TERM MEMORY: A RECONSIDERATION
+OF MENTAL STORAGE CAPACITY. BEHAVIORAL AND BRAIN SCIENCES, 24, 87–114.
+KIRSCHNER, P. A. (1992). EPISTEMOLOGY, PRACTICAL WORK AND ACADEMIC SKILLS IN SCIENCE
+EDUCATION. SCIENCE AND EDUCATION, 1(3), 273–299. AVAILABLE FROM HTTPS://DSPACE.LIBRARY.
+UU.NL/BITSTREAM/HANDLE/1874/12698/KIRSCHNER_92_EPISTEMOLOGY_PRACTICAL_WORK_
+ACADEMIC_SKILLS_SCIENCE_EDUCATION.PDF.
+MILLER, G. A. (1956). THE MAGICAL NUMBER SEVEN, PLUS OR MINUS TWO: SOME LIMITS ON OUR
+CAPACITY FOR PROCESSING INFORMATION. PSYCHOLOGICAL REVIEW, 63, 81–97.
+PETERSON, L., & PETERSON, M. (1959). SHORT-TERM RETENTION OF INDIVIDUAL VERBAL
+ITEMS. JOURNAL OF EXPERIMENTAL PSYCHOLOGY, 58, 193–198.
+SWELLER, J. (1999). INSTRUCTIONAL DESIGN IN TECHNICAL AREAS. CAMBERWELL, AUSTRALIA: ACER
+PRESS.
+SWELLER, J., VAN MERRIËNBOER, J. J. G., & PAAS, F. (1998). COGNITIVE ARCHITECTURE AND
+INSTRUCTIONAL DESIGN. EDUCATIONAL PSYCHOLOGY REVIEW, 10, 251–296. AVAILABLE FROM WWW.
+CSUCHICO.EDU/~NSCHWARTZ/SWELLER%20VAN%20MERRIENBOER%20AND%20PASS%201998.PDF.
+VAN MERRIËNBOER, J. J. G., & KIRSCHNER, P. A. (2018). TEN STEPS TO COMPLEX LEARNING (3RD
+ED.). NEW YORK, NY: ROUTLEDGE.
+Suggested readings and links
+MAYER, R. (2004). SHOULD THERE BE A THREE-STRIKES RULE AGAINST PURE
+DISCOVERY LEARNING? THE CASE FOR GUIDED METHODS OF INSTRUCTION.
+AMERICAN PSYCHOLOGIST, 59(1), 14–19.
+Richard Mayer posits that there is sufficient research
+evidence to make any reasonable person sceptical
+about the benefits of discovery learning – practiced
+under the guise of cognitive constructivism or
+social constructivism – as a preferred instructional
+method. He reviews research on discovery of problem-
+solving rules culminating in the 1960s, discovery of
+conservation strategies culminating in the 1970s,
+and discovery of LOGO programming strategies
+culminating in the 1980s. He concludes that, overall,
+learning is best supported by instructional methods
+involving cognitive activity instead of behavioural
+activity, instructional guidance instead of pure
+discovery, and curricular focus instead of unstructured
+exploration.
+AVAILABLE FROM HTTP://TICTRABALHODEPROJECTO.PBWORKS.COM/F/
+SHOULD%20THERE%20BE%20A%20THREE-STRIKES%20RULE%20AGAINST%20
+PURE.PDF.
+
+174
+IV
+THE TEACHER
+SWELLER, J. (2016). WORKING MEMORY, LONG-TERM-MEMORY, AND
+INSTRUCTIONAL DESIGN. JOURNAL OF APPLIED RESEARCH IN MEMORY AND
+COGNITION, 5, 360–367.
+John Sweller discusses the use of cognitive load theory to
+design instruction, making use of David Geary’s theory
+of evolutionary educational psychology. The premises
+underlying the use of cognitive load theory assume that:
+(1) we have not specifically evolved to learn the topics
+taught in educational and training institutions; (2) these
+topics require learners to acquire domain-specific rather
+than generic–cognitive knowledge; and (3) we have not
+evolved to acquire domain-specific concepts and skills
+which require explicit instruction. For these reasons,
+cognitive load theory has been developed to provide
+techniques that reduce unnecessary working memory
+load when dealing with explicitly taught, biologically
+secondary, domain-specific knowledge.
+AVAILABLE FROM HTTPS://READER.ELSEVIER.COM/READER/SD/PII/
+S2211368115000935?TOKEN=D022673CEFD05BC9CDDEBFF63 E6B6BD8
+B24906BC1D993 C9253559A12CD14D537FF19CA47669D2464F1
+F897F1E50CF327.
+A VIDEO EXPLAINING COGNITIVE LOAD THEORY.
+AVAILABLE FROM  WWW.YOUTUBE.COM/WATCH?V=STJ-MKTGRFS.

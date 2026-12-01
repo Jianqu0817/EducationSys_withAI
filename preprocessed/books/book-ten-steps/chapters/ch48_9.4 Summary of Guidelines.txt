@@ -1,0 +1,128 @@
+Step 6: Analyze Mental Models  197
+domain is in terms of mental models, the more likely it is that the learner
+will use cognitive strategies leading to carrying out the task in a proper way.
+The reverse of this is also true. The more powerful the mental models are, the
+more likely it is that cognitive strategies help carry out the task. Therefore,
+well-designed instruction should always ensure that both SAPs and domain
+models are taught.
+According to the Ten Steps, the difference between cognitive strategies
+and mental models is primarily in their use rather than in the way they
+are represented in human memory. Cognitive strategies, for example, use
+­location-in-time relationships to describe task performers’ actions, while
+mental models use the same relationships to describe particular events in the
+world. Cognitive strategies use cause-effect relationships to describe rules of
+thumb, while mental models use the same relationships to describe princi-
+ples that apply in a particular domain. In essence, the same representation
+can and is used in different ways. A geographical map provides a useful meta-
+phor. On the one hand, it provides an impression of what a geographical area
+looks like (cf. a mental model), while on the other hand it can be used to
+plan a route for traveling from A to B (cf. a cognitive strategy).
+The Ten Steps suggests analyzing cognitive strategies (Step 5) before ana-
+lyzing mental models (Step 6). The reason for this is that SAPs are often
+underspecified or even completely absent in existing documentation and
+instructional materials. In traditional instruction, it is common to focus first
+on the ‘what-is’ questions and only then to focus on ‘how-to’ questions. The
+Ten Steps reverses this. Nevertheless, there is no fixed order for analyzing
+cognitive strategies and mental models. If the learning tasks under consid-
+eration are described by applying SAPs (e.g., design skills), it is best to start
+with an analysis of cognitive strategies, but if they are described as reasoning
+with domain models (e.g., diagnosis skills) it is best to start with an analysis
+of mental models.
+9.4  Summary of Guidelines
+•
+If you analyze domain models, then study relevant documents and
+interview competent task performers to identify the dominant knowl-
+edge elements and relationships between those elements that may help
+to qualitatively reason in the task domain.
+•
+If you identify conceptual models that allow for description and clas-
+sification, then focus on kind-of-relationships and part-of relationships
+between concepts.
+•
+If you want to relate new conceptual models to the prior knowledge
+of your learners, then use experiential, analogical, and prerequisite
+relationships.
+•
+If you identify structural models, then focus on location-in-time and/or
+location-in-space relationships.
+
+198  Step 6: Analyze Mental Models
+•
+If you identify causal models, then focus on cause-effect and/or natural-
+process relationships.
+•
+If you analyze intuitive mental models, then focus on the discrepan-
+cies between the elements and relationships between elements distin-
+guished by a competent task performer and those distinguished by a
+naïve learner.
+•
+If you use a domain model to refine a sequence of task classes, then
+identify simple to increasingly more complex models and define cor-
+responding task classes.
+•
+If you use a domain model to design supportive information, then for-
+mulate the domain model in such a way that it is clearly understandable
+for your target group and select or design case studies that can be used
+to illustrate the model.
+•
+If you are teaching a domain model to learners who are inclined to use
+an ineffective intuitive mental model, then present case studies from dif-
+ferent viewpoints, use inductive-expository or guided discovery strate-
+gies, and provide feedback by discovery.
+•
+If you need to analyze cognitive strategies and mental models, then start
+with the analysis that is easiest to perform in your task domain.
+Glossary Terms
+Concept map; Fault tree; Intuitive mental model; Mental model; Product-
+oriented support; Semantic network
+
+Chapter 10
+Step 7
+Design Procedural Information
+Necessity
+Procedural information is one of the four principle design components and
+enables learners to perform the recurrent aspects of learning tasks as well as
+part-task practice items. It is strongly recommended to carry this step out.
+
+200  Step 7: Design Procedural Information
+Much that we do in our lives is based upon fairly fixed ‘routines.’ We have
+routines when we get up in the morning, when we go to work or school
+during the week, when we do our weekly shopping at the supermarket,
+when we cook certain dishes, and even when we study for exams. We have
+these routines and use them for carrying out those task aspects or perform-
+ing those acts that are basically the same every time we do them. In other
+words, we follow fixed procedures.
+This chapter presents guidelines for designing procedural information. It
+concerns the third blueprint component, which specifies how to perform
+the recurrent aspects of learning tasks (Step 1) or how to carry out part-task
+practice items (Step 10) which are always recurrent. Procedural information
+refers to (a) just-in-time (JIT) information displays providing learners with the
+rules or procedures that describe the performance of recurrent aspects of a
+complex skill as well as information prerequisite for correctly carrying out
+those rules or procedures, (b) demonstrations of the application of those rules
+and procedures as well as instances of the prerequisite knowledge, and (c) cor-
+rective feedback on errors. All instructional methods for presenting procedural
+information promote rule formation, a process through which new knowl-
+edge is converted into task-specific cognitive rules. Cognitive rules can drive
+the recurrent aspects of performance without the need to interpret cognitive
+schemas. After extensive training, which may sometimes take the form of
+part-task practice (see Step 10 in Chapter 13), the rules can even become
+fully automated (i.e., routines) and drive the recurrent aspects of a proficient
+task performer’s performance without the need for conscious control.
+The structure of this chapter is as follows. Section 1 discusses the design of
+JIT information displays. These displays should be modular, use simple lan-
+guage, and prevent split-attention effects. Section 2 describes the use of dem-
+onstrations and instances. Presented rules and procedures are best demonstrated
+in the context of whole learning tasks. Section 3 discusses three presentation
+strategies for procedural information, namely, unsolicited JIT information
+presentation by an instructor or other intelligent pedagogical agent during
+task performance, unsolicited information presentation in advance so that
+learners can memorize the information before they start working on the
+learning tasks, and solicited JIT information presentation where learners con-
+sult checklists, manuals, or other resources during task performance. Section 4
+gives guidelines for providing corrective feedback on errors in the recurrent
+aspects of performance. In section 5, suitable media for the presentation of
+procedural information are discussed, including the teacher who is acting as
+an ‘assistant looking over your shoulder,’ job aids, and a diversity of electronic
+tools. Section 6 discusses the positioning of procedural information in the
+training blueprint. The chapter concludes with a brief summary of guidelines.

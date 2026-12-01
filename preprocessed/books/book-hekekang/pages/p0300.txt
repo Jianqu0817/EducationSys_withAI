@@ -1,0 +1,22 @@
+Document generatedbyAnna'sArchive around2023-2024 aspartof theDuXiucollection
+(https://annas-blog.org/duxiu-exclusive.html).
+Images have been losslessly embedded. Information about the original file can be found in PDF attachments. Some stats (more in the
+PDF attachments):
+{
+"filename":"44CK5pWZ5a2m57O757uf6K6+6K6h44CLXzExNzA1OTg0LnppcA==",
+"filesize":29818421,
+"md5":"8894297f1df3fb11873ed4ddaa8580a4"，
+"header_md5":"fad4a212a8c5eb45fe14e70274fc1bd9",
+"sha1":"7ff09b6974b735cc7e1b32c2e2995e1181349d0b",
+"sha256":"7f5d76821fb44039a8a4808776fa43e5eee4745653955df7ddbd59eb22a0bab4"，
+"crc32":3286438659,
+"zip_password": "",
+"uncompressed_size":31710640,
+"pdg_dir_name":
+"\u00ed\u2562\u255c\u2560\u2564\u00ba\u2567\u2561\u2550\u2502\u2554\u03a6\u255d\u255e\u00ed\u2556_11705984"，
+"pdg_main_pages_found":285,
+"pdg_main_pages_max": 285,
+"total_pages": 299,
+"total_pixels":1748877312,
+"pdf_generation_missing_pages": false
+{

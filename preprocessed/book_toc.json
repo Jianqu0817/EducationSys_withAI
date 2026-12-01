@@ -1,0 +1,3252 @@
+{
+ "book-HLH": {
+  "book_id": "book-HLH",
+  "title": "How Learning Happens (Kirschner & Hendrick)",
+  "source_file": "How Learning Happens Seminal Works in Educational Psychology and What They Mean in Practice (Paul A. Kirschner, Carl Hendrick) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+  "format": "pdf",
+  "pages": 329,
+  "mean_chars_per_page_mid": 1950.0,
+  "text_layer": true,
+  "toc_entries": 280,
+  "chapters": [
+   {
+    "seq": 1,
+    "level": 2,
+    "title": "1. A novice is not a little expert",
+    "start_page": 22,
+    "end_page": 31,
+    "file": "chapters/ch01_1. A novice is not a little expert.txt",
+    "chars": 20832
+   },
+   {
+    "seq": 2,
+    "level": 2,
+    "title": "2. Take a load off me",
+    "start_page": 32,
+    "end_page": 41,
+    "file": "chapters/ch02_2. Take a load off me.txt",
+    "chars": 18249
+   },
+   {
+    "seq": 3,
+    "level": 2,
+    "title": "3. How deep is your processing?",
+    "start_page": 42,
+    "end_page": 51,
+    "file": "chapters/ch03_3. How deep is your processing.txt",
+    "chars": 16738
+   },
+   {
+    "seq": 4,
+    "level": 2,
+    "title": "4. An evolutionary view of learning",
+    "start_page": 52,
+    "end_page": 59,
+    "file": "chapters/ch04_4. An evolutionary view of learning.txt",
+    "chars": 16609
+   },
+   {
+    "seq": 5,
+    "level": 2,
+    "title": "5. One picture and one thousand words",
+    "start_page": 60,
+    "end_page": 71,
+    "file": "chapters/ch05_5. One picture and one thousand words.txt",
+    "chars": 19857
+   },
+   {
+    "seq": 6,
+    "level": 2,
+    "title": "6. What you know determines what you learn",
+    "start_page": 72,
+    "end_page": 83,
+    "file": "chapters/ch06_6. What you know determines what you learn.txt",
+    "chars": 22767
+   },
+   {
+    "seq": 7,
+    "level": 2,
+    "title": "7. Why independent learning is not a good way to\nbecome an independent learner",
+    "start_page": 84,
+    "end_page": 93,
+    "file": "chapters/ch07_7. Why independent learning is not a good way to.txt",
+    "chars": 20309
+   },
+   {
+    "seq": 8,
+    "level": 2,
+    "title": "8. Beliefs about intelligence can affect intelligence",
+    "start_page": 94,
+    "end_page": 103,
+    "file": "chapters/ch08_8. Beliefs about intelligence can affect intelli.txt",
+    "chars": 18302
+   },
+   {
+    "seq": 9,
+    "level": 2,
+    "title": "9. … thinking makes it so",
+    "start_page": 104,
+    "end_page": 115,
+    "file": "chapters/ch09_9. ... thinking makes it so.txt",
+    "chars": 24841
+   },
+   {
+    "seq": 10,
+    "level": 2,
+    "title": "10. How you think about achievement is more\nimportant than the achievement itself",
+    "start_page": 116,
+    "end_page": 123,
+    "file": "chapters/ch10_10. How you think about achievement is more impo.txt",
+    "chars": 15207
+   },
+   {
+    "seq": 11,
+    "level": 2,
+    "title": "11. Where are we going and how do we get there?",
+    "start_page": 124,
+    "end_page": 135,
+    "file": "chapters/ch11_11. Where are we going and how do we get there.txt",
+    "chars": 21282
+   },
+   {
+    "seq": 12,
+    "level": 2,
+    "title": "12. Why scaffolding is not as easy as it looks",
+    "start_page": 136,
+    "end_page": 143,
+    "file": "chapters/ch12_12. Why scaffolding is not as easy as it looks.txt",
+    "chars": 16795
+   },
+   {
+    "seq": 13,
+    "level": 2,
+    "title": "13. The holy grail: whole class teaching and\none-to-one tutoring",
+    "start_page": 144,
+    "end_page": 153,
+    "file": "chapters/ch13_13. The holy grail whole class teaching and one.txt",
+    "chars": 20568
+   },
+   {
+    "seq": 14,
+    "level": 2,
+    "title": "14. Problem-solving: how to find a needle in a haystack",
+    "start_page": 154,
+    "end_page": 161,
+    "file": "chapters/ch14_14. Problem-solving how to find a needle in a ha.txt",
+    "chars": 14817
+   },
+   {
+    "seq": 15,
+    "level": 2,
+    "title": "15. Activities that give birth to learning",
+    "start_page": 162,
+    "end_page": 173,
+    "file": "chapters/ch15_15. Activities that give birth to learning.txt",
+    "chars": 20477
+   },
+   {
+    "seq": 16,
+    "level": 2,
+    "title": "16. Zooming out to zoom in",
+    "start_page": 174,
+    "end_page": 183,
+    "file": "chapters/ch16_16. Zooming out to zoom in.txt",
+    "chars": 20308
+   },
+   {
+    "seq": 17,
+    "level": 2,
+    "title": "17. Why discovery learning is a bad way to discover\nthings/Why inquiry learning isn’t",
+    "start_page": 184,
+    "end_page": 193,
+    "file": "chapters/ch17_17. Why discovery learning is a bad way to disco.txt",
+    "chars": 21247
+   },
+   {
+    "seq": 18,
+    "level": 2,
+    "title": "18. Direct instruction",
+    "start_page": 194,
+    "end_page": 205,
+    "file": "chapters/ch18_18. Direct instruction.txt",
+    "chars": 23046
+   },
+   {
+    "seq": 19,
+    "level": 2,
+    "title": "19. Assessment for, not of learning",
+    "start_page": 206,
+    "end_page": 215,
+    "file": "chapters/ch19_19. Assessment for, not of learning.txt",
+    "chars": 20414
+   },
+   {
+    "seq": 20,
+    "level": 2,
+    "title": "20. Feed up, feedback, feed forward",
+    "start_page": 216,
+    "end_page": 225,
+    "file": "chapters/ch20_20. Feed up, feedback, feed forward.txt",
+    "chars": 16302
+   },
+   {
+    "seq": 21,
+    "level": 2,
+    "title": "21. Learning techniques that really work",
+    "start_page": 226,
+    "end_page": 239,
+    "file": "chapters/ch21_21. Learning techniques that really work.txt",
+    "chars": 24409
+   },
+   {
+    "seq": 22,
+    "level": 2,
+    "title": "22. Why context is everything",
+    "start_page": 240,
+    "end_page": 249,
+    "file": "chapters/ch22_22. Why context is everything.txt",
+    "chars": 23334
+   },
+   {
+    "seq": 23,
+    "level": 2,
+    "title": "23. The culture of learning",
+    "start_page": 250,
+    "end_page": 259,
+    "file": "chapters/ch23_23. The culture of learning.txt",
+    "chars": 19795
+   },
+   {
+    "seq": 24,
+    "level": 2,
+    "title": "24. Making things visible",
+    "start_page": 260,
+    "end_page": 269,
+    "file": "chapters/ch24_24. Making things visible.txt",
+    "chars": 19387
+   },
+   {
+    "seq": 25,
+    "level": 2,
+    "title": "25. It takes a community to save $100 million",
+    "start_page": 270,
+    "end_page": 281,
+    "file": "chapters/ch25_25. It takes a community to save $100 million.txt",
+    "chars": 19987
+   },
+   {
+    "seq": 26,
+    "level": 2,
+    "title": "26. Did you hear the one about the kinaesthetic learner … ?",
+    "start_page": 282,
+    "end_page": 291,
+    "file": "chapters/ch26_26. Did you hear the one about the kinaesthetic.txt",
+    "chars": 22064
+   },
+   {
+    "seq": 27,
+    "level": 2,
+    "title": "27. When teaching kills learning",
+    "start_page": 292,
+    "end_page": 301,
+    "file": "chapters/ch27_27. When teaching kills learning.txt",
+    "chars": 20506
+   },
+   {
+    "seq": 28,
+    "level": 2,
+    "title": "28. The medium is NOT the message",
+    "start_page": 302,
+    "end_page": 313,
+    "file": "chapters/ch28_28. The medium is NOT the message.txt",
+    "chars": 24400
+   },
+   {
+    "seq": 29,
+    "level": 2,
+    "title": "29. The ten deadly sins in education",
+    "start_page": 314,
+    "end_page": 329,
+    "file": "chapters/ch29_29. The ten deadly sins in education.txt",
+    "chars": 30171
+   }
+  ],
+  "total_chars": 593020,
+  "status": "OK"
+ },
+ "book-HTH": {
+  "book_id": "book-HTH",
+  "title": "How Teaching Happens (Kirschner, Hendrick & Heal)",
+  "source_file": "How Teaching Happens Seminal Works in Teaching and Teacher Effectiveness and What They Mean in Practice (Paul A. Kirschner, Carl Hendrick, Jim Heal) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+  "format": "pdf",
+  "pages": 375,
+  "mean_chars_per_page_mid": 2088.9,
+  "text_layer": true,
+  "toc_entries": 45,
+  "chapters": [
+   {
+    "seq": 1,
+    "level": 2,
+    "title": "1 An Experienced Teacher ≠ An Expert Teacher: David Berliner on Teacher Expertise",
+    "start_page": 24,
+    "end_page": 33,
+    "file": "chapters/ch01_1 An Experienced Teacher ≠ An Expert Teacher Dav.txt",
+    "chars": 18431
+   },
+   {
+    "seq": 2,
+    "level": 2,
+    "title": "2 Those Who Understand, Teach: Lee Shulman on Knowledge Growth in Teachers",
+    "start_page": 34,
+    "end_page": 43,
+    "file": "chapters/ch02_2 Those Who Understand, Teach Lee Shulman on Kno.txt",
+    "chars": 17781
+   },
+   {
+    "seq": 3,
+    "level": 2,
+    "title": "3 Teachers are Made, Not Born: Linda Darling-Hammond on Teacher Training",
+    "start_page": 44,
+    "end_page": 55,
+    "file": "chapters/ch03_3 Teachers are Made, Not Born Linda Darling-Hamm.txt",
+    "chars": 25753
+   },
+   {
+    "seq": 4,
+    "level": 2,
+    "title": "4 The Death of the Teacher?: Jere Brophy and Thomas Good on Teacher Behaviour",
+    "start_page": 56,
+    "end_page": 67,
+    "file": "chapters/ch04_4 The Death of the Teacher Jere Brophy and Thoma.txt",
+    "chars": 24023
+   },
+   {
+    "seq": 5,
+    "level": 2,
+    "title": "5 I Think, Therefore I Teach: Daniel Muijs and Colleagues on Teacher Effectiveness",
+    "start_page": 68,
+    "end_page": 79,
+    "file": "chapters/ch05_5 I Think, Therefore I Teach Daniel Muijs and Co.txt",
+    "chars": 24098
+   },
+   {
+    "seq": 6,
+    "level": 2,
+    "title": "6 When Thinking and Acting Become One: Donald Schön on Reflective Practice",
+    "start_page": 80,
+    "end_page": 91,
+    "file": "chapters/ch06_6 When Thinking and Acting Become One Donald Sch.txt",
+    "chars": 25379
+   },
+   {
+    "seq": 7,
+    "level": 2,
+    "title": "7 It’s All About Alignment: John Biggs on Constructive Alignment",
+    "start_page": 92,
+    "end_page": 101,
+    "file": "chapters/ch07_7 It’s All About Alignment John Biggs on Constru.txt",
+    "chars": 20330
+   },
+   {
+    "seq": 8,
+    "level": 2,
+    "title": "8 Pebble in the Pond: M. David Merrill and Jeroen van Merriënboer on Instructional Design",
+    "start_page": 102,
+    "end_page": 113,
+    "file": "chapters/ch08_8 Pebble in the Pond M. David Merrill and Jeroen.txt",
+    "chars": 23014
+   },
+   {
+    "seq": 9,
+    "level": 2,
+    "title": "9 How to Tell the Story of an Idea: Jerome Bruner on Representing Knowledge",
+    "start_page": 114,
+    "end_page": 123,
+    "file": "chapters/ch09_9 How to Tell the Story of an Idea Jerome Bruner.txt",
+    "chars": 19640
+   },
+   {
+    "seq": 10,
+    "level": 2,
+    "title": "10 If you Don’t Know Where You’re Going, You Might Wind Up Someplace Else: Robert Mager on Lesson Objectives",
+    "start_page": 124,
+    "end_page": 137,
+    "file": "chapters/ch10_10 If you Don’t Know Where You’re Going, You Mig.txt",
+    "chars": 24538
+   },
+   {
+    "seq": 11,
+    "level": 2,
+    "title": "11 There’s No Such Thing as a Child Who Can’t Be Taught: Siegfried Engelmann on Direct Instruction",
+    "start_page": 138,
+    "end_page": 149,
+    "file": "chapters/ch11_11 There’s No Such Thing as a Child Who Can’t Be.txt",
+    "chars": 24166
+   },
+   {
+    "seq": 12,
+    "level": 2,
+    "title": "12 Burning the Strawman: Barak Rosenshine on Explicit Instruction",
+    "start_page": 150,
+    "end_page": 161,
+    "file": "chapters/ch12_12 Burning the Strawman Barak Rosenshine on Expl.txt",
+    "chars": 22752
+   },
+   {
+    "seq": 13,
+    "level": 2,
+    "title": "13 Make Something of What You’ve Learnt: Logan Fiorella & Richard Mayer on Ways to Generate Learning",
+    "start_page": 162,
+    "end_page": 171,
+    "file": "chapters/ch13_13 Make Something of What You’ve Learnt Logan Fi.txt",
+    "chars": 20183
+   },
+   {
+    "seq": 14,
+    "level": 2,
+    "title": "14 Learning: No Pain, No Gain: Robert Bjork on Desirable Difficulties",
+    "start_page": 172,
+    "end_page": 183,
+    "file": "chapters/ch14_14 Learning No Pain, No Gain Robert Bjork on Des.txt",
+    "chars": 24247
+   },
+   {
+    "seq": 15,
+    "level": 2,
+    "title": "15 Step for Step: Robert Atkinson and Colleagues on Examples",
+    "start_page": 184,
+    "end_page": 197,
+    "file": "chapters/ch15_15 Step for Step Robert Atkinson and Colleagues.txt",
+    "chars": 28406
+   },
+   {
+    "seq": 16,
+    "level": 2,
+    "title": "16 Why You Can’t Teach What You Don’t Know: Lee Schulman on Teacher Knowledge",
+    "start_page": 198,
+    "end_page": 207,
+    "file": "chapters/ch16_16 Why You Can’t Teach What You Don’t Know Lee S.txt",
+    "chars": 19734
+   },
+   {
+    "seq": 17,
+    "level": 2,
+    "title": "17 Mathematical Knowledge for Teaching: Heather Hill, Deborah Hall and Colleagues on Mathematics PCK",
+    "start_page": 208,
+    "end_page": 217,
+    "file": "chapters/ch17_17 Mathematical Knowledge for Teaching Heather H.txt",
+    "chars": 21110
+   },
+   {
+    "seq": 18,
+    "level": 2,
+    "title": "18 The Science of Science Teaching: Jan Van Driel and Colleagues on Science PCK",
+    "start_page": 218,
+    "end_page": 227,
+    "file": "chapters/ch18_18 The Science of Science Teaching Jan Van Driel.txt",
+    "chars": 18207
+   },
+   {
+    "seq": 19,
+    "level": 2,
+    "title": "19 Three Chords and the Truth: Pamela Grossman and Lee Shulman on PCK and English",
+    "start_page": 228,
+    "end_page": 237,
+    "file": "chapters/ch19_19 Three Chords and the Truth Pamela Grossman an.txt",
+    "chars": 22361
+   },
+   {
+    "seq": 20,
+    "level": 2,
+    "title": "20 How Should We Teach Reading?: Anne Castles and Colleagues on the Science of Reading",
+    "start_page": 238,
+    "end_page": 249,
+    "file": "chapters/ch20_20 How Should We Teach Reading Anne Castles and.txt",
+    "chars": 26587
+   },
+   {
+    "seq": 21,
+    "level": 2,
+    "title": "21 Why Technology Should Be the Servant Not the Master: Matthew Koehler and Punya Mishra on PCK and Technology",
+    "start_page": 250,
+    "end_page": 261,
+    "file": "chapters/ch21_21 Why Technology Should Be the Servant Not the.txt",
+    "chars": 23449
+   },
+   {
+    "seq": 22,
+    "level": 2,
+    "title": "22 “To Thine Own Self Be True”: The Authentic Teacher: Pedro De Bruyckere & Paul A. Kirschner on Teacher Authenticity",
+    "start_page": 262,
+    "end_page": 271,
+    "file": "chapters/ch22_22 “To Thine Own Self Be True” The Authentic Tea.txt",
+    "chars": 17925
+   },
+   {
+    "seq": 23,
+    "level": 2,
+    "title": "23 Relationships Matter: Theo Wubbels & Mieke Brekelmans on the Importance of Relationships",
+    "start_page": 272,
+    "end_page": 285,
+    "file": "chapters/ch23_23 Relationships Matter Theo Wubbels & Mieke Bre.txt",
+    "chars": 26835
+   },
+   {
+    "seq": 24,
+    "level": 2,
+    "title": "24 Why Relationships Matter: Robert Marzano on Classroom Management",
+    "start_page": 286,
+    "end_page": 295,
+    "file": "chapters/ch24_24 Why Relationships Matter Robert Marzano on Cl.txt",
+    "chars": 20583
+   },
+   {
+    "seq": 25,
+    "level": 2,
+    "title": "25 Teachers as Intelligent Consumers: Berliner on Classroom Management",
+    "start_page": 296,
+    "end_page": 307,
+    "file": "chapters/ch25_25 Teachers as Intelligent Consumers Berliner on.txt",
+    "chars": 26612
+   },
+   {
+    "seq": 26,
+    "level": 2,
+    "title": "26 The Many Faces and Uses of Assessment: Benjamin Bloom and Colleagues on Different Types of Evaluation",
+    "start_page": 308,
+    "end_page": 319,
+    "file": "chapters/ch26_26 The Many Faces and Uses of Assessment Benjami.txt",
+    "chars": 22393
+   },
+   {
+    "seq": 27,
+    "level": 2,
+    "title": "27 When Testing Kills Learning: John Biggs on Constructive Alignment",
+    "start_page": 320,
+    "end_page": 329,
+    "file": "chapters/ch27_27 When Testing Kills Learning John Biggs on Con.txt",
+    "chars": 18492
+   },
+   {
+    "seq": 28,
+    "level": 2,
+    "title": "28 Don’t Ask Questions That Don’t Require Understanding to Answer: Richard Anderson on Test Design",
+    "start_page": 330,
+    "end_page": 339,
+    "file": "chapters/ch28_28 Don’t Ask Questions That Don’t Require Unders.txt",
+    "chars": 19920
+   },
+   {
+    "seq": 29,
+    "level": 2,
+    "title": "29 Why Teaching to the Test Is So Bad: Daniel Koretz on Grade Inflation",
+    "start_page": 340,
+    "end_page": 349,
+    "file": "chapters/ch29_29 Why Teaching to the Test Is So Bad Daniel Kor.txt",
+    "chars": 21736
+   },
+   {
+    "seq": 30,
+    "level": 2,
+    "title": "30 Hocus-Pocus Teacher Education: NCTQ on What Teachers Don’t Learn in School",
+    "start_page": 350,
+    "end_page": 375,
+    "file": "chapters/ch30_30 Hocus-Pocus Teacher Education NCTQ on What Te.txt",
+    "chars": 58228
+   }
+  ],
+  "total_chars": 706913,
+  "status": "OK"
+ },
+ "book-ten-steps": {
+  "book_id": "book-ten-steps",
+  "title": "Ten Steps to Complex Learning (van Merrienboer & Kirschner)",
+  "source_file": "Ten steps to complex learning (Jeroen van Merriënboer, Paul Kirschner) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+  "format": "pdf",
+  "pages": 416,
+  "mean_chars_per_page_mid": 2521.5,
+  "text_layer": true,
+  "toc_entries": 115,
+  "chapters": [
+   {
+    "seq": 1,
+    "level": 2,
+    "title": "1.1 Complex Learning",
+    "start_page": 19,
+    "end_page": 21,
+    "file": "chapters/ch01_1.1 Complex Learning.txt",
+    "chars": 8007
+   },
+   {
+    "seq": 2,
+    "level": 2,
+    "title": "1.2 A Holistic Design Approach",
+    "start_page": 22,
+    "end_page": 24,
+    "file": "chapters/ch02_1.2 A Holistic Design Approach.txt",
+    "chars": 8590
+   },
+   {
+    "seq": 3,
+    "level": 2,
+    "title": "1.3 Four Components and Ten Steps",
+    "start_page": 25,
+    "end_page": 28,
+    "file": "chapters/ch03_1.3 Four Components and Ten Steps.txt",
+    "chars": 9741
+   },
+   {
+    "seq": 4,
+    "level": 2,
+    "title": "2.1 Training Blueprints",
+    "start_page": 29,
+    "end_page": 29,
+    "file": "chapters/ch04_2.1 Training Blueprints.txt",
+    "chars": 2972
+   },
+   {
+    "seq": 5,
+    "level": 2,
+    "title": "2.2 Preventing Compartmentalization",
+    "start_page": 30,
+    "end_page": 32,
+    "file": "chapters/ch05_2.2 Preventing Compartmentalization.txt",
+    "chars": 5928
+   },
+   {
+    "seq": 6,
+    "level": 2,
+    "title": "2.3 Avoiding Fragmentation",
+    "start_page": 33,
+    "end_page": 34,
+    "file": "chapters/ch06_2.3 Avoiding Fragmentation.txt",
+    "chars": 5377
+   },
+   {
+    "seq": 7,
+    "level": 2,
+    "title": "2.4 Dealing With the Transfer Paradox",
+    "start_page": 35,
+    "end_page": 41,
+    "file": "chapters/ch07_2.4 Dealing With the Transfer Paradox.txt",
+    "chars": 18441
+   },
+   {
+    "seq": 8,
+    "level": 2,
+    "title": "2.5 Individualized Instruction",
+    "start_page": 42,
+    "end_page": 48,
+    "file": "chapters/ch08_2.5 Individualized Instruction.txt",
+    "chars": 17755
+   },
+   {
+    "seq": 9,
+    "level": 2,
+    "title": "2.6 Media for the Four Components",
+    "start_page": 49,
+    "end_page": 53,
+    "file": "chapters/ch09_2.6 Media for the Four Components.txt",
+    "chars": 13281
+   },
+   {
+    "seq": 10,
+    "level": 2,
+    "title": "2.7 Summary",
+    "start_page": 54,
+    "end_page": 56,
+    "file": "chapters/ch10_2.7 Summary.txt",
+    "chars": 4825
+   },
+   {
+    "seq": 11,
+    "level": 2,
+    "title": "3.1 Ten Design Activities",
+    "start_page": 57,
+    "end_page": 59,
+    "file": "chapters/ch11_3.1 Ten Design Activities.txt",
+    "chars": 7801
+   },
+   {
+    "seq": 12,
+    "level": 2,
+    "title": "3.2 System Dynamics",
+    "start_page": 60,
+    "end_page": 62,
+    "file": "chapters/ch12_3.2 System Dynamics.txt",
+    "chars": 8222
+   },
+   {
+    "seq": 13,
+    "level": 2,
+    "title": "3.3 The Pebble-in-the-Pond: From Activities to Steps",
+    "start_page": 63,
+    "end_page": 65,
+    "file": "chapters/ch13_3.3 The Pebble-in-the-Pond From Activities to St.txt",
+    "chars": 7165
+   },
+   {
+    "seq": 14,
+    "level": 2,
+    "title": "3.4 Ten Steps Within an ISD Context",
+    "start_page": 66,
+    "end_page": 66,
+    "file": "chapters/ch14_3.4 Ten Steps Within an ISD Context.txt",
+    "chars": 2807
+   },
+   {
+    "seq": 15,
+    "level": 2,
+    "title": "3.5 Summary",
+    "start_page": 67,
+    "end_page": 69,
+    "file": "chapters/ch15_3.5 Summary.txt",
+    "chars": 3542
+   },
+   {
+    "seq": 16,
+    "level": 2,
+    "title": "4.1 Real-Life Tasks",
+    "start_page": 70,
+    "end_page": 72,
+    "file": "chapters/ch16_4.1 Real-Life Tasks.txt",
+    "chars": 8738
+   },
+   {
+    "seq": 17,
+    "level": 2,
+    "title": "4.2 Real and Simulated Task Environments",
+    "start_page": 73,
+    "end_page": 80,
+    "file": "chapters/ch17_4.2 Real and Simulated Task Environments.txt",
+    "chars": 17972
+   },
+   {
+    "seq": 18,
+    "level": 2,
+    "title": "4.3 Variability of Practice",
+    "start_page": 81,
+    "end_page": 83,
+    "file": "chapters/ch18_4.3 Variability of Practice.txt",
+    "chars": 7537
+   },
+   {
+    "seq": 19,
+    "level": 2,
+    "title": "4.4 Learner Support and Guidance",
+    "start_page": 84,
+    "end_page": 86,
+    "file": "chapters/ch19_4.4 Learner Support and Guidance.txt",
+    "chars": 6317
+   },
+   {
+    "seq": 20,
+    "level": 2,
+    "title": "4.5 Built-in Task Support",
+    "start_page": 87,
+    "end_page": 91,
+    "file": "chapters/ch20_4.5 Built-in Task Support.txt",
+    "chars": 14030
+   },
+   {
+    "seq": 21,
+    "level": 2,
+    "title": "4.6 Problem-Solving Guidance",
+    "start_page": 92,
+    "end_page": 95,
+    "file": "chapters/ch21_4.6 Problem-Solving Guidance.txt",
+    "chars": 11018
+   },
+   {
+    "seq": 22,
+    "level": 2,
+    "title": "4.7 Scaffolding Support and Guidance",
+    "start_page": 96,
+    "end_page": 97,
+    "file": "chapters/ch22_4.7 Scaffolding Support and Guidance.txt",
+    "chars": 5448
+   },
+   {
+    "seq": 23,
+    "level": 2,
+    "title": "4.8 Summary of Guidelines",
+    "start_page": 98,
+    "end_page": 101,
+    "file": "chapters/ch23_4.8 Summary of Guidelines.txt",
+    "chars": 8288
+   },
+   {
+    "seq": 24,
+    "level": 2,
+    "title": "5.1 Skill Decomposition",
+    "start_page": 102,
+    "end_page": 105,
+    "file": "chapters/ch24_5.1 Skill Decomposition.txt",
+    "chars": 11080
+   },
+   {
+    "seq": 25,
+    "level": 2,
+    "title": "5.2 Formulating Performance Objectives",
+    "start_page": 106,
+    "end_page": 110,
+    "file": "chapters/ch25_5.2 Formulating Performance Objectives.txt",
+    "chars": 11286
+   },
+   {
+    "seq": 26,
+    "level": 2,
+    "title": "5.3 Classifying Performance Objectives",
+    "start_page": 111,
+    "end_page": 117,
+    "file": "chapters/ch26_5.3 Classifying Performance Objectives.txt",
+    "chars": 19133
+   },
+   {
+    "seq": 27,
+    "level": 2,
+    "title": "5.4 Performance Assessments",
+    "start_page": 118,
+    "end_page": 125,
+    "file": "chapters/ch27_5.4 Performance Assessments.txt",
+    "chars": 19593
+   },
+   {
+    "seq": 28,
+    "level": 2,
+    "title": "5.5 Summary of Guidelines",
+    "start_page": 126,
+    "end_page": 129,
+    "file": "chapters/ch28_5.5 Summary of Guidelines.txt",
+    "chars": 6947
+   },
+   {
+    "seq": 29,
+    "level": 2,
+    "title": "6.1 Whole-Task Sequencing of Learning Tasks",
+    "start_page": 130,
+    "end_page": 135,
+    "file": "chapters/ch29_6.1 Whole-Task Sequencing of Learning Tasks.txt",
+    "chars": 15502
+   },
+   {
+    "seq": 30,
+    "level": 2,
+    "title": "6.2 Task Classes and Learner Support",
+    "start_page": 136,
+    "end_page": 137,
+    "file": "chapters/ch30_6.2 Task Classes and Learner Support.txt",
+    "chars": 5942
+   },
+   {
+    "seq": 31,
+    "level": 2,
+    "title": "6.3 Part-Task Sequencing of Learning Tasks",
+    "start_page": 138,
+    "end_page": 145,
+    "file": "chapters/ch31_6.3 Part-Task Sequencing of Learning Tasks.txt",
+    "chars": 19121
+   },
+   {
+    "seq": 32,
+    "level": 2,
+    "title": "6.4 Individualized Learning Trajectories",
+    "start_page": 146,
+    "end_page": 155,
+    "file": "chapters/ch32_6.4 Individualized Learning Trajectories.txt",
+    "chars": 24430
+   },
+   {
+    "seq": 33,
+    "level": 2,
+    "title": "6.5 Summary of Guidelines",
+    "start_page": 156,
+    "end_page": 158,
+    "file": "chapters/ch33_6.5 Summary of Guidelines.txt",
+    "chars": 4129
+   },
+   {
+    "seq": 34,
+    "level": 2,
+    "title": "7.1 Providing SAPs and Domain Models",
+    "start_page": 159,
+    "end_page": 166,
+    "file": "chapters/ch34_7.1 Providing SAPs and Domain Models.txt",
+    "chars": 20509
+   },
+   {
+    "seq": 35,
+    "level": 2,
+    "title": "7.2 Illustrating SAPs and Domain Models",
+    "start_page": 167,
+    "end_page": 169,
+    "file": "chapters/ch35_7.2 Illustrating SAPs and Domain Models.txt",
+    "chars": 7842
+   },
+   {
+    "seq": 36,
+    "level": 2,
+    "title": "7.3 Strategies for Presenting Supportive Information",
+    "start_page": 170,
+    "end_page": 174,
+    "file": "chapters/ch36_7.3 Strategies for Presenting Supportive Informa.txt",
+    "chars": 13550
+   },
+   {
+    "seq": 37,
+    "level": 2,
+    "title": "7.4 Cognitive Feedback",
+    "start_page": 175,
+    "end_page": 177,
+    "file": "chapters/ch37_7.4 Cognitive Feedback.txt",
+    "chars": 8910
+   },
+   {
+    "seq": 38,
+    "level": 2,
+    "title": "7.5 Media for Supportive Information",
+    "start_page": 178,
+    "end_page": 182,
+    "file": "chapters/ch38_7.5 Media for Supportive Information.txt",
+    "chars": 13385
+   },
+   {
+    "seq": 39,
+    "level": 2,
+    "title": "7.6 Supportive Information in the Training Blueprint",
+    "start_page": 183,
+    "end_page": 184,
+    "file": "chapters/ch39_7.6 Supportive Information in the Training Bluep.txt",
+    "chars": 5639
+   },
+   {
+    "seq": 40,
+    "level": 2,
+    "title": "7.7 Summary of Guidelines",
+    "start_page": 185,
+    "end_page": 187,
+    "file": "chapters/ch40_7.7 Summary of Guidelines.txt",
+    "chars": 5548
+   },
+   {
+    "seq": 41,
+    "level": 2,
+    "title": "8.1 Specify SAPs",
+    "start_page": 188,
+    "end_page": 192,
+    "file": "chapters/ch41_8.1 Specify SAPs.txt",
+    "chars": 12963
+   },
+   {
+    "seq": 42,
+    "level": 2,
+    "title": "8.2 Analyzing Intuitive Cognitive Strategies",
+    "start_page": 193,
+    "end_page": 193,
+    "file": "chapters/ch42_8.2 Analyzing Intuitive Cognitive Strategies.txt",
+    "chars": 2856
+   },
+   {
+    "seq": 43,
+    "level": 2,
+    "title": "8.3 Using SAPs to Make Design Decisions",
+    "start_page": 194,
+    "end_page": 196,
+    "file": "chapters/ch43_8.3 Using SAPs to Make Design Decisions.txt",
+    "chars": 8963
+   },
+   {
+    "seq": 44,
+    "level": 2,
+    "title": "8.4 Summary of Guidelines",
+    "start_page": 197,
+    "end_page": 198,
+    "file": "chapters/ch44_8.4 Summary of Guidelines.txt",
+    "chars": 2795
+   },
+   {
+    "seq": 45,
+    "level": 2,
+    "title": "9.1 Specify Domain Models",
+    "start_page": 199,
+    "end_page": 208,
+    "file": "chapters/ch45_9.1 Specify Domain Models.txt",
+    "chars": 25315
+   },
+   {
+    "seq": 46,
+    "level": 2,
+    "title": "9.2 Analyzing Intuitive Mental Models",
+    "start_page": 209,
+    "end_page": 209,
+    "file": "chapters/ch46_9.2 Analyzing Intuitive Mental Models.txt",
+    "chars": 1646
+   },
+   {
+    "seq": 47,
+    "level": 2,
+    "title": "9.3 Using Domain Models to Make Design Decisions",
+    "start_page": 210,
+    "end_page": 213,
+    "file": "chapters/ch47_9.3 Using Domain Models to Make Design Decisions.txt",
+    "chars": 10609
+   },
+   {
+    "seq": 48,
+    "level": 2,
+    "title": "9.4 Summary of Guidelines",
+    "start_page": 214,
+    "end_page": 217,
+    "file": "chapters/ch48_9.4 Summary of Guidelines.txt",
+    "chars": 7540
+   },
+   {
+    "seq": 49,
+    "level": 2,
+    "title": "10.1 Providing Just-In-Time Information Displays",
+    "start_page": 218,
+    "end_page": 225,
+    "file": "chapters/ch49_10.1 Providing Just-In-Time Information Displays.txt",
+    "chars": 15485
+   },
+   {
+    "seq": 50,
+    "level": 2,
+    "title": "10.2 Exemplifying Just-In-Time Information",
+    "start_page": 226,
+    "end_page": 227,
+    "file": "chapters/ch50_10.2 Exemplifying Just-In-Time Information.txt",
+    "chars": 5850
+   },
+   {
+    "seq": 51,
+    "level": 2,
+    "title": "10.3 Strategies for Presenting Procedural Information",
+    "start_page": 228,
+    "end_page": 232,
+    "file": "chapters/ch51_10.3 Strategies for Presenting Procedural Inform.txt",
+    "chars": 13019
+   },
+   {
+    "seq": 52,
+    "level": 2,
+    "title": "10.4 Corrective Feedback",
+    "start_page": 233,
+    "end_page": 236,
+    "file": "chapters/ch52_10.4 Corrective Feedback.txt",
+    "chars": 11221
+   },
+   {
+    "seq": 53,
+    "level": 2,
+    "title": "10.5 Media for Procedural Information",
+    "start_page": 237,
+    "end_page": 238,
+    "file": "chapters/ch53_10.5 Media for Procedural Information.txt",
+    "chars": 5343
+   },
+   {
+    "seq": 54,
+    "level": 2,
+    "title": "10.6 Procedural Information in the Training Blueprint",
+    "start_page": 239,
+    "end_page": 240,
+    "file": "chapters/ch54_10.6 Procedural Information in the Training Blue.txt",
+    "chars": 5718
+   },
+   {
+    "seq": 55,
+    "level": 2,
+    "title": "10.7 Summary of Guidelines",
+    "start_page": 241,
+    "end_page": 243,
+    "file": "chapters/ch55_10.7 Summary of Guidelines.txt",
+    "chars": 3521
+   },
+   {
+    "seq": 56,
+    "level": 2,
+    "title": "11.1 Specify IF-THEN Rules and Procedures",
+    "start_page": 244,
+    "end_page": 250,
+    "file": "chapters/ch56_11.1 Specify IF-THEN Rules and Procedures.txt",
+    "chars": 16935
+   },
+   {
+    "seq": 57,
+    "level": 2,
+    "title": "11.2 Analyzing Typical Errors and Malrules",
+    "start_page": 251,
+    "end_page": 251,
+    "file": "chapters/ch57_11.2 Analyzing Typical Errors and Malrules.txt",
+    "chars": 2727
+   },
+   {
+    "seq": 58,
+    "level": 2,
+    "title": "11.3 Using Cognitive Rules to Make Design Decisions",
+    "start_page": 252,
+    "end_page": 253,
+    "file": "chapters/ch58_11.3 Using Cognitive Rules to Make Design Decisi.txt",
+    "chars": 5817
+   },
+   {
+    "seq": 59,
+    "level": 2,
+    "title": "11.4 Summary of Guidelines",
+    "start_page": 254,
+    "end_page": 256,
+    "file": "chapters/ch59_11.4 Summary of Guidelines.txt",
+    "chars": 4584
+   },
+   {
+    "seq": 60,
+    "level": 2,
+    "title": "12.1 Specify Concepts, Facts, and Physical Models",
+    "start_page": 257,
+    "end_page": 264,
+    "file": "chapters/ch60_12.1 Specify Concepts, Facts, and Physical Model.txt",
+    "chars": 19206
+   },
+   {
+    "seq": 61,
+    "level": 2,
+    "title": "12.2 Analyzing Misconceptions",
+    "start_page": 265,
+    "end_page": 265,
+    "file": "chapters/ch61_12.2 Analyzing Misconceptions.txt",
+    "chars": 3167
+   },
+   {
+    "seq": 62,
+    "level": 2,
+    "title": "12.3 Using Prerequisite Knowledge to Make Design Decisions",
+    "start_page": 266,
+    "end_page": 266,
+    "file": "chapters/ch62_12.3 Using Prerequisite Knowledge to Make Design.txt",
+    "chars": 2696
+   },
+   {
+    "seq": 63,
+    "level": 2,
+    "title": "12.4 Summary of Guidelines",
+    "start_page": 267,
+    "end_page": 270,
+    "file": "chapters/ch63_12.4 Summary of Guidelines.txt",
+    "chars": 6600
+   },
+   {
+    "seq": 64,
+    "level": 2,
+    "title": "13.1 Practice Items",
+    "start_page": 271,
+    "end_page": 275,
+    "file": "chapters/ch64_13.1 Practice Items.txt",
+    "chars": 12591
+   },
+   {
+    "seq": 65,
+    "level": 2,
+    "title": "13.2 Part-Task Sequencing for Part-Task Practice",
+    "start_page": 276,
+    "end_page": 278,
+    "file": "chapters/ch65_13.2 Part-Task Sequencing for Part-Task Practice.txt",
+    "chars": 7542
+   },
+   {
+    "seq": 66,
+    "level": 2,
+    "title": "13.3 Procedural Information for Part-Task Practice",
+    "start_page": 279,
+    "end_page": 282,
+    "file": "chapters/ch66_13.3 Procedural Information for Part-Task Practi.txt",
+    "chars": 8664
+   },
+   {
+    "seq": 67,
+    "level": 2,
+    "title": "13.4 Overlearning",
+    "start_page": 283,
+    "end_page": 284,
+    "file": "chapters/ch67_13.4 Overlearning.txt",
+    "chars": 4387
+   },
+   {
+    "seq": 68,
+    "level": 2,
+    "title": "13.5 Independent Part-Task Practice",
+    "start_page": 285,
+    "end_page": 286,
+    "file": "chapters/ch68_13.5 Independent Part-Task Practice.txt",
+    "chars": 5407
+   },
+   {
+    "seq": 69,
+    "level": 2,
+    "title": "13.6 Media for Part-Task Practice",
+    "start_page": 287,
+    "end_page": 287,
+    "file": "chapters/ch69_13.6 Media for Part-Task Practice.txt",
+    "chars": 2937
+   },
+   {
+    "seq": 70,
+    "level": 2,
+    "title": "13.7 Part-Task Practice in the Training Blueprint",
+    "start_page": 288,
+    "end_page": 289,
+    "file": "chapters/ch70_13.7 Part-Task Practice in the Training Blueprin.txt",
+    "chars": 4922
+   },
+   {
+    "seq": 71,
+    "level": 2,
+    "title": "13.8 Summary of Guidelines",
+    "start_page": 290,
+    "end_page": 293,
+    "file": "chapters/ch71_13.8 Summary of Guidelines.txt",
+    "chars": 6447
+   },
+   {
+    "seq": 72,
+    "level": 2,
+    "title": "14.1 Self-Regulated and Self-Directed Learning",
+    "start_page": 294,
+    "end_page": 298,
+    "file": "chapters/ch72_14.1 Self-Regulated and Self-Directed Learning.txt",
+    "chars": 13153
+   },
+   {
+    "seq": 73,
+    "level": 2,
+    "title": "14.2 Training Information Literacy Skills",
+    "start_page": 299,
+    "end_page": 304,
+    "file": "chapters/ch73_14.2 Training Information Literacy Skills.txt",
+    "chars": 14060
+   },
+   {
+    "seq": 74,
+    "level": 2,
+    "title": "14.3 Deliberate Practice for Building Routines",
+    "start_page": 305,
+    "end_page": 307,
+    "file": "chapters/ch74_14.3 Deliberate Practice for Building Routines.txt",
+    "chars": 8912
+   },
+   {
+    "seq": 75,
+    "level": 2,
+    "title": "14.4 21st-Century Skills",
+    "start_page": 308,
+    "end_page": 310,
+    "file": "chapters/ch75_14.4 21st-Century Skills.txt",
+    "chars": 7439
+   },
+   {
+    "seq": 76,
+    "level": 2,
+    "title": "14.5 Summary",
+    "start_page": 311,
+    "end_page": 314,
+    "file": "chapters/ch76_14.5 Summary.txt",
+    "chars": 6608
+   },
+   {
+    "seq": 77,
+    "level": 2,
+    "title": "15.1 Miller’s Pyramid and the Four Components",
+    "start_page": 315,
+    "end_page": 316,
+    "file": "chapters/ch77_15.1 Miller’s Pyramid and the Four Components.txt",
+    "chars": 4197
+   },
+   {
+    "seq": 78,
+    "level": 2,
+    "title": "15.2 Summative Assessment of Learning Tasks",
+    "start_page": 317,
+    "end_page": 318,
+    "file": "chapters/ch78_15.2 Summative Assessment of Learning Tasks.txt",
+    "chars": 5108
+   },
+   {
+    "seq": 79,
+    "level": 2,
+    "title": "15.3 Summative Assessment of Supportive Information",
+    "start_page": 319,
+    "end_page": 321,
+    "file": "chapters/ch79_15.3 Summative Assessment of Supportive Informat.txt",
+    "chars": 7685
+   },
+   {
+    "seq": 80,
+    "level": 2,
+    "title": "15.4 Summative Assessment of Part-Tasks and Procedural Information",
+    "start_page": 322,
+    "end_page": 325,
+    "file": "chapters/ch80_15.4 Summative Assessment of Part-Tasks and Proc.txt",
+    "chars": 10771
+   },
+   {
+    "seq": 81,
+    "level": 2,
+    "title": "15.5 Summative Assessment of Domain-General Skills",
+    "start_page": 326,
+    "end_page": 328,
+    "file": "chapters/ch81_15.5 Summative Assessment of Domain-General Skil.txt",
+    "chars": 7875
+   },
+   {
+    "seq": 82,
+    "level": 2,
+    "title": "15.6 Summary",
+    "start_page": 329,
+    "end_page": 330,
+    "file": "chapters/ch82_15.6 Summary.txt",
+    "chars": 3190
+   },
+   {
+    "seq": 83,
+    "level": 2,
+    "title": "16.1 Positioning the Ten Steps",
+    "start_page": 331,
+    "end_page": 333,
+    "file": "chapters/ch83_16.1 Positioning the Ten Steps.txt",
+    "chars": 7036
+   },
+   {
+    "seq": 84,
+    "level": 2,
+    "title": "16.2 Future Directions",
+    "start_page": 334,
+    "end_page": 341,
+    "file": "chapters/ch84_16.2 Future Directions.txt",
+    "chars": 20390
+   },
+   {
+    "seq": 85,
+    "level": 2,
+    "title": "16.3 A Final Word",
+    "start_page": 342,
+    "end_page": 416,
+    "file": "chapters/ch85_16.3 A Final Word__part1of4.txt",
+    "chars": 196967,
+    "parts": [
+     "ch85_16.3 A Final Word__part1of4.txt",
+     "ch85_16.3 A Final Word__part2of4.txt",
+     "ch85_16.3 A Final Word__part3of4.txt",
+     "ch85_16.3 A Final Word__part4of4.txt"
+    ]
+   }
+  ],
+  "total_chars": 977215,
+  "status": "OK"
+ },
+ "book-dick-carey-cn": {
+  "book_id": "book-dick-carey-cn",
+  "title": "系统化教学设计 第6版 (Dick & Carey 中文版)",
+  "source_file": "系统化教学设计 第6版 (W·迪克，L·凯瑞，J·凯瑞著, W. 迪克(Walter O. Dick) etc.) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+  "format": "pdf",
+  "pages": 425,
+  "mean_chars_per_page_mid": 0.0,
+  "text_layer": false,
+  "toc_entries": 0,
+  "chapters": [
+   {
+    "seq": 1,
+    "title": "pages 1-30",
+    "start_page": 1,
+    "end_page": 30,
+    "file": "chapters/part01_pages0001-0030.txt",
+    "chars": 0
+   },
+   {
+    "seq": 2,
+    "title": "pages 31-60",
+    "start_page": 31,
+    "end_page": 60,
+    "file": "chapters/part02_pages0031-0060.txt",
+    "chars": 0
+   },
+   {
+    "seq": 3,
+    "title": "pages 61-90",
+    "start_page": 61,
+    "end_page": 90,
+    "file": "chapters/part03_pages0061-0090.txt",
+    "chars": 0
+   },
+   {
+    "seq": 4,
+    "title": "pages 91-120",
+    "start_page": 91,
+    "end_page": 120,
+    "file": "chapters/part04_pages0091-0120.txt",
+    "chars": 0
+   },
+   {
+    "seq": 5,
+    "title": "pages 121-150",
+    "start_page": 121,
+    "end_page": 150,
+    "file": "chapters/part05_pages0121-0150.txt",
+    "chars": 0
+   },
+   {
+    "seq": 6,
+    "title": "pages 151-180",
+    "start_page": 151,
+    "end_page": 180,
+    "file": "chapters/part06_pages0151-0180.txt",
+    "chars": 0
+   },
+   {
+    "seq": 7,
+    "title": "pages 181-210",
+    "start_page": 181,
+    "end_page": 210,
+    "file": "chapters/part07_pages0181-0210.txt",
+    "chars": 0
+   },
+   {
+    "seq": 8,
+    "title": "pages 211-240",
+    "start_page": 211,
+    "end_page": 240,
+    "file": "chapters/part08_pages0211-0240.txt",
+    "chars": 0
+   },
+   {
+    "seq": 9,
+    "title": "pages 241-270",
+    "start_page": 241,
+    "end_page": 270,
+    "file": "chapters/part09_pages0241-0270.txt",
+    "chars": 0
+   },
+   {
+    "seq": 10,
+    "title": "pages 271-300",
+    "start_page": 271,
+    "end_page": 300,
+    "file": "chapters/part10_pages0271-0300.txt",
+    "chars": 0
+   },
+   {
+    "seq": 11,
+    "title": "pages 301-330",
+    "start_page": 301,
+    "end_page": 330,
+    "file": "chapters/part11_pages0301-0330.txt",
+    "chars": 0
+   },
+   {
+    "seq": 12,
+    "title": "pages 331-360",
+    "start_page": 331,
+    "end_page": 360,
+    "file": "chapters/part12_pages0331-0360.txt",
+    "chars": 0
+   },
+   {
+    "seq": 13,
+    "title": "pages 361-390",
+    "start_page": 361,
+    "end_page": 390,
+    "file": "chapters/part13_pages0361-0390.txt",
+    "chars": 0
+   },
+   {
+    "seq": 14,
+    "title": "pages 391-420",
+    "start_page": 391,
+    "end_page": 420,
+    "file": "chapters/part14_pages0391-0420.txt",
+    "chars": 0
+   },
+   {
+    "seq": 15,
+    "title": "pages 421-425",
+    "start_page": 421,
+    "end_page": 425,
+    "file": "chapters/part15_pages0421-0425.txt",
+    "chars": 1172
+   }
+  ],
+  "total_chars": 1172,
+  "status": "SCANNED?"
+ },
+ "book-dick-carey-en": {
+  "book_id": "book-dick-carey-en",
+  "title": "The Systematic Design of Instruction (Dick & Carey EN, 仅核对差异)",
+  "source_file": "The systematic design of instruction (Dick, Walter, 1937-, Carey, Lou Carey etc.) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+  "format": "pdf",
+  "pages": 436,
+  "mean_chars_per_page_mid": 3802.0,
+  "text_layer": true,
+  "toc_entries": 0,
+  "chapters": [
+   {
+    "seq": 1,
+    "title": "pages 1-30",
+    "start_page": 1,
+    "end_page": 30,
+    "file": "chapters/part01_pages0001-0030.txt",
+    "chars": 34618
+   },
+   {
+    "seq": 2,
+    "title": "pages 31-60",
+    "start_page": 31,
+    "end_page": 60,
+    "file": "chapters/part02_pages0031-0060.txt",
+    "chars": 100978
+   },
+   {
+    "seq": 3,
+    "title": "pages 61-90",
+    "start_page": 61,
+    "end_page": 90,
+    "file": "chapters/part03_pages0061-0090.txt",
+    "chars": 92852
+   },
+   {
+    "seq": 4,
+    "title": "pages 91-120",
+    "start_page": 91,
+    "end_page": 120,
+    "file": "chapters/part04_pages0091-0120.txt",
+    "chars": 79520
+   },
+   {
+    "seq": 5,
+    "title": "pages 121-150",
+    "start_page": 121,
+    "end_page": 150,
+    "file": "chapters/part05_pages0121-0150.txt",
+    "chars": 96334
+   },
+   {
+    "seq": 6,
+    "title": "pages 151-180",
+    "start_page": 151,
+    "end_page": 180,
+    "file": "chapters/part06_pages0151-0180.txt",
+    "chars": 104337
+   },
+   {
+    "seq": 7,
+    "title": "pages 181-210",
+    "start_page": 181,
+    "end_page": 210,
+    "file": "chapters/part07_pages0181-0210.txt",
+    "chars": 99252
+   },
+   {
+    "seq": 8,
+    "title": "pages 211-240",
+    "start_page": 211,
+    "end_page": 240,
+    "file": "chapters/part08_pages0211-0240__part1of3.txt",
+    "chars": 116179,
+    "parts": [
+     "part08_pages0211-0240__part1of3.txt",
+     "part08_pages0211-0240__part2of3.txt",
+     "part08_pages0211-0240__part3of3.txt"
+    ]
+   },
+   {
+    "seq": 9,
+    "title": "pages 241-270",
+    "start_page": 241,
+    "end_page": 270,
+    "file": "chapters/part09_pages0241-0270.txt",
+    "chars": 106052
+   },
+   {
+    "seq": 10,
+    "title": "pages 271-300",
+    "start_page": 271,
+    "end_page": 300,
+    "file": "chapters/part10_pages0271-0300.txt",
+    "chars": 95347
+   },
+   {
+    "seq": 11,
+    "title": "pages 301-330",
+    "start_page": 301,
+    "end_page": 330,
+    "file": "chapters/part11_pages0301-0330.txt",
+    "chars": 99964
+   },
+   {
+    "seq": 12,
+    "title": "pages 331-360",
+    "start_page": 331,
+    "end_page": 360,
+    "file": "chapters/part12_pages0331-0360.txt",
+    "chars": 87468
+   },
+   {
+    "seq": 13,
+    "title": "pages 361-390",
+    "start_page": 361,
+    "end_page": 390,
+    "file": "chapters/part13_pages0361-0390.txt",
+    "chars": 77328
+   },
+   {
+    "seq": 14,
+    "title": "pages 391-420",
+    "start_page": 391,
+    "end_page": 420,
+    "file": "chapters/part14_pages0391-0420.txt",
+    "chars": 60363
+   },
+   {
+    "seq": 15,
+    "title": "pages 421-436",
+    "start_page": 421,
+    "end_page": 436,
+    "file": "chapters/part15_pages0421-0436.txt",
+    "chars": 25852
+   }
+  ],
+  "total_chars": 1276446,
+  "status": "OK"
+ },
+ "book-ubd": {
+  "book_id": "book-ubd",
+  "title": "追求理解的教学设计 第二版 (Wiggins & McTighe)",
+  "source_file": "追求理解的教学设计(第二版) (格兰特·威金斯  杰伊·麦克泰格) (z-library.sk, 1lib.sk, z-lib.sk).epub",
+  "format": "epub",
+  "text_layer": true,
+  "chapters": [
+   {
+    "seq": 1,
+    "title": "doc-01",
+    "file": "chapters/ch01_doc-01.txt",
+    "chars": 723
+   },
+   {
+    "seq": 2,
+    "title": "doc-02",
+    "file": "chapters/ch02_doc-02.txt",
+    "chars": 408
+   },
+   {
+    "seq": 3,
+    "title": "序",
+    "file": "chapters/ch03_序.txt",
+    "chars": 1594
+   },
+   {
+    "seq": 4,
+    "title": "译者序",
+    "file": "chapters/ch04_译者序.txt",
+    "chars": 3047
+   },
+   {
+    "seq": 5,
+    "title": "前言",
+    "file": "chapters/ch05_前言.txt",
+    "chars": 3179
+   },
+   {
+    "seq": 6,
+    "title": "致谢",
+    "file": "chapters/ch06_致谢.txt",
+    "chars": 1002
+   },
+   {
+    "seq": 7,
+    "title": "doc-07",
+    "file": "chapters/ch07_doc-07.txt",
+    "chars": 1826
+   },
+   {
+    "seq": 8,
+    "title": "绪论",
+    "file": "chapters/ch08_绪论.txt",
+    "chars": 2275
+   },
+   {
+    "seq": 9,
+    "title": "本书内容",
+    "file": "chapters/ch09_本书内容.txt",
+    "chars": 1355
+   },
+   {
+    "seq": 10,
+    "title": "关键术语",
+    "file": "chapters/ch10_关键术语.txt",
+    "chars": 2062
+   },
+   {
+    "seq": 11,
+    "title": "关于本书可能误解的解释",
+    "file": "chapters/ch11_关于本书可能误解的解释.txt",
+    "chars": 1825
+   },
+   {
+    "seq": 12,
+    "title": "提醒与说明",
+    "file": "chapters/ch12_提醒与说明.txt",
+    "chars": 2166
+   },
+   {
+    "seq": 13,
+    "title": "第一章 逆向设计",
+    "file": "chapters/ch13_第一章 逆向设计.txt",
+    "chars": 1254
+   },
+   {
+    "seq": 14,
+    "title": "为什么“逆向”是最好的",
+    "file": "chapters/ch14_为什么“逆向”是最好的.txt",
+    "chars": 1802
+   },
+   {
+    "seq": 15,
+    "title": "传统设计的两个误区",
+    "file": "chapters/ch15_传统设计的两个误区.txt",
+    "chars": 1725
+   },
+   {
+    "seq": 16,
+    "title": "逆向设计的三个阶段",
+    "file": "chapters/ch16_逆向设计的三个阶段.txt",
+    "chars": 3043
+   },
+   {
+    "seq": 17,
+    "title": "逆向设计模板",
+    "file": "chapters/ch17_逆向设计模板.txt",
+    "chars": 1325
+   },
+   {
+    "seq": 18,
+    "title": "设计标准",
+    "file": "chapters/ch18_设计标准.txt",
+    "chars": 1120
+   },
+   {
+    "seq": 19,
+    "title": "设计工具",
+    "file": "chapters/ch19_设计工具.txt",
+    "chars": 926
+   },
+   {
+    "seq": 20,
+    "title": "鲍勃·詹姆斯的逆向设计实践",
+    "file": "chapters/ch20_鲍勃·詹姆斯的逆向设计实践.txt",
+    "chars": 2617
+   },
+   {
+    "seq": 21,
+    "title": "关于设计过程的几点说明",
+    "file": "chapters/ch21_关于设计过程的几点说明.txt",
+    "chars": 648
+   },
+   {
+    "seq": 22,
+    "title": "预览",
+    "file": "chapters/ch22_预览.txt",
+    "chars": 402
+   },
+   {
+    "seq": 23,
+    "title": "第二章 理解“理解”",
+    "file": "chapters/ch23_第二章 理解“理解”.txt",
+    "chars": 2321
+   },
+   {
+    "seq": 24,
+    "title": "理解作为有意义的推断",
+    "file": "chapters/ch24_理解作为有意义的推断.txt",
+    "chars": 1915
+   },
+   {
+    "seq": 25,
+    "title": "理解的可迁移性",
+    "file": "chapters/ch25_理解的可迁移性.txt",
+    "chars": 3456
+   },
+   {
+    "seq": 26,
+    "title": "理解作为名词",
+    "file": "chapters/ch26_理解作为名词.txt",
+    "chars": 1110
+   },
+   {
+    "seq": 27,
+    "title": "专家盲点",
+    "file": "chapters/ch27_专家盲点.txt",
+    "chars": 1665
+   },
+   {
+    "seq": 28,
+    "title": "理解的证据",
+    "file": "chapters/ch28_理解的证据.txt",
+    "chars": 3966
+   },
+   {
+    "seq": 29,
+    "title": "学生的误解以及我们的感悟",
+    "file": "chapters/ch29_学生的误解以及我们的感悟.txt",
+    "chars": 5316
+   },
+   {
+    "seq": 30,
+    "title": "第三章 明确目标",
+    "file": "chapters/ch30_第三章 明确目标.txt",
+    "chars": 3531
+   },
+   {
+    "seq": 31,
+    "title": "标准制定",
+    "file": "chapters/ch31_标准制定.txt",
+    "chars": 1718
+   },
+   {
+    "seq": 32,
+    "title": "解析标准",
+    "file": "chapters/ch32_解析标准.txt",
+    "chars": 2528
+   },
+   {
+    "seq": 33,
+    "title": "究竟什么是真正的大概念和核心任务？",
+    "file": "chapters/ch33_究竟什么是真正的大概念和核心任务.txt",
+    "chars": 4922
+   },
+   {
+    "seq": 34,
+    "title": "一个确定了优先次序的框架",
+    "file": "chapters/ch34_一个确定了优先次序的框架.txt",
+    "chars": 1291
+   },
+   {
+    "seq": 35,
+    "title": "发现大概念的更多建议",
+    "file": "chapters/ch35_发现大概念的更多建议.txt",
+    "chars": 1941
+   },
+   {
+    "seq": 36,
+    "title": "教师的“新装”",
+    "file": "chapters/ch36_教师的“新装”.txt",
+    "chars": 3114
+   },
+   {
+    "seq": 37,
+    "title": "根据迁移任务制定目标",
+    "file": "chapters/ch37_根据迁移任务制定目标.txt",
+    "chars": 3200
+   },
+   {
+    "seq": 38,
+    "title": "鲍勃·詹姆斯的逆向设计实践",
+    "file": "chapters/ch38_鲍勃·詹姆斯的逆向设计实践.txt",
+    "chars": 649
+   },
+   {
+    "seq": 39,
+    "title": "第四章 理解六侧面",
+    "file": "chapters/ch39_第四章 理解六侧面.txt",
+    "chars": 3147
+   },
+   {
+    "seq": 40,
+    "title": "侧面1：解释",
+    "file": "chapters/ch40_侧面1 解释.txt",
+    "chars": 2796
+   },
+   {
+    "seq": 41,
+    "title": "侧面2：阐明",
+    "file": "chapters/ch41_侧面2 阐明.txt",
+    "chars": 4273
+   },
+   {
+    "seq": 42,
+    "title": "侧面3：应用",
+    "file": "chapters/ch42_侧面3 应用.txt",
+    "chars": 2093
+   },
+   {
+    "seq": 43,
+    "title": "侧面4：洞察",
+    "file": "chapters/ch43_侧面4 洞察.txt",
+    "chars": 2821
+   },
+   {
+    "seq": 44,
+    "title": "侧面5：神入",
+    "file": "chapters/ch44_侧面5 神入.txt",
+    "chars": 2486
+   },
+   {
+    "seq": 45,
+    "title": "侧面6：自知",
+    "file": "chapters/ch45_侧面6 自知.txt",
+    "chars": 2762
+   },
+   {
+    "seq": 46,
+    "title": "理解六侧面对教与学的关键启示",
+    "file": "chapters/ch46_理解六侧面对教与学的关键启示.txt",
+    "chars": 1225
+   },
+   {
+    "seq": 47,
+    "title": "第五章 基本问题：通向理解之门",
+    "file": "chapters/ch47_第五章 基本问题 通向理解之门.txt",
+    "chars": 1359
+   },
+   {
+    "seq": 48,
+    "title": "问题：大概念航标",
+    "file": "chapters/ch48_问题 大概念航标.txt",
+    "chars": 789
+   },
+   {
+    "seq": 49,
+    "title": "是什么使一个问题成为基本问题？",
+    "file": "chapters/ch49_是什么使一个问题成为基本问题.txt",
+    "chars": 4844
+   },
+   {
+    "seq": 50,
+    "title": "技能领域的基本问题",
+    "file": "chapters/ch50_技能领域的基本问题.txt",
+    "chars": 1159
+   },
+   {
+    "seq": 51,
+    "title": "专题性与综合性的基本问题",
+    "file": "chapters/ch51_专题性与综合性的基本问题.txt",
+    "chars": 1270
+   },
+   {
+    "seq": 52,
+    "title": "对基本问题更细致的研究",
+    "file": "chapters/ch52_对基本问题更细致的研究.txt",
+    "chars": 1148
+   },
+   {
+    "seq": 53,
+    "title": "基本问题：强调多元",
+    "file": "chapters/ch53_基本问题 强调多元.txt",
+    "chars": 633
+   },
+   {
+    "seq": 54,
+    "title": "提出基本问题的技巧",
+    "file": "chapters/ch54_提出基本问题的技巧.txt",
+    "chars": 1918
+   },
+   {
+    "seq": 55,
+    "title": "使用基本问题的技巧",
+    "file": "chapters/ch55_使用基本问题的技巧.txt",
+    "chars": 632
+   },
+   {
+    "seq": 56,
+    "title": "围绕开放问题架构工作的重要性",
+    "file": "chapters/ch56_围绕开放问题架构工作的重要性.txt",
+    "chars": 2918
+   },
+   {
+    "seq": 57,
+    "title": "鲍勃·詹姆斯的逆向设计实践",
+    "file": "chapters/ch57_鲍勃·詹姆斯的逆向设计实践.txt",
+    "chars": 856
+   },
+   {
+    "seq": 58,
+    "title": "第六章 架构理解",
+    "file": "chapters/ch58_第六章 架构理解.txt",
+    "chars": 605
+   },
+   {
+    "seq": 59,
+    "title": "辨别理解的特征",
+    "file": "chapters/ch59_辨别理解的特征.txt",
+    "chars": 1112
+   },
+   {
+    "seq": 60,
+    "title": "界定理解",
+    "file": "chapters/ch60_界定理解.txt",
+    "chars": 1375
+   },
+   {
+    "seq": 61,
+    "title": "主题性理解和综合性理解",
+    "file": "chapters/ch61_主题性理解和综合性理解.txt",
+    "chars": 826
+   },
+   {
+    "seq": 62,
+    "title": "理解与事实性知识",
+    "file": "chapters/ch62_理解与事实性知识.txt",
+    "chars": 810
+   },
+   {
+    "seq": 63,
+    "title": "对技能的理解",
+    "file": "chapters/ch63_对技能的理解.txt",
+    "chars": 781
+   },
+   {
+    "seq": 64,
+    "title": "内容标准和理解",
+    "file": "chapters/ch64_内容标准和理解.txt",
+    "chars": 1281
+   },
+   {
+    "seq": 65,
+    "title": "确定和架构理解的技巧",
+    "file": "chapters/ch65_确定和架构理解的技巧.txt",
+    "chars": 1126
+   },
+   {
+    "seq": 66,
+    "title": "理解和发展的问题",
+    "file": "chapters/ch66_理解和发展的问题.txt",
+    "chars": 2450
+   },
+   {
+    "seq": 67,
+    "title": "回顾勾股定理",
+    "file": "chapters/ch67_回顾勾股定理.txt",
+    "chars": 1037
+   },
+   {
+    "seq": 68,
+    "title": "理解作为目标",
+    "file": "chapters/ch68_理解作为目标.txt",
+    "chars": 966
+   },
+   {
+    "seq": 69,
+    "title": "对可预料误解的认知",
+    "file": "chapters/ch69_对可预料误解的认知.txt",
+    "chars": 632
+   },
+   {
+    "seq": 70,
+    "title": "要认识到可能不只有一种理解",
+    "file": "chapters/ch70_要认识到可能不只有一种理解.txt",
+    "chars": 414
+   },
+   {
+    "seq": 71,
+    "title": "理解的不可靠性和多元化",
+    "file": "chapters/ch71_理解的不可靠性和多元化.txt",
+    "chars": 1222
+   },
+   {
+    "seq": 72,
+    "title": "鲍勃·詹姆斯的逆向设计实践",
+    "file": "chapters/ch72_鲍勃·詹姆斯的逆向设计实践.txt",
+    "chars": 655
+   },
+   {
+    "seq": 73,
+    "title": "总结",
+    "file": "chapters/ch73_总结.txt",
+    "chars": 400
+   },
+   {
+    "seq": 74,
+    "title": "第七章 像评估员一样思考",
+    "file": "chapters/ch74_第七章 像评估员一样思考.txt",
+    "chars": 1810
+   },
+   {
+    "seq": 75,
+    "title": "三个基础性问题",
+    "file": "chapters/ch75_三个基础性问题.txt",
+    "chars": 483
+   },
+   {
+    "seq": 76,
+    "title": "一个非自然的过程",
+    "file": "chapters/ch76_一个非自然的过程.txt",
+    "chars": 631
+   },
+   {
+    "seq": 77,
+    "title": "从“快照”到“剪贴簿”",
+    "file": "chapters/ch77_从“快照”到“剪贴簿”.txt",
+    "chars": 523
+   },
+   {
+    "seq": 78,
+    "title": "真实表现——必要而非虚饰",
+    "file": "chapters/ch78_真实表现——必要而非虚饰.txt",
+    "chars": 1464
+   },
+   {
+    "seq": 79,
+    "title": "围绕问题而不只是围绕练习进行设计",
+    "file": "chapters/ch79_围绕问题而不只是围绕练习进行设计.txt",
+    "chars": 1682
+   },
+   {
+    "seq": 80,
+    "title": "使用GRASPS架构表现性任务",
+    "file": "chapters/ch80_使用GRASPS架构表现性任务.txt",
+    "chars": 979
+   },
+   {
+    "seq": 81,
+    "title": "表现性任务的教学片断",
+    "file": "chapters/ch81_表现性任务的教学片断.txt",
+    "chars": 1218
+   },
+   {
+    "seq": 82,
+    "title": "使用理解六侧面作为评估蓝图",
+    "file": "chapters/ch82_使用理解六侧面作为评估蓝图.txt",
+    "chars": 3498
+   },
+   {
+    "seq": 83,
+    "title": "为评估使用基本问题",
+    "file": "chapters/ch83_为评估使用基本问题.txt",
+    "chars": 381
+   },
+   {
+    "seq": 84,
+    "title": "围绕证据进行",
+    "file": "chapters/ch84_围绕证据进行.txt",
+    "chars": 1186
+   },
+   {
+    "seq": 85,
+    "title": "鲍勃·詹姆斯的逆向设计实践",
+    "file": "chapters/ch85_鲍勃·詹姆斯的逆向设计实践.txt",
+    "chars": 713
+   },
+   {
+    "seq": 86,
+    "title": "第八章 指标和效度",
+    "file": "chapters/ch86_第八章 指标和效度.txt",
+    "chars": 576
+   },
+   {
+    "seq": 87,
+    "title": "对指标的需求",
+    "file": "chapters/ch87_对指标的需求.txt",
+    "chars": 755
+   },
+   {
+    "seq": 88,
+    "title": "从指标到量规",
+    "file": "chapters/ch88_从指标到量规.txt",
+    "chars": 947
+   },
+   {
+    "seq": 89,
+    "title": "用量规评估理解",
+    "file": "chapters/ch89_用量规评估理解.txt",
+    "chars": 1183
+   },
+   {
+    "seq": 90,
+    "title": "基于指标和量规进行逆向设计",
+    "file": "chapters/ch90_基于指标和量规进行逆向设计.txt",
+    "chars": 584
+   },
+   {
+    "seq": 91,
+    "title": "侧面和指标",
+    "file": "chapters/ch91_侧面和指标.txt",
+    "chars": 1835
+   },
+   {
+    "seq": 92,
+    "title": "根据学生工作来设计和完善量规",
+    "file": "chapters/ch92_根据学生工作来设计和完善量规.txt",
+    "chars": 1055
+   },
+   {
+    "seq": 93,
+    "title": "效度的挑战",
+    "file": "chapters/ch93_效度的挑战.txt",
+    "chars": 3150
+   },
+   {
+    "seq": 94,
+    "title": "逆向设计中的效度自评",
+    "file": "chapters/ch94_逆向设计中的效度自评.txt",
+    "chars": 1018
+   },
+   {
+    "seq": 95,
+    "title": "信度：对评估模式的信心",
+    "file": "chapters/ch95_信度 对评估模式的信心.txt",
+    "chars": 694
+   },
+   {
+    "seq": 96,
+    "title": "通用指导原则",
+    "file": "chapters/ch96_通用指导原则.txt",
+    "chars": 1089
+   },
+   {
+    "seq": 97,
+    "title": "第九章 设计学习",
+    "file": "chapters/ch97_第九章 设计学习.txt",
+    "chars": 1643
+   },
+   {
+    "seq": 98,
+    "title": "最佳设计兼具吸引力与有效性",
+    "file": "chapters/ch98_最佳设计兼具吸引力与有效性.txt",
+    "chars": 1557
+   },
+   {
+    "seq": 99,
+    "title": "最佳设计的特点",
+    "file": "chapters/ch99_最佳设计的特点.txt",
+    "chars": 819
+   },
+   {
+    "seq": 100,
+    "title": "教学计划中的WHERETO要素",
+    "file": "chapters/ch100_教学计划中的WHERETO要素.txt",
+    "chars": 336
+   },
+   {
+    "seq": 101,
+    "title": "W——学习方向（Where）和原因（Why）",
+    "file": "chapters/ch101_W——学习方向(Where)和原因(Why).txt",
+    "chars": 3473
+   },
+   {
+    "seq": 102,
+    "title": "H——吸引（Hook）和保持（Hold）",
+    "file": "chapters/ch102_H——吸引(Hook)和保持(Hold).txt",
+    "chars": 6421
+   },
+   {
+    "seq": 103,
+    "title": "E——探索（Explore）和体验（Experience），准备（Equip）和使能（Enable）",
+    "file": "chapters/ch103_E——探索(Explore)和体验(Experience),准备(Equip)和使能(Enabl.txt",
+    "chars": 3639
+   },
+   {
+    "seq": 104,
+    "title": "R——反思（Reflect），重新考虑（Rethink）与修改（Revise）",
+    "file": "chapters/ch104_R——反思(Reflect),重新考虑(Rethink)与修改(Revise).txt",
+    "chars": 2245
+   },
+   {
+    "seq": 105,
+    "title": "E——评价（Evaluate）工作及进展",
+    "file": "chapters/ch105_E——评价(Evaluate)工作及进展.txt",
+    "chars": 2278
+   },
+   {
+    "seq": 106,
+    "title": "T——量身定制（Tailor）",
+    "file": "chapters/ch106_T——量身定制(Tailor).txt",
+    "chars": 1842
+   },
+   {
+    "seq": 107,
+    "title": "O——为最佳效果而组织（Organize）",
+    "file": "chapters/ch107_O——为最佳效果而组织(Organize).txt",
+    "chars": 2024
+   },
+   {
+    "seq": 108,
+    "title": "将设计元素有效整合的技巧",
+    "file": "chapters/ch108_将设计元素有效整合的技巧.txt",
+    "chars": 1678
+   },
+   {
+    "seq": 109,
+    "title": "鲍勃·詹姆斯的逆向设计实践",
+    "file": "chapters/ch109_鲍勃·詹姆斯的逆向设计实践.txt",
+    "chars": 1777
+   },
+   {
+    "seq": 110,
+    "title": "第十章 为理解而教",
+    "file": "chapters/ch110_第十章 为理解而教.txt",
+    "chars": 882
+   },
+   {
+    "seq": 111,
+    "title": "灌输与揭示",
+    "file": "chapters/ch111_灌输与揭示.txt",
+    "chars": 2456
+   },
+   {
+    "seq": 112,
+    "title": "教材和为理解而教",
+    "file": "chapters/ch112_教材和为理解而教.txt",
+    "chars": 2091
+   },
+   {
+    "seq": 113,
+    "title": "教师的主要作用：设计正确的体验",
+    "file": "chapters/ch113_教师的主要作用 设计正确的体验.txt",
+    "chars": 2630
+   },
+   {
+    "seq": 114,
+    "title": "揭示：深入主题的过程和论证",
+    "file": "chapters/ch114_揭示 深入主题的过程和论证.txt",
+    "chars": 4359
+   },
+   {
+    "seq": 115,
+    "title": "突破过度简化：质疑过去和现在的理解",
+    "file": "chapters/ch115_突破过度简化 质疑过去和现在的理解.txt",
+    "chars": 755
+   },
+   {
+    "seq": 116,
+    "title": "对教学时间和方式进行更多有目的的思考",
+    "file": "chapters/ch116_对教学时间和方式进行更多有目的的思考.txt",
+    "chars": 991
+   },
+   {
+    "seq": 117,
+    "title": "回到营养单元",
+    "file": "chapters/ch117_回到营养单元.txt",
+    "chars": 680
+   },
+   {
+    "seq": 118,
+    "title": "谨防习惯和舒适引发的自我欺骗",
+    "file": "chapters/ch118_谨防习惯和舒适引发的自我欺骗.txt",
+    "chars": 1545
+   },
+   {
+    "seq": 119,
+    "title": "将教学类型与内容类型相关联",
+    "file": "chapters/ch119_将教学类型与内容类型相关联.txt",
+    "chars": 927
+   },
+   {
+    "seq": 120,
+    "title": "时机就是一切",
+    "file": "chapters/ch120_时机就是一切.txt",
+    "chars": 1529
+   },
+   {
+    "seq": 121,
+    "title": "需要更多的形成性评估",
+    "file": "chapters/ch121_需要更多的形成性评估.txt",
+    "chars": 1325
+   },
+   {
+    "seq": 122,
+    "title": "理解以及知识与技能的应用",
+    "file": "chapters/ch122_理解以及知识与技能的应用.txt",
+    "chars": 2835
+   },
+   {
+    "seq": 123,
+    "title": "鲍勃·詹姆斯的逆向设计实践",
+    "file": "chapters/ch123_鲍勃·詹姆斯的逆向设计实践.txt",
+    "chars": 581
+   },
+   {
+    "seq": 124,
+    "title": "第十一章 设计过程",
+    "file": "chapters/ch124_第十一章 设计过程.txt",
+    "chars": 2192
+   },
+   {
+    "seq": 125,
+    "title": "设计入门",
+    "file": "chapters/ch125_设计入门.txt",
+    "chars": 1443
+   },
+   {
+    "seq": 126,
+    "title": "修订已有设计",
+    "file": "chapters/ch126_修订已有设计.txt",
+    "chars": 2018
+   },
+   {
+    "seq": 127,
+    "title": "标准，而非“菜谱”",
+    "file": "chapters/ch127_标准,而非“菜谱”.txt",
+    "chars": 984
+   },
+   {
+    "seq": 128,
+    "title": "设计中不可避免的困境",
+    "file": "chapters/ch128_设计中不可避免的困境.txt",
+    "chars": 2698
+   },
+   {
+    "seq": 129,
+    "title": "解决困境的拙见",
+    "file": "chapters/ch129_解决困境的拙见.txt",
+    "chars": 1726
+   },
+   {
+    "seq": 130,
+    "title": "调整",
+    "file": "chapters/ch130_调整.txt",
+    "chars": 606
+   },
+   {
+    "seq": 131,
+    "title": "第十二章 宏观设计：将UbD作为课程框架",
+    "file": "chapters/ch131_第十二章 宏观设计 将UbD作为课程框架.txt",
+    "chars": 749
+   },
+   {
+    "seq": 132,
+    "title": "多大算大？",
+    "file": "chapters/ch132_多大算大.txt",
+    "chars": 383
+   },
+   {
+    "seq": 133,
+    "title": "将基本问题作为课程和学科的基础",
+    "file": "chapters/ch133_将基本问题作为课程和学科的基础.txt",
+    "chars": 2128
+   },
+   {
+    "seq": 134,
+    "title": "跨学科的问题",
+    "file": "chapters/ch134_跨学科的问题.txt",
+    "chars": 1021
+   },
+   {
+    "seq": 135,
+    "title": "围绕表现性任务制定课程框架",
+    "file": "chapters/ch135_围绕表现性任务制定课程框架.txt",
+    "chars": 2103
+   },
+   {
+    "seq": 136,
+    "title": "从任务到量规",
+    "file": "chapters/ch136_从任务到量规.txt",
+    "chars": 4361
+   },
+   {
+    "seq": 137,
+    "title": "为了理解将“范围和序列”用于课程",
+    "file": "chapters/ch137_为了理解将“范围和序列”用于课程.txt",
+    "chars": 1954
+   },
+   {
+    "seq": 138,
+    "title": "内容的逻辑VS理解内容的逻辑",
+    "file": "chapters/ch138_内容的逻辑VS理解内容的逻辑.txt",
+    "chars": 2051
+   },
+   {
+    "seq": 139,
+    "title": "重新思考范围及序列",
+    "file": "chapters/ch139_重新思考范围及序列.txt",
+    "chars": 1018
+   },
+   {
+    "seq": 140,
+    "title": "激发兴趣与反思、再反思",
+    "file": "chapters/ch140_激发兴趣与反思、再反思.txt",
+    "chars": 1146
+   },
+   {
+    "seq": 141,
+    "title": "螺旋式课程",
+    "file": "chapters/ch141_螺旋式课程.txt",
+    "chars": 3695
+   },
+   {
+    "seq": 142,
+    "title": "更好的课程大纲",
+    "file": "chapters/ch142_更好的课程大纲.txt",
+    "chars": 1229
+   },
+   {
+    "seq": 143,
+    "title": "第十三章 “虽然如此，但是……”",
+    "file": "chapters/ch143_第十三章 “虽然如此,但是......”.txt",
+    "chars": 892
+   },
+   {
+    "seq": 144,
+    "title": "错误观念1：“虽然如此，但是……我们不得不为了应试而教。”",
+    "file": "chapters/ch144_错误观念1 “虽然如此,但是......我们不得不为了应试而教。”.txt",
+    "chars": 6008
+   },
+   {
+    "seq": 145,
+    "title": "错误观念2：“虽然如此，但是……我们有太多内容要讲。”",
+    "file": "chapters/ch145_错误观念2 “虽然如此,但是......我们有太多内容要讲。”.txt",
+    "chars": 6287
+   },
+   {
+    "seq": 146,
+    "title": "错误观念3：“虽然如此，但是……这项工作太难，而且我也没时间。”",
+    "file": "chapters/ch146_错误观念3 “虽然如此,但是......这项工作太难,而且我也没时间。”.txt",
+    "chars": 5329
+   },
+   {
+    "seq": 147,
+    "title": "结论",
+    "file": "chapters/ch147_结论.txt",
+    "chars": 823
+   },
+   {
+    "seq": 148,
+    "title": "后记：开始行动吧",
+    "file": "chapters/ch148_后记 开始行动吧.txt",
+    "chars": 1207
+   },
+   {
+    "seq": 149,
+    "title": "通过合作提高成效",
+    "file": "chapters/ch149_通过合作提高成效.txt",
+    "chars": 1083
+   },
+   {
+    "seq": 150,
+    "title": "附录：6页模板范例",
+    "file": "chapters/ch150_附录 6页模板范例.txt",
+    "chars": 1726
+   },
+   {
+    "seq": 151,
+    "title": "术语表",
+    "file": "chapters/ch151_术语表.txt",
+    "chars": 20541
+   },
+   {
+    "seq": 152,
+    "title": "参考资料",
+    "file": "chapters/ch152_参考资料.txt",
+    "chars": 37802
+   },
+   {
+    "seq": 153,
+    "title": "作者简介",
+    "file": "chapters/ch153_作者简介.txt",
+    "chars": 2312
+   }
+  ],
+  "total_chars": 332075,
+  "status": "OK"
+ },
+ "book-hlw-cn": {
+  "book_id": "book-hlw-cn",
+  "title": "聪明教学7原理：基于学习科学的教学策略 (Ambrose)",
+  "source_file": "聪明教学7原理 - 基于学习科学的教学策略 (苏珊·A·安布罗斯) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+  "format": "pdf",
+  "pages": 213,
+  "mean_chars_per_page_mid": 0.0,
+  "text_layer": false,
+  "toc_entries": 29,
+  "chapters": [
+   {
+    "seq": 1,
+    "title": "pages 1-30",
+    "start_page": 1,
+    "end_page": 30,
+    "file": "chapters/part01_pages0001-0030.txt",
+    "chars": 0
+   },
+   {
+    "seq": 2,
+    "title": "pages 31-60",
+    "start_page": 31,
+    "end_page": 60,
+    "file": "chapters/part02_pages0031-0060.txt",
+    "chars": 0
+   },
+   {
+    "seq": 3,
+    "title": "pages 61-90",
+    "start_page": 61,
+    "end_page": 90,
+    "file": "chapters/part03_pages0061-0090.txt",
+    "chars": 0
+   },
+   {
+    "seq": 4,
+    "title": "pages 91-120",
+    "start_page": 91,
+    "end_page": 120,
+    "file": "chapters/part04_pages0091-0120.txt",
+    "chars": 0
+   },
+   {
+    "seq": 5,
+    "title": "pages 121-150",
+    "start_page": 121,
+    "end_page": 150,
+    "file": "chapters/part05_pages0121-0150.txt",
+    "chars": 0
+   },
+   {
+    "seq": 6,
+    "title": "pages 151-180",
+    "start_page": 151,
+    "end_page": 180,
+    "file": "chapters/part06_pages0151-0180.txt",
+    "chars": 0
+   },
+   {
+    "seq": 7,
+    "title": "pages 181-210",
+    "start_page": 181,
+    "end_page": 210,
+    "file": "chapters/part07_pages0181-0210.txt",
+    "chars": 0
+   },
+   {
+    "seq": 8,
+    "title": "pages 211-213",
+    "start_page": 211,
+    "end_page": 213,
+    "file": "chapters/part08_pages0211-0213.txt",
+    "chars": 0
+   }
+  ],
+  "total_chars": 0,
+  "status": "SCANNED?"
+ },
+ "book-pi-liansheng": {
+  "book_id": "book-pi-liansheng",
+  "title": "教学设计 (皮连生主编)",
+  "source_file": "教学设计 (皮连生主编, 皮连生主编 , 王小朋, 胡谊副主编, 皮连生, 王小朋, 胡谊) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+  "format": "pdf",
+  "pages": 643,
+  "mean_chars_per_page_mid": 0.0,
+  "text_layer": false,
+  "toc_entries": 0,
+  "chapters": [
+   {
+    "seq": 1,
+    "title": "pages 1-30",
+    "start_page": 1,
+    "end_page": 30,
+    "file": "chapters/part01_pages0001-0030.txt",
+    "chars": 0
+   },
+   {
+    "seq": 2,
+    "title": "pages 31-60",
+    "start_page": 31,
+    "end_page": 60,
+    "file": "chapters/part02_pages0031-0060.txt",
+    "chars": 0
+   },
+   {
+    "seq": 3,
+    "title": "pages 61-90",
+    "start_page": 61,
+    "end_page": 90,
+    "file": "chapters/part03_pages0061-0090.txt",
+    "chars": 0
+   },
+   {
+    "seq": 4,
+    "title": "pages 91-120",
+    "start_page": 91,
+    "end_page": 120,
+    "file": "chapters/part04_pages0091-0120.txt",
+    "chars": 0
+   },
+   {
+    "seq": 5,
+    "title": "pages 121-150",
+    "start_page": 121,
+    "end_page": 150,
+    "file": "chapters/part05_pages0121-0150.txt",
+    "chars": 0
+   },
+   {
+    "seq": 6,
+    "title": "pages 151-180",
+    "start_page": 151,
+    "end_page": 180,
+    "file": "chapters/part06_pages0151-0180.txt",
+    "chars": 0
+   },
+   {
+    "seq": 7,
+    "title": "pages 181-210",
+    "start_page": 181,
+    "end_page": 210,
+    "file": "chapters/part07_pages0181-0210.txt",
+    "chars": 0
+   },
+   {
+    "seq": 8,
+    "title": "pages 211-240",
+    "start_page": 211,
+    "end_page": 240,
+    "file": "chapters/part08_pages0211-0240.txt",
+    "chars": 0
+   },
+   {
+    "seq": 9,
+    "title": "pages 241-270",
+    "start_page": 241,
+    "end_page": 270,
+    "file": "chapters/part09_pages0241-0270.txt",
+    "chars": 0
+   },
+   {
+    "seq": 10,
+    "title": "pages 271-300",
+    "start_page": 271,
+    "end_page": 300,
+    "file": "chapters/part10_pages0271-0300.txt",
+    "chars": 0
+   },
+   {
+    "seq": 11,
+    "title": "pages 301-330",
+    "start_page": 301,
+    "end_page": 330,
+    "file": "chapters/part11_pages0301-0330.txt",
+    "chars": 0
+   },
+   {
+    "seq": 12,
+    "title": "pages 331-360",
+    "start_page": 331,
+    "end_page": 360,
+    "file": "chapters/part12_pages0331-0360.txt",
+    "chars": 0
+   },
+   {
+    "seq": 13,
+    "title": "pages 361-390",
+    "start_page": 361,
+    "end_page": 390,
+    "file": "chapters/part13_pages0361-0390.txt",
+    "chars": 0
+   },
+   {
+    "seq": 14,
+    "title": "pages 391-420",
+    "start_page": 391,
+    "end_page": 420,
+    "file": "chapters/part14_pages0391-0420.txt",
+    "chars": 0
+   },
+   {
+    "seq": 15,
+    "title": "pages 421-450",
+    "start_page": 421,
+    "end_page": 450,
+    "file": "chapters/part15_pages0421-0450.txt",
+    "chars": 0
+   },
+   {
+    "seq": 16,
+    "title": "pages 451-480",
+    "start_page": 451,
+    "end_page": 480,
+    "file": "chapters/part16_pages0451-0480.txt",
+    "chars": 0
+   },
+   {
+    "seq": 17,
+    "title": "pages 481-510",
+    "start_page": 481,
+    "end_page": 510,
+    "file": "chapters/part17_pages0481-0510.txt",
+    "chars": 0
+   },
+   {
+    "seq": 18,
+    "title": "pages 511-540",
+    "start_page": 511,
+    "end_page": 540,
+    "file": "chapters/part18_pages0511-0540.txt",
+    "chars": 0
+   },
+   {
+    "seq": 19,
+    "title": "pages 541-570",
+    "start_page": 541,
+    "end_page": 570,
+    "file": "chapters/part19_pages0541-0570.txt",
+    "chars": 0
+   },
+   {
+    "seq": 20,
+    "title": "pages 571-600",
+    "start_page": 571,
+    "end_page": 600,
+    "file": "chapters/part20_pages0571-0600.txt",
+    "chars": 0
+   },
+   {
+    "seq": 21,
+    "title": "pages 601-630",
+    "start_page": 601,
+    "end_page": 630,
+    "file": "chapters/part21_pages0601-0630.txt",
+    "chars": 0
+   },
+   {
+    "seq": 22,
+    "title": "pages 631-643",
+    "start_page": 631,
+    "end_page": 643,
+    "file": "chapters/part22_pages0631-0643.txt",
+    "chars": 1496
+   }
+  ],
+  "total_chars": 1496,
+  "status": "SCANNED?"
+ },
+ "book-hekekang": {
+  "book_id": "book-hekekang",
+  "title": "教学系统设计 (何克抗等)",
+  "source_file": "教学系统设计 (何克抗，林君芬，张文兰编著, 何克抗, 林君芬, 张文兰编著, 何克抗, 林君芬 etc.) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+  "format": "pdf",
+  "pages": 300,
+  "mean_chars_per_page_mid": 0.0,
+  "text_layer": false,
+  "toc_entries": 0,
+  "chapters": [
+   {
+    "seq": 1,
+    "title": "pages 1-30",
+    "start_page": 1,
+    "end_page": 30,
+    "file": "chapters/part01_pages0001-0030.txt",
+    "chars": 0
+   },
+   {
+    "seq": 2,
+    "title": "pages 31-60",
+    "start_page": 31,
+    "end_page": 60,
+    "file": "chapters/part02_pages0031-0060.txt",
+    "chars": 0
+   },
+   {
+    "seq": 3,
+    "title": "pages 61-90",
+    "start_page": 61,
+    "end_page": 90,
+    "file": "chapters/part03_pages0061-0090.txt",
+    "chars": 0
+   },
+   {
+    "seq": 4,
+    "title": "pages 91-120",
+    "start_page": 91,
+    "end_page": 120,
+    "file": "chapters/part04_pages0091-0120.txt",
+    "chars": 0
+   },
+   {
+    "seq": 5,
+    "title": "pages 121-150",
+    "start_page": 121,
+    "end_page": 150,
+    "file": "chapters/part05_pages0121-0150.txt",
+    "chars": 0
+   },
+   {
+    "seq": 6,
+    "title": "pages 151-180",
+    "start_page": 151,
+    "end_page": 180,
+    "file": "chapters/part06_pages0151-0180.txt",
+    "chars": 0
+   },
+   {
+    "seq": 7,
+    "title": "pages 181-210",
+    "start_page": 181,
+    "end_page": 210,
+    "file": "chapters/part07_pages0181-0210.txt",
+    "chars": 0
+   },
+   {
+    "seq": 8,
+    "title": "pages 211-240",
+    "start_page": 211,
+    "end_page": 240,
+    "file": "chapters/part08_pages0211-0240.txt",
+    "chars": 0
+   },
+   {
+    "seq": 9,
+    "title": "pages 241-270",
+    "start_page": 241,
+    "end_page": 270,
+    "file": "chapters/part09_pages0241-0270.txt",
+    "chars": 0
+   },
+   {
+    "seq": 10,
+    "title": "pages 271-300",
+    "start_page": 271,
+    "end_page": 300,
+    "file": "chapters/part10_pages0271-0300.txt",
+    "chars": 1038
+   }
+  ],
+  "total_chars": 1038,
+  "status": "SCANNED?"
+ },
+ "book-solo": {
+  "book_id": "book-solo",
+  "title": "学习质量评价：SOLO分类理论 (Biggs & Collis)",
+  "source_file": "学习质量评价：SOLO分类理论（可观察的学习成果结构） (（澳）彼格斯，（澳）科利斯) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+  "format": "pdf",
+  "pages": 319,
+  "mean_chars_per_page_mid": 0.0,
+  "text_layer": false,
+  "toc_entries": 68,
+  "chapters": [
+   {
+    "seq": 1,
+    "title": "pages 1-30",
+    "start_page": 1,
+    "end_page": 30,
+    "file": "chapters/part01_pages0001-0030.txt",
+    "chars": 0
+   },
+   {
+    "seq": 2,
+    "title": "pages 31-60",
+    "start_page": 31,
+    "end_page": 60,
+    "file": "chapters/part02_pages0031-0060.txt",
+    "chars": 0
+   },
+   {
+    "seq": 3,
+    "title": "pages 61-90",
+    "start_page": 61,
+    "end_page": 90,
+    "file": "chapters/part03_pages0061-0090.txt",
+    "chars": 0
+   },
+   {
+    "seq": 4,
+    "title": "pages 91-120",
+    "start_page": 91,
+    "end_page": 120,
+    "file": "chapters/part04_pages0091-0120.txt",
+    "chars": 0
+   },
+   {
+    "seq": 5,
+    "title": "pages 121-150",
+    "start_page": 121,
+    "end_page": 150,
+    "file": "chapters/part05_pages0121-0150.txt",
+    "chars": 0
+   },
+   {
+    "seq": 6,
+    "title": "pages 151-180",
+    "start_page": 151,
+    "end_page": 180,
+    "file": "chapters/part06_pages0151-0180.txt",
+    "chars": 0
+   },
+   {
+    "seq": 7,
+    "title": "pages 181-210",
+    "start_page": 181,
+    "end_page": 210,
+    "file": "chapters/part07_pages0181-0210.txt",
+    "chars": 0
+   },
+   {
+    "seq": 8,
+    "title": "pages 211-240",
+    "start_page": 211,
+    "end_page": 240,
+    "file": "chapters/part08_pages0211-0240.txt",
+    "chars": 0
+   },
+   {
+    "seq": 9,
+    "title": "pages 241-270",
+    "start_page": 241,
+    "end_page": 270,
+    "file": "chapters/part09_pages0241-0270.txt",
+    "chars": 0
+   },
+   {
+    "seq": 10,
+    "title": "pages 271-300",
+    "start_page": 271,
+    "end_page": 300,
+    "file": "chapters/part10_pages0271-0300.txt",
+    "chars": 0
+   },
+   {
+    "seq": 11,
+    "title": "pages 301-319",
+    "start_page": 301,
+    "end_page": 319,
+    "file": "chapters/part11_pages0301-0319.txt",
+    "chars": 878
+   }
+  ],
+  "total_chars": 878,
+  "status": "SCANNED?"
+ },
+ "book-tlac": {
+  "book_id": "book-tlac",
+  "title": "像冠军一样教学：62个教学诀窍 (Doug Lemov)",
+  "source_file": "像冠军一样教学：引领学生走向卓越的62个教学诀窍，全球1700万教师口碑相传的教学指南 (（美）道格•莱莫夫) (z-library.sk, 1lib.sk, z-lib.sk).mobi",
+  "format": "mobi",
+  "text_layer": true,
+  "chapters": [
+   {
+    "seq": 1,
+    "title": "像冠军一样教学：62个教学诀窍 (Doug Lemov)",
+    "file": "chapters/ch01_像冠军一样教学 62个教学诀窍 (Doug Lemov)__part1of5.txt",
+    "chars": 256802,
+    "parts": [
+     "ch01_像冠军一样教学 62个教学诀窍 (Doug Lemov)__part1of5.txt",
+     "ch01_像冠军一样教学 62个教学诀窍 (Doug Lemov)__part2of5.txt",
+     "ch01_像冠军一样教学 62个教学诀窍 (Doug Lemov)__part3of5.txt",
+     "ch01_像冠军一样教学 62个教学诀窍 (Doug Lemov)__part4of5.txt",
+     "ch01_像冠军一样教学 62个教学诀窍 (Doug Lemov)__part5of5.txt"
+    ]
+   }
+  ],
+  "total_chars": 513612,
+  "status": "OK",
+  "note": "fulltext.txt 备用全文"
+ },
+ "book-greenhalgh": {
+  "book_id": "book-greenhalgh",
+  "title": "How to Read a Paper (Greenhalgh & Dijkstra)",
+  "source_file": "How to Read a Paper The Basics of Evidence-Based Healthcare (Trisha Greenhalgh, Paul Dijkstra) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+  "format": "pdf",
+  "pages": 347,
+  "mean_chars_per_page_mid": 2683.5,
+  "text_layer": true,
+  "toc_entries": 8,
+  "chapters": [
+   {
+    "seq": 1,
+    "level": 2,
+    "title": "Exercises based on this chapter",
+    "start_page": 46,
+    "end_page": 223,
+    "file": "chapters/ch01_Exercises based on this chapter__part1of9.txt",
+    "chars": 460675,
+    "parts": [
+     "ch01_Exercises based on this chapter__part1of9.txt",
+     "ch01_Exercises based on this chapter__part2of9.txt",
+     "ch01_Exercises based on this chapter__part3of9.txt",
+     "ch01_Exercises based on this chapter__part4of9.txt",
+     "ch01_Exercises based on this chapter__part5of9.txt",
+     "ch01_Exercises based on this chapter__part6of9.txt",
+     "ch01_Exercises based on this chapter__part7of9.txt",
+     "ch01_Exercises based on this chapter__part8of9.txt",
+     "ch01_Exercises based on this chapter__part9of9.txt"
+    ]
+   },
+   {
+    "seq": 2,
+    "level": 2,
+    "title": "Exercises based on this chapter",
+    "start_page": 224,
+    "end_page": 252,
+    "file": "chapters/ch02_Exercises based on this chapter.txt",
+    "chars": 78741
+   },
+   {
+    "seq": 3,
+    "level": 2,
+    "title": "Exercises based on this chapter",
+    "start_page": 253,
+    "end_page": 308,
+    "file": "chapters/ch03_Exercises based on this chapter__part1of3.txt",
+    "chars": 147283,
+    "parts": [
+     "ch03_Exercises based on this chapter__part1of3.txt",
+     "ch03_Exercises based on this chapter__part2of3.txt",
+     "ch03_Exercises based on this chapter__part3of3.txt"
+    ]
+   },
+   {
+    "seq": 4,
+    "level": 2,
+    "title": "Exercises based on this chapter",
+    "start_page": 309,
+    "end_page": 347,
+    "file": "chapters/ch04_Exercises based on this chapter.txt",
+    "chars": 83199
+   }
+  ],
+  "total_chars": 769908,
+  "status": "OK"
+ },
+ "book-how-we-learn": {
+  "book_id": "book-how-we-learn",
+  "title": "如何学习 (Benedict Carey)",
+  "source_file": "如何学习 (本尼迪克特·凯里,Benedict Carey,玉冰) (z-library.sk, 1lib.sk, z-lib.sk).epub",
+  "format": "epub",
+  "text_layer": true,
+  "chapters": [
+   {
+    "seq": 1,
+    "title": "推荐序 成为人人羡慕的第三类学生",
+    "file": "chapters/ch01_推荐序 成为人人羡慕的第三类学生.txt",
+    "chars": 1575
+   },
+   {
+    "seq": 2,
+    "title": "中文版序 理想的学习",
+    "file": "chapters/ch02_中文版序 理想的学习.txt",
+    "chars": 1973
+   },
+   {
+    "seq": 3,
+    "title": "目 录",
+    "file": "chapters/ch03_目 录.txt",
+    "chars": 1191
+   },
+   {
+    "seq": 4,
+    "title": "引言 为什么学习最好的不是最用功的学生",
+    "file": "chapters/ch04_引言 为什么学习最好的不是最用功的学生.txt",
+    "chars": 6119
+   },
+   {
+    "seq": 5,
+    "title": "第一部分 基础理论 学习时大脑是如何运作的",
+    "file": "chapters/ch05_第一部分 基础理论 学习时大脑是如何运作的.txt",
+    "chars": 433
+   },
+   {
+    "seq": 6,
+    "title": "01 编故事的能手：大脑学习的机制",
+    "file": "chapters/ch06_01 编故事的能手 大脑学习的机制.txt",
+    "chars": 13537
+   },
+   {
+    "seq": 7,
+    "title": "02 遗忘的威力：过滤干扰信息，激活深处的宝藏",
+    "file": "chapters/ch07_02 遗忘的威力 过滤干扰信息,激活深处的宝藏.txt",
+    "chars": 16639
+   },
+   {
+    "seq": 8,
+    "title": "第二部分 增强记忆 我们怎样才能记住新东西",
+    "file": "chapters/ch08_第二部分 增强记忆 我们怎样才能记住新东西.txt",
+    "chars": 477
+   },
+   {
+    "seq": 9,
+    "title": "03 打破学习的好习惯：环境对学习的影响",
+    "file": "chapters/ch09_03 打破学习的好习惯 环境对学习的影响.txt",
+    "chars": 16538
+   },
+   {
+    "seq": 10,
+    "title": "04 拉开时间间隔：化整为零才能记得持久",
+    "file": "chapters/ch10_04 拉开时间间隔 化整为零才能记得持久.txt",
+    "chars": 12220
+   },
+   {
+    "seq": 11,
+    "title": "05 先考试后学习：利用无知的潜在价值",
+    "file": "chapters/ch11_05 先考试后学习 利用无知的潜在价值.txt",
+    "chars": 17577
+   },
+   {
+    "seq": 12,
+    "title": "第三部分 解答难题 如何完成生活与工作中的复杂课题",
+    "file": "chapters/ch12_第三部分 解答难题 如何完成生活与工作中的复杂课题.txt",
+    "chars": 562
+   },
+   {
+    "seq": 13,
+    "title": "06 孵化：沉淀思维离不开分心与分享",
+    "file": "chapters/ch13_06 孵化 沉淀思维离不开分心与分享.txt",
+    "chars": 18628
+   },
+   {
+    "seq": 14,
+    "title": "07 渗滤：适度中断，预冲向前，先退一退",
+    "file": "chapters/ch14_07 渗滤 适度中断,预冲向前,先退一退.txt",
+    "chars": 14379
+   },
+   {
+    "seq": 15,
+    "title": "08 交替：混杂在一起印象更深刻",
+    "file": "chapters/ch15_08 交替 混杂在一起印象更深刻.txt",
+    "chars": 16961
+   },
+   {
+    "seq": 16,
+    "title": "第四部分 潜入意识的深海 学霸的终极武器",
+    "file": "chapters/ch16_第四部分 潜入意识的深海 学霸的终极武器.txt",
+    "chars": 520
+   },
+   {
+    "seq": 17,
+    "title": "09 不加思考地习得：把握感知的力量",
+    "file": "chapters/ch17_09 不加思考地习得 把握感知的力量.txt",
+    "chars": 13718
+   },
+   {
+    "seq": 18,
+    "title": "10 打个盹儿，就能赢：让睡眠来巩固你的学习成果",
+    "file": "chapters/ch18_10 打个盹儿,就能赢 让睡眠来巩固你的学习成果.txt",
+    "chars": 13533
+   },
+   {
+    "seq": 19,
+    "title": "尾声 终身学习用好大脑",
+    "file": "chapters/ch19_尾声 终身学习用好大脑.txt",
+    "chars": 7818
+   },
+   {
+    "seq": 20,
+    "title": "不能错过的彩蛋 有关学习的11个关键问题",
+    "file": "chapters/ch20_不能错过的彩蛋 有关学习的11个关键问题.txt",
+    "chars": 3709
+   },
+   {
+    "seq": 21,
+    "title": "致谢",
+    "file": "chapters/ch21_致谢.txt",
+    "chars": 793
+   },
+   {
+    "seq": 22,
+    "title": "译者后记",
+    "file": "chapters/ch22_译者后记.txt",
+    "chars": 947
+   },
+   {
+    "seq": 23,
+    "title": "doc-23",
+    "file": "chapters/ch23_doc-23.txt",
+    "chars": 596
+   }
+  ],
+  "total_chars": 180443,
+  "status": "OK"
+ }
+}

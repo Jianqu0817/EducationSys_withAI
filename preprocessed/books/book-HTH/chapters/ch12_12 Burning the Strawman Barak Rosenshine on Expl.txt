@@ -1,0 +1,584 @@
+12    Burning the Strawman
+129
+DOI: 10.4324/9781003228165-15
+BARAK ROSENSHINE ON EXPLICIT INSTRUCTION
+BURNING THE STRAWMAN
+12
+
+130
+3
+Teaching Techniques
+BURNING THE STRAWMAN
+12
+ARTICLE	Synthesis of Research on Explicit Teaching
+1
+QUOTE
+“A decade of research on teaching has firmly established the
+effectiveness of systematic, step-by-step instruction.” 
+2
+Why You Should Read This Article
+We’re often told that explicit instruction is boring, demotivating, and if
+we believe the late Ken Robinson even that it kills learning. And we hear
+that this is especially the case for younger learners. We should let them,
+among other things, play freely, discover new knowledge, and self-direct
+their own learning. But is that so?
+Paul often brought his granddaughter Elsa to day care on his bike, she
+in a bike-seat on the handlebars in front of him. On the way they talked
+about everything from unicorns to Paw Patrol, and in those discussions
+the meaning of red and green lights in traffic was naturally also part of
+the mix (Grandpa, why do we have to wait here?). When she was a little
+older they were walking in the city, the following conversation ensued:
+
+Q Paul: Elsa, can we cross the street? [The light was red.]
+
+Q Elsa: No Grandpa, the light’s red; you know that. [She’d previously
+learnt while biking to the day care that you had to stop for a red light.]
+
+Q Paul: And now? [The light had changed to green.]
+
+Q Elsa: Yeah, let’s go!
+
+Q Paul: No, wait a second.
+
+Q Elsa: Why Grandpa?
+
+Q Paul: Because we first have to look left
+3 to see if a car is coming
+[exaggerated looking left]; Elsa, which way is left? [I wait for an answer
+1
+ROSENSHINE, B. V. (1986). SYNTHESIS OF RESEARCH ON EXPLICIT TEACHING. EDUCATIONAL
+LEADERSHIP, 43, 60–69.
+2
+IBID., P. 464.
+3
+FOR SOME READERS IT MIGHT BE THE OTHER WAY AROUND.
+
+131
+12    Burning the Strawman
+and acknowledge that she knows this.] Then right [exaggerated
+looking right], and then left [ditto left].
+
+Q Elsa: Why Grandpa? They have a red light and we have green!
+
+Q Paul: Because maybe some naughty person doesn’t stop for their red
+light and hits us.
+
+Q Elsa: Oh, but why do we have to look left a second time?
+
+Q Paul: Because maybe while looking right, a car or bike turns the corner
+and could hit us. [Looking at the light which has turned green.] It’s
+green; can we now cross? First let’s look left and right and left.
+
+Q [We both look left and right and left and Paul saying,] No naughty
+people coming from either direction. Can we go?
+
+Q Elsa: Yes Grandpa. [She makes a move to walk.]
+
+Q Paul: OK, but hold my hand.
+
+Q Paul [at the next intersection]: OK Elsa, it’s your turn now.
+This is an example of explicit instruction. It’s not boring or demotivating.
+It’s lively and playful, and also effective and efficient! It includes explicit
+explaining (instruction), checking prior knowledge before and whether
+something has been learnt after (assessing), allowing independent
+but guided action, etc. Actually, it’s fun for both of us and gives Elsa a
+feeling of accomplishment (and Paul too that she grasped it). We really
+don’t want to think about what would have happened if Paul had let her
+playfully and self-directedly discover how to safely cross the busy street!
+As is clear, explicit instruction is much different from the talk-and-chalk
+strawman that some people paint it to be. This chapter is about one of
+Barak Rosenshine’s articles on what explicit instruction really is.
+Abstract of the Article
+The research on effective teaching conducted since 1974 has yielded
+a pattern of instruction that is particularly useful for teaching a body
+of content or well-defined skills. This pattern is a systematic method
+for presenting material in small steps, pausing to check for student
+understanding, and eliciting active and successful participation from
+all students. Although this method was derived primarily from reading
+and mathematics research conducted in elementary and junior high
+schools, the results are applicable to any “well-structured” discipline
+where the objective is to teach performance skills or mastery of a body of
+knowledge. Specifically, these results are most applicable to the teaching
+of mathematical procedures and computations, reading decoding,
+explicit reading procedures such as distinguishing fact from opinion,
+science facts and concepts, social studies facts and concepts, map skills,
+grammatical concepts and rules, and foreign language vocabulary and
+grammar.
+
+132
+3
+Teaching Techniques
+The Article
+In the previous chapter, Siegried Engelmann’s Direct Instruction was
+discussed with an uppercase “DI” and a very strict approach to how it
+is carried out. In 1976 and 1979, Barak Rosenshine developed his own,
+though similar, approach (direct instruction; lowercase “di’) where
+instructors (1) emphasise academic goals, (2) ensure that learners
+are involved in learning, (3) select learning objectives and monitor
+learner progress, (4) structure learning activities and give immediate,
+academically focused, feedback, and (5) create a task-oriented yet
+“relaxed” learning environment. In 1986, he took it a step further and
+dubbed it explicit instruction as, in his words, “researchers have found
+that when effective teachers teach concepts and skills explicitly” (p. 464),
+students learn better.
+Rosenshine begins his 1986 article with what those researchers found
+to be effective for stimulating concept and skills learning, namely:
+
+Q Beginning lessons by concisely stating the lesson’s goals (explicitly
+letting students know what’s expected of them).
+
+Q Beginning lessons by reviewing previous and/or prerequisite
+learning (in HLH we discussed David Ausubel’s premise that the most
+important factor in learning is what the learner already knows).
+
+Q Presenting new material in small steps (minimising intrinsic cognitive
+load) and having students practice after each step (ensuring storage in
+long-term memory).
+
+Q Ensuring that instructions and explanations are detailed and clear
+(minimising extraneous cognitive load).
+
+Q Providing/requiring active practice (requires cognitive effort to
+process information for better learning and retention).
+
+Q Asking questions, checking student understanding, and obtaining
+responses from all students (lets teacher and learner know if
+something’s been learnt, but this retrieval practice is also a “desirable
+difficulty” – Chapter 14 – which benefits learning).
+
+Q Guiding students during their initial practice (guidance minimises
+extraneous cognitive load and can be faded as learning occurs).
+
+Q Providing systematic feedback and corrections (corrective, directive,
+and/or epistemic feedback as either feed-forward, feed-through, or
+feedback, both in Chapter 19 in HLH).
+
+Q Continuing to practice until students are independent and confident
+(learning and overlearning helps automatise what has been learnt,
+making it instantaneously usable (i.e., retrievable from long-term
+memory) in new situations).
+Direct instruction
+Explicit instruction
+Goals
+Prior knowledge
+Small steps
+Clear instructions
+Active practice
+Checking
+understanding
+Guidance
+Systematic feedback
+Lots of practice
+
+133
+12    Burning the Strawman
+MISINTERPRETATION PROBLEM
+THE AFOREMENTIONED has led to problems because,
+seeing these techniques, teachers (and teacher trainers)
+first tended to see this as a checklist or algorithm (i.e.,
+a process or set of rules to be followed that bring us
+to a desired end-state: learning) and, second, that each
+and every action should be carried out in each and every
+class (it’s not). Teachers also assumed that it’s something
+that can and should be used for all students. Rosenshine
+himself says that “[I]t would be a mistake to say that
+this small-step approach applies to all students or all
+situations. It is most important for young learners, slow
+learners, and for all learners when the material is new,
+difficult, or hierarchical . . . when teaching older, brighter
+students, or when teaching in the middle of a unit, the
+steps are larger; that is, the presentations are longer,
+less time is spent in checking for understanding or in
+guided practice, and more independent practice can be
+done . . . because the students do not need as much help
+and supervision. But even for these situations, it is more
+efficient to return to small-step instruction when the
+material be­comes difficult” (p. 465).
+Rosenshine drew these techniques from research on human
+information processing such as how our working memory is very
+limited (too much new information overloads it), how practice helps
+move information from our working memory to our long-term memory
+(e.g., using things now called generative learning activities or desirable
+difficulties such as elaboration, review, rehearsal, summarisation, or
+enhancement), and how continuing until fluency allows what has been
+learnt to be effortlessly (i.e., automatically) recalled from long-term
+memory when needed.
+Rosenshine also looked at research on what good teachers do
+(teaching effectiveness studies). In summarising those studies, he
+divided what he found into what he called “six teaching functions
+(see Table 12.1): review, presentation of new material, guided practice,
+feedback and corrections, independent practice, and weekly and
+monthly reviews” (p. 466).
+Generative learning
+activities
+Teaching
+effectiveness studies
+
+134
+3
+Teaching Techniques
+Activity
+(What)
+Implementations (How)
+Review
+Review homework from the previous day with the class
+Review relevant previous learning (from yesterday, last week, last
+month) either by presenting it or via forms of retrieval practice like
+quizzes or flashcards
+Review prerequisite knowledge and skills explaining how it’s related
+to what’s coming
+Presentation
+Make the lesson goals explicit and/or provide an outline that
+remains visible
+Segment what you’re going to teach in small steps
+Model procedures; demonstrate a procedure including not on what
+you’re doing but also why you’re doing something (or not doing
+something else)
+Provide specific and tangible positive and negative examples
+Use clear language; avoid jargon but also explain and use technical
+terms
+Check constantly for student understanding by asking questions
+and cold-calling or requiring that everyone puts their answer on an
+individual whiteboard
+Don’t digress or resort to using other seductive details
+Guided
+practice
+Allow students to practice alone, but with proper guidance from
+you.
+Continue during practice to ask questions frequently to keep
+students thinking
+Don’t let them raise they hands, but require all students respond
+(group answers, cold-calling, whiteboards)
+Make sure that you obtain a high success rate (i.e., mastery) before
+going further
+Continue practicing until the students have automatised the
+learning
+Corrections
+and
+feedback
+Give not only product feedback (i.e., correct or incorrect followed
+by what it should have been) but also process-oriented feedback,
+especially if a student gives the correct answer but is hesitant
+Reteaching when necessary but try a different approach
+Independent
+practice
+Once you’re fairly certain that the student has achieved (near)
+mastery, let the students do new tasks or solve new problems
+themselves!
+Provide assistance only when necessary
+Weekly and
+monthly
+reviews
+At the beginning of each week, review the previous week’s lesson
+At the end of the month review what students learnt the last four
+weeks.
+Don’t allow students to forget past lessons once they’ve moved on
+or passed an exam
+TABLE 12.1 
+TEACHING
+FUNCTIONS
+(ADAPTED FROM
+AND EXPANDED
+ON ROSENSHINE,
+1986)
+Seductive details
+
+135
+12    Burning the Strawman
+In the article, Rosenshine elaborates on all of the aforementioned
+functions with references to both the research and how to implement
+them in the classroom. Especially interesting, for example, is what he
+says on guided practice and active participation. In his opinion, the
+purpose of guided practice is to “supervise students initial practice on
+a skill and provide the active practice, enhancement, and elaboration
+necessary to move new learning from working memory into long-term
+memory” (p. 469).
+Active Participation
+Rosenshine propagates active participation during explicit instruction,
+but how can you do this in a class? He presents a few ways to increase
+active participation, for example by asking all students to:
+
+Q Tell their answer to a peer.
+
+Q Make a short summary (one or two sentences) and share this orally
+with a peer or with the class.
+
+Q Write the answer on a whiteboard and then hold it up so that the
+teacher can see who understood it and who didn’t.
+
+Q Give a thumbs-up when they think they have the answer so that
+the teacher can check the whole class and then cold-call one
+or two.
+
+Q Raise different coloured cards when the answer is a, b, or c.
+Rosenshine also gave some tips on how explicit instruction can be
+modified to suit different learners. He noted that when students have
+learning problems, are less knowledgeable, or are younger or when
+the material is complex or difficult, more review is necessary and the
+steps should be smaller and less is presented (i.e., fewer new things
+are presented). There’s also a great need for well-guided practice and
+independent practice in the classroom setting where the teacher is
+always available as these students need lots of help and supervision.
+On the other hand,
+when students are faster or older, or when the material is less dif­
+ficult, less review is necessary and more time can be spent on pre­
+senting new material There is also less need for guided practice and
+independent practice in class, and more of the independent practice
+can be done as homework because the students do not need as much
+help and supervision. (p. 474)
+He followed up this article with a widely read article written explicitly
+for teachers published in The American Educator (Rosenshine, 2012), the
+Active participation
+Suitable for different
+learners
+
+136
+3
+Teaching Techniques
+journal of the American Federation of Teachers. There, he presents ten
+instructional principles that he distilled from research on (1) how our
+brains acquire and use new information (i.e., cognitive psychological
+research), (2) classroom practices of successful teachers whose students
+show the highest learning gains (i.e., teacher effectivity studies), and
+(3) findings from studies that taught learning strategies to students (i.e.,
+empirical intervention studies). See Figure 12.1.
+01 | Begin a lesson
+with a short review
+of previous learning:
+Daily review can
+strengthen
+previous learning and
+can lead to ﬂuent
+recall.
+03 | Ask a large
+number of questions
+and check
+the responses of all
+students: Questions
+help students practice
+new information and
+connect new material
+to their prior learning.
+04 | Provide
+models: Providing
+students with
+models and
+worked examples
+can help them
+learn to solve
+problems faster.
+05 | Guide student
+practice: Successful
+teachers spend more
+time guiding
+students’ practice
+of new material.
+06 | Check for student
+understanding:
+Checking for student
+understanding at
+each point can help
+students learn the
+material with fewer
+errors.
+07 | Obtain a high
+success rate: It is
+important
+for students to
+achieve a high
+success rate
+during classroom
+instruction.
+08 | Provide
+scaffolds for difficult
+tasks: The teacher
+provides students
+with temporary
+supports and
+scaffolds to assist
+them when they
+learn difficult tasks.
+09 | Require and
+monitor independent
+practice: Students
+need extensive,
+successful, independ-
+ent practice in
+order for skills and
+knowledge to become
+automatic.
+10 | Engage students in
+weekly and monthly
+review: Students need
+to be involved in
+extensive practice in
+order to develop
+well-connected and
+automatic knowledge.
+02 | Present new
+material in small steps
+with student practice
+after each step: Only
+present small
+amounts of new material
+at any time, and then
+assist students as they
+practice this material.
+FIGURE 12.1 
+ROSENSHINE’S
+TEN PRINCIPLES
+(OLIVER
+CAVIGLIOLI).
+
+137
+12    Burning the Strawman
+In that article (as well as in a pamphlet that he wrote for UNESCO in
+2010), Rosenshine discusses each of the ten techniques beginning with
+a short discussion of the research findings underlying the techniques (the
+why) followed by a section on In the classroom (the how). For example,
+when discussing the first principle – beginning lessons with a short
+review of previous learning – he first discusses research on how daily
+review strengthens previous learning and leads to fluent recall and
+then proceeds to present a number of practical ways to do this in the
+classroom. He writes: “In addition, teachers might consider doing the
+following during their daily review:
+
+Q Correct homework.
+
+Q Review the concepts and skills that were practiced as part of the
+homework.
+
+Q Ask students about points where they had difficulties or made errors
+
+Q Review material where errors were made.
+
+Q Review material that needs overlearning (i.e., newly acquired skills
+should be practiced well beyond the point of initial mastery, leading to
+automaticity)”.
+For Rosenshine, in order to learn effectively, students first must acquire
+new knowledge, rehearse it, and connect it to what they already know.
+Though many of the activities carried out may be hands-on, they’re
+always carried out after learning/acquiring the foundation and not
+before. Further, it’s imperative for teachers to spend significant amounts
+of time in guided practice, to ask loads of questions, and then to check for
+understanding and correct errors.
+Conclusions
+Barak Rosenshine was a very special researcher. On the one hand he
+did quite a lot of research on teacher effectiveness, a field of research
+that looks at the instructional procedures that are used by the most
+successful teachers. On the other hand, he was deeply into empirical
+research which looks at how the mind acquires and uses information as
+well as the procedures invented by researchers to help students learn.
+This convergence of these fields makes his writing all the more important
+and relevant for both theory and practice. Rosenshine best sums up
+the conclusions and implications we should draw from his work in his
+UNESCO pamphlet (p. 6), writing:
+Each of these three sources [cognitive science theory, classroom
+observation, cognitive research on instruction] has suggestions for
+classroom practice that are included in this pamphlet. An interesting
+
+138
+3
+Teaching Techniques
+finding is that there is no conflict at all [italics are ours] between
+the instructional suggestions that come from each of these three
+sources. In other words, these three sources supplement and comple­
+ment each other. And the fact that the instructional ideas from three
+different sources supplement and complement each other gives us
+faith in the validity of these findings.
+Takeaways
+Let’s just use Barak Rosenshine’s own takeaways filled in with one of our
+own (the first):
+
+Q Explicit instruction isn’t lecturing, boring, or demotivating. Burn the
+strawman!
+
+Q Start lessons by correcting the previous night’s homework and/or
+reviewing what was recently been taught.
+
+Q Alert students to the goals of the lesson and then present new
+information a little at a time.
+
+Q Model procedures, give clear examples, and check often to make sure
+students understand.
+
+Q Allow substantial practice with the new information under your
+direction.
+
+Q Ask lots of questions to allow students to correctly repeat or explain a
+procedure or concept.
+
+Q Give lots of feedback during guided practice. See How Learning
+Happens, Chapter 20 for more on the what and how.
+
+Q Let students practice on their own and intervene only when necessary.
+
+Q Let students help each other.
+
+Q At the beginning of each week, review the previous week’s lesson and
+at the end of the month review what students have learned during the
+last four weeks.
+References
+ROSENSHINE, B. V. (1976). CLASSROOM INSTRUCTION. IN N. GAGE (ED.), THE PSYCHOLOGY OF
+TEACHING METHODS, 75TH YEARBOOK OF THE NATIONAL SOCIETY FOR THE STUDY OF EDUCATION.
+UNIVERSITY OF CHICAGO PRESS.
+ROSENSHINE, B. V. (1979). CONTENT, TIME, AND DIRECT INSTRUCTION. IN P. L. PETERSON &
+H. J. WALBERG (EDS.), RESEARCH ON TEACHING: CONCEPTS. FINDINGS AND IMPLICATIONS (PP. 28–56).
+MCCUTCHAN PUBLISHING.
+ROSENSHINE, B. V. (1986). SYNTHESIS OF RESEARCH ON EXPLICIT
+TEACHING. EDUCATIONAL LEADERSHIP, 43, 60–69.
+AVAILABLE VIA HTTPS://TINYURL.COM/YA9DD9T9
+
+139
+12    Burning the Strawman
+ROSENSHINE, B. V. (2010). PRINCIPLES OF INSTRUCTION; EDUCATIONAL
+PRACTICES SERIES (VOL. 21). THE INTERNATIONAL ACADEMY OF EDUCATION.
+AVAILABLE VIA HTTPS://TINYURL.COM/UDCC7K5C
+ROSENSHINE, B. V. (2012). PRINCIPLES OF INSTRUCTION: RESEARCH-BASED
+STRATEGIES THAT ALL TEACHERS SHOULD KNOW. AMERICAN EDUCATOR, 36(1),
+12–39.
+AVAILABLE VIA HTTPS://FILES.ERIC.ED.GOV/FULLTEXT/EJ971753.PDF
+Suggested Readings and Links
+BOXER, A. (2019). THE RESEARCHED GUIDE TO EXPLICIT & DIRECT INSTRUCTION:
+AN EVIDENCE-INFORMED GUIDE FOR TEACHERS. JOHN CATT.
+In this book, Adam Boxer examines direct instruction, editing contributions from
+a broad swath of writers with theoretical and practical knowledge of direct
+instruction.
+AVAILABLE VIA WWW.JOHNCATTBOOKSHOP.COM/
+THE-RESEARCHED-GUIDE-TO-DIRECT-INSTRUCTION
+VIDEOS
+WHY EXPLICIT INSTRUCTION?
+Explicit instruction expert, Dr Anita Archer, provides the rationale and overview
+of explicit instruction and its benefit to students.
+DESCRIPTION – PREFERABLY APA6
+AVAILABLE VIA WWW.YOUTUBE.COM/WATCH?V=I-QNPFTCYNI
+NATIONAL CENTER ON INTENSIVE INTERVENTION: EXPLICIT
+INSTRUCTION MODULE 5
+Module 5 begins a series of modules on the topic of explicit instruction. Explicit
+instruction is about modelling and practicing to help students reach academic goals.
+AVAILABLE VIA WWW.YOUTUBE.COM/WATCH?V=OWFGF0RDEC0
+THIS VIDEO OF BARAK ROSENSHINE TALKING ABOUT EXPLICIT
+INSTRUCTION AND “HIGHER ORDER THINKING SKILLS” IS ONE
+OF THE SINGLE MOST IMPORTANT THINGS FOR TEACHERS TO
+KNOW ABOUT LEARNING.
+AVAILABLE VIA WWW.YOUTUBE.COM/WATCH?V=N3KNHHRFTLA
+WEBSITES
+
+140
+3
+Teaching Techniques
+EXPLICIT INSTRUCTION: WHAT YOU NEED TO KNOW
+Kim Greene discusses how explicit instruction is a way to teach skills or concepts
+to students using direct, structured instruction. It helps make lessons clear by
+modelling for students how to start and succeed on a task and giving them ample
+time to practice.
+AVAILABLE VIA HTTPS://TINYURL.COM/3JF3BRW7
+WHAT IS EXPLICIT INSTRUCTION?
+AVAILABLE VIA HTTPS://MY.VANDERBILT.EDU/SPEDTEACHERRESOURCES/
+WHAT-IS-EXPLICIT-INSTRUCTION/
+WHAT DOES EXPLICIT INSTRUCTION IN SCIENCE LOOK LIKE?
+ADAM BOXER,
+A BRILLIANT CHEMISTRY TEACHER AT A SCHOOL IN
+NORTH LONDON, EXPLAINS DIRECT INSTRUCTION AND SHOWS HOW TO
+IMPLEMENT IT IS CHEMISTRY LESSONS.
+AVAILABLE VIA HTTPS://TINYURL.COM/4RP7JYCS

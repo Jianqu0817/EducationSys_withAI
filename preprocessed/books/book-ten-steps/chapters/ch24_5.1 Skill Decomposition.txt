@@ -1,0 +1,159 @@
+Step 2: Design Performance Assessments  85
+practice), double-classified constituent skills, and constituent skills that will
+not be taught because they have already been mastered by the learners. The
+performance objectives of the skills that are to be acquired provide the basis
+for discussing the content of the training program with different stakehold-
+ers, give input to further analysis and design activities, and, last but not least,
+provide the standards to be used in performance assessments. Section 4 dis-
+cusses the design of these performance assessments. This includes the specifi-
+cation of scoring rubrics, which may be used to assess learners’ performance
+and their progress when implemented in development portfolios. The chap-
+ter concludes with a brief summary.
+5.1  Skill Decomposition
+Skill decomposition, splitting a skill into all of its components or basic ele-
+ments, is used to describe all of a complex skill’s constituent skills and the
+interrelationships between them. The result of this decomposition process
+is a skill hierarchy. As discussed in Section 3.4, the Ten Steps assumes that
+a needs assessment has been or will be conducted, which has led to the
+conclusion that there actually is a performance problem that can be solved
+by training and that there is a preliminary overall learning goal for teaching
+the complex skill involved. This overall learning goal is a statement of what
+learners will be able to do after they have completed the training program.
+In an iterative design process, the overall goal helps decompose the complex
+skill, while the decomposition helps specify the overall goal. The real-life
+tasks and learning tasks identified in Step 1 will be particularly helpful in
+facilitating both brainstorming about a good decomposition of the complex
+skill into its constituent skills and further specification of the overall learning
+goal. For instance, the preliminary learning goal for a training program on
+searching relevant research literature might be:
+After having followed the training program, the participants will be able to pre-
+sent a list with relevant scientific articles for a given search problem, by—in con-
+sultation with a client—selecting appropriate bibliographical databases to search
+in, formulating effective search queries, performing the searches with applicable
+search tools, and selecting the articles to be included from the search results.
+Skill Hierarchy
+Developing a skill hierarchy starts with the overall learning goal (i.e., the
+top-level skill), which provides the basis for the identification of the more
+specific constituent skills that enable the performance of the whole skill.
+The idea behind this is that constituent skills lower in the hierarchy enable
+the learning and performance of skills higher in the hierarchy. This vertical,
+enabling relationship is also called a prerequisite relationship (Gagné, 1968).
+
+86  Step 2: Design Performance Assessments
+Figure 2.2 in Chapter 2 already presented a skill hierarchy for searching for
+relevant research literature. This hierarchy indicates that in order to be able
+to search for literature, the learner must be able to formulate a search query;
+that in order to formulate a search query, the learner must be able to trans-
+late the client’s research question into relevant search terms; that in order to
+translate the client’s research question into relevant search terms, the learner
+must be able to use a thesaurus; and so forth. Thus, the basic question to
+reach the next, lower, level in a skill hierarchy is: Which more specific skills
+are necessary to perform the more general skill under consideration? Levels
+may be added to the hierarchy until ‘simple’ skills have been identified—
+skills that can be further analyzed with regular task-analytical techniques (see
+Chapters 8–9 and 11–12).
+The basic question when expanding one particular level of a skill hier-
+archy is: Are there any other skills necessary to be able to perform the skill
+under consideration? This horizontal relationship is indicated from left to
+right. Figure 2.2 indicates that in order to be able to search for relevant lit-
+erature, one must be able to select appropriate databases, to formulate search
+queries, to perform searches, and to select relevant results. This horizontal
+relationship may be specified in a:
+•
+Temporal relationship. This—default—relationship indicates that the skill
+on the left-hand side is performed before the skill on the right-hand
+side. For instance, when you drive a car you start the engine before you
+drive away. In Figure 2.2, ‘performing the searches’ is obviously done
+before ‘selecting the relevant results.’
+•
+Simultaneous relationship. This relationship indicates that the skills may be
+performed at the same time. For example, when you drive a car you will
+usually be using the gas pedal and the steering wheel simultaneously. In
+Figure 2.2, ‘operating the search program’ may be done simultaneously
+with ‘determining the fields that will be searched in’. A double-headed
+arrow between the skills indicates a simultaneous relationship.
+•
+Transposable relationship. This relationship indicates that the skills can be
+performed in any desired order. For instance, when you drive a car you
+may first switch off the engine and then set the hand brake or you could
+just as well do this in the reverse order. In Figure 2.2 ‘determining the
+relevant field of study’ and ‘determining the relevant period of time’ can
+be done in any order (or even simultaneously). A double-headed dotted
+arrow between the skills indicates the transposable relationship.
+Figure 5.1 summarizes the main relationships distinguished in a skill hier-
+archy. If desired, relationships other than the horizontal and vertical relation
+may be used in the skill hierarchy. In a heterarchical organization, the other
+relationships are limited to the same horizontal level in the hierarchy; thus, a
+network of constituent skills characterizes each level. In a retiary organization
+
+Step 2: Design Performance Assessments  87
+(i.e., resembling or forming a net or web), a complex mapping of relation-
+ships may be defined between any two elements; thus, the hierarchy actually
+becomes a complex network in which constituent skills may have nonarbi-
+trary relationships with any other constituent skills (this is also called a ‘com-
+petence map’; Stoof, Martens, & van Merriënboer, 2006, 2007). For instance,
+you may specify a similarity relationship between two constituent skills indi-
+cating that they can be easily mixed up, or you may specify an input-output
+relationship indicating that the performance of one skill provides input for
+performing another skill. The identification of such relationships may be
+helpful for further training design.
+Data Gathering
+The process of building a skill hierarchy is typically conducted by profes-
+sionals or subject matter experts in the task domain in question or by an
+instructional designer in close cooperation with professionals or subject
+matter experts. To this end, domain experts are best confronted with real-
+life tasks or related learning tasks (from Step 1) so that they can explain
+how those tasks are performed. Alternatively, they can actually perform the
+tasks or parts of them while thinking aloud, allowing close observation, or
+they can be video-recorded while performing the tasks and then questioned
+afterwards about what they did and why they did it while looking at the
+recording (i.e., cued retrospective reporting; Van Gog, Paas, van Merriënboer, &
+Witte, 2005). Professionals are not only necessary for identifying the con-
+stituent skills but are also needed to verify the skill hierarchy in a number of
+Figure 5.1  Common relationships in a skill hierarchy.
+
+88  Step 2: Design Performance Assessments
+validation cycles. In these validation cycles, the designer checks whether the
+hierarchy contains all of the constituent skills necessary to learn and perform
+the complex cognitive skill and whether lower-level skills indeed facilitate
+the learning and performance of those skills higher in the hierarchy. If this is
+not the case, the hierarchy needs to be refined or reorganized. Skill decom-
+position is a difficult and time-consuming process that typically requires a
+number of validation cycles and that is also frequently updated after working
+on other steps.
+Three guidelines that are helpful for building a skill hierarchy are to focus
+(a) first on simple versions of the task, before analyzing more complex ver-
+sions of it, (b) on objects and tools used by the task performer, in addition
+to looking at overall performance, and (c) on deficiencies in novice perfor-
+mance and thus not only on desired task performance. With regard to task
+complexity, which as stated earlier is a function of the number of elements
+in a task and the interactivity between those elements, it is best to first con-
+front analysts with relatively simple real-life tasks and only confront them
+with more complex tasks after all constituent skills for the simpler tasks have
+been identified. Step 3 (described in the next chapter) provides approaches
+for distinguishing between simple and complex versions of the whole task.
+Objects refer to those things that are changed or attended to while suc-
+cessfully performing a task. As a task performer switches his or her attention
+from one object to another, this is often an indication that different con-
+stituent skills are involved. If, for example, a librarian switches his attention
+from the search program to a booklet describing research fields, this may
+indicate that there are two constituent skills involved, namely, ‘operating the
+search program’ and ‘determining fields that will be searched in.’ If a sur-
+geon switches attention from the patient to a donor organ waiting to be
+transplanted, it may indicate the constituent skills ‘preparing the patient’ and
+‘getting the donor organ ready for the transplant.’
+Tools refer to those things that are used to change objects. As was the case
+for objects, switches in tools used often indicate that different constituent
+skills are involved (see also Figure 5.2). For example, if a librarian conduct-
+ing a literature search switches between a thesaurus, a search program, and a
+marker pen, this may indicate that there are three constituent skills involved,
+namely: ‘specifying search terms’ (where the thesaurus is used), ‘performing
+searches’ (where the search program is used), and ‘selecting relevant results’
+(where the marker pen is used). If a surgeon switches from using a scalpel
+to using a forceps, it may indicate the constituent skills ‘making an incision’
+and ‘removing an organ.’
+Finally, it is often worthwhile not only to focus on gathering data on
+the desired performance but also to look at the performance deficiencies of the
+target group. This change of focus is particularly useful if the target group
+consists of persons already involved in performing the task or parts of it (e.g.,
+employees that are to be trained). This is usually the case when performance

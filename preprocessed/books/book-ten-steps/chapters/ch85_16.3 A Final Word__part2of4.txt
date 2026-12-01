@@ -1,0 +1,842 @@
+tencies in dental students using scaffolded case-based learning—empirical evidence.
+European Journal of Dental Education, 20, 180–188.
+Prins, F. J., Sluijsmans, D. M. A., Kirschner, P. A., & Strijbos, J. W. (2005). Formative peer
+assessment in a CSCL environment: A case study. Assessment and Evaluation in Higher
+Education, 30, 417–444.
+Reber, A. S. (1996). Implicit learning and tacit knowledge: An essay on the cognitive unconscious.
+Oxford, UK: Oxford University Press.
+Reeves, T. C. (2006). How do you know they are learning? The importance of alignment
+in higher education. International Journal of Learning Technology, 2, 294–309.
+Reigeluth, C. M. (1987). Lesson blueprints based on the elaboration theory of instruc-
+tion. In C. M. Reigeluth (Ed.), Instructional theories in action: Lessons illustrating selected
+theories and models (pp. 245–288). Hillsdale, NJ: Lawrence Erlbaum Associates.
+Reigeluth, C. M. (1992). Elaborating the elaboration theory. Educational Technology
+Research and Development, 40, 80–86.
+Reigeluth, C. M. (2007). Order, first step to mastery: An introduction to sequencing in
+instructional design. In F. E. Ritter, J. Nerb, E. Lehtinen, & T. O’Shea (Eds.), In order
+to learn: How the sequence of topics influences learning (pp. 19–40). Oxford, UK: Oxford
+University Press.
+Reigeluth, C. M., Beatty, B. J., & Myers, R. D. (Eds.). (2017). Instructional design theories and
+models: The learner-centered paradigm of education (Vol. 4). New York: Routledge.
+Reigeluth, C. M., Watson, W. R., & Watson, S. L. (2012). Personalized integrated educa-
+tional systems: Technology for the information-age paradigm of education in higher
+education. In S. P. Ferris (Ed.), Teaching, learning and the Net generation: Concepts and tools
+for reaching digital learners (pp. 41–60). Hershey, PA: IGI Global.
+Reiser, B. J. (2004). Scaffolding complex learning: The mechanisms of structuring and
+problematizing student work. Journal of the Learning Sciences, 13(3), 273–304.
+Renkl, A. (2002). Worked-out examples: Instructional explanations support learning by
+self-explanations. Learning and Instruction, 12, 529–556.
+Renkl, A., & Atkinson, R. K. (2003). Structuring the transition from example study to
+problem solving in cognitive skill acquisition: A cognitive load perspective. Educational
+Psychologist, 38, 15–22.
+Rittel, H. W. J., & Webber, M. M. (1973). Dilemmas in a general theory of planning. Policy
+Sciences, 4, 155–169.
+Rohrer, D., & Taylor, K. (2006). The effects of overlearning and distributed practice on
+the retention of mathematics knowledge. Applied Cognitive Psychology, 20, 1209–1224.
+
+References  349
+Ryan, R. M., & Deci, E. L. (2000). Self-determination theory and the facilitation of
+intrinsic motivation, social development, and well-being. American Psychologist, 55(1),
+68–78.
+Ryder, J. M., & Redding, R. E. (1993). Integrating cognitive task analysis into instruc-
+tional systems development. Educational Technology Research and Development, 41, 75–96.
+Salden, R. J. C. M., Paas, F., van der Pal, J., & van Merriënboer, J. J. G. (2006). Dynamic
+task selection in flight management system training. International Journal of Aviation
+Psychology, 16, 157–174.
+Salden, R. J. C. M., Paas, F.,  & van Merriënboer, J. J. G. (2006a). A  comparison of
+approaches to learning task selection in the training of complex cognitive skills. Com-
+puters in Human Behavior, 22, 321–333.
+Salden, R. J. C. M., Paas, F., & van Merriënboer, J. J. G. (2006b). Personalised adaptive task
+selection in air traffic control: Effects on training efficiency and transfer. Learning and
+Instruction, 16, 350–362.
+Salomon, G. (1998). Novel constructivist learning environments and novel technologies:
+Some issues to be concerned with. Research Dialogue in Learning and Instruction, 1(1),
+3–12.
+Sarfo, F. K.,  & Elen, J. (2007). Developing technical expertise in secondary technical
+schools: The effect of 4C/ID learning environments. Learning Environments Research,
+10, 207–221.
+Sarfo, F. K., & Elen, J. (2008). The moderating effects of instructional conceptions on the
+effect of powerful learning environments. Instructional Science, 36, 137–153.
+Schank, R. C. (2010). The pragmatics of learning by doing. Pragmatics and Society, 1(1),
+157–171.
+Schellekens, A., Paas, F., Verbraeck, A., & van Merriënboer, J. J. G. (2010a). Flexible pro-
+grammes in higher professional education: Expert validation of a flexible educational
+model. Innovations in Education and Teaching International, 47, 283–294.
+Schellekens, A., Paas, F., Verbraeck, A., & van Merriënboer, J. J. G. (2010b). Designing a
+flexible approach for higher professional education by means of simulation modeling.
+Journal of the Operational Research Society, 61, 202–210.
+Schneider, J., Börner, D., van Rosmalen, P.,  & Specht, M. (2016). Enhancing public
+speaking skills: An evaluation of the presentation trainer in the wild. In K. Verbert, M.
+Sharples, & T. Klobučar (Eds.), Adaptive and adaptable learning (pp. 263–276). Cham,
+Switzerland: Springer.
+Schneider, W. (1985). Training high-performance skills: Fallacies and guidelines. Human
+Factors, 27, 285–300.
+Schneider, W., & Detweiler, M. (1988). The role of practice in dual-task performance:
+Toward workload modeling in a connectionist/-control architecture. Human Factors,
+30, 539–566.
+Schubert, S., Ortwein, H., Dumitsch, A., Schwantes, U., Wilhelm, O., & Kiessling, C.
+(2008). A situational judgement test of professional behaviour: Development and vali-
+dation. Medical Teacher, 30, 528–533.
+Schuwirth, L. W., & van der Vleuten, C. P. M. (2004). Different written assessment meth-
+ods: What can be said about their strengths and weaknesses? Medical Education, 38,
+974–979.
+Shumway, J. M., & Harden, R. M. (2003). The assessment of learning outcomes for the
+competent and reflective physician: AMEE Guide No. 25. Medical Teacher, 25, 569–584.
+
+350  References
+Si, J., & Kim, D. (2011). How do instructional sequencing methods affect cognitive load,
+learning transfer, and learning time? Educational Research, 2, 1362–1372.
+Sloep, P. B., & Berlanga, A. J. (2011). Learning networks, networked learning [Redes de
+Aprendizaje, Aprendizaje en Red]. Comunicar, XIX(37), 55–63.
+Sluijsmans, D. M. A., Brand-Gruwel, S., & van Merriënboer, J. J. G. (2002). Peer assessment
+training in teacher education: Effects on performance and perceptions. Assessment and
+Evaluation in Higher Education, 27, 443–454.
+Sluijsmans, D. M. A., Brand-Gruwel, S., van Merriënboer, J. J. G.,  & Bastiaens, Th. J.
+(2003). The training of peer assessment skills to promote the development of reflection
+skills in teacher education. Studies in Educational Evaluation, 29, 23–42.
+Sluijsmans, D. M. A., Brand-Gruwel, S., van Merriënboer, J. J. G., & Martens, R. L. (2004).
+Training teachers in peer-assessment skills: Effects on performance and perceptions.
+Innovations in Education and Teaching International, 41, 59–78.
+Sluijsmans, D. M. A., & Moerkerke, G. (1999). Creating a learning environment by using
+self- peer- and co-assessment. Learning Environments Research, 1, 293–319.
+Sluijsmans, D. M. A., Straetmans, G.,  & van Merriënboer, J. J. G. (2008). Integrating
+authentic assessment with competency based learning: The Protocol Portfolio Scor-
+ing. Journal of Vocational Education and Training, 60, 157–172.
+Spanjers, I. A. E., Könings, K. D., Leppink, J., Verstegen, D. M. L., de Jong, N., Czabanow-
+ska, C., & van Merriënboer, J. J. G. (2015). The promised land of blended learning:
+Quizzes as a moderator. Educational Research Review, 15, 59–74.
+Spanjers, I. A. E., van Gog, T., & van Merriënboer, J. J. G. (2010). A theoretical analysis of
+how segmentation of dynamic visualizations optimizes students’ learning. Educational
+Psychology Review, 22, 411–423.
+Spector, J. M., & Anderson, T. M. (Eds.). (2000). Holistic and integrated perspectives on learn-
+ing, technology, and instruction: Understanding complexity. Mahwah, NJ: Lawrence Erlbaum
+Associates.
+Steinberg, M. S., Brown, D. E., & Clement, J. (1990). Genius is not immune to persistent
+misconceptions: Conceptual difficulties impeding Isaac Newton and contemporary
+physics students. International Journal of Science Education, 12, 256–273.
+Stoof, A., Martens, R. L., & van Merriënboer, J. J. G. (2006). Effects of web-based support
+for the construction of competence maps. Instructional Science, 34, 189–211.
+Stoof, A., Martens, R. L., & van Merriënboer, J. J. G. (2007). Web-based support for con-
+structing competence maps: Design and formative evaluation. Educational Technology
+Research and Development, 55, 347–368.
+Susilo, A. P., van Merriënboer, J. J. G., van Dalen, J., Claramita, M., & Scherpbier, A.
+(2013). From lecture to learning tasks: Use of the 4C/ID model in a communication
+skills course in a continuing professional education context. The Journal of Continuing
+Education in Nursing, 44, 278–284.
+Sweller, J., Ayres, P., & Kalyuga, S. (2011). Cognitive load theory. New York: Springer.
+Sweller, J., Kirschner, P. A., & Clark, R. E. (2007). Why minimal guidance during instruc-
+tion does not work: A reply to commentaries. Educational Psychologist, 47(1), 115–121.
+Sweller, J., van Merriënboer, J. J. G., & Paas, F. (1998). Cognitive architecture and instruc-
+tional design. Educational Psychology Review, 10, 251–296.
+Taatgen, N. A., & Lee, F. J. (2003). Production compilation: A simple mechanism to model
+complex skill acquisition. Human Factors, 45, 61–76.
+Taminiau, E. M. C., Kester, L., Corbalan, G., Alessi, S. M., Moxnes, E., Gijselaers, W. H.,
+Kirschner, P. A., & van Merriënboer, J. J. G. (2013). Why advice on task selection may
+hamper learning in on-demand education. Computers in Human Behavior, 29, 145–154.
+
+References  351
+Taminiau, E. M. C., Kester, L., Corbalan, G., Spector, J. M., Kirschner, P. A., & van Mer-
+riënboer, J. J. G. (2015). Designing on-demand education for simultaneous develop-
+ment of domain-specific and self-directed learning skills. Journal of Computer Assisted
+Learning, 31, 405–421.
+Ten Cate, O. (2013). Nuts and bolts of entrustable professional activities. Journal of Gradu-
+ate Medical Education, 5, 157–158.
+Tennyson, R. D., & Cocchiarella, M. J. (1986). An empirically based instructional design
+theory for teaching concepts. Review of Educational Research, 56, 40–71.
+Thornton, G., & Kedharnath, U. (2013). Work sample tests. In K. F. Geisinger et al. (Eds.),
+APA handbook of testing and assessment in psychology: Test theory and testing and assessment
+in industrial and organizational psychology (Vol. 1, pp. 533–550). Washington, DC: Ameri-
+can Psychological Association.
+Tjiam, I., Schout, B., Hendrikx, A., Scherpbier, A., Witjes, J., & van Merriënboer, J. J.
+G. (2012). Designing simulator-based training: An approach integrating cognitive task
+analysis and four-component instructional design. Medical Teacher, 34, e698–e707.
+Topping, K. (1998). Peer assessment between students in colleges and universities. Review
+of Educational Research, 68, 249–276.
+Tracey, M. W., & Boling, E. (2013). Preparing instructional designers and educational
+technologists: Traditional and emerging perspectives. In M. Spector, D. Merrill, J.
+Elen, & M. J. Bishop (Eds.), Handbook of research on educational communications and tech-
+nology (4th ed., pp. 653–660). New York: Springer.
+Tricot, A., & Sweller, J. (2014). Domain-specific knowledge and why teaching generic
+skills does not work. Educational Psychology Review, 26, 265–283.
+Turns, J., Atman, C. J., & Adams, R. (2000). Concept maps for engineering education:
+A cognitively motivated tool supporting varied assessment functions. IEEE Transactions
+on Education, 43, 164–173.
+Van Boxtel, C., van der Linden, J., & Kanselaar, G. (2000). Collaborative learning tasks and
+the elaboration of conceptual knowledge. Learning and Instruction, 10, 311–330.
+Van Bussel, R., Lukosch, H., & Meijer, S. A. (2014). Effects of a game-facilitated curricu-
+lum on technical knowledge and skill development. In S. A. Meijer & R. Smeds (Eds.),
+Frontiers in gaming simulation (pp. 93–101). Berlin, Germany: Springer.
+Van den Boom, G., Paas, F., & van Merriënboer, J. J. G. (2007). Effects of elicited reflec-
+tions combined with tutor or peer feedback on self-regulated learning and learning
+outcomes. Learning and Instruction, 17, 532–548.
+Van der Klink, M. R., Gielen, E., & Nauta, C. (2001). Supervisory support as a major
+condition to enhance transfer. International Journal of Training and Development, 5, 52–63.
+Van der Meij, H. (2003). Minimalism revisited. Document Design, 4, 212–233.
+Van der Meij, H., & Lazonder, A. W. (1993). Assessment of the minimalist approach to
+computer user documentation. Interacting with Computers, 5, 355–370.
+Van der Vleuten, C. P. M., Verwijnen, G. M., & Wijnen, W. H. F. W. (1996). Fifteen years
+of experience with progress testing in a problem-based learning curriculum. Medical
+Teacher, 18, 103–109.
+Vandewaetere, M., Manhaeve, D., Aertgeerts, B., Clarebout, G., van Merriënboer, J. J.
+G., & Roex, A. (2015). 4C/ID in medical education: How to design an educational
+program based on whole-task learning: AMEE Guide No. 93. Medical Teacher, 37, 4–20.
+Van Gog, T., Ericsson, K. A., Rikers, R. M. J. P., & Paas, F. (2005). Instructional design for
+advanced learners: Establishing connections between the theoretical frameworks of
+cognitive load and deliberate practice. Educational Technology Research and Development,
+53, 73–81.
+
+352  References
+Van Gog, T., Jarodzka, H., Scheiter, K., Gerjets, P., & Paas, F. (2009). Attention guidance
+during example study via the model’s eye movements. Computers in Human Behavior,
+25, 785–791.
+Van Gog, T., Paas, F., & van Merriënboer, J. J. G (2004). Process-oriented worked exam-
+ples: Improving transfer performance through enhanced understanding. Instructional
+Science, 32, 83–98.
+Van Gog, T., Paas, F., & van Merriënboer, J. J. G. (2005). Uncovering expertise-related dif-
+ferences in troubleshooting performance: Combining eye movement and concurrent
+verbal protocol data. Applied Cognitive Psychology, 19, 205–221.
+Van Gog, T., Paas, F.,  & van Merriënboer, J. J. G. (2006). Effects of process-oriented
+worked examples on troubleshooting transfer performance. Learning and Instruction,
+16, 154–164.
+Van Gog, T., Paas, F., & van Merriënboer, J. J. G. (2008). Effects of studying sequences of
+process-oriented and product-oriented worked examples on troubleshooting transfer
+efficiency. Learning and Instruction, 18, 211–222.
+Van Gog, T., Paas, F., van Merriënboer, J. J. G.,  & Witte, P. (2005). Uncovering the
+­problem-solving process: Cued retrospective reporting versus concurrent and retro-
+spective reporting. Journal of Experimental Psychology: Applied, 11, 237–244.
+Van Loon, M., de Bruin, A. B. H., van Gog, T., & van Merriënboer, J. J. G. (2013). The
+effect of delayed-JOLs and sentence generation on children’s monitoring accuracy and
+regulation of idiom study. Metacognition and Learning, 8, 173–191.
+Van Luijk, S. J., van der Vleuten, C. P. M., & van Schelven, R. M. (1990). Observer and stu-
+dent opinions about performance-based tests. In W. Bender, R. J. Hiemstra, A. J. Scher-
+pbier, & R. P. Zwierstra (Eds.), Teaching and assessing clinical competence (pp. 199–203).
+Groningen, the Netherlands: Boekwerk Publications.
+Van Merriënboer, J. J. G. (1990). Strategies for programming instruction in high school:
+Program completion vs. program generation. Journal of Educational Computing Research,
+6, 265–285.
+Van Merriënboer, J. J. G. (1997). Training complex cognitive skills: A four-component instruc-
+tional design model for technical training. Englewood Cliffs, NJ: Educational Technology
+Publications.
+Van Merriënboer, J. J. G. (2000). The end of software training? Journal of Computer Assisted
+Learning, 16, 366–375.
+Van Merriënboer, J. J. G. (2007). Alternate models of instructional design: Holistic design
+approaches and complex learning. In R. A. Reiser & J. V. Dempsey (Eds.), Trends and
+issues in instructional design and technology (2nd ed., pp. 72–81). Upper Saddle River, NJ:
+Pearson/Merrill Prentice Hall.
+Van Merriënboer, J. J. G. (2013a). Instructional design. In J. A. Dent & R. M. Harden
+(Eds.), A practical guide for medical teachers (pp. 199–206). London, UK: Elsevier.
+Van Merriënboer, J. J. G. (2013b). Perspectives on problem solving and instruction. Com-
+puters and Education, 64, 153–160.
+Van Merriënboer, J. J. G. (2016). How people learn. In N. Rushby  & D. W. Surry
+(Eds.), The Wiley handbook of learning technology (pp. 15–34). Chichester, UK: Wiley
+Blackwell.
+Van Merriënboer, J. J. G., & Boot, E. (2005). A holistic pedagogical view of learning
+objects: Future directions for reuse. In J. M. Spector, C. Ohrazda, A. van Schaaik, &
+D. A. Wiley (Eds.), Innovations in instructional technology: Essays in honor of M. David Mer-
+rill (pp. 43–64). Mahwah, NJ: Lawrence Erlbaum Associates.
+
+References  353
+Van Merriënboer, J. J. G., Clark, R. E., & de Croock, M. B. M. (2002). Blueprints for
+complex learning: The 4C/ID-model. Educational Technology Research and Development,
+50, 39–64.
+Van Merriënboer, J. J. G., & de Bruin, A. B. H. (2014). Research paradigms and perspec-
+tives on learning. In J. M. Spector, M. D. Merrill, J. Elen, & M. J. Bishop (Eds.), Hand-
+book of research on educational communications and technology (4th ed., pp. 21–30). New
+York: Springer.
+Van Merriënboer, J. J. G., & de Croock, M. B. M. (1992). Strategies for computer-based
+programming instruction: Program completion vs. program generation. Journal of Edu-
+cational Computing Research, 8, 365–394.
+Van Merriënboer, J. J. G., & de Croock, M. B. M. (2002). Performance-based ISD: 10 steps
+to complex learning. Performance Improvement, 41(7), 33–38.
+Van Merriënboer, J. J. G., de Croock, M. B. M., & Jelsma, O. (1997). The transfer paradox:
+Effects of contextual interference on retention and transfer performance of a complex
+cognitive skill. Perceptual and Motor Skills, 84, 784–786.
+Van Merriënboer, J. J. G.,  & Dolmans, D. H. J. M. (2015). Research on instructional
+design in the health sciences: From taxonomies of learning to whole-task models. In
+J. ­Cleland & S. J. Durning (Eds.), Researching medical education (pp. 193–206). Chichester,
+UK: Wiley Blackwell.
+Van Merriënboer, J. J. G., Gros, B., & Niegemann, H. (2018). Instructional design in
+Europe: Trends and issues. In R. A. Reiser & J. V. Dempsey (Eds.), Trends and issues
+in instructional design and technology (4th ed., pp. 192–198). New York, NY: Pearson
+Education.
+Van Merriënboer, J. J. G., Jelsma, O., & Paas, F. (1992). Training for reflective expertise:
+A four-component instructional design model for complex cognitive skills. Educational
+Technology Research and Development, 40, 23–43.
+Van Merriënboer, J. J. G., & Kester, L. (2008). Whole-task models in education. In J. M.
+Spector, M. D. Merrill, J. J. G. van Merriënboer, & M. P. Driscoll (Eds.), Handbook of
+research on educational communications and technology (3rd ed., pp. 441–456). Mahwah, NJ:
+Lawrence Erlbaum Associates/Routledge.
+Van Merriënboer, J. J. G., & Kester, L. (2014). The four-component instructional design
+model: Multimedia principles in environments for complex learning. In R. E. Mayer
+(Ed.), The Cambridge handbook of multimedia learning (2nd rev. ed., pp. 104–148). Cam-
+bridge, MA: Cambridge University Press.
+Van Merriënboer, J. J. G., Kester, L., & Paas, F. (2006). Teaching complex rather than sim-
+ple tasks: Balancing intrinsic and germane load to enhance transfer of learning. Applied
+Cognitive Psychology, 20, 343–352.
+Van Merriënboer, J. J. G., & Kirschner, P. A. (in press). 4C/ID in the context of instruc-
+tional design and the learning sciences. In F. Fischer, C. Hmelo-Silver, S. Goldman, &
+P. Reimann (Eds.), International handbook of the learning sciences. New York: Routledge.
+Van Merriënboer, J. J. G., Kirschner, P. A., & Kester, L. (2003). Taking the load of a learners’
+mind: Instructional design for complex learning. Educational Psychologist, 38(1), 5–13.
+Van Merriënboer, J. J. G., Kirschner, P. A., Paas, F., Sloep, P. B., & Caniëls, M. C. J. (2009).
+Towards an integrated approach for research on lifelong learning. Educational Technol-
+ogy, 49(3), 3–14.
+Van Merriënboer, J. J. G., & Krammer, H. P. M. (1987). Instructional strategies and tactics
+for the design of introductory computer programming courses in high school. Instruc-
+tional Science, 16, 251–285.
+
+354  References
+Van Merriënboer, J. J. G., & Luursema, J. J. (1996). Implementing instructional models in
+computer-based learning environments: A case study in problem selection. In T. T. Liao
+(Ed.), Advanced educational technology: Research issues and future potential (pp. 184–206).
+Berlin, Germany: Springer.
+Van Merriënboer, J. J. G.,  & Martens, R. (Eds.). (2002). Computer-based tools for
+instructional design Educational Technology Research and Development, 50, whole spe-
+cial issue.
+Van Merriënboer, J. J. G., Seel, N. M., & Kirschner, P. A. (2002). Mental models as a new
+foundation for instructional design. Educational Technology, 17(2), 60–66.
+Van Merriënboer, J. J. G., & Sluijsmans, D. A. (2009). Toward a synthesis of cognitive load
+theory, four-component instructional design, and self-directed learning. Educational
+Psychology Review, 21, 55–66.
+Van Merriënboer, J. J. G., & Sweller, J. (2005). Cognitive load theory and complex learn-
+ing: Recent developments and future directions. Educational Psychology Review, 17,
+147–177.
+Van Merriënboer, J. J. G., & Sweller, J. (2010). Cognitive load theory in health professional
+education: Design principles and strategies. Medical Education, 44(1), 85–93.
+Van Merriënboer, J. J. G., & van der Vleuten, C. P. (2012). Technology-based assessment
+in the integrated curriculum. In M. C. Mayrath, J. Clarke-Midura, D. H. Robinson, &
+G. Schraw (Eds.), Technology-based assessments for 21st century skills (pp. 345–370). Char-
+lotte, NC: Information Age Publishing.
+Van Zundert, M., Sluijsmans, D., & van Merriënboer, J. J. G. (2010). Effective peer assess-
+ment processes: Research findings and future directions. Learning and Instruction, 20,
+270–279.
+Vosniadou, S., & Brewer, W. F. (1992). Mental models of the earth: A study of conceptual
+change in childhood. Cognitive Psychology, 24, 535–585.
+Vosniadou, S., & Ortony, A. (1989). Similarity and analogical reasoning. Cambridge, MA:
+Cambridge University Press.
+Vygotsky, L. S. (1978). Mind in society: The development of higher psychological processes. Cam-
+bridge, MA: Harvard University Press.
+Wedman, J., & Tessmer, M. (1991). Adapting instructional design to project circumstance:
+The layers of necessity model. Educational Technology Research and Development, 38,
+31–44.
+Westera, W., Sloep, P. B., & Gerrissen, J. F. (2000). The design of the virtual company:
+­Synergism of learning and working in a networked environment. Innovations in Educa-
+tion and Training International, 37, 23–33.
+Wetzels, S. A. J., Kester, L., & van Merriënboer, J. J. G. (2011). Adapting prior knowledge
+activation: Mobilisation, perspective taking, and learners’ prior knowledge. Computers
+in Human Behavior, 27, 16–21.
+White, B. Y., & Frederiksen, J. R. (1990). Causal model progressions as a foundation for
+intelligent learning environments. Artificial Intelligence, 42, 99–157.
+Wickens, C. D., Hutchins, S., Carolan, T., & Cumming, J. (2013). Effectiveness of part-task
+training and increasing-difficulty training strategies: A meta-analysis approach. Human
+Factors, 55, 461–470.
+Wightman, D. C., & Lintern, G. (1985). Part-task training for tracking and manual con-
+trol. Human Factors, 27, 267–284.
+Wiley, D., Bliss, T. J., & McEwen, M. (2014). Open educational resources: A review of the
+literature. In J. M. Spector, M. D. Merrill, J. Elen, & M. J. Bishop (Eds.), Handbook of
+
+References  355
+research on educational communications and technology (4th ed., pp. 781–790). New York,
+NY: Springer.
+Wiley, D., Hilton, J. L., Ellington, S., & Hall, T. (2012). A preliminary examination of
+the cost savings and learning impacts of using open textbooks in middle and high
+school science classes. International Review of Research in Open and Distance Learning, 13,
+263–277.
+William, D. (2011). What is assessment for learning? Studies in Educational Evaluation, 37,
+3–14.
+Wood, D. F. (2003). Problem-based learning. British Medical Journal, 326, 328–330.
+Wood, H. A., & Wood, D. J. (1999). Help seeking, learning, and contingent tutoring. Com-
+puters and Education, 33, 153–170.
+Woolley, N. N.,  & Jarvis, Y. (2007). Situated cognition and cognitive apprenticeship:
+A model for teaching and learning clinical skills in a technologically rich and authentic
+learning environment. Nurse Education Today, 27, 73–79.
+Wopereis, I. G. J. H., Frerejean, J., & Brand-Gruwel, S. A. B. (2015). Information problem
+solving instruction in higher education: A case study on instructional design. Commu-
+nications in Computer and Information Sciences, 552, 293–302.
+Wopereis, I. G. J. H., & van Merriënboer, J. J. G. (2011). Evaluating text-based information
+on the World Wide Web. Learning and Instruction, 21, 232–237.
+Wrigley, W., van der Vleuten, C. P. M., Freeman, A., & Muijtjens, A. (2012). A systemic
+framework for the progress test: Strengths, constraints and issues: AMEE Guide No. 71.
+Medical Teacher, 34, 683–697.
+Yan, H., Xiao, Y., & Wang, Q. (2012). Innovation in the educational technology course
+for preservice student teachers in East China Normal University. Australasian Journal of
+Educational Technology, 28, 1074–1081.
+Yates, K. A., & Feldon, D. F. (2010). Advancing the practice of cognitive task analysis: A call
+for taxonomic research. Theoretical Issues in Ergonomics Science, 12, 472–495.
+
+Glossary
+21st-Century Skills  Domain-general skills people need to live, work,
+and realize their potential in the contemporary world. They include
+learning skills, literacy skills, thinking skills, and social skills. (Chapter 14)
+4C/ID Model  Abbreviation for four-component instructional design
+model, where the training blueprint is built from a backbone of learn-
+ing tasks, to which supportive information, procedural information, and
+part-task practice are connected. 4C/ID is the forerunner of the Ten
+Steps. (Chapter 2)
+Adaptive Learning  In the Ten Steps, adaptive learning refers to the
+dynamic selection of learning tasks by a teacher or intelligent agent
+in such a way that their difficulty, level of support and guidance, and
+available real-world features are optimized to the needs of an indi-
+vidual learner. Adaptive learning contrasts with on-demand education.
+(Chapter 2)
+ADDIE Model  A generic instructional systems design (ISD) approach
+made up of the steps Analyze, Design, Develop, Implement, and Evalu-
+ate. The Ten Steps is an instructional design (ID) model with a clear
+focus on analysis and design. (Chapter 3)
+Atomistic Design  In contrast to a holistic approach, a design approach
+that analyzes a complex learning domain in small pieces which often
+correspond with specific learning objectives and then teaches the
+domain piece by piece without paying attention to the relationships
+between pieces. This hinders complex learning and competence devel-
+opment. (Chapter 2)
+Attention Focusing  A technique for the teaching of complex proce-
+dures where the learner’s attention is focused on those procedural steps
+or rules that are difficult or dangerous to perform. (Chapter 13)
+Authentic Task  A task as it exists in real life. In the Ten Steps, learning
+tasks are designed on the basis of authentic or real-life tasks. However,
+because they often contain support and guidance and need not be per-
+formed in the real task environment, learning tasks need not be identical
+to authentic tasks. (Chapter 4)
+
+Glossary  357
+Backward Chaining  An approach to part-task sequencing, where the
+training starts with constituent skills that are performed last and works
+toward constituent skills that are performed first during regular task per-
+formance (counter-to-performance order). (Chapter 6)
+Blended Learning  Any combination of face-to-face learning and online
+learning. When frequent self-quizzes are used in the online part, it can
+be equally as effective as face-to-face learning. See also double-blended
+learning. (Chapter 2)
+Case Method  An educational method where learners in small groups
+study cases or case studies. (Chapter 4)
+Case Study  A description of a given begin state, a desired goal state, and
+a chosen solution. A case study requires learners to actively participate
+in an actual or hypothetical problem situation in the real world and may
+take different forms, such as a description of a particular event or situ-
+ation, an artificially designed object, a design simulation, or a process
+simulation. A case study may be used either as a learning task that must be
+studied, or as an illustration of a domain model as part of the supportive
+information. (Chapter 4)
+Causal Model  A specific type of domain model describing the princi-
+ples and their interrelationships important in a particular task domain.
+A causal model results from the analysis of mental models and is impor-
+tant for interpreting events, causal reasoning, giving explanations, and
+making predictions. (Chapter 7)
+Cognitive Feedback  A type of feedback that allows learners to reflect
+on the quality of found solutions or the quality of the problem-solving
+process; typically used to provide feedback on the quality of perfor-
+mance of nonrecurrent aspects of a complex skill. (Chapter 7)
+Cognitive Load Theory  A theory stating that limited human working-
+memory capacity has far-reaching implications for teaching and learn-
+ing. Well-designed training systems prevent cognitive overload, decrease
+cognitive load that is not relevant to learning, and optimize cognitive
+load relevant to learning. (Chapter 2)
+Cognitive Rule  A mental representation of a consistent relation-
+ship between particular conditions and a (mental) action to be taken
+under these conditions. In the Ten Steps, cognitive rules are analyzed
+as IF-THEN rules or combinations of IF-THEN rules in a procedure.
+(Chapter 11)
+Cognitive Strategy  A mental representation of how to approach prob-
+lems in a particular task domain. In the Ten Steps, a cognitive strategy is
+analyzed as a systematic approach to problem solving (SAP), containing
+a description of phases in problem solving and rules of thumb that may
+help to complete each of the phases. (Chapter 8)
+Cognitive Task Analysis (CTA)  A family of methods and tools for
+gaining access to the mental processes that organize and give meaning
+
+358  Glossary
+to observable behavior. In the Ten Steps, steps 2–3, 5–6, and 8–9 make
+up an integrated system of CTA. (Chapter 11)
+Cognitive Tool  A device that helps learners carry out cognitive learn-
+ing activities and critical thinking. Cognitive tools are learner con-
+trolled and actively engage learners in the creation of knowledge
+that reflects their comprehension and conception of information.
+(Chapter 4)
+Compartmentalization  The tendency in traditional education to
+teach knowledge, skills, and attitudes separately. This approach hinders
+complex learning and competence development. (Chapter 2)
+Competence Map  An often visual representation of a combination of
+complex cognitive and higher-order skills, highly integrated knowledge
+structures, interpersonal and social skills, and attitudes and values. It
+resembles a skill hierarchy but often contains more than only enabling
+and temporal relationships. (Chapter 5)
+Completion Strategy  Sequencing learning tasks from case studies or
+worked examples that students must study, via completion tasks with
+incomplete solutions that must be finished, to conventional problems
+that must be solved. The completion strategy is an example of fading
+support as learners acquire more expertise (i.e., scaffolding) and has
+been found to have positive effects on inductive learning and transfer.
+(Chapter 4)
+Completion Task  A learning task describing a given begin state, a
+desired goal state, and a partial solution. The partial solution must be
+completed by the learner. (Chapter 4)
+Complexity  The number of elements inherent to performing a learning
+task along with the degree of interaction between those elements. Note
+that a task with a particular complexity can be difficult for a novice
+learner but easy for a more experienced learner. (Chapter 2)
+Component Fluency Hypothesis  A hypothesis reflecting the idea
+that training routine aspects or recurrent components of a complex task
+to a very high level of automaticity frees up cognitive resources and thus
+has a positive effect on whole-task performance. (Chapter 13)
+Concept  A mental representation representing a class of objects, events,
+or other entities by their characteristic features and/or mental images.
+In the Ten Steps, single concepts are analyzed as part of the prerequisite
+knowledge. (Chapter 12)
+Concept Map  A visual representation of a conceptual model in which
+the relationships between concepts are not labeled. (Chapter 9)
+Conceptual Model  A specific type of domain model describing the
+concepts and their interrelationships that are important for solving
+problems in a particular task domain. A conceptual model results from
+the analysis of mental models and is important for classifying or describ-
+ing objects, events, and activities. (Chapter 7)
+
+Glossary  359
+Constituent Skill  Sub skills or component skills of a complex cognitive
+skill that may best be seen as aspects of the whole skill. The constitu-
+ent skills that make up a whole complex cognitive skill are identified
+through a process of skill decomposition. (Chapter 5)
+Contextual Interference  A type of variability in which contextual
+factors inhibit quick and smooth mastery of a skill (also called ‘interleav-
+ing’). The Ten Steps suggest using high contextual interference across
+learning tasks but low contextual interference for part-task practice.
+(Chapter 4)
+Contingent Tutoring  A form of unsolicited information presentation
+where a teacher or tutor closely monitors a learner who is working on
+a learning task and gives specific and just-in-time directions on how to
+solve the problem or perform the task (i.e., the ‘assistant looking over
+your shoulder’). (Chapter 10)
+Control  A subprocess referring to how learners respond to the environ-
+ment or adapt their behavior based on their thoughts (also called ‘regu-
+lation’). Monitoring and control are two complimentary subprocesses in
+the learning cycle. (Chapter 14)
+Conventional Task  A learning task describing a given begin state and a
+desired goal state. The learner must independently generate a solution.
+(Chapter 4)
+Corrective Feedback  A type of feedback that gives learners immediate
+information on the quality of performance of recurrent aspects of a com-
+plex skill. Corrective feedback often takes the form of hints. (Chapter 10)
+Cued Retrospective Reporting  A form of retrospective reporting on
+a problem-solving process cued by a registration of this process in the
+form of a video recording, audio recording, eye-movement recording,
+or other. See retrospective reporting. (Chapter 8)
+Deductive-Expository Presentation Strategy  An approach to the
+presentation of supportive information that works from giving general
+information to giving examples that illustrate this information. In the
+Ten Steps, this strategy is only used if the available time is limited, learn-
+ers have relevant prior knowledge, and a deep level of understanding is
+not strictly necessary. (Chapter 7)
+Deductive-Inquisitory Presentation Strategy  An approach to the
+presentation of supportive information that works from giving general
+information to asking the learners to come up with examples that illus-
+trate this general information. In the Ten Steps, this strategy is used by
+default for more experienced learners. (Chapter 7)
+Deliberate Practice  Practice activities aimed at improving specific—
+recurrent—aspects of performance through repetition and successive
+refinement. In the Ten Steps, deliberate practice skills can be trained in
+the context of independent part-task practice and solicited information
+presentation. (Chapter 14)
+
+360  Glossary
+Demonstration  An example illustrating the performance of a proce-
+dure or the application of a set of rules. Demonstrations may be used to
+exemplify the rules or procedures presented by a just-in-time informa-
+tion display. (Chapter 10)
+Dependent Part-Task Practice  Part-task practice for a selected to-be-
+automated recurrent task aspect that is explicitly provided by a teacher
+or another intelligent agent after this aspect has been introduced in the
+context of whole and meaningful learning tasks. Dependent part-task
+practice contrasts with independent part-task practice. (Chapter 2)
+Development Portfolio  An assessment instrument used to gather
+assessment results over time. At each moment in time, the portfolio gives
+information on the learner’s overall level of performance (i.e., horizon-
+tal evaluation) and the quality of performance on particular aspects of
+the task (i.e., vertical evaluation). (Chapter 5)
+Divergence of Practice Items  The principle that a set of practice
+items must be representative for all variants of the procedure or set of
+rules practiced by the learners. The same principle applies to a set of
+demonstrations or instances. (Chapter 13)
+Domain Model  A description of a learning domain in terms of applica-
+ble facts, concepts, principles, and plans. A domain model is the result of
+the analysis of mental models. Examples of domain models are concep-
+tual models, causal models, and structural models. (Chapter 7)
+Double-Blended Learning  An educational program combining (a) face-
+to-face learning and online learning and (b) learning at the workplace
+and learning in a simulated task environment. This type of program nicely
+fits the Ten Steps. (Chapter 2)
+Double-Classified Constituent Skill  The classification of a critical
+skill as both recurrent and nonrecurrent. Training design (e.g., intermixed
+training) should then help the learner to automate the routine but also
+to be able to recognize when the routine does not work. (Chapter 5)
+Elaboration  A category of learning processes by which learners con-
+nect new information elements to each other and to knowledge already
+available in long-term memory. Elaboration is a form of schema con-
+struction that is especially important for the learning of supportive
+information using, for example, multimedia, hypermedia, and social
+media. (Chapter 2)
+Emphasis Manipulation  An approach to the sequencing of learning
+tasks in which different sets of constituent skills are emphasized in dif-
+ferent task classes. In the first task class, only a limited set of constituent
+skills is emphasized, and in later task classes increasingly more constitu-
+ent skills are emphasized. (Chapter 6)
+Empirical Analysis  An analysis of skills and knowledge used by target
+learners. It describes how tasks are actually performed rather than how
+they should be performed (rational analysis). (Chapter 8)
+
+Glossary  361
+Entrustable Professional Activity (EPA)  Tasks to be entrusted to the
+unsupervised execution by a trainee once he or she has attained suffi-
+cient specific competence. In the Ten Steps, EPAs can be granted once a
+learner successfully performs the unsupported/unguided learning tasks
+in one particular task class. (Chapter 15)
+Epistemic Game  A knowledge-generating activity that asks learners to
+structure or restructure information providing them with new ways of
+looking at supportive information. (Chapter 7)
+Expertise Reversal Effect  An effect that shows that instructional
+methods that are highly effective with novice learners can lose their
+effectiveness and even have negative effects when used with more expe-
+rienced learners and vice versa. (Chapter 4)
+Expository Method  Instructional method explicitly presenting mean-
+ingful relationships in supportive information to the learner. (Chapter 7)
+Extraneous Cognitive Load  Cognitive load imposed by cognitive pro-
+cesses not directly relevant to learning (e.g., searching for relevant infor-
+mation, weak-method problem solving, integrating different sources of
+information). Well-designed training should decrease extraneous cogni-
+tive load. (Chapter 2)
+Fading  The principle indicating that the presentation of information and
+the provision of help become increasingly superfluous as the learners
+gain more expertise and thus should gradually diminish. (Chapter 10)
+Fault Tree  A specific type of functional model helping the learner per-
+form troubleshooting tasks because it identifies all of the potential causes
+of system failure. (Chapter 9)
+Feature List  A list of all ‘facts’ that are true for the instances of a par-
+ticular concept. For example, the feature list for the concept ‘bed’ might
+read: (a) you can lie on it, (b) it has a flat surface, and (c) it has a mat-
+tress. Concrete concepts may also be described by their physical models.
+(Chapter 12)
+Fidelity  A measure of the degree of correspondence of a given qual-
+ity of a simulated task environment with the real world. Types of
+fidelity are psychological fidelity (e.g., skills to be performed by the
+learner), functional fidelity (e.g., behavior and interface of the simu-
+lation), and physical fidelity (e.g., look, smell, feel of the simulation).
+(Chapter 4)
+Flipped Classroom  A blended approach where the presentation of sup-
+portive information that normally occurs in the classroom takes place
+outside of the classroom (often online, but not necessarily) and the work
+on learning tasks that traditionally is done as homework happens in the
+classroom. (Chapter 2)
+Formative Assessment  In the Ten Steps, a type of assessment that
+assesses the quality of a learner’s performance on learning tasks in order
+to improve her or his learning process. (Chapter 5)
+
+362  Glossary
+Forward Chaining  An approach to part-task sequencing where the
+training starts with constituent skills that are performed first during
+regular task performance and works toward constituent skills that are
+performed last during regular task performance (i.e., a natural-process
+order). (Chapter 6)
+Fractionation  An approach to part-task sequencing in which the proce-
+dure is broken down into different functional parts. (Chapter 13)
+Fragmentation  The tendency in traditional education to analyze a
+complex learning domain in small pieces which often correspond with
+specific learning objectives and then teach the domain piece-by-piece
+without paying attention to the relationships between pieces. This hin-
+ders complex learning and competence development. (Chapter 2)
+Functional Fidelity  The degree to which a simulated task environment
+behaves in a way similar to the real task environment in reaction to the
+tasks executed by the learner. (Chapter 4)
+Germane Cognitive Load  Cognitive load imposed by processes directly
+relevant for learning (i.e., schema construction and automation). Well-
+designed instruction should optimize germane cognitive load within
+the limits of the total available working-memory capacity. (Chapter 2)
+Guidance  A form of process-oriented support that helps learners sys-
+tematically approach problems because they are guided through the
+problem-solving phases and prompted to use relevant rules of thumb.
+(Chapter 4)
+Guided Discovery Learning  An inductive approach to information
+presentation that works from examples to general information and
+where learners are guided to discover the meaningful relationships in
+the general information. In the Ten Steps, this strategy is only used if
+there is ample instructional time, learners have well-developed discov-
+ery skills, and a deep level of understanding is required. (Chapter 7)
+Holistic Design  In contrast to an atomistic approach, a design approach
+that does not analyze a complex domain into unrelated pieces but that
+simplifies complex tasks in such a way that learners can be confronted
+with whole, meaningful tasks right from the start of the educational
+program. The Ten Steps is an example of a holistic design approach.
+(Chapter 2)
+Horizontal Assessment  Horizontal assessment takes all standards into
+account: It reflects how a learner is doing overall and how overall per-
+formance is developing over tasks. It, thus, reflects the learner’s mastery
+of the whole complex skill and is thus very appropriate for making pro-
+gress decisions. Contrast with vertical assessment. (Chapter 5)
+IF-THEN Rule  A rule stating which actions to take under particular
+conditions. IF-THEN rules are identified in the rule-based analysis of
+recurrent constituent skills. (Chapter 11)
+
+Glossary  363
+Imitation Task  A learning task describing a case study or worked exam-
+ple, as well as a given state and a goal state for a similar problem for
+which the learner must generate a solution. (Chapter 4)
+Independent Part-Task Practice  In the Ten Steps, a form of delib-
+erate practice where the learner may decide which to-be-automated
+recurrent aspects of the learning tasks (s)he will additionally practice and
+when they will be practiced. Independent part-task practice contrasts
+with dependent part-task practice. (Chapter 2)
+Inductive Learning  A category of inductive learning processes, includ-
+ing generalization and discrimination, by which learners mindfully
+abstract from their concrete experiences. Inductive learning is a form
+of schema construction that is especially important for learning from
+learning tasks in real or simulated task environments. (Chapter 2)
+Inductive-Expository Presentation Strategy  An approach to the
+presentation of supportive information that works from giving exam-
+ples to giving the general information illustrated in these examples. In
+the Ten Steps, this is the default strategy for presenting supportive infor-
+mation to novice learners. (Chapter 7)
+Inductive-Inquisitory Presentation Strategy  An approach to the
+presentation of supportive information that works from giving exam-
+ples to asking the learners to come up with the general information
+illustrated in these examples. This form of pure discovery learning is
+discouraged by the Ten Steps and should be replaced by guided discovery
+learning. (Chapter 7)
+Information Literacy Skills  Domain-general skills enabling a learner
+to search, scan, process, and organize supportive information from vari-
+ous learning resources to fulfill information needs resulting from the
+work on learning tasks. (Chapter 14)
+Information-Processing Analysis  A task-analytical technique for ana-
+lyzing recurrent constituent skills that is mainly used when the actions
+taken and/or decisions made show a temporal order but are largely
+covert and unobservable. (Chapter 11)
+Inquisitory Method  An instructional method asking learners to pro-
+duce or construct meaningful relationships from what they already
+know. The inquisitory method fits a guided discovery strategy for infor-
+mation presentation. (Chapter 7)
+Instance  A concrete example of a concept, principle, or plan. Instances
+may be used to exemplify the general information given in just-in-time
+information displays. (Chapter 10)
+Instructional Systems Design (ISD)  An approach to the design of
+instructional systems in which phases are distinguished such as analy-
+sis, design, development, implementation, and evaluation (e.g., ADDIE).
+The Ten Steps focus on the analysis of the complex skill and the design
+
+364  Glossary
+of an educational blueprint and is thus best used in combination with a
+broader ISD model. (Chapter 3)
+Intermixed Training  A training program in which work on learning
+tasks is interspersed with one or more subprograms for part-task prac-
+tice. Intermixed training is suitable for training double-classified skills
+where learning tasks are used to create occasional impasses confront-
+ing learners with situations where developed routines do not work,
+necessitating a switch from automatic processing to problem solving.
+(Chapter 13)
+Interprofessional Learning  Occurs when learning tasks require learn-
+ers from different professional fields to perform team-based professional
+tasks. (Chapter 4)
+Intrinsic Cognitive Load  Cognitive load that is a direct function of
+performing the task— in particular, of the number of elements that
+must be simultaneously processed in working memory (i.e., element
+interactivity). (Chapter 2)
+Intuitive Cognitive Strategies  The cognitive strategies that learners
+possess prior to training. Intuitive strategies easily interfere with learn-
+ing supportive information, just as typical errors easily interfere with
+learning procedural information. (Chapter 8)
+Intuitive Mental Models  The mental models that learners possess prior
+to training. Intuitive mental models easily interfere with learning sup-
+portive information, just as misconceptions easily interfere with learn-
+ing procedural information. (Chapter 9)
+Iteration  In instructional design, the phenomenon that the outcomes of
+particular design activities later in the design process provide input to
+activities earlier in the design process. Rapid prototyping is an approach
+to plan such iterations beforehand. (Chapter 3)
+Just-in-Time (JIT) Information Display  A unit of procedural infor-
+mation meant to present one procedure or one rule for reaching a
+meaningful goal or subgoal. Just-in-time information displays are best
+presented precisely when learners need them. (Chapter 10)
+Knowledge Progression  An approach to sequencing learning tasks in
+which task classes are based on increasingly more elaborated knowledge
+models. Task classes might be based on increasingly more elaborated
+cognitive strategies or increasingly more elaborated mental models (i.e.,
+mental model progression). (Chapter 6)
+Layers of Necessity  The phenomenon that not all activities in a design
+process might be necessary because circumstances greatly differ between
+projects. In the Ten Steps, the conditions under which a particular activ-
+ity might be skipped are indicated as part of each step. (Chapter 3)
+Learner Control  A situation where it is the learner who controls the
+instruction. In the Ten Steps, it is possible to have learners select their
+own learning tasks (on-demand education), their own supportive infor-
+mation (resource-based learning), their own procedural information
+
+Glossary  365
+(solicited information presentation), and their own part-task practice
+(independent part-task practice). (Chapter 6)
+Learning Task  The first blueprint component and the backbone of
+an educational program. Each learning task is designed on the basis
+of a real-life task and promotes inductive learning through meaningful
+whole-task experiences. Learning tasks are performed in a real or simu-
+lated task environment. (Chapter 2)
+Matching  A technique for teaching complex procedures where correct
+demonstrations of rules or procedures are compared and contrasted
+with their incorrect counterparts. (Chapter 13)
+Means-Ends Analysis  A weak problem-solving method where, given a
+current state and a goal state, the learner searches for an action reducing
+the difference between the two. The action is performed on the current
+state to produce a new state, and the process is recursively applied to
+this new state and the goal state until the goal state has been reached.
+Means-ends analysis is typical of novices, yields a high cognitive load,
+and does not contribute to learning. (Chapter 4)
+Mental Model  A rich mental representation of how a task domain is
+organized. In the Ten Steps, a mental model is analyzed in conceptual
+models (What is this?), structural models (How is this built?), or causal
+models (How does this work?). (Chapter 9)
+Metadata  Metadata (Greek meta ‘after’ and Latin data ‘information’) are
+data that describe other data. In the Ten Steps, important metadata that
+enable the selection of learning tasks pertain to their (a) difficulty, (b)
+support and guidance, and (c) real-life dimensions on which tasks differ
+from each other. (Chapter 6)
+Micro Worlds  Simulations of conceptual domains that offer a highly
+interactive approach to the presentation of cases because learners can
+change the settings of particular variables and study the effects of those
+changes on other variables. They help learners construct mental models
+of a learning domain. (Chapter 7)
+Miller’s pyramid  A common distinction between four levels in a pro-
+gram of assessment: (1) knows, (2) knows how, (3) shows how, and (4)
+does. The Ten Steps focuses on formative assessment on the shows-how
+and does levels, although summative assessment on all levels is possible
+when required/desired. (Chapter 15)
+Minimal Manual  A manual presenting minimal, task-oriented informa-
+tion on how to perform procedural tasks. In the Ten Steps, the mini-
+mal manual fits the solicited presentation of procedural information.
+(Chapter 10)
+Misconception  Learner’s intuitive, though often incomplete and/or
+faulty, understanding of concepts, principles, and plans. Misconceptions
+(and typical errors) easily interfere with learning procedural informa-
+tion, just as intuitive cognitive strategies and mental models easily inter-
+fere with learning supportive information. (Chapter 12)
+
+366  Glossary
+Modality Principle  Replacing information presentation in one modal-
+ity such as a written explanatory text accompanied by another source of
+visual information such as a diagram (i.e., unimodal; using only a visual
+modality) with information in two modalities such as a spoken explana-
+tory text and a visual source of information (i.e., multimodal; using
+visual and auditory modalities) which has a positive effect on learning
+and transfer. Contrast this with the redundancy principle. (Chapter 10)
+Model Tracing  An approach to contingent tutoring where the learner’s
+behavior is traced back to identified IF-THEN rules. If the tracing pro-
+cess fails, a deviation from the model trace must have appeared, and
+feedback is provided to the learner. (Chapter 13)
+Modeling Example  A worked example or case study together with a
+demonstration of the problem-solving process leading to the presented
+solution. A modeling example, for instance, may show an expert work-
+ing on a problem and explaining why (s)he is doing what (s)he is doing
+in order to reach a solution. A modeling example may be used as a
+learning task that must be studied, or as an illustration of a SAP as part of
+supportive information. (Chapter 4)
+Monitoring  A subprocess referring to how learners form—metacognitive—
+thoughts about their own learning. Monitoring and control are two com-
+plementary subprocesses in the learning cycle. (Chapter 14)
+Multimedia Principle  This principle indicates that words and pictures
+are more conducive to learning rather than just text or pictures alone.
+This is the case because multimedia presentations make use of both the
+visual and auditory channel of working memory. (Chapter 7)
+Multiple Representations  A technique for the teaching of complex
+procedures where multiple representation formats such as texts and vis-

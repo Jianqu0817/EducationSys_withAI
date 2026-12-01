@@ -1,0 +1,119 @@
+268  Step 10: Design Part-Task Practice
+Distributing Practice Over Time
+Relatively short periods of part-task practice distributed over time (i.e.,
+spaced practice; Benjamin & Tullis, 2010) give better results than long, con-
+centrated periods of drill (massed practice). In an old study carried out by
+Bray (1948), participants had to practice using Morse code either for four
+hours a day or seven hours a day. No difference between effectiveness of
+practice schedules was found. The learners in the seven-hours-a-day group
+were thus wasting the additional three hours of practice. Other studies (for
+an overview, see Rohrer & Taylor, 2006) indicate that the longer the spacing
+between practice sessions, and the more they are alternated with other learn-
+ing activities, the more effective the practice is. This suggests that part-task
+training sessions are best intermixed with practicing whole learning tasks
+and that the part-task practice sessions end when the learner reaches the
+standards of the part-task.
+13.5  Independent Part-Task Practice
+The previous sections assumed that the teacher or another intelligent agent
+is responsible for selecting to-be-automated recurrent task aspects, which are
+then explicitly provided as part-task practice after they have been introduced
+in the context of whole, meaningful learning tasks. For independent part-task
+practice (see Section 2.5), it is the self-directed learner who decides which
+recurrent aspects of the learning tasks need additional practice for successive
+refinement and automation and when they will be practiced. Independent
+part-task practice is a form of deliberate practice (Ericsson, 2015) that is quite
+common in many educational settings. Even in elementary school, children
+who want to practice recurrent skills related to math (e.g., counting, addi-
+tion, multiplication), language (e.g., spelling, use of punctuation, proverbs
+etc.) or other subjects can often make use of drill-and-practice computer
+programs when they want to. For a teacher, independent part-task practice
+is relatively easy to implement because it:
+•
+concerns only one well-defined recurrent skill or routine, with no need
+to organize the contents of the program for each individual learner;
+•
+often takes the form of individual practice, with no need to form groups
+of learners on the fly; and
+•
+can often be supported with drill-and-practice off-the-shelf computer
+programs, with no need to schedule teachers or instructors.
+Usually, a learner’s initiative to carry out additional part-task practice and
+consult procedural information that is beneficial to this part-task practice
+will be triggered by a desire to improve performance on whole learning
+tasks. For example, a junior surgeon in training might experience difficul-
+ties with a particular part of an operation and decide to practice a selected
+
+Step 10: Design Part-Task Practice  269
+recurrent skill on a part-task trainer (e.g., an endoscopic part-task training
+box in a skills lab). The key problem for the junior doctor is then to deter-
+mine which recurrent aspects of whole-task performance need additional
+part-task practice in order to improve whole-task performance.
+A digital development portfolio as described in Chapter  5 may help
+learners identify those aspects. In such a portfolio, assessments are gathered
+for all aspects of performance, including the recurrent to-be-automated
+constituent skills (i.e., skills for which additional part-task practice might be
+required). The standards for these skills will indicate a high level of automa-
+tion; for example, the criterion for ‘using Boolean operators’ (i.e., combin-
+ing search terms with AND, OR, etc.) as a constituent skill of ‘searching
+for relevant research literature’ is that they are applied faultlessly and very
+quickly (refer back to Table 5.3). If a learner has performed a series of learn-
+ing tasks, and the vertical assessment on the constituent skill ‘using Boolean
+operators’ indicates that the standards for this skill have not been met, this
+might be a reason for the learner to do additional part-task training in the
+use of Boolean operators. Table 13.4 shows a JIT information display in the
+Table 13.4  JIT information display for practicing Boolean operators.
+Operator
+How-to use it
+Example
+AND
+IF you want to find a record
+with all words, THEN list
+each search word followed by
+‘AND’
+children AND adolescent will
+return records containing
+both keywords
+OR
+IF you want to find a record
+with any of the words,
+THEN list each search word
+followed by ‘OR’
+children OR adolescent will
+return records containing
+either keyword
+“word
+word”
+IF you want to find an exact
+phrase, THEN put the exact
+phrase between quotes
+“children learning” will
+return only records
+containing those exact
+two words in that order
+(word AND
+word)
+IF you want to group search
+words, THEN put the words
+between parentheses
+(children OR adolescent)
+AND learning will return
+records with both
+children learning and
+adolescent learning
+− [minus
+sign]
+IF you want to exclude records
+containing a particular search
+word, THEN put a minus sign
+before that search word
+-learn will return no record
+containing the word learn
+* [asterisk]
+IF you want to include any
+possible combination of letters
+in a search word, THEN use
+an asterisk as a placeholder
+following the stem
+child* will return records
+containing child, children,
+childish, . . .

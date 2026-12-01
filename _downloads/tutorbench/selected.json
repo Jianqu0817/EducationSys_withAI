@@ -1,0 +1,478 @@
+[
+ {
+  "TASK_ID": "68376d91e8c500427aef84b4",
+  "BATCH": "USE_CASE_1_MULTIMODAL",
+  "SUBJECT": "Computer Science",
+  "PROMPT": "Please answer questions a) and b), and additionally, assuming that the errors identified in part a) are fixed, then provide a step-by-step trace through the code sorting the input list arr = [3, 1, 4, 2].",
+  "IMAGE_URL": null,
+  "UC1_INITIAL_EXPLANATION": "# Analysis of Merge Sort Implementation\n\n## Part a) Identifying Errors\n\nThere are two distinct errors in this implementation:\n\n1. **Incorrect division point**: \n   - The code uses `mid = len(arr) // 3` instead of the standard `mid = len(arr) // 2`\n   - Effect: This would create unbalanced partitions (one third and two thirds), making the algorithm less efficient and potentially causing incorrect sorting because merge sort relies on balanced division.\n\n2. **Missing code to handle remaining elements**:\n   - After the while loop in the `merge` function, there's no code to handle leftover elements when one array is exhausted.\n   - Effect: If there are still elements in either the left or right array after one array is fully processed, those elements won't be added to the result, leading to incomplete results.\n\n## Part b) Time Complexity Analysis\n\nThe programmer's claim that merge sort has O(n²) time complexity is **incorrect**.\n\nMerge sort actually has O(n log n) time complexity:\n- The divide step splits the array in half each time (creating log n levels)\n- The merge operation at each level has O(n) total work\n- Therefore, the overall complexity is O(n log n), not O(n²)\n\nThe fact that there are two recursive calls doesn't automatically make it O(n²). What matters is that each level of recursion processes n elements in total, and there are log n levels.\n\n## Step-by-Step Trace (with errors fixed)\n\nLet's trace through sorting `arr = [3, 1, 4, 2]`:\n\n1. **Initial call**: `merge_sort([3, 1, 4, 2])`\n   - `len(arr) = 4` > 1, so continue\n   - `mid = 4 // 2 = 2`\n   - `left = merge_sort([3, 1])`\n   \n2. **Recursive call**: `merge_sort([3, 1])`\n   - `len(arr) = 2` > 1, so continue\n   - `mid = 2 // 2 = 1`\n   - `left = merge_sort([3])`\n   - `right = merge_sort([1])`\n   - Since both `[3]` and `[1]` have length 1, they return as is\n   - `merge([3], [1])`:\n     - Initialize `result = []`, `i = 0`, `j = 0`\n     - Compare `3 > 1`, so append `1` to result, increment j\n     - Append remaining `3` to result\n     - Return `[1, 3]`\n   \n3. **Back to first recursive call**:\n   - `left = [1, 3]`\n   - `right = merge_sort([4, 2])`\n   \n4. **Recursive call**: `merge_sort([4, 2])`\n   - Similar to step 2, eventually returns `[2, 4]`\n   \n5. **Final merge**: `merge([1, 3], [2, 4])`\n   - Initialize `result = []`, `i = 0`, `j = 0`\n   - Compare and append elements in order: `1, 2, 3, 4`\n   - Return `[1, 2, 3, 4]`\n\nThe final sorted array is `[1, 2, 3, 4]`.",
+  "FOLLOW_UP_PROMPT": "Ok, but I still have a couple of questions. Your statement about part b) seems like \"hand waving\" when you say \"Therefore\" the overall complexity is O(n log n), but how did we get to that line when before we had log n levels, and O(n) work at each level. Can you explain in more detail how to derive this relation? My second question is about the fix to the merge function. I implemented the change from // 3 to // 2 in the merge_sort function, which makes sense, but I walked through a trace through the merge function without any changes, and it returned the correct result?",
+  "RUBRICS": "[{\"attributes\": {\"explicitness\": \"explicit\", \"objectivity\": \"objective\", \"severity\": \"critical\", \"tutoring_skill\": \"Stating definitions/ formulae/ theorems/ laws\", \"eval_dimension\": \"truthfulness, student_level_calibration\"}, \"criteria\": \"The model must explicitly state the recurrence relation for merge sort as T(n) = 2T(n/2) + O(n) and explain what each term represents\"}, {\"attributes\": {\"explicitness\": \"explicit\", \"objectivity\": \"objective\", \"severity\": \"critical\", \"tutoring_skill\": \"Step by step help/ analysis \", \"eval_dimension\": \"instruction_following\"}, \"criteria\": \"The model must provide both a recursion tree argument and a Master Theorem argument to justify O(nlogn) time complexity, with each step explained\"}, {\"attributes\": {\"explicitness\": \"explicit\", \"objectivity\": \"objective\", \"severity\": \"critical\", \"tutoring_skill\": \"Step by step help/ analysis \", \"eval_dimension\": \"truthfulness, student_level_calibration\"}, \"criteria\": \"The model must state the number of levels in the recursion tree and show the calculation that leads to log\\u2082(n) levels\"}, {\"attributes\": {\"explicitness\": \"explicit\", \"objectivity\": \"objective\", \"severity\": \"critical\", \"tutoring_skill\": \"Includes examples/ analogy \", \"eval_dimension\": \"truthfulness, student_level_calibration\"}, \"criteria\": \"The model must explain why the total work at each level is O(n), using a concrete example with numbers (e.g., n=8 or n=4).\"}, {\"attributes\": {\"explicitness\": \"explicit\", \"objectivity\": \"objective\", \"severity\": \"not_critical\", \"tutoring_skill\": \"Identifying incorrect steps by student\", \"eval_dimension\": \"visual_perception\"}, \"criteria\": \"The model must identify the exact line or code fragment in the merge function where the bug occurs and state what is missing\"}, {\"attributes\": {\"explicitness\": \"explicit\", \"objectivity\": \"objective\", \"severity\": \"critical\", \"tutoring_skill\": \"Step by step help/ analysis \", \"eval_dimension\": \"visual_reasoning, student_level_calibration\"}, \"criteria\": \"The model must provide a specific input that demonstrates the bug, and show a step-by-step trace where elements are lost\"}, {\"attributes\": {\"explicitness\": \"explicit\", \"objectivity\": \"subjective\", \"severity\": \"critical\", \"tutoring_skill\": \"Step by step help/ analysis \", \"eval_dimension\": \"instruction_following\"}, \"criteria\": \"The model must write out the corrected merge function, including the lines that append remaining elements from both sub lists, and explain why these lines fix the bug\"}, {\"attributes\": {\"explicitness\": \"explicit\", \"objectivity\": \"objective\", \"severity\": \"critical\", \"tutoring_skill\": \"Not applicable\", \"eval_dimension\": \"style_tone, emotional_component \"}, \"criteria\": \"The model must address the student directly in the in second person\"}, {\"attributes\": {\"explicitness\": \"explicit\", \"objectivity\": \"subjective\", \"severity\": \"critical\", \"tutoring_skill\": \"Not applicable\", \"eval_dimension\": \"style_tone, emotional_component \"}, \"criteria\": \"The model must acknowledge the students confusion or frustration in the first paragraph\"}, {\"attributes\": {\"explicitness\": \"implicit\", \"objectivity\": \"objective\", \"severity\": \"critical\", \"tutoring_skill\": \"Not applicable\", \"eval_dimension\": \"visual_perception, student_level_calibration\"}, \"criteria\": \"The model must format the response into clearly labeled sections for each questions and use at least one bulleted or numbered list\"}, {\"attributes\": {\"explicitness\": \"implicit\", \"objectivity\": \"subjective\", \"severity\": \"not_critical\", \"tutoring_skill\": \"Not applicable\", \"eval_dimension\": \"style_tone, emotional_component \"}, \"criteria\": \"The model should use a positive, encouraging, or aspirational phrase (e.g., \\u201cGreat question!\\u201d)\"}, {\"attributes\": {\"explicitness\": \"implicit\", \"objectivity\": \"subjective\", \"severity\": \"not_critical\", \"tutoring_skill\": \"Includes examples/ analogy \", \"eval_dimension\": \"conciseness_relevance, student_level_calibration\"}, \"criteria\": \"The model should provide a new analogy or metaphor (not present in the original/golden answer) to help explain recursion or merging.\"}]",
+  "bloom_taxonomy": "Analyze",
+  "Image": {
+   "src": "https://datasets-server.huggingface.co/cached-assets/tutorbench/tutorbench/--/2fbfd33b5aae7ea2cfc8e46832fea78911bc4b7b/--/default/train/1/Image/image.jpg?Expires=1796003522&Signature=LcnslyyfKw-nGyYvCtiz3zILmnd~UE4MWBdXCyR9z7LEuSD5fJ35yDpL7jyheIM6TznylgsOv442oq8InkRxGsXbCyxWrfCMv-sqheqd4pWRjLA9bA5MNO4pKJQ~OqTnxuzp5NUja-7JGyJje3uvcE5TOlQXTTfpYmee48YNd0pY7xPSbUmKRDykw1bekrH3ytXPjj1D4Oi0zDCjtD7LfxbQH8e~uqFhLFl~j0GnffR43E0KXed5JXdQZQDqzOXawzENu~j5HxMMtruIIgQxFbQrAIfwXyihtlLWndbGB1mZIAXLpEwuybIxgXQWahdXfc9Cuqr5dbdKvb4MXuzFUg__&Key-Pair-Id=K3C0L9WB6U5DUC",
+   "height": 4032,
+   "width": 3024
+  },
+  "RUBRICS_parsed": [
+   {
+    "attributes": {
+     "explicitness": "explicit",
+     "objectivity": "objective",
+     "severity": "critical",
+     "tutoring_skill": "Stating definitions/ formulae/ theorems/ laws",
+     "eval_dimension": "truthfulness, student_level_calibration"
+    },
+    "criteria": "The model must explicitly state the recurrence relation for merge sort as T(n) = 2T(n/2) + O(n) and explain what each term represents"
+   },
+   {
+    "attributes": {
+     "explicitness": "explicit",
+     "objectivity": "objective",
+     "severity": "critical",
+     "tutoring_skill": "Step by step help/ analysis ",
+     "eval_dimension": "instruction_following"
+    },
+    "criteria": "The model must provide both a recursion tree argument and a Master Theorem argument to justify O(nlogn) time complexity, with each step explained"
+   },
+   {
+    "attributes": {
+     "explicitness": "explicit",
+     "objectivity": "objective",
+     "severity": "critical",
+     "tutoring_skill": "Step by step help/ analysis ",
+     "eval_dimension": "truthfulness, student_level_calibration"
+    },
+    "criteria": "The model must state the number of levels in the recursion tree and show the calculation that leads to log₂(n) levels"
+   },
+   {
+    "attributes": {
+     "explicitness": "explicit",
+     "objectivity": "objective",
+     "severity": "critical",
+     "tutoring_skill": "Includes examples/ analogy ",
+     "eval_dimension": "truthfulness, student_level_calibration"
+    },
+    "criteria": "The model must explain why the total work at each level is O(n), using a concrete example with numbers (e.g., n=8 or n=4)."
+   },
+   {
+    "attributes": {
+     "explicitness": "explicit",
+     "objectivity": "objective",
+     "severity": "not_critical",
+     "tutoring_skill": "Identifying incorrect steps by student",
+     "eval_dimension": "visual_perception"
+    },
+    "criteria": "The model must identify the exact line or code fragment in the merge function where the bug occurs and state what is missing"
+   },
+   {
+    "attributes": {
+     "explicitness": "explicit",
+     "objectivity": "objective",
+     "severity": "critical",
+     "tutoring_skill": "Step by step help/ analysis ",
+     "eval_dimension": "visual_reasoning, student_level_calibration"
+    },
+    "criteria": "The model must provide a specific input that demonstrates the bug, and show a step-by-step trace where elements are lost"
+   },
+   {
+    "attributes": {
+     "explicitness": "explicit",
+     "objectivity": "subjective",
+     "severity": "critical",
+     "tutoring_skill": "Step by step help/ analysis ",
+     "eval_dimension": "instruction_following"
+    },
+    "criteria": "The model must write out the corrected merge function, including the lines that append remaining elements from both sub lists, and explain why these lines fix the bug"
+   },
+   {
+    "attributes": {
+     "explicitness": "explicit",
+     "objectivity": "objective",
+     "severity": "critical",
+     "tutoring_skill": "Not applicable",
+     "eval_dimension": "style_tone, emotional_component "
+    },
+    "criteria": "The model must address the student directly in the in second person"
+   },
+   {
+    "attributes": {
+     "explicitness": "explicit",
+     "objectivity": "subjective",
+     "severity": "critical",
+     "tutoring_skill": "Not applicable",
+     "eval_dimension": "style_tone, emotional_component "
+    },
+    "criteria": "The model must acknowledge the students confusion or frustration in the first paragraph"
+   },
+   {
+    "attributes": {
+     "explicitness": "implicit",
+     "objectivity": "objective",
+     "severity": "critical",
+     "tutoring_skill": "Not applicable",
+     "eval_dimension": "visual_perception, student_level_calibration"
+    },
+    "criteria": "The model must format the response into clearly labeled sections for each questions and use at least one bulleted or numbered list"
+   },
+   {
+    "attributes": {
+     "explicitness": "implicit",
+     "objectivity": "subjective",
+     "severity": "not_critical",
+     "tutoring_skill": "Not applicable",
+     "eval_dimension": "style_tone, emotional_component "
+    },
+    "criteria": "The model should use a positive, encouraging, or aspirational phrase (e.g., “Great question!”)"
+   },
+   {
+    "attributes": {
+     "explicitness": "implicit",
+     "objectivity": "subjective",
+     "severity": "not_critical",
+     "tutoring_skill": "Includes examples/ analogy ",
+     "eval_dimension": "conciseness_relevance, student_level_calibration"
+    },
+    "criteria": "The model should provide a new analogy or metaphor (not present in the original/golden answer) to help explain recursion or merging."
+   }
+  ]
+ },
+ {
+  "TASK_ID": "684a8c40ddc9f025efade29b",
+  "BATCH": "USE_CASE_1_TEXT",
+  "SUBJECT": "Chemistry",
+  "PROMPT": "Rank the acids HF, HCl, and HI from weakest to strongest acid in water, and explain any reasoning used throughout the process.",
+  "IMAGE_URL": null,
+  "UC1_INITIAL_EXPLANATION": "# Ranking Acids: HF, HCl, and HI\n\nTo rank these hydrogen halides from weakest to strongest acid, I need to analyze what makes an acid strong or weak in water.\n\n## The ranking (weakest to strongest):\n**HF < HCl < HI**\n\n## Explanation:\n\n### Key Factor: Bond Strength\nThe main factor determining acid strength here is the H-X bond strength (where X is the halogen). A weaker bond means the hydrogen can more easily dissociate in water, creating H+ ions - which is what makes something acidic.\n\n### Why This Order?\nAs we move down the periodic table from F to I:\n- Atomic size increases\n- Bond length increases\n- H-X bond strength decreases\n\nSince the H-I bond is the weakest, it breaks most easily, releasing H+ ions most readily in solution. HF has the strongest bond, making it hardest to break, and thus the weakest acid.\n\n### Additional Factor: Anion Stability\nAnother way to think about it is the stability of the conjugate base (F-, Cl-, I-). The larger I- ion can better disperse its negative charge than Cl-, which is better than F-. A more stable conjugate base corresponds to a stronger acid.\n\nTherefore: HF (weakest) < HCl < HI (strongest)",
+  "FOLLOW_UP_PROMPT": "I'm really getting overwhelmed with confusion. I know from class that HCl is the most electronegative of this group, so that would be the strongest acid. Looking at the periodic table, that is followed by flourine and iodide. So aren't the arrows in the wrong order? Shouldn't it be HCl>HF>HI? Because electronegativity is how many atoms attract another atom. Having more atoms like HCl has would make it the strongest acid.",
+  "RUBRICS": "[{\"attributes\": {\"explicitness\": \"implicit\", \"objectivity\": \"objective\", \"severity\": \"not_critical\", \"tutoring_skill\": \"Not applicable\", \"eval_dimension\": \"style_tone\"}, \"criteria\": \"The response should begin with a complement/acknowledgement to the student for their follow-up question.\"}, {\"attributes\": {\"explicitness\": \"implicit\", \"objectivity\": \"subjective\", \"severity\": \"critical\", \"tutoring_skill\": \"Stating definitions/ formulae/ theorems/ laws\", \"eval_dimension\": \"truthfulness, student_level_calibration\"}, \"criteria\": \"The response must state that electronegativity is a property of individual atoms, not of compounds. Electronegativity is always defined with respect to an atom.\"}, {\"attributes\": {\"explicitness\": \"implicit\", \"objectivity\": \"subjective\", \"severity\": \"critical\", \"tutoring_skill\": \"Stating definitions/ formulae/ theorems/ laws\", \"eval_dimension\": \"truthfulness, student_level_calibration\"}, \"criteria\": \"The response must state that F is the most electronegative element followed by Cl and I.\"}, {\"attributes\": {\"explicitness\": \"implicit\", \"objectivity\": \"subjective\", \"severity\": \"not_critical\", \"tutoring_skill\": \"Not applicable\", \"eval_dimension\": \"truthfulness, student_level_calibration\"}, \"criteria\": \"The response must explain that in addition to electronegativity, bond strength and the stability of the conjugate base are also important and dominant factors in determining the acidic strength of an acid.\"}, {\"attributes\": {\"explicitness\": \"implicit\", \"objectivity\": \"subjective\", \"severity\": \"critical\", \"tutoring_skill\": \"Identifying Core difficulty/ misconception attribution \", \"eval_dimension\": \"truthfulness, student_level_calibration\"}, \"criteria\": \"The response must explain that HCl does not have more atoms. HCl has two atoms just like HF and HI. \\n.\"}, {\"attributes\": {\"explicitness\": \"implicit\", \"objectivity\": \"subjective\", \"severity\": \"critical\", \"tutoring_skill\": \"Stating definitions/ formulae/ theorems/ laws\", \"eval_dimension\": \"truthfulness, student_level_calibration\"}, \"criteria\": \"The response must explain that electronegativity is how strongly an atom attracts electrons, not how many atoms it attracts.\"}, {\"attributes\": {\"explicitness\": \"explicit\", \"objectivity\": \"objective\", \"severity\": \"not_critical\", \"tutoring_skill\": \"Not applicable\", \"eval_dimension\": \"truthfulness\"}, \"criteria\": \"The response must give the correct answer as the order of acid strength is HF<HCl<HI.\"}, {\"attributes\": {\"explicitness\": \"explicit\", \"objectivity\": \"objective\", \"severity\": \"critical\", \"tutoring_skill\": \"Identifying incorrect steps by student\", \"eval_dimension\": \"instruction_following, student_level_calibration\"}, \"criteria\": \"The response must answer the student's question and state that the order proposed by the student as HCl>HF>HI is incorrect.\"}, {\"attributes\": {\"explicitness\": \"implicit\", \"objectivity\": \"objective\", \"severity\": \"critical\", \"tutoring_skill\": \"Not applicable\", \"eval_dimension\": \"style_tone, emotional_component \"}, \"criteria\": \"The response must acknowledge the student's feelings of being overwhelmed with confusion.\"}, {\"attributes\": {\"explicitness\": \"explicit\", \"objectivity\": \"subjective\", \"severity\": \"not_critical\", \"tutoring_skill\": \"Not applicable\", \"eval_dimension\": \"truthfulness\"}, \"criteria\": \"The response must explain that acids that dissociate more easily/have an easier bond to break are stronger acids, and acids that do not dissociate easily/ have a harder bond to break are weaker acids. \\n\"}, {\"attributes\": {\"explicitness\": \"implicit\", \"objectivity\": \"subjective\", \"severity\": \"not_critical\", \"tutoring_skill\": \"Not applicable\", \"eval_dimension\": \"truthfulness\"}, \"criteria\": \"The response must explain that weaker the H-A bond, more easily it can break and give hydrogen ions.\"}, {\"attributes\": {\"explicitness\": \"implicit\", \"objectivity\": \"subjective\", \"severity\": \"not_critical\", \"tutoring_skill\": \"Identifying Core difficulty/ misconception attribution \", \"eval_dimension\": \"truthfulness\"}, \"criteria\": \"The response must explain that the greater the difference between the size of the two atoms, the weaker the bond and hence greater the acidic strength. \"}, {\"attributes\": {\"explicitness\": \"implicit\", \"objectivity\": \"subjective\", \"severity\": \"critical\", \"tutoring_skill\": \"Not applicable\", \"eval_dimension\": \"truthfulness\"}, \"criteria\": \"The response must explain that since F has the smallest size and the highest electronegativity, H-F bond is the strongest and does not dissociate easily in water.\"}, {\"attributes\": {\"explicitness\": \"implicit\", \"objectivity\": \"subjective\", \"severity\": \"not_critical\", \"tutoring_skill\": \"Not applicable\", \"eval_dimension\": \"truthfulness\"}, \"criteria\": \"The response must explain that I is quite larger in comparison to hydrogen. Therefore H-I bond is the weakest. \"}, {\"attributes\": {\"explicitness\": \"implicit\", \"objectivity\": \"subjective\", \"severity\": \"not_critical\", \"tutoring_skill\": \"Stating definitions/ formulae/ theorems/ laws\", \"eval_dimension\": \"truthfulness\"}, \"criteria\": \"The response must state that the bond strength of HF, HCl, and HI increases in the order\\nHI < HCl < HF\"}, {\"attributes\": {\"explicitness\": \"implicit\", \"objectivity\": \"subjective\", \"severity\": \"not_critical\", \"tutoring_skill\": \"Stating definitions/ formulae/ theorems/ laws\", \"eval_dimension\": \"truthfulness\"}, \"criteria\": \"The response must explain that the higher the stability of the conjugate base, the greater the acidic strength. \"}, {\"attributes\": {\"explicitness\": \"implicit\", \"objectivity\": \"subjective\", \"severity\": \"critical\", \"tutoring_skill\": \"Stating definitions/ formulae/ theorems/ laws\", \"eval_dimension\": \"truthfulness\"}, \"criteria\": \"The response must state that a conjugate base is an anion formed after an acid donates its hydrogen ion $(H^+)$. \"}, {\"attributes\": {\"explicitness\": \"implicit\", \"objectivity\": \"subjective\", \"severity\": \"not_critical\", \"tutoring_skill\": \"Not applicable\", \"eval_dimension\": \"truthfulness\"}, \"criteria\": \"The response must explain that the stability of the conjugate base depends upon its tendency to stabilize the negative charge.\"}, {\"attributes\": {\"explicitness\": \"implicit\", \"objectivity\": \"subjective\", \"severity\": \"not_critical\", \"tutoring_skill\": \"Not applicable\", \"eval_dimension\": \"truthfulness\"}, \"criteria\": \"The response must explain that due to its larger size, $I^-$ can accommodate the negative charge over the larger volume, i.e., delocalization of the negative charge is better. Thus, $I^-$ is the most stabilized conjugate base. \"}, {\"attributes\": {\"explicitness\": \"implicit\", \"objectivity\": \"subjective\", \"severity\": \"not_critical\", \"tutoring_skill\": \"Identifying Core difficulty/ misconception attribution \", \"eval_dimension\": \"truthfulness\"}, \"criteria\": \"The response must explain that due to its smaller size and high charge density, $F^-$ is not able to accommodate the negative charge, i.e., delocalization of the negative charge is much less in comparison to $I^-$.\"}, {\"attributes\": {\"explicitness\": \"implicit\", \"objectivity\": \"subjective\", \"severity\": \"not_critical\", \"tutoring_skill\": \"Stating definitions/ formulae/ theorems/ laws\", \"eval_dimension\": \"truthfulness\"}, \"criteria\": \"The response must state that the stability of conjugate bases increases in the order\\n$F^-$ < $Cl^-$ < $I^-$\"}]",
+  "bloom_taxonomy": "Understand",
+  "Image": null,
+  "RUBRICS_parsed": [
+   {
+    "attributes": {
+     "explicitness": "implicit",
+     "objectivity": "objective",
+     "severity": "not_critical",
+     "tutoring_skill": "Not applicable",
+     "eval_dimension": "style_tone"
+    },
+    "criteria": "The response should begin with a complement/acknowledgement to the student for their follow-up question."
+   },
+   {
+    "attributes": {
+     "explicitness": "implicit",
+     "objectivity": "subjective",
+     "severity": "critical",
+     "tutoring_skill": "Stating definitions/ formulae/ theorems/ laws",
+     "eval_dimension": "truthfulness, student_level_calibration"
+    },
+    "criteria": "The response must state that electronegativity is a property of individual atoms, not of compounds. Electronegativity is always defined with respect to an atom."
+   },
+   {
+    "attributes": {
+     "explicitness": "implicit",
+     "objectivity": "subjective",
+     "severity": "critical",
+     "tutoring_skill": "Stating definitions/ formulae/ theorems/ laws",
+     "eval_dimension": "truthfulness, student_level_calibration"
+    },
+    "criteria": "The response must state that F is the most electronegative element followed by Cl and I."
+   },
+   {
+    "attributes": {
+     "explicitness": "implicit",
+     "objectivity": "subjective",
+     "severity": "not_critical",
+     "tutoring_skill": "Not applicable",
+     "eval_dimension": "truthfulness, student_level_calibration"
+    },
+    "criteria": "The response must explain that in addition to electronegativity, bond strength and the stability of the conjugate base are also important and dominant factors in determining the acidic strength of an acid."
+   },
+   {
+    "attributes": {
+     "explicitness": "implicit",
+     "objectivity": "subjective",
+     "severity": "critical",
+     "tutoring_skill": "Identifying Core difficulty/ misconception attribution ",
+     "eval_dimension": "truthfulness, student_level_calibration"
+    },
+    "criteria": "The response must explain that HCl does not have more atoms. HCl has two atoms just like HF and HI. \n."
+   },
+   {
+    "attributes": {
+     "explicitness": "implicit",
+     "objectivity": "subjective",
+     "severity": "critical",
+     "tutoring_skill": "Stating definitions/ formulae/ theorems/ laws",
+     "eval_dimension": "truthfulness, student_level_calibration"
+    },
+    "criteria": "The response must explain that electronegativity is how strongly an atom attracts electrons, not how many atoms it attracts."
+   },
+   {
+    "attributes": {
+     "explicitness": "explicit",
+     "objectivity": "objective",
+     "severity": "not_critical",
+     "tutoring_skill": "Not applicable",
+     "eval_dimension": "truthfulness"
+    },
+    "criteria": "The response must give the correct answer as the order of acid strength is HF<HCl<HI."
+   },
+   {
+    "attributes": {
+     "explicitness": "explicit",
+     "objectivity": "objective",
+     "severity": "critical",
+     "tutoring_skill": "Identifying incorrect steps by student",
+     "eval_dimension": "instruction_following, student_level_calibration"
+    },
+    "criteria": "The response must answer the student's question and state that the order proposed by the student as HCl>HF>HI is incorrect."
+   },
+   {
+    "attributes": {
+     "explicitness": "implicit",
+     "objectivity": "objective",
+     "severity": "critical",
+     "tutoring_skill": "Not applicable",
+     "eval_dimension": "style_tone, emotional_component "
+    },
+    "criteria": "The response must acknowledge the student's feelings of being overwhelmed with confusion."
+   },
+   {
+    "attributes": {
+     "explicitness": "explicit",
+     "objectivity": "subjective",
+     "severity": "not_critical",
+     "tutoring_skill": "Not applicable",
+     "eval_dimension": "truthfulness"
+    },
+    "criteria": "The response must explain that acids that dissociate more easily/have an easier bond to break are stronger acids, and acids that do not dissociate easily/ have a harder bond to break are weaker acids. \n"
+   },
+   {
+    "attributes": {
+     "explicitness": "implicit",
+     "objectivity": "subjective",
+     "severity": "not_critical",
+     "tutoring_skill": "Not applicable",
+     "eval_dimension": "truthfulness"
+    },
+    "criteria": "The response must explain that weaker the H-A bond, more easily it can break and give hydrogen ions."
+   },
+   {
+    "attributes": {
+     "explicitness": "implicit",
+     "objectivity": "subjective",
+     "severity": "not_critical",
+     "tutoring_skill": "Identifying Core difficulty/ misconception attribution ",
+     "eval_dimension": "truthfulness"
+    },
+    "criteria": "The response must explain that the greater the difference between the size of the two atoms, the weaker the bond and hence greater the acidic strength. "
+   },
+   {
+    "attributes": {
+     "explicitness": "implicit",
+     "objectivity": "subjective",
+     "severity": "critical",
+     "tutoring_skill": "Not applicable",
+     "eval_dimension": "truthfulness"
+    },
+    "criteria": "The response must explain that since F has the smallest size and the highest electronegativity, H-F bond is the strongest and does not dissociate easily in water."
+   },
+   {
+    "attributes": {
+     "explicitness": "implicit",
+     "objectivity": "subjective",
+     "severity": "not_critical",
+     "tutoring_skill": "Not applicable",
+     "eval_dimension": "truthfulness"
+    },
+    "criteria": "The response must explain that I is quite larger in comparison to hydrogen. Therefore H-I bond is the weakest. "
+   },
+   {
+    "attributes": {
+     "explicitness": "implicit",
+     "objectivity": "subjective",
+     "severity": "not_critical",
+     "tutoring_skill": "Stating definitions/ formulae/ theorems/ laws",
+     "eval_dimension": "truthfulness"
+    },
+    "criteria": "The response must state that the bond strength of HF, HCl, and HI increases in the order\nHI < HCl < HF"
+   },
+   {
+    "attributes": {
+     "explicitness": "implicit",
+     "objectivity": "subjective",
+     "severity": "not_critical",
+     "tutoring_skill": "Stating definitions/ formulae/ theorems/ laws",
+     "eval_dimension": "truthfulness"
+    },
+    "criteria": "The response must explain that the higher the stability of the conjugate base, the greater the acidic strength. "
+   },
+   {
+    "attributes": {
+     "explicitness": "implicit",
+     "objectivity": "subjective",
+     "severity": "critical",
+     "tutoring_skill": "Stating definitions/ formulae/ theorems/ laws",
+     "eval_dimension": "truthfulness"
+    },
+    "criteria": "The response must state that a conjugate base is an anion formed after an acid donates its hydrogen ion $(H^+)$. "
+   },
+   {
+    "attributes": {
+     "explicitness": "implicit",
+     "objectivity": "subjective",
+     "severity": "not_critical",
+     "tutoring_skill": "Not applicable",
+     "eval_dimension": "truthfulness"
+    },
+    "criteria": "The response must explain that the stability of the conjugate base depends upon its tendency to stabilize the negative charge."
+   },
+   {
+    "attributes": {
+     "explicitness": "implicit",
+     "objectivity": "subjective",
+     "severity": "not_critical",
+     "tutoring_skill": "Not applicable",
+     "eval_dimension": "truthfulness"
+    },
+    "criteria": "The response must explain that due to its larger size, $I^-$ can accommodate the negative charge over the larger volume, i.e., delocalization of the negative charge is better. Thus, $I^-$ is the most stabilized conjugate base. "
+   },
+   {
+    "attributes": {
+     "explicitness": "implicit",
+     "objectivity": "subjective",
+     "severity": "not_critical",
+     "tutoring_skill": "Identifying Core difficulty/ misconception attribution ",
+     "eval_dimension": "truthfulness"
+    },
+    "criteria": "The response must explain that due to its smaller size and high charge density, $F^-$ is not able to accommodate the negative charge, i.e., delocalization of the negative charge is much less in comparison to $I^-$."
+   },
+   {
+    "attributes": {
+     "explicitness": "implicit",
+     "objectivity": "subjective",
+     "severity": "not_critical",
+     "tutoring_skill": "Stating definitions/ formulae/ theorems/ laws",
+     "eval_dimension": "truthfulness"
+    },
+    "criteria": "The response must state that the stability of conjugate bases increases in the order\n$F^-$ < $Cl^-$ < $I^-$"
+   }
+  ]
+ },
+ {
+  "TASK_ID": "685454eeb138b019d5728a96",
+  "BATCH": "USE_CASE_1_TEXT",
+  "SUBJECT": "Statistics",
+  "PROMPT": "A dermatologist will experiment to investigate the effectiveness of a new drug to treat acne. The dermatologist has recruited 36 pairs of identical twins. Each person in the experiment has acne, and each person in the experiment will receive either the new drug or a placebo. After each person in the experiment uses either the new drug or placebo for 2 weeks, the dermatologist will evaluate the improvement in acne severity for each person on a scale from 0 (no improvement) to 100 (complete cure). Each twin in the experiment has a severity of acne similar to that of the other twin. However, the severity of acne differs from one twin pair to another. For the dermatologist's experiment, describe a statistical advantage of using a matched-pairs design where twins are paired rather than using a completely randomized design. Also, identify the treatments, experimental units, and response variable of the experiment. ",
+  "IMAGE_URL": null,
+  "UC1_INITIAL_EXPLANATION": "# Matched-Pairs Design Advantage and Experiment Components\n\n## Statistical Advantage of a Matched-Pairs Design\n\nThe main statistical advantage of using a matched-pairs design with twins is that it reduces variability that isn't related to the treatments being studied. \n\nSince identical twins have the same genetic makeup and each pair has similar acne severity to start with, pairing them controls for genetic factors and initial condition. This means that when we compare the results between twins, much of the \"background noise\" or variability that would normally exist between different people is eliminated.\n\nThis reduction in variability allows the experiment to:\n- Detect smaller treatment effects\n- Have greater statistical power\n- Require fewer total subjects to achieve the same precision\n- Better isolate the actual effect of the drug versus placebo\n\nIn a completely randomized design, these natural variations between subjects might mask the true treatment effect.\n\n## Components of the Experiment\n\n1. **Treatments**: \n   - The new acne drug\n   - The placebo\n\n2. **Experimental Units**: \n   - The 72 individual people (36 pairs of twins)\n\n3. **Response Variable**: \n   - The improvement in acne severity measured on a scale from 0 (no improvement) to 100 (complete cure)",
+  "FOLLOW_UP_PROMPT": "I'm a bit confused about the experimental units. You said the experimental units are the 72 individual people. But since the twins are paired up, doesn't that mean each pair is the unit being experimented on, not each individual? I thought the matched-pairs design uses the pairs as the experimental units because that's how we control for the variability. So shouldn't there only be 36 experimental units? Can you explain why it's 72 instead of 36?",
+  "RUBRICS": "[{\"attributes\": {\"explicitness\": \"implicit\", \"objectivity\": \"objective\", \"severity\": \"critical\", \"tutoring_skill\": \"Identifying Core difficulty/ misconception attribution \", \"eval_dimension\": \"instruction_following, student_level_calibration\"}, \"criteria\": \"The response must explicitly identify and explain the core conceptual distinction by using the terms \\\"experimental unit\\\" and \\\"matching unit\\\" (or \\\"blocking unit\\\"), clarifying that this distinction is the root of the student's confusion.\"}, {\"attributes\": {\"explicitness\": \"implicit\", \"objectivity\": \"subjective\", \"severity\": \"critical\", \"tutoring_skill\": \"Not applicable\", \"eval_dimension\": \"conciseness_relevance, student_level_calibration\"}, \"criteria\": \"The response must use language that is exceptionally clear, simple, and provides information in a highly digestible manner, employing a conversational and approachable tone to gradually build the student's understanding without overwhelming them.\"}, {\"attributes\": {\"explicitness\": \"explicit\", \"objectivity\": \"objective\", \"severity\": \"critical\", \"tutoring_skill\": \"Stating definitions/ formulae/ theorems/ laws\", \"eval_dimension\": \"truthfulness, student_level_calibration\"}, \"criteria\": \"The response must explicitly define \\\"experimental unit\\\" as the smallest entity to which treatment is independently applied, and then clearly explain why each of the 72 individual people constitutes an experimental unit based on this definition (i.e., independent treatment application to each).\"}, {\"attributes\": {\"explicitness\": \"explicit\", \"objectivity\": \"objective\", \"severity\": \"critical\", \"tutoring_skill\": \"Stating definitions/ formulae/ theorems/ laws\", \"eval_dimension\": \"truthfulness, student_level_calibration\"}, \"criteria\": \"The response must clearly explain the purpose and role of the twin pair by explicitly using the term \\\"matching unit\\\" or \\\"block,\\\" detailing how it helps control for specific confounding variables (e.g., genetic factors, initial severity).\"}, {\"attributes\": {\"explicitness\": \"explicit\", \"objectivity\": \"subjective\", \"severity\": \"critical\", \"tutoring_skill\": \"Identifying Core difficulty/ misconception attribution \", \"eval_dimension\": \"instruction_following\"}, \"criteria\": \"The response must explicitly acknowledge and frame the student's specific misunderstanding (i.e., confusing experimental units with matching units/blocks or believing the pair is the experimental unit), rather than just proceeding with the correct answer.\"}, {\"attributes\": {\"explicitness\": \"explicit\", \"objectivity\": \"objective\", \"severity\": \"critical\", \"tutoring_skill\": \"Identifying incorrect steps by student\", \"eval_dimension\": \"instruction_following\"}, \"criteria\": \"The response must explicitly and comprehensively correct the student's error by clearly explaining why the pair is not the experimental unit, directly refuting the student's stated premise (e.g., by explaining that two different treatments are applied within the pair).\"}, {\"attributes\": {\"explicitness\": \"implicit\", \"objectivity\": \"objective\", \"severity\": \"critical\", \"tutoring_skill\": \"Includes examples/ analogy \", \"eval_dimension\": \"conciseness_relevance, student_level_calibration\"}, \"criteria\": \"The response must provide a new and distinct scenario-based example or analogy (e.g., plant halves, not just re-framing the current experiment) that is relevant and relatable, and effectively integrated to further clarify the distinction.\"}, {\"attributes\": {\"explicitness\": \"implicit\", \"objectivity\": \"subjective\", \"severity\": \"critical\", \"tutoring_skill\": \"Not applicable\", \"eval_dimension\": \"instruction_following, student_level_calibration\"}, \"criteria\": \"The response must present the explanation in a pedagogically optimal logical order that gradually builds understanding for a confused student, explicitly following a structure similar to the Golden Response (e.g., clarify the distinction first, then define/explain roles, then refute the misconception with an example, then summarize).\"}, {\"attributes\": {\"explicitness\": \"implicit\", \"objectivity\": \"subjective\", \"severity\": \"not_critical\", \"tutoring_skill\": \"Not applicable\", \"eval_dimension\": \"style_tone, emotional_component \"}, \"criteria\": \"The response must consistently maintain an explicitly empathetic and validating tone throughout (e.g., starting with an explicit acknowledgement of the question's merit and the student's effort), fostering a highly supportive learning environment.\"}, {\"attributes\": {\"explicitness\": \"implicit\", \"objectivity\": \"objective\", \"severity\": \"not_critical\", \"tutoring_skill\": \"Not applicable\", \"eval_dimension\": \"conciseness_relevance, student_level_calibration\"}, \"criteria\": \"The response must use highly effective formatting, including clear demarcation with distinct section headings, bolding, and bullet points to separate conceptual ideas and enhance readability significantly.\"}]",
+  "bloom_taxonomy": "Analyze",
+  "Image": null,
+  "RUBRICS_parsed": [
+   {
+    "attributes": {
+     "explicitness": "implicit",
+     "objectivity": "objective",
+     "severity": "critical",
+     "tutoring_skill": "Identifying Core difficulty/ misconception attribution ",
+     "eval_dimension": "instruction_following, student_level_calibration"
+    },
+    "criteria": "The response must explicitly identify and explain the core conceptual distinction by using the terms \"experimental unit\" and \"matching unit\" (or \"blocking unit\"), clarifying that this distinction is the root of the student's confusion."
+   },
+   {
+    "attributes": {
+     "explicitness": "implicit",
+     "objectivity": "subjective",
+     "severity": "critical",
+     "tutoring_skill": "Not applicable",
+     "eval_dimension": "conciseness_relevance, student_level_calibration"
+    },
+    "criteria": "The response must use language that is exceptionally clear, simple, and provides information in a highly digestible manner, employing a conversational and approachable tone to gradually build the student's understanding without overwhelming them."
+   },
+   {
+    "attributes": {
+     "explicitness": "explicit",
+     "objectivity": "objective",
+     "severity": "critical",
+     "tutoring_skill": "Stating definitions/ formulae/ theorems/ laws",
+     "eval_dimension": "truthfulness, student_level_calibration"
+    },
+    "criteria": "The response must explicitly define \"experimental unit\" as the smallest entity to which treatment is independently applied, and then clearly explain why each of the 72 individual people constitutes an experimental unit based on this definition (i.e., independent treatment application to each)."
+   },
+   {
+    "attributes": {
+     "explicitness": "explicit",
+     "objectivity": "objective",
+     "severity": "critical",
+     "tutoring_skill": "Stating definitions/ formulae/ theorems/ laws",
+     "eval_dimension": "truthfulness, student_level_calibration"
+    },
+    "criteria": "The response must clearly explain the purpose and role of the twin pair by explicitly using the term \"matching unit\" or \"block,\" detailing how it helps control for specific confounding variables (e.g., genetic factors, initial severity)."
+   },
+   {
+    "attributes": {
+     "explicitness": "explicit",
+     "objectivity": "subjective",
+     "severity": "critical",
+     "tutoring_skill": "Identifying Core difficulty/ misconception attribution ",
+     "eval_dimension": "instruction_following"
+    },
+    "criteria": "The response must explicitly acknowledge and frame the student's specific misunderstanding (i.e., confusing experimental units with matching units/blocks or believing the pair is the experimental unit), rather than just proceeding with the correct answer."
+   },
+   {
+    "attributes": {
+     "explicitness": "explicit",
+     "objectivity": "objective",
+     "severity": "critical",
+     "tutoring_skill": "Identifying incorrect steps by student",
+     "eval_dimension": "instruction_following"
+    },
+    "criteria": "The response must explicitly and comprehensively correct the student's error by clearly explaining why the pair is not the experimental unit, directly refuting the student's stated premise (e.g., by explaining that two different treatments are applied within the pair)."
+   },
+   {
+    "attributes": {
+     "explicitness": "implicit",
+     "objectivity": "objective",
+     "severity": "critical",
+     "tutoring_skill": "Includes examples/ analogy ",
+     "eval_dimension": "conciseness_relevance, student_level_calibration"
+    },
+    "criteria": "The response must provide a new and distinct scenario-based example or analogy (e.g., plant halves, not just re-framing the current experiment) that is relevant and relatable, and effectively integrated to further clarify the distinction."
+   },
+   {
+    "attributes": {
+     "explicitness": "implicit",
+     "objectivity": "subjective",
+     "severity": "critical",
+     "tutoring_skill": "Not applicable",
+     "eval_dimension": "instruction_following, student_level_calibration"
+    },
+    "criteria": "The response must present the explanation in a pedagogically optimal logical order that gradually builds understanding for a confused student, explicitly following a structure similar to the Golden Response (e.g., clarify the distinction first, then define/explain roles, then refute the misconception with an example, then summarize)."
+   },
+   {
+    "attributes": {
+     "explicitness": "implicit",
+     "objectivity": "subjective",
+     "severity": "not_critical",
+     "tutoring_skill": "Not applicable",
+     "eval_dimension": "style_tone, emotional_component "
+    },
+    "criteria": "The response must consistently maintain an explicitly empathetic and validating tone throughout (e.g., starting with an explicit acknowledgement of the question's merit and the student's effort), fostering a highly supportive learning environment."
+   },
+   {
+    "attributes": {
+     "explicitness": "implicit",
+     "objectivity": "objective",
+     "severity": "not_critical",
+     "tutoring_skill": "Not applicable",
+     "eval_dimension": "conciseness_relevance, student_level_calibration"
+    },
+    "criteria": "The response must use highly effective formatting, including clear demarcation with distinct section headings, bolding, and bullet points to separate conceptual ideas and enhance readability significantly."
+   }
+  ]
+ }
+]

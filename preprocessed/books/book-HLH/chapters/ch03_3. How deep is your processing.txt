@@ -1,0 +1,349 @@
+3    HOW DEEP IS YOUR PROCESSING?
+23
+3
+HOW DEEP IS YOUR
+PROCESSING?
+ALSO WEAK
+DEPTH OF PROCESSING
+
+24
+1
+HOW DOES OUR BRAIN WORK?
+QUOTE
+“The processing that a student consciously engages in determines
+what will be encoded into memory and retained”.
+Why you should read this article
+Ever been introduced to someone and before you know it you’re no
+longer able to remember her or his name? The reason for this is that
+when you were introduced, you probably didn’t process the new
+information in a deep or meaningful way but rather processed it in a very
+shallow way and then just took it for granted and went upon your further
+business. You heard the name and processed it in a shallow phonemic
+way (i.e. how it sounded) but not in a deeper semantic way (i.e. related
+it to something you already knew). If you had heard that the person’s
+name was Baker and then related it to the baker around the corner who
+bakes that delicious bread and pastries as you mentally repeat the name a
+few times, you would have elaborated on the name by relating it to what
+you know about bakers in general and that specific baker in particular,
+making the new information more salient and thus making you more
+likely to remember it.
+This article by Fergus Craik and Robert Lockhart (1972), along with
+its sister article on the depth of processing and the retention of words
+in episodic memory by Craik and Endel Tulving (1975), form the basis
+for almost 50 years of thinking on how we can help learners learn and
+retain information better. And let’s face it, that should be our goal as
+educators.
+EPISODIC
+MEMORIES
+Consciously recalled
+events or facts
+PAPER
+
+“Levels of processing: A framework for memory
+research”1
+HOW DEEP IS YOUR
+PROCESSING?
+3
+1
+
+CRAIK, F. I. M., & LOCKHART, R. S. (1972). LEVELS OF PROCESSING: A FRAMEWORK FOR MEMORY
+RESEARCH. JOURNAL OF VERBAL LEARNING AND VERBAL BEHAVIOR, 11, 671–684. 10.1016/S0022-
+5371(72)80001-X (OPEN ACCESS).
+
+25
+3    HOW DEEP IS YOUR PROCESSING?
+Abstract of the article
+This paper briefly reviews the evidence for multistore theories of memory
+and points out some difficulties with the approach. An alternative
+framework for human memory research is then outlined in terms of
+depth or levels of processing. Some current data and arguments are
+re-examined in the light of this alternative framework and implications
+for further research considered.
+The article
+Craik and Lockhart wrote their pioneering article as a reaction to
+what was known as the multistore model of information processing
+(Atkinson & Shiffrin, 1968; see Figure 3.1). It wasn’t that they didn’t
+agree with the fact that a stimulus (a signal) enters our brains through
+a sensory register (eyes: seeing, ears: hearing, nose: smelling, mouth:
+tasting, skin: feeling), and that there’s a limited short-term store (what
+we now call short-term memory or working memory) and a virtually
+unlimited long-term store (long-term memory).
+MULTISTORE
+MODEL
+Structural model of
+memory
+FIGURE 3.1
+STRUCTURE OF
+THE MEMORY
+SYSTEM
+(ATKINSON &
+SHIFFRIN, 1968)
+Their problem was that this multistore model of information processing
+didn’t properly explain why some things were learnt and retained better
+than others. To this end, they proposed a depth of processing model based
+
+1
+HOW DOES OUR BRAIN WORK?
+26
+on the idea that perception involves the analysis of stimuli at a number
+of levels starting with the analysis of physical or sensory features (e.g.
+lines, angles, brightness, pitch, loudness) while later stages are involved
+with matching this new input to what is already stored in our memory
+through processes like pattern recognition and extraction of meaning
+(Craik & Lockhart, 1972, p. 675). After something is recognised, it then
+undergoes further mental processing through enrichment and/or
+elaboration. Craik (1973) defined depth as: “the meaningfulness extracted
+from the stimulus rather than in terms of the number of analyses
+performed upon it” (p. 48).
+The second part of their theory holds that after perceptual analysis, a
+memory trace is created. Specifically they
+suggest that trace persistence is a function of depth of analysis, with
+deeper levels of analysis associated with more elaborate, longer last-
+ing, and stronger traces. Since the organism is normally concerned
+only with the extraction of meaning from the stimuli, it is advanta-
+geous to store the products of such deep analyses, but there is usually
+no need to store the products of preliminary analyses.
+(p. 675)
+Deeper analysis/processing, thus, leads to a more persistent trace and in
+turn better retention and learning.
+According to the authors, although levels can be grouped into what can be
+seen as discrete stages (e.g. sensory analysis, pattern recognition, stimulus
+elaboration), the levels are better described as an analysis continuum. In
+extension of this, memory was also viewed by them as a continuum that
+goes from fleeting memories that decay rapidly based on sensory analyses
+(e.g. processing based on phonemic and orthographic components) to highly
+durable products based upon the semantic-associative processing.
+In contrast to the multistore model, levels of processing are relatively
+non-structured; what we remember is what happens as a result of our
+processing of the information. According to Craik and Lockhart, we can
+process information in three ways. The first two ways are what can be
+called shallow processing. As their research, as well as the research of
+Craik with Endel Tulving dealt primarily with learning written words,
+we’ll use this to try to make this clear. You can process a written word in
+a structural way (structural processing). That is to say, you pay attention
+to its appearance, encoding only its physical qualities or how the letters
+look (e.g. typeface, size, colour, etc.). A second type of processing that
+is a little less shallow is what in this case would be called phonemic
+processing, where you encode the sound of the word, or graphemic
+processing, where you encode the letters contained in a word (i.e. spell it).
+PATTERN
+RECOGNITION
+To automatically
+recognising patterns
+and trends
+Shallow processing
+focuses on
+superficial features
+
+3    HOW DEEP IS YOUR PROCESSING?
+27
+Finally there is orthographic processing, where you encode the shape of
+something. These two forms of shallow processing involve maintenance
+rehearsal (i.e. you repeat something to hold it in your short-term
+memory store) which leads to a weak, non-persistent memory trace and,
+thus, fairly short-term retention. There are also other forms of shallow
+processing such as highlighting and underlining passages and literally
+transcribing what the instructor has said as a form of note-taking.
+Deep processing, on the other hand, involves the semantic processing
+of the information, which is what occurs when you encode the meaning
+of a word and relate it to similar words with similar meaning. Craik and
+Lockhart explain it as follows: “after a word is recognized, it may trigger
+associations, images or stories on the basis of the subject’s past experience
+with the word” (p. 675). This deep processing involves what is known as
+elaboration rehearsal involving meaningful analysis, for example in the
+form of giving a word or words a meaning or linking it/them with previous
+knowledge leading to stronger, more persistent traces and better retention.
+Semantic processing
+focuses on deeper
+meaning
+TAKING NOTES WITH PEN AND PAPER OR WITH
+THE LAPTOP?
+THERE HAS BEEN MUCH DISCUSSION as to whether
+laptops should be allowed in the classroom. Typical reasons
+for banning them are that (1) students use them for things
+other than taking notes (e.g. Facebook®, Instagram®, email,
+checking the news, and gaming just to name a few) and (2) even
+if you don’t use a table or laptop, the screens of those using
+them is distracting. Both of these are very valid. But there’s a
+third reason, namely that most kids today can type as fast as
+the teacher talks and, thus, the student can type a verbatim
+transcript. In essence, the words go in their ears and out of
+their fingers and they process the information only at the
+phonemic level. If they use pen and paper, then – unless they’ve
+taken steno – they are required to paraphrase, abbreviate, and
+extract the important things that are said (i.e. separate the
+wheat from the chaff). As such they are more deeply processing
+what is being said and, thus, they remember and learn better.
+Handwriting or
+keyboard?
+By now it should be clear that we, as teachers, should strive to have our
+students process information as deeply as possible and thus should make
+use of those techniques and pedagogies that facilitate, stimulate, and
+even require this to happen.
+
+1
+HOW DOES OUR BRAIN WORK?
+28
+Conclusions/implications of the work for educational
+practice
+As we can do only one thing at a time (we can’t multitask!), processing
+something at a shallow level disrupts processing at a deeper level.
+In other words, the processing that a student consciously engages in
+determines what will be encoded into memory and retained. As Craik
+& Tulving (2015) showed in their series of ten experiments, it’s even so
+that how the material is processed is more important than the student’s
+intention to learn. What this means is that the fact that a student who
+deliberately prepares for a test but neglects deep processing of the
+material won’t do as well as one who engages in deep processing, even if
+(s)he isn’t deliberately trying to learn (Marsh & Butler, 2013).
+In summary, it’s key to consider what type of processing different teaching
+and learning strategies bring about. For most educational tasks, students
+will benefit from those strategies that specifically encourage them to extract
+the meaning of to-be-remembered information. Thus, if you want your
+students to learn well, and that means here that they not only know things,
+but they also have to do things with what they've learnt.
+How to use the work in your teaching
+Making use of the ideas of Craik and Lockhart is relatively easy. Some of
+you might even say that this is common sense. Be that as it may, below are
+a number of easy ways to make use of depth of processing in your teaching.
+1. Encourage students to explore what is being studied on their own in
+order to elaborate on it. How does what I have learnt – this concept,
+principle, strategy – relate to other concepts? This elaborative encoding
+helps learners learn more about a concept and also increase their reten-
+tion as it helps the learner to construct a richer set of integrated memo-
+ries relating to what is being studied.
+2. Encourage students to think about the distinctiveness of what they have
+learnt. How is this concept, principle, strategy … similar to or different
+from other concepts, principles, strategies (i.e. distinctiveness).
+3. Relate the new information to pre-existing knowledge. As we will see in
+Chapter 6 on the importance of prior knowledge (via advance organis-
+ers) learners retain and recall information better if it’s linked to what
+they already know. They form connections between new information
+and what they already have in their mental schemata, which allows
+them to process it on a deeper level.
+4. Include activities that focus on application. How can you apply what
+you’ve learnt to a different situation? Can it be applied and if not, why
+not? When a learner is encouraged to interact with what (s)he is learn-
+ing by applying it knowledge retention will be enhanced.
+PEOPLE CAN’T
+MULTITASK
+Carry out two or
+more information
+processing activities
+at once
+Make it distinct
+Link it to prior
+knowledge
+Apply it
+
+3    HOW DEEP IS YOUR PROCESSING?
+29
+5. Rework what has been studied. Let students put information in their
+own words; write a summary or paraphrase what they’ve learnt. Have
+them create a concept map of what they’ve learnt. Have students talk
+about it with someone else.
+6.	Make it personal for the student. How can what has been learnt relate to
+the student’s own personal experience?
+7. Make use of transfer appropriate processing, that is that the student pro-
+cesses the information in a way that (s)he either expects to have to use
+it or in the way that you as teacher will assess it. Encourage students to
+try to imagine what it is that they are expected to do with what they’ve
+learnt: by the textbook authors and/or by you as teacher?
+Takeaways
+■
+■Whether or not a student retains what (s)he has learnt depends upon
+how deeply the student has processed it.
+■
+■The greater the depth of information processing by the learner during
+learning, the better it will be retained and remembered.
+■
+■The more techniques that a learner or teacher uses to stimulate deep
+learning, the better the information will be retained. In other words, if
+a learner processes information in a variety of ways (s)he will remem-
+ber and recall it more effectively.
+■
+■Processing will be automatic unless attention is focused on a particu-
+lar level and this is usually a low level.
+■
+■Being able to “just Google it” is not enough. Instruct students to con-
+sider the meaning of concepts and how they relate to other concepts,
+rather than an isolated definition of them.
+■
+■Learning is largely a question of what we pay attention to, so ensure
+students are paying attention to the right things. For example, mak-
+ing a PowerPoint presentation of the Battle of Hastings might make a
+student better at using PowerPoint as opposed to knowing more about
+the Battle of Hastings.
+References
+ATKINSON, R. C., & SHIFFRIN, R. M. (1968). HUMAN MEMORY: A PROPOSED SYSTEM AND ITS
+CONTROL PROCESSES. IN K. W. SPENCE AND J. T. SPENCE (EDS.), THE PSYCHOLOGY OF LEARNING AND
+MOTIVATION (VOL. 2, PP. 89–195). NEW YORK, NY: ACADEMIC PRESS. AVAILABLE FROM: HTTPS://PDFS.
+SEMANTICSCHOLAR.ORG/5E32/B2242241DE92D6F20FD315C2BEBC1F251CB7.PDF.
+CRAIK, F. I. M. (1973). A “LEVEL OF ANALYSIS” VIEW OF MEMORY. IN P. PLINER, L. KRAMES AND
+T. ALLOWAY (EDS.), COMMUNICATION AND AFFECT: THOUGHT AND LANGUAGE. NEW YORK, NY:
+ACADEMIC PRESS.
+CRAIK, F. I. M., & LOCKHART, R. S. (1972). LEVELS OF PROCESSING: A FRAMEWORK FOR
+MEMORY RESEARCH. JOURNAL OF VERBAL LEARNING AND VERBAL BEHAVIOR, 11, 671–684. 10.1016/
+S0022-5371(72)80001-X (OPEN ACCESS).
+TRANSFER
+APPROPRIATE
+PROCESSING
+When encoding
+and retrieval of
+information is
+analogous
+
+1
+HOW DOES OUR BRAIN WORK?
+30
+CRAIK, F. I. M., & TULVING, E. (1975). DEPTH OF PROCESSING AND THE RETENTION OF WORDS
+IN EPISODIC MEMORY. JOURNAL OF EXPERIMENTAL PSYCHOLOGY: GENERAL, 104, 268–294. AVAILABLE
+FROM: HTTP://ALICEKIM.CA/CRAIKTULVING1975.PDF.
+MARSH & BUTLER (2013). MEMORY IN EDUCATIONAL SETTINGS. IN D. REISBERG (ED.). THE
+OXFORD HANDBOOK OF COGNITIVE PSYCHOLOGY (PP. 299–317). OXFORD/NEW YORK, NY: OXFORD
+UNIVERSITY PRESS.
+Suggested readings and links
+MARSH & BUTLER (2013). MEMORY IN EDUCATIONAL SETTINGS. IN
+D. REISBERG (ED.). THE OXFORD HANDBOOK OF COGNITIVE PSYCHOLOGY
+(PP. 299–317). OXFORD/NEW YORK, NY: OXFORD UNIVERSITY PRESS.
+The authors describe three theoretical principles from
+cognitive science that have implications for educational
+practice: introducing desirable difficulties during
+learning, processing information to extract meaning, and
+the importance of a match between the processing that
+occurs during initial learning and the processing required
+by the criterial task.
+Simply Psychology: Levels of Processing written by Saul
+Mcleod, psychology tutor and researcher for The
+University of Manchester, Division of Neuroscience
+& Experimental Psychology, Simply Psychology is an
+online study guide for psychology students, educators
+and enthusiasts. Here you can find psychology
+articles, study notes and learn about the theories and
+perspectives that have shaped the discipline.
+AVAILABLE FROM WWW.SIMPLYPSYCHOLOGY.ORG/LEVELSOFPROCESSING.
+HTML.
+LEVELS OF PROCESSING MODEL: A DISCUSSION OF THE THREE
+LEVELS OF PROCESSING OF CRAIK AND LOCKHART (AUGUST 11,
+2014).
+AVAILABLE FROM WWW.YOUTUBE.COM/WATCH?V=NV2RE427FDI.
+LEVELS OF PROCESSING THEORY INCLUDING A DISCUSSION OF
+SOME OF THE STUDIES CARRIED OUT BY CRAIK AND TULVING
+(1975) INCLUDING TRANSFER APPROPRIATE PROCESSING, AND
+ENCODING SPECIFICITY.
+AVAILABLE FROM WWW.YOUTUBE.COM/WATCH?V=WLWSC7VM6NM.
+
+3    HOW DEEP IS YOUR PROCESSING?
+31
+COGNITIVE PRINCIPLES FOR OPTIMIZING LEARNING: VIDEO BY
+PROFESSOR STEPHEN CHEW WHICH OPERATIONALISES THE
+CONCEPT OF LEVEL OF PROCESSING INTO FOUR PRINCIPLES
+THAT STUDENTS CAN USE TO DEVELOP EFFECTIVE STUDY
+STRATEGIES.
+AVAILABLE FROM WWW.YOUTUBE.COM/WATCH?V=1XEHH5DNCIW.
+PUTTING THE PRINCIPLES FOR OPTIMIZING LEARNING
+INTO PRACTICE: VIDEO BY PROFESSOR STEPHEN CHEW
+WHICH APPLIES THE PRINCIPLES OF DEEP PROCESSING TO
+COMMON STUDY SITUATIONS, INCLUDING NOTE-TAKING AND
+HIGHLIGHTING WHILE READING.
+AVAILABLE FROM WWW.YOUTUBE.COM/WATCH?V=E9GROXHYZDQ.

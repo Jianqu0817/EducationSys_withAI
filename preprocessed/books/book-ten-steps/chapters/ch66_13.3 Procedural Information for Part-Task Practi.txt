@@ -1,0 +1,175 @@
+262  Step 10: Design Part-Task Practice
+To conclude, sequencing techniques for long, multibranched procedures or
+large rule sets can obviously be combined with fading support strategies.
+Suppose that a procedure is practiced in its parts A, B, and C. Then, practice
+items for part A can proceed through a recognize-edit-produce sequence
+before starting practice on part B. For part B (or, in a snowballing approach,
+parts A plus B), again, a recognize-edit-produce sequence can be used. And
+so on until conventional items are provided for the complete procedure, that
+is, parts A plus B plus C. Such complicated sequencing techniques are only
+required for the teaching of procedures with many steps/decisions or large
+sets of rules.
+13.3 
+Procedural Information for
+Part-Task Practice
+Step 7 discussed the design of procedural information, with a focus on its
+presentation during the learners’ performance of the whole learning task.
+For whole tasks, the presentation of procedural information only pertains to
+the recurrent aspects of those tasks. Obviously, procedural information is also
+relevant to part-task practice, where only the recurrent aspects are practiced
+and where all of the information given to the learner pertains to the recur-
+rent skill being practiced. The same principles for the design of procedural
+information apply, basically, to both situations, namely presenting rules and
+procedures in small information units, using simple and active language at
+the level of the lowest-ability learner, and preventing split-attention effects
+(see Step 7 in Chapter 10). However, due to the nature of part-task practice
+there are also some shifts in emphasized techniques, namely:
+•
+Demonstrations of procedures with many steps/decisions or large rule
+sets may be isolated from the whole task;
+•
+Contingent tutoring is easier to realize; and
+•
+The model-tracing paradigm may be used to generate immediate feed-
+back on errors.
+Demonstrating Procedures and Rules
+If learners work on whole learning tasks, procedural information is best
+demonstrated in the context of those whole tasks. For instance, if student
+hairstylists learn to cut curly hair, how the scissors should be held (i.e., a
+recurrent aspect of the task) is best demonstrated in the context of the whole
+haircutting task. During part-task practice, however, demonstrations of the
+part-task will often be isolated from the whole task. This may be especially
+helpful for teaching recurrent constituent skills characterized by procedures
+with many steps/decisions or large sets of rules. For instance, a particular
+emergency procedure may be demonstrated to pilots in training apart from
+
+Step 10: Design Part-Task Practice  263
+their normal task of flying an airplane from one airport to another. Such
+demonstrations should clearly indicate the given situation, the desired goal
+or outcome, the materials and equipment that need to be manipulated, and
+the actual execution of the procedures or application of rules using these
+materials and equipment. Needless to say, a good instructional design should
+then allow the learners to integrate the part-task behaviors into the whole
+task. This is typically realized by introducing the part-task only after intro-
+ducing the whole task (i.e., there is a fruitful cognitive context) and by
+‘intermixing’ part-task practice with whole-task practice.
+It is often advisable to pay special attention to procedural steps or rules
+that are difficult or even dangerous for learners when incorrectly applied.
+Often, such steps or rules are associated with typical errors resulting from
+malrules or buggy rules, and/or with misconceptions identified during an
+empirical analysis (see Sections  11.2 and 12.2). Table  13.3 presents four
+instructional methods that can help learners deal with difficult aspects of a
+recurrent constituent skill.
+Subgoaling forces learners to identify the goals and sub goals that are
+reached by particular procedural steps or rules. Attention focusing ensures that
+learners pay more attention to the difficult aspects than the easy ones. Using
+Table 13.3 
+Four techniques for dealing with difficult aspects of a recurrent
+constituent skill.
+Technique
+Description
+Example
+Subgoaling
+Ask learners to specify
+the goal or subgoal
+that is reached by a
+particular procedure
+or rule.
+Partly demonstrate a procedure
+and ask the learners what the
+next subgoal is (also called
+milestone practice; Halff, 1993).
+Attention
+focusing
+Focus attention on
+those procedural
+steps or rules that
+are difficult or
+dangerous.
+Present a graphical
+demonstration of the
+procedure or rules and color-
+code the dangerous steps in
+red.
+Multiple
+representations
+Use multiple
+representation
+formats, such as
+texts and visuals, for
+presenting difficult
+procedures or rules.
+Present a demonstration both
+in real-life and as a simulated
+animation that can be
+controlled by the learner.
+Matching
+Compare and
+contrast correct
+demonstrations of
+procedures or rules
+with their incorrect
+counterparts.
+Demonstrate a correct and an
+incorrect version of carrying
+out a procedure and use the
+contrast to point out steps
+or decisions that are error-
+prone.
+
+264  Step 10: Design Part-Task Practice
+multiple representations helps learners process the given information in more
+than one way. Matching allows learners to critically compare and contrast
+correct task performance with incorrect task performance. In this case, it is
+extremely important to clearly point out which of the two demonstrations
+is incorrect and why.
+Contingent Tutoring
+Contingent tutoring requires an instructor or computer system to closely
+monitor and interpret the learner’s performance, and present procedural
+information precisely at the moment that the learner needs it. Contingent
+tutoring may be realized for whole learning tasks by one-on-one tutoring
+(i.e., the assistant looking over your shoulder), but this is very hard to realize
+if no human tutor is available. Therefore, the Ten Steps prescribed another
+type of unsolicited information presentation as a default strategy, namely
+system-initiated help, where JIT information displays are connected to the
+first learning task or tasks for which they are relevant. For part-task practice,
+in contrast, contingent tutoring is the preferred and default strategy for pre-
+senting procedural information.
+Contingent tutoring during part-task practice may be realized by a
+human tutor or a computer system. Because only one single recurrent skill
+is involved, it is relatively easy to trace the learner’s actions back to particu-
+lar procedural steps or rules. Then, a step-by-step approach may be used in
+which a specific action to be taken (and, if necessary, its related prerequisite
+knowledge) are presented to the learner exactly at the moment that the
+step has to be performed (JIT). The instruction may be spoken by a tutor
+or may be presented in a visual or graphical fashion (Figure 13.2 provides
+an example). A procedure with many steps/decisions, for instance, may be
+presented graphically, where the relevant next step is highlighted at the
+exact moment that it needs to be carried out. Relevant prerequisite knowl-
+edge could be included in, or connected to, this highlighted part (refer
+back to Figure 10.1, in which hyperlinks were used to present prerequisite
+information).
+Model Tracing and Corrective Feedback
+Like contingent tutoring, providing immediate corrective feedback requires an
+instructor or computer system to monitor and interpret learner perfor-
+mance. If learners work on whole tasks, a human tutor may give immediate
+corrective feedback, but this too is hard to realize by other means. If learn-
+ers work on part-tasks, however, it is easier to provide immediate feedback
+because their behavior can be traced either step-by-step or rule-by-rule.
+To achieve this, the IF-THEN rules or procedural steps identified in the
+
+Step 10: Design Part-Task Practice  265
+analysis of cognitive rules (Step 8) are used as diagnostic tools in a model-
+tracing paradigm (e.g., Chu et al., 2014). Model tracing is often applied in
+drill-and-practice computer programs and intelligent tutoring systems and
+entails the following steps:
+1. Each learner-action is traced back to a specific IF-THEN rule or pro-
+cedural step that describes or models the recurrent constituent skill
+taught.
+2a. As long as the tracing process succeeds and observed behavior is consist-
+ent with the rules or steps, the learner is on track, and no feedback needs
+to be given.
+Figure 13.2 
+Step-by-step instructions for how to tie a bow tie; ideally, each
+step is provided or highlighted at the moment the learner has to
+perform that step.

@@ -1,0 +1,1677 @@
+The Systematic
+Design of
+Instruction
+
+Conduct DONATI
+o.c:s<aplacareer
+ong crumaim Pe
+ate
+aN
+Revise
+[Fees
+Jd at
+Instruction
+Analysis
+Identify
+Write
+Develop
+Instructional
+Performance 1 _ Assessment
+Goal(s)
+Objectives
+Instruments
+Analyze
+Learners and
+Contexts
+lhidihedavinnsinvannenassemennse=aseinaindswiinantAnetwendrenenyenakiaeesasenan=neamanternnatkents
+thank sversertrekaashean Aaekeanine aehenbanadvenihn as eee eae
+The Dick and Carey Systems Approach Model
+for Designing Instruction
+LC a contemporary e-learning or distance education course, students are brought to-
+gether with an instructor (perhaps) and are guided through textbook or online con-
+tent by class activities such as online exercises, question/answer/discussion boards,
+projects, and interaction with classmates. If student attitudes, achievement, and com-
+pletion rates are not up to desired levels, such variations as substituting a more inter-
+esting textbook, requiring student work groups, or enhancing real-time interaction with
+the instructor may be tried. If those or other solutions fail to improve outcomes, the
+instructor or course manager may reorganize the content of the web e-learning portal
+or, feeling that “E-learning isn’t for everyone,” may simply make no changes at all.
+Attempts to improve student achievement by tinkering with this or that compo-
+nent of a course can be frustrating, often leading an instructor or course manager to
+explain low performance as a student problem—the students lack the necessary back-
+ground, aren’t smart enough, aren’t motivated, or don’t have the study habits and
+perseverance to succeed. However, rather than piecemeal fixes or frustrated ratio-
+nalizations, a more productive approach is to view e-learning and indeed all purposeful
+teaching and learning as systematic processes in which every component is crucial
+to successful learning. The instructor, learners, materials, instructional activities,
+delivery system, and learning and performance environments interact and work with
+
+g Introduction to
+Instructional Design
+——$
+’
+'
+Develop
+Design and
+Develop
+Conduct
+;
+and Select
+:
+Instructional
+3
+Formative
+Instructional
+:
+Strategy
+Evaluation
+Materials
+of Instruction
+Design and
+Conduct
+Summative
+Evaluation
+each other to bring about desired student learning outcomes. Changes in one com-
+ponent can affect other components and the eventual learning outcomes; failure to
+account adequately for conditions within a single component can doom the entire in-
+structional process. Israelite (2004) characterizes e-learning shortfalls in corporate
+training as a failure to employ systems thinking; for example, the investment in high-
+tech web portals and delivery technologies frequently has not been accompanied by
+thorough consideration of other instructional components such as the design of ef-
+fective learning experiences. Israelite’s perspective is usually referred to as the systems
+point of view, and advocates typically use systems thinking to analyze performance
+problems and design instruction.
+Let’s first consider what is meant by a system, and then we will provide an
+overview of the systems approach to instructional design. The term system has be-
+come very popular as what we do becomes increasingly interrelated with what other
+people do. A system is technically a set of interrelated parts, all of which work to-
+gether toward a defined goal. The parts of the system depend on each other for input
+and output, and the entire system uses feedback to determine if its desired goal has
+been reached. If it has not, then the system is modified until it does reach the goal.
+The most easily understood systems are those we create and can control rather than
+those that occur naturally. For example, you probably have a heating and cooling sys-
+tem in your home in which various components work together to produce a desired
+temperature. The thermostat is the feedback mechanism through which the system
+
+2
+Chapter 1 Introduction to Instructional Design
+constantly checks the temperature and signals when more heat or cold is needed. At
+the desired temperature, the system shuts itself off. As long as the thermostat is set
+and all of the parts are in working order, the system will keep the temperature in a
+comfortable range. An automobile’s braking system, on the other hand, by using a
+more fallible feedback system—the driver—is a less reliable system. Mechanical fail-
+ure is seldom the cause of braking-related accidents; rather, it is human failure to rec-
+ognize and compensate for system components such as slippery road conditions,
+impaired vision, or distracted attention to a cell phone or a radio while driving in heavy
+traffic. When human physiological and psychological characteristics are key compo-
+nents of a system, the system becomes less predictable and more difficult to manage
+for the desired results.
+Consider as an example the management of Type 1 (juvenile onset) diabetes.
+There is a complex, finely balanced set of system components that work together for
+maintenance of healthy blood sugar levels, particularly (1) diet (what, how much, and
+when food is eaten), (2) physical exertion, (3) emotional exertion, (4) insulin (when
+and how much is taken), and (5) each individual’s unique metabolic processing of
+these components. The goal of this system is a stable blood sugar level and the feed-
+back mechanism is periodic blood sugar readings. When the system is out of balance,
+readings go outside the acceptable range and one or more system components must
+be adjusted to bring readings up or down as needed. Controlling this system would
+seem to be a daunting task in the presence of human individual differences. The sys-
+tems approach, however, enables professionals to identify interacting components of
+diabetes care, establish normal human ranges for each component as starting points
+for care, and then adjust and fine-tune a care regimen as needed to accommodate in-
+dividual differences. An accepted perspective for professionals in diabetes care is that
+the system is dynamic rather than static, requiring continuous monitoring as indi-
+viduals grow, age, and change their lifestyles.
+In the same way, the instructional process itself can be viewed as a system whose
+purpose is to bring about learning. The components of the system are the learners, the
+instructor, the instructional materials, and the learning environment, all interacting
+to achieve the goal. For example, in a traditional classroom the instructor might guide
+students through sample problems in the textbook or student manual. To determine
+whether learning is taking place, a quiz is administered at the end of the class. In
+the instructional system, the quiz is equivalent to the blood sugar readings in diabetes
+care. If student achievement is not satisfactory, then components must be modified to
+make the system more effective and bring about the desired learning outcomes.
+The systems view of instruction sees the important roles of all the components
+in the process. They must all interact effectively, just as the parts in a system of dia-
+betes care must interact effectively to bring about desired outcomes. Success depends
+not on any one component in the system but rather a determination of the exact con-
+tribution of each one to the desired outcome. There must be a clear assessment of the
+effectiveness of the system in bringing about learning and a mechanism to make
+changes if learning fails to occur. As in the example of diabetes care, instructional sys-
+tems include the human component and are therefore complex and dynamic, requir-
+ing constant monitoring and adjustment.
+Thus far, our discussion of the instructional process has focused only on the “learn-
+ing moment” when teachers, instructional materials, and learners come together in a
+classroom with the goal that learning will occur. What about the preparation for the
+instructional process? How does the instructor decide what to do and when? It is not
+surprising that someone with a systems view sees the preparation, implementation,
+evaluation, and revision of instruction as one integrated process. In the broadest sys-
+tems sense, a variety of sources provide input to the preparation of the instruction. The
+output is some product or combination of products and procedures that are imple-
+mented. The results are used to determine whether the system should be changed, and,
+if so, how.
+
+The Dick and Carey Systems Approach Model for Designing Instruction
+The purpose of this book is to describe a systems approach for the design, devel-
+opment, implementation, and evaluation of
+instruction. This is not a physical system
+such as home heating and air conditioning but a procedural system. We describe a
+series of steps, all of which receive input from preceding steps and provide output
+for the next steps. All of the components work together to either produce effective
+instruction or, if the system evaluation component signals a failure, determine how
+instruction can be improved.
+Although our model of instructional design will be referred to as a systems ap-
+proach model, we must emphasize that there is no single systems approach model for
+designing instruction.
+A number of models bear the label systems approach, and all of
+them share most of the same basic components. The systems approach model pre-
+sented in this book is less complex than some but incorporates the major components
+common to all models including analysis, design, development, implementation, and
+evaluation. Collectively, these design models and the processes they represent are re-
+ferred to as instructional systems development (ISD). Instructional design (ID) is used
+as an umbrella term that includes all phases of the ISD process. These terms will all
+become clear as you begin to use the instructional design process.
+Instructional design models are based, in part, on many years of research on the
+learning process. Each component of the model is based on theory and, in most in-
+stances, on research demonstrating the effectiveness of that component. The model
+brings together in one coherent whole many concepts that you may have already en-
+countered in a variety of educational situations. For example, you undoubtedly have
+heard of performance objectives and may have already written some yourself. Such
+terms as criterion-referenced testing and instructional strategy may also be familiar. The
+model will show how these terms, and the processes associated with them, are inter-
+related and how these procedures can be used to produce effective instruction.
+The instructional strategy component of our model describes how the designer
+uses information from analyzing what is to be taught to formulate a plan for con-
+necting learners with the “instruction” being developed with the ID model.
+Throughout this text we define the term instruction quite broadly as purposeful ac-
+tivity intended to cause, guide, or support learning. As such, instruction encompasses
+such activities as traditional group lecture/discussion, computer-based drill and prac-
+tice, moderated small-group online case study analysis, individualized discovery learn-
+ing, or group problem solving mediated through a network of PDAs. The range of
+activities that can serve as instruction is limited only by the imagination of teachers,
+designers, and students.
+Our original approach to this component of the model was heavily influenced by
+the work of Robert Gagné in The Conditions of Learning, first published in 1965. The
+Conditions of Learning incorporated cognitive information-processing views of learn-
+ing, which assume most human behavior to be very complex and controlled primar-
+ily by a person’s internal mental processes rather than external stimuli and
+reinforcements. Instruction is seen as organizing and providing sets of information,
+examples, experiences, and activities that guide, support, and augment students’ in-
+ternal mental processes. Learning has occurred when students have incorporated new
+information and schemes into their memories that enable new capabilities. Gagné fur-
+ther developed cognitive views of learning and instruction in later editions of The
+Conditions of Learning (1970, 1977, 1985). His influence as one of the founders of
+the instructional systems development discipline is described in Richey’s (2000) book,
+The Legacy of Robert M. Gagné.
+Constructivism is a relatively recent branch of cognitive psychology that has had
+a major impact on the thinking of many instructional designers. Although construc-
+tivist thinking varies broadly on many issues, the central point is the view of learn-
+ing as a unique product “constructed” by each individual learner combining new
+information with existing knowledge and experiences. Individuals learn by con-
+structing new mental representations of the social, cultural, physical, and intellectual
+3
+
+4
+Chapter 1 Introduction to Instructional Design
+environments in which they live. Because learning in the constructivist view is so en-
+twined with personal experiences, a primary role of the teacher is creating appropri-
+ate learning environments—that is, social or technological contexts in which student
+learning is based on interactions with authentic representations of real practices.
+Throughout this text, readers will find elements of behaviorist, cognitivist, and
+constructivist views adapted as appropriate for the varieties of learners, learning out-
+comes, learning contexts, and performance contexts that are discussed. The Dick and
+Carey Model incorporates an eclectic set of tools drawn from each of these three ma-
+jor theoretical positions of the past fifty years and is an effective design framework
+for guiding pedagogical practices within all three foundational orientations. Although
+some constructivists may reject the model as forcing practices that are counter to their
+philosophical foundations, the authors counsel an open-minded view and believe the
+model, when used by expert professionals, is essentially neutral. Master teachers and
+instructional designers can translate their own views of learning theory into peda-
+gogical practices based on their own decisions about goals, students, and learning en-
+vironments. Because the model depicts a set of generic ID practices, it has been adapted
+successfully by teachers, instructional designers, educational technologists, military
+trainers, and performance technologists in all kinds of settings. For those interested
+in historical context, Reiser’s (2001) article on the history of instructional design and
+technology provides a good review of the origins and development of the field.
+The model as presented here is based not only on theory and research but also
+ona
+considerable amount of practical experience in its application. In the section that
+follows, we present the general systems approach model in much the same way as a
+practical cookbook recipe—you do this and then you do that. When you begin to use
+a recipe in your own kitchen, however, it takes on greater meaning. In essence, your
+use of your own kitchen, your own ingredients, and your own personal touch will
+result in a unique product. You may change the recipe, take shortcuts, substitute in-
+gredients, and perform steps out of sequence. So it is with instructional designers. In
+the beginning they use a model such as the one presented in this book as a scaffold
+to support their analysis, design, development, implementation, and evaluation work.
+As students and practitioners of instructional design become more experienced and
+proficient, they will replace the scaffold with their own unique solution strategies for
+the multidimensional problems they encounter in designing instruction. As in any
+complex endeavor those who fail to make the jump from dependence to independence
+will never master the discipline and will, at best, be good technicians.
+As you begin designing instruction, trust the model—it has worked for countless
+students and professionals for more than thirty years. As you grow in knowledge
+and experience, trust yourself! The flexibility, insight, and creativity required for orig-
+inal solutions reside in experienced users and professionals—not in models. The Dick
+and Carey Model is only a representation of practices in the discipline of instruc-
+tional design. The purpose for the model is to help you learn, understand, analyze,
+and improve your practice of the discipline, but all models are oversimplified repre-
+sentations. As you grow in understanding, don’t confuse the representation with the
+reality. The graphical arrangement of boxes and arrows, for example, implies a strict
+linear process flow, but any experienced instructional designer will attest that in prac-
+tice the process can sometimes look more like the circular, continuous improvement
+model in Figure 1.1 or the concurrent processes model in Figure 1.2 that is useful
+when planning, development, implementation, and revision all occur at the same time
+or in multiple cycles of simultaneous activities. If you are new to the field of in-
+structional design, these figures may not make a lot of sense now but will come into
+focus later in the book.
+In reading this book you are beginning to study the discipline of instructional de-
+sign. The Dick and Carey Model gives us a way to distinguish the practices within
+the broader discipline, similar to distinguishing the individual trees within a forest;
+mastering a discipline requires that we “see the forest for the trees.” In his book The
+
+The Dick and Carey Systems Approach Model for Designing Instruction
+Plan
+Tarte
+Evaluate
+~d------- > Revise
+~t----- & Develop
+ay,
+Implement
+figure
+ibevras
+Continuous Improvement Cycle
+Fifth Discipline: The Art and Practice of the Learning Organization, Peter Senge (1990)
+accurately defines and depicts what it means to practice a discipline:
+By “discipline” I mean... a body of theory and technique that must be studied and mas-
+tered to be put into practice. A discipline is a developmental path for acquiring certain
+skills or competencies. As with any discipline, from playing the piano to electrical en-
+gineering, some people have an innate “gift,” but anyone can develop proficiency through
+practice. To practice a discipline is to be a lifelong learner. You “never arrive”; you spend
+your life mastering disciplines. .
+.
+. Practicing a discipline is different from emulating a
+model. (pp. 10-11)
+iD Project evelopment Cycles Across line.
+=
+Oo
+Cycle 1
+Cycle 2
+... Cycle N
+Develop Prototype 1
+Plan ~#——+
+Evaluate
+‘
+and Revise
+Implement Prototype 1
+Develop Prototype 2
+'
+Plan ~t—— _ Evaluate
+‘
+and Revise
+Implement Prototype 2
+Develop Prototype N
+'
+Plan ~<#——_
+Evaluate
++
+and Revise
+Implement Prototype N
+figure
+Lo
+Concurrent ID Process in Rapid Prototype Development
+
+6
+Chapter 1 Introduction to Instructional Design
+The model that will be described in detail in succeeding chapters is presented
+on the first two pages of this chapter. Ten interconnected boxes represent sets of
+theories, procedures, and techniques employed by the instructional designer to de-
+sign, develop, evaluate, and revise instruction. A broken or dotted line shows feed-
+back from the next-to-last box to the earlier boxes. The sequence of boxes represent
+steps that will be briefly described in the next section and in much greater detail in
+subsequent chapters.
+Components of the Systems Approach Model
+Identify Instructional Goal(s)
+The first step in the model is to determine what new information and skills you want
+learners to have mastered when they have completed your instruction, expressed as
+goals. The instructional goals may be derived from a list of goals, from a performance
+analysis, from a needs assessment, from practical experience with learning difficul-
+ties of students, from the analysis of people who are doing a job, or from some other
+requirement for new instruction.
+Conduct Instructional Analysis
+After you have identified the instructional goal, you determine step by step what peo-
+ple are doing when they perform that goal and also look at subskills that are needed
+for complete mastery of the goal. The final step in the instructional analysis process
+is to determine what skills, knowledge, and attitudes, known as entry skills, are needed
+by learners to be successful in the new instruction. For example, students need to know
+the concepts of radius and diameter in order to compute the area and the circumfer-
+ence of a circle, so those concepts would be entry skills for instruction on computing
+area and circumference.
+Analyze Learners and Contexts
+In addition to analyzing the instructional goal, there is a parallel analysis of the learn-
+ers, the context in which they will learn the skills, and the context in which they will
+use them. Learners’ current skills, preferences, and attitudes are determined along
+with the characteristics of the instructional setting and the setting in which the skills
+will eventually be used. This crucial information shapes a number of the succeeding
+steps in the model, especially the instructional strategy.
+Write Performance Objectives
+Based on the instructional analysis and the description of entry skills, you write spe-
+cific statements of what learners will be able to do when they complete the instruc-
+tion. These statements, derived from the skills identified in the instructional analysis,
+identify the skills to be learned, the conditions under which the skills will be demon-
+strated, and the criteria for successful performance.
+Develop Assessment Instruments
+Based on the objectives you have written, you develop assessments that are parallel
+to and measure the learners’ ability to perform what you described in the objectives.
+Major emphasis is placed on relating the kind of skills described in the objectives to
+
+Components of the Systems Approach Model
+7
+the assessment requirements. The range of
+possible assessments for judging learners’
+achievement of critical skills across time includes objective tests, live performances,
+measures of attitude formation, and portfolios that are collections of objective and
+alternative assessments.
+Develop Instructional Strategy
+Based on information from the five preceding steps, you then identify the strategy
+to use in your instruction to achieve the goal. The strategy will emphasize compo-
+nents to foster student learning including such preinstructional activities as stim-
+ulating motivation and focusing attention, presentation of new content with
+examples and demonstrations, active learner participation and assessment, and
+follow-through activities that relate the newly learned skills to real-world applica-
+tions. The strategy will be based on current theories of learning and results of learn-
+ing research, the characteristics of the media that will be used to engage learners,
+content to be taught, and the characteristics of the learners who will participate in
+the instruction. These features are used to develop or select materials and plan in-
+structional activities.
+Develop and Select Instructional Materials
+In this step you use your instructional strategy to produce the instruction. This typ-
+ically includes guidance for learners, instructional materials, and assessments. (In us-
+ing the term instructional materials we include all forms of instruction such as
+instructor’s guides, student reading lists, PowerPoint presentations, case studies,
+videos, podcasts, computer-based multimedia formats, and web pages for distance
+learning.) The decision to develop original materials will depend on the types of learn-
+ing outcomes, the availability of existing relevant materials, and developmental re-
+sources available to you. Criteria for selecting from among existing materials are also
+provided.
+Design and Conduct Formative Evaluation of Instruction
+Following completion of a draft of the instruction, a series of evaluations is conducted
+to collect data used to identify problems with the instruction or opportunities to make
+the instruction better. This type of evaluation is called formative because its purpose
+is to help create and improve instructional processes and products. The three types
+of formative evaluation are referred to as one-to-one evaluation, small-group evaluation,
+and field trial evaluation. Each type of evaluation provides the designer with a dif-
+ferent set of information that can be used to improve instruction. Similar tech-
+niques can be applied to the formative evaluation of existing materials or classroom
+instruction.
+Revise Instruction
+The final step in the design and development process (and the first step in a repeat
+cycle) is revising the instruction. Data from the formative evaluation are summarized
+and interpreted to identify difficulties experienced by learners in achieving the ob-
+jectives and to relate these difficulties to specific deficiencies in the instruction. The
+dotted line in the figure at the beginning of this chapter labeled “Revise Instruction”
+indicates that the data from a formative evaluation are not simply used to revise the
+instruction itself, but are used to reexamine the validity of the instructional analy-
+sis and the assumptions about the entry skills and characteristics of learners. It may
+be necessary to reexamine statements of performance objectives and test items in
+
+8
+Chapter 1 Introduction to Instructional Design
+light of collected data. The instructional strategy is reviewed and finally all of these
+considerations are incorporated into revisions of the instruction to make it a more
+effective learning experience. In actual practice a designer does not wait to begin re-
+vising until all analysis, design, development, and evaluation work is completed;
+rather, the designer is constantly making revisions in previous steps based on what
+has been learned in subsequent steps. Revision is not a discrete event that occurs at
+the end of the ID process, but an ongoing process of using information to reassess
+assumptions and decisions.
+Design and Conduct Summative Evaluation
+Although summative evaluation is the culminating evaluation of the effectiveness of
+instruction, it generally is not a part of the design process. It is an evaluation of the
+absolute or relative value of the instruction and occurs only after the instruction has
+been formatively evaluated and sufficiently revised to meet the standards of the de-
+signer. Since the summative evaluation is usually not conducted by the designer of
+the instruction but instead by an independent evaluator, this component is not con-
+sidered an integral part of the instructional design process per se.
+Procedures used for summative evaluation are receiving more attention today than
+in previous years. This increased attention is due to interest in the effectiveness of
+web-based instruction across organizations, states, and countries. For example, will
+web-based instruction developed for learners in Utah, which is very transportable elec-
+tronically, be effective for students in the Caribbean or China? What would experts
+in learning conclude about the instructional strategies within very attractive materi-
+als that were developed “a world away”? Terms such as learner verification of mate-
+rials effectiveness and assurances of materials effectiveness are resurfacing now that
+materials transportability is much more economical and effortless.
+The nine basic steps represent the procedures employed when using the systems
+approach to design instruction. This set of procedures is referred to as a systems ap-
+proach because it is made up of interacting components that together produce in-
+struction to satisfy needs expressed in a goal. Data are collected about the system’s
+effectiveness so that the final product can be improved until it reaches the desired
+quality level.
+Using the Systems Approach Model
+N* that you have read about this model, you should consider several very im-
+portant questions about its use, discussed in the sections that follow.
+Why Use the Systems Approach?
+Among the reasons that systematic approaches to instructional design are effective is
+the required focus, at the outset, on what learners are to know or be able to do when
+the instruction is concluded. Without this precise statement, subsequent planning and
+implementation steps can become unclear and ineffective. This focus on outcomes is
+pertinent for all who are involved in public schools because of the contemporary polit-
+ical climate in education. The most recent standards/accountability movement began
+with a number of states passing laws establishing tests and performance standards for
+judging student, school, and school district performance and was cemented when
+Congress passed the No Child Left Behind Act of 2001. The act mandated state-level
+development and implementation of assessments of basic skills at selected grade levels.
+A systems approach to instruction is a powerful tool for planning successful standards-
+based education because of the tight alignment among learning outcomes, student
+characteristics, instructional activities, and assessments.
+
+Using the Systems Approach Model
+9
+A second reason for the success of the systems approach is this interlocking con-
+nection between each component, especially the relationship between instructional
+strategy and desired learning outcomes. Instruction specifically targeted on the skills
+and knowledge to be learned helps supply the appropriate conditions for these learn-
+ing outcomes. Stated another way, the instructional range of activities cannot be
+loosely related or unrelated to what is to be learned.
+The third and perhaps most important reason for the success of the systems ap-
+proach is that it is an empirical and replicable process. Instruction can be designed
+for one delivery or for use on multiple occasions with multiple learners. Because it
+can be reused with similar and scalable student audiences, it is worth the time and
+effort to evaluate and revise it. In the process of systematically designing instruction,
+data are collected to determine what part of the instruction is not working, and it is
+revised until it does work.
+The systems approach is an outcomes-based approach to instruction because it
+begins with a clear understanding of the new knowledge and skills that students
+will learn. Although widely adopted among educators at all levels, the systems ap-
+proach finds even more numerous applications in business and industry, govern-
+ment, social services, and the military. In these environments there is a premium
+on both efficiency of instruction and quality of student performance, with high pay-
+offs for both.
+For Which Instructional Types and Student Groupings
+Is the Systems Approach Appropriate?
+The systems approach to designing instruction includes the planning, development,
+implementation, and evaluation of instruction. Part of this process is choosing the type
+of instruction. In some instances, it is most appropriate to have an instructor deliver
+the instruction; in other situations, a variety of media may be employed. In every in-
+stance, the systems approach is an invaluable tool for identifying what is to be taught,
+determining how it will be taught, and evaluating the instruction to find out whether
+it is effective.
+The procedure described in this text for developing an instructional strategy is a
+generic one. Although systematically designed instruction will not necessarily be in-
+dividualized, a primary application of the systems approach to instructional design
+is for the individual learner. Useful for developing simple, tutorial print instruction
+for individual students, the systems approach is equally applicable to problem solv-
+ing assignments for small groups of students or complex digital multimedia for dis-
+tance delivery to a mass audience over the web. The procedure easily fits the
+requirements of any preferred medium of instruction, noting that most research sug-
+gests that it is the analysis process and the instructional strategies, rather than the
+delivery mode, that determine instructional success. The systems approach is a generic
+planning process that ensures that materials developed for any type of instruction or
+student grouping are responsive to the needs of learners and effective in achieving
+the desired learning outcomes. The reader should be careful to distinguish between
+the process of designing instruction and the delivery of that instruction. The systems
+approach is basically a design process, whereas types of instruction, instructional me-
+dia, and individualized versus group activity are all decisions made within the design
+process. Ideally, there are no predetermined assumptions about these decisions be-
+cause a major part of the design process is to determine how the instruction can be
+delivered most effectively.
+Careful attention is paid to determining what must be learned and what learn-
+ers must already know in order to begin the instruction. The instruction is focused
+on the skills to be learned and is presented under the best conditions for learning.
+The learner is evaluated fairly with instruments that measure the skills and knowl-
+edge described in the objectives, and the results are used to revise the instruction so
+
+10
+Chapter 1 Introduction to Instructional Design
+that it will be even more effective with succeeding learners. Following this process
+causes the designer to focus on the needs and skills of the learners and results in the
+creation of effective instruction.
+Who Should Use the Systems Approach?
+Teachers
+As you study the instructional design model and perhaps use it to design
+specific instruction, you will find that it takes both time and effort. If you are a teacher,
+you may find yourself saying, “I could never use this process to prepare all my in-
+struction,” and you would probably be correct. The individual instructor with day-
+to-day instructional responsibilities can use the complete process to develop only small
+amounts of instruction at any given time because of the level of detail included in each
+step. However, even such limited use can expand any teacher’s instructional reper-
+toire. Also, teachers can select and apply some of the steps or even pieces of a single
+step as appropriate for different instructional planning needs. As you work through
+the book, however, your goal should be to master the level of detail contained in each
+step, because mastery of the full model establishes the experience and insight to prop-
+erly select the right pieces of the instructional design process according to specific in-
+structional needs. What you will learn in this book is a theory-based, systematic way
+of viewing the teaching—learning process. The ID model provides tools that you can
+tuck away in a mental toolbox along with all of the other tools that you have picked
+up through your academic training and your experience. Using these tools will help
+you sharpen your focus on instructional practices that tend to predict successful learn-
+ing in students.
+We have found that almost every teacher who has studied the process has come
+away with two reactions. The first is that they will certainly begin immediately
+to use some of the components in the model, if not all of them. The second reac-
+tion is that their approach to instruction will never be the same because of the
+insights they have gained from using the process. (The reader may be somewhat
+skeptical at this point; be sure to consider your own reactions after you have used
+this approach.)
+ID Professionals
+The ISD approach can also benefit a diverse range of profession-
+als whose full- or part-time activity is to create instruction that is effective for a given
+learning outcome with a particular learner population. The instruction is often de-
+signed and packaged for use with many learners over a period of time, whether in
+business, industry, government, social services, the military, or personnel divisions,
+as well as in instructional support service centers in junior colleges, universities, and
+some public school districts. Professional titles used by ID professionals include in-
+structional designer, instructional technologist, human performance technologist, ed-
+ucational technologist, trainer or training specialist, human resource development
+specialist, and others. (In 2002 a task force was convened within the International
+Society for Performance Improvement—ISPI—for the purpose of developing a process
+and performance standards for certifying ID professionals. The certification program
+is in place and awards the designation “Certified Performance Technologist” ——-CPT—
+to successful applicants.)
+In contrast to the teacher who may be working alone, the ID professional some-
+times works with a team of specialists to develop the instruction, often including a
+content specialist, an instructional technologist, an evaluation specialist, and a man-
+ager (who is often the instructional designer). The team approach draws on the ex-
+pertise of specialists to produce a product that none could produce alone. In these
+settings there is a premium placed on interpersonal skills because seemingly every-
+one has ideas on how best to do what needs to be done.
+
+References and Recommended Readings
+LZ
+Professors and Instructors
+This book is suitable for university professors, military
+instructors, and instructors in any other setting who are interested in improving the
+effectiveness of their instruction. We are convinced that the model and procedures
+are equally applicable in both school and nonschool settings. Instructional design skills
+are critical for those designing instruction for web delivery.
+Our examples of various aspects of the application of the systematic design process
+include instructional contexts for all age groups, from young children to mature adults.
+We will use the terms teacher, instructor, and designer interchangeably throughout the
+book because we truly believe they are interchangeable.
+As you read through the chapters that follow, you will find an instructional de-
+sign case study on group leadership skills for Neighborhood Crime Watch leaders. The
+example is carried through each step of the design model. You should also note that
+the appendixes at the end of this text contain a second complete instructional design
+case study also carried through each step of the model for a school subject (using a
+variety of sentence types in writing paragraphs). These two case studies were chosen
+because leading group discussion and writing paragraphs are skills with which all of
+us are familiar, and group leadership skills are taught in many professional/technical
+training settings whereas paragraph writing skills are taught at all levels of public and
+private education.
+REFERENCES AND RECOMMENDED READINGS
+t the end of each chapter, several carefully selected references are listed. The
+books and articles supplement the description in the chapter or focus in more
+detail on an important concept that has been presented.
+The references listed for this first chapter are somewhat different. These are a
+mixture of current books in the field of instructional design or works that have direct
+implications for the practice of instructional design along with a selection of classic
+texts and articles. Many of the topics in this book also appear in these referenced texts,
+which vary in depth and breadth of coverage of topics but should all help to expand
+your knowledge and understanding of the instructional design field.
+Banathy, B. H. (1968). Instructional systems. Palo Alto, CA:
+Duffy, T. M., & Jonassen,
+D. H. (Eds.).
+(1992).
+Fearon Publishers. A classic text placing instruction in
+Constructivism and the technology of instruction. Hillsdale,
+a systems context.
+NJ: Lawrence Erlbaum Associates. Comprehensive re-
+Blanchard, P. N., & Thacker, J. W. (Eds.). (2007).
+view of varying perspectives on constructivism.
+Effective training: Systems, strategies, and practices (3rd
+Ely, D. P. (1996). Classic writings on instructional technol-
+ed.). Englewood Cliffs, NJ: Prentice Hall. Useful com-
+ogy. Englewood, CO: Libraries Unlimited. A tour of
+bination of theory and practical examples.
+the people and writings that shaped instructional tech-
+Briggs, L. J., Gustafson, K. L., & Tillman, M. H. (Eds.).
+nology.
+(1991). Instructional design: Principles
+and applications.
+Ertmer, P. A., & Newby, T. J. (1993). Behaviorism, cog-
+Englewood
+Cliffs,
+NJ: Educational
+Technology
+nitivism, constructivism: Comparing critical features
+Publications. An update of an older classic. Many of
+from an instructional design perspective. Performance
+our chapters parallel chapters in this book.
+Improvement Quarterly, 6(4), 50-72. Useful compar-
+Dills, C. R., & Romiszowski, A. J. (Eds.). (1997).
+isons of three theoretical bases with guidelines for in-
+Instructional development paradigms. Englewood Cliffs,
+structional designers.
+NJ: Educational Technology Publications. Presents
+Ertmer, P. A., & Quinn, J. (2003). The ID casebook: Case
+various models and approaches to instructional design.
+studies in instructional design (2nd ed.). Upper Saddle
+Driscoll, M. P. (2005). Psychology of learning for instruc-
+River, NJ: Merrill/Prentice Hall. Wide array of exam-
+tion (3rd ed.). Boston: Allyn & Bacon. Contemporary
+ples of the application of instructional design processes
+approaches to learning that focus on instruction.
+to real world problems.
+4
+
+12 = Chapter1 Introduction to Instructional Design
+Fleming, M. L., & Levie, W. H. (1993). Instructional mes-
+sage design: Principles from the cognitive and behavioral
+sciences (2nd ed.). Englewood Cliffs, NJ: Educational
+Technology Publications. A classic text that is still used
+in designing displays and interfaces for contemporary
+media technologies.
+Gagné, R. M. (1985). The conditions of learning (4th ed.).
+New York: Holt, Rinehart and Winston. The final edi-
+tion of a classic book detailing the linkage between cog-
+nitive learning theory and instructional practices.
+Gagné, R. M., & Medsker, K. L. (1996). The conditions of
+learning: Training applications.
+Fort Worth, TX:
+Harcourt Brace College Publishers. Same model as
+Gagné’s original text by this name, but with the addi-
+tion of examples from business and industry.
+Gagné, R. M., Wager, W. W., Golas, K. C., & Keller, J. M.
+(2004). Principles of instructional design (5th ed.).
+Belmont, CA: Wadsworth/Thomson Learning. The
+first new edition of this classic book since 1992 is re-
+vised with two new chapters on technology and online
+learning.
+Gredler, M. E. (2005). Learning and instruction: Theory
+into practice (5th ed.). Upper Saddle River, NJ: Merrill/
+Prentice Hall. A survey of learning theories that in-
+cludes behaviorist, cognitivist, and constructivist views
+with applications for instruction.
+Hannafin, M. J., Hannafin, K. M., Land, S. M., & Oliver,
+K. (1997). Grounded practice and the design of con-
+structivist learning environments. Educational Tech-
+nology Research and Development, 45(3), 101-117.
+This article presents a carefully reasoned argument
+for grounding instructional practice in theoretical
+foundations—regardless of the particular practice
+which one espouses.
+Hannum, W. (2005). Instructional systems development:
+A 30 year retrospective. Educational Technology
+Magazine, 45(4).
+Israelite, L. (2004). We thought we could, we think we can,
+and lessons along the way. In E. Masie (Ed.), Learning:
+Rants, raves, and reflections. San Francisco: Jossey-Bass
+Pfeiffer. An HRD executive’s systems-based view of the
+importance of maintaining instructional design in-
+tegrity within the technology decisions and subsequent
+materials development done by professional and tech-
+nical trainers.
+Jonassen, D. H. (Ed.) (2004). Handbook of research on ed-
+ucational communications and technology (2nd ed.).
+Mahwah, NJ: Lawrence Erlbaum Associates.
+Medsker, K. L., & Holdsworth, K. M. (Eds.) (2007).
+Models and strategies for training design. Hoboken, NJ:
+John Wiley & Sons. A print-on-demand book focusing
+on ID models in training settings.
+Merrill, M. D. (2002). First principles of instruction.
+Educational Technology Research and Development,
+50(3), 43-59. The author argues that wide-ranging in-
+structional design theories all include five fundamen-
+tally similar principles.
+Morrison, G. R., Ross, S. M., & Kemp, J. E. (2007).
+Designing effective instruction (5th ed.). Hoboken, NJ:
+Wiley. This edition covers many current instructional
+design concepts as well as planning for project man-
+agement and instructional implementation.
+Newby, T. J., Stepich, D. A., Lehman, J. D., & Russell,
+J. D. (2005). Instructional technology
+for teaching and
+learning (3rd ed.). Englewood Cliffs, NJ: Merrill/
+Prentice Hall. Focus on integrating instruction and
+technology for the classroom, including planning and
+developing instruction, grouping learners, selecting de-
+livery formats including distance learning, managing,
+and evaluating instruction.
+Partnership for 21st Century Skills. (2003). Learning for
+the 21st century. Washington, DC: Partnership for 21st
+Century Skills. This partnership—comprising AOL,
+Apple, Cable in the Classroom, Cisco Systems, Dell
+Computer
+Corporation,
+Microsoft
+Corporation,
+National Educational Association, and SAP—is fo-
+cused on Pre-K-12 schools, and describes skills and dis-
+positions
+necessary
+for improving learning and
+education. The group has a web site and can be located
+at their current address through a search engine.
+Piskurich, G. M. (Ed.). (2000). The ASTD handbook of
+training design and delivery. New York: McGraw Hill
+Professional. The book is not as deep or theory-based
+as some might want, but does provide a well-rounded
+view of designing and delivering instruction in a train-
+ing context.
+Piskurich, G. M. (2006). Rapid instructional design:
+Learning ID fast and right. San Francisco: Pfeiffer. This
+is not a book about rapid-prototyping methods in in-
+structional design; rather, it is an instructional design
+process “how to” with lots of tips and examples.
+Reiser, R. A. (2001a). A history of instructional design
+and technology: Part I: A history of instructional me-
+dia. Educational Technology Research and Development
+49(1), 53-64.
+Reiser, R. A. (2001b). A history of instructional design
+and technology: Part II: A history of instructional de-
+sign. Educational Technology Research and Development
+49(2), 57-67.
+Reiser, R. A., & Dempsey, J. V. (Eds.). (2006). Trends and
+issues in instructional design and technology (2nd ed.).
+Upper Saddle River, NJ: Merrill/Prentice Hall.
+Richey, R. C. (Ed.). (2000). The legacy of Robert M. Gagné.
+Syracuse, NY: ERIC Clearinghouse on Information and
+Technology. A biographical and historical retrospective
+that includes five of Gagné’s key research papers.
+Richey, R. C. (2002). Instructional design competencies: The
+standards (3rd ed.). Syracuse, NY: ERIC Clearing
+House on Information and Technology: International
+Board of Standards for Training, Performance, and
+Instruction.
+Rothwell, W. J., & Kazanas, H. C. (2004). Mastering the
+instructional design process: A systematic approach (3rd
+ed.). San Francisco: Jossey-Bass. A general text on the
+
+instructional design process that is focused on profes-
+sional and technical training.
+Seels, B., & Glasgow, Z. (1998). Making instructional de-
+sign decisions. Upper Saddle River, NJ: Merrill/Prentice
+Hall. Presents an instructional design model for
+novices and for practitioners.
+Senge, P. (1990). The fifth discipline: The art and practice
+of the learning organization. New York: Currency
+Doubleday. In this modern management classic, Senge
+identifies systems thinking as the fifth in a set of five
+References and Recommended Readings
+13
+disciplines required for growth and development of
+learning organizations.
+Smith, P. L., & Ragan, T. J. (2005). Instructional design
+(3rd ed.). New York: Wiley. Excellent chapters on
+instructional strategies for various learning out-
+comes.
+Visscher-Voerman,
+I., & Gustafson,
+K. L. (2004).
+Paradigms in the theory and practice of education and
+training design. Educational Technology, Research, and
+Development, 52(2), 69-89.
+
+(oil sr Wn os a= ae |) @)
+Conduct
+:
+Pell---n----222 ene anne acne rernnnerenerneenennnnny svansenaneracsenanerneensarewnneesannesananenne
+Revise
+ —=—s—_—__
+Betarnennnnes
+Instructional
+i
+incthichon
+:
+Analysis
+|
+'
+vl
+ey
+aati
+y
+y
+t
+Identify
+Write
+Develop
+Instructional
+Performance
++———~————-#_
+Assessment
+Goal(s)
+Objectives
+i
+Instruments
+Analyze
+Learners and
+Contexts
+objectives
+» Define performance analysis, needs assessment, needs statements, and instructional goals.
+» Identify an instructional goal that meets the criteria for initiating the design of effective
+instruction.
+» Write an instructional goal that meets the criteria for initiating the development of
+instructional materials.
+» Evaluate instructional goals for congruence with learner characteristics, learning and
+performance contexts, and tools available for learners.
+
+Identifying Instructional
+Goals Using Front-End
+Analysis
+pnjmeseeeonencecinacaneasn agrerneasentntneneennennenacasnearensesenceensnsnntnrnenes yrotesesntserecetnnteecanetneneresatnntteesnatnnerseens :
+fi
+’
+’
+;
+Design and
+Develop
+Develop
+Conduct
+:
+and Select
+{
+:
+Instructional
+2
+————_
+Formative
+Instructional
+|
+,
+Strategy
+:
+Evaluation
+Materials
+:
+of Instruction
+ea
+hae a
+ae
+a
+a
+Design and
+Conduct
+Summative
+Evaluation
+'
+Background
+|
+Bene the most critical event in the instructional design process is identifying
+the instructional goal. If done improperly, even elegant instruction may not serve
+the organization’s or the intended learners’ real needs. Without accurate goals de-
+signers run the risk of planning instructional solutions for which needs do not really
+exist. There are many ways to identify instructional goals, but four common meth-
+ods that come to mind are the subject-matter expert approach, the content outline ap-
+proach, the administrative mandate approach, and the performance technology
+approach,
+Every reader of this book could be considered a subject-matter expert (SME, pro-
+nounced S-M-E or smee) in some area. You have completed, or will complete, an un-
+dergraduate degree in some field. Your knowledge of that field now greatly exceeds
+that of the general public, so you would be considered
+a SME. When SMEs are asked
+to develop instruction in their areas of expertise, they will most likely consider their
+own learning on the subject. Depending on their evaluation of their own knowledge,
+they try either to replicate it for students or to improve it. The instructional goals es-
+tablished by SMEs often contain words such as know and understand with regard to
+content information. This approach to the teaching-learning process assumes that
+students need to learn what the SME knows and emphasizes the communication of
+information from instructor to student in the instructional process.
+15
+
+16
+Chapter 2 Identifying Instructional Goals Using Front-End Analysis
+A second way to identify instructional goals is the content outline approach, in
+which convincing evidence that a performance problem exists is assumed to be caused
+by students not having learned the right type or amount of content. This approach
+often occurs when the “right type and amount of content” are outlined in predefined
+curriculum standards and frameworks, corporate policies, equipment manuals, train-
+ing manuals, and so forth. One danger with this method is being locked into content
+standards that may no longer be relevant or that never were adequate solutions for
+organizational or social needs. Another danger is assuming that new instruction or
+more instruction will solve the problem when, in fact, the problem may be due to lack
+of accountability, lack of incentives, outdated tools, organizational culture, or some
+other factor.
+It often happens that goals are identified for initiating the ID process simply be-
+cause a person, a panel, a board, an agency, a work team, a supervisor, a program man-
+ager, or some other administrative authority issues a mandate that training for the
+selected goals will occur. Goals selected by mandate can be valid if appropriate plan-
+ning and insight were exercised by the administrator on whose authority the train-
+ing is based, or if an instructional designer can exercise political savvy and negotiating
+skills to confirm or redirect goals after the fact. Unfortunately there often is little lat-
+itude for negotiation, and this “ready-fire-aim” approach frequently misses the mark.
+Note that some goals selected through mandate can be valid by definition when re-
+quired by federal or state law, by union contract, by safety requirements for new em-
+ployee hires, and so forth. Such goals are true mandates and usually go straight to the
+training department. The student performance standards enacted by state legislatures
+are also examples of true mandates in public education and are passed down to school
+districts and schools for implementation.
+Instructional designers favor a fourth approach, performance technology, in
+which instructional goals are set in response to problems or opportunities within an
+organization. There are no preconceived notions of what must be learned, of what
+will be included in an instructional package, or that, in fact, there is any need for in-
+struction at all. Designers attempt to work with those responsible for ensuring that
+an organization is meeting its quality and productivity goals. These concerns apply
+to any organization, private or public. Private organizations are motivated to meet
+productivity goals and their clients’ and customers’ needs. Public agencies, including
+public schools, share this motivation and also strive to meet the needs for which tax-
+payers have mandated the expenditure of public funds. To the extent they are not
+doing so, changes must be made, and the crucial issue becomes determining the cor-
+rect modifications.
+Designers engage in performance analysis and needs assessment processes to iden-
+tify the problem precisely, which is not always an easy task. The real problem is not
+always as it initially appears. After the problem is identified, the designer attempts
+to discover the causes of the problem, and then enumerates an array of solutions that
+could be implemented to solve the problem. One step toward a solution could be iden-
+tifying a set of instructional goals for initiating the ID process, but seldom is in-
+struction the single answer to a problem. Usually a combination of changes is required
+to solve the problem effectively.
+Concepts
+he model we use throughout this text is to guide the design, development, and
+revision of instruction. It has long been accepted that careful analysis is absolutely
+critical prior to initiating the design of instruction. This analytical work is sometimes
+referred to as front-end analysis and typically includes performance analysis, needs
+assessment, and in some cases job analysis. We will provide an overview of these three
+planning processes in this concepts section, but front-end analysis is not an activity
+
+Identify Goal 1
+for Initiating
+the Design of
+Instruction
+Is there a
+performance
+Conduct Needs
+Conduct Job
+problem
+Assessment as
+Analysis (in
+that can
+Required
+some training
+be solved by
+settings)
+instruction?
+Identify Goal 2
+for Initiating
+the Design of
+Instruction
+Conduct
+Performance
+Analysis
+Identify Goal n
+for Initiating
+the Design of
+Instruction
+Choose
+Noninstructional
+Solutions
+fi QUTE!
+front-end Analysis for Complex Training and Curriculum
+7a
+k
+Development Contexts
+for which we provide detailed procedures and examples. Figure 2.1 will help to clar-
+ify how the skills that you are learning in this text fit into more complex, larger-scale
+training and curriculum development projects. For most instructional design efforts
+in school and university settings and for many professional and technical training proj-
+ects, the brief overview and examples of front-end analysis in this chapter will serve
+the novice designer well.
+Those readers who are using this book as part of a graduate degree program in
+instructional systems design or instructional technology may find that coursework
+in evaluation, performance analysis, and needs assessment is part of their programs
+of study. Others wanting in-depth preparation in front-end analysis are referred to
+books by Brown and Seidner (1998) for evaluation; Rossett (1999), Mager and Pipe
+(1997), and Robinson and Robinson (1995) for performance analysis; Kaufman
+(1998), Kaufman et al. (2002), and Rossett (1987) for needs assessment; and Jonassen,
+Tessmer, and Hannum (1999) for job analysis. If you are a student using this book
+you may be designing and developing a unit or lesson of instruction as one of the re-
+quirements for your class. If that is the case, you might start your project at the “Conduct
+Needs Assessment as Required” step in Figure 2.1 and go straight to “Identify Goal 1
+for Initiating the Design of Instruction.” To provide a broader context for instructional
+design, the discussion that follows includes an overview of performance analysis with
+examples from business and public schools.
+Performance Analysis
+Performance Analysis in a Business Setting
+Public and private organizations are
+continually faced with problems that senior officers and managers must identify
+and solve. Problems reflect a failure to achieve certain organizational goals or to take
+advantage of opportunities. Those failures are often seen as resulting from a lack
+of or improper use of skills; thus, it is not unusual for an officer to identify a prob-
+lem and assume that training is the solution. Such problems are often presented
+to the training department with the request that they develop training to solve the
+problem.
+Concepts
+17
+
+18
+Chapter 2 Identifying Instructional Goals Using Front-End Analysis
+Even when a direct request for training has not been made, the response to some-
+one saying, “I’ve got a problem!” has often been, “OK, let’s do a needs assessment
+and find out what training we can provide.” Needs assessment is an indispensable
+tool for solving problems, but a performance technologist would take a different mind-
+set into the problem situation and do some analysis before deciding that training
+should be provided. In common terminology this mind-set is called critical thinking.
+Being a critical thinker is both attitude and intellectual skill; that is, one must choose
+to act like a critical thinker and master the analytical techniques employed by a crit-
+ical thinker. Some of these attitudes and techniques include being open-minded, be-
+ing objective, seeking root causes, viewing a problem from multiple perspectives, giving
+a fair hearing to evidence on multiple perspectives, suspending judgment until all per-
+tinent information has been heard, listening to contrary views, and changing a con-
+clusion in the face of compelling information. Applying critical thinking attitudes and
+skills is more difficult from within an organization than from outside. That is why
+outside consultants are often hired to conduct strategic planning and performance
+analysis activities. Instructional designers, however, are most often part of the orga-
+nization in which they practice their profession, so must cultivate this critical think-
+ing mind-set to be effective performance analysts.
+To explain performance analysis further we will consider an example from pro-
+fessional and technical training. In our example the head of a large information sys-
+tems (IS) division came to the training manager and said, “The customer service
+call center has grown so fast that we can’t keep up with all of the service orders on
+their computer workstations. Instead of hiring more service technicians, corporate
+personnel wants me to accept six transfers from other divisions who are scheduled
+for termination due to downsizing. I’m going to start screening candidates for trans-
+fer, but I know they won’t have the skills we need. I want you to decide whether
+we should train them ourselves in desktop troubleshooting and repair or send them
+outside for training.” The training manager replied, “Thanks for the heads-up. I’ll
+check with the customer service manager and get back to you tomorrow morning.”
+The training manager did some homework that night, and the next morning she
+diplomatically proposed a performance analysis rather than a quick jump into a
+training program. The director of information systems agreed to hold up the screen-
+ing process, but only for a week and a half, saying, “Go ahead and see what you can
+do.” Some of the steps she took and information she learned over the next ten days
+are as follows:
+e The computer breakdown problem was in the customer service call center, which
+had expanded rapidly with many new customer representatives and computer
+purchases. Current staffing in IS was not sufficient to keep up with the work-
+station troubleshooting and repair needs.
+¢ One of the business goals for the customer service unit was to improve customer
+relations.
+¢ One operational target for improved customer relations was customer satisfac-
+tion with 96 percent of telephone contact opportunities.
+¢ To reach the satisfaction target, the customer service division had set performance
+standards of “maximum of three automated call menu selections before reaching
+a live representative” and “maximum average wait time of 90 seconds before
+reaching a live representative.” (There were other performance standards but
+these are the only ones we will consider here.)
+¢ When the training manager checked the most recent customer follow-up data she
+found that satisfaction with telephone contact was running at 76 percent, and
+when she checked telephone log tracking reports she found that average wait time
+was just over two and a half minutes and wait time for 17 percent of calls was
+over five minutes. Clearly, a business goal of the customer service unit and a tar-
+get performance standard were not being met.
+
+e The training manager checked computer workstation problem reports, downtime,
+and repair logs in IS and found that hiring and training new computer techs to
+get workstations repaired and back online sooner would, indeed, decrease ser-
+vice interruptions in the call center and thereby lower average caller wait time.
+But were there other solutions? Here is what the training manager found when she
+suspended judgment pending additional information, began to analyze the system of
+components and relationships among components that could be contributing to the
+performance problem, and entertained the possibility of alternatives to a training
+solution.
+e She took another look at the telephone logs and checked a sample of transaction
+records. She discovered that fully a quarter of all calls going to the experienced
+customer service representatives with specialized training were simple informa-
+tion requests that could be handled by a receptionist-level person without a com-
+puter workstation.
+She looked again at the workstation problem reports and repair logs and found that
+16 percent of downtime was due to simple configuration fixes and crash reboots
+with which inexperienced customer service representatives were not familiar.
+She found that computer purchases had barely kept up with the growth of the
+customer service call center and that IS did not have much shelf inventory to swap
+a working computer for a broken computer.
+At the end of her ten days of performance analysis, the training manager, the head
+of information systems, and the customer service manager had a meeting and decided
+to try the following strategies for solving the performance problem and helping the
+customer service unit achieve its business goal.
+e The training manager agreed to work with the telephone systems person in IS to
+improve call screening by clarifying the contents of the menu choices in the au-
+tomated answering scripts and by adding another choice in two of the three menu
+levels. These changes would route a greater percentage of simple information re-
+quests to a pool of the newer, less-experienced customer service representatives.
+e The training manager agreed to work with IS on a job aid for each workstation,
+a small laminated card with a decision tree of simple “if this happened, then do
+that” suggestions for computer “first aid.” She also agreed to do a brief inter-
+active training piece that would be available on the company’s intranet to step
+the customer service representatives through the terminology and the process in
+the decision tree.
+e IS decided to accelerate its computer purchase schedule to create some shelf in-
+ventory of machines that could be configured and available for service while bro-
+ken units were being repaired.
+e All agreed that it would be a good idea to allow some time for implementing and
+evaluating the proposed solutions and, in the mean time, to hire temporary com-
+puter technicians as needed from an outside employment services agency.
+In solving the performance problem described in our example, the training di-
+rector followed a “performance relationship map” formulated by Robinson and
+Robinson (1995) for organizing performance analysis efforts. The strategy of the re-
+lationship map is to relate a problem that has been voiced to a core organizational or
+business outcome and then check operational goals and performance standards re-
+lated to that outcome. Table 2.1 is a summary in question and answer form of the
+relationship map process for performance analysis.
+The purpose of a performance analysis study as depicted in Table 2.1 is to ac-
+quire information in order to verify problems and identify solutions. The outcome
+of a performance analysis study is a clear description of a problem in terms of fail-
+ure to achieve desired organizational results and the corresponding desired and actual
+Concepts
+19
+
+20
+table
+Chapter 2 Identifying Instructional Goals Using Front-End Analysis
+Relationship Map
+Passel
+Performance Analysis Question
+1.
+10.
+18
+What is the problem that was origi-
+nally voiced?
+. Is the voiced problem related to a
+core organizational outcome?
+Are there established operational
+goals for this outcome?
+. Is the operational goal being met?
+. Is there an operational need?
+. Have job performance standards been
+set for achieving the operational goal?
+. Are job performance standards being
+met?
+. Is there a job performance need?
+. Are there external factors outside
+the control of local management that
+are contributing to operational and
+job performance needs (e.g., govern-
+ment regulations, corporate hiring
+freeze, labor contract, corporation’s
+national contract with telephone
+service provider, and so forth)?
+Are there internal factors within the
+control of local management that are
+contributing to job performance
+needs?
+Are there solutions for the perfor-
+mance needs?
+Application of the Robinson and Robinson (1995) Performance
+Performance Analysis Answer
+ils
+10.
+11.
+A training program for six new computer
+techs for desktop troubleshooting and re-
+pair in the customer service call center.
+. Yes: Improve customer relations.
+. Yes: 96 percent customer satisfaction
+with service contacts by telephone
+(desired status).
+. No: 76 percent customer satisfaction
+with service contacts by telephone
+(actual status).
+. Yes: Eliminate the twenty percentage
+point gap between the desired status and
+the actual status.
+. Yes: Maximum of three automated call
+menu selections and maximum average
+wait time of ninety seconds before
+reaching a live service representative
+(desired status).
+. No: Average wait time over two and a half
+minutes and wait time for 17 percent of
+calls over five minutes (actual status).
+. Yes: Eliminate the sixty-second gap
+between the desired status and the actual
+status.
+. No: Operational and job performance
+needs appear to be within the control of
+local management.
+Yes: Work flow, logistics, employee skills,
+man hours.
+Yes: Work flow—redesign call routing.
+Logistics—accelerate computer acquisi-
+tions. Employee skills—create job aid with
+training. Man hours—hire technicians
+from temp agency.
+employee performance, evidence of the causes of the problem, and suggested cost-
+effective solutions. Note that while an instructional designer may guide or partici-
+pate in a performance analysis study, there is no assumption that instruction will be
+a component of the solution. These studies are often team efforts, and the results re-
+flect what is possible given a wide range of organizational resources. An important
+consideration in selecting a solution is cost, and instruction is often one of the more
+expensive alternative solutions. Experience has shown that under careful analysis,
+many organizational problems that previously were addressed by training are now
+solved via multicomponent solutions that may or may not include training. If part
+of the solution is training on new skills or rejuvenating existing skills, then plans
+for a needs assessment and an instructional design project are made.
+
+Performance Analysis in a Public School Setting
+The term performance analysis is
+seldom used in public schools, but the same kind of critical thinking is applied rou-
+tinely to solve problems involving administrator, teacher, and student performance.
+For an example focusing on student performance, assume the principal of an ele-
+mentary school was reviewing results from the state standards test and saw that fifth-
+grade students were well below the state average for finding and using information
+resources, and low performance on this section of the test was pulling down the over-
+all fifth-grade performance profile. The principal explained the student performance
+problem to the assistant principal (AP) for curriculum and said, “We need in-service
+training for the fifth-grade teachers and the media specialist in information literacy
+skills. Will you please arrange it?” The AP said she would take care of it, but before
+she looked into scheduling in-service training she did some investigating. Here are
+some of the steps she took and information that she found:
+e She checked the state standards and found that an information literate person
+“can recognize when information will help solve a problem, choose the best
+sources for valid and timely information, organize and synthesize the new in-
+formation, and write and display the information appropriately for the problem.”
+(Information literacy is the current term for library skills or research skills.)
+e She compared the state benchmarks and skills in information literacy with sam-
+ple test items and old exams that had been released to the public. The benchmarks
+and test items required both recall of information and application of information
+and concepts to solve problem scenarios. The test items seemed to be valid mea-
+sures of the skills.
+e She looked at scheduling and found that each class rotated through the media cen-
+ter once a week for forty minutes of contact time. She observed several fifth-grade
+classes during their media center visits and noted that the students had only fif-
+teen to twenty minutes for learning information skills after getting organized and
+settled down, checking books in, browsing for new books, checking new books
+out, and taking Accelerated Reader quizzes. The fifteen to twenty minutes of in-
+structional time did seem to be relevant, focused, and on task, but she didn’t ob-
+serve much follow-up when the students went back to their classrooms.
+After her investigation, the AP briefed the principal on some tentative conclu-
+sions and decided to meet with the fifth-grade teachers and the media specialist. In
+the meeting she became convinced they all had a good grasp of information literacy
+skills, but none were very pleased with how they were teaching the content. They all
+felt they did not have time to go beyond a simple descriptive level and work with the
+students on applying the skills. The teachers admitted they didn’t spend much time
+in the classroom following up on the instruction in the media center because of pres-
+sure to keep test scores up in reading, writing, and arithmetic, confirming the AP’s
+observations of what was happening in the media center and the classrooms. The
+group concurred on the need for raising students’ state test performance on using in-
+formation resources and, agreeing they had to change their instructional practices,
+decided on the following action plan:
+e Free the media specialist to attend the fifth-grade teachers’ group meetings for
+collaboratively planning a strategy for embedding information skills within class-
+room language arts instruction.
+e Free the media specialist for team teaching time in the fifth-grade classrooms.
+e Upgrade from the desktop to the networked version of Accelerated Reader
+software so students could take AR tests and monitor progress in their own class-
+rooms, thus freeing up instructional time during class visits to the media center.
+e Implement an intensive learning improvement program with instruction con-
+taining embedded assessments, remediation, and enrichment.
+Concepts
+|
+
+22
+Chapter 2 Identifying Instructional Goals Using Front-End Analysis
+The AP reported to the principal that she and the teachers believed they had a
+plan for solving the state test performance problem, but it would require some re-
+sources. The principal concurred and said the money was available for the software
+upgrade. Freeing the media specialist would be more difficult but money for a part-
+time media center clerk might be available from the PTA, the School Improvement
+Team’s discretionary funds, a district budget for performance improvement projects,
+or from a combination of those sources.
+Although the AP would not have described her investigation as performance
+analysis, she was using good, solid problem-solving methods to look for root causes
+of the students’ poor test performance. In-service training would not have improved
+student test scores, because the media specialist and teachers knew the content and
+how to teach it; the constraints in their school schedule prevented them from doing
+so. The need was for changes freeing sufficient time for students to learn application
+of the information literacy skills.
+The examples from business and education both illustrate instances where in-
+struction was not the primary solution for a problem. Analyzing Performance Problems
+by Mager and Pipe (1997) describes a useful decision process for identifying perfor-
+mance problems caused by circumstances other than instruction. Their process is
+distilled into a straightforward flowchart that is easy to understand and apply. When
+instruction is indeed the solution or part of the solution, then needs assessment is an
+important tool for getting the instructional design process on track for effective
+results.
+Needs Assessment
+The processes involved in conducting a large-scale needs assessment can be very so-
+phisticated, but the logic of needs assessment is simple. Needs assessment logic was
+used as a tool in the performance analysis in Table 2.1. For example, look at steps 3
+through 5 and then at steps 6 through 8. There are three components of needs as-
+sessment logic. The first is establishing a standard or goal that is referred to as the
+desired status—for example, ten fiction books in the school library for each student
+enrolled, 90 percent on-time arrivals for city busses, a 40 percent gross profit margin
+on hardware sales, or 95 percent success rate for students in the school district pass-
+ing the functional literacy examination. The second component is determining the
+actual status or existing level of performance on the standard or goal—for example,
+eight fiction books per student, 77 percent on-time arrivals, 43 percent gross profit
+margin, and 81 percent of students passing. The third component is identifying the
+gap between desired status and actual status, thereby describing a need. Following our
+examples, the school library needs two more fiction books per student; the city bus
+system needs 13 percent more on-time arrivals; gross profit margin is fine because ac-
+tual status exceeds desired status; and the school district needs to increase the per-
+centage of students passing the functional literacy examination by 14 percent. The
+logic of needs assessment can be summarized as a simple equation: desired status —
+actual status = need.
+It has been noted that managers or executives often describe problems in terms
+of actual status, or the way things are now. Examples would be “Our deliveries are
+late,” “Not enough of our students got to the district spelling bee,” “Our sales are
+down,” and “Too many of our students are failing the basic skills test.” For actual sta-
+tus and performance to have meaning in needs assessment, the investigator would
+have to establish standards for a desired status and then further identify exactly how
+late the deliveries are, how many students made the district spelling bee, how far sales
+are down, and what percentage of the students are failing the basic skills test.
+Careful descriptions of both desired and actual status are required, because a gap
+or need is defined as a comparison between the two. The gap of greatest consequence is
+that in organizational results. If it turns out that there is no gap, then there is no need
+
+and no change is required, and obviously there is no requirement for new instruction
+or training. This is the situation whenever any organizational officer (including a school
+board member) surveys a situation and indicates that it is satisfactory—the desired and
+actual are the same and there is no need for change.
+We have seen that needs assessment logic is one of the tools used in performance
+analysis. If performance analysis indicates that training is one of the best solutions
+for a performance problem, then needs assessment will be used again. This would
+be called training needs assessment or learning needs assessment and would result in
+instructional goals for beginning an instructional design project. Recall that in the
+example of the customer service performance analysis the training director noted that
+16 percent of computer downtime was due to simple configuration fixes and crash
+reboots with which inexperienced customer service representatives were not famil-
+iar. She decided that this was a training problem and volunteered to develop a job
+aid and training for workstation “first aid.” At this point she would probably turn
+the task over to an ID project manager whose first thought would be “What is the
+real scope and nature of the performance problem that I want to solve through train-
+ing?” Training needs assessment would help him answer his question. He would
+apply the three components of needs assessment logic by (1) working with subject-
+matter experts in IS to develop realistic standards for workstation first aid perfor-
+mance by customer service representatives (desired status); (2) studying work orders
+and maintenance logs and observing, interviewing, and perhaps testing customer ser-
+vice representatives (actual status); and (3) describing the gaps between standards
+for performance and actual performance levels (needs). Through this needs assess-
+ment work, the project manager could state a job performance standard for use by
+management in tracking the success of training and an instructional goal for begin-
+ning an ID project. The job performance standard could be “Customer service rep-
+resentatives will solve 95 percent of simple desktop configuration and crash reboot
+problems,” and the instructional goal could be “Using a decision tree job aid, cus-
+tomer service representatives will diagnose simple desktop configuration and crash
+reboot problems and fix the problems without help from coworkers, supervisors, or
+IS technicians.”
+Kaufman (1998), Kaufman, Herman, and Watters (2002), and Kaufman, Oakley-
+Brown, Watkins, and Leigh (2003) have provided many insights into the needs as-
+sessment process, including the distinction between means and ends in terms of what
+organizations do and areas in which organizations have problems. Consider the fol-
+lowing example from the public schools.
+It is not unusual to hear principals say their teachers “need” to know more about
+computers. As a result, a workshop is provided so teachers can all become more com-
+petent. In this situation, teacher skills should be viewed as a means to an end, to turn
+out more competent students. If the real needs assessment issue is “What are the de-
+sired computer skill levels and the actual computer skill levels of the students?” and
+“If there is a gap and a need here, then what are the various solutions to upgrade those
+skills?” a workshop for all teachers may or may not be the best solution. Kaufman
+urges us to examine gaps in organizational results rather than internal processes when
+we begin to identify needs and make plans for spending organizational resources to
+meet these needs.
+Needs assessment is a critical component of the total design process. Trainers
+and educators must be aware that the creation of unnecessary instruction has a
+tremendous cost in dollars and encourages detrimental attitudes in students in-
+volved in pointless learning activities. Therefore, more emphasis is being placed on
+front-end analysis, performance analysis, and other approaches for identifying needs
+more accurately. In the past it was common for survey instruments to be the major
+means of identifying and documenting training needs. Today surveys are being sup-
+plemented or supplanted with more insightful interviews and direct observations
+of performers.
+Concepts
+23
+
+24
+Chapter 2 Identifying Instructional Goals Using Front-End Analysis
+Job Analysis
+For the sake of completing our overview of front-end analysis, we include a brief look
+at job analysis, the process of gathering, analyzing, and synthesizing descriptions of
+what people do in their jobs. Job analysis is a managerial activity that gained popu-
+larity in the late 1800s and early 1900s with time-and-motion studies. It has evolved
+to serve many roles within the human resource development function, including
+(1) human resource forecasting and planning, (2) selecting and recruiting personnel,
+(3) ensuring equality of employment opportunity, (4) designing performance reviews,
+(5) developing compensation plans, (6) designing and redesigning jobs, and (7) plan-
+ning training, job aids, performance support systems, and employee development.
+Current descriptions of what people do in their jobs are particularly useful in an era
+of constant, rapid, technological change and job dislocation, because descriptions of
+what people do provide a baseline for making decisions about redesigning jobs for or-
+ganizational effectiveness, personal productivity, and job satisfaction.
+In a typical job analysis, a particular job is characterized in general terms accord-
+ing to the people who work in the job and the environment surrounding the job. Then
+an inventory is developed of the tasks thought to comprise the job, and these tasks are
+grouped according to common characteristics into categories called duties. After the
+task inventory is assembled, it is screened by asking subject-matter experts and job in-
+cumbents whether the tasks really are a part of the job. After revision, the tasks are
+formatted as a survey, response scales and directions are added, and the survey is pi-
+lot tested. Following a final revision, the survey is duplicated and distributed to a sam-
+ple of job incumbents. Respondents are typically asked to respond to questions such
+as: “Is this a task that you perform as part of your job?” “How frequently do you per-
+form this task?” “What percentage of your workday do you spend on this task?” “How
+critical is this task to the success of your job?” and, “How difficult is this task to per-
+form?” After return of the surveys, responses are summarized on a task-by-task basis,
+and high-priority tasks are chosen for further review. All of the processes described
+thus far in this general sequence are called job analysis. The process of task analysis
+begins when the tasks chosen for further review are broken down into component el-
+ements, the relationships among elements are detailed, the tools and conditions in-
+volved in performing each element are described, and standards for successful
+performance are written. Task analysis work is complex, very labor intensive, and time
+consuming; therefore, it is usually done only when specifically required for job design
+and redesign and for the design and development of critical training. When job analy-
+sis is conducted in professional and technical training contexts, it is usually to answer
+questions about what job performance really is and to focus training resources on tasks
+that offer a high probability of gains in job efficiency, effectiveness, and satisfaction.
+In summary, instructional goals are ideally derived through a process of perfor-
+mance analysis that establishes rather broad indications of a problem that can be
+solved by providing instruction. Then a needs assessment is conducted to determine
+more specifically what performance deficiencies will be addressed, and an instruc-
+tional goal is stated. Sometimes further examination of that goal is undertaken, ei-
+ther in the context of a curriculum or a job analysis. As a result, more refined specific
+statements of instructional goals emerge that focus on what learners will be able to
+do and the context in which they will be able to do it. Regardless of the procedure
+that is used to generate a goal, it is almost always necessary for the designer to clar-
+ify and sometimes amplify the goal in order for it to serve as a firm starting point for
+the instructional design process. Many goals are abstract or fuzzy, and designers must
+learn how to cope effectively with them.
+Clarity in Instructional Goals
+Mager (1997) has described a procedure that the designer can use when a vague,
+nonspecific goal is encountered. A fuzzy goal is generally some abstract statement
+
+Concepts
+25
+about an internal state of the learner, such as “appreciating,” “having an aware-
+ness of,” “sensing,” and so on. These kinds of terms often appear in goal state-
+ments, but the designer doesn’t know what they mean because there is no
+indication of what learners would be doing if they achieved this goal. Designers
+assume that at the successful completion of their instruction, students should be
+able to demonstrate that they have achieved the goal; but if the goal is so unclear
+that it is not apparent what successful performance would be, then further analy-
+sis must be undertaken.
+To analyze a vague goal, first write it down. Then indicate the things people would
+do to demonstrate that they had achieved that goal or what they would be doing if
+they were performing the goal. Don’t be too critical at first; just write everything down
+that occurs to you. Next, sort through the statements for those that best represent what
+is meant by your unclear goal. Now incorporate each of these indicators (there may
+be one or quite a few) into a statement that tells what the learner will do. As a last
+step, examine the goal statement and ask yourself this: If learners achieved or demon-
+strated each of the performances, would you agree that they had-achieved your goal?
+If the answer is yes, then you have clarified the goal; you have developed one or more
+goal statements that collectively represent the achievement of an important goal. In
+the Examples section of this chapter we demonstrate how this process can be used
+with vague goals.
+The designer should be aware of this type of goal analysis procedure because many
+critical educational and training goals are not initially stated as clear, concise de-
+scriptions of performances of learners. They often are stated in terms that are quite
+meaningful (in general) to the originator, but have no specifics that the designer can
+use for developing instruction. Such goals should not be discarded as being useless.
+An analysis should be undertaken to identify specific performance outcomes that are
+implied by the goal. Often it will be helpful to use a number of knowledgeable people
+in the process so that you see the range of ideas that can emerge from the goal and
+the need for consensus on specific behaviors if truly successful instruction is to be
+developed.
+Learners, Context, and Tools
+Whereas the most important aspect of an instructional goal is the description of what
+learners will be able to do, that description is not complete without an indication of
+(1) who the learners are, (2) the context in which they will use the skills, and (3) the
+tools that will be available. A preliminary description of these aspects is important
+for two reasons. First, they require the designer to be clear about exactly who the learn-
+ers will be rather than making vague statements or allusions to groups of learners. It
+is not unheard of for a design project to come to a halt when it is discovered that there
+are no learners available to receive the instruction. In essence, the instruction has no
+market.
+Likewise, from the very beginning a project designer must be clear about the
+context in which the skills will be used and whether any aids or tools will be avail-
+able. We will refer to this as the performance context. For example, if learners are go-
+ing to be using computational skills, will they have access to calculators or
+computers? In the performance context, will they be working at a desk, or will they
+be on their feet talking to a customer? Must information be available from mem-
+ory, or can a computer-based performance support system be used? Information
+about the performance context and the characteristics of the people who will be re-
+ceiving the instruction is extremely important as the designer begins to analyze ex-
+actly what skills must be included in the instruction. Eventually, the information
+will be used to select instructional strategies to promote the use of the skills, not
+only in the learning context but also in the context in which they are eventually in-
+tended for application.
+
+26
+Chapter 2 Identifying Instructional Goals Using Front-End Analysis
+A complete goal statement should describe the following:
+e The learners
+e¢ What learners will be able to do in the performance context
+e The performance context in which the skills will be applied
+e The tools that will be available to the learners in the performance context
+An example of a complete goal statement would be the following: “The Acme call
+center operators will be able to use the Client Helper Support System to provide in-
+formation to customers who contact the call center.” All four components of a goal
+statement are included in this statement.
+Criteria for Establishing Instructional Goals
+Sometimes the goal-setting process is not totally rational; that is, it does not follow
+a systematic needs assessment process. The instructional designer must be aware
+that instructional design takes place in a specific context that includes a number of
+political and economic considerations as well as technical or academic ones. Stated
+in another way, powerful people often determine priorities, and finances almost
+always determine the limitations of what can be done on an instructional design
+project. Any selection of instructional goals must be done in terms of the follow-
+ing three concerns:
+1. Will the development of this instruction solve the problem that led to the need
+for it?
+2. Are these goals acceptable to those who must approve this instructional devel-
+opment effort?
+3. Are there sufficient resources to complete the development of instruction for this
+goal?
+These questions are of great importance to the institution or organization that will
+undertake the development.
+We cannot overemphasize the importance of being able to relate logically and per-
+suasively the goals of instruction to documented performance gaps within an orga-
+nization. When instruction is developed for a client, the client must be convinced that
+if learners achieve the instructional goals, then a significant organizational problem
+will be solved or an opportunity will be realized through the use of the new skills.
+This kind of reasoning is as applicable to the development of instruction in public
+schools as it is to business, military, and public agencies.
+The rationale for an instructional goal may help garner support from decision
+makers, but the designer and managers must be assured that there is sufficient time
+and resources for both the development of the instruction and its delivery. Most de-
+signers would agree that there seldom is sufficient time for either. One reason is that
+predicting the amount of time required to carry out a project is difficult. Another is
+that organizations often want something “yesterday!”
+Not only is it difficult to predict how long it will take to develop instruction, but
+it is also difficult to predict how long learners will take to master the instructional
+goals (i.e., how long will the instruction last?). No readily accepted rules of thumb re-
+late instructional (or learning) time to skills mastered. So many factors are involved
+that time estimates are difficult to make.
+The most likely scenario is that the designer is told, “You have three weeks to
+develop a four-hour workshop.” Until an organization has experience in making
+these decisions, they are based on immediate conditions in the work setting. Certainly
+the designer can shorten or lengthen instruction to fit the time available, but the
+primary instructional concern is to select the best possible instructional strategies
+for teaching the skills that must be mastered and then determine how much time is
+
+Examples
+27
+required. Obviously, we can make more accurate learning-time estimates after sev-
+eral tryouts of the instruction.
+The designer should examine additional questions when contemplating an indi-
+vidual project. Assuming that a need has been established and that time and resources
+are available, then the designer should determine whether the content is stable enough
+to warrant the cost of developing it. If it will be out of date in six months, then ex-
+tensive instructional development is probably not warranted.
+In addition, the instructional design process depends heavily on the availability
+of learners to try out the instruction. Without access to appropriate learners, the de-
+signer will be unable to implement the total design process. A few learners are needed
+to try out rough draft versions of the instruction. If they are not available, then the
+designer will have to alter the ID process and may want to reconsider the validity of
+the need.
+The final concern is the designer’s own expertise in the subject matter of the in-
+struction that will be developed. Experienced professional designers often work in
+teams involved in a content area that is, at least initially, totally foreign to them. The
+ability and willingness to work in teams is one of the most important characteristics
+of a successful designer. A great deal of content learning must take place before the
+designer can work effectively. For those just learning the design process, it is prefer-
+able to begin with a content area in which they already have subject-matter exper-
+tise. It is a lot easier to learn one new set of skills, namely instructional design skills,
+than it is to learn two new sets of skills—both content and process—at the same time.
+If you have chosen (or are required) to design an instructional package as you
+work through the chapters of this book, the process will consume many hours of your
+time. Before you select or identify an instructional goal, review the criteria listed in
+this chapter. It is particularly important (1) that you have the expertise to deal with
+the subject matter, (2) that learners are available to you to help evaluate and revise
+the instructional materials, and (3) that you have selected a goal that can be taught
+in a reasonable amount of time.
+Examples
+hree examples of the procedures used to develop instructional goals may help
+you formulate or evaluate your own goals. All three examples are based on an
+identified problem, needs assessment activities, and a prescribed solution to a prob-
+lem. Each example has its own scenario to help clarify the context of the problem
+and the process used to identify the goals. The first example concerns providing
+friendly customer service in a banking context. The second example on group lead-
+ership training is the Case Study for this chapter. For a third example from a school
+learning context, see the School Learning Case Study: Sentence Variety in
+Appendix A.
+Providing Customer Service
+For this example a local bank noticed a problem with low customer satisfaction
+ratings in its branch offices, primarily from customers completing lobby transac-
+tions with tellers and with customer service representatives. Informal performance
+analysis indicated that a satisfaction problem did indeed exist, stemming from cus-
+tomers’ perceptions that bank personnel were often impersonal and sometimes
+short in their dealings. Unable to immediately determine whether bank personnel
+didn’t know how or didn’t take the time to interact in a polite, friendly, businesslike
+manner, further investigation revealed
+a common feeling of needing to hurry
+through a transaction so that other customers would not be kept waiting. However,
+
+28
+Chapter 2 Identifying Instructional Goals Using Front-End Analysis
+an even more significant factor was that many employees did not know simple rou-
+tines for courteous business interactions and did not have strategies for main-
+taining personalized contact with customers during high-volume times in the lobby.
+Training would certainly be part of an effective solution and the following in-
+structional goal was identified:
+Personnel will know the value of courteous, friendly service.
+Although we can all agree that the intentions of this goal are sound, it can be classi-
+fied as fuzzy and should be clarified. Simply because a goal is fuzzy does not mean it
+is not worthwhile. Just the opposite—it may be very worthwhile, as in this particu-
+lar case of a goal that is common to many banks, even though it may still need some
+work.
+First, the phrase will know the value of can be changed to will demonstrate in order
+to communicate better what is expected of personnel. Second, we must determine ex-
+actly what personnel are expected to demonstrate. We can begin this task by dividing
+the comprehensive term service into more interpretable main parts. We chose to define
+service as (1) a greeting to the customer, (2) a business transaction, and (3) a con-
+clusion. Even with these two relatively minor changes, the goal is much clearer.
+Original Goal
+Restated Goal
+Personnel will know the value
+Personnel will demonstrate courteous, friendly
+of friendly service.
+behavior while greeting customers, transacting
+business, and concluding transactions.
+Although the goal is much better in the new form, there are still two terms, courteous
+and friendly, that remain to be clarified. By relating these two concepts to each of the
+three stages of service that have been identified, we can further clarify the goal. Before
+continuing, remember the five steps included in making a fuzzy goal clearer:
+1. Write the goal on paper.
+2. Brainstorm to identify the behaviors learners would demonstrate to reflect their
+achievement of the goal.
+3. Sort through the stated behaviors and select those that best represent the goal.
+4. Incorporate the behaviors into a statement that describes what the learner will
+be able to do.
+5. Evaluate the resulting statement for its clarity and relationship to the original
+fuzzy notion.
+To help with the brainstorming process of identifying behaviors implied by
+courteous and friendly, we described behaviors specific to each of the three stages of
+service. We also decided to consider behaviors that could be classified as discourte-
+ous and unfriendly in a bank setting. The behaviors bank personnel could demon-
+strate and should not demonstrate to be considered courteous and friendly are listed
+in Table 2.2. The descriptions of courteous and discourteous behaviors can be given
+to bank administrators for additions, deletions, and further clarification.
+When the list of representative behaviors is as complete as you can make it, re-
+view it at each stage of service to identify key behaviors that best represent the in-
+structional goal. Based on the sample list, we restate the instructional goal as follows.
+All three forms of the goal are included to enable comparisons for completeness and
+clarity.
+Original Goal
+Personnel will know the value of courteous, friendly service.
+Revised Version
+Personnel will demonstrate courteous, friendly behavior while
+greeting customers, transacting business, and concluding transactions.

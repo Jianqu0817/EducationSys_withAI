@@ -1,0 +1,18 @@
+{
+ "book_id": "book-tlac",
+ "title": "像冠军一样教学：62个教学诀窍 (Doug Lemov)",
+ "source_file": "像冠军一样教学：引领学生走向卓越的62个教学诀窍，全球1700万教师口碑相传的教学指南 (（美）道格•莱莫夫) (z-library.sk, 1lib.sk, z-lib.sk).mobi",
+ "format": "mobi",
+ "text_layer": true,
+ "chapters": [
+  {
+   "seq": 1,
+   "title": "像冠军一样教学：62个教学诀窍 (Doug Lemov)",
+   "file": "chapters/ch01_像冠军一样教学 62个教学诀窍 (Doug Lemov).txt",
+   "chars": 256806
+  }
+ ],
+ "total_chars": 513612,
+ "status": "OK",
+ "note": "fulltext.txt 备用全文"
+}

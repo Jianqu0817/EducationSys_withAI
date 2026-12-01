@@ -1,0 +1,324 @@
+56  Step 1: Design Learning Tasks
+constituent skills involved—as opposed to activities in which they have to
+study general information about the skills or related to them. Such a careful
+design should also guarantee that the tasks put learning before performance,
+that is, that the tasks stimulate learners to focus their attention on the cogni-
+tive processes for learning rather than solely on executing the tasks. This may
+be achieved by making changes to the real-life or simulated environment in
+which the tasks are performed, by ensuring variability of practice, and by
+providing proper support and guidance to the learners performing the tasks
+(Kirschner, Sweller, & Clark, 2006).
+4.2  Real and Simulated Task Environments
+The primary goal of the learning tasks is to help learners inductively con-
+struct cognitive schemas from their concrete experiences. Thus, the task
+environment should allow learners to work on learning tasks that offer those
+concrete experiences. For this reason, the medium that allows learners to
+work on those learning tasks is called the primary medium. It can be either
+the real task environment with its regular tools and objects or a simulation
+of it. In some cases, the real task environment is a suitable setting for the
+learners to perform their learning tasks. Computer programming, for exam-
+ple, can be taught in a regular programming environment, repairing cars in
+an actual garage, and troubleshooting electronic circuits by having learners
+diagnose and repair actual faulty electronic circuits in the workplace. There
+may, however, be good reasons to practice the learning tasks in a simulated
+task environment. These reasons can be educational (e.g., real environments
+rarely show the breadth of problems that a learner can come across), practi-
+cal (e.g., it would be impossible to find enough training positions for all
+vocational education students to carry out certain tasks), or instrumental
+(e.g., performing the task in a real environment could be dangerous or could
+cause damage). If this is the case, a simulation might be a better option, and
+an important design decision, then, concerns the fidelity of the simulation,
+defined as the degree of similarity between the simulated and the real task
+environment.
+Simulated Task Environments
+Especially in the earlier phases of the learning process (i.e., task classes at the
+beginning of the educational program), simulated task environments may
+offer more favorable opportunities for learning than real task environments.
+Table 4.1 lists the major reasons for using a simulation. As can be seen, not
+only can simulated task environments improve learning, but real task envi-
+ronments may sometimes even hamper learning. They may make it difficult
+or even impossible to control the—sequence of—learning tasks, with the
+risk that learners must practice with tasks that are either much too difficult
+
+Step 1: Design Learning Tasks  57
+or much too easy for them (e.g., training air traffic controllers in a hectic
+airport) or that show insufficient variability (e.g., training teachers with only
+one group of students). They may also make it difficult to provide the neces-
+sary support or guidance to learners (e.g., training fighter pilots in a single-
+person aircraft, or if there are no qualified people available at the time and/or
+place needed to provide support and guidance). They may lead to dangerous,
+life-threatening situations or loss of materials (e.g., if novice medical students
+were to practice surgery on real patients). They may lead to inefficient train-
+ing situations that take much more time than necessary (e.g., carrying out
+a chemical titration where the chemical reaction is slow). They may make
+the educational program extremely expensive (e.g., training firefighters to
+Table 4.1 
+Reasons to offer learning tasks in a simulated rather than real task
+environment.
+Reason for using a simulated
+rather than real task environment
+Example
+Gain control over the sequence
+of tasks offered to learners
+Learners deal with increasingly
+demanding customers (i.e., tasks)
+in a simulated store rather than
+being dependent on arbitrary clients
+walking into a real store.
+Provide better opportunity to
+add support and guidance to
+tasks (i.e., change their format)
+Learners make strategy decisions
+in a management game with the
+opportunity to consult experts and
+peers rather than having them make
+these decisions in the boardroom of a
+real company.
+Prevent unsafe and dangerous
+situations while performing the
+tasks
+Medical students perform surgical
+operations on corpses rather than
+real patients.
+Speed up or slow down the
+process of performing the
+tasks
+Learners steer a large ship in a time-
+compressed simulator rather than
+steering a real ship in open seas.
+Reduce costs of performing the
+tasks
+Learners shut down a simulated nuclear
+power plant rather than allowing
+them to shut down a real plant.
+Create tasks that rarely occur in
+the real world.
+Flight trainees deal with emergency
+situations in an aircraft simulator
+rather than waiting for these
+situations to happen in a real aircraft.
+Create tasks that would
+otherwise be impossible due to
+limited materials or resources
+Student dentists fill cavities in porcelain
+molars rather than filling cavities in
+the teeth of real patients.
+
+58  Step 1: Design Learning Tasks
+extinguish burning aircraft). They may make it impossible to present the
+needed tasks (e.g., training how to deal with situations such as calamities that
+rarely occur or technical problems that occur either sporadically or intermit-
+tently and thus cannot be predicted nor assured to happen). And, finally, the
+materials necessary for learning may not always be sufficiently available in
+the real task environment (e.g., training how to cut and polish diamonds).
+Thus, it is often worthwhile to use simulated task environments that offer a
+safe and controlled environment where learners may develop and improve
+skills through well-designed practice.
+Fidelity of Task Environments
+Simulated task environments differ in fidelity, defined as the degree of cor-
+respondence of a given quality of the simulated environment with that qual-
+ity of the real world. A common distinction made is between psychological
+fidelity, functional fidelity, and physical fidelity (Hays & Singer, 1989). Psycho-
+logical fidelity pertains to the degree to which a simulated task environment
+replicates the psychological factors experienced in the real task environment
+(i.e., not only the skills that need to be performed, but also factors such as
+stress, fear, boredom, and so forth). Functional fidelity pertains to the degree
+to which a simulated task environment behaves in a way similar to the real
+task environment in reaction to the tasks executed by the learner (e.g., when
+the simulation of a chemical process leads to the exact same results as it
+would in a laboratory). Physical fidelity pertains to the degree to which a
+simulated task environment looks, sounds, feels or even smells like the real
+task environment (see Figure 4.1).
+According to the Ten Steps, simulated task environments must allow the
+learner to carry out authentic tasks based on real-life tasks right from the
+beginning of the learning experience. Because of this, many aspects of psy-
+chological fidelity are always high because carrying out the learning tasks is
+more or less similar to carrying out real-life tasks; there is a clear correspond-
+ence between the cognitive processes involved in carrying out the learning
+task in the simulated environment and the cognitive processes involved in
+carrying out a real-life task in the real environment. This also implies that
+well-designed learning tasks may, under particular circumstances, have low
+functional and physical fidelity. Though students of medicine, for example,
+need to learn diagnose and treat diseases right from the start, it is not advis-
+able or even possible to have them immediately begin practicing with real
+patients in a hospital. They may, for example, start with paper-based tex-
+tual problems or case descriptions of prospective patients for which they
+must reach a diagnosis and make a treatment plan. This is common practice
+in problem-based medical curriculums (Loyens, Kirschner, & Paas, 2011).
+Although the paper-based case descriptions have very low functional and
+
+Step 1: Design Learning Tasks  59
+physical fidelity, they are based on real-life tasks and thus have acceptably
+high psychological fidelity.
+A general finding is that for effective learning of complex cognitive skills,
+the psychological and, to a lesser degree, functional fidelity of a simulated task
+environment is initially more important than its physical fidelity (McGaghie
+et al., 2010). Moreover, high-fidelity task environments may even be detri-
+mental for novice learners because they provide too many ‘seductive details’
+that distract the learner and confront learners with an amount of informa-
+tion and work stress that interferes with learning (e.g., compare an Airbus
+380 cockpit simulator with a low-resolution flight simulator on a desktop
+computer). For novice learners, the exclusion of overabundant, irrelevant,
+and/or seductive details often has positive effects on learning outcomes and
+transfer (Mayer, Heiser, & Lonn, 2001). Yet higher-fidelity task environments
+become increasingly important for more experienced learners because they
+finally need to practice in environments that also physically resemble the real
+task environment (Gulikers, Bastiaens, & Martens, 2005). For example, if the
+real-life environment contains many irrelevant and/or seductive details and
+causes stress, high-fidelity simulation should also contain these details and
+induce stress so that experienced learners can learn to ignore the details
+Figure 4.1 Virtual reality (VR) parachute trainer with high physical fidelity.
+
+60  Step 1: Design Learning Tasks
+and deal with the stress. Thus, according to the Ten Steps, the psychological
+fidelity must always be high, but it may sometimes be desirable to start the
+training with task classes in which the learning tasks are performed in an
+environment with relatively low functional and physical fidelity and then
+gradually increase the fidelity as learner expertise increases (cf. Maggio et al.,
+2015; Maran & Glavin, 2003).
+At the start, learners may thus begin their learning and practice in an
+environment with relatively low functional and physical fidelity. Such an
+environment only represents those aspects of the real environment that are
+strictly necessary to carry out the learning tasks. It does not contain those
+details or features that are irrelevant in the current stage of the learning pro-
+cess but that may nevertheless attract learners’ attention and so disrupt their
+learning. As already explained, one might, for example, present paper-based
+descriptions of patients to students in medicine with the assignment to reach
+a diagnosis and make a treatment plan, or present business students a paper-
+based case study of a company with financial problems with the assignment
+to develop a business strategy to increase profit.
+In a second stage, learners may continue their practice in a task environment
+with higher functional fidelity; that is, an environment that is interactive and
+reacts in response to the actions executed by the learner. For example, one
+might confront medical students with so-called ‘virtual patients,’ which are
+computer-based patient simulations that can be interrogated by the learner,
+for whom laboratory tests can be requested, and so forth (Huwendiek et al.,
+2009). Alternatively, role playing can be used in which simulated patients are
+portrayed by peer students. For business students, management games offer
+the opportunity not only to develop but also to test business strategies, and
+so-called ‘virtual companies’ (Westera, Sloep, & Gerrissen, 2000) make it
+possible to work on real projects in a web-based environment that more or
+less resembles reality. Finally, for the acquisition of presentation skills, there
+are environments such as The Presentation Trainer (Schneider et al., 2016),
+an augmented reality toolkit for learning and practicing nonverbal public
+speaking skills (see Figure 4.2). The program tracks and analyzes the body
+posture, body movements, speaking cadence, and voice volume of the user
+in order to give instructional feedback on nonverbal communication skills
+(sensor-based learning) on screen both during and after practice.
+In a third stage and with increasingly advanced learners, more and more
+details of the real task environment become relevant. This, in turn, may
+make it necessary to carry out the learning tasks in a high-fidelity simulated
+task environment. Students in medicine, for example, may be confronted
+with role-playing professional actors who simulate real accident victims or
+patients. Or patients may take the form of computer-controlled mannequins
+that react as real patients in order to practice resuscitation skills in emergency
+teams (see Figure 4.3). For business students, high-fidelity simulation may
+take place in a simulated office space in which project teams work on a real
+
+Figure 4.3 
+Emergency team practicing resuscitation skills on a computer-­
+controlled mannequin.
+Figure 4.2  Augmented reality (AR) presentation trainer.
+
+62  Step 1: Design Learning Tasks
+task brought in by a commercial client. These kinds of simulation smoothly
+flow into the real task environments, where medical students work with
+real patients in the hospital and business students work with real clients in
+companies. There are even some situations in which the high-fidelity simu-
+lated task environment and the real task environment are indistinguishable.
+This, for example, is the case for satellite radar data imaging, where the only
+difference between the two might be that the simulated task environment
+makes use of a database of stored satellite data and images and the real task
+environment makes use of real-time satellite data and images.
+Computer-Based Simulations and Serious Games
+The principles just outlined also apply to computer-based simulated task
+environments, including serious games: simulation-based games designed
+not primarily for entertainment but rather to learn or change complex
+skills in fields such as science and engineering, environmental policy, health
+care, emergency management, and so forth. Table 4.2 provides examples of
+computer-based simulated task environments ordered from low to high—­
+functional and physical—fidelity. Low-fidelity environments are often web-
+based and present realistic learning tasks and problems to learners but offer
+limited interactivity (e.g., Holtslander et al., 2012). Medium-fidelity envi-
+ronments typically react to the learners’ actions (i.e., high functional fidelity)
+and, for team tasks, allow learners to interact with each other. Many serious
+games are good examples of computer-based simulated task environments
+with high functional but low physical fidelity; they are attractive because
+they are less expensive to design and less expensive to use than high-­fidelity
+simulators, include gaming elements that may positively affect learners’ moti-
+vation, and they may be used across a range of users in a variety of locations
+(Lukosch, van Bussel,  & Meijer, 2013). High physical fidelity simulation,
+finally, typically is used only in situations where the ‘see, feel, hear, and smell’
+of the task environment is relatively easy to implement or where practicing
+in the real environment is out of the question.
+In general, even if learning tasks are not performed in the real task envi-
+ronment from the start of the training program, they will eventually be
+performed in the real environment at the end of the program. Thus, medi-
+cal students will treat real patients in a hospital, learners in a flight training
+program will fly real aircraft, and trainees in accountancy will deal with real
+clients and carry out real financial audits. The simple reason is that even
+high-fidelity simulation usually cannot compete with the real world. An
+exception may be made for learning tasks that almost never occur in the real
+world (e.g., disaster management, dealing with failures in complex technical
+systems, conducting rare surgical operations), tasks that are associated with
+very high costs (e.g., launching a missile, shutting down a large plant), and
+tasks where the simulated environment is indistinguishable from the real
+
+Table 4.2 
+Examples of computer-simulated task environments ordered from low to high functional and physical fidelity.
+Task
+Low fidelity
+Medium fidelity
+High fidelity
+Making diagnoses in
+psychotherapy
+In a web-based course, clients
+are presented through
+textual descriptions of
+their characteristics and
+psychological complaints.
+In a web-based course, clients
+are presented in videos
+showing them in different
+therapeutic sessions.
+In a virtual reality environment,
+clients are represented by
+lifelike simulated avatars that
+may be interviewed by the
+learners.
+Repairing complex
+technical systems
+The complex system
+is represented by a
+noninteractive figure on the
+computer screen combined
+with a list of its major
+malfunctions.
+The complex system is
+represented by an interactive
+figure, allowing the learner
+to perform tests and make
+changes by clicking the mouse
+at appropriate places.
+The complex system is
+represented by 3D virtual
+reality, allowing the learner
+to perform tests and make
+changes to objects with
+regular tools.
+Designing instruction
+In a web-based course, students
+are presented with a textual
+case study which illustrates
+a performance problem that
+needs to be solved.
+In a multimedia environment,
+students interview different
+stakeholders and consult
+different resources to analyze
+a performance problem.
+In a virtual company, students
+participate in a (distributed)
+project team working on a
+performance problem brought
+in by a real client.

@@ -1,0 +1,233 @@
+70  Step 1: Design Learning Tasks
+The distinction between a solution and the problem-solving process for
+finding an acceptable solution is characteristic for complex learning. This
+type of learning primarily deals with nonrecurrent skills; both the whole
+skill and a number of its constituent skills are nonrecurrent. To perform
+such skills, learners tentatively apply operators to problem states in order to
+find a sequence of operators that transforms the initial state into a new state,
+which must eventually satisfy the criteria for an acceptable goal state. It is
+like playing chess or checkers, where the sequence of moves made represents
+the solution and all the provisional moves that are only made in the play-
+er’s mind represent the problem-solving process. In the worst case, random
+selection of operators or trial-and-error behavior occurs where the behavior
+looks like aimless floundering to an outside observer. But normally, there is
+no trial-and-error involved because the search process is guided by cognitive
+schemas and/or instructional measures that allow the learner to approach
+the problem systematically (cognitive strategies in the learner’s head or SAPs
+in the instructional materials) and to reason about the domain (mental mod-
+els in the learner’s head or domain models in the instructional materials).
+In the next sections, the framework is used to distinguish between task
+support and guidance. Task support does not pay attention to the problem-
+solving process itself, only involving given states, goal states, and solutions
+(e.g., if you are going to go on a vacation trip, this would be where the trip
+begins, where the trip ends, and the given routes). Guidance, on the other
+hand, also takes the problem-solving process itself into account and typi-
+cally provides useful approaches and heuristics to guide the problem-solving
+process and help find a solution (for that same vacation, this would be a set
+of guidelines for how to find interesting routes yourself, for example with
+historical or picturesque things to see along the way).
+4.5  Built-in Task Support
+Different types of learning tasks provide different amounts of support by
+providing different amounts of information on the given state, the goal
+state, and/or the solution. At one end of the continuum are conventional tasks
+which confront the learner with only a given state and a set of criteria for
+an acceptable goal state (e.g., starting with a certain mixture distill alcohol
+with a purity of 98%). These conventional tasks provide the learner with no
+support (i.e., part of the solution), and the learner must generate a proper
+solution her/himself. As shown in the top of Figure 4.5, conventional tasks
+come in different forms, depending, on the one hand, on their structure
+and the equivocality of their solution and, on the other hand, the solver.
+In principle, a conventional task may be well structured and have only one
+acceptable solution (e.g., compute the sum of 15 + 34 in base 10). But, as
+explained before, the Ten Steps will typically use learning tasks based on
+real-life tasks, yielding conventional tasks that take the form of ill-structured
+problems. With regard to the solver, a conventional task can be performed
+
+Step 1: Design Learning Tasks  71
+by an individual learner or a group or team of learners. When a group of
+learners performs the task, this is typically called problem-based learning
+when the solution takes the form of an explanation for a particular phe-
+nomenon (Loyens, Kirschner, & Paas, 2011), project-based learning when
+the solution takes the form of an advice or product that answers a—research
+or ­practical—question (Blumenfeld et al., 1991), or interprofessional learn-
+ing when learners from different professional fields perform a team-based
+professional task (Hammick et al., 2007). Together, these types of learning
+can be either collaborative in nature (i.e., where there is an interdependence
+of tasks such that no one person in the team can work fully independently
+of the others) or cooperative in nature (i.e., where each team member has
+a specific task which can be carried out independently of the other team
+members; Kirschner, Martens, & Strijbos, 2004).
+At the other end of the continuum, where the highest level of support is
+provided, is the worked-out example, which confronts the learner with a given
+state, a goal state, and a full solution to be studied or evaluated. Like con-
+ventional tasks, worked-out examples come in different forms depending on
+their structure and/or equivocality and their solver. When they are based on
+real-life tasks, worked-out examples will often take the form of case stud-
+ies or cases (see bottom of Figure 4.5). When a group of learners studies
+the cases, this is typically called the case method (Barnes, Christensen, &
+Hansen, 1994). A well-designed case study presents learners with descrip-
+tions of actual or hypothetical problem situations situated in the real world
+and requires them to actively participate in the given solution (Ertmer &
+Russell, 1995).
+For the literature-search example presented in Chapter 2, a case study
+would confront learners with a research question that a prospective client
+has (i.e., the ‘given state’), a list of research articles that is not too long
+and that are directly relevant for the research question (i.e., criteria for the
+‘goal state’), and worked-out examples of the search queries for particular
+databases needed to produce this list of articles (i.e., the ‘solution’; see
+the top row of Table 4.4). To arouse interest, it may be desirable to use a
+Figure 4.5  Different types of conventional tasks and worked-out examples.
+
+Table 4.4 
+Examples of different types of learning tasks for the complex skill ‘searching for relevant research literature’ are ordered
+from high task support (worked-out example) to no task support (conventional task). A plus-sign (+) in the columns
+‘Given’, ‘Goal,’ and ‘Solution’ means that this aspect is presented to the learner; a designation (e.g., predict) denotes a
+required action from the learner.
+Learning task
+Given
+Goal
+Solution
+Task description
+Worked-out
+example
++
++
++
+Learners receive a research question, a list of articles, and a search query used
+to produce the list of articles. They must evaluate the quality of the search
+query and the list of articles.
+Reverse
+Predict
++
++
+Learners receive a list of articles and a search query used to produce the list
+of articles. They must predict possible research questions for which the list
+of articles and search query are relevant.
+Imitation
++Analog
++
++Analog
++
++Analog
+find
+Learners receive a worked-out example of a research question, a list with
+articles, and a search query used to produce the list of articles. They receive
+another research question and the goal to produce a list with a limited
+number of relevant articles. By imitating the given worked-out example, they
+must formulate the search query, perform the search, and select articles for
+the new research question.
+Nonspecific
+goal
++
+Define
+Find
+Learners receive a research question and a highly nonspecific goal, for instance
+to come up with as many search queries as possible that might be relevant
+to the research question. They must formulate those queries.
+Completion
++
++
+Complete
+Learners receive a research question, the goal to produce a list with a limited
+number of relevant articles, and an incomplete search query. They must
+complete the search query, perform the search, and select articles.
+Conventional
+task
++
++
+Find
+Learners receive a research question and the goal to produce a list with a
+limited number of relevant articles. They must formulate the search query,
+perform the search and select articles.
+
+Step 1: Design Learning Tasks  73
+case study that describes a spectacular event, such as an accident, success
+story, or disputed decision. For example, the case study in question may
+present a literature search that uses the keyword ‘lexicon’ to find studies
+of how children acquire their vocabulary but that unexpectedly yields
+a list of dictionaries. In a well-designed case study, learners would be
+required to answer questions that provoke deep processing of the problem
+state and of the associated operators (i.e., solution steps) so that they can
+compare that case with other cases in order to induce generalized solu-
+tions. By studying the—­intermediate—solutions, learners can get a clear
+idea of how a particular domain is organized. In our example, they get a
+good idea about how databases are structured and how search queries are
+constructed.
+The Ten Steps distinguishes several other types of learning tasks that are—
+in terms of built-in task support—situated between conventional tasks (ill-
+structured problems) and worked-out examples (case studies). As indicated
+in Table 4.4 by the columns labeled ‘Given,’ ‘Goal,’ and ‘Solution,’ such learn-
+ing tasks can be constructed by manipulating the information given, the goal
+state, and/or the solution.
+A reverse task, for example, presents both a goal state and an acceptable solu-
+tion (indicated by a plus-sign), but the learners have to trace the implications
+for different situations. In other words, they have to predict the given. In the
+context of troubleshooting, Halff (1993) described reverse-­troubleshooting
+tasks as tasks for which learners are simply told that a particular component
+is faulted or has failed. They are then required to predict the behavior of
+the system based on this information (i.e., what they should have observed
+in order to reach a correct diagnosis themselves; usually the ‘given’ in a tra-
+ditional troubleshooting task). Like case studies, reverse tasks focus learner
+attention on useful solutions and require them to relate solution steps to
+given situations.
+An imitation task presents a conventional task in combination with a
+worked-out example of an analogous task. The solution presented in the
+worked-out example provides a blueprint for approaching the new task,
+focusing attention on possibly useful solution steps. The required imitation
+is a sophisticated cognitive process where learners must identify the analogy
+between the worked-out example and the given task and use the worked-
+out example to map a new solution (Vosniadou & Ortony, 1989). Imitation
+tasks are quite authentic, because experts often rely on their knowledge of
+specific cases to guide their problem-solving behavior on new problems—a
+process known in the field of cognitive science as case-based reasoning or
+analogical reasoning.
+Tasks with a nonspecific goal (also called goal-free problems; Ayres, 1993) stimu-
+late learners to explore relationships between solutions and the goals that
+can be reached by those solutions. Usually, learners are confronted with
+goal-specific problems, such as: A car with a mass of 950 kg accelerating in
+
+74  Step 1: Design Learning Tasks
+a straight line from rest for 10 seconds travels 100 meters. What is the final
+velocity of the car? This problem could be easily made goal nonspecific by
+replacing the last line with ‘Calculate the value of as many of the variables
+involved here as you can.’ Here the learner would not only calculate the final
+velocity but would also calculate the acceleration and the force exerted by
+the car at top acceleration. And if the word ‘calculate’ was replaced by ‘rep-
+resent,’ the learner could also include graphs and the like. Nonspecific goal
+problems invite learners to move forward from the givens and to explore
+the problem space, which may help them construct cognitive schemas, in
+contrast to conventional goal-specific problems that force learners to work
+backward from the goal. For novice learners, working backward is a cum-
+bersome process that may hinder schema construction (Sweller, van Mer-
+riënboer, & Paas, 1998).
+Completion tasks provide learners with a given state, criteria for an accept-
+able goal state, and a partial solution. The learners must then complete the
+partial solution by determining the missing steps and then adding them,
+either at the end of the solution or at one or more places in the middle of
+the solution. A particularly strong aspect of completion tasks is that learners
+must carefully study the partial solution provided. If they do not do this, they
+will not be able to come up with the complete solution. Completion tasks
+seem to be especially useful in design-oriented task domains and were origi-
+nally developed in the domain of software engineering (Van Merriënboer,
+1990; Van Merriënboer & de Croock, 1992), where learners had to fill in
+missing command-lines in computer programs. Well-designed completion
+tasks ensure that learners understand the partial solution and still have to
+perform a nontrivial completion.
+The common element of all of the learning tasks discussed is that they
+direct the learners’ attention to problem states, acceptable solutions, and
+useful solution steps. This helps them mindfully abstract information from
+good solutions or use inductive processes to construct cognitive schemas
+that reflect generalized solutions for particular types of tasks. Research on
+learning tasks other than unguided conventional tasks has provided strong
+evidence that they facilitate schema construction and transfer of learning
+for novice learners (for an overview, see Van Merriënboer & Sweller, 2005,
+2010). The bottom line is that having learners solve many problems on
+their own is often not the best thing for teaching them problem solving
+(Kirschner, Sweller,  & Clark, 2006; Sweller, Kirschner,  & Clark, 2007)!
+For novice learners, studying useful solutions together with the relation-
+ships between the characteristics of a given situation and the solution
+steps applied is much more important for developing problem-solving,
+reasoning and decision-making skills than solving equivalent problems.
+Only more experienced learners, who have already developed most of the
+cognitive schemas necessary to guide their problem solving, should use
+conventional tasks.

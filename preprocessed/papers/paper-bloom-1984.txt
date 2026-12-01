@@ -1,0 +1,2099 @@
+===PAGE 1===
+The 2 Sigma Problem: The Search for Methods of Group Instruction as
+STOR
+Effective as One-to-OneTutoring
+?
+Benjamin S. Bloom
+Educational Researcher, Vol. 13, No. 6. (Jun. - Jul., 1984), pp. 4-16.
+Stable URL:
+http://links.jstor.0rg/sici?sici=0013-189X%28198406%2F07%2913%3A6%3C4%3AT2SPTS%3E2.0.CO%3B2-3
+Educational Researcher is currently published by American Educational Research Association.
+Your use of the JSTOR archive indicates your acceptance of JSTOR's Terms and Conditions of Use, available at
+have obtained prior permission, you may not download an entire issue of a journal or multiple copies of articles, and
+you may use content in the JSTOR archive only for your personal, non-commercial use.
+Please contact the publisher regarding any further use of this work. Publisher contact information may be obtained at
+printedpageofsuchtransmission.
+JSTOR is an independent not-for-profit organization dedicated to creating and preserving a digital archive of
+scholarly journals. For more information regarding JSTOR, please contact support @jstor.org.
+http://www.jstor.org/
+Tue Dec 12 10:35:53 2006
+
+===PAGE 2===
+The 2 Sigma Problem: The Search for
+Methods of Group
+Instruction as
+Effective as One-to-One Tutoring
+BENJAMINS.BLOOM
+University of Chicago and Northwestern University
+Two University of Chicago doc-
+The students wererandomly
+dents under conventional instruc-
+toral students in education,Anania
+assigned the three learning condi-
+tional conditions. (See Figure 1.)
+(1982,1983) and Burke (1984),com-
+tions,and their initial aptitude
+There were corresponding
+pleted dissertations in which they
+tests scores, previous achievement
+changes in students'time ontask in
+compared student learning under
+in the subject,and initial attitudes
+the classroom(65%under conven-
+the following three conditions of
+and interests in the subjectwere
+tional instruction,75% under Mas-
+instruction:
+similar.The amount of time for in-
+tery Learning, and 90+% under
+1.Conventional. Students learn
+structionwasthesameinallthree
+tutoring)and students’attitudes
+the subject matterin a class with
+groups except for the corrective
+and interests (leastpositive under
+about30studentsperteacher.
+workin themasterylearning and
+conventional instruction and most
+Tests are given periodically for
+tutoring groups. Burke (1984) and
+positive under tutoring). There
+marking the students.
+Anania(1982,1983)replicated the
+weregreatreductions in the rela-
+2.Mastery Learning.Students
+studywithfour differentsamples of
+tions between prior measures (ap-
+learnthe subjectmatterinaclass
+students at grades four,five,and
+titude orachievement) and the sum-
+with about30 studentsper teacher.
+eight and withtwo differentsubject
+mativeachievementmeasures.
+The instruction is the same asin the
+matters, Probability and Cartog-
+Typically, the aptitude-achievement
+conventional class(usually with the
+raphy. In each sub-study, the in-
+correlations
+schanged from+.60
+same teacher).Formative tests (the
+structionaltreatmentwaslimited to
+under conventional to+.35under
+same tests used with the conven-
+11 periods of instruction over a
+masterylearning and+.25under
+tional group) are given for feedback
+3-week block of time.
+tutoring.It is recognized that the
+followedbycorrectiveprocedures
+Most striking were the differ-
+correlationsforthemasterylearn-
+andparallelformativetests to
+ences infinalachievement mea-
+ing and tutoring groups were so low
+determinetheextenttowhichthe
+sures under thethree conditions.
+because of the restricted range of
+studentshavemastered thesubject
+Usingthestandarddeviation
+scores under these learning condi-
+matter.
+(sigma) of the control (conventional)
+tions. However, the most striking of
+3.Tutoring.Students learn the
+class, it was typically found that the
+thefindings is that under thebest
+subject matter with a good tutorfor
+average student under tutoring was
+learning conditions we can devise
+each student(or for twoor three
+abouttwostandarddeviations
+(tutoring), the average student is 2
+students simultaneously).This
+abovetheaverageof thecontrol
+sigma above the average control
+tutoring instruction is followed peri-
+class(the averagetutoredstudent
+studenttaughtunder conventional
+odically by formative tests, feed-
+was above98%of the students in
+group methods of instruction.
+back-corrective procedures, and
+the control class).1 The average stu-
+The tutoring process demon-
+parallel formative tests as in the
+dentunder masterylearning was
+stratesthatmostofthestudentsdo
+mastery learning classes.It should
+aboutonestandarddeviation above
+have the potential to reach this high
+bepointedoutthattheneedforcor-
+the average ofthecontrol class(the
+level of learning. I believe an impor-
+rective workunder tutoring is very
+average masterylearning student
+tanttask of research and instruc-
+small.
+wasabove84%ofthestudentsin
+tion is to seek ways of accomplish-
+the control class).
+ing this under more practical and
+Thevariationofthestudents'
+realisticconditionsthantheone-to-
+achievementalsochangedunder
+one tutoring, which is too costly for
+BenjaminS.BloomisProfessorof
+theselearningconditions such that
+most societies to bear on a large
+Education,UniversityofChicagoand
+about90%ofthetutoredstudents
+scale. This is the‘2 sigma'prob-
+NorthwesternUniversity,5835 S.
+and70%of themasterylearning
+lem.Can researchers and teachers
+KimbarkAvenue，Chicago,lllinois
+60637.Hisareasofspecializationare
+students attained thelevel ofsum-
+devise teaching-learning conditions
+evaluationandtheteaching-learning
+mativeachievementreachedby
+that will enable the majority of
+process.
+onlythehighest 20%of the stu-
+students under group instructionto
+4
+EducationalResearcher
+
+===PAGE 3===
+attainlevelsofachievementthat
+effectsonwhattheschoolscanand
+case,wecontrastedthesealterable
+can at present be reached only
+should do with the educational years
+variableswiththemorestable
+under good tutoring conditions?
+eachsocietyrequires ofitsyoung
+variables (e.g., personal character-
+Ithastakenalmostadecadeand
+people.
+istics of teachers,intelligence
+a half todevelopthe Mastery
+This paper is a brief presentation
+measures,achievementtestsfor
+Learning (ML) strategy to a point
+of the work on solutions to the 2 sig
+grading purposes, socioeconomic
+where large numbers of teachers at
+ma problem.It is hoped that it will
+status of the family, etc.) and in-
+everylevelof instruction and in
+interestbotheducationalresearch-
+dicated some of the ways in which
+many countries canuse thefeed-
+ersand teachersinfurtherresearch
+thealterablevariablesinfluence
+back-correctiveprocedurestoget
+and application of theseideas.
+learning and the processes by which
+the 1 sigma effect (the average ML
+thesevariableshavebeenaltered.
+studentisabove84%ofthestu-
+Butnotallalterablevariablesare
+The Search
+dents under conventional instruc-
+likely to have equal effects onlearn-
+tion-evenwiththesameteacher
+In a number of articles, my gradu-
+ing.Ourresearch summaries were
+teaching both the ML and the con-
+atestudentsandIhaveattempted
+intendedtoemphasizethealterable
+ventional classes).If the research on
+tocontrastalterableeducational
+variables that have had the strong-
+the 2 sigma problem yields practical
+variableswithmorestableorstatic
+est effects on schoollearning.With-
+methods(methods that the average
+variables (Bloom, 1980). In our
+in the last 3 years, this search has
+teacherorschoolfacultycanlearn
+treatment of this topic,we sum-
+been aided by the rapid growth of
+in a brief period of time and use
+marized theliterature onsuch alter-
+the meta-analysisliterature.Inthis
+withlittlemorecostor timethan
+able variables as the quality of
+literature,each writer has summar-
+conventional instruction), it would
+teaching,the use oftime byteachers
+ized theresearch literature ona
+beaneducationalcontributionof
+andstudents,cognitive and affective
+particular set of alterable variables
+the greatest magnitude. It would
+entry characteristics of students,
+toindicatetheeffectsizebetween
+change popular notions about human
+formativetesting,rateoflearning,
+control and experimental groups of
+potential and would have significant
+and thehomeenvironment.Ineach
+students. They have standardized
+FIGURE 1.Achievement distribution for students under conventional,mastery learning,and tutorial
+instruction.
+TUTORIAL
+1-1#
+MASTERYLEARNING
+1-30#
+CONVENTIONAL
+1-30#
+Summative Achievement Scores
+#Teacher-student ratio
+June/July1984
+5
+
+===PAGE 4===
+theresultsin terms ofthedifference
+or peer group; and (d) the teacher
+fectsofseparablevariablesmaybe
+betweentheexperimentalandcon-
+and the teaching process.
+best combined.
+trol groups divided by the standard
+We have speculated that two vari-
+Inourwork sofar we have
+deviation of the control group.2
+ables involving different objects of
+restricted thesearchtotwo orthree
+the change process may, in some in-
+variables, each of which is likely to
+Ineach study,the reviewer also
+stances,be additive,whereas two
+have a.5sigmaeffectorgreater.
+analyzed theeffectsizeunder dif-
+variables involving the same object
+We suspect that the research,as
+ferent conditions,level of school,
+of the change process are less like-
+well as the applications to school
+sex of student,school subject,size
+ly to be additive(unless they occur
+situations, would get too complex if
+of sample,and so on.Such reviews
+at different times intheteaching-
+more than three alterablevariables
+are very useful in selecting alterable
+learning process). Our research is
+are used. In any case, our work has
+variables that are mostlikelyto con-
+intendedtodeterminewhenthese
+begun with variables in the top half
+tribute significantly to the 2 sigma
+rules are true and when they are
+of Table I.Perhaps asthe research
+solution.
+not.Several of the studies done so
+moves on, it will be necessary to in-
+Table I is adapted from a sum-
+far suggest that they may be true.
+clude some of thevariables in the
+mary ofeffectsizes ofkey variables
+Thus the ML process (which affects
+lower part of Table I.
+by Walberg (1984) who, with other
+the learner most directly),when
+In our research with two
+co-authors,has contributed greatly
+combined with changes in the
+variables,we have made use of a
+tothisliterature.InTableIhehas
+teaching process (which affects the
+2 × 2 randomized design with ML
+listedtheselectedvariablesinorder
+teacher most directly),yield ad-
+and one other variable.Sofar we
+of magnitude of effect size.(We
+ditive results. (See Tenenbaum, p.
+havenotdoneresearchwiththree
+have addedother variables and indi-
+13 of this article and Mevarech, p.
+variables.Where possible,we try to
+cated theequivalentpercentilefor
+14 of this article).Although we do
+replicatethestudywithatleasttwo
+eacheffectsize.)Thus,inthefirst
+notbelievethesetworules aremore
+subject fields,two levels of school-
+entry,tutorialinstruction,wehave
+thansuggestive atpresent,future
+ing,or some combination of subject
+indicated the effect size (2 sigma)
+research on this problem will un-
+fields and levels of schooling.We
+andindicatedthatundertutorialin-
+doubtedlyyielda stronger set of
+hope that others will take up this 2
+struction,the average student is
+generalizations about how the ef-
+sigma search and that some guide-
+above98%of thestudentsunder
+the control teaching conditions.A
+list of effect size studies appearsin
+theAppendix attheendof this
+TABLEI
+article.
+In our own attempts to solve the
+Effectofselectedalterablevariablesonstudentachievement
+2 sigma problem we assume that
+(seeAppendix)
+twoorthreealterablevariables
+Percentile
+must be used that together con-
+Effectsize
+equivalent
+tributemoretothelearning than
+any one of them alone.Because of
+Da
+Tutorialinstruction
+2.00
+98
+more than15yearsofexperience
+D
+Reinforcement
+1.20
+withMLatdifferentlevels of
+A
+Feedback-corrective(ML)
+1.00
+84
+educationand indifferentcoun-
+D
+Cuesandexplanations
+1.00
+tries, we have come to rely on ML
+(A)D
+Studentclassroomparticipation
+1.00
+as one of the possible variables to
+A
+Studenttimeontask
+1.00b
+becombinedwithselectedother
+A
+Improvedreading/studyskills
+1.00
+variables.ML(thefeedback-
+C
+Cooperativelearning
+.80
+79
+correctiveprocess)under good con-
+D
+Homework (graded)
+.80
+ditions yields approximately a 1
+D
+Classroommorale
+.60
+73
+sigma effect size.We have system-
+A
+Initial cognitiveprerequisites
+.60
+C
+Homeenvironmentintervention
+.50b
+69
+aticallytriedothervariableswhich,
+in combination with ML, might ap-
+D
+Peerandcross-ageremedial
+tutoring
+.40
+66
+proach the 2 sigma effect size.So
+D
+Homework (assigned)
+.30
+62
+far,we have not found any two
+D
+Higherorderquestions
+.30
+variablecombination that has ex-
+(D)B
+Newscience&mathcurricula
+.30b
+ceeded the 2 sigma effect. Thus,
+D
+Teacherexpectancy
+.30
+some of our present research
+C
+Peergroupinfluence
+.20
+58
+reachesthe2sigmaeffectbutdoes
+B
+Advanceorganizers
+.20
+not go beyond it.
+Socio-economic status
+(for contrast)
+.25
+60
+Wehaveclassifiedthevariables
+inTableIintermsofthedirectob-
+Note.ThistablewasadaptedfromWalberg(1984)byBloom.
+ject of the change process: (a) the
+aObject of change process—A-Learner; B-Instructional Material; C-Home en-
+learner;(b)theinstructional
+vironment or peer group; D-Teacher.
+material;(c)thehomeenvironment
+bAveraged or estimated from correlational data or from several effect sizes.
+6
+Educational Researcher
+
+===PAGE 5===
+lines for theresearchcanbe setup
+cognitive entry prerequisites at the
+a 2-weekperiodof learninginthe
+tomake the combined results more
+beginning of the course. Working
+advanced course.
+usefuland toreduce thetime and
+with high school teachers in Alge-
+Whenoneoftheenhancedclasses
+costsforexperimental and demon-
+bra2andFrench2,theydeveloped
+was also provided with ML feed-
+strationstudies.
+aninitialtestoftheprerequisites
+back-correctiveproceduresovera
+for each of these courses.Thepro-
+series of learning tasks,the final
+cedureindevelopingtheinitialtest
+results after a 10-to12-week period
+Improving Student Processing of
+wastotakethefinalexaminationin
+of instruction was that this experi-
+ConventionalInstruction
+the prior course (Algebra 1 or
+mentalgroupwasapproximately
+In thissectionofthepaperwe are
+French 1) and have a committee of
+1.6 sigma above the control group
+concerned with ways in which
+four to six teachersin the subject in-
+onthesummativeexamination.
+studentscanlearnmoreeffective-
+dependentlycheckeachtestitem
+(The average student in the ML plus
+ly without basically changing the
+thattheybelievedmeasuredanidea
+enhanced initial prerequisites was
+teaching. If students develop good
+or skill that was a necessary prere-
+above95%ofthecontrolstudents
+studyhabits,devote more time to
+quisite for the next course in the
+on this examination.）There were
+the learning, improve their reading
+subject.There was very high agree-
+alsoattitudinalandotheraffective
+ment on most of the selected items,
+skills,and so on,they will be better
+differences instudents related to
+and discussion among theteachers
+able to learn from a particular
+theseachievementdifferences.
+led toconsensus aboutsome ofthe
+teacherandcourse-eventhough
+These included positive academic
+neither thecoursenortheteacher
+remaining items.
+self-concept, greater interest in the
+has undergone a change process.
+Two of the classeswere helped to
+subject,andgreater desiretolearn
+For example, the ML feedback-
+reviewandrelearnthespecific
+more in the subject field.
+corrective approach is addressed
+prerequisites theylacked.This was
+In Leyton's (1983) study，he
+primarily
+to
+providingstudents
+not done for the students in the
+found that the averageeffect of in-
+withthecognitiveandaffective
+other two classes—they spent the
+itialenhancementofprerequisites
+prerequisitesfor each newlearning
+time on a more general and infor-
+alone is about .6 sigma (see dif-
+task.As we have noted before,
+malreview ofthe contenttaughtin
+ferencesbetweenconventionaland
+whentheMLproceduresaredone
+the previous course (Algebra 1 or
+conventionalplus enhancedprere-
+systematicallyandwell,theschool
+French 1). The method of enhanc-
+quisitesandbetweenMLandML
+achievement ofthe averagestudent
+ing the prerequisites was much like
+plusenhancedprerequisitesin
+underMLis approximately1 sigma
+theMLfeedback-correctiveprocess
+Figure 2). That is, we have two pro-
+(84percentile)abovethe average
+wheretheteacherretaughtthe
+cesses —ML and initial enhance-
+student in the control class,even
+items thatthemajorityofstudents
+mentofcognitiveprerequisites-
+whenbothclassesaretaughtbythe
+had missed, small groups of stu-
+that have sizeable but separate ef-
+sameteacherwithmuchthesame
+dentshelpedeachotheroveritems
+fects. When they are combined,
+instructionandinstructional
+thathad beenmissed,and the stu-
+theirseparateeffects tend tobe ad-
+material.As we view the ML pro-
+dentsrevieweditemstheywerenot
+ditive.Webelievethesetwo
+cess,we regard it as a method of im-
+sure about byreferringtothedesig-
+variables are additive because they
+proving the students'learning from
+nated pages in the instructional
+occur at differenttimes.The
+the same teaching over a series of
+material.The corrective process
+enhancementof theinitialprere-
+learning tasks.
+took about3to4hoursduring the
+quisitesiscompletedduringthe
+The major changes under the ML
+firstweekof the course.After the
+first week ofthe new course,while
+processarethatmoreofthe
+studentscompletedthecorrective
+theMLfeedback-correctiveprocess
+studentshavethecognitiveprere-
+process, they were given a parallel
+takesplaceevery2or3weeksdur-
+quisitesforeachnewlearningtask,
+test.Asaresultofthecorrective
+ing the course,after the initial
+theybecomemorepositiveabout
+process,most of the students
+enhancement.
+theirabilitytolearnthesubject,and
+reached the mastery standard(80%)
+This solution to the 2 sigma prob-
+they put in more active learning
+on theparalleltestgivenattheend
+lem is likely to be applicable to se-
+of the first week of the course.In
+timethandothecontrolstudents.
+quential courses in most school sub-
+As weobserve the students'learn-
+a few cases,students who didn't
+jects. (In the United States, over
+ingandthetestresults intheML
+reach this standard were given fur-
+two-thirds ofthe academic courses
+and theconventionalclass,wenote
+ther help.
+in elementary-secondary schools are
+the improvements in the student
+More important was the im-
+sequential courses.) This solution, of
+learning under ML and the lack of
+proved
+performance of the en-
+course,applies most clearly to the
+such improvement in conventional
+hancedclassesovertheother two
+second courses in a_sequence. It
+classes.
+classes onthefirstformativetestin
+probably will not work as well with
+One of our University of Chicago
+the advanced course (French 2 or
+the third,fourth,orlater courses in
+doctoral students,Leyton (1983),
+Algebra2).Thetwoenhanced
+a sequence if there has been no
+suggested that one approach to the
+classes, which had been helped on
+earlieruseofinitialenhancementof
+2 sigma problem would be to use
+the initial prerequisites,were_ap-
+prerequisites or ML procedures.
+MLduring the advanced course in
+proximately.7 sigma higher than
+Wehopetheseideaswillbefurther
+a sequence,butin addition attempt
+the other two classes on thefirst
+exploredintheUnitedStatesas
+toenhancethestudents’initial
+formative test given at the end of
+well as in other countries.We
+June/July 1984
+7
+
+===PAGE 6===
+believe this solution is relevant at all
+ceduresthatworkwellinenhanc-
+student academic self-concept, and
+levels of education,including
+ing theseprerequisitesin oneschool
+studentattitudesandinterestinthe
+elementary-secondary,college,and
+shouldworkequallywellinother
+learning.
+eventhegraduate andprofessional
+schools.Further research is need-
+Our graduate students have writ-
+school level.
+ed to establish the sequential
+ten papers on several other ap-
+We also regard this approach as
+courses in which this approach is
+proaches for improving student pro-
+widely applicablewithin a country
+most effective.
+cessing of conventional instruction:
+because the prerequisites for a par-
+Finally, the time cost of the initial
+1.Help students develop a stu-
+ticular sequentialsubjector course
+enhancement procedures is limited
+dent support system in which
+are likely to be very similar even
+totheclasshoursofthecourse dur-
+groupsoftwoor threestudents
+thoughdifferenttextbooksand
+ingthefirstweekofthesequential
+study together,help each other
+teachers may be involved. Thus,a
+course,whilethetimeorothercosts
+when theyencounterdifficultiesin
+wellmadetestoftheinitialprere-
+of theMLprocedures have usually
+thecourse,helpeachotherreview
+quisites for a particular sequential
+been very small.Wehope that this
+in advance of taking tests,and
+course—Arithmetic 2,French 2,
+approach to the 2 sigma problem
+review their learning periodically. A
+Reading 2, and so on—may with
+will be found to be a widely ap-
+student support system that pro-
+only minor changes apply to other
+plicableaswell aseconomicalsolu-
+vides support, encouragement and
+versions of the same course within
+tionavailabletomostteacherswho
+evenhelpwhenneededcandomuch
+a particular country. Also, the pro-
+wish to improve student learning,
+toraisetheleveloflearningofthe
+FIGURE 2.Average summative achievement scores under different learning conditions.Comparison of
+tutoringstudies,masterylearning,andenhancedprerequisites.
+100
+2
+SIGMA
+98%
+95%
+2.00
+90
+1.60
+84.%
+8.4%
+1.0
+1.0g
+80
+76%
+.70
+70
+ PREREQUISITES
+PREREQUISITES
+EQUIVALENTS
+60
+50%
+50%
+50
+ENHANCED
+MASTERY LEARNING
+PERCENTILE
+40
+ENHANCED
++
+30
+MASTERY LEARNING
+MASTERY LEARNING
+MASTERY LEARNING
+CONVENTIONAL +
+CONVENTIONAL
+CONVENTIONAL
+20
+TUTORING +
+10
+LEYTON (1983)
+TUTORING STUDIES
+ANANIA（1981）BURKE(1983)
+8
+EducationalResearcher
+
+===PAGE 7===
+participants.Thereisevidencethat
+be provided in the form of objec-
+or3weeks during the course.We
+theseandother cooperativelearn-
+tives, some ideas about what will be
+believe thateachoftheseprocesses
+ingeffortsarealmostaseffective
+learnedin the unit,or a brief discus-
+issomewhatindependentofthe
+as MLprocedures.(Cooperative
+sionoftherelationbetweenwhat
+other processes.
+Learning -Effect size .80 (79 per-
+has alreadybeenlearnedandwhat
+Other suggestions for the im-
+centile)Slavin,1980.)
+will be learned in the unit.Such ad-
+provement ofinstructional materials
+2.Thereis evidence t
+that
+vanced organizers (Luiten,Ames,&
+andeducational technologyinclude
+studentswhotakespecialprograms
+Ackerson,1980)appeartohave an
+the following:
+to improve their reading and/or
+averageeffectsizeonachievement
+1.Some of our students have
+their study and learning methods
+of about .2 sigma.(Incidentally,
+used computer learning courses,
+tendtolearnmoreeffectively.
+such advance organizers have about
+such as the Plato system,which ap
+Ideally，such special programs
+a.4sigmaeffectonretentionofthe
+pear to work very well for highly
+shouldbe available atthebeginning
+learning.） Although this effect is
+motivatedstudents.Webelievethat
+of each new school level,that is,
+rather consistent,by itself it is not
+it should bepossibletodetermine
+junior high school, high school, and
+enoughto contribute significantly to
+whetherparticularcomputer
+soon.One would hope that the
+the 2 sigmaeffect.It is likely that
+courses enablesizeableproportions
+special programs would be closely
+acombinationofadvance
+of studentstoattainthe2sigma
+relatedtotheacademiccoursesthe
+organizers at the beginning of a
+achievementeffect.Theeffec-
+student is currently taking.(Im-
+new topic, further organizational
+tiveness of the computer courses
+proved reading/study skills-Effect
+aids during the chapter orunit,as
+canbe determinedinterms of the
+size 1.00 (84 percentile) (Pflaum,
+well as appropriate questions, sum-
+time required,completion rates,
+Walberg, Karegianes, & Rasher,
+maries,or other organizational aids
+studentperformanceonachieve-
+1980).
+at the end of the unit,may have a
+menttests,and studentretention of
+substantialeffectonthestudent's
+thelearned material.It ishoped
+learningofthatchapter.
+thatthemoreeffectivecomputer
+ImproveInstructionalMaterials
+andEducational Technology
+courses will also have positive ef-
+In Process
+fectsonsuchaffectivecharacteris-
+ThetextbookintheUnited
+tics as academic self-concept,in-
+States,aswellasinmostadvanced
+One of our students,Carlos
+terest in the subject, and desire to
+countries in the world,is an almost
+Avalos, is working on a study of the
+learn further with computer learn-
+universal partofschoolinstruction.
+effectoforganizational aidsinthe
+ing methods.
+Therehas been muchwork on the
+instructionalmaterialcombined
+2. Although the average effect
+improvementof thetextbooksfor
+withtheinitialenhancementof
+sizefor new science and math cur-
+reading and,to some extent,arith-
+cognitiveprerequisitesand theML
+ricula in the United.States is only
+metic，mathematics,and science
+feedback-correctiveprocedures.
+.3 sigma, some of the new curricula
+subjects.Mostoftheseareinrela-
+Avalos is planning a research
+(or textbooks)in these and other
+tion to special curricular improve-
+designthatwillenablehimtodeter-
+subjectsmaybemuchmoreeffec-
+ments,which include improvements
+minetheseparateeffectsofeachof
+tive than others.We propose a
+in the sequential nature of the
+the three processes,the effect of
+careful search of the new curricula
+topics,the attempt tofind impor-
+any two of the processes, and the
+andtextbookstodeterminewhich
+tantideasorschema thathelptoin-
+combined effect of all three pro-
+ones are moreeffective andto
+terrelatethedifferentpartsofthe
+cesses.Attheleast,itis anticipated
+determinewhatcharacteristics
+subject,and improvements intheil-
+that the combination of any two of
+makethemmoreeffectivethan the
+lustrationsande
+exercisesinthe
+theprocesseswill begreater than
+others.
+books.However,as far as we can
+the effects of any one of the same
+find,these improvements have not
+processes.Itis hoped thatthe effect
+of any two will be above 1.3 sigma
+Home Environment
+had very significant effects on stu-
+and the Peer Group
+dentachievementunlesstheteach-
+(90 percentile).If this is found,it
+erswere providedwithmuch in-
+willprovideseveralnewsolutionsto
+In this section,we are primarily
+serviceeducationfor thenewcur-
+the2sigmaproblem—someof
+concernedwith the out-of-school
+riculum or the new textbook.
+whichcanbedonewithverylittle
+support that the student receives
+My graduate students and I have
+costoreffortbytheteachersorthe
+from the home or the peer group.
+beenintriguedbythepossibility
+school system.
+We areinterestedinthewaysin
+that the organization of a particular
+Avalos expects theresultsnoted
+whichthestudent'sachievement,
+section(orchapter)ofthetextbook
+above because the organizational
+academic aspirations and goals,and
+mightbebetterintegratedorthe
+aidscanbebuiltinto newtextbooks
+progress in learning are influenced
+partsof thesectionmoreclosely
+and canbeused bythe students
+by these types of support. We know
+relatedtoeachother.Pre-
+withaminimumofemphasisbythe
+thatthehomeenvironmentdoes
+organizers or advancedorganizers
+teachers.The initial enhancement
+have greatinfluence on thepupil's
+(Ausubel，1960)，have
+been
+oftheprerequisitesiscompleted
+school learning andthat this in-
+moderatelyeffectivewhenprovid-
+beforethestudentsbeginthestudy
+fluenceisespeciallyeffective atthe
+ed in the textbook or provided by
+of the new course subjectmatter,
+elementary school level or earlier.
+the teacher at the beginning of the
+whereastheMLfeedback-correc-
+The peer group's influence is likely
+new unit of the course.These may
+tiveprocedurestakeplace every2
+to be strongest (both positively or
+June/July 1984
+9
+
+===PAGE 8===
+separatelyby aparent educator
+twice a monthfor6 months.A third
+experimentalapproachwasthat
+newsletters about the same topics
+Although it is difficult to influence the student's choice
+were sent tothehome twicea
+month for 6 months.
+of friends and peer groups, the availability in the school
+The parents of all four groups
+of a variety of extracurricular activities and clubs..:
+wereobservedandinterviewedat
+should enable students to bemore selectiveintheir peer
+the beginning and end of the
+6-month period
+lusing theDave
+choices within the school setting.
+(1963)interview andobservational
+methods.Although the three ex-
+perimental approaches show signi-
+ficantlygreaterchangesinthepar-
+ents'homeenvironmentindexthan
+the control group, the most effec-
+tivemethodwas theseriesofmeet-
+ings between groups of parents and
+negatively)at the secondary school
+forthechild'sschoolachievement,
+theparenteducator.The changesin
+level.
+andtheirinterestsinand
+the home environment of this group
+knowledge of the child's school
+werehighly significant when com-
+HomeEnvironmentProcesses
+experiences.
+pared with the changes in theother
+Therehave beena large number
+Thesestudiesof thehome en-
+three groups of parents.
+ofstudiesofthehomeenvironment
+vironmentprocesses beganwith the
+The fourth grade children of all
+processes that affect the students'
+work of Dave (1963)and Wolf
+these parents were given a national
+school learning. These studies in-
+(1964,1966),and since then have
+standardized test onreading and
+volveinterviewsandobservations
+beenreplicatedinotherstudies
+mother tongue as well as arithmetic
+directedatdetermining therele-
+doneintheUnitedStatesandother
+at the beginning and end of the
+vantinteractionsbetweenparents
+countries (Marjoribanks，1974;
+6-monthperiod.It was found that
+and their children.The studies find
+Kalinowski & Sloane,1981).
+the children of the meeting group of
+correlations of +.70 to +.803 be-
+Theseprevious studies of therela-
+parents had changed by 1 sigma in
+tween anindexof thehome environ-
+tionshipbetweenthehome andthe
+achievement,as contrasted withthe
+mentprocesses and the children's
+children's school achievement sug-
+change in the control group of chil-
+schoolachievement.Someofthe
+gestastrongeffectofthehomeen-
+dren.In comparison,the parent
+home environment processes that
+vironment on the school learning of
+educators'visittoeachofthehomes
+appear to have high relationships
+the children,but they do not pro-
+every other week had only a .5 sig-
+withschool achievementincludethe
+videevidence on the extenttowhich
+maeffectonthechildren'sschool
+following:
+the home environment can be
+achievement.
+1. Work habits of the family-the
+alteredandtheeffectofsuchaltera-
+Other methods of changing the
+degree of routine in the home man-
+tion on changes in the children's
+homeenvironmenthavebeenre-
+agement, the emphasis on regulari-
+schoolachievement.
+ported by Dolan (1980), Bronfen-
+ty in the use of space and time, and
+A recent study done in Thailand
+brenner(1974),and Kalinowski and
+the priority given to schoolwork
+by Janhom (1983) involved a control
+Sloane (i981). Again, the most ef-
+overothermorepleasurable
+group and three experimental
+fective approaches to changing the
+activities.
+groups of parents (andtheir
+home environment processes result
+2. Academic guidance and sup-
+children).In this study,the most ef-
+in changes in the children's school
+port-the availability and quality of
+fectivetreatmentoftheparents
+achievement.(HomeEnvironment
+thehelpandencouragement
+was for the group of parents to
+-Effect size .50 (69 percentile),
+parents give the child for his or her
+meet with aparent educator for
+Iverson & Walberg,1982.)
+schoolworkand the conditionsthey
+about2hourstwiceamonthfor6
+The methods of changing the
+provide to support the child's
+months.In these meetings,the
+homeenvironmentsarerelatively
+schoolwork.
+parents discussed ways in which
+costly in terms of parent educators
+3.Stimulation in the home-the
+theycouldsupporttheir children's
+meeting withgroupsof parents
+opportunityprovidedbythehome
+learning in the school. There was
+over a series of semi-monthly meet-
+to explore ideas,events,and the
+usually an initial presentation made
+ings, but the payoff of this approach
+larger environment.
+by the parent educator on one of the
+is likely to be very great. If parents
+4.Language development—op-
+home environment processes and
+continuetoencourage and support
+portunities inthehome for the
+then the parents discussed what
+eachoftheirchildrentolearnwell
+developmentofcorrectandeffec-
+they did as well as what they hoped
+in school throughout the elementary
+tive language usage.
+to do to support their children's
+school years,this should greatly
+5. Academic aspirations and ex-
+school learning.
+helpthechildrenduring theyears
+pectations-the parents'aspirations
+Another experimental approach
+theywillattendschoolsand
+forthechild,the standardstheyset
+includedvisitstoeachhome
+colleges.
+10
+EducationalResearcher
+
+===PAGE 9===
+Although suchresearchhas not
+been done as yet,we hope that
+others will explore an approach to
+the 2 sigma problem of providing ef-
+fectiveparenteducationcombined
+Teachers are frequently unaware of the fact that they
+withthe masterylearningmethod.
+areprovidingmorefavorableconditionsoflearningfor
+Becauseparentsupporttakesplace
+in thehome and MLtakesplace in
+some students than they are for other students.General-
+the school,weexpectthat these two
+ly,they are under the impression that all students in
+effects willbe additive.Theresult
+their classes are given equality of opportunity for
+should beclosetoa2 sigma im-
+learning.
+provement in student learning.
+Ideally,if both methods began
+withfirstor second grade children,
+onemighthopethatthecombina-
+tionwouldresult inconsistently
+good learning, at least through the
+elementary school years,withless
+andlessneedforeffortexpendedby
+der tutoring. We have pondered
+thefeedbackontheclarityofhisor
+the parents or by the use of ML pro-
+thesefactsandbelievethatthisin
+herexplanations,theeffectofthe
+cedures in the school.
+part results from the unequal treat-
+reinforcements,and the degree of
+ment of students within most class-
+active involvement in the learning
+Peer Group
+rooms.
+from a small number of high achiev-
+During the adolescent years, it is
+Observationsofteacherinterac-
+ing students in the typical class of
+likely that the peer group will have
+tionwith studentsinthe classroom
+30students.
+considerableinfluenceon the stu-
+revealthat teachersfrequently
+Teachersarefrequentlyunaware
+dent's activities,behavior,at-
+directtheirteachingandexplana-
+of the fact that they are providing
+titudes,and academic expectations.
+tionsto some students and ignore
+morefavorable conditions oflearn-
+The peer group(s) to which the in-
+others. They give much positive
+ingforsomestudentsthanthey are
+dividual“belongs"also has some ef-
+reinforcementandencouragement
+for other students.Generally,they
+fect on the student's high school
+to some students but not to others,
+areunder theimpressionthat all
+achievementlevelaswellasfurther
+andtheyencourageactivepar-
+students in their classes are given
+academic aspirations.Theseeffects
+ticipationinthe classroomfrom
+equality of opportunity for learning.
+appeartobegreatestinurbanset-
+somestudents anddiscourage it
+One basic assumption of our work
+tings.Althoughit is difficult toin-
+from others.The studiesfind that
+onteachingis thebelief thatwhen
+fluencethestudent'schoiceof
+typically teachers give students in
+teachers arehelpedtosecurea
+friends and peer groups, the avail-
+the top third of the class the
+more accuratepicture of their own
+abilityintheschoolofavarietyof
+greatestattentionandstudentsin
+teaching methods and styles of in-
+extracurricularactivitiesandclubs
+thebottom thirdoftheclassreceive
+teractionwiththeir students,they
+(e.g., athletics, music, science,
+theleast attentionand support.
+will increasinglybe able to provide
+mathematics, social,etc.) should en-
+These differencesintheinteraction
+morefavorablelearning conditions
+ablestudentstobemoreselective
+betweenteachers andstudentspro-
+for more of their students,rather
+in their peer choices within the
+vide some students withmuch
+than just for the top fraction of the
+school setting. (Peer Group Influ-
+greater opportunity and encourage-
+class.
+ence—Effect size .20 (58 percentile)
+ment for learning than is provided
+In some of our research on the 2
+(Ide,Haertel,Parkerson,& Wal-
+for other studentsin the same class-
+sigmaproblem,wehaveviewed the
+berg, 1981).
+room (Brophy & Good, 1970.)
+task ofteaching as providing for
+It is very different in a one-to-one
+more equal treatmentof students.
+Improvement of Teaching
+tutoring situation where there is a
+We have been trying to give teach-
+Whenwecomparestudentlearn-
+constantfeedback andcorrective
+ersfeedbackontheirdifferential
+ing under conventional instruction
+process between the tutor and the
+treatmentof students.We attempt
+and tutoring we note that approxi-
+tutee.If the explanationis not
+toprovideteacherswith a mirror of
+mately20%of thestudentsunder
+understood by the tutee,the tutor
+what they arenowdoing and have
+conventional instruction do about as
+soonbecomes aware of it and ex-
+themdeveloptechniquesfor
+well as the tutored students.(See
+plains it further. There is much rein-
+equalizingtheirinteractionswith
+Figure 1). That is, tutoring probably
+forcementandencouragementin
+the students.Theseinclude such
+wouldnotenablethesetopstudents
+thetutoringsituation,and thetutee
+techniques as:(a)attempt to find
+todoanybetter thanthey already
+must be activelyparticipatingin the
+something positive and encouraging
+do under conventional instruction.
+learning if the tutoring process is to
+in each student's response, (b) find
+In contrast,about 80% of the stu-
+continue.In contrast,there is less
+ways of involving more of the
+dentsdorelativelypoorlyunder
+feedbackfromeachstudentinthe
+studentsinactiveengagementin
+conventional instruction as _com-
+group situation to the teacher—and
+the learning process，(c) secure
+pared with what they might do un-
+frequentlytheteacher getsmost of
+feedbackfrom a small random sam-
+June/July1984
+11
+
+===PAGE 10===
+pleofstudentstodeterminewhen
+ingthefrequencywithwhich the
+time for the students in the en-
+theycomprehendtheexplanations
+experimental teacherswereusing
+hanced cue + participation classes.
+and illustrations, and (d) find ways
+these ideas well or poorly. Similar-
+In terms offinalachievement,the
+of supplying additional clarification
+ly, he had students note the fre-
+average student in the enhanced
+and illustrations as needed.The ma-
+quency with which they were ac-
+cue and participation group was 1.5
+jor emphasis in thisworkwas not
+tively participating in the learning
+sigmahigher thanthe average stu-
+tochangetheteachers'methodsof
+and any problems theyhad withun-
+dent in the control classes. (The
+instruction,buttohavetheteacher
+derstanding theideasor explana-
+average student in the enhanced
+become more aware of the ways in
+tions.
+group was above 93% of the stu-
+whichheorshecould moredirectly
+In this research he compared stu-
+dents in the control classes.)(See
+teachto a cross section ofthe stu-
+dentlearning under conventional
+Figure 3.)Nordin (1979,1980) also
+dents at each class section.
+instructionandunderenhanced
+made use of the MLprocedures in
+The first of our studies on improv-
+cues (explanations)and participa
+other classes and found that they
+ing instruction was done by Nordin
+tion conditions. During the experi-
+worked even better than the en-
+(1979, 1980), who found ways of im-
+ment,observers noted thatthe stu-
+hanced cue + participation proce-
+proving the cues and explanations
+dentparticipation and theexplana-
+dures. Unfortunately,he did not use
+for students as well as increasing
+tions and directions were positive in
+theMLin combinationwith the en-
+the active participation of students.
+about57%oftheobservationsin
+hanced
+lcue+participation
+Hefound it helpful to meet fre-
+the control class as compared with
+methods.
+quentlywiththeteacherstoexplain
+about67%in the enhanced cue+
+In any case, Nordin (1979, 1980)
+theseideas aswellastoobservethe
+participation classes.Studentsin
+did demonstrate thatteachers could
+teachersandhelpthemdetermine
+thecontrolclassesnoted that the
+be taught ways to be more respon-
+when they still neededtoimprove
+cuesandparticipationwerepositive
+sivetomostofthestudentsinthe
+these qualitiesoftheinstruction.He
+forthemabout50%ofthetimeas
+class,secure increased participation
+also had independent observers not-
+comparedwithabout80%of the
+of the students,and insure that
+FIGURE3.Averagesummativeachievementscoresunderdifferentlearningconditions.Comparisonof
+tutoringstudies,masterylearning,andenhancedinstructionalmethods.
+100
+2
+SIGMA
+98%
+96%
+93%
+29
+90
+1.50
+1.7g
+84%
+84%
+1.9
+1.0
+80
+70
+EQUIVALENTS
+60
+50
+50%
+50%
+50%
++ MASTERY LEARNING
+PERCENTILE
+40
+30
+MASTERY LEARNING
+MASTERY LEARNING
+20
+CONVENTIONAL
+CONVENTIONAL
+CONVENTIONAL
+10
+C.P.R.
+NORDIN (1979)
+TENENBAUM (1982)
+TUTORING STUDIES
+ANANIA（1981）BURKE（1983)
+12
+Educational Researcher
+
+===PAGE 11===
+mostofthestudentsunderstood the
+securing overt as well ascovertpar-
+In these countries,subjects are
+explanationsandillustrationsthat
+ticipationofthestudentsinthe
+taught as methods of inquiry into
+the teacherprovided.Theobservers
+learning, seems to us to be an ex-
+the nature ofscience,mathematics,
+notedthatthestudentsinthe
+cellent approach.This may be in the
+the arts,and the social studies.The
+enhancedparticipationandcue
+form ofan observer's notesonwhat
+subjects are taught asmuchforthe
+classes were actively engaged in
+theteacher and students did,stu-
+ways of thinking they represent as
+learning (time ontask) about 75%
+dent observations of their own in-
+fortheirtraditional content.Much
+oftheclassroomtime,whereasthe
+teractionswiththeteaching
+of this learning makes use of obser-
+controlstudentswereactively
+(preferably anonymous, but coded
+vations,reflections on these obser-
+learning only about 57% of the time.
+as towhether the students are in
+vations,experimentationwithphe-
+In a later study，Tenenbaum
+the top third,middle third,or the
+nomena,and the use of first hand
+(1982) compared control groups,
+bottom third oftheclassinachieve-
+data and daily experiences,aswell
+ML groups, and Enhanced Cues,
+ment), such as their understanding
+as the use of primary printed
+Participation, and Reinforcement in
+of the cues and explanations,theex-
+sources.All of this is reflected in the
+combination with ML (CPR + ML).
+tentoftheirovert&covertpar-
+materials ofinstruction,thelearn-
+Tenenbaumstudiedthesethree
+ticipation,and the amount of rein-
+ing and teaching processes used,
+methods of teaching withrandom-
+forcementtheyaregetting.Per-
+and the questionsand problems
+ly assigned students in two differ-
+hapsavideo-tapeor audiotapere-
+usedinthequizzesandformative
+entcourses-sixthgradescience
+cordingoftheclasscouldservethe
+testing,as well as on the final sum-
+and ninth grade algebra.
+same purpose if the teacher is given
+mative examinations.
+Tenenbaum also used student ob-
+brief training on ways of summar-
+In sharp contrast with some of
+servation of their own classroom
+izing theclassroominteractionbe-
+these other countries,teachers in
+processes on cues,participation,
+tweentheteacherandthestudents
+the United States typically make
+andreinforcement.Hefoundthat
+in the class.
+use of textbooks that rarely pose
+under the CPR + ML,students
+Itis ourhope thatwhenteachers
+real problems.These textbooks em-
+respondedpositivelyabouttheir
+arehelpedtosecureamoreac-
+phasizespecificcontenttobe
+ownparticipationabout87%ofthe
+curate picture of their own teaching
+remembered and give students lit-
+timeascontrastedwith68%inthe
+methods and styles of interaction
+tle opportunityto discover underly-
+control classes.
+withtheir students,theywill bebet-
+ing concepts and principles and
+Theresultsofthisstudydemon-
+terabletoprovidefavorablelearn-
+evenless opportunityto attackreal
+stratedlargedifferencesbetween
+ing conditions for most of their stu-
+problemsintheenvironmentsin
+thethreemethodsof instruction
+dents.
+whichtheylive.Theteacher-made
+withthefinalachievementscores of
+tests(and standardized tests)are
+Improvement of Teaching of
+the CPR + ML group about 1.7
+largelytestsofrememberedinfor-
+theHigherMentalProcesses
+sigmas above the control students
+mation.After the sale ofover one
+(the average student in this group
+Althoughthereismuchofrote
+million copies of the Taxonomy of
+was above96%of thestudentsin
+learninginschoolsthroughthe
+EducationalObjectives-Cognitive
+the control group.)The average stu-
+world,in some of the national cur-
+Domain (Bloom,Engelhart,Furst,
+dent intheMLgroups was the
+riculum centers in different coun-
+Hill,& Krathwohl,1956) and over
+usual 1 sigma above the control stu-
+tries (e.g., Israel, Malaysia, South
+a quarter of a century of use of this
+dents. (See Figure 3).
+Korea)Ifind great emphasis on
+domain in preservice and in-service
+Webelievethatthisresearch
+problem-solving, application of prin-
+teacher training,itis estimated that
+makesitclearthatteachersinboth
+ciples,analytical skills,and creativi-
+over 90%of test questions that U.S.
+theNordinand Tenenbaumstudies
+ty.Such higher mental processes
+public school students are now ex-
+could(atleasttemporarily)change
+areemphasizedbecausethesecen-
+pected to answer deal with little
+their teachingmethodstoprovide
+tersbelievethattheyenablethestu-
+more than information. Our instruc-
+moreequaltreatmentofthestu-
+dent torelatehisorherlearning to
+tional material,our classroom
+dents in their classes.When this
+the many problems l
+heorshe
+teaching methods,and our testing
+moreequaltreatmentisprovided
+encountersin（
+day-to-dayliving.
+methodsrarelyrise above thelow-
+andsupplementedwiththeML
+Theseabilitiesare alsostressed
+estcategoryof theTaxonomy-
+feedbackandcorrectiveprocedures,
+becausetheyareretained and used
+knowledge.
+the average student approaches the
+longaftertheindividualhasforgot-
+In the tutoring studies reported
+level of learning found under tutor-
+tenthedetailedspecificsofthesub-
+at the beginning of this paper, it
+ing methods of instruction.
+ject matter taught in the schools.
+wasfoundthatthetutoredstu-
+Webelievethereare avarietyof
+These abilities areregarded as one
+dents’Higher Mental Process
+methods of giving feedback to
+setofessentialcharacteristicsneed-
+(HMP)achievement was 2.0sigma
+teachersontheextenttowhichthey
+ed to continuelearning and tocope
+above the controlstudents.(See
+areproviding equality of interaction
+with a rapidly changing world.
+Figure 4.)(The average tutored stu-
+withtheir students.The tactic of
+Somecurriculumcentersbelieve
+dentwas above98%of thecontrol
+providing a“mirror"to the teacher
+that thesehigher mental processes
+students on theHMP part of the
+of the ways in which he or she is
+areimportantbecause theymake
+summativeexamination.)It should
+providing cues and explanations,
+learning exciting
+gandconstantly
+benoted thatinthesestudieshigher
+appropriate reinforcement, and
+new and playful.
+mental processes as well as lower
+June/July 1984
+13
+
+===PAGE 12===
+100
+98%
+98%
+20
+96%
+2g
+1.7
+90%
+90
+88%
+1.30
+84%
+1.20
+79%
+10
+80
+73%
+.80
+.60
+70
+EQUIVALENTS
+60
+H.M.P. TEACHING + MASTERY LEARNING
+L.M.P. TEACHING + MASTERY LEARNING
+TEACHING + MASTERY LEARNING
+50%
+50%
+50%
+50%
+50
+TUTORING + MASTERY LEARNING
++ MASTERY LEARNING
+PERCENTILE
+40
+30
+MASTERY LEARNING
+L.M.P.TEACHING
+H.M.P. TEACHING
+MASTERY LEARNING
+L.M.P.TEACHING
+20
+CONVENTIONAL
+CONVENTIONAL
+10
+"'W'H
+C.P.R.
+LEVIN (1979)
+MEVARECH (1980)
+TENENBAUM (1982)
+TUTORING STUDIES
+BURKE (1983)
+FIGuRE4.Averagehighermentalprocessachievementunderdifferentlearningconditions.Comparison
+oftutoringstudies,masterylearning,andhighermentalprocessinstructionalmethods.
+mental process questions were in-
+learning experiences in which the
+Teaching+ML)was 1.3 sigma
+cluded intheformativetestsused
+students applied
+principles ina
+above the control group (L.M.P.
+inthefeedback-correctiveprocesses
+variety ofdifferentproblem situa-
+Teaching)
+taught
+primarilyby
+for both the ML and tutored groups.
+tions.Onthesummativeexamina-
+learning algorithms-a set of rules
+Again,the pointis that students can
+tions,the students were veryhigh
+andprocedures
+for solving par-
+learn the higher mental processes if
+ontheknowledge ofprinciples and
+ticularmathproblems(theaverage
+theybecomemore central in the
+facts and in their abilitytoapply the
+student in this experimental group
+teaching-learning process.
+principles in new problem situa-
+was above 90%of the control stu-
+Several studieshavebeenmadein
+tions.These experimental students
+dents).
+whichtheresearcherwasseekingto
+werecompared with a control group
+In all of these studies,attempts to
+improve the higher mental pro-
+thatwasonly
+taughttheprinciples
+improvehighermentalprocessesin-
+(butnottheir
+application).Onthe
+cluded group instruction emphasiz-
+cesses.
+We have already referred to the
+highermental
+processes，the
+eex-
+ing
+highermentalprocessesand
+Tenenbaum (1982) study, which em-
+perimental
+group
+was2sigma
+feedback-corrective
+eprocesses,
+phasized changingteacher-student
+abovethe controlstudents (the
+which also emphasized higher men-
+interaction.In this study,the Cue-
+averageexperimentalstudentwas
+tal processes. In addition, the tutor-
+Participation-Reinforcement+
+above98%ofthecontrol students)
+ingstudies included an instructional
+MasteryLearning studentgroup
+in the ability to apply the principles
+emphasis on bothhigher andlower
+was 1.7 sigmahigher than the con-
+tonewproblemsituations.
+mental processes,as well as the
+trol students on thehigher mental
+A third studybyMevarech(1980)
+feedback-correctiveprocesses,
+process part of the summative ex-
+wasdirecteda
+at
+improving
+the
+whichincludedbothhigher and
+amination.(The average CPR +
+highermental
+processes
+by
+em-
+lower mental processes. It was evi-
+MLstudentwas above96%of the
+phasizing heuristic problem solving
+dentin all ofthese studies thatin
+control students on thehigher men-
+and including
+higher and lower
+theformativefeedbackandcorrec-
+tal processes.) (See Figure 4.)
+mental process questions in the for-
+tive processes the students needed
+Anotherstudydone
+by
+Levin
+mativetesting andinthefeedback-
+andreceivedmorecorrectivehelp
+(1979) was directed to improving
+corrective processes.On the higher
+on the higher mental processes
+the higher mental processes byem-
+mental process part of thesum-
+questions and problems than they
+phasizingthemasteryofthelower
+mative tests, the group using the
+did on thelower mental process
+mental processes and providing
+heuristic methods + ML (HMP
+questions.
+14
+Educational Researcher
+
+===PAGE 13===
+Summary
+APPENDIX
+EffectSizeReferences
+The Anania (1982,1983)and
+Tutorial Instruction*
+Burke (1984) studies comparing stu-
+Anania,J.(1982).The effects of quality of instruction on the cognitive and
+dentlearningunderone-to-one
+affective learning of students (Doctoral dissertation, University of Chicago,
+tutoring,ML，and conventional
+1981).DissertationAbstractsInternational,42,4269A.
+group instruction began in1980.As
+Burke, A.J. (1984). Students' potential for learning_contrasted under tutorial
+theresultsoftheseseparatestudies
+and group approaches to instruction(Doctoral dissertation,University of
+atdifferentgradelevelsandindif-
+Chicago,1983).Dissertation Abstracts International,44,2025A.
+ferent school subjectsbegan to
+Reinforcement
+emerge, we were astonished at the
+Lysakowski, R.S.,& Walberg, H.J. (1981). Classroom reinforcement: A quan-
+consistency of thefindings as well
+titative synthesis.Journal of Educational Research,75,69-77.
+as thegreatdifferencesinstudent
+Feedback-Corrective, Cues & Explanations, and Student Classroom
+cognitiveachievement,attitudes,
+Participation
+andacademicself-conceptunder
+Lysakowski, R.S., & Walberg, H.J. (1982). Instructional effects of cues, par-
+tutoring as compared with the
+ticipation,and correctivefeedback:A quantitative synthesis.American
+EducationalResearchJournal,19,559-578.
+group methods of instruction.
+During the past 4 years, the grad-
+Student Time on Task(in the classroom)
+uate students in my seminars at the
+Frederick,W.C.,& Walberg, H.J. (1980). Learning as a function of time.
+University of Chicago andNorth-
+JournalofEducationalResearch,73,183-194.
+westernUniversity considered vari-
+ImprovedReading/StudySkills
+ousapproachestothesearchfor
+Pflaum,S.W.,Walberg, H.J.,Karegianes,M.L.,& Rasher, S.(1980).
+Readinginstruction:A quantitative synthesis.Educational Researcher,
+groupmethods of instruction that
+9,12-18.
+mightbe aseffective asone-to-one
+Cooperative Learning
+tutoring. This paper reports on the
+Slavin, R.E. (1980). Cooperative learning. Review of Educational Research,
+researchstudiesthese students
+50,315-342.
+havecompleted,thestudiesthatare
+Home Work (graded) and Home Work (assigned)
+still in process,and some of the
+Paschal, R., Weinstein, T., & Walberg, H.J. (in press). Effects of homework:
+otherideasweexploredinthese
+A quantitativesynthesis.JournalofEducationalResearch.
+seminars.
+Although all of us at first thought
+ClassroomMorale
+Haertel, G.D., Walberg, H.J., & Haertel, E.H. (1981). Social-psychological
+it was an impossible task, we did
+environments andlearning:Aquantitative synthesis.BritishEducational
+agree that if we succeeded in find-
+ResearchJournal,7,27-36.
+ing one solution,there would soon
+Initial Cognitive Prerequisites*
+be a great many solutions. In this
+Leyton,F.S.(1983). The extent to which group instruction supplemented
+paper,I report on six solutions to
+by mastery of the initial cognitive prerequisites approximates the learn-
+the 2 sigma problem.In spite of the
+ing effectiveness of one-to-one tutorial instruction (Doctoral dissertation,
+difficulties, our graduate students
+University of Chicago,1983).Dissertation AbstractsInternational,44,
+found the problem to be very in-
+974A.
+triguingbecausethegoalwasso
+HomeEnvironmentIntervention(parental educationalprogram)
+clear and specific-find methods of
+Iverson, B.K., & Walberg, H.J. (1982). Home environment and learning:
+A quantitative synthesis.Journal ofExperimentalEducation,50,144-151.
+to-one tutoring.
+Peer & Cross-Age Remedial Tutoring
+Early in the work,it became evi-
+Cohen,P.A.,Kulik,J.A.,& Kulik,C.C.(1982).Educational outcomes of
+dent that more than group instruc-
+tutoring:Ameta-analysisoffindings.AmericanEducationalResearch
+tionintheschoolhadtobeconsid-
+Journal,19,237-248.
+ered.We also needed to find ways
+Higher Order Questions
+of improving the students' learning
+Redfield,D.L.,& Rousseau,E.W.(1981). Meta-analysis of experimental
+processes, the curriculum and in-
+researchonteacherquestioningbehavior.ReviewofEducationalResearch,
+structional materials,as well as the
+51,235-245.
+home environmental support of the
+New Science & Math Curricula and Teacher Expectancy
+students’school learning.This
+Walberg,H.J. (1984). Improving the productivity of America's schools.
+paper is only_ a preliminary report
+Educational Leadership,41,8,19-27.
+on what has been accomplished to
+Peer GroupInfluence
+date,butitshouldbeevidentthat
+Ide, J., Haertel, G.D., Parkerson, J.A.,& Walberg, H.J. (1981). Peer-group
+much can nowbe donetoimprove
+influences onlearning:Aquantitativesynthesis.JournalofEducational
+studentlearningintheschools.
+Psychology,73,472-484.
+However,the search is far from
+Advance Organizers
+complete.Welookforadditional
+Luiten, J.,Ames,W.,& Ackerson, G.(1980).A meta-analysis of the effects
+solutionstothe2sigmaproblemto
+of advance organizers on learning and retention.American Educational
+be reported in thenextfewyears.
+ResearchJournal,17,211-218.
+I hope some of the readers of this
+articlewill alsofind this problem
+challenging.
+*noteffect size studies
+June/July 1984
+15
+
+===PAGE 14===
+Notes
+Dave,R.H.(1963).The identification
+Nordin,A.B. (1980). Improving learn-
+1In giving the percentile equivalent
+andmeasurementofenvironment
+ing:An experiment in rural primary
+process variables that are related to
+schoolsin Malaysia.Evaluationin
+wemakeuseofthenormalcurvedis-
+educationalachievement.(Unpub-
+Education:AnInternationalReview
+tribution.Thecontrol classdistributions
+lished doctoral dissertation, Univer-
+were approximately normal,although
+Series,4,2,143-263.
+the mastery learning and tutoring
+sity of Chicago).
+Pflaum,S.W.,Walberg, H.J.,Kare-
+groups were highly skewed.
+Dolan,L.J. (1980). The affective cor-
+gianes,M.L.,& Rasher,S.(1980).
+2Meanexperimental-Meancontrol
+relatesof home concern and support,
+Reading instruction:A quantitative
+instructional quality,and achieve-
+synthesis.Educational Researcher, 9,
+standarddeviationofthecontrol
+ment.(Unpublished doctoral disserta-
+12-18.
+Mex-Mc
+tion, University of Chicago).
+Slavin,R.E.(1980).Cooperative Learn-
+ing.Review ofEducationalResearch,
+Ide, J., Haertel, G.D., Parkerson, J.A.,
+& Walberg, H.J. (1981). Peer group
+50, 315-342.
+3When questionnaires rather than in-
+terviewsandobservationshavebeen
+influences on learning: A quantitative
+Tenenbaum,G.(1982).A method of
+used,the correlations are somewhat
+synthesis.JournalofEducational
+group instruction which is as effective
+lower,withtheaveragebeingbetween
+Psychology,73,472-484.
+asone-to-onetutorialinstruction.
++.45 and +.55.
+(Doctoral dissertation, University of
+Iverson, B.K.,& Walberg,H.J. (1982).
+Chicago,1982).Dissertation Ab-
+Home environment and learning:A
+stractsInternational,43,1822A.
+quantitative synthesis.Journal ofEc-
+perimental Education,50,144-151.
+Walberg,H.J.(1984).Improving the
+productivityofAmerica'sschools.
+References
+Janhom,S.(1983).Educating parents
+Educational Leadership,41,8,19-27.
+Anania, J. (1982). The effects of quali-
+toeducate their children.(Unpub-
+lished doctoral dissertation,Univer-
+Wolf,R.M.(1964).The identification
+ty ofinstructionon the cognitive and
+sity of Chicago).
+andmeasurementofhomeenviron-
+affectivelearningofstudents.(Doc-
+mentalprocessvariables that are
+toral dissertation,University of Chi-
+Kalinowski, A.,& Sloane,K.(1981). The
+related to intelligence.(Unpublished
+cago,1981).DissertationAbstracts
+homeenvironmentandschool
+doctoral dissertation,University of
+International,42,4269A.
+achievement.StudiesinEducational
+Chicago).
+Anania, J. (1983).“"The influence of in-
+Evaluation,7,85-96.
+Wolf, R.M.(1966). The Measurement of
+structionalconditions on student
+Environments. In A.Anastasi (Ed.),
+learning and achievement."Evalua-
+Levin, T. (1979). Instruction which en-
+TestingProblemsinPerspective.
+tioninEducation:AnInternational
+ablesstudentstodevelophighermen-
+Review Series, 7,1,1-92.
+Washington D.C.:American Council
+tal processes.Evaluation inEduca-
+on Education.
+tion:AnInternationalReviewSeries,
+Ausubel, D.(1960). The use of advanced
+3,3,173-220.
+organizers in the learning and reten-
+tion of meaningful verbal material.
+Leyton, F.S.(1983). The extent to
+CARING
+JournalofEducationalPsychology,
+which groupinstruction supplement-
+51,267-272.
+ed bymastery of theinitial cognitive
+A Feminine Approach to
+Bloom, B.S. (1980). The new direction
+prerequisites approximates thelearn-
+EthicsandMoral
+in educational research:alterablevari-
+ing effectiveness of one-to-one tu-
+Education
+ables.Phi Delta Kappan,61，6,
+torial methods. (Doctoral dissertation,
+University of Chicago, 1983).Disser-
+by Nel Noddings
+382-385.
+tation Abstracts International,44,
+"Noddings is chiefly concerned
+Bloom, B.S., Engelhart, M.D.,Furst,
+974A.
+withreintroducingmoral educa-
+E.J., Hill, W.H.,& Krathwohl, D.R.
+tionintoourschools.Tothisend,
+(1956).TaxonomyofEducational Ob-
+Luiten, J.,Ames,W.,& Ackerson, G.
+shewouldbothalterstructures
+jectives:Handbook I,Cognitive Do-
+(1980).A meta-analysis of the effects
+and encourage dialogue,prac-
+main. New York: Longman.
+of advance organizers on learning and
+tice，andconfirmationinservice
+of the ethical ideal....A timely,
+retention.AmericanEducational
+Bronfenbrenner, U.(1974). Is Early In-
+accessibleelaborationofa
+ResearchJournal,17,211-218.
+female ethic,withramifications
+terventionEffective?InH.J.Leich-
+ter,(Ed.),The Family as Educator.
+both personal and political.
+Marjoribanks,K.(1974).Environments
+--KirkusReviews
+New York: Teachers College Press.
+for Learning.London:National Foun-
+"An excellent example of the
+dationforEducationalResearch.
+Brophy,J.E.，& Good,T.L.(1970).
+new humanistic-feminist scholar-
+ship.Ofinteresttoall who are
+Teachers'communication of differen-
+Mevarech,Z.R.(1980).The role of
+concernedwithhumane
+tial expectations forchildren's class-
+teaching-learningstrategies andfeed-
+behavior."--Library Journal
+roomperformance:Somebehavioral
+back-correctiveprocedures in devel-
+$15.95at bookstores
+data.JournalofEducational
+opinghigher cognitive achievement.
+Psychology,61,365-374.
+(Unpublisheddoctoraldissertation,
+University of
+University of Chicago).
+Burke,A.J.(1984).Students' potential
+California
+forlearningcontrasted under tutorial
+Nordin,A.B.(1979).The effects of dif-
+and group approaches to instruction.
+ferentqualitiesofinstructionon
+Press
+(Doctoral dissertation,University of
+selectedcognitive,affective,and time
+Chicago,1983).Dissertation Ab-
+variables.(Unpublished doctoral dis-
+Berkeley 94720
+stractsInternational,44,2025A.
+sertation, University of Chicago).
+16
+Educational Researcher
+
+===PAGE 15===
+http://www.jstor.org
+LINKEDCITATIONS
+- Page l of 1 -
+STOR
+?
+Youhave printed thefollowingarticle:
+The 2 Sigma Problem: The Search for Methods of Group Instruction as Effective as
+One-to-One Tutoring
+Benjamin S. Bloom
+Educational Researcher, Vol. 13, No. 6. (Jun. - Jul., 1984), pp. 4-16.
+Stable URL:
+http://links.jstor.0rg/sici?sici=0013-189X%28198406%2F07%2913%3A6%3C4%3AT2SPTS%3E2.0.CO%3B2-3
+Thisarticlereferencesthefollowinglinkedcitations.Ifyouaretryingtoaccessarticlesfrom an
+off-campus location, you may be required to first logon via your library web site to access JSToR. Please
+visit yourlibrary'swebsiteorcontacta librariantolearn aboutoptionsforremoteaccess toJSToR.
+References
+A Meta-Analysis of the Effects of Advance Organizers on Learning and Retention
+John Luiten; Wilbur Ames; Gary Ackerson
+American Educational Research Journal, Vol. 17, No. 2. (Summer, 1980), pp. 211-218
+Stable URL:
+http://links.jstor.org/sici?sici=0002-8312%28198022%2917%3A2%3C211%3AAMOTEO%3E2.0.CO%3B2-Q
+Reading Instruction: A Quantitative Analysis
+Susanna W. Pflaum; Herbert J. Walberg; Myra L. Karegianes; Sue P. Rasher
+Educational Researcher, Vol. 9, No. 7. (Jul. - Aug., 1980), pp. 12-18.
+Stable URL:
+http://links.jst0r.0rg/sici?sici=0013-189X%28198007%2F08%299%3A7%3C12%3ARIAQA%3E2.0.CO%3B2-9
+CooperativeLearning
+Robert E. Slavin
+Review of Educational Research, Vol. 50, No. 2. (Summer, 1980), pp. 315-342.
+Stable URL:
+http://links.jst0r.0rg/sici?sici=0034-6543%28198022%2950%3A2%3C315%3ACL%3E2.0.CO%3B2-E

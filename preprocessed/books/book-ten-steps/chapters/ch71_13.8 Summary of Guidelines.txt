@@ -1,0 +1,108 @@
+Step 10: Design Part-Task Practice  273
+class, indicating that part-task practice in the use of Boolean operators starts
+parallel to a learning task for which it is relevant. Part-task practice continues
+until learners reach the standards for acceptable performance. See Appen-
+dix 2 for the complete training blueprint.
+13.8  Summary of Guidelines
+•
+If you are considering using part-task practice for recurrent aspects of a
+complex skill, then only apply part-task practice if a very high level of
+automaticity is required and/or if the recurrent skill is critical, enables
+performance of many other skills, or is simultaneously performed with
+many other skills.
+•
+If you design part-task practice, then use conventional practice items in
+a process of overlearning as quickly as possible.
+•
+If you design part-task practice for a recurrent skill that is error-prone
+or easily confused with other skills, then consider using edit items, rec-
+ognize items, and training wheels; in these cases, first provide support
+through recognize or edit items and/or through training wheels and
+then quickly fade the support as learners acquire more expertise.
+•
+If you design part-task practice, then ensure that the whole set of prac-
+tice items used is divergent; the items must be representative for all situ-
+ations that can be handled with the procedure or the set of IF-THEN
+rules.
+•
+If you design part-task practice for procedures with many steps/­decisions
+or large sets of rules, then apply part-task sequencing techniques such as
+segmentation, simplification, and fractionation; these techniques apply a
+forward-chaining approach and yield low contextual interference (which
+is the opposite of sequencing techniques for learning tasks!).
+•
+If you design procedural information to be presented during part-task
+practice, then (a) provide demonstrations that focus the learners’ atten-
+tion on difficult or dangerous actions, (b) apply contingent, step-by-step
+tutoring, and (c) use a model-tracing paradigm to give immediate cor-
+rective feedback.
+•
+If you design part-task practice for overlearning, then change perfor-
+mance criteria from accuracy, via accuracy plus speed, to accuracy plus
+speed plus time-sharing; if applicable, compress simulated time with a
+factor 10 to 100 and distribute practice sessions over time.
+•
+If you design part-task practice, then consider using drill-and-practice
+computer-based training programs or part-task trainers to increase the
+fluency of whole-task performance.
+•
+If you include part-task practice in a training blueprint, then intermix
+part-task practice for a selected recurrent skill with the work on whole
+learning tasks and, if applicable, with part-task practice on other recur-
+rent skills.
+
+274  Step 10: Design Part-Task Practice
+Glossary Terms
+Attention focusing; Component fluency hypothesis; Divergence of practice
+items; Fractionation; Intermixed training; Matching; Model tracing; Multiple
+representations; Overlearning; Practice item; Segmentation; Simplification;
+Subgoaling; Training wheels approach
+
+Chapter 14
+Domain-General Skills
+
+276  Domain-General Skills
+The Ten Steps focuses in the first place on training domain-specific com-
+plex skills or professional competencies. Yet training programs based on
+the Ten Steps also provide good opportunities for the training of domain-­
+general skills, that is, skills not bound to one particular domain. We encoun-
+tered one example in Step 3, the sequencing of learning tasks. In on-demand
+education, self-directed learners can then select learning tasks that best fit
+their needs, yielding individualized learning trajectories based on the results
+of frequent (self)-assessments. Thus, task selection is a domain-general self-
+directed learning skill that can be well trained in programs based on the
+Ten Steps, provided that the learner is given a certain amount of freedom
+to select learning tasks and is also capable of effectively using that freedom.
+The aim of this chapter is to discuss the training of domain-general skills in
+programs based on the Ten Steps, including self-regulated learning skills, self-
+directed learning skills (in addition to task-selection skills, also information
+literacy skills and deliberate practice skills), and other so-called 21st-century
+skills (which actually are not specific to the 21st century!).
+Although domain-general skills are not ‘bound’ to one particular domain,
+they must always be trained in one or more domains. When learners select
+learning tasks, these tasks concern learning in a particular domain; when
+learners regulate their learning, they regulate their acquisition of knowl-
+edge, skills, and attitudes in a particular domain, and when learners search
+for necessary learning resources, these resources contain information about
+a particular domain. Thus, domain-general skills must always be trained in a
+learning program directed at the development of domain-specific complex
+skills, but this program should be purposefully designed such that it also
+allows for practicing the domain-general skills. Task selection can only be
+practiced in a program in which learners can select their own learning tasks,
+information literacy skills can only be trained in a program in which learners
+can search for their own learning resources, collaboration skills can only be
+trained in a program in which learners can collaborate with others, and so
+forth. This is a strict requirement, because attempts to teach domain-general
+skills outside of domains consistently fail (Tricot & Sweller, 2014)
+The structure of this chapter is as follows. Section 1 describes the mecha-
+nisms underlying self-regulated and self-directed learning and the implica-
+tions for their teaching. The following sections discuss the training of two
+important self-directed learning skills: information literacy skills in section 2
+and deliberate practice skills in section 3. The focus is on how to inter-
+twine the training of domain-specific skills with the training of self-directed
+learning skills. Section 4 discusses the popular term 21st-century skills. They
+include learning skills and literacy skills, which are in the focus of this chap-
+ter, but also thinking skills and social skills. In the Ten Steps, intertwining the
+training of domain-specific skills and the training of domain-general skills,
+such as 21st-century skills, always follows the same approach. The chapter
+ends with a brief summary.

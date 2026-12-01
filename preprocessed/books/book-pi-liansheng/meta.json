@@ -1,0 +1,190 @@
+{
+ "book_id": "book-pi-liansheng",
+ "title": "教学设计 (皮连生主编)",
+ "source_file": "教学设计 (皮连生主编, 皮连生主编 , 王小朋, 胡谊副主编, 皮连生, 王小朋, 胡谊) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+ "format": "pdf",
+ "pages": 643,
+ "mean_chars_per_page_mid": 0.0,
+ "text_layer": false,
+ "toc_entries": 0,
+ "chapters": [
+  {
+   "seq": 1,
+   "title": "pages 1-30",
+   "start_page": 1,
+   "end_page": 30,
+   "file": "chapters/part01_pages0001-0030.txt",
+   "chars": 0
+  },
+  {
+   "seq": 2,
+   "title": "pages 31-60",
+   "start_page": 31,
+   "end_page": 60,
+   "file": "chapters/part02_pages0031-0060.txt",
+   "chars": 0
+  },
+  {
+   "seq": 3,
+   "title": "pages 61-90",
+   "start_page": 61,
+   "end_page": 90,
+   "file": "chapters/part03_pages0061-0090.txt",
+   "chars": 0
+  },
+  {
+   "seq": 4,
+   "title": "pages 91-120",
+   "start_page": 91,
+   "end_page": 120,
+   "file": "chapters/part04_pages0091-0120.txt",
+   "chars": 0
+  },
+  {
+   "seq": 5,
+   "title": "pages 121-150",
+   "start_page": 121,
+   "end_page": 150,
+   "file": "chapters/part05_pages0121-0150.txt",
+   "chars": 0
+  },
+  {
+   "seq": 6,
+   "title": "pages 151-180",
+   "start_page": 151,
+   "end_page": 180,
+   "file": "chapters/part06_pages0151-0180.txt",
+   "chars": 0
+  },
+  {
+   "seq": 7,
+   "title": "pages 181-210",
+   "start_page": 181,
+   "end_page": 210,
+   "file": "chapters/part07_pages0181-0210.txt",
+   "chars": 0
+  },
+  {
+   "seq": 8,
+   "title": "pages 211-240",
+   "start_page": 211,
+   "end_page": 240,
+   "file": "chapters/part08_pages0211-0240.txt",
+   "chars": 0
+  },
+  {
+   "seq": 9,
+   "title": "pages 241-270",
+   "start_page": 241,
+   "end_page": 270,
+   "file": "chapters/part09_pages0241-0270.txt",
+   "chars": 0
+  },
+  {
+   "seq": 10,
+   "title": "pages 271-300",
+   "start_page": 271,
+   "end_page": 300,
+   "file": "chapters/part10_pages0271-0300.txt",
+   "chars": 0
+  },
+  {
+   "seq": 11,
+   "title": "pages 301-330",
+   "start_page": 301,
+   "end_page": 330,
+   "file": "chapters/part11_pages0301-0330.txt",
+   "chars": 0
+  },
+  {
+   "seq": 12,
+   "title": "pages 331-360",
+   "start_page": 331,
+   "end_page": 360,
+   "file": "chapters/part12_pages0331-0360.txt",
+   "chars": 0
+  },
+  {
+   "seq": 13,
+   "title": "pages 361-390",
+   "start_page": 361,
+   "end_page": 390,
+   "file": "chapters/part13_pages0361-0390.txt",
+   "chars": 0
+  },
+  {
+   "seq": 14,
+   "title": "pages 391-420",
+   "start_page": 391,
+   "end_page": 420,
+   "file": "chapters/part14_pages0391-0420.txt",
+   "chars": 0
+  },
+  {
+   "seq": 15,
+   "title": "pages 421-450",
+   "start_page": 421,
+   "end_page": 450,
+   "file": "chapters/part15_pages0421-0450.txt",
+   "chars": 0
+  },
+  {
+   "seq": 16,
+   "title": "pages 451-480",
+   "start_page": 451,
+   "end_page": 480,
+   "file": "chapters/part16_pages0451-0480.txt",
+   "chars": 0
+  },
+  {
+   "seq": 17,
+   "title": "pages 481-510",
+   "start_page": 481,
+   "end_page": 510,
+   "file": "chapters/part17_pages0481-0510.txt",
+   "chars": 0
+  },
+  {
+   "seq": 18,
+   "title": "pages 511-540",
+   "start_page": 511,
+   "end_page": 540,
+   "file": "chapters/part18_pages0511-0540.txt",
+   "chars": 0
+  },
+  {
+   "seq": 19,
+   "title": "pages 541-570",
+   "start_page": 541,
+   "end_page": 570,
+   "file": "chapters/part19_pages0541-0570.txt",
+   "chars": 0
+  },
+  {
+   "seq": 20,
+   "title": "pages 571-600",
+   "start_page": 571,
+   "end_page": 600,
+   "file": "chapters/part20_pages0571-0600.txt",
+   "chars": 0
+  },
+  {
+   "seq": 21,
+   "title": "pages 601-630",
+   "start_page": 601,
+   "end_page": 630,
+   "file": "chapters/part21_pages0601-0630.txt",
+   "chars": 0
+  },
+  {
+   "seq": 22,
+   "title": "pages 631-643",
+   "start_page": 631,
+   "end_page": 643,
+   "file": "chapters/part22_pages0631-0643.txt",
+   "chars": 1496
+  }
+ ],
+ "total_chars": 1496,
+ "status": "SCANNED?"
+}

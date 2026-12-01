@@ -1,0 +1,455 @@
+182  Step 6: Analyze Mental Models
+What we know determines what we see and not the other way around
+(Kirschner, 1992, 2009). A geologist walking in the mountains of France
+will see geological periods and rock formations. A bicyclist in those same
+mountains will see gear ratios and climbing percentages. Each of them see
+the same thing (in terms of their sensory perception) but interpret what
+they see in very different ways (in terms of how they interpret what they
+see). In this respect, we say that these two people have very different mental
+models.
+Mental models help task performers understand a task domain, reason
+in this domain, and give explanations and make predictions (Van Merriën-
+boer, Seel, & Kirschner, 2002). This chapter focuses on the analysis of mental
+models that represent how a domain is organized. The result of such an
+analysis is a domain model, which can take the form of a conceptual model
+(What is this?), a causal model (How does this work?), and a structural model
+(How is this built?). Mental models specify how competent task performers
+mentally organize a domain in such a way that they can reason about it to
+support their problem solving and decision making. Quite often, exten-
+sive descriptions of relevant domain models are already available in existing
+instructional materials, study books, and other documents. If this is the case,
+then there is no need to perform the activities described in this chapter. In
+all other cases, the analysis of mental models is important to refine a chosen
+sequence of task classes and, in particular, to design an important part of the
+supportive information.
+The structure of this chapter is as follows. Section 1 discusses the specifi-
+cation of domain models, including the identification of conceptual, struc-
+tural, and causal models. In section  2, the empirical analysis of intuitive
+mental models is briefly discussed because the existence of such models
+may interfere with the learner’s construction of more effective and scien-
+tific models. Section 3 discusses the use of domain models for the design
+process. Domain models are helpful for refining a sequence of task classes
+and for designing an important part of the supportive information. For both
+activities, the existence of intuitive mental models may affect the selection of
+instructional methods. To conclude, the analysis of mental models is briefly
+compared with the analysis of cognitive strategies and the main guidelines
+are presented.
+9.1  Specify Domain Models
+Domain models are defined as rich descriptions of how the world is organ-
+ized in a particular task domain. They allow the interconnection of facts and
+concepts through the definition of meaningful relationships. This process
+often results in highly complex networks representing rich cognitive sche-
+mas that enable learners to interpret unfamiliar situations in terms of their
+
+Step 6: Analyze Mental Models  183
+general knowledge, or ‘understand new things.’ For the design of instruction,
+the analysis of mental models into domain models:
+1. Helps refine a sequence of task classes; for example, by identifying a pro-
+gression from simple toward more complicated mental models underly-
+ing the performance of increasingly more complex learning tasks (see
+Section 6.1).
+2. Provides the basis for developing an important part of the supportive
+information for each task class (see Section 7.1).
+The analysis of mental models will typically be based on extensive docu-
+ment study and interviewing competent task performers who explain which
+models they use when working in a particular domain (e.g., talking about
+the domain, classifying and analyzing things, giving explanations, making
+predictions). As for the analysis of cognitive strategies in Step 5 (analyze cog-
+nitive strategies), the analysis of mental models naturally follows the analyti-
+cal activities described in Step 2 (design performance assessments), especially
+skill decomposition and the formulation and classification of performance
+objectives (Sections 5.1 to 5.3). In Step 2, the main question to be answered
+was: What are the constituent skills or subcompetencies necessary to per-
+form real-life tasks? The resulting documents may help the analyst properly
+prepare document study and expert interviews for the follow-up analyses as
+described in the current chapter. Now, the main question to be answered is:
+What do learners need to know in order to perform the nonroutine aspects of
+real-life tasks? The constituent skills and associated performance objectives
+that were classified in Step 2 as being nonrecurrent provide a good starting
+point for the analysis of mental models (cf. Table 5.2).
+For many professional and scientific fields, domain models are already
+extensively described in available study books, reports, articles, and other
+documents. If that is the case for you, then there is no need to perform
+Step 6. Yet, especially in advanced domains, learners may need to be prepared
+for completely new jobs or tasks and/or for dealing with completely new
+tools or machinery. If, on the other hand, this is the case, then interview-
+ing experts or pioneers in the task domain is necessary to develop relevant
+domain models, for the simple reason that written documentation is not yet
+available. In order to keep the analysis process manageable, it best progresses
+from analyzing the mental models that underlie the performance of simple
+tasks from early task classes to analyzing the mental models that underlie the
+performance of more complex tasks from later task classes. Having done this,
+the analyst then confronts a task performer with relatively simple tasks and
+assists her/him in describing a mental model helpful to performing those
+tasks. This process is repeated for each new task class with tasks at increas-
+ingly higher levels of complexity.
+
+184  Step 6: Analyze Mental Models
+At each level of task complexity, the analysis of mental models is an associ-
+ative process. The analyst establishes meaningful relationships or associations
+between facts and/or concepts that could possibly be helpful in carrying out
+the problem-solving, reasoning, and decision-making aspects of the task at
+the given level of complexity—but this is not necessarily true. Simply said, this
+reflects the commonly held belief that “the more you know about a domain
+and more or less related domains, the more likely it is that you will be
+able to effectively solve problems or carry out tasks in this domain.” A great
+risk here is to proceed with the associative analysis process for too long. In
+a sense, everything is related to everything, and thus an analyst can build
+seemingly endless networks of interrelated pieces of knowledge. Therefore,
+new relationships must not be added if a competent task performer cannot
+clearly explain why newly associated facts or concepts improve her or his
+performance.
+However, this is certainly not an easy decision to make. For instance,
+should students in information science know how a computer works in
+order to program a computer, and if so, then to what extent? Should students
+of art know about the chemistry of oil paints in order to be able to paint, and
+if so, how much should they know? Should students in educational technol-
+ogy know how people learn in order to produce an effective and efficient
+instructional design, and if so, to what level of specificity should they know
+this? When is enough, enough? The number of different types of relation-
+ships that can be distinguished in domain models is theoretically unlimited.
+According to the prominent types of relationships, the earlier discussed three
+basic kinds of models may be distinguished: Conceptual models, structural
+models, and causal models.
+Identify Conceptual Models
+The basic elements in conceptual models are concepts, which represent a class
+of objects, events, or other entities by their characteristic features (also
+called attributes or properties). A concept can be viewed as a node with links
+to propositions or ‘facts’ that enumerate the features of the concept (see
+Step 9—analyze prerequisite knowledge—in Chapter 12). Concepts enable
+one to identify or classify concrete things as belonging to a particular class.
+Most words in a language identify concepts, and most concepts are arbitrary,
+meaning that things can be grouped or classified in many different ways. For
+instance, a computer can be classified according to its nature (‘notebook’),
+color (‘black’), processor (‘Intel Core i7’), operating system (‘Windows 10’),
+and so on. However, in a particular task domain, some concepts are more
+useful for performing a task than others. Obviously, classifying computers by
+their color is not very useful to a service engineer, while classifying them by
+type of processor is. But for an interior designer, classifying them by color
+makes sense.
+
+Step 6: Analyze Mental Models  185
+Conceptual models interrelate concepts with each other. They allow one
+to answer the basic question: What is this? Conceptual models are particu-
+larly important for carrying out tasks that have to do with categorization,
+description, and qualitative reasoning because they allow the person carry-
+ing out the task to compare things with each other, analyze things in their
+parts or kinds, search for examples and analogies, and so on.
+There are many different types of relationships that can be used in con-
+structing a conceptual model. A particularly important relationship is the
+kind-of relationship, which indicates that a particular concept is a member
+of another more abstract or more general concept. For instance, both the
+concepts ‘chair’ and ‘table’ have a kind-of relationship with the concept ‘fur-
+niture’ because they both belong to this same general class. Kind-of relation-
+ships are often used to define a hierarchy of concepts called taxonomy. In
+a taxonomy, concepts that are more abstract, more general, or more inclu-
+sive are called superordinate, concepts at the same level of abstraction, gen-
+eralization, or inclusiveness are called coordinate, and concepts that are more
+concrete, more specific, or less inclusive are called subordinate. Superordi-
+nate concepts provide a context for discussing ideas lower in the hierarchy;
+coordinate concepts provide a basis for comparing and contrasting ideas;
+and subordinate concepts provide a basis for analyzing an idea in its kinds.
+Table 9.1 provides examples of superordinate, coordinate, and subordinate
+kind-of relations between concepts.
+Table 9.1 
+Examples of superordinate, coordinate, and subordinate kind-of
+relationships (taxonomy) and part-of relationships (partonomy).
+Kind-of relationships
+Part-of relationships
+Superordinate
+Provide context
+• 
+The concept ‘animal’ is
+superordinate to the
+concept ‘mammal’
+• 
+The concept ‘nonfiction’
+is superordinate to the
+concept ‘cookbook’
+• 
+The concept ‘body’ is
+superordinate to the
+concept ‘organ’
+• 
+The concept ‘book’ is
+superordinate to the
+concept ‘chapter’
+Coordinate
+Compare & contrast
+• 
+The concept ‘mammal’
+is coordinate to the
+concept ‘bird’
+• 
+The concept ‘study book’
+is coordinate to the
+concept ‘travel guide’
+• 
+The concept ‘stomach’
+is coordinate to the
+concept ‘heart’
+• 
+The concept ‘chapter’
+is coordinate to the
+concept ‘preface’
+Subordinate
+Analyze
+• 
+The concept ‘human’
+is subordinate to the
+concept ‘mammal’
+• 
+The concept ‘self-study
+guide’ is subordinate to
+the concept ‘study book’
+• 
+The concept ‘chamber’
+is subordinate to the
+concept ‘heart’
+• 
+The concept ‘paragraph’
+is subordinate to the
+concept ‘chapter’
+
+186  Step 6: Analyze Mental Models
+Another important association is the part-of relationship, which indicates
+that a particular concept is part of another concept. The concepts ‘keyboard’
+and ‘monitor,’ for example, have a part-of relationship with the concept
+‘desktop computer’ because they are both part of a desktop computer. Part-
+of relationships are often used to define a hierarchy of concepts that is called
+partonomy. The right column of Table 9.1 provides some examples of super-
+ordinate, coordinate, and subordinate part-of relationships between concepts.
+Taxonomies and partonomies are examples of hierarchically ordered con-
+ceptual models. Alternatively, each concept in heterarchical models may have
+relationships with one or more other concepts, yielding network-like struc-
+tures. A heterarchical model in which the relationships are not labeled is
+called a concept map. In such a map, specified relationships mean nothing
+more than ‘concept A is in some way related to concept B,’, ‘concept A is
+associated with concept B,’ or ‘concept A has something to do with concept B.’
+Sometimes, a distinction is made between unidirectional relationships (indi-
+cated by an arrow from concept A to concept B) and bidirectional rela-
+tionships (indicated by either a line without an arrowhead or a line with a
+double-headed arrow between the concepts A and B). Figure 9.1 provides
+an example of a concept map indicating relationships between concepts that
+may help to reason about the pros and cons of vegetarianism.
+Figure 9.1  Example of a concept map.
+
+Step 6: Analyze Mental Models  187
+One problem with the unlabeled relationships in a concept map is that
+their meaning may be misinterpreted or remain obscure. An alternative is a
+semantic network (see Figure 9.2), which may be seen as a concept map in
+which the relationships or links are explicitly labeled.
+In addition to the kind-of and part-of relationships discussed, other mean-
+ingful relationships that may be used to label the links in a semantic network
+include:
+•
+Experiential relationship, which connects a new concept to a concrete
+example which is already familiar to the learners: a ‘car alternator’ exem-
+plifies the concept ‘generator.’
+•
+Analogical relationship, which connects a new concept to a similar, famil-
+iar concept outside of the task domain: the ‘human heart’ is said to be
+similar to an ‘HS pump.’
+•
+Prerequisite relationship, which connects a new concept to another, famil-
+iar concept that enables the understanding of that new concept: under-
+standing the concept ‘prime number’ is enabled by understanding the
+prerequisite concept ‘division.’
+Experiential, analogical, and prerequisite relationships permit a deeper
+understanding of the task domain because they explicitly relate the con-
+ceptual model to what is already known by the learner. They are particu-
+larly important when inductive and/or inquisitory instructional methods are
+used for novice learners (see Section 7.3), because these relationships may
+Catherine J. Broekhuizen
+Has child
+Has child
+Has child
+Has child
+Has spouse
+Has parent
+Has parent
+Has parent
+Has aunt
+Has nephew/niece
+Has sibling
+Has parent
+Wallace E. Kirschner
+Irene S. Goldstein
+Paul A. Kirschner
+Dorothy J. Kirschner
+Georg Schragel
+Elsa C.S. Schragel
+Benjamin D.P. Schragel
+Femke C. Kirschner
+Jesse P. Kirschner
+Mara I.P. Kirschner
+Aron W.T. Kirschner
+Figure 9.2  Example of a semantic network.
+
+188  Step 6: Analyze Mental Models
+help the learners construct general and abstract models from their own prior
+knowledge. Other meaningful relationships include:
+•
+Location-in-time relationship, indicating that a particular concept has a
+particular relation in time (i.e., before, during, after) with another con-
+cept: in a military context, the concept ‘debriefing’ has an after-relation
+with the concept ‘operation.’
+•
+Location-in-space relationship, indicating that a particular concept has a
+special relation in space (e.g., in, on, under, above, etc.) with another
+concept: in a typical scientific article, the concept ‘figure caption’ is
+located in space under the ‘figure’ while the concept ‘table caption’ is
+located above the ‘table.’
+•
+Cause-effect relationship, indicating that changes in one concept (the
+cause) are related to changes in another concept (the effect): the concept
+‘demand’ usually has a cause-effect relationship with the concept ‘price,’
+because an increase in the one will cause an increase in the other.
+•
+Natural-process relationship, indicating that one particular concept typi-
+cally coincides with, or follows, another concept, though no causality
+is implied: the concept ‘evaporation’ has a natural-process relation with
+‘condensation’ (in a distillation cycle, you cannot say that evaporation
+causes condensation or the other way around).
+The answer to the question of which of the previously mentioned relationships
+should be used in a conceptual model depends on the characteristics of the
+task domain and, especially, on the learning tasks that will have to be carried
+out in this domain. To keep the analysis process manageable, conceptual mod-
+els that allow for qualitative reasoning in a task domain best use a parsimonious
+(frugal) set of relationships. Furthermore, one may explicitly focus on location
+relationships in structural models or on cause-effect and natural-process rela-
+tionships in causal models. The next subsections discuss these special models.
+Identify Structural Models
+Structural models are domain models where location-in-time and/or
+­location-in-space relations between concepts are dominant and together
+form plans allowing learners to answer the question “How is this built?”
+or “How is this organized?” Plans organize concepts in time or space.
+Plans that organize concepts in time are also called scripts. Scripts describe
+a stereotyped sequence of events or activities using location-in-time rela-
+tionships. For instance, in biology the following script is seen as typical for
+the mating behavior of the male stickleback:
+•
+Developing a red breast, followed by
+•
+constructing a nest from weeds held together by secretions from their
+kidneys, followed by
+
+Step 6: Analyze Mental Models  189
+•
+attracting a female stickleback to the nest, followed by
+•
+fertilizing the eggs that the female stickleback laid in their nest, fol-
+lowed by
+•
+guarding the eggs until they hatch.
+This script allows a biologist to interpret the observation of male stickleback
+acting in a certain way at the start of a stickleback mating ritual. It allows
+the biologist to understand what is going on, because the mating behavior
+of other fish is quite different from that of stickleback and the behavior of
+nonmating stickleback is quite different from that of mating stickleback.
+Furthermore, scripts allow the prediction of future events or of finding a
+coherent account for disjointed observations. For example, if a biologist
+observes a male stickleback with a read breast, (s)he can then predict that the
+stickleback will start constructing a nest.
+Plans that organize concepts in space rather than time are also called
+templates, which describe a typical spatial organization of elements using
+location-in-space relationships. Early research in the field of chess, for exam-
+ple, showed that expert chess players have better memory for meaningful
+problem states than novices because they have templates available that refer
+to specific patterns of chess pieces on the board, but for random chess con-
+figurations on the board there is no difference in memory between novices
+and experts (De Groot, 1966). As a more practical example, in the field of
+scientific writing the following template is seen as typical for an empirical
+journal article:
+•
+Abstract, which is positioned before the
+•
+Introduction, which is positioned in the article before the
+•
+Method, which is positioned in the article before the
+•
+Results, which is positioned in the article before the
+•
+Discussion, which is positioned in the article before the
+•
+References
+This template helps a researcher understand empirical articles quickly because
+they all adhere to the same basic structure. It also helps the researcher write
+such articles, because the templates steer the writing process. In the same
+way, templates in other fields help task performers to design artifacts: com-
+puter programmers use stereotyped patterns of programming code, archi-
+tects use typical building-block solutions for designing buildings, and chefs
+develop their menus from standard dinner courses.
+Structural models often do not consist of just one plan but rather of an
+interrelated set of plans that helps understand and design artifacts. Differ-
+ent kinds of relationships might be used to associate plans with each other.
+Figure 9.3 provides a structural model helpful for writing scientific arti-
+cles. As another example in the field of computer programming, more gen-
+eral and abstract plans may refer to the basic outline of a program (e.g.,
+
+190  Step 6: Analyze Mental Models
+heading, declaration, procedures, main program). These plans are related to
+less abstract plans providing a general representation of basic programming
+structures such as procedures, looping structures, and decision structures.
+These, in turn, are related to concrete plans providing a representation of
+structures that are close to the actual programming codes, such as specific
+templates for looping structures (e.g., WHILE-loops, FOR-loops, REPEAT-
+UNTIL-loops), conditions (e.g., IF-THEN, CASE), and so on.
+Identify Causal Models
+Causal models are domain models in which cause-effect and natural-process
+relations between concepts are dominant, forming principles which allow
+learners to answer questions such as “How does this work?” or “Why doesn’t
+this work?” Principles relate changes in one concept to changes in another
+concept, with either a cause-effect or a natural-process relationship. Cause-
+effect relationships may be deterministic, indicating that one change always
+implies another change. For instance, “a decrease in the volume of a vessel
+holding a gas always yields an increase in gas pressure if the temperature
+remains constant” or “a greater amount of carbon dioxide (CO2) and/or
+ozone (O3) in the atmosphere leads to more smog.” The relationships may
+Figure 9.3  Structural model for writing scientific articles.
+
+Step 6: Analyze Mental Models  191
+also be probabilistic, indicating that one change sometimes implies another
+change. For instance, “working hard can lead to success” or “sun bathing can
+lead to skin cancer.” Natural-process relationships are used when one event
+typically coincides with another event (A occurs simultaneously with B;
+A occurs before B; or B follows A)—without causality implied. The relation-
+ship is thus merely correlational. For instance, “the sun rises each morning”
+(is it morning because the sun rises, or does the sun rise because it is morn-
+ing?), or, “overweight people exercise little.”
+Causal models typically do not consist of one principle but of an inter-
+related set of principles that apply to a particular domain. They allow task
+performers to understand the working of natural phenomena, processes, and
+devices and to reason about them. Given a cause, the model enables making
+predictions and drawing implications (i.e., given a particular state, predict
+what effect it will have), and given an effect, the model enables giving expla-
+nations and interpreting events (i.e., given a particular state, explain what
+caused it). If a causal model describes the principles that apply in natural
+phenomena, it is called a theory. For instance, a theory of electricity may be
+used to design an electric circuit that yields a desired type of output, given
+a particular input (i.e., a large source of electricity running through a thin
+resistor makes the resistor very hot: this is how a light bulb or a toaster func-
+tions). If a causal model describes the principles that apply in engineered
+systems, it is called a functional model. Such a model describes the behavior of
+individual components of the system by stating how they change in response
+to changes in input and how this affects their output and describes the
+behavior of the whole system by describing how the outputs of one device
+are connected to the inputs of other devices (i.e., ‘how it works’).
+Given a desired effect, a well-developed functional model of an engineered
+system allows someone who is performing a task to identify and arrange the
+causes that bring about a desired or undesired effect. This approach may
+be particularly helpful for carrying out operating tasks. Given an undesired
+effect (e.g., a fault, failure, error, or disease), a well-developed functional
+model allows a task performer to identify the causes that might have brought
+about the undesired effect (i.e., make a diagnosis) and, eventually, to rear-
+range those causes to reach a desired effect (i.e., make a repair or plan a treat-
+ment). This may be particularly helpful when performing troubleshooting
+tasks. And/or-graphs are suitable representations for linking effects to multi-
+ple causes, and fault trees are a specific type of and/or-graph that may help
+the user to perform troubleshooting tasks because they identify all of the
+potential causes of system failure. Figure 9.4 provides a simple example of
+a fault tree for diagnosing projector lamp outage. It indicates that failure of
+the lamp may be the result of power outage (the circle on the second level
+indicates that this is a basic event not developed further) or an unresolved
+lamp failure or an inadvertent shutdown or a wiring failure. An unresolved
+lamp failure, in turn, results from a basic lamp failure and the absence of a

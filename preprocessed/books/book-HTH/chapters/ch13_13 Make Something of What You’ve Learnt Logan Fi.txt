@@ -1,0 +1,547 @@
+13    Make Something of What You’ve Learnt
+141
+DOI: 10.4324/9781003228165-16
+LOGAN FIORELLA & RICHARD MAYER ON WAYS TO GENERATE
+LEARNING
+MAKE SOMETHING OF WHAT
+YOU’VE LEARNT
+13
+SELECT
+INTEGRATE
+
+142
+3
+Teaching Techniques
+MAKE SOMETHING OF WHAT
+YOU’VE LEARNT
+13
+ARTICLE	Eight ways to promote generative learning
+1
+QUOTE
+“The mind . . . is not a passive consumer of information”, rather, “it
+actively constructs its own interpretations of information and draws
+inferences on them.” 
+2
+Why You Should Read This Article
+We have many tools at our disposal as teachers or learners. Take
+Microsoft Excel® as an example. One way to use this programme is to
+simply fill in the cells following a recipe that you’ve learnt or have been
+given for setting up and filling in the spreadsheet. As such, it can be a
+great production tool to help you keep track of your administration in the
+classroom (expenditures, time spent, students and their progress, and so
+further). Excel is a tool that you can use in a very limited capacity but it
+can also be used in myriad useful ways if you know how to employ it to its
+fullest potential.
+This same tool can also be used to get learners to think about
+(and generate) relationships between the different variables in the
+spreadsheet, to understand why when one parameter changes within
+the spreadsheet other parameters change too, to see the spreadsheet as a
+dynamic system. If you employ Excel in this way, the simple production
+tool becomes a mindtool; a tool for thinking and generating learning.
+In the same way, there are teaching and learning tools (i.e., pedagogies,
+strategies) that can be used in highly evolved ways, such that they
+become mindtools. This idea of using learning tools to generate new
+thoughts, ideas, and knowledge is similar to what Logan Fiorella and
+1
+FIORELLA, L., & MAYER, R. E. (2016). EIGHT WAYS TO PROMOTE GENERATIVE LEARNING. EDUCATIONAL
+PSYCHOLOGY REVIEW, 28, 717–741. HTTPS://LINK.SPRINGER.COM/ARTICLE/10.1007/S10648-015-9348-9.
+REPRINTED BY PERMISSION FROM SPRINGER NATURE.
+2
+WITTROCK, M. C. (1989). GENERATIVE PROCESSES OF COMPREHENSION. EDUCATIONAL PSYCHOLOGIST,
+24, 345–376. (P. 348)
+
+143
+13    Make Something of What You’ve Learnt
+Richard Mayer proposed when they introduced the term "generative
+learning."
+Abstract of the Article
+Generative learning involves actively making sense of to-be-
+learned information by mentally reorganising and integrating it
+with one’s prior knowledge, thereby enabling learners to apply
+what they have learned to new situations. In this article, we present
+eight learning strategies intended to promote generative learning:
+summarising, mapping, drawing, imagining, self-testing, self-
+explaining, teaching, and enacting. First, we provide an overview of
+generative learning theory, grounded in Wittrock’s (1974) generative
+model of comprehension and reflected in more recent frameworks
+of active learning, such as Mayer’s (2014) select-organise-integrate
+(SOI) framework. Next, for each of the eight generative learning
+strategies, we provide a description, review exemplary research
+studies, discuss potential boundary conditions, and provide practical
+recommendations for implementation. Finally, we discuss the
+implications of generative learning for the science of learning, and we
+suggest directions for further research.
+The Article
+In 2015, Richard Mayer and Logan Fiorella published their book Learning
+as a Generative Activity describing eight generative learning activities or
+strategies. They’re called generative (and sometimes also productive)
+because they allow or coerce learners to remould the information that they
+are presented and based on that, create their own output, such as a summary
+or a drawing. In other words, learners generate/produce something
+themselves based on and that goes further than what they’ve learned.
+Fiorella and Mayer trace the roots of generative learning back to
+Frederic Bartlett, the man who in 1932 first referred to knowledge
+structures in our heads as schemas, who regarded learning as an act of
+schema construction. Fast forward to Merlin Wittrock’s (1974) generative
+model of learning based on the idea that learners “generate perceptions
+and meanings that are consistent with their prior knowledge” (p. 88) and
+that “learning with understanding involves the process of generating
+and transferring meaning for stimuli and events from one’s background,
+attitudes, abilities, and experiences” (p. 93).
+In their article, they present eight learning strategies intended to promote
+generative learning, namely summarising, mapping, drawing, imagining,
+self-testing, self-explaining, teaching, and enacting. Each strategy
+prompts learners to apply Mayer’s Select, Organise, and Integrate (SOI)
+Select-Organise-
+Integrate (SOI)
+Framework
+Generative learning
+activities/strategies
+Learning as
+construction
+Select, Organise,
+and Integrate (SOI)
+memory model
+
+144
+3
+Teaching Techniques
+memory model (1996). This model stipulates that there are three
+cognitive processes involved in meaningful learning, namely selecting
+relevant information from what is presented, organising selected
+information into coherent representations, and integrating presented
+information with existing knowledge (see Figure 13.1).
+FIGURE 13.1 
+MAYER’S
+SELECTION,
+ORGANISING,
+AND
+INTEGRATING
+(SOI) MEMORY
+MODEL (BASED
+ON FIORELLA &
+MAYER, 2016).
+Cognitive processes during productive learning
+strategies
+Selecting
+The learner
+focuses on
+important
+information
+The learner
+remembers
+the most
+important
+information
+from the
+paragraph
+Organising
+Integrating
+The learner
+records the
+ﬁndings in a
+concept map
+The learner
+connects
+information
+with prior
+knowledge
+The learner
+thinks of an
+example for
+every
+process
+The learner
+orders the
+information
+into a
+relevant
+structure
+These strategies ensure that learners engage with what they’re
+learning in a cognitively active way. It makes them seek out and
+connect pieces of information in whatever the form of instruction,
+verbally or visually generate and show the relationships between the
+different pieces, and, thus, construct their own idiosyncratic ways
+of thinking about it. The astute reader who possibly also read HLH
+will remember Section 1 on how the brain works where we presented
+what our cognitive architecture looks. This SOI model fits that
+perfectly (see Figure 13.2).
+Sensory
+Memory
+Long-term
+Memory
+Working
+Memory
+Instruction
+Performance
+Selecting
+Organising
+Integrating
+FIGURE 13.2 
+THE SOI MODEL
+IN RELATION
+TO COGNITIVE
+ARCHITECTURE
+(ADAPTED FROM
+FIORELLA & MAYER,
+2016).
+In short, generative learning is the process of transforming incoming
+information (e.g., words and pictures) into usable knowledge (e.g.,
+mental models, schemas). As such, generative learning depends not only
+Generative learning:
+Transforming
+information into
+knowledge
+
+145
+13    Make Something of What You’ve Learnt
+on how information is presented to learners (i.e., instructional methods)
+but on how learners try to make sense of it (i.e., learning strategies).
+Although much research focuses on instructional methods – that is, what
+the instructor can do to promote learning.
+The Eight Techniques
+As stated, the authors propose eight techniques or study strategies to
+promote generative learning, namely summarising, mapping, drawing,
+imagining, self-testing, self-explaining, teaching, and enacting. Let’s
+discuss each of them.
+Summarising: When you make a summary you must succinctly give the
+main ideas of what you heard or read in your own words. To be generative,
+the summary must be more than verbatim transcription of a lesson or
+writing down the exact words or phrases from what you’ve read. It requires
+selecting the key ideas from a lesson, organising them, and integrating it in
+what you already know (prior knowledge). Often, it will also include your
+own interpretation of those ideas based on your prior knowledge.
+Mapping: Mapping isn’t one specific thing, but rather a group of
+techniques to convert printed or spoken text into a spatial arrangement
+of words and links connecting them. Three examples are concept maps,
+knowledge maps, and graphic organisers.
+Summarising
+Mapping
+THREE EXAMPLES OF MAPPING
+A concept map is a visual representation of information depicting
+the main concepts and ideas of a lesson, often as boxes or
+circles, and the relationships among them, often as lines or
+arrows with linking phrases specifying the relation.
+Sources
+Electricity
+Is a form of
+that can exist
+in the form of
+that can exist
+in the form of
+Mechanical
+motion
+Chemical
+energy
+Solar
+energy
+Energy
+Lightning
+Power
+Sun
+Generators
+Energy
+sources
+Nuclear
+ﬁssion
+Coal, oil,
+and natural
+gas
+measured in
+is
+ﬂows from
+which can be
+measured by
+that can be
+that can be
+creates an
+attraction
+Positive
+(+)
+kilowatts
+per hour
+created by the
+created by
+created by
+using
+such as
+such as
+such as
+Cloud to cloud
+or
+Cloud to ground
+Electricity
+charged
+particles
+is
+Concept map
+(Continued)
+
+146
+3
+Teaching Techniques
+A knowledge map “is a particular kind of concept map in which
+the links are restricted to a set of basic predefined relations such
+as part of, type of, leads to, and characteristic of” (p. 722).
+Trafﬁc light
+Red
+Amber
+Flashing
+Flashing
+Stop, proceed
+with caution
+Danger, proceed
+with caution
+Proceed with
+caution
+Stop, proceed
+with caution
+Costant
+Costant
+Green
+can be
+but if
+but if
+means
+means
+means
+Safe to proceed
+A graphic organiser is itself a collection of graphical displays,
+but where the key ideas are arranged within a predefined
+structure, such as a matrix, flow chart, or hierarchy which,
+respectively, can be used for comparing-and-contrasting, cause-
+and-effect, and a classification hierarchy.
+Comparison Matrix
+nutrients
+Broccoli
+steak
+Bread
+Pizza
+apple
+Proteins
+fats
+Carbohydtrates
+sugar Carbs
+salt
+other
+Comparison Matrix
+nutrients
+Broccoli
+steak
+Bread
+Pizza
+apple
+Proteins
+fats
+Carbohydtrates
+sugar Carbs
+salt
+other
+Dog
+Different
+Different
+Same
+Cat
+Knowledge map
+Graphic organiser
+(Continued)
+
+147
+13    Make Something of What You’ve Learnt
+Drawing: When drawing, you create a drawing depicting the lesson
+content. You can do this either by hand (paper and pen/pencil) or
+electronically with a computer or tablet. When you draw, you have to
+translate a text (written or audio) to a pictorial representation. This
+requires selecting the key ideas from a lesson, organising them spatially,
+and using your prior knowledge to clarify the meaning of the text and its
+relation to the drawing.
+Imagining: When imagining, you form mental images of the content of
+a lesson while reading or listening.
+Self-Testing: Self-testing is a form of retrieval practice (testing effect)
+which usually involves multiple testing or quizzing over a period of time
+where you have to recall the material from memory, helping to make the
+material “stick”. This was discussed in Chapter 19 of HLH as assessment
+for learning.
+Self-Explaining: When self-explaining you explain the lesson
+content to yourself while studying. John Dunlosky and colleagues
+(2013; also Chapter 21 of HLH) define it as “Explaining [to yourself]
+how new information is related to known information, or explaining
+steps taken during problem solving”. In a way, it’s similar to what
+teachers do when the use elaborative interrogation. For example, if
+you’re reading a text on how car brakes work, you could try to explain
+to yourself how disc-brakes differ from drum-brakes, focusing on
+any conclusions or inferences relating to them and their use (why
+one works better or worse than the other and in what situations),
+determining what you need to clarify or have clarified about the
+brakes, and/or thinking of situations where one or the other would be
+better.
+Teaching: Learning by teaching (peer-teaching) is similar to learning by
+self-explaining but here you have to explain the to-be-learned material to
+someone else with the goal of helping them understand and learn. Thus,
+you need to place yourself in the shoes of a peer who possibly knows less
+than you. You need to think up examples that will help them, analogies
+that will make the content clearer to them, and so further. Ideally, you
+should also test whether they understand what you’ve taught them which
+would involve a form of self-testing.
+Enacting: Enacting involves carrying out task-relevant movements
+during learning, such as when you manipulate objects or make gestures
+in coordination with the lesson content. An example might be to
+place dolls in a formation similar to how the three witches, Hecate,
+and Macbeth were in the famous cauldron scene. Why enacting works
+is usually explained in terms of embodied theories of cognition and
+instruction which holds that our cognitive processes are grounded in our
+physical interactions with our surroundings.
+Drawing
+Imagining
+Self-testing
+Self-explaining
+Teaching
+Enacting
+
+148
+3
+Teaching Techniques
+Conclusions
+Along with presenting scientific evidence about how and when the
+strategies work or don’t work, Fiorella and Mayer also give practical
+recommendations on how to implement the strategies and what the
+obstacles/problems of using them are. Of course, it’s best to read them
+yourself, but we’ll present a few here.
+Summarising: Summarising isn’t something that comes naturally
+without instruction and practise. It’s only effective when learners have
+learnt, practised, and mastered the “art” of summarising. Students –
+particularly younger ones – need extensive training in how to summarise
+(i.e., selecting main ideas and stating them in their own words). Nota
+bene, this is true for all of the techniques!
+Mapping: Fiorella and Mayer note two major obstacles for mapping,
+namely that students here too may need extensive training in how to
+create useful maps and that they may lose interest in constructing maps
+it’s too tedious and time-consuming.
+Drawing: You must be careful in how to implement drawing. Students
+need very specific directions on what to draw (i.e., what should or
+shouldn’t be included. The authors also recommend that you minimise
+“the mechanics of drawing”, for example by giving students a “predrawn
+background and simple elements in the margins that can be easily
+copied” (p. 723).
+Imagining: As a teacher, you need to understand potential difficulties
+involved in generating useful mental images. First, students need
+sufficient prior knowledge to effectively imagine especially when the
+material is complex for the learner. Second, it’s helpful to provide very
+specific prompts on what to imagine going as far as explicitly telling
+them what to include.
+Self-Testing: Unlike the preceding techniques, self-testing doesn’t
+require extensive training. If you use self-testing, remember that
+practice testing should be (1) combined with immediate feedback
+(see How Learning Happens, Chapters 19 and 20) to correct errors or
+misconceptions and (2) carried out frequently and repeatedly.
+Self-Explaining: Self-explaining can’t be used for everything. It works
+extremely well for understanding and learning complex conceptual
+material, but not for simple facts. This is because it’s intended to help
+students reflect on their own understanding of the material, recognize
+misconceptions, and repair faulty mental models” (p. 728). It can also be
+very useful when the learning involves complex diagrams or examples.
+Teaching: Teaching isn’t just telling (as you know better than anyone!).
+It involves preparing, explaining, and interacting. Students need to
+understand the stages and go through them. Also, studying something,
+Strategies must be
+taught and practised
+Pre-drawn
+background and
+simple elements
+Reflect on
+understanding
+
+149
+13    Make Something of What You’ve Learnt
+knowing that you’ll have to teach it to a peer (i.e., preparing) may help
+develop better quality explanations when actually peer-teaching.
+Answering a peer’s questions may also lead to deeper cognitive
+processing as you’re forced to reflect on your own understanding and
+elaborate it beyond the material itself.
+Enacting: To use enacting effectively, students need “explicit guidance
+in how to perform specific actions intended to promote learning –
+that is, guidance in how to map specific gestures to problem-solving
+strategies . . . or how to map other body movements or specific object
+manipulations to underlying events described in a story” (p. 731).
+Takeaways
+
+Q Generative learning involves selecting relevant information, organising
+it into coherent representations, and integrating it with existing (prior)
+knowledge.
+
+Q Generative learning ensures that learners engage with what they’re
+learning in a cognitively active way, making them seek out and
+connect pieces of information in whatever the form of instruction.
+
+Q Generative learning techniques are skills that need to be acquired.
+Many, if not all, need to be learnt and extensively practised by students
+before they can work.
+
+Q Students don’t carry out the activities by themselves. Left to their own
+devices, research shows that they’ll revert to rereading or highlighting,
+both of which have been shown to be ineffective. This means that they
+must be told to do the activities. Hopefully they’ll experience that
+these desirable difficulties (see Chapter 14) lead to better learning and
+eventually use them without external direction.
+
+Q Nothing works everywhere and everything works somewhere so be
+careful to choose the proper strategy for your goals and the content.
+References
+DUNLOSKY, J., RAWSON, K. A., MARSH, E. J., NATHAN, M. J., & WILLINGHAM, D. T.
+(2013). IMPROVING STUDENTS’ LEARNING WITH EFFECTIVE LEARNING TECHNIQUES: PROMISING
+DIRECTIONS FROM COGNITIVE AND EDUCATIONAL PSYCHOLOGY. PSYCHOLOGICAL SCIENCE IN
+THE PUBLIC INTEREST, 14, 4–58.
+FIORELLA, L., & MAYER, R. E. (2016). EIGHT WAYS TO PROMOTE GENERATIVE LEARNING.
+EDUCATIONAL PSYCHOLOGY REVIEW, 28, 717–741.
+MAYER, R. E. (1996). LEARNING STRATEGIES FOR MAKING SENSE OUT OF EXPOSITORY TEXT:
+THE SOI MODEL FOR GUIDING THREE COGNITIVE PROCESSES IN KNOWLEDGE CONSTRUCTION.
+EDUCATIONAL PSYCHOLOGY REVIEW, 8, 357–371.
+MAYER, R. E. (2014). COGNITIVE THEORY OF MULTIMEDIA LEARNING. IN R. E. MAYER (ED.), THE
+CAMBRIDGE HANDBOOK OF MULTIMEDIA LEARNING (SECOND EDITION, PP. 43–71). CAMBRIDGE
+UNIVERSITY PRESS.
+WITTROCK, M. C. (1974). LEARNING AS A GENERATIVE PROCESS. EDUCATIONAL PSYCHOLOGIST,
+11(2), 87–95.
+
+150
+3
+Teaching Techniques
+WITTROCK, M. C. (1989). GENERATIVE PROCESSES OF COMPREHENSION.
+EDUCATIONAL PSYCHOLOGIST, 24, 345–376.
+Suggested Readings and Links
+BROD, G. (2021). GENERATIVE LEARNING: WHICH STRATEGIES FOR WHAT
+AGE? EDUCATIONAL PSYCHOLOGY REVIEW, 33, 1295–1318.
+AVAILABLE VIA HTTPS://LINK.SPRINGER.COM/ARTICLE/10.1007/
+S10648-020-09571-9
+ENSER, Z., & ENSER, M. (2020). FIORELLA & MAYER’S GENERATIVE LEARNING IN
+ACTION. JOHN CATT EDUCATION LTD.
+Generative Learning in Action helps to answer the question: which activities can
+students carry out to create meaningful learning? It does this by considering how
+we, as teachers, can implement the eight strategies for generative learning set
+out in the work of Fiorella and Mayer in their seminal 2015 work Learning as a
+Generative Activity: Eight Learning Strategies that Promote Learning.
+VIDEOS
+
+AN INTRODUCTION TO GENERATIVE LEARNING BY ZOE AND MARK ENSER.
+IN THIS VIDEO, THEY EXPLAIN THE PRINCIPLES BEHIND THE THEORY AND
+EXPLORE HOW IT COULD BE PUT INTO ACTION.
+AVAILABLE VIA WWW.YOUTUBE.COM/WATCH?V=SUC0MG3BEOM
+WEBSITES
+
+LET’S GET TO WORK WITH PRODUCTIVE LEARNING STRATEGIES:
+SUMMARISING: THE FIRST IN A SERIES OF EIGHT BLOGS, ORIGINALLY WRITTEN
+BY TINE HOOF, TIM SURMA & PAUL A. KIRSCHNER ON FIORELLA AND MAYER’S
+GENERATIVE LEARNING STRATEGIES. FOLLOW THIS FOR THE OTHER SEVEN.
+AVAILABLE VIA HTTPS://TINYURL.COM/2J9P36D6
+
+VISUAL TOOLS CAN NOT ONLY LEAD TO STUDENTS SIGNIFICANTLY
+IMPROVING CONTENT AND CONCEPTUAL LEARNING BUT ENGENDER SELF-
+REFLECTION AND EMPATHIC UNDERSTANDING. IN ADVANCE OF HIS COURSE
+FOR TEACHINGTIMES, DAVID HYERLE, PROVIDES AN INSIGHT IN THEIR POWER
+AND PROMISE
+AVAILABLE VIA WWW.TEACHINGTIMES.COM/
+VISUAL-TOOLS-FOR-THINKING-AND-LEARNING/
+
+A LIST OF TYPES OF GRAPHIC ORGANIZERS ACCOMPANIED BY A TEMPLATE
+FOR USING THEM
+AVAILABLE VIA HTTPS://CREATELY.COM/BLOG/DIAGRAMS/
+TYPES-OF-GRAPHIC-ORGANIZERS/

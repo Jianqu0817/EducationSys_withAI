@@ -1,0 +1,899 @@
+Let’s say a cost–­benefit analysis comes out as saying that hernia repair by
+daycase surgery costs £1,500 per QALY, whereas traditional open repair, with
+
+176  How to read a paper
+Chapter 11
+its associated hospital stay, costs £2,100 per QALY. But, when you look at how
+the calculations were performed, you are surprised at how cheaply the lapa-
+roscopic equipment has been costed. If you raise the price of this equipment
+by 25%, does daycase surgery still come out dramatically cheaper? It may, or
+it may not.
+If adjusting the figures to account for the full range of possible influences
+gives you a totally different answer, you should not place too much reliance
+on the bottom-­line figures, as the example of pre-­exposure prophylaxis of
+HIV with different drug costs illustrates [9].
+Conclusion
+We hope that this chapter has shown that the critical appraisal of a health
+economic evaluation rests as crucially on asking questions such as, ‘where
+did those numbers come from?’ and ‘have any numbers been left out?’ as on
+checking that the sums themselves were correct. While few papers will fulfil
+all the criteria listed in the twelve questions above and summarised in
+Appendix 1, you should, after reading the chapter, be able to distinguish an
+economic analysis of moderate or good methodological quality from one
+which slips ‘throwaway costings’ (‘drug X costs less than drug Y; therefore it
+is more cost-­effective’) into its results or discussion section.
+Exercises based on this chapter
+1. Drugs ending in ‘ab’ are usually monoclonal antibodies (expensive
+‘designer drugs’ aimed at a particular molecule, sometimes nicknamed
+‘costalotamab’). They sometimes, but not always, have a major effect on
+disease progression. The economics of such drugs are often dramatic
+(they cost a lot, but they may also transform patients’ lives). Take a look at
+this paper [18], which describes the evaluation of mepolizumab for severe
+asthma. Was the drug effective? Was it cost-­effective? What assumptions
+went into the economic model? Why would you not recommend this drug
+for all cases of asthma?
+2. Bullous pemphigoid is a troublesome skin condition affecting older peo-
+ple. Take a look at this cost-­effectiveness analysis comparing two different
+treatments [19]. Go through the twelve questions above and then decide
+what you would advise a dermatology clinic seeking to develop an
+evidence-­based and cost-­effective protocol for managing this condition.
+3. Consider the challenging task of helping people with severe mental health
+conditions to quit smoking. After reading the paper by Li et al. [20], decide
+first whether attempts to do so are effective and, second, whether they are
+cost-­effective.
+
+Papers that estimate what things cost  177
+Chapter 11
+References
+1. Petrou S, Gray A. Economic evaluation alongside randomised controlled trials:
+design, conduct, analysis, and reporting. BMJ 2011; 342: d1548.
+2. Petrou S, Gray A. Economic evaluation using decision analytical modelling:
+design, conduct, analysis, and reporting. BMJ 2011; 342: d1766.
+3. Husereau D, Drummond M, Augustovski F, et al. Consolidated health economic
+evaluation reporting standards (CHEERS) 2022 explanation and elaboration: a
+report of the ISPOR CHEERS II good practices task force. Value in Health 2022;
+25(1): 10–­31.
+4. Donaldson C, Mitton C. Priority Setting Toolkit: Guide to the use of economics in
+healthcare decision making. Oxford: Wiley-­Blackwell; 2009.
+5. Haraldstad K, Wahl A, Andenæs R, et al. A systematic review of quality of life research
+in medicine and health sciences. Quality of Life Research 2019; 28: 2641–­50.
+6. Young T, Yang Y, Brazier JE, et al. The first stage of developing preference-­based
+measures: constructing a health-­state classification using Rasch analysis. Quality
+of Life Research 2009; 18(2): 253–­65.
+7. Yeo C, Wang H, Ang YG, et al. Cost-­effectiveness of screening for chronic kidney
+disease in the general adult population: a systematic review. Clinical Kidney
+Journal 2023; 17: sfad137.
+8. Chen W, Khurshid S, Singer DE, et al. Cost-­effectiveness of screening for atrial
+fibrillation using wearable devices. JAMA Health Forum 2022; 3: e222419.
+9. Neilan AM, Landovitz RJ, Le MH, et al. Cost-­effectiveness of long-­acting inject-
+able HIV preexposure prophylaxis in the United States: a cost-­effectiveness analy-
+sis. Annals of Internal Medicine 2022; 175(4): 479–­89.
+10. Liao CT, Toh HS, Sun L, et al. Cost-­effectiveness of intensive vs standard blood
+pressure control among older patients with hypertension. JAMA Network Open
+2023; 6(2): e230708.
+11. Marx FM, Cohen T, Menzies NA, et  al. Cost-­effectiveness of post-­treatment
+follow-­up examinations and secondary prevention of tuberculosis in a high-­
+incidence setting: a model-­based analysis. Lancet Global Health 2020; 8: e1223–­33.
+12. Augustovski F, Chaparro M, Palacios A, et al. Cost-­effectiveness of a comprehen-
+sive approach for hypertension control in low-­income settings in Argentina: trial-­
+based analysis of the Hypertension Control Program in Argentina. Value in
+Health 2018; 21: 1357–­64.
+13. Harris J. QALYfying the value of life. Journal of Medical Ethics 1987; 13: 117–­23.
+14. Feng X, Kim DD, Cohen JT, et al. Using QALYs versus DALYs to measure cost-­
+effectiveness: how much does it matter? International Journal of Technology
+Assessment in Health Care 2020; 36: 96–­103.
+15. Cassel CK, Guest JA. Choosing wisely: helping physicians and patients make
+smart decisions about their care. JAMA 2012; 307: 1801–­2.
+16. Ross J, Santhirapala R, MacEwen C, Coulter A. Helping patients choose wisely.
+BMJ 2018; 361: k2585.
+17. May CR, Eton DT, Boehmer K, et al. Rethinking the patient: using burden of
+­treatment theory to understand the changing dynamics of illness. BMC Health
+Services Research 2014; 14: 281.
+
+178  How to read a paper
+Chapter 11
+18. Bermejo I, Stevenson M, Cooper K, et  al. Mepolizumab for treating severe
+eosinophilic asthma: an evidence review group perspective of a NICE single
+technology appraisal. Pharmacoeconomics 2018; 36: 131–­44.
+19. Mason JM, Chalmers JR, Godec T, et al. Doxycycline compared with prednisolone
+therapy for patients with bullous pemphigoid: cost-­effectiveness analysis of the
+BLISTER trial. British Journal of Dermatology 2018; 178: 415–­23.
+20. Li J, Fairhurst C, Peckham E, et al., SCIMITAR+ Collaborative. Cost-­effectiveness
+of a specialist smoking cessation package compared with standard smoking
+­cessation services for people with severe mental illness in England: a trial-­based
+economic evaluation from the SCIMITAR+ study. Addiction 2020; 115: 2113–­22.
+
+How to Read a Paper: The Basics of Evidence-Based Healthcare, Seventh Edition.
+Trisha Greenhalgh and Paul Dijkstra.
+© 2025 John Wiley & Sons Ltd. Published 2025 by John Wiley & Sons Ltd.
+Papers that go beyond
+numbers (qualitative
+research)
+Chapter 12
+What is qualitative research?
+When Trisha took up her first research post back in 1986, a work-­weary
+­colleague gave this advice: ‘Find something to measure, and keep on
+­measuring it until you’ve got a boxful of data. Then stop measuring and start
+writing up’.
+‘But what should I measure?’, she asked.
+‘That’, he said cynically, ‘doesn’t much matter’.
+This true example illustrates the limitations of an exclusively quantitative
+(counting and measuring) perspective in research. Epidemiologist Nick
+Black once argued that a finding or a result is more likely to be accepted as a
+fact if it is quantified (expressed in numbers) than if it is not [1]. There is little
+or no scientific evidence, for example, to support the well-­known ‘facts’ that
+1 couple in 10 is infertile or that 1 person in 10 is homosexual, and, of course,
+the binary categorisations ‘fertile/infertile’ or ‘homosexual/heterosexual’
+oversimplify reality. Yet, observes Black, all too often we accept uncritically
+such reductive and often demonstrably incorrect statements so long as they
+contain at least one number.
+Qualitative researchers seek a deeper truth. They aim to ‘study things in
+their natural setting, attempting to make sense of, or interpret, phenomena in
+terms of the meanings people bring to them’, and they use ‘a holistic perspec-
+tive which preserves the complexities of human behaviour’ [2].
+Interpretive or qualitative research was for years the territory of the social
+scientists. It is now increasingly recognised as being not just complementary
+to but, in many cases, a prerequisite for the quantitative research with which
+most us who trained in the biomedical sciences are more familiar. The view
+that the two approaches are mutually exclusive has itself become ‘unscien-
+tific’. These days, young researchers, particularly in the fields of primary care
+and health services research, are expected to acquire some skills in ­qualitative
+
+180  How to read a paper
+Chapter 12
+research as well as quantitative. Since the first edition of this book was pub-
+lished, qualitative research has become increasingly mainstream within the
+evidence-­based medicine movement, as evidenced by two users’ guides to
+the medical literature  [3,4] and a chapter in the Cochrane Handbook  [5].
+There have also been major developments in the science of summarising
+qualitative studies (see ‘Summarising and synthesising qualitative research’
+later in this chapter) and integrating qualitative and quantitative evidence in
+the development and evaluation of complex interventions [6].
+The late Dr Cecil Helman, an anthropologist as well as a medical doctor,
+told Trisha the following story to illustrate the qualitative–quantitative
+dichotomy. A small child runs in from the garden and says, excitedly,
+‘Mummy, the leaves are falling off the trees’.
+‘Tell me more’, says his mother.
+‘Well, five leaves fell in the first hour, then ten leaves fell in the second
+hour …’
+That child will become a quantitative researcher.
+A second child, when asked ‘tell me more’, might reply, ‘Well, the leaves are
+big and flat, and mostly yellow or red, and they seem to be falling off some
+trees but not others. And mummy, why did no leaves fall last month?’
+That child will become a qualitative researcher.
+Questions such as ‘How many parents would consult their general practi-
+tioner when their child has a mild temperature?’ or ‘What proportion of
+smokers have tried to give up?’ clearly need answering through quantitative
+methods. But questions like ‘Why do parents worry so much about their chil-
+dren’s temperature?’ and ‘What stops people giving up smoking?’ cannot and
+should not be answered by leaping in and measuring the first aspect of the
+problem that we (the outsiders) think might be important. Rather, we need
+to hang out, listen to what people have to say and explore the ideas and con-
+cerns that the individuals themselves come up with. After a while, we may
+notice a pattern emerging, which may prompt us to make our observations in
+a different way. We may start with one of the methods shown in Table 12.1,
+and go on to use a selection of others.
+Table  12.2, which is adapted with permission from Nick Mays and
+Catherine Pope’s classic introductory paper ‘Qualitative research in health
+care’ [7] summarises (and perhaps overstates) the differences between the
+qualitative and quantitative approaches to research. In reality, they are
+increasingly combined in a mixed-­methods design [6].
+Quantitative researchers generally begin with an idea (usually articulated
+as a hypothesis), take some measurements to generate data and, by deduction,
+come to a conclusion about what those data mean. Qualitative research is
+different. Researchers tend to begin with an intention to explore a particular
+area, collect data (e.g. observations, interviews, documents, even emails can
+
+Papers that go beyond numbers (qualitative research)  181
+Chapter 12
+count as qualitative data) and generate ideas and hypotheses from these data
+largely through what is known as inductive reasoning (as in ‘hmm, I wonder
+what’s going on here?’) [2]. The strength of quantitative approach lies in its
+reliability (repeatability) – that is, the same measurements should yield the
+same results time after time. The strength of qualitative research lies in
+­validity (closeness to the truth) – that is, good qualitative research, using a
+Table 12.1  Examples of qualitative research methods
+Method
+Description
+Semistructured
+interview
+Interview which seeks to explore people’s perspectives on an
+issue or topic in detail, using the same broad list of prompt
+questions (known as a topic guide) for every interviewee
+Narrative or
+conversational
+interview
+Interview undertaken in a less structured fashion, with the
+purpose of getting a long story from the interviewee
+(typically a life story or the story of how an illness has
+unfolded over time). The interviewer holds back from
+prompting except to say ‘tell me more’
+Focus group
+A group interview, typically of 3–10 participants, in which the
+group are encouraged to discuss topics and the researcher
+captures the group interaction (e.g. laughter, empathy,
+agreement/disagreement, conflict) as part of the dataset
+Ethnography
+(passive
+observation)
+Systematic watching of behaviour and talk in natural
+occurring settings (e.g. carefully observing, and making
+notes on, what goes on in an operating theatre or a music
+festival)
+Ethnography
+(participant
+observation)
+Observation in which the researcher also occupies a role or
+part in the setting in addition to observing (e.g. making
+notes while being a member of a working group)
+Photo-­ or
+video-­elicitation
+An interview in which a photograph or short video clip is
+used to prompt reflection and discussion (e.g. showing a
+doctor a video of a recent consultation they had, and then
+inviting them to talk about their practice)
+Discourse analysis
+Detailed study of the words, phrases and formats used in
+particular social contexts (includes the study of naturally
+occurring talk as well as written materials such as policy
+documents or minutes of meetings)
+Table 12.2  Qualitative versus quantitative research: the overstated dichotomy
+Qualitative
+Quantitative
+Question
+What is X? (classification)
+How many Xs? (enumeration)
+Methods
+Observation, interview
+Experiment, survey
+Reasoning
+Inductive
+Deductive
+Sampling method
+Theoretical
+Statistical
+Strength
+Validity
+Reliability
+Source: adapted with permission from Mays and Pope [7].
+
+182  How to read a paper
+Chapter 12
+­selection of data collection methods, really should touch the core of what is
+going on rather than just skimming the surface.
+The validity of qualitative methods is said to be greatly improved by the
+use of more than one method (Table  12.1) in combination (known as
+­triangulation), by the researcher thinking carefully about what is going on
+and how their own perspective might be influencing the data (known as
+reflexivity) [8], and – some would argue – by more than one researcher ana-
+lysing the same data independently (known as inter-­rater reliability). Others
+say that inter-­rater reliability is a concept borrowed from quantitative
+research and may be misapplied in qualitative studies (for example, if two
+white male doctors both agree that a non-­white female patient in labour has
+a low pain threshold and is being over-­demanding of pain relief, this could
+mean that both are correct, but it could simply mean that they share the same
+cultural biases and neither of them has ever been in labour).
+This is why, when appraising qualitative papers (or doing qualitative
+research yourself), you need to do more than confirm that the findings were
+‘checked by someone else’. For one thing, in most qualitative research, one
+person knows the data far better than anyone else, so the idea that two heads
+are better than one simply isn’t true – a researcher who has been brought in
+merely to verify ‘themes’ may rely far more on personal preconceptions and
+guesswork than the main field worker. For another, with the trend towards
+more people from biomedical backgrounds doing qualitative research, it is
+not at all uncommon for two (or even a whole team of) naïve and untrained
+researchers undertaking interviews, focus groups and ethnography. Since
+people from similar backgrounds are likely to bring similar biases (see exam-
+ple in previous paragraph), high inter-­rater reliability scores among them
+may be entirely spurious.
+Those who are ignorant about qualitative research often believe that it
+constitutes little more than hanging out and watching leaves fall. It is beyond
+the scope of this book to take you through the substantial literature on how
+to (and how not to) proceed when observing, interviewing, leading a focus
+group and so on. But sophisticated methods for all these techniques certainly
+exist and, if you are interested, we suggest you try the excellent BMJ series by
+Scott Reeves and colleagues from Canada [9–13], the more up-­to-­date text-
+book by Mays and Pope [14] or what is sometimes known as the ‘qualitative
+bible’ by Denzin et  al.  [2]. You will find these books in most academic
+libraries.
+Qualitative methods really come into their own when researching
+uncharted territory – that is, where the variables of greatest concern are
+poorly understood, ill-­defined and cannot be controlled. In such circum-
+stances, the definitive hypothesis may not be arrived at until the study is well
+under way. But it is in precisely these circumstances that the qualitative
+
+Papers that go beyond numbers (qualitative research)  183
+Chapter 12
+researcher must ensure that they have, at the outset, carefully delineated a
+particular focus of research and identified some specific questions to try to
+answer (see Question one in the section below). The methods of qualitative
+research allow for  – indeed, they require  – modification of the research
+question in the light of findings generated along the way  – a technique
+known as progressive focusing [2]. (In contrast, sneaking a look at the interim
+results of a quantitative study is poor science for reasons a statistician will
+explain to you).
+The so-­called iterative approach (altering the research methods and the
+hypothesis as you go along) employed by qualitative researchers shows a
+commendable sensitivity to the richness and variability of the topic. Failure
+to recognise the legitimacy of this approach has, in the past, led critics to
+accuse qualitative researchers of continually moving their own goalposts.
+While these criticisms are often misguided, there is a danger that when quali-
+tative research is undertaken unrigorously by naïve researchers, the ‘iterative’
+approach will slide into confusion. This is one reason why qualitative
+researchers must allow periods away from their fieldwork for reflection,
+planning and consultation with colleagues.
+Summarising and synthesising qualitative research
+Unlike much quantitative research, qualitative research does not aspire to be
+universally transferable. Researchers who undertake a randomised con-
+trolled trial and conclude that the number needed to treat for this drug in this
+population is 25 are (implicitly) claiming that this effect size will apply,
+broadly speaking, to the same drug in a different but statistically comparable
+population. Qualitative researchers who explore the experiences of children
+in the care system in town X make no claims that cared-­for children in town
+B will talk about the same experiences. It follows that the very notion of a
+’systematic review’ of qualitative research could be somewhat problematic, at
+least if the reviewer mechanically follows methods designed for quantitative
+research.
+Qualitative research papers can be summarised and drawn together in a
+single-­paper overview, but the key technique here is to describe each primary
+study in context and give a nuanced account of what each contributed to the
+understanding of the whole. Often, differences in findings between different
+primary studies reflect key differences in context. These need to be richly
+described and explained, not ‘averaged out’! In short, whereas the goal of
+quantitative systematic review is to summate data, the goal of qualitative sys-
+tematic review is to help us understand.
+The term ‘narrative review’ used to be used pejoratively to depict a lazy
+and half-­hearted essay that failed to identify many key studies and perhaps
+
+184  How to read a paper
+Chapter 12
+cherry-­picked the ones that supported the reviewer’s prior prejudices. But in
+recent years, the term ‘narrative review’ (or sometimes ‘narrative systematic
+review’ or ‘hermeneutic review’) is used to refer to a review that draws mainly
+on qualitative studies and whose goal is clarification and understanding. A
+paper by Greenhalgh et al. explains the difference [15].
+The science of systematically reviewing qualitative research is expanding
+rapidly. One exciting development has been the publication of the GRADE-­
+CERQUAL (Grading of Recommendations Assessment, Development and
+Evaluation  – Confidence in the Evidence from Reviews of Qualitative
+research) criteria for appraising qualitative evidence when undertaking or
+appraising reviews [16–18]. Some purist qualitative researchers are wary of
+these checklist-­driven tools, but we found them surprisingly useful in a nar-
+rative systematic review of gender issues in academic research [19].
+The latest edition of the Cochrane Handbook includes a chapter on qualita-
+tive systematic reviews [20]; further chapters on specific qualitative synthesis
+techniques are planned.
+Nine questions to ask about a qualitative research paper
+By its very nature, qualitative research is non-­standard, unconfined and
+dependent on the subjective experience of both the researcher and the
+researched. It explores what needs to be explored and cuts its cloth accord-
+ingly. As implied in the previous section, qualitative research is an in-­depth,
+interpretive task, not a technical procedure. It depends crucially on a compe-
+tent and experienced researcher exercising the kind of skills and judgements
+that are difficult, if not impossible, to measure objectively. It is debatable,
+therefore, whether an all-­encompassing critical appraisal checklist along the
+lines of the Users’ Guides to the Medical Literature for quantitative research
+could ever be developed, although valiant attempts have been made [3,4,11,14].
+Some people have argued that critical appraisal checklists potentially detract
+from research quality in qualitative research because they encourage a mech-
+anistic and protocol-­driven approach [21].
+Our own view, and that of a number of individuals who have attempted or
+are currently working on this very task, is that such a checklist may not be as
+exhaustive or as universally applicable as the various guides for appraising
+quantitative research, but that it is certainly possible to set some ground
+rules. Perhaps the best attempt to offer guidance (and also the best exposition
+of the uncertainties and unknowables) has been made by Dixon-­Woods and
+her colleagues [22]. The list that follows has been distilled from the published
+work cited elsewhere in this chapter, and also from discussions many years
+ago with Dr Rod Taylor, who produced one of the earliest critical appraisal
+guides for qualitative papers.
+
+Papers that go beyond numbers (qualitative research)  185
+Chapter 12
+Question one: Did the  paper describe an  important problem addressed via
+a clearly formulated question?
+In the section ‘Three preliminary questions to get your bearings’ in
+Chapter 3, we explained that one of the first things you should look for in
+any research paper is a statement of why the research was carried out and
+what specific question it addressed. Qualitative papers are no exception to
+this rule: there is absolutely no scientific value in interviewing or observing
+people just for the sake of it. Papers that cannot define their topic of research
+more closely than ‘we decided to interview 20 patients with epilepsy’ inspire
+little confidence that the researchers really knew what they were studying or
+why. You might be more inclined to read on if the paper stated in its intro-
+duction something like, ‘Epilepsy is a common and potentially disabling
+condition, and a significant proportion of patients do not remain seizure-­
+free on medication. Antiepileptic medication is known to have unpleasant
+adverse effects, and several studies have shown that a high proportion of
+patients do not take their tablets regularly. We therefore decided to explore
+patients’ beliefs about epilepsy and their perceived reasons for not taking
+their medication’. The iterative nature of qualitative research is such that the
+definitive research question may not be clearly focused at the outset of the
+study, but it should certainly have been formulated by the time the report
+is written.
+Question two: Was a qualitative approach appropriate?
+If the objective of the research was to explore, interpret or obtain a deeper
+understanding of a particular clinical issue, qualitative methods were almost
+certainly the most appropriate ones to use. If, however, the research aimed to
+achieve some other goal (such as determining the incidence of a disease or
+the frequency of an adverse drug reaction, testing a cause-­and-­effect hypoth-
+esis, or showing that one drug has a better risk–benefit ratio than another),
+qualitative methods are clearly inappropriate. One interesting grey zone is
+measuring attitudes. Qualitative research can certainly pick up people’s atti-
+tudes (say, patients’ attitudes towards their local health service) but if you
+want to be able to say something like ‘90% of people are satisfied with our
+service’, you need a quantitative study design such as a closed-­item survey
+(see Chapter 13).
+Question three: How were (a) the setting and (b) the participants selected?
+Look back at Table 12.2, which contrasts the statistical sampling methods of
+quantitative research with theoretical ones of qualitative research. In the ear-
+lier chapters, particularly section ‘Whom is the study about?’ (Chapter 3), we
+emphasised the importance, in quantitative research, of ensuring that a truly
+random sample of participants is recruited. A random sample will ensure
+
+186  How to read a paper
+Chapter 12
+that the results reflect, on average, the condition of the population from
+which that sample was drawn.
+In qualitative research, however, we are not interested in an ‘on-­average’
+view of a patient population. We want to gain an in-­depth understanding of
+the experience of particular individuals or groups, and we should, therefore,
+deliberately seek out individuals or groups who fit the bill. If, for example, we
+wished to study the experience of women when they gave birth in hospital,
+we would be perfectly justified in going out of our way to find women who
+had had a range of different birth experiences – an induced delivery, a water
+birth, an emergency caesarean section, a delivery by a medical student, a late
+miscarriage, and so on.
+We would also wish to select some women who had had entirely specialist
+care, some who had shared antenatal care between an obstetrician and their
+general practitioner, and some who had been cared for by community mid-
+wives throughout the pregnancy. Of course, all these specifications will give
+us statistically ‘biased’ samples, but the goal of qualitative research is not sta-
+tistical balance but maximum variety.
+Watch out for qualitative research where the sample has been selected (or
+appears to have been selected) purely on the basis of convenience. In the
+above-­mentioned example, taking the first dozen patients to pass through
+the nearest labour ward would be the easiest way to notch up interviews, but
+the information obtained may be considerably less helpful.
+Question four: What was the researcher’s perspective, and has it been taken into
+account?
+Given that qualitative research is necessarily grounded in real-­life experience,
+a paper describing such research should not be ‘trashed’ simply because the
+researchers have declared a particular cultural perspective or personal
+involvement with the participants of the research. Quite the reverse: they
+should be congratulated for doing that. It is important to recognise that there
+is no way of abolishing or fully controlling for observer bias in qualitative
+research. This is most obviously the case when participant observation
+(Table 12.1) is used, but it is also true for other forms of data collection and
+of data analysis.
+If, for example, the research concerns the experience of adults with
+asthma living in damp and overcrowded housing and the perceived effect
+of these surroundings on their health, the data generated by techniques
+such as focus groups or semistructured interviews are likely to be heavily
+influenced by what the interviewer believes about this subject and by
+whether they are employed by the hospital chest clinic, the social work
+department of the local authority, or an environmental pressure group. But
+because it is inconceivable that the interviews could have been conducted
+
+Papers that go beyond numbers (qualitative research)  187
+Chapter 12
+by someone with no views at all and no ideological or cultural perspective,
+the most that can be required of the researchers is that they describe in
+detail where they are coming from so that the results can be interpreted
+accordingly.
+It is for this reason, incidentally, that qualitative researchers generally pre-
+fer to write up their work in the first person (‘I interviewed the participants’
+rather than ‘the participants were interviewed’), because this makes explicit
+the role and influence of the researcher. They also prefer the term ‘researcher
+perspective’ to ‘researcher bias’.
+Question five: What methods did the researcher use for collecting data and are
+they described in enough detail?
+Trisha once spent 2 years doing highly quantitative, laboratory-­based experi-
+mental research in which around 15 hours of every week were spent filling or
+emptying test tubes. There was a standard way to fill the test tubes, a standard
+way to spin them in the centrifuge, and even a standard way to wash them up.
+When she finally published her research, some 900 hours of drudgery was
+summed up in a single sentence: ‘Patients’ serum rhubarb levels were meas-
+ured according to the method described by Bloggs and Bloggs [reference to
+Bloggs and Bloggs’ paper on how to measure serum rhubarb]’.
+Trisha now spend quite a lot of her time doing qualitative research and can
+confirm that it is infinitely more fun. With research colleagues, she has spent
+some 30 years exploring the beliefs, hopes, fears and attitudes of diabetic
+patients from the minority ethnic groups in the East End of London (they
+began with British Bangladeshis and extended the work to other South Asian
+and, later, other ethnic groups). We had to develop, for example, a valid way
+of simultaneously translating and transcribing interviews that were con-
+ducted in Sylheti, a complex dialect of Bengali that has no written form. We
+found that participants’ attitudes appear to be heavily influenced by the pres-
+ence in the room of certain of their relatives, so we contrived to interview
+some patients in both the presence and the absence of these key relatives.
+We could go on describing the methods devised to address this particular
+research topic, but we have probably made our point: the methods section
+of a qualitative paper often cannot be written in shorthand or dismissed by
+reference to someone else’s research techniques. It may have to be lengthy
+and discursive because it is telling a unique story without which the results
+cannot be interpreted. As with the sampling strategy, there are no hard and
+fast rules about exactly what details should be included in this section of the
+paper. You should simply ask, ‘Have I been given enough information about
+the methods used?’ and, if you have, use your common sense to assess,
+‘Are these methods a sensible and adequate way of addressing the research
+question?’
+
+188  How to read a paper
+Chapter 12
+Question six: What methods did the researcher use to analyse the data and what
+quality control measures were implemented?
+The data analysis section of a qualitative research paper is the opportunity
+for the researcher(s) to demonstrate the difference between sense and non-
+sense. Having amassed a thick pile of completed interview transcripts or field
+notes, the genuine qualitative researcher has hardly begun. It is simply not
+good enough to flick through the text looking for ‘interesting quotes’ to sup-
+port a particular theory. The researcher must find a systematic way of analys-
+ing their data and, in particular, must seek to detect and interpret items of
+data that appear to contradict or challenge the theories derived from the
+majority. One of the best short articles on qualitative data analysis was pub-
+lished by Cathy Pope and Sue Ziebland in the BMJ a few years ago – look it
+out if you are new to this field and want to know where to start [23]. If you
+want the definitive textbook on qualitative research, which describes multi-
+ple different approaches to analysis, try the ‘qualitative bible’, which offers a
+smorgasbord of approaches [2].
+By far the most common way of analysing the kind of qualitative data that
+are generally collected in biomedical research is thematic analysis. In this, the
+researchers go through printouts of free text (or do the equivalent on screen),
+draw up a list of broad themes and allocate coding categories to each. For
+example, a ‘theme’ might be patients’ knowledge about their illness and
+within this theme, codes might include ‘transmissible causes’, ‘supernatural
+causes’, ‘causes due to own behaviour’ and so on. Note that these codes do not
+correspond to a conventional biomedical taxonomy (‘genetic’, ‘infectious’,
+‘metabolic’ and so on), because the point of the research is to explore the
+interviewees’ taxonomy, whether the researcher agrees with it or not.
+Thematic analysis is often tackled by drawing up a matrix or framework with
+a new column for each theme and a new row for each ‘case’ (e.g. an interview
+transcript) and cutting and pasting relevant segments of text into each
+box [9]. Thematic analysis can feed into the constant comparative method –
+in which each new piece of data is compared with the emerging summary of
+all the previous items, allowing step-­by-­step refinement of an emerging
+theory [24].
+Quite commonly these days, qualitative data analysis is performed with
+the help of a computer programme such as MAXQDA® (VERBI Software,
+Berlin, Germany), ATLAS-­ti® (ATLAS.ti Scientific Software Development,
+Berlin, Germany) or NVivo® (Lumivero, Denver, CO, USA), which makes it
+much easier to handle large datasets. The statements made by all the inter-
+viewees on a particular topic can be compared with one another, and
+sophisticated comparisons can be made such as ‘did people who made state-
+ment A also tend to make statement B?’ But, remember, a qualitative com-
+puter program does not analyse the data by autopilot, any more than a
+
+Papers that go beyond numbers (qualitative research)  189
+Chapter 12
+quantitative program like SPSS® (IBM, Armonk, NY, USA) can tell the
+researcher which statistical test to apply in each case. While the sentence
+‘data were analysed using NVivo’ might appear impressive, the ‘GIGO’ rule
+(garbage in, garbage out) often applies. Excellent qualitative data analysis
+can occur using the ‘VLDRT’ (very large dining room table) method, in
+which printouts of (say) interviews are marked up with felt pens and (say)
+the constant comparative method is undertaken manually instead of
+electronically.
+It is often difficult when writing up qualitative research to demonstrate
+how quality control was achieved. As mentioned in the previous section, just
+because the data have been analysed by more than one researcher does not
+necessarily assure rigour. Indeed, researchers who never disagree on their
+subjective judgements (is a particular paragraph in a patient’s account really
+evidence of ‘anxiety’ or ‘disempowerment’ or ‘trust’?) are probably not think-
+ing hard enough about their own interpretations. The essence of quality in
+such circumstances is more to do with the level of critical dialogue between
+the researchers, and in how disagreements were exposed and resolved. In
+analysing our early research data on the health beliefs of British Bangladeshis
+with diabetes, for example, three of us looked in turn at a typed interview
+transcript and assigned codings to particular statements [25]. We then com-
+pared our decisions and argued (sometimes heatedly) about our disagree-
+ments. Our analysis revealed differences in the interpretation of certain
+statements that we were unable to fully resolve. For example, we never
+reached agreement about what the term ‘taking exercise’ means in this ethnic
+group. This did not mean that one of us was ‘wrong’ but that there were
+inherent ambiguities in the data. Perhaps, for example, this sample of inter-
+viewees were themselves confused about what the term exercise meant and
+the benefits it offered to people with diabetes.
+Question seven: Are the  results credible and, if so, are they clinically
+important?
+We obviously cannot assess the credibility of qualitative results via the
+precision and accuracy of measuring devices, nor their significance via
+confidence intervals and numbers needed to treat. The most important tool
+to determine whether the results are sensible and believable, and whether
+they matter in practice, is plain common sense.
+One important aspect of the results section to check is whether the authors
+cite actual data. Claims such as ‘general practitioners did not usually recog-
+nise the value of annual appraisal’ would be more credible if one or two ver-
+batim quotes from the interviewees were reproduced to illustrate them. The
+results should be independently and objectively verifiable (e.g. by including
+longer segments of text in an appendix or online resource), and all quotes
+
+190  How to read a paper
+Chapter 12
+and examples should be indexed so that they can be traced back to an identi-
+fiable interviewee and data source.
+Question eight: What conclusions were drawn and  are they justified by
+the results?
+A quantitative research paper, presented in standard introduction, methods,
+research and discussion (or IMRAD) format (see Chapter 3), should clearly
+distinguish the study’s results (usually a set of numbers) from the interpreta-
+tion of those results. The reader should have no difficulty separating what the
+researchers found from what they think it means. In qualitative research,
+however, such a distinction is rarely possible, as the results are by definition
+an interpretation of the data. It is therefore necessary, when assessing the
+validity of qualitative research, to ask whether the interpretation placed on
+the data accords with common sense and that the researcher’s personal, pro-
+fessional and cultural perspective is made explicit so the reader can assess the
+‘lens’ through which the researcher has undertaken the fieldwork, analysis
+and interpretation. This can be a difficult exercise because the language we
+use to describe things tends to impugn meanings and motives that the
+­participants themselves may not share. Compare, for example, the two
+­statements, ‘three women went to the well to get water’ and ‘three women
+met at the well and each was carrying a pitcher’.
+It is becoming a cliché that the conclusions of qualitative studies, like those
+of all research, should be ‘grounded in evidence’ (i.e. that they should flow
+from what the researchers found in the field). Mays and Pope [7] suggest
+three useful questions for determining whether the conclusions of a qualita-
+tive study are valid:
+•• How well does this analysis explain why people behave in the way
+they do?
+•• How comprehensible would this explanation be to a thoughtful partici-
+pant in the setting?
+•• How well does the explanation cohere with what we already know?
+Question nine: Are the findings of the study transferable to other settings?
+One of the most common criticisms of qualitative research is that the
+findings of any qualitative study pertain only to the limited setting in
+which they were obtained. In fact, this is not necessarily any truer of
+qualitative research than of quantitative research. Look back at the example
+of women’s birth experiences in question three. A convenience sample of
+the first dozen women to give birth would provide little more than the
+collected experiences of these 12 women. A purposive sample as described
+in question three would extend the transferability of the findings to women
+
+Papers that go beyond numbers (qualitative research)  191
+Chapter 12
+­having a wide range of birth experience. But by making iterative
+adjustments to the sampling frame as the research study unfolds, the
+researchers will be able to develop a theoretical sample and test new
+theories as they emerge. For example (and note, we are making this
+example up), the researchers might find that better educated women seem
+to have more psychologically traumatic experiences than less well educated
+women. This might lead to a new hypothesis about women’s expectations
+(the better educated the woman, the more she expects a ‘perfect birth
+experience’), which would in turn lead to a change in the purposive
+sampling strategy (we now want to find extremes of maternal education)
+and so on. The more the research has been driven by this kind of progressive
+focusing and iterative data analysis, the more its findings are likely to be
+transferable beyond the sample itself.
+Conclusion
+Doctors have traditionally placed a high value on number-­based data, which
+may in reality be misleading, reductionist and irrelevant to the real issues.
+The increasing popularity of qualitative research in the biomedical sciences
+has arisen largely because quantitative methods provided either no answers,
+or the wrong answers, to important questions in both clinical care and ser-
+vice delivery. If you still feel that qualitative research is necessarily second
+rate by virtue of being a ‘soft’ science, you should be aware that you are out of
+step with much mainstream opinion on this topic.
+Back in 1993, Catherine Pope and Nicky Britten presented at a conference
+a paper entitled ‘Barriers to qualitative methods in the medical mindset’, in
+which they showed their collection of rejection letters from biomedical jour-
+nals [26]. The letters revealed a striking ignorance of qualitative methodol-
+ogy on the part of reviewers. In other words, the people who had rejected the
+papers often appeared to be incapable of distinguishing good qualitative
+research from bad.
+Somewhat ironically, poor-­quality qualitative papers now appear regu-
+larly in some medical journals, which appear to have undergone an about-­
+face in editorial policy since Pope and Britten’s exposure of the ‘medical
+mindset’. We hope, therefore, that the questions listed earlier, and the sub-
+sequent references, will assist reviewers in both camps: those who con-
+tinue to reject qualitative papers for the wrong reasons and those who
+have climbed on the qualitative bandwagon and are now accepting such
+papers for the wrong reasons! If you’re interested in qualitative research,
+you might like to read the open letter that Trisha and colleagues wrote to
+the BMJ asking them to change their editorial bias against qualitative
+research [27].
+
+192  How to read a paper
+Chapter 12
+Exercises based on this chapter
+1. Search electronically for the paper on attitudes to vaping by Rooke
+et al. [28]. What was the research question? What kind of sample was
+selected and why? What qualitative methods were used and what data
+were collected? What were the findings and how far do you trust them?
+When you have read Chapter 13, how might you use these qualitative
+findings to inform the design of a quantitative survey?
+2. Take a look at these two papers on diabetes: ‘This does my head in’ [29]
+and ‘Sociocultural influences on the behaviour of South Asian women
+with diabetes in pregnancy’ [30]. What was the research question in each
+case? What was the sample and how was it justified? What qualitative
+methods were used and why? What did you learn about the patient expe-
+rience of diabetes from these papers that you did not know (and could not
+have gained) from quantitative studies?
+References
+1. Black N. Why we need qualitative research. Journal of Epidemiology and
+Community Health 1994; 48: 425–6.
+2. Denzin NK, Lincoln YS, Giardina MD, Cannella GS. The SAGE Handbook of
+Qualitative Research, 6th edn. Sage, London, 2023.
+3. Giacomini MK, Cook DJ. Users’ guides to the medical literature XXIII. Qualitative
+research in health care A. Are the results of the study valid? JAMA 2000; 284:
+357–62.
+4. Giacomini MK, Cook D. Users’ guides to the medical literature: XXIII. Qualitative
+research in health care B. What are the results and how do they help me care for
+my patients? JAMA 2000; 284: 478–82.
+5. Noyes J, Booth A, Cargo M, et al. Chapter 21: Qualitative Evidence. In: Higgins
+JPT, Green S (eds), Cochrane Handbook for Systematic Reviews of Interventions
+Version 6.3. London: Cochrane Collaboration; 2022.
+6. Noyes J, Booth A, Moore G, et al. Synthesising quantitative and qualitative evi-
+dence to inform guidelines on complex interventions: clarifying the purposes,
+designs and outlining some methods. BMJ Global Health 2019; 4(Suppl 1):
+e000893.
+7. Mays N, Pope C. Qualitative research in health care: assessing quality in qualita-
+tive research. BMJ 2000; 320: 50.
+8. Gilgun JF. Reflexivity and qualitative research. Current Issues in Qualitative
+Research 2010; 1(2): 1–8.
+9. Reeves S, Albert M, Kuper A, et al. Qualitative research: why use theories in quali-
+tative research? BMJ 2008; 337: 631–4.
+10. Lingard L, Albert M, Levinson W. Grounded theory, mixed methods, and action
+research. BMJ 2008; 337: a567.
+
+Papers that go beyond numbers (qualitative research)  193
+Chapter 12
+11. Kuper A, Lingard L, Levinson W. Critically appraising qualitative research. BMJ
+2008; 337: a1035.
+12. Kuper A, Reeves S, Levinson W. Qualitative research: an introduction to reading
+and appraising qualitative research. BMJ 2008; 337: 404–7.
+13. Reeves S, Kuper A, Hodges BD. Qualitative research methodologies: ethnography.
+BMJ 2008; 337: a1020.
+14. Pope C, Mays N. Qualitative Research in Health Care, 5th edn. Chichester: Wiley; 2024.
+15. Greenhalgh T, Thorne S, Malterud K. Time to challenge the spurious hierarchy of
+systematic over narrative reviews? European Journal of Clinical Investigation 2018;
+48: e12931.
+16. Lewin S, Booth A, Glenton C, et al. Applying GRADE-­CERQual to qualitative
+evidence synthesis findings: introduction to the series. Implementation Science
+2018; 13(Suppl 1): 2.
+17. Lewin S, Bohren M, Rashidian A, et al. Applying GRADE-­CERQual to qualitative
+evidence synthesis findings. Paper 2: How to make an overall CERQual assess-
+ment of confidence and create a summary of qualitative findings table.
+Implementation Science 2018; 13(Suppl 1):10.
+18. Munthe-­Kaas H, Bohren MA, Glenton C, et al. Applying GRADE-­CERQual to
+qualitative evidence synthesis findings. Paper 3: How to assess methodological
+limitations. Implementation Science 2018; 13(Suppl 1): 9.
+19. Edmunds LD, Ovseiko PV, Shepperd S, et al. Why do women choose or reject
+careers in academic medicine? A narrative review of empirical evidence. Lancet
+2016; 388: 2948–58.
+20. Noyes J, Booth A, Cargo M, et al. Chapter 21: Qualitative evidence. In: Cochrane
+Handbook for Systematic Reviews of Interventions, Version 6.4. Oxford: Cochrane,
+2023. URL: https://training.cochrane.org/handbook/current/chapter-­21 (accessed
+13 June 2024).
+21. Barbour RS. Checklists for improving rigour in qualitative research a case of the
+tail wagging the dog? BMJ 2001; 322: 1115.
+22. Dixon-­Woods M, Shaw RL, Agarwal S, et al. The problem of appraising qualita-
+tive research. Quality and Safety in Health Care 2004; 13(3): 223–5.
+23. Pope C, Ziebland S, Mays N. Qualitative research in health care: analysing qualita-
+tive data. BMJ 2000; 320: 114.
+24. Glaser BG. The constant comparative method of qualitative analysis. Social
+Problems 1965; 12: 436–45.
+25. Greenhalgh T, Helman C, Chowdhury AM. Health beliefs and folk models of
+­diabetes in British Bangladeshis: a qualitative study. BMJ 1998; 316: 978–83.
+26. Pope C, Britten N. The quality of rejection: barriers to qualitative methods in the
+medical mindset. Paper presented at BSA Medical Sociology Group annual
+­conference, 1993.
+27. Greenhalgh T, Annandale E, Ashcroft R, et al. An open letter to The BMJ editors
+on qualitative research. BMJ 2016; 352: i563.
+28. Rooke C, Cunningham-­Burley S, Amos A. Smokers’ and ex-­smokers’ understanding
+of electronic cigarettes: a qualitative study. Tobacco Control 2016; 25(e1): e60–6.
+
+194  How to read a paper
+Chapter 12
+29. Hinder S, Greenhalgh T. ‘This does my head in’. Ethnographic study of
+­self-­management by people with diabetes. BMC Health Services Research 2012;
+12: 83.
+30. Greenhalgh T, Clinch M, Afsar N, et al. Socio-­cultural influences on the behav-
+iour of South Asian women with diabetes in pregnancy: qualitative study using a
+multi-­level theoretical approach. BMC Medicine 2015; 13: 120.
+
+How to Read a Paper: The Basics of Evidence-Based Healthcare, Seventh Edition.
+Trisha Greenhalgh and Paul Dijkstra.
+© 2025 John Wiley & Sons Ltd. Published 2025 by John Wiley & Sons Ltd.
+Papers that report
+questionnaire research
+Chapter 13
+The rise and rise of questionnaire research
+When and where did you last fill out a questionnaire? They come through
+the door and appear in our pigeon holes at work. We get them as email
+attachments and find them in the dentist’s waiting room. The kids bring
+them home from school, and it’s not uncommon for one to accompany the
+bill in a restaurant. Online questionnaires seem to pop up with increasing
+frequency, asking everything from our political views to our opinions on TV
+programmes.
+This chapter is based on a series of papers that Trisha edited some years
+ago for the BMJ, written by a team led by her colleague Petra Boynton [1–­3].
+That series has stood the test of time, although, since its publication,
+questionnaire research has to a large extent gone digital. The principles,
+however, remain the same. There is probably more bad questionnaire
+research in the literature than just about any other study design. While you
+need a laboratory to do bad lab work, and a supply of medicines to do bad
+pharmaceutical research, all you need to do to produce bad questionnaire
+research is to write out a list of questions and ask a few people to answer
+them, either by ticking boxes on a printed sheet or (more commonly these
+days) entering your responses online.
+Questionnaires are often considered as an ‘objective’ means of collecting
+information about people’s knowledge, beliefs, attitudes and behaviour [4,5]. Do
+our patients like our opening hours? What do teenagers think of a local anti-­
+drugs campaign and has it changed their attitudes? How much do nurses know
+about the management of asthma? What proportion of the population view
+themselves as gay or bisexual? Why don’t doctors use computers to their
+maximum potential? You can probably see from these examples that
+questionnaires can seek both quantitative data (x per cent of people like our
+services) and qualitative data (people using our services have xyz experiences).
+
+196  How to read a paper
+Chapter 13
+In other words, questionnaires are not a ‘quantitative method’ or a ‘qualitative
+method’ but a tool for collecting a range of different types of data, depending on
+the question asked in each item and the format in which responders are expected
+to answer them.
+We’ve already used the expression ‘GIGO’ (garbage in, garbage out) in pre-
+vious chapters to make the point that poorly structured instruments lead to
+poor quality data, misleading conclusions and woolly recommendations.
+Nowhere is that more true than in questionnaire research. While clear guid-
+ance on the design and reporting of randomised controlled trials (RCTs) and
+systematic reviews is now widely used (see the discussion about the
+CONSORT checklist in Chapter 6 and the PRISMA and AMSTAR checklists
+in Chapter 9), comparable frameworks for questionnaire research have been
+published in relatively obscure journals and are less widely cited  [4–­8].
+Perhaps for this reason, despite a wealth of detailed guidance in the specialist
+literature [9,10], elementary methodological errors are common in question-
+naire research undertaken by health professionals [1–­3].
+Before we turn to the critical appraisal, a word about terminology. A ques-
+tionnaire is designed to measure formally an aspect of human psychology.
+We sometimes refer to questionnaires as ‘instruments’. The questions within
+a questionnaire are sometimes known as items. An item is the smallest unit
+within the questionnaire that is individually scored. It might comprise a stem
+(‘pick which of the following responses corresponds to your own view’) and
+then five possible options. Or it might be a simple ‘yes/no’ or ‘true/false’
+response.
+Ten questions to ask about a paper describing
+a questionnaire study
+Question one: What was  the research question and  was the  questionnaire
+appropriate for answering it?
+Look back to Chapter 3, where we describe three preliminary questions to get
+you started in appraising any paper. The first of these was ‘What was the
+research question and why was the study needed?’. This is a particularly good
+starter question for questionnaire studies, because inexperienced researchers
+often embark on questionnaire research without clarifying why they are
+doing it or what they want to find out. In addition, people often decide to use
+a questionnaire for studies that need a totally different method. Sometimes, a
+questionnaire will be appropriate but only if used within a mixed-­methods
+study (e.g. to extend and quantify the findings of an initial exploratory
+phase). Table  13.1 gives some real examples based on papers that Petra
+Boynton and Trisha collected from the published literature and offered by
+participants in courses they have run.
+
+Table 13.1  Examples of research questions for which a questionnaire may not be the most appropriate design
+Broad area of
+research
+Example of research
+questions
+Why is a questionnaire NOT the most
+appropriate method?
+What method(s) should be used instead?
+Burden of
+disease
+What is the prevalence of
+asthma in schoolchildren?
+A child may have asthma but the parent
+does not know it; parents may think
+incorrectly that their child has asthma;
+or they may withhold information that is
+perceived as stigmatising
+Cross-­sectional survey using standardised diagnostic
+criteria and/or systematic analysis of medical
+records
+Professional
+behaviour
+How do general
+practitioners manage low
+back pain?
+What doctors say they do is not the same
+as what they actually do, especially

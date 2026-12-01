@@ -1,0 +1,434 @@
+1    A NOVICE IS NOT A LITTLE EXPERT
+3
+A NOVICE IS NOT A LITTLE
+EXPERT
+1
+NOVICES AND EXPERTS
+
+4
+1
+HOW DOES OUR BRAIN WORK?
+3
+
+CHI, M. T. H., FELTOVICH, P. J., & GLASER, R. (1979). CATEGORIZATION AND REPRESENTATION
+OF PHYSICS PROBLEMS BY EXPERTS AND NOVICES. COGNITIVE SCIENCE 5, 121–152 AVAILABLE FROM:
+HTTPS://ONLINELIBRARY.WILEY.COM/DOI/EPDF/10.1207/S15516709COG0502_2.
+A NOVICE IS NOT A LITTLE
+EXPERT
+1
+PAPER
+
+“Categorization and representation of physics problems
+by experts and novices”3
+QUOTE
+“Not only do experts have more knowledge and can work faster
+than beginners, they also look at or tackle problems differently
+(i.e. what you know determines what you see)”.
+Why you should read this article
+In 1537, a Swiss physician, alchemist, and astrologer named Paracelsus
+outlined a method for creating homunculi (Latin for little people). Short
+but sweet, a mini-human is created by nourishing a male sperm on human
+blood in a horse’s womb where a small version of a living human child
+grows. This evolved into what became known as preformationism, the
+theory that animals develop from miniature versions of themselves. Sperm
+were thought to be complete preformed individuals called animalcules,
+which developed in the woman’s womb into fully formed beings. In 1694,
+Nicolaas Hartsoecker, in his Essai de Dioptrique about what could be seen
+with the aid of Antoni van Leeuwenhoek’s microscope, wrote of and
+produced an image of a tiny human form curled up inside the sperm (see
+Figure 1.1), which he called le petit animal (animalcule) with the human
+version being le petit l’infant (homunculus). The sperm was a homunculus,
+identical in all but size to an adult. It is just a matter of growth!
+As odd as this may sound today, many people actually think that this
+same thing is true about the cognitive/intellectual development of a child
+(and by extension, a novice) into an adult (and by extension, an expert).
+A good example of this is discovery learning. The thinking behind
+this form of education is that since the epistemology of the scientist
+(i.e. an expert) is to discover and create new knowledge through
+HOMUNCULUS
+A miniature human
+
+1    A NOVICE IS NOT A LITTLE EXPERT
+5
+experimentation, many mistaken educators and researchers have chosen
+to apply this approach to the school as a pedagogy for teaching students
+(i.e. novices) (Kirschner, 2009). Michelene Chi, Robert Glaser, and Paul
+Feltovich broke with this myth showing how experts not only know more
+than novices, but that they also think differently.
+FIGURE 1.1
+PREFORMATION,
+DRAWN BY
+NICOLAS
+HARTSOECKER
+Abstract of the article
+This study investigates the differences between how physics problems
+are represented in novices and experts in relation to the organisation of
+physics knowledge. Different experiments included; problem categories
+as a means of representation, category differences used by experts
+and novices, differences in category knowledge, and aspects of the
+problems that form problem categorisation and how they’re represented.
+The results from these experiments suggest that experts and novices
+represent problems differently with particular categorisation of the
+problems and also that the success in completing the problems depends
+on domain-specific knowledge. Experts use deep physics principles to
+categorise and solve problems whereas novices use superficial features.
+The article
+In their search for differences between experts and beginners in solving
+problems, Chi and her colleagues focused on the very first step when
+solving a problem, namely reading and interpreting the problem. When
+dealing with a new problem, the first question is always: what kind of
+problem is this? To answer this question, you often try to remember
+similar problems that you have encountered before. You search for
+landmarks. Classifying the problem in a specific category of similar
+Landmarks help
+classify a problem
+
+1
+HOW DOES OUR BRAIN WORK?
+6
+Novices have simple
+limited schemata
+problems is the first step in solving it. The idea is that experts already
+interpret or categorise problems when reading in a way that’s different
+from beginners, and therefore they’re able to solve them more easily,
+more quickly, and better.
+How people categorise a problem depends on previous experiences
+with similar problems, which shapes how they determine what the
+problem is and the quality of their solutions. We know this since 1946
+when A. D. de Groot published his PhD thesis (which was later translated
+into English in 1965) on how chess masters interpret chess problems.
+He found that the chess masters’ knowledge and the way of thinking is
+essentially different from that of beginners. Not only do experts have
+more knowledge and can work faster than beginners, they also look
+at or tackle problems differently (i.e. what you know determines what
+you see). Masters quickly recognise a particular chess position and
+then determine subsequent moves based on their prior experiences. In
+the same way, doctors interpret the history (anamnesis) and charts of a
+new patient by using their knowledge of similar clinical histories and
+charts that they have dealt with and then make their diagnoses based on
+this. Thus, our prior knowledge determines the quality of our problem-
+solving. As experts have both more knowledge as well as qualitatively
+better knowledge (this is called deep, conceptual knowledge), the
+categorisation of problems will give them a head start on beginners.
+Prior knowledge about problems and their solutions are built through
+experience with many different types of problems. In this way, experts
+have acquired rich knowledge about different types of problems and their
+solutions which they store in their long-term memory; that is they have
+rich knowledge schemata.
+CONCEPTUAL
+KNOWLEDGE
+Deep understanding
+of concepts and
+principles
+THE TERM SCHEMA was first used in psychology by Jean
+Piaget (1896–1980), a Swiss psychologist who studied cognitive
+psychological development in children. In his words (1952), a
+cognitive schema is “a cohesive, repeatable action sequence
+possessing component actions that are tightly interconnected
+and governed by a core meaning”. See it as a way of organising
+knowledge; a mental structure of already learnt and available
+knowledge, skills, and even ideas that is used for organising and
+perceiving new information.
+SCHEMA
+Cognitive framework
+which organises
+knowledge
+Such a schema may consist of characterisations of different types of
+problems, possible solutions, different contexts within which these
+problems may arise, etc. Beginners also have schemata, but these are less
+
+1    A NOVICE IS NOT A LITTLE EXPERT
+7
+extensive and profound (i.e. they are poor). The use of these schemata is
+therefore less effective for them and sometimes even counterproductive.
+Beginners often interpret problems by looking at what is called surface
+characteristics such as “a previous problem also dealt with a moving
+object and this problem does too” and thus, use the wrong formula
+(e.g. velocity instead of acceleration). Experts, however, see the
+underlying concepts of a problem such as “the first problem was about a
+constant speed, but this is about acceleration, so it’s different”. Because
+of their extensive and qualitatively better schemata, experts know how
+to quickly and accurately categorise new problems and link them to a
+correct solution strategy and solution.
+In their article Chi, Feltovich, and Glaser study the link between a
+person’s prior knowledge and how (s)he categorises problems. To do this
+they carried out a series of experiments comparing how first-year physics
+students (novices) and PhD candidates (experts) divide and classify a
+series of physics tasks into different types. What they found was that the
+experts indeed classified the types of tasks differently from the beginners.
+Do students with a lot of prior knowledge categorise problems
+differently than students with little prior knowledge?
+The study showed that while experts and beginners both categorised the
+assignments, they did it in different ways. The beginners categorised
+the problems based on the characteristics in the description of the
+assignment (e.g. these problems deal with blocks on an inclined plane).
+The experts, on the other hand, categorised the problems based on
+the underlying physical laws (e.g. these problems deal with the law of
+conservation of energy). Because of their focus on the deeper, underlying
+physical laws, experts also immediately had a solution strategy that
+matched the problem while the beginners, due to their focus on surface
+characteristics, made that link more slowly if at all.
+What prior knowledge is actually activated when people
+encounter a new problem?
+In identifying and categorising problems, the researchers mapped the
+students’ knowledge schemata with respect to the problems. Again, the
+beginners focused on superficial problem characteristics while the experts’
+focused on physical laws and the circumstances in which they apply.
+Which words in the problem description do novices and experts
+pay attention to when they try to interpret a new problem?
+Finally, the researchers asked the students to think aloud and freely
+associate while reading the problem statements. The goal of this was to find
+out how the students arrived at their categorisations. It was striking that the
+beginners based their categorisation specifically on words in the problem
+Experts can ‘see’
+underlying concepts
+
+1
+HOW DOES OUR BRAIN WORK?
+8
+statement such as “friction” or “gravity”. Experts, on the other hand, gave
+descriptions of the states and conditions of the physical situation described
+by the problem and in some instances, based on transformed or derived
+features, such as a “before and after situation” or “no external forces”.
+This study shows that the prior knowledge of experts differs from
+that of beginners (see Table 1.1). When encountering a new problem,
+experts think in a very solution-oriented way and their prior knowledge
+is mainly procedural in nature about how to tackle a problem along
+with a deep conceptual knowledge about the conditions under which
+the procedures can be applied. The prior knowledge of beginners,
+on the other hand, consists mainly of descriptions of the physical
+characteristics of various problems, but does not include the link with
+possible solutions.
+BEGINNERS
+Problem-specific
+categorisation
+EXPERTS
+Deeper, generalised
+categorisation
+4
+
+YOU’LL READ MORE ABOUT THIS IN CHAPTER 6 WHEN DAVID AUSUBEL AND THE USE OF ADVANCE
+ORGANISERS IS DISCUSSED.
+Conclusions/implications of the work for educational
+practice
+Research that compares the prior knowledge of beginners with that
+of experts shows that the difference is not only quantitative (i.e. that
+experts know more) but also qualitatively (i.e. their knowledge is also
+organised differently). This insight brings with it three important
+implications for education: (1) beginners are not empty barrels that
+have to be filled, (2) beginners are not “small” experts, and (3) teaching/
+instruction should take this into account.
+For optimal learning, new knowledge must be related to the
+knowledge that students have already acquired. New knowledge must
+be integrated into existing schemata.4 Jean Piaget called this assimilation
+and accommodation.
+TABULA RASA
+The mind as a
+blank slate
+ASSIMILATION
+Incorporating
+new knowledge in
+existing schemata
+ACCOMMODATION
+Altering existing
+schemata to fit new
+knowledge
+TABLE 1.1
+DIFFERENCES
+BETWEEN
+EXPERTS AND
+NOVICES
+NOVICES
+EXPERTS
+■
+■No access to relevant schemata
+■
+■Possess schemata for encoding
+elements into a single entity
+■
+■Attempt to remember and process
+individual elements
+■
+■Skills acquisition without needing to
+recall the rule
+■
+■Need to apply cognitive capacity
+to inefficient problem-solving
+■
+■Automation important for complex
+problem-solving transfer
+■
+■Work backwards (means-end)
+■
+■Work forwards
+Based on: Chi, Glaser, & Rees, 1982; De Groot, 1965; Kalyuga, Kalyuga, Chandler, & Sweller,
+1998; Schneider & Shiffrin, 1977; Wilson & Cole, 1991.
+
+1    A NOVICE IS NOT A LITTLE EXPERT
+9
+Beginners have knowledge schemata which are rudimentary,
+incomplete, shallow, and often contain misconceptions (e.g. naïve
+hypotheses such as if you kick a ball, then there are still forces working
+upon it pushing it forward). New knowledge must be given a place in
+them, either by hanging the new knowledge in them (assimilation) or
+by adapting them to the new knowledge (accommodation). If a schema
+contains errors, as is often the case for beginners, then the teacher
+must focus her/his attention on changing those existing schemata by
+either eliminating the misconceptions or by helping the student learn
+and understand the underlying principles. To do this, the teacher needs
+to make an effort to gain insight into how the student categorises;
+to understand the schemata so as to take the proper steps to adjust
+them step by step. It is, thus, extremely important to keep in mind that
+the novices’ prior knowledge and assumptions are not simply a less
+extensive version of what the expert knows and assumes, but that they
+really are different.
+As the novice is not a miniature expert, it’s extremely important
+to realise that what may work very well for an expert (e.g. discovery
+learning, problem-based learning, inquiry learning) usually doesn’t
+work well or is even harmful and counterproductive for the novice (and
+vice versa). This is known as the expertise reversal effect (Sweller, Ayres,
+Kalyuga, & Chandler, 2003): a reversal of the effectiveness of instructional
+techniques on learners with differing levels of prior knowledge. While
+an expert can be given a problem to be solved after having been taught a
+certain technique or principle, a novice should be given a more structured
+approach to using that principle for solving the same problem, for
+example in the form of a worked example. Kalyuga et al. note here that
+as the learner advances, a fading procedure whereby steps in the solution
+procedure are gradually left open for the learner to carry out her-/himself,
+is superior to an abrupt switch from worked example to problems. This
+MISCONCEPTIONS
+Error in an existing
+schema
+EXPERTISE
+REVERSAL EFFECT
+What works for
+experts doesn’t
+work for beginners
+and vice versa
+JEAN PIAGET distinguished two important processes in their
+development: assimilation and accommodation. Assimilation is
+the process by which new knowledge is inserted into existing
+knowledge schemata while accommodation is the process by which
+existing knowledge schemata are adapted to the new knowledge.
+When a child sees a Great Dane or a Chihuahua on a leash in
+the park for the first time, the dogs will be classified in the child’s
+existing dog-schema (assimilation). However, this schema itself will
+also change, as dogs can from now on be just as big as a Great
+Dane or as small as a Chihuahua (accommodation).
+
+1
+HOW DOES OUR BRAIN WORK?
+10
+slow reduction of guidance as learner expertise increases is an example
+of the guidance-fading effect; a direct instructional application that is
+consistent with the expertise reversal effect.
+Epistemology is not pedagogy!
+How to use the work in your teaching
+Differentiation with respect to how one teaches cannot be ignored. This
+article shows that differentiation is desirable at an early stage in the learning
+process, including when a learner reads the assignment given to her/him.
+For example, students who are good at maths may immediately link the
+assignment to possible solution strategies while weaker students need your
+guidance to think about the possible solution strategies when categorising
+the problem. During this supervision it’s important to try to make the
+student’s thinking process explicit, so as to try to determine what her/his
+prior knowledge is, whether or not it’s correct, and where it needs to be
+adapted. Asking students to think aloud and discussing what they have done
+and why can help you to help them on their way to thinking like an expert.
+Takeaways
+■
+■Beginners aren’t “little” experts; they know less and think differently
+than experts.
+■
+■Children also aren’t small adults. They see the world very differently
+and therefore have to learn differently.
+■
+■A teaching approach that works well with an expert will most probably
+not work well with a beginner and can even be detrimental to their
+learning.
+■
+■Try to differentiate at an early stage.
+■
+■The epistemology of the expert is not the proper pedagogy for the
+learner.
+■
+■Beware the “curse of knowledge”5: a cognitive bias where instructors who
+are highly knowledgeable in a domain forget the steps they took to acquire
+that knowledge and can’t understand why novices just don’t “get it”.
+References
+CHI, M. T. H., FELTOVICH, P. J., & GLASER, R. (1979). CATEGORIZATION AND REPRESENTATION
+OF PHYSICS PROBLEMS BY EXPERTS AND NOVICES. COGNITIVE SCIENCE, 5, 121–152. DOI: 10.1207/
+S15516709COG0502_2 AVAILABLE FROM: HTTPS://ONLINELIBRARY.WILEY.COM/DOI/EPDF/10.1207/
+S15516709COG0502_2.
+CHI, M. T. H., GLASER, R., & REES, E. R. (1982). EXPERTISE IN PROBLEM SOLVING. IN R. S.
+STERNBERG (ED.), ADVANCES IN THE PSYCHOLOGY OF HUMAN INTELLIGENCE (VOL. 1, PP. 1–75).
+HILLSDALE, NJ: ERLBAUM. AVAILABLE FROM WWW.DTIC.MIL/DTIC/TR/FULLTEXT/U2/A100138.PDF.
+DIFFERENTIATION
+Tailoring instructional
+methods for
+different learners
+5
+
+KENNEDY, J. (1995). DEBIASING THE CURSE OF KNOWLEDGE IN AUDIT JUDGMENT. THE ACCOUNTING
+REVIEW, 70, 249–273. AVAILABLE FROM: WWW.JSTOR.ORG/STABLE/248305.
+
+1    A NOVICE IS NOT A LITTLE EXPERT
+11
+DE GROOT, A. D. (1946). HET DENKEN VAN DEN SCHAKER. [THINKING PROCESSES IN CHESS PLAYERS].
+AMSTERDAM, THE NETHERLANDS: NOORD HOLLANDSCHE. AVAILABLE FROM: WWW.DBNL.ORG/
+TEKST/GROO004DENK01_01/GROO004DENK01_01.PDF
+DE GROOT, A. D. (1965). THOUGHT AND CHOICE IN CHESS. DEN HAAG, THE NETHERLANDS: DE
+GRUYTER MOUTON.
+KALYUGA, S., CHANDLER, P., & SWELLER, J. (1998). LEVELS OF EXPERTISE AND
+INSTRUCTIONAL DESIGN. HUMAN FACTORS, 40(1), 1–17. AVAILABLE FROM: WWW.RESEARCHGATE.
+NET/PUBLICATION/220457696_LEVELS_OF_EXPERTISE_AND_INSTRUCTIONAL_DESIGN.
+KENNEDY, J. (1995). DEBIASING THE CURSE OF KNOWLEDGE IN AUDIT JUDGMENT. THE
+ACCOUNTING REVIEW, 70, 249–273. AVAILABLE FROM: WWW.JSTOR.ORG/STABLE/248305.
+KIRSCHNER, P. A. (2009). EPISTEMOLOGY OR PEDAGOGY, THAT IS THE QUESTION. IN S. TOBIAS
+AND T. M. DUFFY, CONSTRUCTIVIST INSTRUCTION: SUCCESS OR FAILURE? (PP. 144–157). NEW YORK, NY:
+ROUTLEDGE. AVAILABLE VIA HTTP://DSPACE.OU.NL/BITSTREAM/1820/2326/1/EPISTEMOLOGY%20
+OR%20PEDAGOGY%20-%20THAT%20IS%20THE%20QUESTION.PDF.
+PIAGET, J. (1952). THE ORIGINS OF INTELLIGENCE IN CHILDREN. NEW YORK, NY: INTERNATIONAL
+UNIVERSITY PRESS. [LA NAISSANCE DE L’INTELLIGENCE CHEZ L’ENFANT] (1936), ALSO TRANSLATED
+AS THE ORIGIN OF INTELLIGENCE IN THE CHILD (LONDON: ROUTLEDGE AND KEGAN PAUL, 1953).
+SCHNEIDER, W., & SHIFFRIN, R. M. (1977). CONTROLLED AND AUTOMATIC HUMAN
+INFORMATION PROCESSING: I. DETECTION, SEARCH, AND ATTENTION. PSYCHOLOGICAL
+REVIEW, 84, 1–66. AVAILABLE FROM: HTTP://CITESEERX.IST.PSU.EDU/VIEWDOC/
+DOWNLOAD?DOI=10.1.1.470.2718&REP=REP1&TYPE=PDF.
+SWELLER, J., AYRES, P. L., KALYUGA, S., & CHANDLER, P. A. (2003). THE EXPERTISE REVERSAL
+EFFECT. EDUCATIONAL PSYCHOLOGIST, 38(1), 23–31. DOI: 10.1207/S15326985EP3801_4 (OPEN ACCESS).
+WILSON, B., & COLE, P. (1991). A REVIEW OF COGNITIVE TEACHING MODELS. EDUCATIONAL
+TECHNOLOGY RESEARCH AND DEVELOPMENT, 39(4), 47–64.
+Suggested readings and links
+HOW EXPERTS DIFFER FROM NOVICES.
+AVAILABLE FROM WWW.NAP.EDU/READ/9853/CHAPTER/5.
+This chapter in How people learn: Brain, mind, experience,
+and school: Expanded Edition illustrates key scientific
+findings that have come from the study of people who
+have developed expertise in areas such as chess, physics,
+mathematics, electronics, and history. We discuss these
+examples not because all school children are expected to
+become experts in these or any other areas, but because
+the study of expertise shows what the results of successful
+learning look like.
+THE MAKING OF AN EXPERT.
+AVAILABLE FROM HTTPS://HBR.ORG/2007/07/THE-MAKING-OF-AN-EXPERT.
+This article in the Harvard Business Review was written by
+Anders Ericsson (professor of psychology at Florida State
+University), Michael Prietula (professor at the Goizueta
+Business School), and Edward Cokely (research fellow
+at the Max Planck Institute for Human Development).
+They discuss how scientific research has shown that true
+expertise is the product of years of intense practice and
+dedicated coaching.
+
+1
+HOW DOES OUR BRAIN WORK?
+12
+TCU PSYCHOLOGY OF THINKING AND LEARNING “EXPERTS VS.
+NOVICES”.
+AVAILABLE FROM WWW.YOUTUBE.COM/WATCH?V=JZ_C6MNRYFI&T=80S.
+A neuropsychological video on the differences between
+novices and experts. While interesting, the video does
+break every rule with respect to the redundancy principle
+from cognitive load theory.

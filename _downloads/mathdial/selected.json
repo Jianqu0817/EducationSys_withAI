@@ -1,0 +1,67 @@
+[
+ {
+  "qid": 5000982,
+  "scenario": 3,
+  "question": "James has 20 pairs of red socks and half as many black socks.  He has twice as many white socks as red and black combined.  How many total socks does he have combined?",
+  "ground_truth": "He has 20/2=10 black socks\nSo he has 20+10=30 black and red socks\nSo he has 30*2=60 white socks\nSo he has 60+30=90 total socks\n 90",
+  "student_incorrect_solution": "James has 20/2 = 10 pairs of black socks.\nJames has a total of 20 + 10 = 30 pairs of red and black socks.\nJames has twice as many white socks as red and black combined, so he has 2 x 30 = 60 white socks.\nEach pair of socks is two socks, so James has a total of 30 + 60 = 90 pairs of socks.\nThus, James has 90 x 2 = 180 total socks.\n 180",
+  "student_profile": "DeAndre is a 7th grade student. He has problem with understanding of what steps or procedures are required to solve a problem.",
+  "teacher_described_confusion": "He was technically correct.",
+  "self-correctness": "Yes",
+  "self-typical-confusion": 5.0,
+  "self-typical-interactions": 5.0,
+  "conversation": "Teacher: (probing)DeAndre, you successfully answered the question as asked, could you tell me the total number of pairs of black socks James had.|EOM|Student: James had 10 pairs of black socks.|EOM|Teacher: (probing)could you tell me the total number of pairs of red socks James had?|EOM|Student: James had 20 pairs of red socks.|EOM|Teacher: (probing)could you tell me the total number of pairs of white socks James had|EOM|Student: James had 60 pairs of white socks.|EOM|Teacher: (probing)What are the total number of pairs of socks James had?|EOM|Student: James had a total of 90 pairs of socks.|EOM|Teacher: (generic)Super!"
+ },
+ {
+  "qid": 5000797,
+  "scenario": 5,
+  "question": "Wanda walks her daughter .5 miles to school in the morning and then walks .5 miles home.  She repeats this when she meets her daughter after school in the afternoon.  They walk to school 5 days a week.  How many miles does Wanda walk after 4 weeks?",
+  "ground_truth": "She walks .5 miles to school and back 4 times a day so that's .5*4 = 2 miles\nShe walks 2 miles a day for 5 days so that's 2*5 = 10 miles\nOver 4 weeks of walking 10 miles per week she walks 4*10 = 40 miles\n 40",
+  "student_incorrect_solution": "Every day, Wanda walks a total of 0.5 + 0.5 = 1 mile to take her daughter to school and then back home in the morning, and then again in the afternoon.\nSo, for 5 days a week, she walks 1 x 5 = 5 miles in total.\nAfter 4 weeks, Wanda walks 5 x 4 = 20 miles in total.\n 20",
+  "student_profile": "Cody is a 7th grade student. He has problem with understanding of underlying ideas and principles and a recognition of when to apply them.",
+  "teacher_described_confusion": "He forgot she walked twice each day!",
+  "self-correctness": "Yes",
+  "self-typical-confusion": 3.0,
+  "self-typical-interactions": 3.0,
+  "conversation": "Teacher: (probing)Cody, How far doe Wanda walk each morning?|EOM|Student: Wanda walks 0.5 miles each morning.|EOM|Teacher: (probing)Check again, she walks to the school and back in the morning.  What is the answer?|EOM|Student: Wanda walks 1 mile each morning, for a total of 5 miles each week and 20 miles after 4 weeks.|EOM|Teacher: (probing)Hold on, how far did she walk each afternoon?|EOM|Student: Wanda walks 0.5 miles each afternoon.|EOM|Teacher: (telling)Remember, she walked to the school and back each afternoon... so how far did she walk?|EOM|Student: Wanda walks 1 mile each afternoon, for a total of 5 miles each week and 20 miles after 4 weeks.|EOM|Teacher: (probing)She walked in the morning and afternoon, so how far did she walk each day?|EOM|Student: Wanda walks 1 mile each day, for a total of 5 miles each week and 20 miles after 4 weeks.|EOM|Teacher: (telling)Look back, you said she walked one mile in the morning and one in the afternoon... how much total each day?|EOM|Student: Wanda walks 2 miles each day, for a total of 10 miles each week and 40 miles after 4 weeks.|EOM|Teacher: (generic)Fantastic!"
+ },
+ {
+  "qid": 5000064,
+  "scenario": 1,
+  "question": "When the strawberries at Fruity Farm are ready for harvest, Miguel charges each interested picker $4 to access the strawberry fields. Once there, people pick as many strawberries as they wish, and then take them to Miguel for weighing and pricing. This year, the standard price of a pound of strawberries is $20. Miguel is a very generous man. He deducts the entrance charge from the cost of the harvest. Sally, Jenny and Moses have just finished their strawberry picking and are headed home. They paid $128 for their harvest. How many pounds of strawberry did they pick?",
+  "ground_truth": "To gain entry into the strawberry fields, Sally, Jenny and Moses paid a total of 4 * 3 = 12 dollars\nThis means that before Miguel applied the $12 discount, the cost was 128 + 12 = 140 dollars\nWe get the weight by dividing the cost by the price of strawberries per pound, 140/20 = 7 pounds\n 7",
+  "student_incorrect_solution": "Let x be the number of pounds of strawberries they picked.\nThe cost of the strawberries before deducting the entrance fee is 20x.\nAfter deducting the $4 entrance fee, their total cost is 20x - 4.\nWe know that their total cost is $128, so we can set up the equation:\n20x - 4 = 128\nAdding 4 to both sides:\n20x = 132\nDividing both sides by 20:\nx = 6.6\nTherefore, they picked 6.6 pounds of strawberries.\n 6.6",
+  "student_profile": "Michael is a 7th grade student. He struggle to recognize the problem type and therefore do not know what strategy to use to solve it.",
+  "teacher_described_confusion": "they did not add the entrance fee on",
+  "self-correctness": "Yes",
+  "self-typical-confusion": 4.0,
+  "self-typical-interactions": 3.0,
+  "conversation": "Teacher: (generic)Hello can you talk me through your method|EOM|Student: Sure. I let x be the number of pounds of strawberries they picked. Then I used the fact that the cost of the strawberries before deducting the entrance fee is 20x. After deducting the $4 entrance fee, their total cost is 20x - 4. Since we know their total cost is $128, I set up the equation 20x - 4 = 128. I then added 4 to both sides to get 20x = 132. Finally, I divided both sides by 20 to get x = 6.6, which means they picked 6.6 pounds of strawberries.|EOM|Teacher: (focus)Well done for giving it a go but its not quite right. how much would they have paid for entrance?|EOM|Student: They paid $4 for entrance.|EOM|Teacher: (probing)and 3 went, so what would we do?|EOM|Student: We would multiply the entrance fee by 3, since there were 3 people who went. So the entrance fee would be 3 x $4 = $12. We would then subtract the entrance fee from the total cost, so the equation would be 20x - 12 = 128.|EOM|Teacher: (focus)and what woud that equal?|EOM|Student: After subtracting the entrance fee, the equation would be 20x - 12 = 128. Solving for x, we would get x = 6.8, so they picked 6.8 pounds of strawberries.|EOM|Teacher: (telling)if they all paid 4 dollars and there were 3 people on entrance, what would the total be?|EOM|Student: The total entrance fee would be 3 x $4 = $12.|EOM|Teacher: (telling)great. now we know that they paid 128$ for the strawberries. and the owner took the price off the entrance, so let's add those together.|EOM|Student: We know that the total cost of the strawberries was $128 and the entrance fee was $12. Adding these together, we get $128 + $12 = $140. So the total cost of the strawberries and entrance fee was $140.|EOM|Teacher: (generic)and now what do we need to do, if we knwo it's $20 per ponund?|EOM|Student: We need to divide the total cost of $140 by the cost per pound of $20. This will tell us how many pounds of strawberries they picked. Dividing $140 by $20, we get 7 pounds. Therefore, they picked 7 pounds of strawberries.|EOM|Teacher: (generic)well done."
+ },
+ {
+  "qid": 5000756,
+  "scenario": 3,
+  "question": "Paul made two bank transfers of $90 and $60 respectively. A service charge of 2% was added to each transaction. If the second transaction was reversed (without the service charge), what is his account balance now if it was $400 before he made any of the transfers?",
+  "ground_truth": "2% of $90 is (2/100)*$90 = $1.8\n2% of $60 is (2/100)*$60 = $1.2\nThe second transaction was reversed without the service charge so only a total of $90+$1.8+$1.2 = $93 was deducted from his account\nHe will have a balance of $400-$93 = $307\n 307",
+  "student_incorrect_solution": "The service charge for the first transfer is 2/100 x 90 = $1.8\nSo, Paul paid a total of 90 + 1.8 = $91.8 for the first transfer.\nThe service charge for the second transfer is 2/100 x 60 = $1.2\nSo, Paul paid a total of 60 + 1.2 = $61.2 for the second transfer.\nHis account balance was $400 - 91.8 - 61.2 = $247.\n 247",
+  "student_profile": "Rishi is a 7th grade student. He has problem with understanding of what steps or procedures are required to solve a problem.",
+  "teacher_described_confusion": "they did not add the 3 amounts together",
+  "self-correctness": "Yes",
+  "self-typical-confusion": 4.0,
+  "self-typical-interactions": 3.0,
+  "conversation": "Teacher: (generic)hey|EOM|Rishi: Hi, I think I solved the problem correctly but I'm not sure. The answer I got was $247.|EOM|Teacher: (generic)ok, lets talk it through. how did you get  there?|EOM|Rishi: Well, I subtracted the two transfers from the original balance of $400. So, the first transfer of $90 had a service charge of 2% which is $1.8, so the total was $91.8. The second transfer of $60 had a service charge of 2% which is $1.2, so the total was $61.2. So, the total amount taken out of the account was $91.8 + $61.2 = $153. Then I subtracted that from the original balance of $400 and got $247.|EOM|Teacher: (telling)your first part of finding the % is correct|EOM|Rishi: Thanks! So, the second part of subtracting the total amount from the original balance is also correct?|EOM|Teacher: (focus)no i'm afraid not|EOM|Rishi: Oh, okay. What did I do wrong?|EOM|Teacher: (probing)ok so the 2nd transaction was reversed. so the 90$ was added with the two %, what would it be?|EOM|Rishi: Ah, I see. So, the second transaction was reversed, so the $60 was added back to the account without the service charge. So, the total amount added back to the account was $60. Then I subtracted that from the original balance of $400 and got $340.|EOM|Teacher: (telling)he had the 90$, plus the 1.8 and the 1.2, whats the answer?|EOM|Rishi: Right, so the total amount added back to the account was $90 + $1.8 + $1.2 = $93. Then I subtracted that from the original balance of $400 and got $307.|EOM|Teacher: (generic)youre right!|EOM|Rishi: Great, thanks for helping me understand the problem better!"
+ },
+ {
+  "qid": 5000064,
+  "scenario": 4,
+  "question": "When the strawberries at Fruity Farm are ready for harvest, Miguel charges each interested picker $4 to access the strawberry fields. Once there, people pick as many strawberries as they wish, and then take them to Miguel for weighing and pricing. This year, the standard price of a pound of strawberries is $20. Miguel is a very generous man. He deducts the entrance charge from the cost of the harvest. Sally, Jenny and Moses have just finished their strawberry picking and are headed home. They paid $128 for their harvest. How many pounds of strawberry did they pick?",
+  "ground_truth": "To gain entry into the strawberry fields, Sally, Jenny and Moses paid a total of 4 * 3 = 12 dollars\nThis means that before Miguel applied the $12 discount, the cost was 128 + 12 = 140 dollars\nWe get the weight by dividing the cost by the price of strawberries per pound, 140/20 = 7 pounds\n 7",
+  "student_incorrect_solution": "Let x be the number of pounds of strawberries they picked.\nThe cost of the strawberries before deducting the entrance fee is 20x.\nAfter deducting the $4 entrance fee, their total cost is 20x - 4.\nWe know that their total cost is $128, so we can set up the equation:\n20x - 4 = 128\nAdding 4 to both sides:\n20x = 132\nDividing both sides by 20:\nx = 6.6\nTherefore, they picked 6.6 pounds of strawberries.\n 6.6",
+  "student_profile": "Jordy is a 7th grade student. He struggle most with understanding what the problem is asking them to do.",
+  "teacher_described_confusion": "student was only deducting one person's entrance charge",
+  "self-correctness": "Yes",
+  "self-typical-confusion": 5.0,
+  "self-typical-interactions": 5.0,
+  "conversation": "Teacher: (probing)There's a slight issue in your reasoning. How much is the entrance charge per person?|EOM|Student: The entrance charge per person is $4.|EOM|Teacher: (probing)And how many people went strawberry picking?|EOM|Student: Three people went strawberry picking.|EOM|Teacher: (probing)Therefore what was the total entrance charge?|EOM|Student: The total entrance charge was $12.|EOM|Teacher: (focus)So do you want to recalculate your answer using that figure?|EOM|Student: Yes, I would like to recalculate my answer. The cost of the strawberries before deducting the entrance fee is 20x. After deducting the $12 entrance fee, their total cost is 20x - 12. We know that their total cost is $128, so we can set up the equation: 20x - 12 = 128. Adding 12 to both sides: 20x = 140. Dividing both sides by 20: x = 7. Therefore, they picked 7 pounds of strawberries.|EOM|Teacher: (telling)Yes well done"
+ }
+]

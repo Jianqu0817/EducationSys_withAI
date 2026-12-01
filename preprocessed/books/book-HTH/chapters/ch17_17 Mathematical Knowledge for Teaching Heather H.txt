@@ -1,0 +1,515 @@
+17    Mathematical Knowledge for Teaching
+187
+DOI: 10.4324/9781003228165-21
+MATHEMATICAL
+KNOWLEDGE FOR TEACHING
+HEATHER HILL, DEBORAH HALL AND COLLEAGUES ON
+MATHEMATICS PCK
+S
+U
+B
+J
+E
+C
+T
+
+M
+A
+T
+T
+E
+R
+
+K
+N
+O
+W
+L
+E
+D
+G
+E
+
+P
+E
+D
+A
+G
+O
+G
+I
+C
+A
+L
+
+C
+O
+N
+T
+E
+N
+T
+
+K
+N
+O
+W
+L
+E
+D
+G
+E
+SCK
+PCK
+KC
+&S
+KC
+&T
+HCK
+CCK
+17
+
+188
+4
+Pedagogical Content Knowledge
+17
+MATHEMATICAL
+KNOWLEDGE FOR TEACHING
+ARTICLES
+Unpacking pedagogical content knowledge: Conceptual­
+izing and measuring teacher’s topic-specific knowledge of
+students1
+
+Content knowledge for teaching: What makes it
+special?2
+QUOTE
+“By ‘mathematical knowledge for teaching’, we mean the
+mathematical knowledge used to carry out the work of teaching
+mathematics.”3
+Why You Should Read These Articles
+Ever hear of something called faux amis (false friends)? It’s a French term
+to describe words which are the same, or very alike, in two languages, but
+whose meanings are different. For example, the French word histoire means
+story and not history and libraire means bookseller and not library. In Dutch
+paragraaf means section of an article or chapter and not paragraph, for which
+the Dutch use the word alinea. False friends can also be found within one
+language but across cultures. Let’s take the word biscuit. If a British person
+asks for a biscuit in the United States, they would most probably receive
+something approximating a scone while what they really wanted is what
+Americans call a cookie. Paul, born in the United States, saw on his first trip to
+England a sign in a pub with the words refuse tip. In his mind, that meant that
+the servers were not to accept gratuities, but it actually meant what he knew
+as a garbage dump. This can get even more difficult when it comes to cultures.
+1
+
+HILL, H. C., BALL, D. L.,  & SCHILLING, S. C. G. (2008). UNPACKING PEDAGOGICAL CONTENT
+KNOWLEDGE: CONCEPTUALIZING AND MEASURING TEACHERS’ TOPIC-SPECIFIC KNOWLEDGE OF
+STUDENTS. JOURNAL FOR RESEARCH IN MATHEMATICS EDUCATION, 39, 372–400.
+2
+
+BALL, D. L., THAMES, M. H.,  & PHELPS, G. (2008). CONTENT KNOWLEDGE FOR TEACHING: WHAT
+MAKES IT SPECIAL? JOURNAL OF TEACHER EDUCATION, 59, 389–407.
+3
+HILL ET AL. (2008, P. 373).
+
+189
+17    Mathematical Knowledge for Teaching
+What an American says that they know and understand football is quite
+different from what the rest of the world knows and understands to be
+football (soccer to Americans), and what a Dutch person sees as hockey
+(field hockey) is quite different from what a Canadian sees as hockey (ice
+hockey).
+This is also the case with mathematics. Mathematical knowledge
+for most of what we need and do to function in our jobs and in society
+is quite different from the mathematical knowledge that a math
+teacher needs to know to be a good teacher. Maybe we can add a little
+to Shulman’s thesis (see Chapter 2) that those who can, do, those who
+understand, teach and those who teach a subject do and understand their
+subject area. This chapter discusses the different types of knowledge that
+a math teacher needs to know: mathematical knowledge for teaching
+or as it also is sometimes called, content knowledge for teaching
+mathematics.
+Abstracts of the Articles
+Unpacking pedagogical content knowledge: Conceptualising and
+measuring teachers’ topic-specific knowledge of students
+There is widespread agreement that effective teachers have unique
+knowledge of students’ mathematical ideas and thinking. However, few
+scholars have focused on conceptualising this domain, and even fewer
+have focused on measuring this knowledge. In this article, we describe
+an effort to conceptualise and develop measures of teachers’ combined
+knowledge of content and students by writing, piloting, and analysing
+results from multiple-choice items. Our results suggest partial success
+in measuring this domain among practicing teachers but also identify
+key areas around which the field must achieve conceptual and empirical
+clarity. Although this is ongoing work, we believe that the lessons learned
+from our efforts shed light on teachers’ knowledge in this domain and
+can inform future attempts to develop measures.
+Content knowledge for teaching: What makes it special?
+This article reports the authors’ efforts to develop a practice-based
+theory of content knowledge for teaching built on Shulman’s (1986)
+notion of pedagogical content knowledge. As the concept of pedagogical
+content knowledge caught on, it was in need of theoretical development,
+analytic clarification, and empirical testing. The purpose of the study
+was to investigate the nature of professionally oriented subject matter
+knowledge in mathematics by studying actual mathematics teaching
+and identifying mathematical knowledge for teaching based on analyses
+
+190
+4
+Pedagogical Content Knowledge
+of the mathematical problems that arise in teaching. In conjunction,
+measures of mathematical knowledge for teaching were developed.
+These lines of research indicate at least two empirically discernible
+subdomains within pedagogical content knowledge (knowledge of content
+and students and knowledge of content and teaching) and an important
+subdomain of “pure” content knowledge unique to the work of teaching,
+specialised content knowledge, which is distinct from the common content
+knowledge needed by teachers and nonteachers alike. The article
+concludes with a discussion of the next steps needed to develop a useful
+theory of content knowledge for teaching.
+The Articles
+This was a tough one! There are so many different articles that can be
+called seminal when it comes to teaching mathematics while at the
+same time each of them is simply a part of the puzzle as to what it is and
+what it entails. Here we’ve made a choice for an article by Heather Hill,
+Brian Rowan, and Deborah Loewenberg Ball and an article by Deborah
+Ball, Mark Thames, and Geoffrey Phelps, but at the end we give a list of
+references that we just as easily could have chosen.
+In their chapter on research in teaching mathematics in the 4th
+edition of the Handbook of research on teaching (2001), Deborah Ball, Sarah
+Lubienski, and Denise Mewborn ask: “Why does it work to add a zero on
+the right when multiplying by 10 . . . ? Why, when the number includes
+a decimal, do we move the decimal point over instead of adding zeros?
+What does it mean to divide by one-half? . . . . Is a square a rectangle?”
+(p. 433). Most people can’t answer these questions. Many mathematicians
+can answer them, but aren’t really able to explain their answers to others
+or to teach them about it. What is that special thing that makes it possible
+to teach mathematics well?
+Until the beginning of the 21st century pedagogical content knowledge
+(PCK), a concept introduced by Lee Shulman in 1986 (see Chapter 2), was
+considered specific enough to help us think about how teachers taught
+their subjects. Shulman lamented that teachers’ readiness was evaluated
+based on what they knew about classroom practice and classroom
+management skills along with the different strategies and behaviours
+that could lead to improved student performance. There was, however,
+no real connection between those things that teachers had learnt and the
+specific content that they were teaching. There was, essentially, a generic
+view of teaching. Shulman called this omission of subject content the
+missing paradigm; that is “a blind spot with respect to content programs
+of teacher evaluation and teacher certification, . . . questions about the
+content of the lessons taught, the questions asked, and the explanations
+Pedagogical content
+knowledge
+
+191
+17    Mathematical Knowledge for Teaching
+offered” (pp. 7–8). In this blind spot were subject matter content
+knowledge, pedagogical content knowledge (that which “distinguishes
+the understanding of the content specialist from that of the pedagogue”),
+and curricular knowledge. Clearly, this generic PCK wasn’t enough.
+In a superb review of how PCK “pervaded mathematical research”,
+Fien Depaepe et al. (2013) present criticisms of PCK and how, via a series
+of iterations, it has been broadened, culminating in the interchangeable
+terms mathematical knowledge for teaching (MKT) or content knowledge
+for teaching mathematics (CKTM). Math teachers not only have to be able
+to “do the math”, but also have to be able to represent mathematical
+concepts and procedures to their students via pictures, graphs, or
+diagrams, give their students explanations for how and why rules and
+procedures work, and analyse their students’ solutions and explanations.
+MKT is, thus, the mathematical knowledge that teachers use to carry
+out their work of teaching math. Examples of this “include explaining
+terms and concepts to students, interpreting students’ statements and
+solutions, judging and correcting textbook treatments of particular
+topics, using representations accurately in the classroom, and providing
+students with examples of mathematical concepts, algorithms, or proofs”
+(Hill et al., 2005, p. 373).
+Hill and her colleagues first dissect teachers’ knowledge of content
+and students (KCS) which they define as “content knowledge intertwined
+with knowledge of how students think about, know, or learn this
+particular content. KCS is used in tasks of teaching that involve attending
+to both the specific content and something particular about learners”
+(p. 375). This is a primary element in Shulman’s (1986) PCK, namely “an
+understanding of what makes the learning of specific topics easy or
+difficult: the conceptions and preconceptions that students of different
+ages and backgrounds bring with them to the learning of those most
+frequently taught topics and lessons” (p. 9).
+As can be seen in Figure 17.1, on the left-hand side we have subject-
+matter knowledge or mathematical knowledge for teaching which
+encompasses
+
+Q Common Content Knowledge: Mathematical knowledge that is required,
+but not unique to teaching. In other words knowledge used both
+in teaching and in settings other than teaching (e.g., engineering,
+accounting), including things like recognising errors, making correct
+calculations, and pronouncing terms correctly. It’s the math that they
+themselves have learnt and what they need to carry out the tasks and
+solve the problems that they give their students.
+
+Q Specialised Content Knowledge: Mathematical knowledge that goes
+further than the required procedural knowledge of math that a math-
+using professional would use; the mathematical knowledge and skill
+Mathematical
+Knowledge for
+Teaching (MKT) or
+Content Knowledge
+for Teaching
+Mathematics
+(CKTM)
+Knowledge of
+content and
+students
+Common content
+knowledge
+Specialised content
+knowledge
+
+192
+4
+Pedagogical Content Knowledge
+unique to teaching and according to Ball et al. (2008) it’s “mathemati­
+cal knowledge not typically needed for purposes other than teaching”
+(p. 400). You could compare this to football or almost any sport, in
+that a good coach needn’t have been a star player. Here it’s about a
+deeper understanding and ability to communicate that understanding
+to students such as “how to accurately represent mathematical ideas,
+provide mathematical explanations rules and procedures, and exam­
+ine and understand unusual solution methods to problems” (p. 377–
+378) or the ability to recognise the nature of student errors and student
+interpretations.
+
+Q Knowledge at the Mathematical Horizon: This knowledge is an “orien­
+tation to and familiarity with the discipline(s) that contribute to the
+teaching of the school subject at hand, providing teachers with a sense
+for how the content being taught is situated in and connected to the
+broader disciplinary territory” (Jakobsen et al., 2012, p. 4642). This
+includes being aware of how different mathematical topics are related
+to each other, of core disciplinary orientations and values, and of
+major structures of the discipline.
+On the right-hand side we have what can be called traditional PCK,
+namely:
+
+Q Knowledge of Content and Students: This type of knowledge is a combi­
+nation of knowing about mathematics and knowing about students.
+It’s knowledge of how students think mathematically, including their
+mathematical conceptions and misconceptions. It allows them to
+“anticipate what students are likely to think and what they will find
+confusing” (Ball et al., 2008, p. 401). It also includes interpreting stu­
+dent understanding as it evolves and though student language.
+
+Q Knowledge of Content and Teaching: This knowledge is a combination of
+knowledge of mathematics with knowledge of teaching. This type of
+knowledge deals with instructional decisions that you make, includ­
+ing things like ordering and designing instruction, determining the
+advantages and disadvantages of different representations, and so
+forth. In other words, it’s about knowing how to design mathematical
+instruction such that the chosen instructional approach/pedagogy
+interacts with mathematical understanding.
+
+Q Knowledge of Content and Curriculum: Knowing how the mathematical
+content relates to the curriculum in two ways, narrow and broad. In a
+narrow sense it’s about how one subject topic that you’re teaching in
+your year relates to other math topics in that year but also to topics in
+other subject areas that year (e.g., for math that might be economics
+or the natural sciences). In the broad sense it’s about how one subject
+topic that you’re teaching in your year relates to what your students
+Knowledge at
+the mathematical
+horizon
+Knowledge of
+content and students
+Knowledge of
+content and teaching
+Knowledge of
+content and
+curriculum
+
+193
+17    Mathematical Knowledge for Teaching
+have learned in previous years of what they’ll need to learn in future
+years. This knowledge also relates to how to use instructional materi­
+als to organise your study programme.
+Subject Matter
+Knowledge
+Content
+Knowledge
+Horizon
+Content
+Knowledge
+Specialised
+Content
+Knowledge
+Knowledge of
+Content and
+Students
+Knowledge
+of Content
+and Teaching
+Knowledge of
+Content and
+Curriculum
+Pedagogical Content
+Knowledge
+FIGURE 17.1
+MATHEMATICAL
+KNOWLEDGE
+FOR TEACHING
+(ADAPTED FROM
+HILL ET AL. [2008]
+AND BALL ET AL.
+[2008]).
+WHAT’S WHAT?
+Let’s take the following list of actions relating to decimals:
+
+Q Ordering a list of decimals.
+
+Q Generating a list of decimals that would reveal key
+mathematical issues.
+
+Q How decimals are used and represented in different ways.
+
+Q Recognising which decimals are hardest for students to
+understand and why.
+
+Q Deciding what to do about the student problems.
+
+Q How decimals relate to powers of a number (both positive and
+negative) or types of fractions and repeating decimals.
+Each action uses a different kind of knowledge.
+
+Q Ordering a list of decimals can be considered to be “simple”
+common content knowledge. If you know math, you should be
+able to do this.
+
+Q Generating a list of decimals to reveal key math issues is an
+example of specialised content knowledge. You need to be able
+to recognise the nature of student errors and student
+interpretations to do this.
+(Continued)
+
+194
+4
+Pedagogical Content Knowledge
+Conclusions
+The concept of mathematical knowledge for teaching as an
+advancement of Shulman’s pedagogical content knowledge is important
+for a number of reasons. First, mathematical knowledge for teaching, in
+contrast to what Shulman proposed in 1986, was the result of “empirical
+research on the knowledge teachers need for and apply in mathematics
+teaching, and as such provides an empirical grounding to pedagogical
+content knowledge” (Depaepe et al., 2013, p. 14). Second, the research
+carried out by Heather Hill and her colleagues through the years has
+allowed for the operationalisation of the concept and has yielded a
+valid measure of teachers’ mathematical knowledge for teaching (Hill
+et al., 2004, 2005). Finally, the concept of mathematical knowledge
+for teaching has provided “empirical evidence for a positive relation
+between teachers’ PCK and student learning outcomes” (Depaepe et al.,
+2013, p. 14).
+Takeaways
+
+Q Math teachers need not only know the same math that any other
+educated members of our society know, but also more. They need an
+“understanding of the insides of ideas, their roots and connections,
+their reasons and ways of being represented” (Ball, 2003, p. 7).
+(Continued)
+
+Q Using and representing the relationships between decimals in
+different forms like fractions or ratios or understanding how,
+why, and when to use a leading decimal is an example of hori­
+zon content knowledge as you’re aware of how different
+mathematical topics are related to each other.
+
+Q Recognising that this is difficult for students and why requires
+knowledge of content and students because you must know
+and understand how students think mathematically, including
+their mathematical conceptions and misconceptions.
+
+Q Deciding what to do requires knowledge of content and
+teaching as it relates to the instructional decisions that you make.
+
+Q Teaching how and when to teach these relationships requires
+knowledge of content and curriculum. Fractions usually come
+before decimals, understanding that .333 is a repeating
+decimal that approximates 1/3 but isn’t the same is often done
+in the same year, but powers of ten, especially negative powers
+(10–1 = .1 or 1/10), are often handled in later years.
+
+195
+17    Mathematical Knowledge for Teaching
+
+Q Knowledge for teaching mathematics differs from the mathematical
+knowledge used for other mathematically intensive occupations and
+professions.
+
+Q Math teachers must be able to anticipate and interpret student errors,
+represent mathematical ideas in multiple forms, develop alternative
+explanations, etc.
+
+Q “The mathematical knowledge needed for teaching, even at the
+elementary level, is not a watered-down version of ‘real’ mathematics.
+Teaching mathematics is a serious and demanding arena of
+mathematical work” (Ball, 2003, p. 8).
+References
+BALL, D. L. (2003). WHAT MATHEMATICAL KNOWLEDGE IS NEEDED FOR TEACHING MATHEMATICS.
+PRESENTATION FOR THE SECRETARY’S SUMMIT ON MATHEMATICS, U.S. DEPARTMENT OF
+EDUCATION, FEBRUARY 6, WASHINGTON, DC.
+BALL, D. L., LUBIENSKI, S., & MEWBORN, D. (2001). RESEARCH ON TEACHING MATHEMATICS:
+THE UNSOLVED PROBLEM OF TEACHERS’ MATHEMATICAL KNOWLEDGE. IN V. RICHARDSON (ED.),
+HANDBOOK OF RESEARCH ON TEACHING (4TH ED., PP. 433–456). MACMILLAN.
+BALL, D., THAMES, M., & PHELPS, G. (2008). CONTENT KNOWLEDGE FOR TEACHING: WHAT
+MAKES IT SPECIAL? JOURNAL OF TEACHER EDUCATION, 59(5), 389–407.
+DEPAEPE, F., VERSCHAFFEL, L., & KELCHTERMANS, G. (2013). PEDAGOGICAL CONTENT
+KNOWLEDGE: A SYSTEMATIC REVIEW OF THE WAY IN WHICH THE CONCEPT HAS PERVADED
+MATHEMATICS EDUCATIONAL RESEARCH. TEACHING AND TEACHER EDUCATION, 34, 12–25.
+ENGAGE NY. (2021, SEPTEMBER 17). GRADE 2 MATHEMATICS, MODULE 1, TOPIC A,
+LESSON 2, [SAMPLE LESSON PLAN]. AVAILABLE VIA WWW.ENGAGENY.ORG/RESOURCE/
+GRADE-2-MATHEMATICS-MODULE-1-TOPIC-LESSON-2.
+HILL, H. C., BALL, D. L., & SCHILLING, S. C. G. (2008). UNPACKING PEDAGOGICAL CONTENT
+KNOWLEDGE: CONCEPTUALIZING AND MEASURING TEACHERS” TOPIC-SPECIFIC KNOWLEDGE OF
+STUDENTS. JOURNAL FOR RESEARCH IN MATHEMATICS EDUCATION, 39, 372–400.
+HILL, H. C., ROWAN, R., & BALL, D. L. (2005). EFFECTS OF TEACHERS” MATHEMATICAL
+KNOWLEDGE FOR TEACHING ON STUDENT ACHIEVEMENT. AMERICAN EDUCATIONAL RESEARCH
+JOURNAL, 41, 371–406.
+HILL, H., SCHILLING, S., & BALL, D. L. (2004). DEVELOPING MEASURES OF TEACHERS’
+MATHEMATICS KNOWLEDGE FOR TEACHING. THE ELEMENTARY SCHOOL JOURNAL, 105, 11–30.
+JAKOBSEN, A., THAMES, M. H., RIBEIRO, C. M., & DELANEY, S. (2012). USING PRACTICE
+TO DEFINE AND DISTINGUISH HORIZON CONTENT KNOWLEDGE. IN PRE-PROCEEDINGS OF THE
+12TH INTERNATIONAL CONGRESS IN MATHEMATICS EDUCATION (PP. 4635–4644). INTERNATIONAL
+CONGRESS IN MATHEMATICS EDUCATION.
+SHULMAN, L. S. (1986). THOSE WHO UNDERSTAND TEACH: KNOWLEDGE GROWTH IN
+TEACHING. EDUCATIONAL RESEARCHER, 15(2), 4–14.
+Suggested Readings and Links
+THIS IS A SAMPLE OF THE ITEMS DEVELOPED BY BALL ET AL.
+TO MEASURE TEACHERS’ MATHEMATICAL KNOWLEDGE FOR
+TEACHING.
+AVAILABLE VIA WWW.UMICH.EDU/~LMTWEB/FILES/LMT_SAMPLE_
+ITEMS.PDF
+
+196
+4
+Pedagogical Content Knowledge
+VIDEOS
+MATHEMATICAL KNOWLEDGE FOR TEACHING WITH DR
+DEBORAH LOEWENBERG BALL
+DR LOEWENBERG BALL SHARES TEACHING STRATEGIES
+FOR GETTING STUDENTS AND TEACHERS EXCITED ABOUT
+MATHEMATICS.
+AVAILABLE VIA WWW.YOUTUBE.COM/WATCH?V=-UOXUQ2JUL4
+DR BALL GIVES AN INTERACTIVE LECTURE ON MATHEMATICAL
+KNOWLEDGE FOR TEACHING INCLUDING MANY EXAMPLES OF
+WHAT IT IS AND HOW TO MEASURE IT.
+AVAILABLE VIA WWW.YOUTUBE.COM/WATCH?V=LEASL_KK8XM
+HEATHER C. HILL, PROFESSOR AT THE HARVARD GRADUATE
+SCHOOL OF EDUCATION, WORKS ON DEVELOPING NEW
+MEASURES OF MATHEMATICS TEACHING QUALITY, AND
+USING THESE MEASURES TO INFORM CURRENT POLICIES AND
+INSTRUCTIONAL IMPROVEMENT EFFORTS. PROFESSOR HILL
+SPOKE TO EMILY FREITAG ABOUT HER RESEARCH ON EFFECTIVE
+PROFESSIONAL DEVELOPMENT PROGRAMS.
+AVAILABLE VIA WWW.YOUTUBE.COM/WATCH?V=Z72JL6PTM2W
+HEATHER HILL AT THE PCK SUMMIT ON MATHEMATICS PCK
+AVAILABLE VIA HTTPS://TINYURL.COM/8NBF38NC
+WEBSITES/BLOGS
+A BLOG EXPLAINING THE BALL, THAMES, AND PHELPS ARTICLE
+CONTENT KNOWLEDGE FOR TEACHING: WHAT MAKES IT
+SPECIAL?
+AVAILABLE VIA HTTPS://TINYURL.COM/53U8SAWF

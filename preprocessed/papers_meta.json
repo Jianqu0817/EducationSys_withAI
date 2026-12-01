@@ -1,0 +1,128 @@
+{
+ "paper-merrill-2002": {
+  "paper_id": "paper-merrill-2002",
+  "title": "Merrill 2002 First Principles of Instruction",
+  "source_file": "Merrill_2002_First-Principles-of-Instruction.pdf",
+  "pages": 17,
+  "text_layer": true,
+  "chars": 63426,
+  "status": "OK"
+ },
+ "paper-collins-1987": {
+  "paper_id": "paper-collins-1987",
+  "title": "Collins 1987 Cognitive Apprenticeship",
+  "source_file": "Collins_1987_Cognitive-Apprenticeship.pdf",
+  "pages": 37,
+  "text_layer": true,
+  "chars": 124059,
+  "status": "OK"
+ },
+ "paper-rosenshine-2012": {
+  "paper_id": "paper-rosenshine-2012",
+  "title": "Rosenshine 2012 Principles of Instruction",
+  "source_file": "Rosenshine_2012_Principles-of-Instruction.pdf",
+  "pages": 9,
+  "text_layer": true,
+  "chars": 46155,
+  "status": "OK"
+ },
+ "paper-sweller-2019": {
+  "paper_id": "paper-sweller-2019",
+  "title": "Sweller 2019 Cognitive Architecture ID 20 Years",
+  "source_file": "Sweller_2019_Cognitive-Architecture-ID-20Years.pdf",
+  "pages": 32,
+  "text_layer": true,
+  "chars": 126312,
+  "status": "OK"
+ },
+ "paper-icap-2014": {
+  "paper_id": "paper-icap-2014",
+  "title": "Chi & Wylie 2014 ICAP Framework",
+  "source_file": "Chi-Wylie_2014_ICAP-Framework.pdf",
+  "pages": 25,
+  "text_layer": true,
+  "chars": 143002,
+  "status": "OK"
+ },
+ "paper-autotutor-2014": {
+  "paper_id": "paper-autotutor-2014",
+  "title": "Nye Graesser Hu 2014 AutoTutor and Family",
+  "source_file": "Nye-Graesser-Hu_2014_AutoTutor-and-Family_IJAIED-OA.pdf",
+  "pages": 43,
+  "text_layer": true,
+  "chars": 150859,
+  "status": "OK"
+ },
+ "paper-tutor-copilot-2024": {
+  "paper_id": "paper-tutor-copilot-2024",
+  "title": "Wang 2024 Tutor CoPilot (arXiv)",
+  "source_file": "Wang_2024_Tutor-CoPilot_arXiv.pdf",
+  "pages": 53,
+  "text_layer": true,
+  "chars": 129413,
+  "status": "OK"
+ },
+ "paper-vanlehn-2011": {
+  "paper_id": "paper-vanlehn-2011",
+  "title": "VanLehn 2011 Relative Effectiveness of Tutoring",
+  "source_file": "VanLehn_2011_Relative-Effectiveness-Tutoring.pdf",
+  "pages": 26,
+  "text_layer": true,
+  "chars": 145280,
+  "status": "OK"
+ },
+ "paper-vanlehn-dup": {
+  "paper_id": "paper-vanlehn-dup",
+  "title": "EffectivenessOfTutoring (疑似 VanLehn 2011 重复)",
+  "source_file": "EffectivenessOfTutoring_Vanlehn.pdf",
+  "pages": 26,
+  "text_layer": true,
+  "chars": 145280,
+  "status": "DUPLICATE-REMOVED"
+ },
+ "paper-4cid-2012": {
+  "paper_id": "paper-4cid-2012",
+  "title": "van Merrienboer 2012 Ten Steps 4CID (中文)",
+  "source_file": "vanMerrienboer_2012_TenSteps-4CID_综合学习的十个步骤_中文.pdf",
+  "pages": 9,
+  "text_layer": true,
+  "chars": 15773,
+  "status": "OK"
+ },
+ "paper-tla-cn": {
+  "paper_id": "paper-tla-cn",
+  "title": "教学评一致性 研究述评 (中文)",
+  "source_file": "教学评一致性_研究述评_中文.pdf",
+  "pages": 13,
+  "text_layer": true,
+  "chars": 18008,
+  "status": "OK"
+ },
+ "paper-bloom-1984": {
+  "paper_id": "paper-bloom-1984",
+  "title": "Bloom 1984 The 2 Sigma Problem",
+  "source_file": "Bloom_1984_2-Sigma-Problem.pdf",
+  "pages": 15,
+  "text_layer": true,
+  "chars": 1524,
+  "status": "OK"
+ },
+ "paper-nickow-2020": {
+  "paper_id": "paper-nickow-2020",
+  "title": "Nickow 2020 Tutoring Meta-Analysis (NBER w27476)",
+  "source_file": "Nickow_2020_Tutoring-MetaAnalysis_NBER-w27476.pdf",
+  "pages": 84,
+  "text_layer": true,
+  "chars": 166908,
+  "status": "OK"
+ },
+ "paper-moe-2022": {
+  "paper_id": "paper-moe-2022",
+  "title": "MOE 2022 义务教育课程方案",
+  "source_file": "MOE_2022_义务教育课程方案.pdf",
+  "pages": 23,
+  "text_layer": false,
+  "chars": 0,
+  "status": "SCANNED?"
+ }
+}

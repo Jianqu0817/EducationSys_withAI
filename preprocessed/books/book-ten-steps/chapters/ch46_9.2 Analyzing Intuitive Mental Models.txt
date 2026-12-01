@@ -1,0 +1,24 @@
+192  Step 6: Analyze Mental Models
+spare lamp. It should be clear that fault trees for large technical systems might
+become extremely complex.
+Combining Different Types of Models
+Structural models and causal models are special kinds of conceptual models
+and provide a particular perspective on a task domain. Complex domain
+models may combine them into semantic nets that try to represent the whole
+mental model enabling the performance of a complex cognitive skill. How-
+ever, to keep the analysis process manageable, it might be worthwhile to focus
+first on only one type of model. Different task domains have different domi-
+nant structures: Structural models are particularly important for domains that
+focus on analysis and design, such as mechanical engineering, instructional
+design, or architecture; causal models are particularly important for domains
+that focus on explanation, prediction, and diagnosis, such as the natural sci-
+ences or medicine, and general conceptual models are particularly important
+for domains that focus on description, classification, and qualitative reason-
+ing, such as history or law. The analyst should start with an analysis of the
+dominant type of model, or, ‘organizing content’ in the domain of interest
+(Reigeluth, 1992). In later stages of the analysis process, other models that
+form part of the mental model may then be linked to this organizing content.
+9.2  Analyzing Intuitive Mental Models
+The Ten Steps focuses on the analysis of effective mental models that help
+solve problems and carry out tasks in the domain. This is a ‘rational’ analysis
+Figure 9.4  Fault tree for projector lamp outage.

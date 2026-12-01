@@ -1,0 +1,13 @@
+{
+ "id": "book-dick-carey-cn",
+ "source_file": "系统化教学设计 第6版 (W·迪克，L·凯瑞，J·凯瑞著, W. 迪克(Walter O. Dick) etc.) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+ "pages": 425,
+ "ocr_range": [
+  1,
+  425
+ ],
+ "dpi": 200,
+ "engine": "rapidocr_onnxruntime",
+ "total_chars": 389956,
+ "status": "OCR-OK"
+}

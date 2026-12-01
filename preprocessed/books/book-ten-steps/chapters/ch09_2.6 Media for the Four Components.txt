@@ -1,0 +1,227 @@
+32  Four Blueprint Components
+For teaching self-directed learning skills, we speak about second-order scaf-
+folding because it does not pertain to the complex cognitive skill that is being
+taught but to the self-directed learning skills intertwined with it. Basically,
+second-order scaffolding involves a gradual transition from teacher/system
+control to learner control, thus from adaptive learning to on-demand edu-
+cation, from planned information presentation to resource-based learning,
+from unsolicited to solicited information presentation, and from dependent
+to independent part-task practice. How we can use second-order scaffold-
+ing to teach learners to select their own learning tasks is discussed in Step
+3, sequencing learning tasks (Section 6.3). How we can use second-order
+scaffolding to teach learners information literacy skills and deliberate prac-
+tice skills is discussed in Chapter 14, which deals with domain-general skills.
+2.6  Media for the Four Components
+Some media are better for supporting, enabling, or sustaining particular
+learning processes than others, though no medium is in itself better than any
+other (Clark, 2001). Because each of the four blueprint components aims at
+a different learning process (i.e., inductive learning, elaboration, rule forma-
+tion, and strengthening), different media may be better suited to support
+different components. Table 2.2 indicates the relationships between learning
+processes, the four blueprint components, and suitable media.
+Learning tasks help learners construct cognitive schemas in a process of
+inductive learning from concrete experiences. Suitable media must, thus,
+allow learners to work on those learning tasks and will usually take the form
+of a real or simulated task environment, including tools and objects necessary
+for carrying out the task. In some cases, the real task environment such as
+the future workplace is a suitable setting for learners to perform their learn-
+ing tasks (i.e., an internship). There may, however, be good reasons not to
+choose this but rather to choose to practice carrying out the learning tasks
+in a simulated environment. Particularly in the earlier phases of the learn-
+ing process (i.e., task classes at the beginning of the educational program),
+simulated task environments may offer better opportunities for learning than
+real task environments in that they provide a safe environment where learn-
+ers can make errors, an environment free of extraneous stimuli which may
+hinder learning, and one where tasks can be provided at an optimal level of
+complexity and with an optimal level of support and/or guidance.
+An effective approach might work from low physical fidelity, which is the
+degree of similarity between the simulated task environment and the real
+task environment, to high physical fidelity, either in each separate task class
+or across task classes. For example, physical fidelity might first be low, as with
+problem-based learning (PBL; Loyens, Kirschner, & Paas, 2011) groups of
+students working on paper-based authentic cases; then be intermediate, as
+for a project group working on an authentic assignment that was brought
+
+Table 2.2 
+Relationships among basic learning processes, blueprint components, and suitable media.
+Learning processes
+Blueprint components
+Examples of suitable media
+Main processes
+Subprocesses
+Traditional media
+New media
+Schema
+construction
+Inductive learning
+(Box 4.1)
+1.  Learning tasks
+Real task environment,
+role play, project groups,
+problem-based learning
+(PBL) groups
+Computer-simulated task
+environments, computerized
+serious games, computerized
+high-fidelity simulators (e.g.,
+mannequins), virtual reality
+Elaboration
+(Box 7.1)
+2.  Supportive information
+Textbooks, teachers giving
+lectures, encyclopedia,
+physical models, realia
+(e.g., a skeleton)
+Hypermedia (e.g. Internet),
+multimedia systems (video,
+animation), social media,
+computer-supported collaborative
+learning, micro worlds
+Schema
+automation
+Rule formation
+(Box 10.1)
+3.  Procedural information
+Teacher acting as
+‘assistant looking
+over your shoulder,’
+job and learning aids,
+quick reference guides,
+manuals
+Online job aids and help
+systems, mobile technologies
+(smartphones, tablets), wizards,
+pedagogical agents, augmented
+reality
+Strengthening
+(Box 13.1)
+4.  Part-task practice
+Paper and pencil, skills
+laboratory, practicals,
+real task environment
+Drill-and-practice computer-based
+training (CBT), part-task trainers,
+games for basic skills training
+
+34  Four Blueprint Components
+in by a real company; and finally be very high, as for medical students who
+role play with simulated patients played by highly trained actors. For new
+media, which may take the form of computer-simulated or virtual reality
+task environments, the same continuum from low to high physical fidelity
+can be observed. A low-fidelity simulation may take the form of textual case
+descriptions of clients presented in a web-based course; a moderate-fidelity
+simulation may take the form of lifelike simulated characters (i.e., avatars or,
+in a medical context, virtual patients) that can be interviewed in a virtual
+reality environment; and a high-fidelity simulator may take the form of a
+full-fledged operating room where medical residents treat a computerized
+mannequin who reacts just like a real patient.
+Supportive information helps learners construct cognitive schemas in a
+process of elaboration; they must actively integrate new information with
+prior knowledge already available in long-term memory. Traditional media
+for teaching supportive information are textbooks, teachers giving lectures,
+and ‘realia’ (i.e., real things). They describe models of a domain and pro-
+vide descriptions of how to systematically approach tasks in that domain.
+In addition, they illustrate the ‘theory’ with case studies and examples of
+how experts solve problems in the domain. Computer-based hypermedia
+and multimedia systems may take over these functions (Gerjets & Kirschner,
+2009). Such systems present theoretical models and concrete cases that illus-
+trate the models and cases in a highly interactive way and explain problem-
+solving approaches and illustrate these approaches by showing, for example,
+expert models on video or via animated lifelike avatars. Computer-based
+simulations of conceptual domains are a special category of multimedia in
+that they offer a highly interactive approach to the presentation of cases
+where learners can change the settings of particular variables and study
+the effects of those changes on other variables (De Jong, Linn, & Zacharia,
+2013). The main goal of such micro worlds is not to help learners practice a
+complex skill (as is the case in computer-simulated task environments) but
+to help them construct, through active exploration and experimentation,
+mental models of how the world is organized and cognitive strategies of
+how to systematically explore this world.
+Procedural information helps learners automate their cognitive schemas
+via rule formation. It is preferably presented precisely when and where the
+learners need it for working on the learning tasks. The traditional media for
+presenting procedural information are the teacher and all kinds of job aids
+and learning aids. The teacher’s role is to walk through the classroom, labo-
+ratory, or workplace, peer over the learner’s shoulder and give directions for
+performing the routine aspects of learning tasks (e.g., “no—you should hold
+that instrument like this . . .”, “watch, you should now select this option . . .”).
+Job aids may be the posters with frequently used software commands that
+are hung on the walls of computer classes, quick reference guides adjacent
+to a piece of machinery, or booklets with instructions on the house style for
+
+Four Blueprint Components  35
+interns at a company. In computer-based environments, the presentation of
+procedural information is often taken over by online job aids and help sys-
+tems, wizards, and (intelligent) pedagogical agents. Smartphones and tablets
+are quickly becoming important tools for presenting procedural informa-
+tion. Such devices are particularly useful for presenting small displays of
+information that tell learners during task performance what to do in order
+to perform the routine aspects of the task at hand correctly. Nowadays, aug-
+mented reality also makes it possible to present procedural information just in
+time, triggered by the learner who is looking at a particular object and then
+receives instruction on how to manipulate that object, or who is looking
+at a tool and then receives instruction on how to use that tool (Figure 2.4).
+Figure 2.4  Presenting procedural information just in time with augmented reality.
+Part-task practice helps learners automate the cognitive schemas that drive
+routine aspects of behavior through a process of strengthening. Traditional
+media include paper-and-pencil for doing small exercises (e.g., simple
+addition, verb conjugation), skills labs and part-task trainers for practicing
+­perceptual-motor skills (e.g., operate machinery, give intravenous injections),
+and the real task environment (e.g., marching on the street, taking penalty
+kicks on the soccer field). For part-task practice, the computer has proved its
+worth in the last decades. Drill and practice computer-based training (CBT)
+is a very successful type of educational software. The computer is some-
+times excoriated for its use of drill-and-practice, but most criticism misses
+the point. Critics contrast drill-and-practice CBT with educational software
+that focuses on rich, authentic learning tasks. According to the Ten Steps,
+however, part-task practice never replaces meaningful whole-task practice.
+It merely complements work on rich learning tasks and is applied only
+when the learning tasks themselves cannot provide enough practice to reach
+the desired level of automaticity for automating required to-be-automated
+recurrent aspects. If such part-task practice is necessary, the computer is a
+highly suitable medium because it can make drill-and-practice effective and
+appealing through the presentation of procedural support, by compressing
+
+36  Four Blueprint Components
+time so that more exercises can be completed than in real time, by giving
+knowledge of results and immediate feedback on errors, and by using multi-
+ple representations, gaming elements, sound effects, and so forth.
+Flipped Classroom and Double-Blended Learning
+Blended learning is typically defined as a combination of face-to-face
+learning and online learning, though any combination of different types of
+learning (e.g., a teacher with a textbook) can be considered to be blended
+learning. A recent meta-analysis on blended learning (Spanjers et al., 2015)
+showed that, on average, blended learning is somewhat more effective than
+traditional face-to-face learning and learners evaluate it as equally attrac-
+tive but perceive it as more cognitively demanding. However, the effects on
+effectiveness, attractiveness, and perceived demands greatly differ between
+studies. Moderator analyses show that frequent quizzes positively affect the
+effectiveness and attractiveness of blended learning, probably because they
+help learners self-direct their learning.
+As illustrated in Table 2.2, educational programs based on the Ten Steps
+will typically use a broad variety of both traditional media and newer online
+media. The distinction between face-to-face and online learning can be
+made for each of the four components, leading to at least 24 or 16 differ-
+ent types of ‘blends.’ This large number of different blends is not very useful
+from a design point of view. Instead, the Ten Steps describes two types of
+blends as particularly relevant. The first is known as the ‘flipped classroom’
+(O’Flaherty  & Phillips, 2015). Strictly speaking, a flipped classroom is a
+blended approach to instruction whereby instructional content delivery that
+normally occurs in the classroom takes place outside of the classroom (often
+online, but not necessarily) and the activities where the content is used in
+application situations (traditionally via homework) happen in the classroom.
+In terms of the four components, it means that the supportive information
+is presented online but that the work on the learning tasks is conducted in
+a face-to-face setting. Thus, in general education it ensures that students
+use scheduled contact hours to work on learning tasks under guidance of a
+teacher while they can prepare for these tasks in an online setting.
+The second blend relates to the combination of working on learning tasks
+in both a simulated setting and in a real task environment. For example, in
+each task class or on each level of complexity, students can first work on
+tasks with sizable support and guidance in a simulated setting and then work
+on other tasks with less support and guidance in the real task environment,
+which may be a work setting or daily life. Many training programs that have
+been designed with the Ten Steps adhere to this model of double-blended
+learning (see Figure 2.5; for an example, see Vandewaetere et al., 2015).
+To conclude this chapter, it must be stressed that the Ten Steps does not
+provide guidelines for the final selection and production of media. Media

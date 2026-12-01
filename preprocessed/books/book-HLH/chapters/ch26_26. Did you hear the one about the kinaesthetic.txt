@@ -1,0 +1,427 @@
+263
+26    DID YOU HEAR ABOUT THE KINAESTHETIC LEARNER?
+URBAN LEGENDS
+DID YOU HEAR THE ONE
+ABOUT THE KINAESTHETIC
+LEARNER … ?
+26
+
+264
+VI CAUTIONARY TALES
+QUOTE
+“The beliefs that a person holds persist in the face of data that
+disproves or even contradicts those beliefs”
+Why you should read this article
+Did you hear the one about the little old lady (why is it always a little
+old lady?) who after walking her toy poodle in the rain wanted to dry it
+quickly? To this end, she put the poodle in the microwave oven – it used
+to be the clothes dryer – and mistakenly cooked it? Or how about the one
+about the grandparents who brought a cute little alligator home from
+their trip to Florida for their grandson [sic]? Well, as it grew the mother
+began to have qualms about it and flushed it down the toilet. Years later, a
+sewer worker in New York was killed and eaten by a 5 metre long alligator
+who flourished in the warm and food rich sewer system. Such stories are
+known as urban legends or myths; a story or description (often fictitious)
+that’s broadly circulated, often told, seen by the narrator and listener
+as true, and that we want to believe but that there’s no real proof for.
+Many books have been written about them. My favourite is The vanishing
+hitchhiker: American urban legends and their meanings by Jan Harold
+Brunvand. I read it when it first came out in 1981 and I was hooked.
+You might think that such myths are harmless, but that’s not always
+the case. The field of education is rife with myths which are undermining
+the learning of our children. There are so many myths in education
+that Paul, together with Pedro De Bruyckere and Casper Hulshof, has
+URBAN LEGEND
+Dubious story
+widely circulated
+PAPER
+
+“Do learners really know best? Urban legends in
+education”1
+DID YOU HEAR THE ONE
+ABOUT THE KINAESTHETIC
+LEARNER … ?
+26
+1
+
+KIRSCHNER, P. A., & VAN MERRIËNBOER, J. J. G. (2013). DO LEARNERS REALLY KNOW
+BEST? URBAN LEGENDS IN EDUCATION. EDUCATIONAL PSYCHOLOGIST, 48(3), 169–183. DOI:
+10.1080/00461520.2013.804395.
+
+265
+26    DID YOU HEAR ABOUT THE KINAESTHETIC LEARNER?
+filled two complete books with them. Many myths can be dismissed as
+tangential or exotic (e.g. listening to Mozart makes you or your baby
+smarter), but there are quite a few pernicious ones. Take the idea that
+the brains of different generations are different and thus that teaching
+should accommodate this. The current generation is often referred to
+as Generation Z, digital natives, homo zappiëns … because they grew up
+in a digital environment surrounded by the internet, smartphones,
+tablets, and the like. Playfully, without effort, they’ve been said to have
+acquired the ability to independently discover and learn, are knowledge
+builders and sharers, and so forth. In addition, as they’re connected to all
+knowledge of the world via the internet they are assumed not to need to
+acquire factual and procedural knowledge or domain specific skills. Paul
+and Jeroen van Merriënboer make short work with these myths about
+this supposedly exceptional generation.
+Abstract of the articles
+This article takes a critical look at three pervasive urban legends in
+education about the nature of learners, learning, and teaching and
+looks at what educational and psychological research has to say about
+them. The three legends can be seen as variations on one central theme,
+namely, that it is the learner who knows best and that she or he should
+be the controlling force in her or his learning. The first legend is one of
+learners as digital natives who form a generation of students knowing
+by nature how to learn from new media, and for whom “old” media and
+methods used in teaching/learning no longer work. The second legend
+is the widespread belief that learners have specific learning styles and
+that education should be individualized to the extent that the pedagogy
+of teaching/learning is matched to the preferred style of the learner.
+The final legend is that learners ought to be seen as self-educators who
+should be given maximum control over what they are learning and their
+learning trajectory. It concludes with a possible reason why these legends
+have taken hold, are so pervasive, and are so difficult to eradicate.
+The article
+If you see kids with a tablet, you might think they really know what
+they’re doing. They search for videos, effortlessly use all types of social
+media, and seem to remember passwords better than us. People call
+them digital natives and us (parents and teachers) digital immigrants.
+According to Marc Prensky (2001) who coined the term, these digital
+natives cannot learn in our present current educational system and
+thus should be taught in a different way because they think and process
+information fundamentally differently from their predecessors “as a
+DIGITAL NATIVE
+Incorrect claim that
+today’s kids are
+different to previous
+generations
+LEARNING STYLES
+Disproven theory
+that learners learn
+best in a particular
+style
+
+VI CAUTIONARY TALES
+266
+result of this ubiquitous [digital] environment and the sheer volume
+of their interaction with it” (p. 1). Without ever making the effort to
+actually study this, he concluded that they (1) really understood what
+they were doing, (2) used their digital devices effectively and efficiently,
+and (3) needed a new type of education designed to accommodate this.
+Veen and Vrakking (2006) took this a step further and introduced the
+homo zappiëns; a new generation of learners who learn significantly
+differently from their predecessors who develop – on their own and
+without instruction – the metacognitive skills needed for inquiry-based
+learning, discovery-based learning, networked learning, experiential
+learning, collaborative learning, active learning, self-organisation and
+self-regulation, problem solving, and making their own implicit (i.e.
+tacit) and explicit knowledge explicit to others.
+Kirschner and Van Merriënboer question this. Playing with tablets
+is different from learning via tablets and Instagramming each other is
+different from communicating and collaborating to learn. They question,
+thus, whether these children really know how to use the technology to learn.
+Along with this, they discuss two other things attributed to this generation,
+namely that children need instruction that caters to their specific learning
+styles and that they should have complete control over their own learning.
+It’s true that children can search for practically everything online, but
+there is also a lot of misinformation, disinformation, and even sheer
+nonsense online. They must therefore also be able to first formulate a
+proper search question and when the results are presented, they need to
+assess the information found with respect to its usefulness, reliability,
+truth, and so on. All of the hours children spend with new technology
+has not led to acquisition of these necessary skills (also known as media
+literacy or information problem-solving skills; Brand-Gruwel, Wopereis, &
+Walraven, 2009; see Figure 26.1).
+Kirschner and Van Merriënboer also point to another risk of using such
+technology, namely that many researchers have found that children use
+the information they find very passively; mostly cutting and pasting, and
+fluttering via hyperlinks from one “interesting” piece of information to
+the next without understanding the underlying structure of the content.
+This is very similar to what is known as continuous partial attention
+(Stone, 2007) where we try to pay simultaneous attention to a number
+of sources of incoming information. When we try to do this, the result
+is paying attention at a superficial level with all of the consequences
+associated with this. They may remember some “interesting” facts, but
+don’t really learn. Salomon (1998) called this the butterfly defect. An extra
+note here is that by simply cutting and pasting – and not even literally
+transcribing what is read with pen and paper or keyboard – learners don’t
+process the information and, thus, don’t learn from it!
+“JUST GOOGLE IT”
+A real problem
+without knowledge
+of what to trust
+CONTINUOUS
+PARTIAL
+ATTENTION
+Superficial focus
+through repeated
+distraction
+
+26    DID YOU HEAR ABOUT THE KINAESTHETIC LEARNER?
+267
+The second thing the authors warn of is differentiation based on
+the different learning styles. The idea is that in order to teach well, as a
+teacher, you need only determine the learning style of each pupil and
+then teach according to that style. This is what people call the meshing
+hypothesis (Pashler et al., 2008). This means that you first need to
+determine what style each learner has. In the last half century, many
+different learning styles have been thought up. For example, we can use
+the VARK in which people are subdivided into four learning styles: visual,
+auditory, read/write, and kinaesthetic. On the other hand, you could use
+Kolb’s four styles, where you divide learners into divergers, assimilators,
+convergers, and accommodators. Or you could choose to divide your
+students into holistic or analytical learners, impulsive or reflective
+learners, analytical, practical or creative learners, and so on. Frank
+Coffield and his colleagues investigated how many learning styles existed
+in the literature and came to no fewer than 71 different learning styles!
+MESHING
+HYPOTHESIS
+Claim that
+instruction should
+match learning style
+FIGURE 26.1
+SKILLS NEEDED
+TO SOLVE AN
+INFORMATION
+PROBLEM
+(BRAND-GRUWEL,
+WOPEREIS, &
+WALRAVEN, 2009)
+ONE LEARNING STYLE PER CHILD?
+SUPPOSE YOU WANT TO USE learning styles to
+differentiate in your classroom. How would that work? First
+you test whether Mary is a diverger, assimilator, converger, or
+accommodator (Kolb). She appears to be a diverger (according
+to the test). Good start, but unfortunately you don’t know if
+(Continued)
+
+VI CAUTIONARY TALES
+268
+And then a second, more serious problem. From overview studies of
+empirical studies of the effects of learning style on learning (e.g. Coffield,
+Moseley, Hall, & Ecclestone, 2004; Pashler et al., 2008) it appears
+that matching subject matter to learning style actually doesn’t lead to
+better learning. If better learning was the case, pupils with an auditory
+learning style, for example, would learn better if allowed to listen to the
+instruction and less well or not at all if they had to read the instruction.
+This is the opposite for a pupil with a visual learning style (and we’ve
+purposely left out visual and kinaesthetic). This expected interaction
+between learning style and subject matter is shown in Figure 26.2. There
+has been a frantic search in the literature to confirm this interaction, but
+unfortunately none has been found.
+Evidence for learning
+styles doesn’t exist
+she’s visual, auditory, read/write, or kinaesthetic diverger. You
+now test her for this and she turns out to be a visual diverger,
+one of the now 16 possible styles (four Kolb times four VARK).
+But is she a holistic or an analytical visual diverger? You test her
+again and now we are on 32 different learning styles and she
+turns out to be an analytical visual diverger. Are you there yet?
+No! You don’t know if she’s an impulsive or reflective analytical
+visual diverger. Now we’ve reached 64 different learning styles
+and unfortunately you can continue for a while (remember,
+you’ve only tested for 4 of the 71). That’s not only impossible, it
+also makes no sense at all.
+FIGURE 26.2
+AN INTERACTION
+EFFECT AS ABOVE,
+ACCORDING
+TO PASHLER
+ET AL. (2008),
+IS THE ONLY
+ACCEPTABLE
+EVIDENCE FOR
+THE MESHING
+HYPOTHESIS
+A third problem with learning styles is that most instruments used
+to determine learning styles (actually almost always self-response
+questionnaires) aren’t reliable. One week, the person is classified as an
+
+26    DID YOU HEAR ABOUT THE KINAESTHETIC LEARNER?
+269
+assimilator and the next week as a converger. Allied to this problem
+is that the questions used are valid (i.e. do they measure what they
+purport to measure) for determining one’s preference for a certain way
+of learning. But one’s preference doesn’t say anything about whether
+a person actually learns better using a preferred type of presentation.
+Do students really know what’s good for them? Ask people about
+their favourite food and most tell you something that is fatty, and/
+or salty, and/or sweet. Is this eating preference (eating style) also the
+healthiest?
+A final problem becomes clear with the following question: How do you
+explain to a pupil in an auditory way how crimson red and brick red look? Or
+how do you kinaesthetically explain how a blackbird sings? In other words, it’s
+actually the subject matter and the learning goal that should determine how
+one teaches and not a preference or a non-existent learning style.
+So why are learning styles so popular? Part of the answer is
+psychological: every teacher would like to have a way to differentiate
+between pupils. Another reason is that there’s good money in the
+learning style hype. Think about all of the providers of tests, materials,
+books, workshops, conferences, advice, and so on. Finally, it can be a
+welcome excuse for the child or parent to explain why the learning
+is not going well, and thus to tell the teacher or school that they are
+teaching wrong.
+Third, Kirschner and Van Merriënboer discuss the often voiced idea –
+especially by those who are fans of Richard Ryan and Edward Deci (2000;
+self-determination theory) – that for students to learn best, they need
+control over their own learning process. In this way of thinking, they can
+make their own choices about what they want to learn, when they want
+to learn it, and how. By giving them control of (or autonomy with) their
+own learning process, they become more motivated and subsequently
+learn and perform better. A problem here is that students find it difficult
+to accurately estimate their own performance; they often think that
+they are better than in reality (see Chapter 7, Why independent learning
+is not a good way to become an independent learner). Also, we see that
+if pupils are given the opportunity to make their own choices, they
+often choose the things that they find easy. For example, they choose
+assignments that they already know they can do. In this way they do not
+challenge themselves, while this is exactly what we, as teachers, want
+them to do. They need our help. We have to support and guide them in
+making good choices and gradually reduce this support and guidance
+so that pupils can eventually do it by themselves (i.e. we must properly
+scaffold their learning choices; see Chapter 12, Why scaffolding is not as
+easy as it looks).
+Content should be
+the determining
+factor in instructional
+design
+Learners are poor
+judges of their own
+learning
+
+VI CAUTIONARY TALES
+270
+Conclusions/implications of the work for educational
+practice
+The insights from this article help us to reflect on the role of digital
+technology in education, differentiation, and independent learning.
+We can’t ignore the technology that surrounds us, but we can teach our
+students to actively and responsibly deal with digital information and
+make them media savvy. It’s good to critically look at when and how to
+use a smartphone, tablet, or laptop; when it is effective and efficient for
+learning and when it isn’t. Research will help us decide when and how
+technology will be of added-value in our teaching (see also Chapter 28,
+The medium is NOT the message).
+As Kirschner and Van Merriënboer clearly show, learning styles don’t
+exist. They therefore aren’t a meaningful basis for differentiation. In fact,
+they are rather counter-productive because our memory benefits from
+instruction being presented in more than one modality and this applies
+to all pupils (see Chapter 5, One picture and one thousand words and
+Chapter 28, The medium is NOT the message). Teachers, thus, don’t need
+to spend time determining each person’s learning style and changing
+their teaching accordingly. There are many other, more effective ways to
+differentiate, but this falls outside of the scope of this book.
+Finally, independent self-determined and directed learning is not
+something students can do spontaneously. They need support and
+guidance in making their choices and you, as teacher, are the perfect
+person to do this. You can’t begin early enough with helping children to
+make good choices, but remember: it’s not productive to do this too soon.
+How to use the work in your teaching
+What about in your classroom and at your school? Do you and your
+colleagues believe in learning styles or even work with them? It’s
+really hard to say goodbye to an idea that sounds so logical and even
+sympathetic; after all, aren’t all human beings different and special? It’s
+also hard to “reject” your own preferences when you may have elevated
+them to truths about how you learn best. But learning styles lack any
+scientific foundation and can even be counter-productive. Talk to
+colleagues who swear by learning styles. These kinds of conversations can
+be difficult, precisely because people have invested a lot in the method
+they use but in the end every teacher wants to do what is best for students.
+Using technology can be very valuable for learning, after all most kids
+look like they’re proficient in using it, but aren’t. They’re finger-fast
+but knowledge-poor. Don’t be fooled into thinking that they possess
+the information problem-solving skills necessary for effectively using
+the internet. They need to learn to use it properly and you need to teach
+Self-determined and
+directed learning
+must be learnt!
+Challenging
+established beliefs
+through evidence
+
+26    DID YOU HEAR ABOUT THE KINAESTHETIC LEARNER?
+271
+them/help them to learn to use it. Also remember that students can get
+distracted by working online. They are butterflies that flutter from link to
+link when they’re not doing something else that’s completely irrelevant
+to learning while online. Technology can be a blessing, but it’s also a
+Pandora’s box. Use it wisely.
+From pre-school onwards, you can give children some control over
+their learning process. It starts with letting children choose in which
+corner of the room they want to work and play. Make sure they don’t
+just choose to do what they know and can do; get them to try to do new
+things that challenge them. Of course the school is there to help children
+learn to better do that which they already can, but the primary job of the
+school should be to teach them to do things they can’t! In higher grades
+you can continue to expand the choices they can make themselves, but
+under supervision. In maths, for example, first you determine how many
+addition problems and at what level they have to complete. Later you can
+slowly allow them to decide for themselves. You teach them not to look
+at what they like or dislike, but at what they themselves need to do to
+learn and achieve success. Let them see the effect of their choices on their
+learning and achievement.
+Takeaways
+■
+■Stop propagating the myths of learning styles and digital natives. Both
+don’t exist and teaching according to them is a waste of time and is
+often bad for the student!
+■
+■Be careful with self-determination, including self-directed and self-­
+determined learning. Students must acquire these skills with your
+support and under your guidance.
+■
+■Work with students when searching for information on the web and
+teach them how to judge the reliability and validity of what they find.
+■
+■Learners are often the worst judges of how they “learn best”.
+■
+■Schools should consider the role of a “research lead” to act as a buffer
+against urban myths in education.
+References
+BRAND-GRUWEL, S., WOPEREIS, I., & WALRAVEN, A. (2009). A DESCRIPTIVE MODEL
+OF INFORMATION PROBLEM SOLVING WHILE USING INTERNET. COMPUTERS & EDUCATION,
+52, 1207–1217. AVAILABLE FROM WWW.SCIENCEDIRECT.COM/SCIENCE/ARTICLE/PII/
+S0360131509001511?VIA%3DIHUB.
+COFFIELD, F., MOSELEY, D., HALL, E., & ECCLESTONE, K. (2004). LEARNING STYLES AND
+PEDAGOGY IN POST-16 LEARNING. A SYSTEMATIC AND CRITICAL REVIEW. LONDON: LEARNING
+AND SKILLS RESEARCH CENTRE. AVAILABLE FROM WWW.LEERBELEVING.NL/WP-CONTENT/
+UPLOADS/2011/09/LEARNING-STYLES.PDF.
+PASHLER, H., MCDANIEL, M., ROHRER, D., & BJORK, R. (2008). LEARNING STYLES: CONCEPTS
+AND EVIDENCE. PSYCHOLOGICAL SCIENCE IN THE PUBLIC INTEREST, 9(3), 105–119.
+Effective learning
+means taking on
+challenge
+
+VI CAUTIONARY TALES
+272
+PRENSKY, M. (2001). DIGITAL NATIVES, DIGITAL IMMIGRANTS PART 1. ON THE HORIZON, 9(5), 1–6.
+AVAILABLE FROM WWW.MARCPRENSKY.COM/WRITING/PRENSKY%20-%20DIGITAL%20NATIVES,%20
+DIGITAL%20IMMIGRANTS%20-%20PART1.PDF.
+RYAN, R. M., & DECI, E. L. (2000). SELF-DETERMINATION THEORY AND THE FACILITATION OF
+INTRINSIC MOTIVATION, SOCIAL DEVELOPMENT, AND WELL-BEING. AMERICAN PSYCHOLOGIST, 55(1),
+68–78. AVAILABLE FROM HTTPS://SELFDETERMINATIONTHEORY.ORG/SDT/DOCUMENTS/2000_
+RYANDECI_SDT.PDF.
+SALOMON, G. (1998). NOVEL CONSTRUCTIVIST LEARNING ENVIRONMENTS AND NOVEL TECHNOLOGIES:
+SOME ISSUES TO BE CONCERNED WITH. KEYNOTE ADDRESS PRESENTED AT THE EARLI MEETING,
+ATHENS, GREECE, AUGUST 1997. AVAILABLE AT WWW.SCIENCEDIRECT.COM/SCIENCE/ARTICLE/PII/
+S0959475298000073.
+STONE, L. (2007). CONTINUOUS PARTIAL ATTENTION [BLOG POST]. AVAILABLE FROM: HTTPS://
+LINDASTONE.NET/QA/CONTINUOUS-PARTIAL-ATTENTION/.
+VEEN, W., & VRAKKING, B. (2006). HOMO ZAPPIENS, GROWING UP IN A DIGITAL AGE. LONDON:
+NETWORK CONTINUUM EDUCATION.
+Suggested readings and links
+DANIEL WILLINGHAM’S FAQ ON LEARNING STYLES ARE
+AVAILABLE FROM WWW.DANIELWILLINGHAM.COM/LEARNING-STYLES-
+FAQ.HTML.
+KIRSCHNER, P. A., & DE BRUYCKERE, P. (2017). THE MYTHS OF THE
+DIGITAL NATIVE AND THE MULTITASKER. TEACHER AND TEACHER EDUCATION, 67,
+135–142. DOI: 10.1016/J.TATE.2017.06.001
+AVAILABLE FROM WWW.SCIENCEDIRECT.COM/SCIENCE/ARTICLE/PII/
+S0742051X16306692.
+PROFESSOR DANIEL WILLINGHAM DESCRIBES RESEARCH
+SHOWING THAT LEARNING STYLES ARE A MYTH.
+AVAILABLE FROM WWW.YOUTUBE.COM/WATCH?V=SIV9RZ2NTUK.
+LEO LAPORTE AND DANAH BOYD, AUTHORS OF IT’S COMPLICATED:
+THE SOCIAL LIVES OF NETWORKED TEENS, TALK ABOUT HOW THE
+IDEA OF “DIGITAL NATIVES” IS A MISNOMER.
+AVAILABLE FROM WWW.YOUTUBE.COM/WATCH?V=S0K-RX4SHT8.

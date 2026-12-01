@@ -1,0 +1,13 @@
+{
+ "id": "book-hlw-cn",
+ "source_file": "聪明教学7原理 - 基于学习科学的教学策略 (苏珊·A·安布罗斯) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+ "pages": 213,
+ "ocr_range": [
+  1,
+  213
+ ],
+ "dpi": 200,
+ "engine": "rapidocr_onnxruntime",
+ "total_chars": 229195,
+ "status": "OCR-OK"
+}

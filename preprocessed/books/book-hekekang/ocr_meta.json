@@ -1,0 +1,13 @@
+{
+ "id": "book-hekekang",
+ "source_file": "教学系统设计 (何克抗，林君芬，张文兰编著, 何克抗, 林君芬, 张文兰编著, 何克抗, 林君芬 etc.) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+ "pages": 300,
+ "ocr_range": [
+  1,
+  300
+ ],
+ "dpi": 200,
+ "engine": "rapidocr_onnxruntime",
+ "total_chars": 277715,
+ "status": "OCR-OK"
+}

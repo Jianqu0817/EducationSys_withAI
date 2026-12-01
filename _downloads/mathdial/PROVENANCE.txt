@@ -1,0 +1,5 @@
+dataset: MathDial (eth-nlped/mathdial)
+method: HuggingFace datasets-server rows API sampling (offsets 0/300/700/1200/2000 x length=100, split=train; num_rows_total=2262)
+url: https://datasets-server.huggingface.co/rows?dataset=eth-nlped%2Fmathdial&config=default&split=train&offset=N&length=100
+fetched: 2026-11-30T00:53Z (UTC)
+files: sample.json (500 rows), size.json

@@ -1,0 +1,13 @@
+{
+ "id": "paper-bloom-1984",
+ "source_file": "Bloom_1984_2-Sigma-Problem.pdf",
+ "pages": 15,
+ "ocr_range": [
+  1,
+  15
+ ],
+ "dpi": 200,
+ "engine": "rapidocr_onnxruntime",
+ "total_chars": 61544,
+ "status": "OCR-OK"
+}

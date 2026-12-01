@@ -1,0 +1,284 @@
+{
+ "book_id": "book-HTH",
+ "title": "How Teaching Happens (Kirschner, Hendrick & Heal)",
+ "source_file": "How Teaching Happens Seminal Works in Teaching and Teacher Effectiveness and What They Mean in Practice (Paul A. Kirschner, Carl Hendrick, Jim Heal) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+ "format": "pdf",
+ "pages": 375,
+ "mean_chars_per_page_mid": 2088.9,
+ "text_layer": true,
+ "toc_entries": 45,
+ "chapters": [
+  {
+   "seq": 1,
+   "level": 2,
+   "title": "1 An Experienced Teacher ≠ An Expert Teacher: David Berliner on Teacher Expertise",
+   "start_page": 24,
+   "end_page": 33,
+   "file": "chapters/ch01_1 An Experienced Teacher ≠ An Expert Teacher Dav.txt",
+   "chars": 18431
+  },
+  {
+   "seq": 2,
+   "level": 2,
+   "title": "2 Those Who Understand, Teach: Lee Shulman on Knowledge Growth in Teachers",
+   "start_page": 34,
+   "end_page": 43,
+   "file": "chapters/ch02_2 Those Who Understand, Teach Lee Shulman on Kno.txt",
+   "chars": 17781
+  },
+  {
+   "seq": 3,
+   "level": 2,
+   "title": "3 Teachers are Made, Not Born: Linda Darling-Hammond on Teacher Training",
+   "start_page": 44,
+   "end_page": 55,
+   "file": "chapters/ch03_3 Teachers are Made, Not Born Linda Darling-Hamm.txt",
+   "chars": 25753
+  },
+  {
+   "seq": 4,
+   "level": 2,
+   "title": "4 The Death of the Teacher?: Jere Brophy and Thomas Good on Teacher Behaviour",
+   "start_page": 56,
+   "end_page": 67,
+   "file": "chapters/ch04_4 The Death of the Teacher Jere Brophy and Thoma.txt",
+   "chars": 24023
+  },
+  {
+   "seq": 5,
+   "level": 2,
+   "title": "5 I Think, Therefore I Teach: Daniel Muijs and Colleagues on Teacher Effectiveness",
+   "start_page": 68,
+   "end_page": 79,
+   "file": "chapters/ch05_5 I Think, Therefore I Teach Daniel Muijs and Co.txt",
+   "chars": 24098
+  },
+  {
+   "seq": 6,
+   "level": 2,
+   "title": "6 When Thinking and Acting Become One: Donald Schön on Reflective Practice",
+   "start_page": 80,
+   "end_page": 91,
+   "file": "chapters/ch06_6 When Thinking and Acting Become One Donald Sch.txt",
+   "chars": 25379
+  },
+  {
+   "seq": 7,
+   "level": 2,
+   "title": "7 It’s All About Alignment: John Biggs on Constructive Alignment",
+   "start_page": 92,
+   "end_page": 101,
+   "file": "chapters/ch07_7 It’s All About Alignment John Biggs on Constru.txt",
+   "chars": 20330
+  },
+  {
+   "seq": 8,
+   "level": 2,
+   "title": "8 Pebble in the Pond: M. David Merrill and Jeroen van Merriënboer on Instructional Design",
+   "start_page": 102,
+   "end_page": 113,
+   "file": "chapters/ch08_8 Pebble in the Pond M. David Merrill and Jeroen.txt",
+   "chars": 23014
+  },
+  {
+   "seq": 9,
+   "level": 2,
+   "title": "9 How to Tell the Story of an Idea: Jerome Bruner on Representing Knowledge",
+   "start_page": 114,
+   "end_page": 123,
+   "file": "chapters/ch09_9 How to Tell the Story of an Idea Jerome Bruner.txt",
+   "chars": 19640
+  },
+  {
+   "seq": 10,
+   "level": 2,
+   "title": "10 If you Don’t Know Where You’re Going, You Might Wind Up Someplace Else: Robert Mager on Lesson Objectives",
+   "start_page": 124,
+   "end_page": 137,
+   "file": "chapters/ch10_10 If you Don’t Know Where You’re Going, You Mig.txt",
+   "chars": 24538
+  },
+  {
+   "seq": 11,
+   "level": 2,
+   "title": "11 There’s No Such Thing as a Child Who Can’t Be Taught: Siegfried Engelmann on Direct Instruction",
+   "start_page": 138,
+   "end_page": 149,
+   "file": "chapters/ch11_11 There’s No Such Thing as a Child Who Can’t Be.txt",
+   "chars": 24166
+  },
+  {
+   "seq": 12,
+   "level": 2,
+   "title": "12 Burning the Strawman: Barak Rosenshine on Explicit Instruction",
+   "start_page": 150,
+   "end_page": 161,
+   "file": "chapters/ch12_12 Burning the Strawman Barak Rosenshine on Expl.txt",
+   "chars": 22752
+  },
+  {
+   "seq": 13,
+   "level": 2,
+   "title": "13 Make Something of What You’ve Learnt: Logan Fiorella & Richard Mayer on Ways to Generate Learning",
+   "start_page": 162,
+   "end_page": 171,
+   "file": "chapters/ch13_13 Make Something of What You’ve Learnt Logan Fi.txt",
+   "chars": 20183
+  },
+  {
+   "seq": 14,
+   "level": 2,
+   "title": "14 Learning: No Pain, No Gain: Robert Bjork on Desirable Difficulties",
+   "start_page": 172,
+   "end_page": 183,
+   "file": "chapters/ch14_14 Learning No Pain, No Gain Robert Bjork on Des.txt",
+   "chars": 24247
+  },
+  {
+   "seq": 15,
+   "level": 2,
+   "title": "15 Step for Step: Robert Atkinson and Colleagues on Examples",
+   "start_page": 184,
+   "end_page": 197,
+   "file": "chapters/ch15_15 Step for Step Robert Atkinson and Colleagues.txt",
+   "chars": 28406
+  },
+  {
+   "seq": 16,
+   "level": 2,
+   "title": "16 Why You Can’t Teach What You Don’t Know: Lee Schulman on Teacher Knowledge",
+   "start_page": 198,
+   "end_page": 207,
+   "file": "chapters/ch16_16 Why You Can’t Teach What You Don’t Know Lee S.txt",
+   "chars": 19734
+  },
+  {
+   "seq": 17,
+   "level": 2,
+   "title": "17 Mathematical Knowledge for Teaching: Heather Hill, Deborah Hall and Colleagues on Mathematics PCK",
+   "start_page": 208,
+   "end_page": 217,
+   "file": "chapters/ch17_17 Mathematical Knowledge for Teaching Heather H.txt",
+   "chars": 21110
+  },
+  {
+   "seq": 18,
+   "level": 2,
+   "title": "18 The Science of Science Teaching: Jan Van Driel and Colleagues on Science PCK",
+   "start_page": 218,
+   "end_page": 227,
+   "file": "chapters/ch18_18 The Science of Science Teaching Jan Van Driel.txt",
+   "chars": 18207
+  },
+  {
+   "seq": 19,
+   "level": 2,
+   "title": "19 Three Chords and the Truth: Pamela Grossman and Lee Shulman on PCK and English",
+   "start_page": 228,
+   "end_page": 237,
+   "file": "chapters/ch19_19 Three Chords and the Truth Pamela Grossman an.txt",
+   "chars": 22361
+  },
+  {
+   "seq": 20,
+   "level": 2,
+   "title": "20 How Should We Teach Reading?: Anne Castles and Colleagues on the Science of Reading",
+   "start_page": 238,
+   "end_page": 249,
+   "file": "chapters/ch20_20 How Should We Teach Reading Anne Castles and.txt",
+   "chars": 26587
+  },
+  {
+   "seq": 21,
+   "level": 2,
+   "title": "21 Why Technology Should Be the Servant Not the Master: Matthew Koehler and Punya Mishra on PCK and Technology",
+   "start_page": 250,
+   "end_page": 261,
+   "file": "chapters/ch21_21 Why Technology Should Be the Servant Not the.txt",
+   "chars": 23449
+  },
+  {
+   "seq": 22,
+   "level": 2,
+   "title": "22 “To Thine Own Self Be True”: The Authentic Teacher: Pedro De Bruyckere & Paul A. Kirschner on Teacher Authenticity",
+   "start_page": 262,
+   "end_page": 271,
+   "file": "chapters/ch22_22 “To Thine Own Self Be True” The Authentic Tea.txt",
+   "chars": 17925
+  },
+  {
+   "seq": 23,
+   "level": 2,
+   "title": "23 Relationships Matter: Theo Wubbels & Mieke Brekelmans on the Importance of Relationships",
+   "start_page": 272,
+   "end_page": 285,
+   "file": "chapters/ch23_23 Relationships Matter Theo Wubbels & Mieke Bre.txt",
+   "chars": 26835
+  },
+  {
+   "seq": 24,
+   "level": 2,
+   "title": "24 Why Relationships Matter: Robert Marzano on Classroom Management",
+   "start_page": 286,
+   "end_page": 295,
+   "file": "chapters/ch24_24 Why Relationships Matter Robert Marzano on Cl.txt",
+   "chars": 20583
+  },
+  {
+   "seq": 25,
+   "level": 2,
+   "title": "25 Teachers as Intelligent Consumers: Berliner on Classroom Management",
+   "start_page": 296,
+   "end_page": 307,
+   "file": "chapters/ch25_25 Teachers as Intelligent Consumers Berliner on.txt",
+   "chars": 26612
+  },
+  {
+   "seq": 26,
+   "level": 2,
+   "title": "26 The Many Faces and Uses of Assessment: Benjamin Bloom and Colleagues on Different Types of Evaluation",
+   "start_page": 308,
+   "end_page": 319,
+   "file": "chapters/ch26_26 The Many Faces and Uses of Assessment Benjami.txt",
+   "chars": 22393
+  },
+  {
+   "seq": 27,
+   "level": 2,
+   "title": "27 When Testing Kills Learning: John Biggs on Constructive Alignment",
+   "start_page": 320,
+   "end_page": 329,
+   "file": "chapters/ch27_27 When Testing Kills Learning John Biggs on Con.txt",
+   "chars": 18492
+  },
+  {
+   "seq": 28,
+   "level": 2,
+   "title": "28 Don’t Ask Questions That Don’t Require Understanding to Answer: Richard Anderson on Test Design",
+   "start_page": 330,
+   "end_page": 339,
+   "file": "chapters/ch28_28 Don’t Ask Questions That Don’t Require Unders.txt",
+   "chars": 19920
+  },
+  {
+   "seq": 29,
+   "level": 2,
+   "title": "29 Why Teaching to the Test Is So Bad: Daniel Koretz on Grade Inflation",
+   "start_page": 340,
+   "end_page": 349,
+   "file": "chapters/ch29_29 Why Teaching to the Test Is So Bad Daniel Kor.txt",
+   "chars": 21736
+  },
+  {
+   "seq": 30,
+   "level": 2,
+   "title": "30 Hocus-Pocus Teacher Education: NCTQ on What Teachers Don’t Learn in School",
+   "start_page": 350,
+   "end_page": 375,
+   "file": "chapters/ch30_30 Hocus-Pocus Teacher Education NCTQ on What Te.txt",
+   "chars": 58228
+  }
+ ],
+ "total_chars": 706913,
+ "status": "OK"
+}

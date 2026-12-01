@@ -1,0 +1,84 @@
+Step 8: Analyze Cognitive Rules  235
+the mouse,” it is important to stress that the two clicks quickly follow each
+other, because especially young children and elderly learners have difficulties
+with rapid double-clicking. For the rule “If you need to release the fishing
+net, cut the cord moving the knife away from you” it is important to stress
+the movement of the knife because of the risk of injuries. And for the step
+“Decrease the left column by 1,” which is part of the procedure for subtract-
+ing two-digit numbers with borrowing, it is important to stress this step,
+because novice learners who borrowed ten often omit it.
+In contrast to typical errors, which are often based on intuition or prior
+experience and which will usually quickly disappear as learners receive cor-
+rective feedback, malrules provide an incorrect alternative to correct cog-
+nitive rules and tend to become persistent when learners use them over
+and over again. For example, if a child is learning subtraction of two-digit
+numbers with borrowing and does not correctly apply the step “Decrease
+the left column by 1,” and thus is consistently giving wrong answers such as
+23 − 15 = 18, 62 − 37 = 35, and 47 − 18 = 39, (s)he will develop a mal-
+rule that might be difficult to unlearn afterwards. This clearly indicates how
+important it is to provide immediate and consistent feedback on errors. An
+ounce of prevention is worth a pound of cure.
+11.3 
+Using Cognitive Rules to Make
+Design Decisions
+Step 8 will only be performed if information on rules and procedures is not
+yet available in existing instructional materials. If the step is performed, the
+results of the analysis provide the basis for a number of different activities,
+namely analyzing prerequisite knowledge, designing an important part of
+the procedural information and, when applicable, designing part-task prac-
+tice. Furthermore, the identification of typical errors and malrules might
+affect design decisions.
+Analyzing Prerequisite Knowledge
+The analysis of cognitive rules focuses exclusively on how recurrent aspects
+of tasks are performed. Consequently, information about knowledge that
+is prerequisite to correctly using the rules or applying the steps is missing.
+Here, the central question is: What knowledge enables learners to carry out
+the recurrent task aspects for which the correct performance is specified
+in the rules and/or procedures? For example, learners can only correctly
+carry out the rule “If you want to select a word, then place the cursor on
+it and double-click the mouse” if concepts such as ‘cursor’ and ‘mouse’ are
+familiar to them. If they are not, these concepts should be explained to
+them because they are ‘prerequisites’ enabling correct use of the rule. Note
+that there is a unidirectional relationship between rules and their prerequisite
+
+236  Step 8: Analyze Cognitive Rules
+knowledge. By definition, prerequisite knowledge enables the correct use of
+the rules, but the reverse does not make sense (note that this is different from
+the bidirectional relationship between cognitive strategies and mental mod-
+els; it is also the reason that in the schematic overview of the Ten Steps the
+analyses of cognitive strategies and mental models are depicted side by side,
+but the analyses of cognitive rules and prerequisite knowledge are depicted
+one below the other). For this reason, one should start with the analysis
+of cognitive rules and only then continue with the analysis of prerequisite
+knowledge. The analysis of prerequisite knowledge is also called instructional
+analysis, or when performed in direct combination with the analysis of cog-
+nitive rules, combination analysis (Dick, Carey, & Carey, 2014). These analyses
+will be discussed in the next chapter. Together, the analysis results for cogni-
+tive rules and prerequisite knowledge provide the main input for designing
+procedural information, in particular JIT information displays (Chapter 10).
+Designing Procedural Information
+In a psychological sense, recurrent constituent skills are analyzed as if
+they were automatic psychological processes. This is because instructional
+methods for designing procedural information and part-task practice must
+directly foster rule formation (see Box 10.1) and, for skills that need to be
+developed to a very high level of automaticity, subsequent strengthening of
+identified cognitive rules (see Box 13.1). Rule formation is facilitated by
+explicitly presenting the applicable rules or procedures as part of JIT infor-
+mation displays precisely when learners need them. Well-designed displays
+are self-contained units that spell out the rule or procedure at the level of
+the lowest-ability learner, use simple language, and physically integrate the
+display with the task environment to prevent split attention. Furthermore,
+identified rules and procedures help develop demonstrations that give learn-
+ers concrete application examples. These demonstrations point out that cor-
+rect application of the rules or procedural steps always yields the desired
+solution: Due to its algorithmic nature, applying the rules or performing
+the steps simply is the desired solution—there is no distinction between the
+problem-solving process and the solution (cf. Figure 4.4). Finally, identified
+rules and procedures can help provide corrective feedback to learners. If a
+learner makes an error, the feedback should point out that there is an error,
+explain how to recover from the error, and give a hint as to how to reach the
+correct goal. The hint will often have the form of a reference to the relevant
+JIT information display and/or a demonstration.
+Designing Part-Task Practice
+Part-task practice is designed for one or more recurrent constituent skills
+if and only if those skills need to be developed to a very high level of

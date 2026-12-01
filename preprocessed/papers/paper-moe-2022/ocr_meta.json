@@ -1,0 +1,13 @@
+{
+ "id": "paper-moe-2022",
+ "source_file": "MOE_2022_义务教育课程方案.pdf",
+ "pages": 23,
+ "ocr_range": [
+  1,
+  23
+ ],
+ "dpi": 200,
+ "engine": "rapidocr_onnxruntime",
+ "total_chars": 9937,
+ "status": "OCR-OK"
+}

@@ -1,0 +1,432 @@
+19   Three Chords and the Truth
+207
+DOI: 10.4324/9781003228165-23
+THREE CHORDS AND
+THE TRUTH
+PAMELA GROSSMAN AND LEE SHULMAN ON PCK AND ENGLISH
+S
+N
+N
+V
+P
+NP
+NP
+AT
+VP
+PP
+sat
+on
+a
+stool
+Claudia
+19
+
+208
+4
+Pedagogical Content Knowledge
+19
+THREE CHORDS AND
+THE TRUTH
+CHAPTER Knowing, believing, and the teaching of English1
+QUOTE
+
+“The question of what teachers should understand if they wish
+to teach a domain responsibly is no simple challenge. In the
+field of English teaching, where canons are under question and
+‘consensus’ is more frequently misspelled than accomplished, the
+problem of teacher knowledge is daunting.”2
+Why You Should Read This Chapter
+In the 1950s, Harlan Howard who had written hit songs for huge names
+in the music industry like Patsy Cline, Ray Charles, and Johnny Cash
+was asked about song writing, specifically country music. According to
+Howard, all you need to write a good country song is “three chords and
+the truth”.3 Many years later, Lou Reed would claim that “One chord is
+fine. Two chords is pushing it. Three chords and you’re into jazz”. Now
+of course there’s nothing wrong with complex music featuring more
+than three chords but there’s a certain nobility to early gospel, blues, and
+country which all rock music is based on. Unfortunately, a lot of research
+in the field of English education is less “three chords and the truth” and
+more like Spinal Tap’s free form and radically experimental progressive
+rock piece Jazz Odyssey. Very often, the mechanics of English teaching
+has been reified into highly complex jargon that has its roots in political
+ideology or postmodern philosophy without attending to curricular
+concerns or the cognitive architecture of how we learn. What’s refreshing
+about Shulman’s work on pedagogical content knowledge is that he’s
+1
+
+GROSSMAN, P. L., & SHULMAN, L. S. (1994). KNOWING, BELIEVING, AND THE TEACHING OF ENGLISH.
+IN T. SHANAHAN (ED.), TEACHERS THINKING, TEACHERS KNOWING: REFLECTIONS ON LITERACY AND
+LANGUAGE EDUCATION (PP. 3–22). NATIONAL COUNCIL OF TEACHERS OF ENGLISH
+2
+IBID., P. 3.
+3
+
+DANSBY, A. (2002, MARCH  5). COUNTRY SCRIBE HARLAN HOWARD DIES. ROLLING STONE
+MAGAZINE (ONLINE EDITION). AVAILABLE VIA WWW.ROLLINGSTONE.COM/MUSIC/MUSIC-NEWS/
+COUNTRY-SCRIBE-HARLAN-HOWARD-DIES-197596/
+“Three chords and
+the truth”
+
+209
+19   Three Chords and the Truth
+essentially steering the conversation back to “three chords and the truth”
+and explicitly asking, “what do English teachers need to know and do?’
+In fairness, English teaching is not like other subjects. Using
+pedagogical content knowledge for teaching English gets into problems
+when we deal with things other than the language aspect of the discipline
+of English (or possibly any first-language teaching such as Dutch in
+the Netherlands and Flanders or even art or music). So for the authors
+here, a central problem with English as a subject is its ongoing identity
+crisis. There’s broad agreement in other subjects like Maths, Science,
+Economics, Geography et cetera in terms of curriculum and definitions of
+success however the same cannot be said of English or other arts. Indeed,
+as one commentator puts it, English is “the least subject-like of subjects,
+the least susceptible to definition” (Rosen, 1981, p. 5).
+Abstract of the Chapter
+What do good teachers know and how do they construct their insights
+about literacy, interpretation, and craft? Pamela Grossman and Lee
+Shulman reflect on the scope of English education, and consider
+the nature of knowledge in English. They then carefully explore the
+development of teacher knowledge in English language arts instruction.
+On the basis of their analysis, they propose a professional education
+focused on the interpretation of “cases of teaching”. . . . How can we
+think about teacher knowledge in English? What are the grounds
+on which competing claims for needed teacher knowledge can be
+supported or dismissed? What are the implications of such positions
+for views of teacher preparation that include the liberal arts component
+of undergraduate education, as well as coursework in pedagogy? What
+kinds of research in learning, teaching, and teacher development can be
+fruitfully pursued in conjunction with these questions?
+The Chapter
+The Diffuse Nature of English as a Subject Area
+In many ways, trying to parse out what English4 as a subject is can be
+considered an attempt to define the indefinable. For a start when we talk
+about “English” as a subject, we are really talking about two subjects:
+English language (i.e., the discipline) and English literature (i.e., the art)
+of which there are two key components, reading and writing. In their
+chapter, Grossman and Shulman begin by trying to define what we mean
+4
+
+THOUGH THIS CHAPTER IS ABOUT ENGLISH, ONE COULD CONSIDER WHAT BOTH GROSSMAN
+AND SHULMAN AND WE WRITE VALID FOR ANY LANGUAGE TAUGHT AS A FIRST LANGUAGE OR
+EVEN ANY OTHER SUBJECT THAT CAN BE ALSO CONSIDERED TO BE AN “ART”.
+
+210
+4
+Pedagogical Content Knowledge
+by English teaching, invoking Applebee’s (1974) assertion that whether
+we are talking about the three basic disciplines of language, literature,
+or composition the fact remains that inevitably, “the edges of the subject
+have blurred and wavered, creating for the teacher of English a perpetual
+crisis of identity” (p. 245–246).
+This identity crisis is not so present in other subjects. While there’s
+often broad agreement in other subjects in terms of curriculum
+and definitions of success, the same cannot be said of English. As
+a result of this ambiguity, research in this area has proved difficult
+with researchers focusing on reading, writing, or oracy. “The areas of
+language, literature, and writing are not as detachable in practice as we
+sometimes represent them to be in research. So the multifaceted and
+diffuse nature of English as a subject area poses dilemmas for research
+on teacher knowledge” (p. 4).
+Furthermore, individual teacher autonomy is perhaps more present in
+English teaching than any other subject. Although there may be poetry
+or prose or drama prescribed by a curriculum at a particular time, many
+English teachers are free to choose the novels or poems they wish to
+cover: “The inherent complexity of the subject, with its separate domains
+and subcomponents, may also offer teachers greater autonomy in
+developing curriculum” (Grossman, 1993, p. 7). This makes research into
+English teaching extremely difficult as quite often the variation within
+this one subject is greater than the variation between many others.
+The Nature of Knowledge in English
+As a result of this diffusion, the next big question is this: What do we
+mean by knowledge in English? There has been much research into
+teacher knowledge in Science and Maths where practitioner knowledge
+is compared with experts in the field however, knowledge in English
+teaching is still largely characterised by what Bruner (1986) terms
+“paradigmatic ways of knowing”. In other words, English teachers tend to
+understand their subject in a narrative way as opposed to a classificatory
+way where for example, if two teachers are teaching Romantic poetry,
+they may consider the topic in a thematic way with a focus on context
+and broader concepts such as The Enlightenment and Burke’s notion of
+the Sublime but then choose very choose different poems and poets. So
+two English teachers might have very different knowledge bases even
+on the same topic. As the authors state, “if English represents a set of
+competing schools of thought regarding the very nature of reading and
+writing, what does it mean to know English well enough to teach it?”
+(p. 5). In answering this, the authors claim that teachers themselves
+Reading, writing,
+oracy
+Teacher autonomy
+
+211
+19   Three Chords and the Truth
+must be “fully literate” (p. 5) in which they invoke Wells’ (1990, p. 374)
+definition of the term:
+KNOWING WHAT STUDENTS DON’T KNOW
+But it’s not just about knowing the narrative, language and
+context of a play like King Lear, teachers also need to have
+explicit knowledge about their own theoretical stances, or
+their “predominant orientations toward literature, in order to
+help others see the assumptions guiding a particular reading
+of a text” (p. 6). If English teachers want to be able to teach
+students multiple ways of reading a text, then they need to
+know what those multiple readings are. This leads to a familiar
+refrain from the research on PCK which is reiterated here,
+namely that it’s not enough to know what students understand,
+teachers need to know what students misunderstand. Having a
+strong conceptualisation of where student misunderstandings and
+misconceptions come from means having a strong grasp of subject
+knowledge and the theoretical assumptions underpinning it.
+Knowing what
+students don’t know
+Take the area of writing for example where there’s a hugely important
+distinction between procedural and declarative knowledge. Teachers can
+teach declarative knowledge about writing quite easily but teachers also
+Procedural
+and declarative
+knowledge
+This, then, is the empowerment that comes from engaging with texts
+epistemically: as a reader or writer (and particularly as a writer), by
+conducting the transaction between the representation on the page
+and the representation in the head, one can make advances in one’s
+intellectual, moral, or affective understanding to an extent that
+would otherwise be difficult or impossible to achieve. To be fully
+literate, therefore, is to have both the ability and the disposition to
+engage with texts epistemically when the occasion demands.
+A key aspect of English literature, indeed one that is deemed an
+integral part of it, is the notion that two different interpretations can be
+true at the same time. In fact multiple interpretations of the same text
+are what characterise the kind of theoretical literary analysis English
+are trained in at university level. This capacity to engage with texts on
+an epistemic level may be the “legacy of a liberal education” (p. 6) as the
+authors put it where there is a tacit acknowledgement that all sources of
+knowledge are rooted in certain times and places and the fact that “some
+texts manage to transcend the particularities of their times and places,
+that ‘King Lear’, for example, can be read by contemporary Japanese
+readers, is testimony to a certain greatness in the text” (p. 6).
+English literature
+is about multiple
+interpretations
+
+212
+4
+Pedagogical Content Knowledge
+have procedural knowledge about their own writing which is often at an
+expert level compared to their students, which can lead to an inability
+to understand why students can’t grasp certain basic aspects of writing
+(or what seem to them at least basic), a phenomenon known as the curse
+of knowledge. An important question then is, what is the relationship
+between “knowing about writing and knowing how to write?” (p. 6).
+For many English teachers, much of what they have learned is tacit
+knowledge which is not easily codifiable: “For teachers who grew up
+speaking standard or mainstream English, the process of internalizing
+the rules was not a self-conscious one; in detecting and remediating
+errors, they may rely on what “sounds right” (p. 6). So how should
+teachers then respond to students who have radically different
+knowledge and experiences with language and dialect? In other words,
+the experienced English teacher who has read 600 novels will have a
+fairly complex mental model of what sophisticated fiction looks like, and
+while you can break that down into component parts to a certain extent
+with a focus on sentence structure, more complex vocabulary, accurate
+spelling and so on, trying to teach a novice to write sophisticated fiction
+is like telling a stand-up comedian to be funnier.
+Knowledge Growth in Teaching Research
+In an earlier work on PCK, Knowledge and Teaching, Shulman (1987;
+see also Chapter 16) set forth a model in which teaching is seen as an
+“alternating and simultaneous interaction of teacher understanding,
+transformation, action, evaluation and reflection, and progressive
+development of new understandings” (p. 7). What follows in this section
+is a closer examination of evidence collected by the researchers on the
+relationship disciplinary and pedagogical knowledge.
+The purpose of the Knowledge Growth in Teaching studies was to track
+the growth and use of subject-matter knowledge among preservice
+teachers during their year of preparation and their first year of teaching.
+Of particular interest was how English teachers used the knowledge
+they had learned during their undergraduate training and how they
+constructed new understandings based on how they learned to teach.
+Due to some of the difficulties outlined above, more robust research
+methodologies gave way to self-report, interviews, and teachers
+responding to literature or a piece of writing. In response to the question
+“what is the meaning of this poem?” two English teachers gave the
+following answers:
+Because you can’t capture in prose what poetry does. I mean it’s
+always this illusion that the poem meant, is saying, this thing and
+The curse of
+knowledge
+
+213
+19   Three Chords and the Truth
+I don’t like these [questions] as well, because they’re too specific. . . .
+I like to give my kids questions that they can’t copy and that they can
+each have their own answer to and support them, and that way they’ll
+have to and they will get more excited about what they’re doing if
+they have to support what they’re doing. This kind of stuff is good to
+help them start understanding a poem. (Vanessa, p. 8)
+What’s notable here is that Lance’s response is an objection on
+disciplinary grounds, while the Vanessa’s is an objection on pedagogical
+grounds. In other words, one is taking issue with the appreciation of
+poetry while the other is disputing the teaching of it. The confusion
+between these two conceptions lies at the heart of many debates about
+English teaching.
+Implications for Professional Education
+The authors note that there’s a significant evidence base5 emphasising
+the importance of subject specific training in English teaching and
+the dangers of generic pedagogy. Teaching is highly variable and one
+of the most difficult aspects of the profession is the ability to “draw
+upon and integrate multiple knowledge domains under conditions
+of uncertainty and novelty” (p. 10). In this sense, the authors call for
+a series of cases to be put to new teachers (see the case of Nancy the
+veteran English teacher in Chapter 16) in order to allow them to build a
+flexible mental model of expert English teaching which can respond to
+novel situations:
+Cases of teaching, as opposed to prescriptive proclamations of best
+practice, can attempt to represent the messy world of actual prac­
+tice, in which often neither the problem nor the solution is clear.
+To prepare prospective teachers for the widely diverse settings in
+which they will teach, proponents of case methods argue that it is
+better to engage them in discussions of ten cases of the teaching of
+Hamlet in a host of different contexts than to offer them the one
+best way. (p. 10)
+5
+
+(COMEAUX & GOMEZ, 1990, 1991; FLORIO-RUANE ET AL., 1990; GROSSMAN, 1990; GROSSMAN &
+RICHERT, 1988; RITCHIE & WILSON, 1993).
+The appreciation of
+literature versus the
+teaching of it
+A mental model
+of success through
+multiple cases
+that . . . you could just say it. But you can’t just say it. And so it pro­
+motes this kind of bad way of thinking about poetry, which isn’t a
+good idea, I think. (Lance)
+
+214
+4
+Pedagogical Content Knowledge
+In the domain of English teaching, the signal to noise ratio between
+research on how to teach, the messiness of pedagogical content
+knowledge, and the actuality of the classroom means that teachers need
+to build up a specific kind of flexible knowledge which is “composed
+largely of a repertoire of cases, of what happened in particular classes
+with specific kids” (p. 11). English teaching is highly complex but if we
+bring it back to “three chords and the truth” then the expert teacher
+is able to achieve the counter-intuitive notion of complexity through
+simplicity by drawing on sophisticated models of success to automate
+their practice. In other words, the teacher who has a rich yet flexible
+understanding of Shakespeare, how to teach it and an internal bank
+of how to vary that practice according to age, ability or time of day/
+year will be operating at a very high level. Once these key components
+are automated, then the teacher’s bandwidth is freed up to focus on
+behaviour issues, questions from students, addressing misconceptions,
+and attending to the students who need help.
+Conclusions
+Firstly, the authors state quite plainly that “subject-matter knowledge
+matters” (p. 8). The knowledge teachers had about the subject and what
+their beliefs as a result of this knowledge affected “how they planned
+for instruction, how they selected texts and organized curricula, and
+how they interacted with students in the classroom” (p. 8). However,
+subject knowledge alone is not enough. Knowing Shakespeare is not the
+same as knowing how to teach Shakespeare to a “diverse set of learners
+in particular contexts” (p. 8). Without an understanding of how to
+teach subject knowledge, or make it come alive, beginning teachers in
+particular can struggle as this account indicates. Lance spoke of his lack
+of success in teaching Romeo and Juliet to ninth graders:
+It was really hard for me to adjust my expectations in the sense that
+I was always interested in pushing ideas to the extreme, like proving
+the most obscure theses and showing little nuances in the language
+that no one had even seen and why that works. And these kids, of
+course I know that now, wanted nothing to do with that. That was just
+totally irrelevant to them. (Grossman, 1990, p. 107)
+This also highlights the necessity for other forms of knowledge to
+interact with subject and pedagogical content knowledge. For example,
+Lance would later learn that in order for him to have that envisioned
+classroom where his students are exchanging a range of different
+The importance of
+subject knowledge
+
+215
+19   Three Chords and the Truth
+interpretations in a collegiate and constructive manner, he needed
+to learn how to manage the group dynamics in other to create the
+conditions where student thinking can flourish. As the authors note, the
+“different domains of teacher knowledge are inevitably interactive and
+interdependent” (p. 9).
+Takeaways
+
+Q English as a first language, as is the case of any first language or other
+subjects that could be considered to be an “art”, has two components
+namely English as a discipline (i.e., the language) and English as an art
+(i.e., literature).
+
+Q English teachers need to be “fully literate” with a strong subject
+knowledge of what they’re teaching.
+
+Q English teaching is largely about giving students the ability to become
+“critical consumers” of a text and be able to construct multiple
+meanings.
+
+Q English teachers must also have “explicit knowledge about their own
+theoretical stances” toward literature.
+
+Q It’s not enough to know what a student understands, teachers need to
+know what they don’t understand or misunderstand.
+
+Q However, “knowing English is not the same as knowing how to teach
+English to a diverse set of learners in particular contexts” (p. 8).
+References
+APPLEBEE, A. N. (1974). TRADITION AND REFORM IN THE TEACHING OF ENGLISH: A HISTORY.
+NATIONAL COUNCIL OF TEACHERS OF ENGLISH.
+BRUNER, J. S. (1986). ACTUAL MINDS, POSSIBLE WORLDS. HARVARD UNIVERSITY PRESS.
+COMEAUX, M. A., & GOMEZ, M. L. (1990). WHY SARAH DOESN’T TEACH LIKE SANDRA:
+EXPLORING THE DEVELOPMENT OF PROSPECTIVE TEACHERS’ KNOWLEDGE, BELIEFS, AND DISPOSITIONS
+ABOUT TEACHING WRITING. PAPER PRESENTED AT THE ANNUAL MEETING OF THE AMERICAN
+EDUCATIONAL RESEARCH ASSOCIATION, APRIL, BOSTON.
+DANSBY, A. (2002, MARCH 5). COUNTRY SCRIBE HARLAN HOWARD DIES. ROLLING STONE
+MAGAZINE (ONLINE EDITION). AVAILABLE VIA WWW.ROLLINGSTONE.COM/MUSIC/MUSIC-NEWS/
+COUNTRY-SCRIBE-HARLAN-HOWARD-DIES-197596/
+FLORIO-RUANE, S., MOSENTHAL, J., DENYER, J., HARRIS, D., & KIRSCHER, B. (1990).
+CONSTRUCTING KNOWLEDGE IN CLASSROOM INTERACTION: A PROBLEM IN LEARNING TO TEACH ABOUT
+TEXT. PAPER PRESENTED AT THE ANNUAL MEETING OF THE AMERICAN EDUCATIONAL RESEARCH
+ASSOCIATION, APRIL, BOSTON.
+GROSSMAN, P. L. (1990). THE MAKING OF A TEACHER: TEACHER KNOWLEDGE AND TEACHER
+EDUCATION. TEACHERS COLLEGE PRESS.
+GROSSMAN, P. L. (1993). ENGLISH AS CONTEXT: ENGLISH IN CONTEXT. TECHNICAL REPORT S93-2.
+CENTER FOR RESEARCH ON THE CONTEXT OF SECONDARY SCHOOL TEACHING.
+GROSSMAN, P. L., & RICHERT, A. E. (1988). UNACKNOWLEDGED KNOWLEDGE GROWTH:
+A RE-EXAMINATION OF THE EFFECTS OF TEACHER EDUCATION. TEACHING AND TEACHER
+EDUCATION, 4(1), 53–62.
+GROSSMAN, P. L., & SHULMAN, L. S. (1994). KNOWING, BELIEVING, AND THE TEACHING OF
+ENGLISH. IN T. SHANAHAN (ED.), TEACHERS THINKING, TEACHERS KNOWING: REFLECTIONS ON LITERACY
+AND LANGUAGE EDUCATION (PP. 3–22). NATIONAL COUNCIL OF TEACHERS OF ENGLISH.
+
+216
+4
+Pedagogical Content Knowledge
+REED, L. (2021, OCTOBER 26). AVAILABLE VIA WWW.ROLLINGSTONE.COM/MUSIC/MUSIC-NEWS/
+LOU-REED-VELVET-UNDERGROUND-LEADER-AND-ROCK-PIONEER-DEAD-AT-71–100874.
+RITCHIE, J. S., & WILSON, D. E. (1993, MAY). DUAL APPRENTICESHIPS: SUBVERTING AND
+SUPPORTING CRITICAL TEACHING. ENGLISH EDUCATION, 25(2), 67–83.
+ROSEN, H. (1981). NEITHER BLEAK HOUSE NOR LIBERTY HALL. UNIVERSITY OF LONDON INSTITUTE
+OF EDUCATION. CITED IN PROTHEROUGH 1989.
+SHULMAN, L. (1987). KNOWLEDGE AND TEACHING: FOUNDATIONS OF THE NEW REFORM.
+HARVARD EDUCATIONAL REVIEW, 57(1), 1–23.
+WELLS, G. (1990). TALK ABOUT TEXT: WHERE LITERACY IS LEARNED AND TAUGHT. CURRICULUM
+INQUIRY, 20, 369–405.
+Suggested Readings and Links
+PAPER IN WHICH PAM GROSSMAN INVESTIGATED THE INFLUENCE OF
+SUBJECT-SPECIFIC COURSE- WORK IN THE DEVELOPMENT OF PEDAGOGICAL
+CONTENT KNOWLEDGE IN ENGLISH THROUGH CONTRASTING CASE
+STUDIES OF SIX BEGINNING ENGLISH TEACHERS, ONLY THREE OF WHOM
+GRADUATED FROM TEACHER EDUCATION.
+HOWEY, K. R., & GROSSMAN, P. L. (1989). A STUDY IN CONTRAST:
+SOURCES OF PEDAGOGICAL CONTENT KNOWLEDGE FOR
+SECONDARY ENGLISH. JOURNAL OF TEACHER EDUCATION, 40(5), 24–31.
+DOI:10.1177/002248718904000504
+VIDEOS
+
+DESCRIPTION – PAM GROSSMAN GIVING THE DEMARZANO LECTURE ON
+TEACHING EXCELLENCE BASED ON HER OWN RESEARCH ON ENGLISH
+TEACHING.
+AVAILABLE VIA 
+HTTPS://YOUTU.BE/FXFOQX5FPHU

@@ -1,0 +1,244 @@
+Step 4: Design Supportive Information  153
+carry out a literature search may study different bibliographic databases in
+order to find out how they are organized. A more elaborated model of how
+databases are organized may help them construct better search queries. Stu-
+dents of architecture may visit office buildings to study how particular goals
+have or have not been met by the use of certain—often prefabricated—­
+templates or elements in particular ways. An improved model of possible
+design and construction techniques may help them design better buildings.
+Case studies that illustrate causal models may be real-life processes or tech-
+nical systems. Students learning to carry out a literature search may study
+how a particular query system works. A more detailed mental model of how
+a query system works may help them improve their searches. Architecture
+students may study a detailed description of the sequence of events that led
+to a disaster or near disaster in an office building. A better mental model of
+possible fault trees (see Section 9.1) may help them identify weaknesses in
+building processes or even design safer buildings.
+7.3 
+Strategies for Presenting Supportive
+Information
+An important question at this point is how specific modeling examples and
+case studies are best combined with general SAPs and domain models to
+achieve effective and efficient instruction. Two categories of presentation
+strategies can be distinguished, namely deductive presentation strategies and
+inductive presentation strategies. We will first describe both types of strate-
+gies, followed by a discussion of how to select an optimal strategy. Finally,
+resource-based learning is discussed where the presentation of supportive
+information is not planned beforehand but where it is up to the learners to
+search and find appropriate learning resources containing the necessary sup-
+portive information.
+Deductive Presentation Strategies
+Deductive reasoning is reasoning that moves from theory to observations or
+findings. A  deductive presentation strategy thus works from the general,
+abstract information presented in SAPs and domain models toward concrete
+illustrations of this information. Typically, the first learning tasks take the
+form of modeling examples or case studies to illustrate the earlier presented
+SAPs and domain models (see left upper box in Figure  7.3 later in this
+section). For instance, in a biology program one may train students to cat-
+egorize animals as birds, reptiles, fish, amphibians, or mammals. The general
+information might then include a conceptual model of mammals, indicating
+that they have seven vertebrae in the neck, are warm blooded, have body
+hair, and give birth to living young who are nourished by milk secreted by
+mammary glands. The first learning task may then be a case study illustrating
+
+154  Step 4: Design Supportive Information
+this model and, for instance, asking the learners to study interesting mam-
+mals like giraffes, whales, tree shrews, and human beings.
+In the strategy just described both the general information and the illus-
+trations thereof are directly presented by a teacher or in the instructional
+materials. This makes it a deductive-expository strategy because all informa-
+tion is ‘exposed’ to the learners. An alternative is first presenting the general
+information but then asking the learners to come up with examples illus-
+trating this information. In the situation sketched earlier, the learners would
+receive the same conceptual model of mammals, but rather than being
+exposed to a case study illustrating this model they would be asked to come
+up with examples of mammals themselves and explain why these exam-
+ples fit the presented conceptual model (see right upper box in Figure 7.3).
+This deductive-inquisitory strategy helps learners activate their relevant prior
+knowledge and may thus stimulate elaboration of the new information and
+deeper processing of it. However, it will also be more time consuming than
+a deductive-expository strategy because learners need time to think up and
+present their examples, possibly make mistakes and correct them, and discuss
+them with each other and their teacher.
+Inductive Presentation Strategies
+Inductive reasoning constructs generalizations based on a number of individual
+instances. An inductive presentation strategy works, thus, from the concrete
+illustrations or examples toward the general, abstract information (SAPs and
+domain models). Consequently, modeling examples or case studies are used
+as stepping stones for the presentation of the general information. In this
+strategy, case studies of the behavior and manifestations of mammals (giraffes,
+whales, tree shrews, human beings) will be given by the teacher or in the
+instructional materials before the conceptual model is presented (see left
+lower box of Figure 7.3). Compared to a deductive strategy, the early use
+of concrete examples in an inductive strategy may work well for learners
+with little prior knowledge: For them, relating concrete examples to what
+they already know will typically be easier than connecting the conceptual
+model to what they already know—this general information will often be
+‘above their head.’ It should, however, be noted that an inductive strategy is
+more time consuming than a deductive strategy, because if you first present
+the general information, as is the case for a deductive strategy, this can often
+be well illustrated with only one or two examples. But if you first present
+examples, as is the case for an inductive strategy, then you will typically need
+more examples in order to point out the commonalities that are central in
+the general information.
+When the teacher or instructional materials directly present the examples
+and the general information, in that order, this is called an inductive-expository
+
+Step 4: Design Supportive Information  155
+strategy because all information is exposed to the learners. The alternative
+is an inductive-inquisitory strategy, where the examples are presented to the
+learners but they are then asked to come up themselves with the general
+information (e.g., conceptual models, structural models, causal models) illus-
+trated by these examples. In the situation sketched earlier, the learners would
+thus receive examples of mammals (giraffes, whales, tree shrews, human
+beings), and then be asked to come up with a definition and conceptual
+model of what mammals are (see right lower box in Figure 7.3). This is a
+very difficult and time-consuming process for the learners because they do
+not know beforehand what they are required to discover. It may also be the
+case that novice learners lack the knowledge needed to explore the deep-
+level features of the examples and concentrate on surface-level features,
+which often leads to misunderstanding the conceptual, structural, or causal
+model (Kirschner, Paas, & Kirschner, 2009). An inductive-inquisitory strat-
+egy is thus much more demanding than a deductive-inquisitory strategy: In a
+deductive-inquisitory strategy, learners can come up with concrete examples
+from (episodic) memory that more or less fit the general information, but in
+an inductive-inquisitory strategy, it is very unlikely that learners already have
+useful general information available in memory. Therefore, many authors
+argue that pure inductive-inquisitory methods (also called discovery methods)
+are ineffective for learning and should be avoided (see Kirschner, Sweller, &
+Clark, 2006).
+The solution is using guided discovery methods, where leading questions
+are used to guide the learners to the discovery of the general information.
+Useful leading questions that stimulate learners to activate their relevant
+prior knowledge may ask them to come up with analogies and counter-
+examples, or they may be constructed by adding the prefix “ask the learners
+to . . .” to the methods discussed in Section 7.1 (see Table 7.2 for examples of
+leading questions). Case studies and modeling examples can be interspersed
+with such leading questions, requiring learners to critically think about and
+thoughtfully analyze the organization of the illustrated task domain and the
+demonstrated problem-solving process. Scattered throughout the descrip-
+tion, or possibly at the end of it, are questions that require learners to exam-
+ine the ideas, the evidence and counter-evidence, and the assumptions that
+are relevant to the example. These questions help learners work from what
+they already know, to ‘self-explain’ the new information (Chiu & Chi, 2014;
+Renkl, 2002) and, especially, to process the relationships between pieces of
+information illustrated in the examples to stretch their knowledge toward a
+more general understanding. If guided discovery learning is used in a way
+that learners’ articulation of the necessary general information is warranted,
+it may build on what they already know and may offer good opportunities
+to help them further develop their elaboration skills (McDaniel & Schlager,
+
+156  Step 4: Design Supportive Information
+1990). If used improperly, or without well-structured guidance, it can lead to
+ineffective cognitive strategies and mental models and no learning.
+Selecting a Strategy for the Presentation
+of Supportive Information
+Figure 7.3 depicts the four basic strategies for presenting supportive infor-
+mation. The deductive-expository strategy (left upper box in Figure 7.3) is
+representative for a specific type of ‘direct instruction’—namely pure expos-
+itory instruction—and is very time effective. But it has some serious draw-
+backs. Learners with little or no relevant prior knowledge whatsoever may
+have difficulties understanding the general information presented to them.
+And learners are neither invited nor required to elaborate on the presented
+information, nor are they stimulated to connect it to what they already
+know. Therefore, a deductive-expository strategy can best be used if instruc-
+tional time is severely limited, if learners already have ample relevant prior
+knowledge, and/or if a deep level of understanding is not strictly necessary.
+Table 7.2 
+Inquisitory methods that help learners activate their prior knowl-
+edge and establish meaningful relationships in presented supportive
+information.
+Inquisitory method: Ask the learner to. . .
+Example of a leading question
+  1. 
+present a familiar analogy for a
+particular idea
+Can you think of something else
+that stores energy as warmth?
+  2. 
+present a counter-example for a
+particular idea
+Are there any fish that do not live
+in water?
+  3. 
+analyze a particular idea into
+smaller ideas
+Which elements may be part of an
+electric circuit?
+  4. 
+provide a description of a
+particular idea in its main features
+What are the main characteristics
+of a mammal?
+  5. 
+present a more general idea or
+organizing framework for a set of
+similar ideas
+To which family do giraffes, whales,
+tree shrews, and human beings
+belong?
+  6. 
+compare and contrast a set of
+similar ideas
+What do human beings and whales
+have in common?
+  7. 
+explain the relative location of
+elements in time or space
+Why do most vehicles steer with
+their front wheels?
+  8. 
+rearrange elements and predict
+effects
+Will this machine still function
+when the plus and minus pole
+are reversed?
+  9.  explain a particular state of affairs
+Why does water boil at a lower
+temperature in the mountains?
+10.  make a prediction of future states
+Will this kettle of water still be
+boiling at a lower altitude?
+
+Step 4: Design Supportive Information  157
+The inductive-inquisitory strategy (right lower box) can be seen as the
+opposite of a deductive-expository strategy and is representative for ‘discov-
+ery learning.’ Although the Ten Steps discourages the use of pure discovery
+learning, well-designed guided discovery offers advantages: Its early use of
+concrete examples works well for learners with little prior knowledge and
+leading questions promote the activation of relevant prior knowledge and
+elaboration of the presented information. A drawback is that it is very time
+consuming and, if not properly conducted, may lead to ineffective cogni-
+tive strategies and mental models. Thus, an inductive-inquisitory approach
+should always take the form of fully guided discovery learning and only be
+used if there is sufficient time available for the instruction, if learners have
+little prior knowledge, and/or if a deep level of understanding is necessary.
+It should warrant that this deep understanding of the general information is
+actually reached by the learners.
+By default, the Ten Steps uses the strategies in-between direct instruction
+and guided discovery learning. Compared to the deductive-expository strat-
+egy, a deductive-inquisitory strategy (right upper box in Figure 7.3) will cost
+more time because learners must think up and present the examples, and an
+inductive-expository strategy (left lower box) will also cost more time, but
+now because more examples need to be presented in order to point out the
+Expository Strategy
+Inductive Strategy
+Deductive Strategy
+Inquisitory Strategy
+?
+?
+Available time is very limited,
+learners have much prior knowledge
+and deep understanding unnecessary
+Sufficient time available, learners
+have no prior knowledge and deep
+understanding is necessary
+Default for more experienced
+learners, later in the
+educational program
+Default for novice learners, in
+the beginning of the
+educational program
+Figure 7.3 
+Four basic strategies for the presentation of supportive informa-
+tion and some suggestions for their use.

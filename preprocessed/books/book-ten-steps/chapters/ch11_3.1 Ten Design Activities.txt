@@ -1,0 +1,111 @@
+40  Ten Steps
+returned to their places. Finally, lamps are rehung, floors are carpeted, and
+furniture is returned to the room. When painting a whole house—a much
+more complex task—these same steps could also be followed in a linear
+order and the job could be carried out in the same way. However, it is usu-
+ally done in a quite different way because doing it like that would mean
+first removing and storing all of the furniture in the whole house, removing
+all panel work, fixtures and wall hangings, covering all of the floors, steam-
+ing off all of the wallpaper and so forth until, in the reverse order, all of the
+furniture can be moved back into the repainted house. Unfortunately, this is
+not only impracticable, but the results will also often not be very satisfying.
+It is not practicable because those living in the house would have nowhere
+to eat, sleep, and live for the whole period that the house is being repainted.
+It would also probably not lead to the most satisfying results because those
+involved could not profit from lessons learned and new ideas generated along
+the way. Instead of following the fixed procedure, a zigzag strategy through
+the house would probably be followed, doing certain—parts of—different
+rooms in a certain order until the whole house was completed.
+This third and final introductory chapter describes the instructional
+design process in ten steps. But to do this, section 1 begins with a descrip-
+tion of ten design activities rather than steps. The reason for this is very sim-
+ple. Though—theoretically—there are ten steps which could be followed
+in a specific order, in real-life instructional design projects it is common to
+switch between activities, yielding zigzag design behaviors as in the example
+given. Section 2 describes these system dynamics. Be that as it may, a linear
+description of the activities is necessary to present a workable and under-
+standable model description for a systematic approach to the design process.
+To this end, M. David Merrill’s pebble-in-the-pond approach (2012) is used
+to order the activities, as described in section 3. This approach takes a prac-
+tical and content-oriented view of design, starting with the key activity at
+the heart of our model, namely, the design of whole tasks. The learning task
+serves as the pebble that is cast in the pond and as the first of the Ten Steps.
+This one pebble starts all of the other activities rolling. The nine remaining
+steps are briefly discussed in the order in which they are called up by the
+design of learning tasks. Section 4 positions the Ten Steps within the Instruc-
+tional Systems Design (ISD) process and the ADDIE model (i.e., Analysis,
+Design, Development, Implementation, and Evaluation). The chapter con-
+cludes with a brief summary. The reader should not be daunted by the pace
+of this chapter. This chapter merely provides an overview; each of the Ten
+Steps is elaborated on in Chapters 4–13.
+3.1 Ten Design Activities
+Figure 3.1 presents, in one glance, the whole process of designing instruction
+for complex learning. The gray boxes in the figure show the ten activities
+
+Ten Steps  41
+that are carried out when designing training blueprints. These activities are
+typically employed by an instructional designer to produce effective, effi-
+cient, and enjoyable educational or training programs. This section explains
+the different elements in the figure.
+The lower part of the figure is identical to the schematic training blue-
+print presented in Chapter 2 (Figure 2.1) and contains the four activities
+that correspond with the four blueprint components. The design of learning
+tasks is the heart of this training blueprint. For each task class, learning tasks
+are designed that provide learners with variable whole-task practice at a
+particular complexity level until they can independently perform these tasks
+up to the standards, whereupon they continue to the next, more complex
+task class. The design of supportive information pertains to all information that
+may help learners carry out the problem-solving, reasoning, and decision-
+making (i.e., nonrecurrent) aspects of the learning tasks within a particular
+task class. The design of procedural information pertains to all information that
+exactly specifies how to carry out the routine (i.e., recurrent) aspects of the
+learning tasks. And finally, the design of part-task practice may be necessary for
+Figure 3.1 
+A  schematic overview of the ten activities (gray boxes) in the
+design process for complex learning.
+
+42  Ten Steps
+developing selected to-be-automated recurrent aspects to a very high level
+of automaticity.
+The two activities on the central axis of the figure sustain the design of
+learning tasks. At the top, the design of performance assessments makes it possible
+to determine to what degree learners have reached prespecified standards for
+acceptable performance. It is up to the designer or design team to determine
+what is acceptable. For some tasks it can be that something minimally works,
+for others mastery, and for still others perfection. Because complex learning
+deals with highly integrated sets of learning objectives, the focus is on the
+decomposition of a complex skill into a hierarchy describing all aspects or
+constituent skills relevant to performing real-life tasks. Performance assess-
+ments should make it possible to measure performance on each of these
+constituent skills and to monitor learners’ progress over learning tasks, that
+is, over time. At the center of the figure, the sequencing of learning tasks
+describes a simple-to-complex progression of categories of tasks that learn-
+ers may work on. It organizes the tasks in such a way that learning is opti-
+mized. The simplest tasks are linked to the entry level of the learners (i.e.,
+what they are already able to do when they enter the training program) and
+the final, most complex tasks are linked to the final attainment level of the
+whole training program. In individualized learning trajectories based on fre-
+quent performance assessments, each learner receives a unique sequence of
+learning tasks adapted to his or her individual learning needs. In on-demand
+education, learners are able to select their own learning tasks but will often
+receive support and guidance in doing so (i.e., second-order scaffolding).
+The two activities on the left side of the figure, analyzing cognitive strate-
+gies and analyzing mental models, sustain the design of supportive informa-
+tion. They are drawn next to each other because they have a bidirectional
+relationship: One is not conditional to another. The analysis of cognitive strate-
+gies answers the question: How do proficient task performers systematically
+approach problems in the task domain? The analysis of mental models answers
+the question: How do proficient task performers organize the task domain?
+The resulting systematic approaches to problem solving (SAPs) and domain
+models are used as a basis for the design of supportive information for a
+particular task class (see Section 7.1). There is a clear reciprocity between the
+sequencing of learning tasks in simple-to-complex task classes and the anal-
+ysis of nonrecurrent task aspects: More complex task classes require more
+detailed and/or more embellished cognitive strategies and mental models
+than simpler task classes.
+The two activities on the right side of the figure, analyzing cognitive
+rules and analyzing prerequisite knowledge, sustain the design of procedural
+information and part-task practice. They are drawn on top of each other
+because they have a conditional relationship: Cognitive rules require the
+availability of prerequisite information. The analysis of cognitive rules identifies
+the condition-action pairs that enable experts to perform routine aspects

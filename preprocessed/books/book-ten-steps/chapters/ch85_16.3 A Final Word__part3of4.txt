@@ -1,0 +1,1436 @@
+uals (e.g., flowcharts) are used to present difficult procedures or rules.
+(Chapter 13)
+Multiple Viewpoints  The presentation of supportive information in
+such a way that the learner is stimulated to take different viewpoints or
+perspectives on the same information, aiding elaboration and transfer.
+(Chapter 7)
+Nonrecurrent Constituent Skill  An aspect of complex task perfor-
+mance for which the desired exit behavior varies from problem situa-
+tion to problem situation (i.e., it involves problem solving, reasoning, or
+decision making). By default, the Ten Steps categorize constituent skills
+as nonrecurrent. (Chapter 5)
+Nonspecific Goal Task  A learning task describing a given begin state
+and a loosely described goal state. The learner must generate solutions
+for self-defined goals. Also called goal-free problems. (Chapter 4)
+Objective Structured Clinical Examination (OSCE)  Planned
+clinical encounters where examinees rotate through a series of sta-
+tions and perform specific clinical tasks within a specified time period.
+
+Glossary  367
+Performance is typically assessed with checklists. In the Ten Steps, this
+type of assessment of nonrecurrent constituent skills is discouraged.
+(Chapter 15)
+On-Demand Education  In the Ten Steps, an educational approach
+which refers to a type of self-directed learning where the learner is
+responsible for selecting future learning tasks. On-demand education
+contrasts with adaptive learning. (Chapter 2)
+Open Educational Resources (OER)  Any type of educational mate-
+rials that are in the public domain or introduced with an open license
+so that anyone can legally and freely copy, use, adapt, and reshare them
+for teaching, learning, and assessing. (Chapter 3)
+Overlearning  The learning of to-be-automated recurrent aspects of
+performance up to a very high level of automation, involving part-task
+practice with an enormous amount of repetition. (Chapter 13)
+Part-Task Practice  One of the four blueprint components in which
+additional practice items are provided to train a selected routine aspect
+of a complex skill (i.e., to-be-automated recurrent constituent skill) up
+to a very high level of automation through a learning process called
+strengthening. (Chapter 2)
+Part-Task Sequencing  An approach to sequencing in which the train-
+ing works from parts of the task toward the whole task. The Ten Steps
+do not recommend part-task sequencing for learning tasks unless it is
+impossible to find a version of the whole task that is easy enough to start
+the training with. (Chapter 6)
+Part-Whole Sequencing  An approach to sequencing in which
+a sequence of easy-to-difficult parts is developed first (i.e., part-task
+sequencing), after which whole-task sequencing is applied to fur-
+ther simplify the parts. The Ten Steps do not recommend part-whole
+sequencing for learning tasks. (Chapter 6)
+Pebble-in-the-Pond Approach  A practical and content-oriented
+approach to instructional design that starts by specifying what the learn-
+ers will do—that is, the design of learning tasks (i.e., the pebble). This
+one pebble starts all of the other activities rolling. The term was intro-
+duced by M. David Merrill. (Chapter 3)
+Peer Assessment  Assessment of a learner’s performance by peers or
+‘near’ peers. Typically, the assessments are based on given standards and
+scoring rubrics. (Chapter 6)
+Performance Assessment  Assessment based on more-or-less authen-
+tic tasks such as activities, exercises, or problems that require students to
+show what they can do. (Chapter 5)
+Performance Constraint  A measure taken by the instruction that makes
+particular actions that are not relevant for desired performance unavail-
+able to learners. Thus, unnecessary actions are blocked. The use of perfor-
+mance constraints is also called a training wheels approach. (Chapter 4)
+
+368  Glossary
+Performance Objective  An expression of a desired result of a learning
+experience. In the Ten Steps, each constituent skill has its own perfor-
+mance objective containing an action verb, a description of the condi-
+tions under which the desired performance might occur, a description
+of tools and objects used, and a description of standards (i.e., criteria,
+values, attitudes) for acceptable performance. (Chapter 5)
+Physical Fidelity  The degree to which real-world operational equip-
+ment is reproduced in a simulated task environment (e.g., looks like,
+smells like, and feels like). According to the Ten Steps, physical fidelity
+might be low in early task classes but should increase over later task
+classes as learner expertise develops. (Chapter 4)
+Physical Model  Drawings, pictures, photographs, miniatures, or other
+representations of—often concrete—concepts for which it is impor-
+tant that learners acquire a mental image. The identification of physical
+models is often important for the tools and objects that have been speci-
+fied as part of the performance objectives. (Chapter 12)
+Plan  Mental representation where the location-in-time and/or location-
+in-space relationships between concepts is dominant. Plans that organ-
+ize concepts in time are called scripts; plans that organize concepts in
+space are called templates. In the Ten Steps, plans are analyzed as part of
+prerequisite knowledge. (Chapter 12)
+Planned Information Provision  In the Ten Steps, this is when a teacher
+or other intelligent agent decides which supportive information must
+be studied by the learners and when they must study it. Planned infor-
+mation provision contrasts with resource-based learning. (Chapter 2)
+Practice Item  An item that asks the learner to perform a selected recur-
+rent aspect of a complex skill or a part thereof. Practice items help learn-
+ers develop routines and are the building blocks for part-task practice.
+(Chapter 13)
+Prerequisite Knowledge  Mental representations that are prerequi-
+site to correct application of cognitive rules. In the Ten Steps, pre-
+requisite knowledge is analyzed into concepts, principles, and plans.
+(Chapter 12)
+Primary Medium  In a multimedia learning environment, the medium
+used to drive the learning process. In the Ten Steps, the primary medium
+is always a real or simulated task environment in which the learning
+tasks can be performed. (Chapter 4)
+Primary Training Blueprint  If both domain-specific and domain-
+general skills are trained, the term primary training blueprint refers
+to the blueprint for the domain-specific skill. It can be intertwined
+with the secondary training blueprint for the domain-general skills(s).
+(Chapter 14)
+Principle  Mental representations in which cause-effect and natural-
+process relationships between concepts are dominant. In the Ten Steps,
+principles are analyzed as part of prerequisite knowledge. (Chapter 12)
+
+Glossary  369
+Problem-Based Learning (PBL)  An inductive approach to learning
+where the learning tasks have the form of ‘problems.’ Students discuss
+a problem in a small group, search and consult resources to solve it,
+and finally come up with a general explanation for the particular phe-
+nomenon described in the problem. Students are guided by a tutor.
+(Chapter 4)
+Procedural Information  One of the four blueprint components.
+This information is relevant for learning the recurrent/routine aspects
+of learning tasks through a learning process called rule formation.
+(Chapter 2)
+Procedure  A step-by-step description of recurrent aspects of task per-
+formance where steps relate to actions and decisions. Procedures are
+identified in an information-processing analysis. (Chapter 11)
+Process-Oriented Support  Support that helps learners perform a learn-
+ing task that could not be performed without that help. Process-­oriented
+support provides additional information on the problem-­solving process in
+terms of phases to go through and rules of thumb that may help to com-
+plete each of the phases. (Chapter 8)
+Process Worksheet  A device to guide learners through a system-
+atic task-completion process. A process worksheet typically provides a
+description of subsequent problem-solving phases as well as the rules of
+thumb that may help to complete each phase successfully. (Chapter 4)
+Product-Oriented Support  Support that helps learners perform a
+learning task that could not be performed without that help. Product-
+oriented support provides additional information on the given begin
+state, the goal state, and possible solutions. (Chapter 9)
+Progress Testing  Periodically using a comprehensive test sampling
+knowledge across all subjects reflecting the final attainment level of the
+whole curriculum. It nicely fits the Ten Steps as it assesses the whole,
+multidisciplinary body of knowledge learners need in order to carry out
+real-life tasks. (Chapter 15)
+Project-Based learning  An inductive approach to learning where the
+learning tasks have the form of ‘projects’. Students work on the project
+together, often taking particular roles, and produce an advice or product
+that answers a—research or practical—question. Students are guided by
+a teacher. (Chapter 4)
+Protocol Portfolio Scoring (PPS)  An approach to using develop-
+ment portfolios that is fully consistent with the Ten Steps and where
+(a) the applied standards are constant throughout the whole educational
+program, (b) a mix of assessment methods and assessors is used, and
+(c) a distinction is made between horizontal and vertical assessment.
+(Chapter 6)
+Psychological Fidelity  The degree to which training tasks reproduce
+actual behaviors or behavioral processes required in real-life tasks.
+According to the Ten Steps, psychological fidelity of learning tasks
+
+370  Glossary
+should be as high as possible from the start of the educational program
+(i.e., learning tasks should be based on real-life tasks). (Chapter 4)
+Rapid Prototyping  An approach for planning iterations in the design
+process. In the Ten Steps, rapid prototyping can be realized by develop-
+ing one or more learning tasks that fit one particular task class (i.e., the
+‘prototypes’) and testing them with real users before developing addi-
+tional learning tasks and other task classes. (Chapter 3)
+Rational Analysis  An analysis of skills and knowledge used by expert
+task performers. It describes how tasks should be performed rather than
+how they are actually performed (empirical analysis). (Chapter 8)
+Recurrent Constituent Skills  An aspect of complex task performance
+for which the desired exit behavior is highly similar from problem situ-
+ation to problem situation (i.e., a routine). A special category is formed
+by to-be-automated recurrent constituent skills, which may require addi-
+tional part-task practice. (Chapter 5)
+Recursivity  In the Ten Steps, recursivity is a requirement to teaching and
+assessing domain-general skills: The design of an educational program
+for teaching domain-general skills is only possible on the basis of an
+educational program for teaching domain-specific skills that requires
+the performance of domain-general skills. (Chapter 15)
+Redundancy Principle  Replacing multiple sources of information that
+are self-contained (i.e., they can be understood on their own) with one
+source of information. This has a positive effect on elaborative learning
+and transfer. (Chapter 7)
+Resource-Based Learning (RBL)  In the Ten Steps, a type of self-
+directed learning where the learner is responsible for deciding which
+supportive information to study and when to study it. RBL contrasts
+with planned information provision and enables the teaching of infor-
+mation literacy skills. (Chapter 2)
+Retrospective Reporting  In retrospective reporting participants are
+instructed to report the thoughts they had while they were working on
+a task immediately after completing it. (Chapter 8)
+Reverse Task  A learning task describing a goal state and a solution. The
+learner must indicate the given begin states for which the presented
+solution is acceptable. (Chapter 4)
+Rule Formation  A category of learning processes by which learners
+embed new information in cognitive rules that directly steer behavior.
+Rule formation is a form of schema automation especially important
+for learning procedural information. (Chapter 2)
+Rule-Based Analysis  A task-analytical technique for analyzing recur-
+rent constituent skills in which the actions and/or decisions do not
+show a temporal order. (Chapter 11)
+Rule-of-thumb  A heuristic prescription that can help to perform the
+nonrecurrent aspects of a task but that does not necessarily do so. It
+contrasts with an algorithmic how-to instruction. (Chapter 8)
+
+Glossary  371
+Scaffolding  Problem-solving support integrated with practice on learn-
+ing tasks. The scaffolding fades as learners gain more experience. Particu-
+lar problem formats, problem sequences, process worksheets, constraints
+on performance, and cognitive tools may be used to scaffold learning.
+(Chapter 4)
+Schema Automation  A category of learning processes responsible for
+automating cognitive schemas which then contain cognitive rules that
+directly steer behavior without the need for conscious control. Sub-
+processes are rule formation and strengthening. (Chapter 2)
+Schema Construction  A category of learning processes responsible for
+constructing cognitive schemas which might then be interpreted by
+controlled processes to generate behavior in new, unfamiliar situations.
+Subprocesses are inductive learning and elaboration. (Chapter 2)
+Scoring Rubric  A scale for rating complex performance, constructed on
+the basis of the standards (i.e., criteria, values, attitudes) for acceptable
+performance for all different aspects of the task (i.e., constituent skills).
+For each standard, there may be a scale of values on which to rate the
+degree to which the standard has been met. (Chapter 5)
+Script Concordance Test  A test with written but authentic clinical
+situations in which examinees have to interpret data to make decisions.
+They measure reasoning and decision making in ambiguous and uncer-
+tain situations. (Chapter 15)
+Secondary Training Blueprint  If both domain-specific and domain-
+general skills are trained, the term secondary training blueprint refers to
+the blueprint for the domain-general skill. It can be intertwined with the
+primary training blueprint for the domain-specific skill. (Chapter 14)
+Second-Order Scaffolding  Gradually decreasing support and guid-
+ance for self-directed learning skills or other domain-general skills. In
+the Ten Steps, second-order scaffolding helps learners learn to select
+learning tasks (task-selection skills), find relevant supportive informa-
+tion (information literacy skills), and consult procedural information/
+identify part-task practice (deliberate practice skills). (Chapter 6)
+Segmentation  An approach to part-task sequencing in which the pro-
+cedure is broken down in distinct temporal or spatial parts. (Chapter 13)
+Segmentation Principle  Dividing transient information (e.g., video,
+animation) in meaningful segments so that learners can better perceive
+the structure underlying the process or procedure shown and also have
+more time to process the information. (Chapter 7)
+Self-Assessment  Assessment of performance by the learner him- or
+herself. Typically, the assessments are based on given standards and scor-
+ing rubrics. (Chapter 6)
+Self-Directed Learning (SDL)  A process in which students take the
+initiative to diagnose their learning needs, formulate learning goals,
+identify resources for learning, select and implement learning strate-
+gies, and evaluate learning outcomes. In the Ten Steps, SDL skills are
+
+372  Glossary
+developed with on-demand education, resource-based learning, solic-
+ited information presentation, and independent part-task practice.
+(Chapter 6)
+Self-Explanation Principle  The learner’s tendency to connect new
+information elements to each other and to existing prior knowledge.
+Prompting learners to self-explain new information by asking them,
+for instance, to identify underlying principles has a positive effect on
+elaborative learning and transfer. (Chapter 7)
+Self-Pacing Principle  Giving learners control over the tempo of
+instruction, which often has the form of transient information (e.g.,
+animation, video). Self-pacing has a positive effect on elaborative learn-
+ing and transfer. (Chapter 7)
+Self-Regulated Learning (SRL)  The metacognitive process learners
+use to monitor and control their own learning. In the Ten Steps, moni-
+toring and control will be different for each of the four components and
+underlying learning processes. (Chapter 14)
+Semantic network  A visual representation of a conceptual model
+in which the semantic relationships between concepts are labeled.
+(Chapter 9)
+Sequencing  According to the Ten Steps, the preferred type of sequenc-
+ing is the ordering of learning tasks in task classes and sequencing those
+task classes from simple to complex (whole-task sequencing). Other
+approaches to sequencing are only used if it is impossible to find learn-
+ing tasks simple enough to start the training with. (Chapter 6)
+Shared Control  An educational system where the learner and the
+system (i.e., teacher or other intelligent agent) share control over the
+instruction. In the Ten Steps, it is the preferred mode of control because
+it allows for second-order scaffolding which helps learners develop self-
+directed learning skills. (Chapter 6)
+Signaling Principle  Focusing learners’ attention on the critical aspects of
+learning tasks or presented information. Signaling reduces visual search
+and has a positive effect on rule formation and transfer. (Chapter 10)
+Simplification  An approach to part-task sequencing in which a proce-
+dure is broken down into parts that represent increasingly more com-
+plex versions of the procedure. (Chapter 13)
+Simplifying Conditions  An approach to sequencing learning tasks where
+conditions that simplify the performance of the complex task are used to
+define task classes. All conditions that simplify performance are applied to
+the first task class, and they are relaxed for later task classes. (Chapter 6)
+Situational Judgment Test  A test describing a set of real-life scenar-
+ios and a number of possible reactions for each scenario from which
+the examinee must select one or more appropriate ones. They can for
+instance be used to measure professional behavior. (Chapter 15)
+
+Glossary  373
+Skill Cluster  A meaningful and relatively large group of constituent
+skills that may be seen as a ‘part’ of the whole complex cognitive skill.
+Skill clusters are only used to sequence learning tasks if it is impos-
+sible to find a whole task simple enough to start the training with.
+(Chapter 6)
+Skill Decomposition  The analytical process to describe all constituent
+skills that make up a complex skill in a skill hierarchy. (Chapter 5)
+Skill Hierarchy  A hierarchical description of all constituent skills that
+make up a complex skill or professional competency. A vertical relation
+indicates a ‘prerequisite’ relationship and a horizontal relation indicates a
+‘temporal’ relationship between constituent skills. (Chapter 5)
+Snowballing  An approach to part-task sequencing where increasingly
+more parts are trained together as the training progresses. Thus, if there
+are three parts A, B, and C, an example of snowballing is first training A,
+then AB, and finally ABC. (Chapter 6)
+Solicited Information Presentation  In the Ten Steps, a type of self-
+directed learning where the learner is responsible for consulting proce-
+dural information in, for example, manuals, checklists, online systems,
+etc. Solicited information presentation contrasts with unsolicited infor-
+mation presentation. (Chapter 2)
+Spatial Split-Attention Principle  Replacing multiple sources of
+information (e.g., frequently visual representations and accompanying
+prose text) with a single, integrated source of information (e.g., text in
+the visual representation). Eliminating spatial split attention has a posi-
+tive effect on rule formation and transfer. (Chapter 10)
+Split-Attention Effect  The phenomenon that learning is hampered
+when learners must integrate information sources split either in time
+(temporal split attention) or space (spatial split attention) to fully under-
+stand something. (Chapter 10)
+Standards  Parts of performance objectives that include criteria, values,
+and attitudes for acceptable performance. Standards are the basis for
+developing scoring rubrics and thus performance assessment and assess-
+ment instruments. (Chapter 5)
+Strengthening  A category of learning processes responsible for the fact
+that a cognitive rule grows stronger (i.e., accumulates strength) each time
+it is applied successfully. Strengthening is a form of advanced schema
+automation that is especially important for (over)learning on the basis of
+part-task practice with, for instance, drill-and-practice computer-based
+training. (Chapter 2)
+Structural Model  A specific type of domain model describing the
+plans and their interrelationships that are important in a particular task
+domain. A structural model results from the analysis of mental models
+and is important for designing and evaluating artifacts. (Chapter 7)
+
+374  Glossary
+Subgoaling  A technique for the teaching of complex procedures where
+the learner is asked to specify the goal or subgoal that is reached by a
+particular procedure or rule. (Chapter 13)
+Summative Assessment  In the Ten Steps, the assessment of a learner’s
+performance on unsupported/unguided learning tasks, which may also be
+seen as test tasks, in order to make formal decisions on passing/failing
+(e.g., continue to next task class or not) and certification (e.g., successful
+completion of the program). (Chapter 15)
+Support  Measures that help learners perform a learning task that could
+otherwise not be performed without that help. A distinction can be
+made between product-oriented support and process-oriented support.
+(Chapter 4)
+Supportive Information  One of the four blueprint components. This
+information is relevant for learning the nonrecurrent (i.e., ­problem-
+solving, reasoning and decision-making) aspects of learning tasks through
+elaboration and understanding. (Chapter 2)
+System Control  An educational system where the system (i.e., teacher
+or other intelligent agent) controls instruction. A drawback of system
+control is that learners have few opportunities to develop their self-
+directed learning skills. System control contrasts with learner con-
+trol, but the two can be combined in a system of shared control.
+(Chapter 6)
+System Dynamics  The phenomenon in complex (instructional) sys-
+tems that the outcomes of one component of the system directly
+or indirectly have an impact on all other components of the system.
+According to a systems view, instructional design procedures should
+take system dynamics into account by being not only systematic but
+also systemic. (Chapter 3)
+Systematic Approach to Problem Solving (SAP)  A description of
+a systematic way to solve a problem in terms of subsequent problem-
+solving phases and rules of thumb that may help successful completion
+of each phase. A SAP is the result of analyzing cognitive strategies. If it
+includes decisions, it is also called a SAP-chart. (Chapter 7)
+Task Class  A class of equivalent learning tasks that are at the same level
+of complexity and can be performed with the same supportive informa-
+tion. Task classes are also called ‘case types’ in older versions of the 4C/
+ID model. (Chapter 2)
+Task Selection  In the Ten Steps, where subsequent learning tasks are
+selected in a way that they best meet the needs of an individual learner.
+In a system of adaptive learning, subsequent tasks are selected by an intel-
+ligent agent (e.g., teacher, e-learning application); in a system of on-
+demand education, they are selected by the learner. (Chapter 6)
+Temporal Split-Attention Principle  Presenting multiple sources of
+information (e.g., mutually referring pictures and text) at the same time
+
+Glossary  375
+instead of one by one. Eliminating temporal split attention has a positive
+effect on rule formation and transfer. (Chapter 10)
+Terminal Objective  The performance objective which is at the top of
+the skill hierarchy and which is a specification of the overall learning
+goal. (Chapter 5)
+Think Aloud  A method for cognitive task analysis where experts are
+invited to think aloud when performing real-life tasks. It helps to specify
+cognitive strategies in systematic approaches to problem solving (SAPs).
+(Chapter 8)
+To-Be-Automated Recurrent Constituent Skill  An aspect of
+complex task performance for which the desired exit behavior is
+highly similar from problem situation to problem situation and that
+needs to be developed to a very high level of automaticity. For these
+constituent skills, part-task practice is included in the training program.
+(Chapter 5)
+Training Wheels Approach  An approach to instruction that blocks
+undesirable actions of the learner. Practice items are sequenced in such
+a way that learners’ performance is first constrained, after which the
+constraints are slowly loosened until none remain. (Chapter 13)
+Transfer of Learning  The ability to perform an acquired complex skill
+in new, unfamiliar situations. A distinction can be made between near
+transfer, where the transfer tasks closely resemble the trained tasks, and
+far transfer, where the transfer tasks are very different from the trained
+tasks. The terms retention or self-transfer are used for situations where
+transfer tasks are identical to the trained tasks. (Chapter 2)
+Transfer Paradox  The tendency in traditional education to use instruc-
+tional methods that are highly efficient for achieving specific learning
+objectives (e.g., blocked practice) but that are not efficient for reach-
+ing transfer of learning. This hinders complex learning and competence
+development. (Chapter 2)
+Typical Error  The tendency of learners to make particular mistakes
+when they have to apply new rules or perform new procedural steps.
+Typical errors and misconceptions easily interfere with learning proce-
+dural information, just as intuitive cognitive strategies and mental mod-
+els easily interfere with learning supportive information. (Chapter 11)
+Unsolicited Information Presentation  An approach to the presenta-
+tion of procedural information, where just-in-time information displays
+are explicitly presented to the learner precisely when they are needed.
+Contrasts with solicited information presentation. (Chapter 2)
+Variability of Practice  Organizing learning tasks in such a way that
+they differ from each other on dimensions that also differ in the real
+world (e.g., the situation or context, the way of presenting the task, the
+saliency of defining characteristics). Variability has positive effects on
+inductive learning and transfer. (Chapter 4)
+
+376  Glossary
+Vertical Assessment  Assessment that focuses on one particular stand-
+ard: It tells how a learner is doing and developing over tasks on one par-
+ticular aspect of performance. It reflects the learner’s mastery of distinct
+aspects of performance and yields particularly important information
+for the identification of points for improvement. Contrast with hori-
+zontal assessment. (Chapter 5)
+Whole-Part Sequencing  An approach to sequencing in which first a
+sequence of simple-to-complex whole tasks is developed (i.e., whole-
+task sequencing), after which part-task sequencing is applied to the
+whole tasks. The Ten Steps prefer whole-part sequencing above part-
+whole sequencing. (Chapter 6)
+Whole-Task Sequencing  An approach to sequencing in which the
+training immediate starts with learning tasks based on the simplest ver-
+sion of real-life tasks. The Ten Steps strongly recommends whole-task
+sequencing for learning tasks. (Chapter 6)
+Worked-Out Example  A learning task describing a given begin state,
+a desired goal state, and a chosen solution; also called a case study if it
+reflects a real-life problem situation. A process-oriented worked exam-
+ple also pays attention to the problem-solving processes necessary to
+reach the goal and is called a modeling example. (Chapter 4)
+Zigzag Design  A design approach in which iterations, skipping of activi-
+ties, and switches between activities are common. The Ten Steps allow
+for zigzag design. (Chapter 3)
+
+Disclaimer: The authors have done their best to either make their own illus-
+trations or find and use illustrations from the public domain, subject to fair
+use, or that are under a Creative Commons© license that does not exclude
+commercial use (i.e., Attribution and/or Share Alike). We express our apolo-
+gies if we have used any illustrations that do not meet these criteria and
+agree, upon receipt of complaint, to exclude any offending illustrations in
+subsequent printings.
+Anatomy Lesson of Dr. Tulp by Rembrandt van Rijn (Chapter 1)
+The work of art depicted and its reproduction is in the public domain
+worldwide. The reproduction used is part of a collection of reproductions
+compiled by The Yorck Project: 10.000 Meisterwerke der Malerei. The compila-
+tion copyright is held by The Yorck Project and licensed under the GNU
+Free Documentation License.
+http://en.wikipedia.org/wiki/Image:Rembrandt_Harmensz._van_Rijn_007.jpg
+Design for a Flying Machine by Leonardo da Vinci (Chapter 2)
+The two-dimensional work of art depicted in this image is in the public
+domain worldwide due to the date of death of its author (if it was published
+outside of the U.S. and the author has been dead for over 70 years). There-
+fore this photographical reproduction is also in the public domain.
+http://commons.wikimedia.org/wiki/Image:Design_for_a_Flying_Machine.jpg
+Augmented Reality For Maintenance and Repair (Chapter 2, Figure 2.4)
+by S. Henderson  & S. Feiner, Columbia University Computer Graph-
+ics and User Interfaces Lab. http://graphics.cs.columbia.edu/wiki/doku.
+php?id=wiki:armar
+Rights granted by the owners.
+Escher’s “Relativity” in LEGO® in Chapter 3 by Andrew Lipson
+www.andrewlipson.com
+Illustrations
+
+378  Illustrations
+Original Functional Proto-Prototype of the Zener Noise Airboard and the
+final product, the TS808 Tube Screamer (Chapter 3, Figure 3.2)
+Board: http://gaussmarkov.net/wordpress/tools/hardware/breadboard/
+Product: Pedal Freak—www.flickr.com/search/?q=TS+808&l=comm&ss=
+2&ct=5&mt=all&w=all&adv=1
+Exercise mode of the Presentation Trainer (Chapter 4, Figure 4.2)
+Rights granted by the owner. Also available in: Schneider, J., Börner, D., Van
+Rosmalen, P., & Specht, M. (2015). Stand tall and raise your voice! A study
+on the presentation trainer. In Design for Teaching and Learning in a Net-
+worked World (pp. 311–324). Springer International Publishing.
+Emergency team practicing on a computer-controlled mannequin (Chap-
+ter 4, Figure 4.3)
+Photo courtesy of Kornelia Hathaway, NIHR Clinical Research Facility,
+Cambridge University Hospitals NHS Foundation Trust, United Kingdom.
+www.cuh.org.uk/
+Operating room (Chapter 5, Figure 5.2) by hey skinny—Creative Com-
+mons: Attribution 2.0.
+http://flickr.com/photos/heyskinny/303883136/
+Wind energy simulation (Chapter 7, Figure 7.4)
+The Wind Energy Simulation (http://windenergy.ea.gr) is an online vir-
+tual lab developed by Ellinogermaniki Agogi (www.ea.gr) in the context
+of the Go-Lab project (www.go-lab-project.eu), which was co-funded by
+the European Commission under the 7th Framework Programme (contract
+number 317601). The Wind Energy Simulation is accessible through the
+Go-Lab Repository (www.golabz.eu).
+Physical Models of Resistors (Chapter 12, Figure 12.4)
+Permission is granted to copy, distribute and/or modify this document under
+the terms of the GNU Free Documentation License, Version 1.2 or any later
+version published by the Free Software Foundation; with no Invariant Sec-
+tions, no Front-Cover Texts, and no Back-Cover Texts.
+Taken by User: Omegatron using a Canon Powershot SD110
+https://commons.wikimedia.org/wiki/File:Resistors_color_code.
+jpg#filelinks
+Skydiving Instructor Providing Training Wheels to His Student (Chapter 13,
+Figure 13.1)
+
+Illustrations  379
+http://www4.army.mil/ocpa/read.php?story_id_key=8709#morePhotos
+Original caption: Descending through 9000 feet, Chelsea Cooley, the reign-
+ing Miss USA, conducts her first skydive with the U.S. Army Parachute
+Team, “Golden Knights”. This image is a work of a U.S. Army soldier or
+employee, taken or made during the course of the person’s official duties. As
+a work of the U.S. federal government, the image is in the public domain.
+How To Tie a Bow Tie (Chapter 13, Figure 13.2)
+This image was created by Chris 73. The image is licensed under a dual
+license; please choose either of the two licenses below as desired. Attribution
+to Wikipedia or another project of the Wikimedia foundation is required
+for both licenses if the image is used outside of projects of the Wikimedia
+foundation.
+Permission is granted to copy, distribute and/or modify this document under
+the terms of the GNU Free Documentation License, Version 1.3 or any later
+version published by the Free Software Foundation; with no Invariant Sec-
+tions, no Front-Cover Texts, and no Back-Cover Texts. A copy of the license
+is included in the section entitled GNU Free Documentation License as
+well as under the Creative Commons Attribution-Share Alike 3.0 Unported
+license.
+https://commons.wikimedia.org/wiki/File:HowToTieBowtie_VersionA.png
+Rodin—The Thinker (Chapter 14)
+Yair Haklai—This file is licensed under the Creative Commons Attribution-
+Share Alike 3.0 Unported license. Permission is granted to copy, distribute
+and/or modify this document under the terms of the GNU Free Docu-
+mentation License, Version 1.2 or any later version published by the Free
+Software Foundation; with no Invariant Sections, no Front-Cover Texts, and
+no Back-Cover Texts.
+https://commons.wikimedia.org/wiki/File:Auguste_Rodin-The_Thinker-
+Legion_of_Honor-Lincoln_Park-San_Francisco.jpg
+The Last Judgment by Michelangelo Buonarroti (Chapter 15)
+This is a faithful photographic reproduction of a two-dimensional, public
+domain work of art. The work of art itself is in the public domain for the
+following reason: This work is in the public domain in its country of origin
+and other countries and areas where the copyright term is the author’s life
+plus 100 years or less.
+https://commons.wikimedia.org/wiki/File:Last_Judgement_(Michelangelo).jpg
+The Objective Structured Clinical Examination (OSCE) (Chapter  15,
+Figure 15.4)
+
+380  Illustrations
+Permission obtained from the owner, Prof. dr. R. Harden, General Secre-
+tary AMEE and Professor (Emeritus) of Medical Education, University of
+Dundee, UK
+Light at the End of the Tunnel (Chapter 16) by C. P. Storm. Creative Com-
+mons: Attribution.
+2.0—www.flickr.com/photos/cpstorm/170047842/
+CRAFT—a game-facilitated curriculum for mechatronics (Chapter  16,
+Figure 16.2).
+Rights granted to the authors by Little Chicken Game Company.
+
+Author Index
+Achtenhagen, F. 8
+Adams, R. 304
+Aertgeerts, B. 36, 318
+Alessi, S. M. 138
+Aleven, V. 30, 212
+Alred, G. J. 206
+Alvareza, I. M. 159
+Aman, Z. 30
+Amsing-Smit, P. 101
+Anderson, J. R. 19, 202, 229
+Anderson, L. W. 91
+Anderson, T. M. 6
+Atkinson, R. K. 18, 81
+Atman, C. J. 304
+Ausubel, D. P. 149, 166
+Ayres, P. 25, 80
+Ayres, P. L. 22, 73
+Baartman, L. K. J. 103, 131
+Bagley, E. 165
+Baldwin, T. T. 4
+Balslev, T. 75
+Barbazette, J. 50
+Barnes, C. B. 71, 314
+Barr, H. 55, 71
+Bastiaens, Th. J. 59, 103, 131 – 2
+Baumer, A. 317
+Beatty, B. J. 314
+Beckers, J. 107, 138
+Beers, P. J. 165
+Benedikt Frey, C. 3
+Benjamin, A. S. 268
+Berlanga, A. J. 323
+Biemans, H. 31, 322
+Birnbaum, M. 7, 67, 259
+Bjork, E. L. 7, 67, 259
+Bjork, R. A. 7, 67, 259, 278
+Bliss, T. J. 45
+Blume, B. D. 4
+Blumenfeld, P. C. 71, 314
+Bogdan, M. 324
+Boivin, M. 324
+Boling, E. 4
+Boot, E. 45
+Bordeau, J. 30
+Borner, D. 60
+Boshuizen, H. P. A. 165
+Boud, D. 131
+Brailovsky, C. 303
+Brand-Gruwel, S. 107, 116, 132, 136, 158,
+179, 284, 288, 311
+Brand-Gruwel, S. A. B. 288
+Bray, C. W. 268
+Brewer, W. F. 193
+Briggs, G. E. 6
+Brinkman, W. 229
+Broekkamp, H. 179
+Brown, D. E. 196
+Brown, J. S. 2, 75
+Bruner, J. S. 166
+Brusaw, C. T. 206
+Buckingham Shum, S. 45
+Bullock, A. D. 131
+Burles, M. 62
+Butler, D. L. 159
+Camp, G. 26
+Caniels, M. C. J. 132
+Carbonell, K. B. 4
+Carey, J. O. 236, 240
+Carey, L. 236, 240
+Carlson, R. A. 70 – 1, 221, 271
+Carolan, T. 122
+Carr, J. F. 297
+Carrithers, C. 257
+Carroll, J. M. 206, 216, 218, 257
+Chandler, P. 22, 80, 209
+Charlin, B. 303
+
+382  Author Index
+Chi, M. T. H. 155
+Chiu, J. L. 155
+Choi, H. H. 324
+Christensen, C. R. 71, 314
+Chu, Y. S. 265
+Claramita, M. 292
+Clarebout, G. 36, 318
+Clark, R. E. 2, 8, 32, 37, 49 – 50, 17, 56, 67,
+74, 155, 229
+Clement, J. 196
+Cocchiarella, M. J. 242
+Collins, A. 2, 75, 160, 164
+Corbalan, G. 26, 29, 64, 138, 136
+Craig, C. 9
+Crossman, E. R. F. W. 261
+Cumming, J. 122
+Custers, E. J. F. M. 149
+Czabanowska, C. 36
+Darabi, A. 322
+Davis, D. A. 131
+Davis, N. 78
+de Bruin, A. B. H. 66, 278, 280, 314
+Deci, E. L. 322
+de Croock, M. B. M. 8, 18, 43, 67, 74,
+81, 325
+De Groot, A. D. 189
+De Jong, A. J. M. 34, 125, 164, 194
+de Jong, N. 36
+de Leng, B. A. 60
+de Ribaupierre, S. 114
+De Smet, M. J. R. 179
+de Soete, B. 131
+Detweiler, M. 100
+Dick, W. 236, 240
+Dionne, G. 324
+Dolmans, D. 107, 138
+Dolmans, D. H. J. M. 4, 6, 316
+Dory, V. 303
+Downie, W. W. 307
+Dubrowski, A. 114
+Dumer, S. 81
+Dumitsch, A. 303
+Dunlosky, J. 278
+Dunning, D. 131, 278
+Early, S. 49 – 50, 229
+Edwards, R. 321
+Eika, B. 75
+Elen, J. 317
+Ellaway, R. 60
+Ellington, S. 45
+Elliott, R. G. 270 – 1
+Ericsson, K. A. 214, 268, 288, 290
+Ertmer, P. A. 71
+Esposa, A. 159
+Eva, K. W. 131
+Fastre, G. M. J. 101
+Feldon, D. F. 49 – 50, 229
+Fenwick, T. 321
+Ferguson, W. 160, 164
+Fischer, F. 212
+Fischer, M. R. 60
+Fisk, A. D. 96, 98
+Ford, J. K. 4
+Fordis, M. 131
+Francom, G. M. 314 – 15, 326
+Fraser, K. 324
+Frederiksen, J. R. 194
+Frederiksen, N. 54
+Freeman, A. 305
+Freeth, D. 55, 71
+Frerejean, J. 116, 288
+Furniss, S. 62
+Gagne, R. M. 6, 85, 90
+Gagnon, R. 303
+Gallini, J. K. 96, 98
+Gardner, J. 314
+Garon-Carrier, G. 324
+Gerjets, P. 34, 75, 163, 324
+Gerrissen, J. F. 60
+Gessler, M. 113
+Gielen, E. 138
+Gijselaers, W. H. 138
+Gillet, D. 164
+Ginns, P. 207, 221
+Glavin, R. J. 60
+Goffin, R. D. 131
+Gopher, D. 117
+Gordon, J. 325
+Goulet, F. 303
+Govaerts, M. J. 103
+Gropper, G. L. 125, 255, 257
+Gros, B. 326
+Guasch, T. 159
+Guay, F. 324
+Gulikers, J. T. M. 59
+Guzdial, M. 71, 314
+Hahnlein, I. 138
+Haji, F. A. 114
+Halff, H. M. 73, 263
+
+Author Index  383
+Hall, T. 45
+Hambleton, R. K. 101
+Hammick, M. 55, 71
+Hannafin, M. J. 158
+Hannum, W. H. 229
+Hansen, A. J. 71, 314
+Harden, R. M. 303, 307
+Harris, D. E. 297
+Hartley, J. 150
+Hassell, A. 131
+Hattie, J. 218
+Hauer, K. E. 104
+Hays, R. T. 58
+Heath, C. 131
+Heiser, J. 59
+Helsdingen, A. S. 8, 67
+Hendrikx, A. J. M. 229
+Heneman, R. L. 131
+Hennekam, S. 3
+Herrington, J. 78
+Hill, J. 158
+Hilton, J. L. 45
+Holland, J. H. 66
+Holmboe, E. S. 104
+Holmqvist, K. 75
+Holsbrink-Engels, G. A. 152
+Holtslander, L. F. 62
+Holyoak, K. J. 66
+Hoogerheide, V. 76
+Hoogveld, A. W. M. 316
+Huang, J. L. 4
+Hubner, S. 81
+Huffman, J. 324
+Hummel, H. G. K. 77
+Hutchins, S. 122
+Huwendiek, S. 60
+Ifenthaler, D. 138
+Irby, D. M. 60
+Issenberg, S. B. 59
+Jaeger, R. M. 101
+Janssen-Noordman, A. M. B. 6
+Jarodzka, H. 75
+Jarvis, Y. 2
+Jelley, R. B. 131
+Jelsma, O. 8, 99
+Jochems, W. M. G. 316
+Joiner, R. 159
+Jonassen, D. H. 2, 54, 78,
+163, 229
+Juttner, M. 218
+Kahneman, D. 18
+Kali, Y. 316
+Kalyuga, S. 25, 80
+Kanselaar, G. 147
+Kedharnath, U. 131
+Kerr, C. 9
+Kester, L. 3, 5, 15, 26, 29, 64, 80, 136, 138,
+142, 161, 201, 207, 220, 317
+Khan, R. 114
+Khoo, H. 270 – 1
+Kicken, W. 107, 136
+Kiessling, C. 303
+Kim, D. 125
+Kim, K. S. 163
+Kirschner, F. 22, 155
+Kirschner, P. A. 2 – 3, 17, 19, 22, 31 – 2, 34,
+56, 58, 67, 71, 74, 77 – 8, 80, 103, 116,
+131 – 2, 138, 155, 159, 163, 165, 166,
+179, 182, 187, 201, 207, 282, 288, 315,
+317, 321 – 2
+Kogan, J. R. 104
+Kok, E. M. 66, 75
+Konings, K. D. 4, 36, 317
+Koppel, I. 55, 71
+Koriat, A. 278
+Kornell, N. 7, 67, 259, 278
+Kostons, D. 136, 309
+Kovas, Y. 324
+Krajcik, J. S. 71, 314
+Krammer, H. P. M. 125
+Krathwohl, D. R. 91
+Kruger, J. 278
+Lazonder, A. W. 125, 194, 216, 218
+Lebiere, C. J. 19
+Lee, D. 44
+Lee, F. J. 203
+Lehmann, A. C. 288
+Lehmann, T. 138
+Lemelin, J-P. 324
+Leppink, J. 36
+Lewthwaite, B. 193
+Lievens, F. 131
+Lim, J. 6
+Linden, M. A. 9
+Lingard, L. 99, 271
+Linn, M. C. 34
+Lintern, G. 260
+Littlejohn, A. 45
+Long, Y. 30
+Lonn, S. 59
+Louis, M. R. 99, 271
+
+384  Author Index
+Lowrey, W. 163
+Loyens, S. 32, 58, 71, 165, 282
+Loyens, S. M. M. 76
+Lukosch, H. 62, 319
+Luursema, J. J. 81, 210
+Ma, I. 324
+MacRae, H. 99, 271
+Mager, R. F. 90
+Maggio, L. A. 60
+Manhaeve, D. 36, 318
+Maran, N. J. 60
+Markham, W. A. 131
+Martens, R. 10, 59, 325
+Martens, R. L. 71, 74, 87, 132
+Marx, R. W. 71, 314
+Mayer, R. E. 59, 161
+Mazmanian, P. E. 131
+McDaniel, M. A. 155
+McEwen, M. 45
+McGaghie, W. C. 59
+McIlwrick, J. 324
+McKenney, S. 316
+McLaughlin, K. 324
+Meijer, S. 62
+Meijer, S. A. 319
+Melo, M. 9
+Merrill, M. D. 2, 6, 46 – 7, 90, 314
+Merrill, P. 178
+Merritt, C. 99, 271
+Mettes, C. T. W. 174
+Miller, G. E. 297 – 300, 302, 312
+Mills, C. 101
+Mills, R. 193
+Miranda, G. L. 9
+Mizoguchi, R. 30
+Moerkerke, G. 131
+Moulton, C. A. 99, 271
+Moust, J. H. C. 314
+Moxnes, E. 138
+Mueller, P. A. 97
+Muijtjens, A. 305
+Muijtjens, A. M. 103
+Mulder, M. 31, 322
+Mulder, Y. G. 125, 194
+Myers, R. D. 314
+Nadolski, R. J. 77 – 8
+Narens, L. 277
+Nauta, C. 138
+Naylor, J. C. 6
+Nelson, T. O. 277
+Neuhaus, B. J. 218
+Newell, A. 68
+Newman, S. E. 2, 75
+Ng, G. 114
+Niegemann, H. 326
+Nisbett, R. E. 66
+Nixon, E. K. 44
+Nkambou, R. 30
+Norman, G. R. 301, 314
+Noroozi, O. 31, 322
+Nuckles, M. 81
+Nystrom, M. 75
+O’Brien, B. C. 60
+O’Flaherty, J. 36, 316
+Olina, Z. 6
+Oliu, W. E. 206
+Oppenheimer, D. M. 97
+Ortony, A. 73
+Ortwein, H. 303
+Osborne, M. A. 3
+Paas, F. 8, 15, 22, 26, 32, 58, 71, 74 – 6, 80,
+87, 99, 132, 136, 138, 155, 165, 172,
+282, 290, 309, 316 – 17, 321 – 2, 324 – 5
+Paik, E. S. 278
+Paivio, A. 250
+Palincsar, A. 71, 314
+Palmeri, T. J. 261
+Parker, J. 78
+Perrier, L. 131
+Petrusa, E. R. 59, 509
+Phillips, C. 36, 316
+Pilot, A. 174
+Plake, B. S. 101
+Popova, A. 159
+Postma, T. C. 9
+Powell, D. M. 131
+Prins, F. J. 132
+Racine, L. 62
+Reber, A. S. 66
+Redding, R. E. 50
+Reeves, S. 55, 71
+Reeves, T. C. 297
+Regehr, G. 99, 114, 131, 271
+Reigeluth, C. M. 113, 114, 131, 192, 314
+Reiser, B. J. 18, 79
+Reiser, R. A. 6
+Renkl, A. 18, 81, 155
+Rikers, R. 26, 80
+Rikers, R. M. J. P. 290
+
+Author Index  385
+Rittel, H. W. J. 54, 292
+Robben, S. 66
+Robben, S. G. F. 66
+Roex, A. 36, 318
+Rohrer, D. 268
+Roossink, H. J. 174
+Rosenstiel, W. 324
+Roy, L. 303
+Ruiz, J. G. 60
+Russell, J. D. 71
+Ryan, R. M. 322
+Ryder, J. M. 50
+Sagy, O. 316
+Salden, R. J. C. M. 26
+Salomon, G. 163
+Sarfo, F. K. 317
+Scalese, R. J. 59
+Schank, R. C. 2
+Scheiter, K. 75
+Schellekens, A. 26, 321
+Scherpbier, A. 229, 292
+Scherpbier, A. J. J. A. 6, 229
+Schlager, M. S. 155
+Schlanbusch, H. 325
+Schmidt, H. G. 314
+Schneider, J. 60
+Schneider, W. 21, 100,
+267, 271
+Schout, B. 229
+Schout, B. M. A. 229
+Schraw, G. 278
+Schubert, S. 303
+Schuwirth, L. W. 103, 308
+Schwantes, U. 303
+Schworm, S. 212
+Seel, N. M. 182
+Segers, M. 4
+Seguin, J. 324
+Seidel, T. 317
+Selinger, M. 317
+Shaffer, D. W. 165
+Shumway, J. M. 303
+Si, J. 125
+Siegel, D. 117
+Simon, H. A. 68
+Singer, M. J. 58
+Sloep, P. B. 60, 132, 323
+Slot, W. 107
+Sluijsmans, D. 101, 132
+Sluijsmans, D. A. 31
+Sluijsmans, D. M. A. 105, 131 – 2
+Sobczak, M. 324
+Soloway, E. 71, 314
+Sotiriou, S. 164
+Spanjers, I. A. E. 36, 162
+Specht, M. 60
+Spector, J. M. 6, 138
+Stahl, E. 212
+Stalmeijer, R. E. 4
+Steinberg, M. S. 196
+Stevenson, W. 307
+Stoof, A. 87
+Straetmans, G. 105, 132
+Strijbos, J. W. 71, 74, 132
+Sullivan, M. A. 21
+Suls, J. 131
+Susilo, A. P. 292
+Sutton, R. I. 99, 271
+Sweller, J. 2, 17, 22, 25, 56, 67, 74, 80,
+155, 209, 276, 321
+Taatgen, N. A. 203
+Taminiau, E. M. C. 138
+Taylor, K. 268
+Ten Cate, O. 60, 300, 301
+Tennyson, R. D. 242
+Tessmer, M. 45, 229
+Thagard, P. R. 66
+Thornton, G. 131
+Thorpe, K. E. 131
+Timperley, H. 218
+Tjiam, I. 229
+Tjiam, I. M. 229
+Tomas, L. 193
+Topping, K. 132
+Tracey, M. W. 4
+Tremblay, R. 324
+Tricot, A. 276, 321
+Tseng, S. S. 265
+Tullis, J. G. 268
+Tuovinen, J. E. 322
+Turner, H. 62
+Turns, J. 304
+van Berkel, H. J. M. 314
+Van Boxtel, C. 147
+van Bussel, R. 62, 319
+van Dalen, J. 292
+Van den Boom, G. 138
+van der Graaff, E. 301
+Van der Klink, M. R. 101, 138
+van der Linden, J. 147
+Van der Meij, H. 215 – 16, 218
+
+386  Author Index
+van der Pal, J. 26
+van der Vleuten, C. 303
+van der Vleuten, C. P. 107
+van der Vleuten, C. P. M. 6, 103, 107, 131,
+301, 304 – 5, 308 – 9
+Vandewaetere, M. 36, 318
+Van Gog, T. 8, 22, 67, 75 – 6, 87, 136, 162,
+172, 278, 290, 309, 317
+van Harrison, R. 131
+Van Loon, M. 278
+Van Luijk, S. J. 309
+van Merrienboer, J. J. G. 2, 4 – 6, 8, 10, 15,
+18 – 19, 25 – 6, 29, 31, 43, 45, 49, 54,
+64, 67, 74 – 6, 78, 80 – 1, 87, 98 – 9, 101,
+105, 107, 125, 132, 136, 138, 142, 158,
+161 – 2, 172, 182, 201, 207, 210, 214,
+220, 231, 270, 279 – 80, 314 – 17, 321,
+324 – 6
+Vanpee, D. 303
+van Rosmalen, P. 60
+van Schelven, R. M. 309
+van Strien, J. L. H. 116, 288
+van Wermeskerken, M. 76
+Van Zundert, M. 132
+Verbraeck, A. 26, 321
+Vermetten, Y. 132, 158, 284, 311
+Verstegen, D. M. L. 36
+Verwijnen, G. M. 304
+Vitaro, F. 324
+Vosniadou, S. 73, 193
+Vygotsky, L. S. 79, 113
+Wall, D. W. 131
+Wallace, R. 212
+Walter, C. 324
+Wang, Q. 317
+Watson, S. L. 131
+Watson, W. R. 131
+Webber, M. M. 54, 292
+Wedman, J. 45
+Weil, M. 117
+Westera, W. 60
+Wetzels, S. A. J. 142
+White, B. Y. 194
+White, J. G. 9
+Whitehouse, A. B. 131
+Whyatt, C. 9
+Wickens, C. D. 122
+Wightman, D. C. 260
+Wijnen, W. H. F. W. 304
+Wiley, D. 45
+Wilhelm, O. 303
+William, D. 217
+Wilson, G. M. 307
+Winne, P. H. 159
+Witjes, J. 229
+Witjes, J. A. 229
+Witte, P. 87, 172
+Wolfhagen, I. H. A. P. 4, 316
+Wood, D. F. 282
+Wood, D. J. 212
+Wood, H. A. 212
+Woolley, N. N. 2
+Wopereis, I. G. J. H. 78, 132, 158, 284,
+288, 311, 317
+Woretshofer, J. 78
+Wright, B. 324
+Wrigley, W. 305
+Xiao, Y. 317
+Yan, H. 317
+Yang, C. C. 265
+Yang, H. C. 265
+Yates, K. A. 49 – 50, 229
+Zacharia, Z. C. 34
+Zander, T. O. 324
+Zary, N. 60
+Zemke, R. 325
+
+Page numbers in italics indicate a figure, page numbers in bold indicate a table, and b
+indicates a box.
+Subject Index
+3D-models 246
+4C/ID model (four-component
+instructional design) 2; components of
+9, 9; task-centered learning 314; and
+Ten Steps 8; whole-task practice 101
+21st-century skills: defining 291;
+frameworks for 292; guidelines for 293;
+importance of 321; types of 292
+acquired knowledge 297
+action-oriented writing 206, 215
+action verbs 91, 91
+active learning and exploration 216
+ACT-R theory 202b
+Adaptive Control of Thought (Anderson)
+202b
+adaptive learning 29 – 30, 158
+ADDIE model 49, 173, 325
+air traffic control 3
+air traffic control screen 3
+Aloys (assistant looking over your
+shoulder) 30, 212, 220, 317
+analogical relationships 187
+analysis, design, development,
+implementation and summative
+evaluation see ADDIE model
+analysis of cognitive rules see cognitive
+rule analysis
+analysis of cognitive strategies see
+cognitive strategy analysis
+analysis of prerequisite knowledge see
+prerequisite knowledge analysis
+Anatomy Lesson of Dr. Nicolaes Tulp, The
+(Rembrandt) 1, 1
+and/or-graphs 191
+assessment formats: on-the-job
+performance assessments 131;
+simulation-based performance
+tests 131; situational judgment tests
+130 – 131; work sample tests 131
+assessment instruments 83, 131, 139, 293,
+310, 311
+assessment programs: for acquired
+knowledge 297; for cognitive
+strategies 303; context of 308 – 309;
+entrustable professional activities
+(EPAs) 301 – 302, 302; for mental
+models 304; and Miller’s pyramid
+298 – 299; nonrecurrent part-tasks
+307 – 308; objective structured clinical
+examinations (OSCE) 307 – 309; and
+procedural information 306 – 307;
+progress testing 304 – 305; and self-
+assessment 301; summative assessment
+297, 300 – 306, 309 – 312; for supportive
+information 304 – 305; variability of
+309; written 303
+assessors: bias reduction in 131; peer
+assessment 132; selection of 131;
+self-assessment 131 – 132
+atomistic design 5, 8
+attention focusing 263
+attitudes 93
+attributes 184
+augmented reality 35, 35, 60, 61, 209
+authentic tasks 2, 58, 298
+automaticity 21, 49
+autonomy 324
+backward chaining 123 – 124, 124,
+125 – 126, 259
+behavioral task analysis 229
+bidirectional relationships 236
+big data 321
+
+388  Subject Index
+blended learning: defining 36; and
+educational multimedia 318 – 319;
+flipped classrooms 36, 316
+Bloom’s Revised Taxonomy 91
+blueprint components: avoiding
+fragmentation 16 – 18; and cognitive
+load theory 22b – 25b; and design steps
+10; and individualized instruction
+25 – 30; learner control 29; learning
+tasks 9, 12, 15 – 19, 29 – 30; media for
+32, 33, 34 – 37; part-task practice 9,
+13, 21 – 22, 30 – 31; and prevention
+of compartmentalization 13 – 15;
+procedural information 9, 12,
+20 – 21, 30; schematic 13; supportive
+information 9, 12, 20 – 21, 30; system
+control 29; transfer paradox 18 – 20
+brainstorming 165
+building blocks 242
+built-in task support 70 – 71, 73, 119, 136,
+137, 284
+butterfly defect 163
+CASCO (Completion ASsignment
+COnstructor) 210
+case method 71, 72, 73, 75 – 76, 314
+case studies: and domain models
+152 – 153; multiple viewpoints in
+196; and supportive information 151,
+152 – 153, 195
+causal models: and case studies 153;
+defining 149 – 150; identifying
+190 – 191; and process simulations
+164; simple-to-complex 195; and task
+domains 192
+cause-effect relationships 188, 197
+closed questions 304
+closure 205
+CLT see cognitive load theory (CLT)
+coaching meetings 137 – 138, 280, 309
+cognitive apprenticeship learning 2, 75, 314
+Cognitive Apprenticeship Learning (Gessler)
+113
+cognitive feedback: defining 159; and
+diagnosis of intuitive strategies 160;
+epistemic 159; positioning 167; and
+promotion of reflection 159 – 160; and
+supportive information 158 – 159
+cognitive flexibility theory 163
+cognitive load theory (CLT): assumptions
+of 23b – 24b; defining 23b; extraneous
+cognitive load 23b; germane cognitive
+load 23b; intrinsic cognitive load
+23b – 24b; and learning tasks 24b;
+limitations of 25b; and part-task practice
+25b; and procedural information
+24b – 25b; and supportive information
+24b; and task complexity 22b
+Cognitive Load Theory (Sweller) 22b
+cognitive rule analysis: algorithmic 228;
+and behavioral task analysis 229; and
+cognitive task analysis 229 – 234; and
+design decisions 235 – 237; guidelines
+for 237 – 238; hierarchical approach 247;
+IF-THEN rules 227 – 229, 234 – 235;
+necessity of 226 – 227; and part-task
+practice 43, 236; and prerequisite
+knowledge 42, 235 – 236; and
+procedural information 236
+cognitive rules: in just-in-time
+information displays 201; and
+prerequisite information 42; and
+recurrent skills 96
+cognitive schemas: and constituent
+skills 18; construction of 32, 33, 34;
+experienced learners 81; generalized
+19; and part-task practice 35; and
+procedural information 34; and
+supportive information 34
+cognitive strategies: assessment of 303; and
+mental models 143; progression of 118;
+and supportive information 143
+cognitive strategy analysis: cause-effect
+relationships 197; goals of 172;
+guidelines for 180; intuitive 176 – 177;
+location-in-time relationships 197;
+vs. mental models analysis 196 – 197;
+necessity of 170 – 171; of phases
+172 – 174; rules of thumb 172 – 173; and
+SAPs 42, 48, 75, 170 – 179
+cognitive task analysis: information-
+processing 231 – 233; rule-based
+229 – 231; specifying 233 – 234
+cognitive tools 78
+collaborative learning 165
+combination analysis 236, 240
+compartmentalization: defining 4; and
+instructional design 5 – 6; prevention of
+13 – 14
+competence 322 – 323
+competence maps 87, 100
+competency: in complex learning 2; and
+domain-specific skills 322; professional
+49 – 50, 165, 282, 294
+completion strategy 18, 81
+completion tasks 74
+complex learning: aim of 13; blueprint
+components for 12 – 13, 13;
+
+Subject Index  389
+components of 9; constituent skills
+for 13, 14, 16; defining 2; designing
+instruction for 40 – 41, 41; development
+of 3; education and training 4; see also
+Ten Steps
+component fluency hypothesis 270
+compressing simulated time 253, 267, 270
+computer-based design tools 325
+computer-based media: augmented
+reality 35, 35; drill-and-practice 35;
+educational software 35; and learning
+tasks 34; and procedural information
+35; and supportive information 34
+computer-based simulations 60, 61, 62,
+63, 64
+computer-based training (CBT) 270
+concept maps 186, 186, 187
+concepts: defining 184, 242; feature lists
+244; interrelation of 185; partonomy
+186; and prerequisite knowledge
+241 – 242; and principles 243 – 244;
+taxonomy 185 – 186; and templates 189
+conceptual change 193
+conceptual knowledge: concepts, plans
+and principles 241; domain models
+241; facts 241; identifying physical
+models 245 – 247; levels of 240 – 241;
+specifying 240 – 245
+conceptual models: and case studies 152;
+concept maps 186 – 187; concepts in
+184 – 187; defining 147; hierarchically
+ordered 186; identifying 184 – 185;
+kind-of relationships 185, 185,
+187; part-of relationships 186 – 187;
+presenting 148 – 149; relationships in
+185 – 188
+conceptual nodes 245, 245
+conflict resolution 231
+constituent skills: as aspects of a complex
+skill 16; to-be-automated recurrent
+97 – 98; classifying 95, 96100; and
+complex learning 16; double-
+classified 98 – 99; hierarchy of 14, 14;
+nonrecurrent 19 – 21, 94, 96; not to
+be taught 99 – 100; recurrent 19 – 22,
+96 – 97; rule-based 19 schema-based
+18 – 19; sequential 14; simultaneous 14;
+and skill decomposition 84 – 85; task
+classes of 16 – 17; and task domain 14
+constructive alignment 297
+constructivist learning environments 2
+content specificity problem 309
+contextual interference 67, 259
+contingent tutoring 212, 264
+control 277
+controlled processes 54, 146b
+conventional practice items 255
+conventional tasks: support for 70 – 71, 73;
+types of 71
+coordinate concepts 185, 185
+corrective feedback 200, 216 – 217, 264,
+266
+CRAFT 319, 320
+criteria 92
+cued retrospective reporting 87, 172
+cues 278
+curriculum: assessment in 307; game-
+facilitated 319, 320; integration of 4;
+lecture-based 297; OSCE in 307 – 309;
+problem-based 58; progress testing in
+304 – 305; spiral 166; training situations
+in 121; whole-task 297, 309
+data gathering 87 – 88
+deductive-expository strategies 154,
+156 – 157, 210
+deductive-inquisitory strategies 154
+deductive presentation strategies 153 – 154,
+156 – 157, 166
+deductive reasoning 153 – 154
+deliberate practice: defining 288 – 289;
+intermixed training in 291; and
+part-task practice 268, 290 – 291; and
+procedural information 289 – 290; skills
+for 281 – 282
+demonstrations 200, 209 – 210, 212 – 213,
+213
+dependent part-task practice 30 – 31
+depth-first approach 176
+designing learning tasks see learning task
+design
+design teams: learners on 317; and
+performance assessment 42; teacher
+316 – 317; and team tasks 55
+design theory 4
+development portfolios 107 – 109,
+309 – 310
+discovery methods 155
+discrimination 65b
+divergent practice items 258 – 259
+domain experts 87
+domain-general skills: 21st-century skills
+291 – 293, 321; deliberate practice
+288 – 291; guidelines for 293 – 294;
+information literacy skills 282 – 285,
+288; and intertwining with domain-
+specific 276, 285, 288, 291, 317,
+321 – 322; requirements of 322;
+
+390  Subject Index
+self-directed learning (SDL) 277,

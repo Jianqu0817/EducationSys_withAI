@@ -1,0 +1,779 @@
+{
+ "book_id": "book-ten-steps",
+ "title": "Ten Steps to Complex Learning (van Merrienboer & Kirschner)",
+ "source_file": "Ten steps to complex learning (Jeroen van Merriënboer, Paul Kirschner) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+ "format": "pdf",
+ "pages": 416,
+ "mean_chars_per_page_mid": 2521.5,
+ "text_layer": true,
+ "toc_entries": 115,
+ "chapters": [
+  {
+   "seq": 1,
+   "level": 2,
+   "title": "1.1 Complex Learning",
+   "start_page": 19,
+   "end_page": 21,
+   "file": "chapters/ch01_1.1 Complex Learning.txt",
+   "chars": 8007
+  },
+  {
+   "seq": 2,
+   "level": 2,
+   "title": "1.2 A Holistic Design Approach",
+   "start_page": 22,
+   "end_page": 24,
+   "file": "chapters/ch02_1.2 A Holistic Design Approach.txt",
+   "chars": 8590
+  },
+  {
+   "seq": 3,
+   "level": 2,
+   "title": "1.3 Four Components and Ten Steps",
+   "start_page": 25,
+   "end_page": 28,
+   "file": "chapters/ch03_1.3 Four Components and Ten Steps.txt",
+   "chars": 9741
+  },
+  {
+   "seq": 4,
+   "level": 2,
+   "title": "2.1 Training Blueprints",
+   "start_page": 29,
+   "end_page": 29,
+   "file": "chapters/ch04_2.1 Training Blueprints.txt",
+   "chars": 2972
+  },
+  {
+   "seq": 5,
+   "level": 2,
+   "title": "2.2 Preventing Compartmentalization",
+   "start_page": 30,
+   "end_page": 32,
+   "file": "chapters/ch05_2.2 Preventing Compartmentalization.txt",
+   "chars": 5928
+  },
+  {
+   "seq": 6,
+   "level": 2,
+   "title": "2.3 Avoiding Fragmentation",
+   "start_page": 33,
+   "end_page": 34,
+   "file": "chapters/ch06_2.3 Avoiding Fragmentation.txt",
+   "chars": 5377
+  },
+  {
+   "seq": 7,
+   "level": 2,
+   "title": "2.4 Dealing With the Transfer Paradox",
+   "start_page": 35,
+   "end_page": 41,
+   "file": "chapters/ch07_2.4 Dealing With the Transfer Paradox.txt",
+   "chars": 18441
+  },
+  {
+   "seq": 8,
+   "level": 2,
+   "title": "2.5 Individualized Instruction",
+   "start_page": 42,
+   "end_page": 48,
+   "file": "chapters/ch08_2.5 Individualized Instruction.txt",
+   "chars": 17755
+  },
+  {
+   "seq": 9,
+   "level": 2,
+   "title": "2.6 Media for the Four Components",
+   "start_page": 49,
+   "end_page": 53,
+   "file": "chapters/ch09_2.6 Media for the Four Components.txt",
+   "chars": 13281
+  },
+  {
+   "seq": 10,
+   "level": 2,
+   "title": "2.7 Summary",
+   "start_page": 54,
+   "end_page": 56,
+   "file": "chapters/ch10_2.7 Summary.txt",
+   "chars": 4825
+  },
+  {
+   "seq": 11,
+   "level": 2,
+   "title": "3.1 Ten Design Activities",
+   "start_page": 57,
+   "end_page": 59,
+   "file": "chapters/ch11_3.1 Ten Design Activities.txt",
+   "chars": 7801
+  },
+  {
+   "seq": 12,
+   "level": 2,
+   "title": "3.2 System Dynamics",
+   "start_page": 60,
+   "end_page": 62,
+   "file": "chapters/ch12_3.2 System Dynamics.txt",
+   "chars": 8222
+  },
+  {
+   "seq": 13,
+   "level": 2,
+   "title": "3.3 The Pebble-in-the-Pond: From Activities to Steps",
+   "start_page": 63,
+   "end_page": 65,
+   "file": "chapters/ch13_3.3 The Pebble-in-the-Pond From Activities to St.txt",
+   "chars": 7165
+  },
+  {
+   "seq": 14,
+   "level": 2,
+   "title": "3.4 Ten Steps Within an ISD Context",
+   "start_page": 66,
+   "end_page": 66,
+   "file": "chapters/ch14_3.4 Ten Steps Within an ISD Context.txt",
+   "chars": 2807
+  },
+  {
+   "seq": 15,
+   "level": 2,
+   "title": "3.5 Summary",
+   "start_page": 67,
+   "end_page": 69,
+   "file": "chapters/ch15_3.5 Summary.txt",
+   "chars": 3542
+  },
+  {
+   "seq": 16,
+   "level": 2,
+   "title": "4.1 Real-Life Tasks",
+   "start_page": 70,
+   "end_page": 72,
+   "file": "chapters/ch16_4.1 Real-Life Tasks.txt",
+   "chars": 8738
+  },
+  {
+   "seq": 17,
+   "level": 2,
+   "title": "4.2 Real and Simulated Task Environments",
+   "start_page": 73,
+   "end_page": 80,
+   "file": "chapters/ch17_4.2 Real and Simulated Task Environments.txt",
+   "chars": 17972
+  },
+  {
+   "seq": 18,
+   "level": 2,
+   "title": "4.3 Variability of Practice",
+   "start_page": 81,
+   "end_page": 83,
+   "file": "chapters/ch18_4.3 Variability of Practice.txt",
+   "chars": 7537
+  },
+  {
+   "seq": 19,
+   "level": 2,
+   "title": "4.4 Learner Support and Guidance",
+   "start_page": 84,
+   "end_page": 86,
+   "file": "chapters/ch19_4.4 Learner Support and Guidance.txt",
+   "chars": 6317
+  },
+  {
+   "seq": 20,
+   "level": 2,
+   "title": "4.5 Built-in Task Support",
+   "start_page": 87,
+   "end_page": 91,
+   "file": "chapters/ch20_4.5 Built-in Task Support.txt",
+   "chars": 14030
+  },
+  {
+   "seq": 21,
+   "level": 2,
+   "title": "4.6 Problem-Solving Guidance",
+   "start_page": 92,
+   "end_page": 95,
+   "file": "chapters/ch21_4.6 Problem-Solving Guidance.txt",
+   "chars": 11018
+  },
+  {
+   "seq": 22,
+   "level": 2,
+   "title": "4.7 Scaffolding Support and Guidance",
+   "start_page": 96,
+   "end_page": 97,
+   "file": "chapters/ch22_4.7 Scaffolding Support and Guidance.txt",
+   "chars": 5448
+  },
+  {
+   "seq": 23,
+   "level": 2,
+   "title": "4.8 Summary of Guidelines",
+   "start_page": 98,
+   "end_page": 101,
+   "file": "chapters/ch23_4.8 Summary of Guidelines.txt",
+   "chars": 8288
+  },
+  {
+   "seq": 24,
+   "level": 2,
+   "title": "5.1 Skill Decomposition",
+   "start_page": 102,
+   "end_page": 105,
+   "file": "chapters/ch24_5.1 Skill Decomposition.txt",
+   "chars": 11080
+  },
+  {
+   "seq": 25,
+   "level": 2,
+   "title": "5.2 Formulating Performance Objectives",
+   "start_page": 106,
+   "end_page": 110,
+   "file": "chapters/ch25_5.2 Formulating Performance Objectives.txt",
+   "chars": 11286
+  },
+  {
+   "seq": 26,
+   "level": 2,
+   "title": "5.3 Classifying Performance Objectives",
+   "start_page": 111,
+   "end_page": 117,
+   "file": "chapters/ch26_5.3 Classifying Performance Objectives.txt",
+   "chars": 19133
+  },
+  {
+   "seq": 27,
+   "level": 2,
+   "title": "5.4 Performance Assessments",
+   "start_page": 118,
+   "end_page": 125,
+   "file": "chapters/ch27_5.4 Performance Assessments.txt",
+   "chars": 19593
+  },
+  {
+   "seq": 28,
+   "level": 2,
+   "title": "5.5 Summary of Guidelines",
+   "start_page": 126,
+   "end_page": 129,
+   "file": "chapters/ch28_5.5 Summary of Guidelines.txt",
+   "chars": 6947
+  },
+  {
+   "seq": 29,
+   "level": 2,
+   "title": "6.1 Whole-Task Sequencing of Learning Tasks",
+   "start_page": 130,
+   "end_page": 135,
+   "file": "chapters/ch29_6.1 Whole-Task Sequencing of Learning Tasks.txt",
+   "chars": 15502
+  },
+  {
+   "seq": 30,
+   "level": 2,
+   "title": "6.2 Task Classes and Learner Support",
+   "start_page": 136,
+   "end_page": 137,
+   "file": "chapters/ch30_6.2 Task Classes and Learner Support.txt",
+   "chars": 5942
+  },
+  {
+   "seq": 31,
+   "level": 2,
+   "title": "6.3 Part-Task Sequencing of Learning Tasks",
+   "start_page": 138,
+   "end_page": 145,
+   "file": "chapters/ch31_6.3 Part-Task Sequencing of Learning Tasks.txt",
+   "chars": 19121
+  },
+  {
+   "seq": 32,
+   "level": 2,
+   "title": "6.4 Individualized Learning Trajectories",
+   "start_page": 146,
+   "end_page": 155,
+   "file": "chapters/ch32_6.4 Individualized Learning Trajectories.txt",
+   "chars": 24430
+  },
+  {
+   "seq": 33,
+   "level": 2,
+   "title": "6.5 Summary of Guidelines",
+   "start_page": 156,
+   "end_page": 158,
+   "file": "chapters/ch33_6.5 Summary of Guidelines.txt",
+   "chars": 4129
+  },
+  {
+   "seq": 34,
+   "level": 2,
+   "title": "7.1 Providing SAPs and Domain Models",
+   "start_page": 159,
+   "end_page": 166,
+   "file": "chapters/ch34_7.1 Providing SAPs and Domain Models.txt",
+   "chars": 20509
+  },
+  {
+   "seq": 35,
+   "level": 2,
+   "title": "7.2 Illustrating SAPs and Domain Models",
+   "start_page": 167,
+   "end_page": 169,
+   "file": "chapters/ch35_7.2 Illustrating SAPs and Domain Models.txt",
+   "chars": 7842
+  },
+  {
+   "seq": 36,
+   "level": 2,
+   "title": "7.3 Strategies for Presenting Supportive Information",
+   "start_page": 170,
+   "end_page": 174,
+   "file": "chapters/ch36_7.3 Strategies for Presenting Supportive Informa.txt",
+   "chars": 13550
+  },
+  {
+   "seq": 37,
+   "level": 2,
+   "title": "7.4 Cognitive Feedback",
+   "start_page": 175,
+   "end_page": 177,
+   "file": "chapters/ch37_7.4 Cognitive Feedback.txt",
+   "chars": 8910
+  },
+  {
+   "seq": 38,
+   "level": 2,
+   "title": "7.5 Media for Supportive Information",
+   "start_page": 178,
+   "end_page": 182,
+   "file": "chapters/ch38_7.5 Media for Supportive Information.txt",
+   "chars": 13385
+  },
+  {
+   "seq": 39,
+   "level": 2,
+   "title": "7.6 Supportive Information in the Training Blueprint",
+   "start_page": 183,
+   "end_page": 184,
+   "file": "chapters/ch39_7.6 Supportive Information in the Training Bluep.txt",
+   "chars": 5639
+  },
+  {
+   "seq": 40,
+   "level": 2,
+   "title": "7.7 Summary of Guidelines",
+   "start_page": 185,
+   "end_page": 187,
+   "file": "chapters/ch40_7.7 Summary of Guidelines.txt",
+   "chars": 5548
+  },
+  {
+   "seq": 41,
+   "level": 2,
+   "title": "8.1 Specify SAPs",
+   "start_page": 188,
+   "end_page": 192,
+   "file": "chapters/ch41_8.1 Specify SAPs.txt",
+   "chars": 12963
+  },
+  {
+   "seq": 42,
+   "level": 2,
+   "title": "8.2 Analyzing Intuitive Cognitive Strategies",
+   "start_page": 193,
+   "end_page": 193,
+   "file": "chapters/ch42_8.2 Analyzing Intuitive Cognitive Strategies.txt",
+   "chars": 2856
+  },
+  {
+   "seq": 43,
+   "level": 2,
+   "title": "8.3 Using SAPs to Make Design Decisions",
+   "start_page": 194,
+   "end_page": 196,
+   "file": "chapters/ch43_8.3 Using SAPs to Make Design Decisions.txt",
+   "chars": 8963
+  },
+  {
+   "seq": 44,
+   "level": 2,
+   "title": "8.4 Summary of Guidelines",
+   "start_page": 197,
+   "end_page": 198,
+   "file": "chapters/ch44_8.4 Summary of Guidelines.txt",
+   "chars": 2795
+  },
+  {
+   "seq": 45,
+   "level": 2,
+   "title": "9.1 Specify Domain Models",
+   "start_page": 199,
+   "end_page": 208,
+   "file": "chapters/ch45_9.1 Specify Domain Models.txt",
+   "chars": 25315
+  },
+  {
+   "seq": 46,
+   "level": 2,
+   "title": "9.2 Analyzing Intuitive Mental Models",
+   "start_page": 209,
+   "end_page": 209,
+   "file": "chapters/ch46_9.2 Analyzing Intuitive Mental Models.txt",
+   "chars": 1646
+  },
+  {
+   "seq": 47,
+   "level": 2,
+   "title": "9.3 Using Domain Models to Make Design Decisions",
+   "start_page": 210,
+   "end_page": 213,
+   "file": "chapters/ch47_9.3 Using Domain Models to Make Design Decisions.txt",
+   "chars": 10609
+  },
+  {
+   "seq": 48,
+   "level": 2,
+   "title": "9.4 Summary of Guidelines",
+   "start_page": 214,
+   "end_page": 217,
+   "file": "chapters/ch48_9.4 Summary of Guidelines.txt",
+   "chars": 7540
+  },
+  {
+   "seq": 49,
+   "level": 2,
+   "title": "10.1 Providing Just-In-Time Information Displays",
+   "start_page": 218,
+   "end_page": 225,
+   "file": "chapters/ch49_10.1 Providing Just-In-Time Information Displays.txt",
+   "chars": 15485
+  },
+  {
+   "seq": 50,
+   "level": 2,
+   "title": "10.2 Exemplifying Just-In-Time Information",
+   "start_page": 226,
+   "end_page": 227,
+   "file": "chapters/ch50_10.2 Exemplifying Just-In-Time Information.txt",
+   "chars": 5850
+  },
+  {
+   "seq": 51,
+   "level": 2,
+   "title": "10.3 Strategies for Presenting Procedural Information",
+   "start_page": 228,
+   "end_page": 232,
+   "file": "chapters/ch51_10.3 Strategies for Presenting Procedural Inform.txt",
+   "chars": 13019
+  },
+  {
+   "seq": 52,
+   "level": 2,
+   "title": "10.4 Corrective Feedback",
+   "start_page": 233,
+   "end_page": 236,
+   "file": "chapters/ch52_10.4 Corrective Feedback.txt",
+   "chars": 11221
+  },
+  {
+   "seq": 53,
+   "level": 2,
+   "title": "10.5 Media for Procedural Information",
+   "start_page": 237,
+   "end_page": 238,
+   "file": "chapters/ch53_10.5 Media for Procedural Information.txt",
+   "chars": 5343
+  },
+  {
+   "seq": 54,
+   "level": 2,
+   "title": "10.6 Procedural Information in the Training Blueprint",
+   "start_page": 239,
+   "end_page": 240,
+   "file": "chapters/ch54_10.6 Procedural Information in the Training Blue.txt",
+   "chars": 5718
+  },
+  {
+   "seq": 55,
+   "level": 2,
+   "title": "10.7 Summary of Guidelines",
+   "start_page": 241,
+   "end_page": 243,
+   "file": "chapters/ch55_10.7 Summary of Guidelines.txt",
+   "chars": 3521
+  },
+  {
+   "seq": 56,
+   "level": 2,
+   "title": "11.1 Specify IF-THEN Rules and Procedures",
+   "start_page": 244,
+   "end_page": 250,
+   "file": "chapters/ch56_11.1 Specify IF-THEN Rules and Procedures.txt",
+   "chars": 16935
+  },
+  {
+   "seq": 57,
+   "level": 2,
+   "title": "11.2 Analyzing Typical Errors and Malrules",
+   "start_page": 251,
+   "end_page": 251,
+   "file": "chapters/ch57_11.2 Analyzing Typical Errors and Malrules.txt",
+   "chars": 2727
+  },
+  {
+   "seq": 58,
+   "level": 2,
+   "title": "11.3 Using Cognitive Rules to Make Design Decisions",
+   "start_page": 252,
+   "end_page": 253,
+   "file": "chapters/ch58_11.3 Using Cognitive Rules to Make Design Decisi.txt",
+   "chars": 5817
+  },
+  {
+   "seq": 59,
+   "level": 2,
+   "title": "11.4 Summary of Guidelines",
+   "start_page": 254,
+   "end_page": 256,
+   "file": "chapters/ch59_11.4 Summary of Guidelines.txt",
+   "chars": 4584
+  },
+  {
+   "seq": 60,
+   "level": 2,
+   "title": "12.1 Specify Concepts, Facts, and Physical Models",
+   "start_page": 257,
+   "end_page": 264,
+   "file": "chapters/ch60_12.1 Specify Concepts, Facts, and Physical Model.txt",
+   "chars": 19206
+  },
+  {
+   "seq": 61,
+   "level": 2,
+   "title": "12.2 Analyzing Misconceptions",
+   "start_page": 265,
+   "end_page": 265,
+   "file": "chapters/ch61_12.2 Analyzing Misconceptions.txt",
+   "chars": 3167
+  },
+  {
+   "seq": 62,
+   "level": 2,
+   "title": "12.3 Using Prerequisite Knowledge to Make Design Decisions",
+   "start_page": 266,
+   "end_page": 266,
+   "file": "chapters/ch62_12.3 Using Prerequisite Knowledge to Make Design.txt",
+   "chars": 2696
+  },
+  {
+   "seq": 63,
+   "level": 2,
+   "title": "12.4 Summary of Guidelines",
+   "start_page": 267,
+   "end_page": 270,
+   "file": "chapters/ch63_12.4 Summary of Guidelines.txt",
+   "chars": 6600
+  },
+  {
+   "seq": 64,
+   "level": 2,
+   "title": "13.1 Practice Items",
+   "start_page": 271,
+   "end_page": 275,
+   "file": "chapters/ch64_13.1 Practice Items.txt",
+   "chars": 12591
+  },
+  {
+   "seq": 65,
+   "level": 2,
+   "title": "13.2 Part-Task Sequencing for Part-Task Practice",
+   "start_page": 276,
+   "end_page": 278,
+   "file": "chapters/ch65_13.2 Part-Task Sequencing for Part-Task Practice.txt",
+   "chars": 7542
+  },
+  {
+   "seq": 66,
+   "level": 2,
+   "title": "13.3 Procedural Information for Part-Task Practice",
+   "start_page": 279,
+   "end_page": 282,
+   "file": "chapters/ch66_13.3 Procedural Information for Part-Task Practi.txt",
+   "chars": 8664
+  },
+  {
+   "seq": 67,
+   "level": 2,
+   "title": "13.4 Overlearning",
+   "start_page": 283,
+   "end_page": 284,
+   "file": "chapters/ch67_13.4 Overlearning.txt",
+   "chars": 4387
+  },
+  {
+   "seq": 68,
+   "level": 2,
+   "title": "13.5 Independent Part-Task Practice",
+   "start_page": 285,
+   "end_page": 286,
+   "file": "chapters/ch68_13.5 Independent Part-Task Practice.txt",
+   "chars": 5407
+  },
+  {
+   "seq": 69,
+   "level": 2,
+   "title": "13.6 Media for Part-Task Practice",
+   "start_page": 287,
+   "end_page": 287,
+   "file": "chapters/ch69_13.6 Media for Part-Task Practice.txt",
+   "chars": 2937
+  },
+  {
+   "seq": 70,
+   "level": 2,
+   "title": "13.7 Part-Task Practice in the Training Blueprint",
+   "start_page": 288,
+   "end_page": 289,
+   "file": "chapters/ch70_13.7 Part-Task Practice in the Training Blueprin.txt",
+   "chars": 4922
+  },
+  {
+   "seq": 71,
+   "level": 2,
+   "title": "13.8 Summary of Guidelines",
+   "start_page": 290,
+   "end_page": 293,
+   "file": "chapters/ch71_13.8 Summary of Guidelines.txt",
+   "chars": 6447
+  },
+  {
+   "seq": 72,
+   "level": 2,
+   "title": "14.1 Self-Regulated and Self-Directed Learning",
+   "start_page": 294,
+   "end_page": 298,
+   "file": "chapters/ch72_14.1 Self-Regulated and Self-Directed Learning.txt",
+   "chars": 13153
+  },
+  {
+   "seq": 73,
+   "level": 2,
+   "title": "14.2 Training Information Literacy Skills",
+   "start_page": 299,
+   "end_page": 304,
+   "file": "chapters/ch73_14.2 Training Information Literacy Skills.txt",
+   "chars": 14060
+  },
+  {
+   "seq": 74,
+   "level": 2,
+   "title": "14.3 Deliberate Practice for Building Routines",
+   "start_page": 305,
+   "end_page": 307,
+   "file": "chapters/ch74_14.3 Deliberate Practice for Building Routines.txt",
+   "chars": 8912
+  },
+  {
+   "seq": 75,
+   "level": 2,
+   "title": "14.4 21st-Century Skills",
+   "start_page": 308,
+   "end_page": 310,
+   "file": "chapters/ch75_14.4 21st-Century Skills.txt",
+   "chars": 7439
+  },
+  {
+   "seq": 76,
+   "level": 2,
+   "title": "14.5 Summary",
+   "start_page": 311,
+   "end_page": 314,
+   "file": "chapters/ch76_14.5 Summary.txt",
+   "chars": 6608
+  },
+  {
+   "seq": 77,
+   "level": 2,
+   "title": "15.1 Miller’s Pyramid and the Four Components",
+   "start_page": 315,
+   "end_page": 316,
+   "file": "chapters/ch77_15.1 Miller’s Pyramid and the Four Components.txt",
+   "chars": 4197
+  },
+  {
+   "seq": 78,
+   "level": 2,
+   "title": "15.2 Summative Assessment of Learning Tasks",
+   "start_page": 317,
+   "end_page": 318,
+   "file": "chapters/ch78_15.2 Summative Assessment of Learning Tasks.txt",
+   "chars": 5108
+  },
+  {
+   "seq": 79,
+   "level": 2,
+   "title": "15.3 Summative Assessment of Supportive Information",
+   "start_page": 319,
+   "end_page": 321,
+   "file": "chapters/ch79_15.3 Summative Assessment of Supportive Informat.txt",
+   "chars": 7685
+  },
+  {
+   "seq": 80,
+   "level": 2,
+   "title": "15.4 Summative Assessment of Part-Tasks and Procedural Information",
+   "start_page": 322,
+   "end_page": 325,
+   "file": "chapters/ch80_15.4 Summative Assessment of Part-Tasks and Proc.txt",
+   "chars": 10771
+  },
+  {
+   "seq": 81,
+   "level": 2,
+   "title": "15.5 Summative Assessment of Domain-General Skills",
+   "start_page": 326,
+   "end_page": 328,
+   "file": "chapters/ch81_15.5 Summative Assessment of Domain-General Skil.txt",
+   "chars": 7875
+  },
+  {
+   "seq": 82,
+   "level": 2,
+   "title": "15.6 Summary",
+   "start_page": 329,
+   "end_page": 330,
+   "file": "chapters/ch82_15.6 Summary.txt",
+   "chars": 3190
+  },
+  {
+   "seq": 83,
+   "level": 2,
+   "title": "16.1 Positioning the Ten Steps",
+   "start_page": 331,
+   "end_page": 333,
+   "file": "chapters/ch83_16.1 Positioning the Ten Steps.txt",
+   "chars": 7036
+  },
+  {
+   "seq": 84,
+   "level": 2,
+   "title": "16.2 Future Directions",
+   "start_page": 334,
+   "end_page": 341,
+   "file": "chapters/ch84_16.2 Future Directions.txt",
+   "chars": 20390
+  },
+  {
+   "seq": 85,
+   "level": 2,
+   "title": "16.3 A Final Word",
+   "start_page": 342,
+   "end_page": 416,
+   "file": "chapters/ch85_16.3 A Final Word.txt",
+   "chars": 196970
+  }
+ ],
+ "total_chars": 977215,
+ "status": "OK"
+}

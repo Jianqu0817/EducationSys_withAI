@@ -1,0 +1,434 @@
+41
+5    ONE PICTURE AND ONE THOUSAND WORDS
+5
+ONE PICTURE AND ONE
+THOUSAND WORDS
+REFERENTIAL
+CONNECTIONS
+DUAL CODING
+
+42
+1
+HOW DOES OUR BRAIN WORK?
+1
+
+CLARK, J. M., & PAIVIO, A. (1991). DUAL CODING THEORY AND EDUCATION. EDUCATIONAL
+PSYCHOLOGY REVIEW, 3(3), 149–210. HTTPS://DOI.ORG/10.1007/BF01320076
+2
+
+PAIVIO, A. (1986). MENTAL REPRESENTATIONS. NEW YORK, NY: OXFORD UNIVERSITY PRESS.
+QUOTE
+“Human cognition is unique in that it has become specialized for
+dealing simultaneously with language and with nonverbal objects
+and events”.2
+Why you should read this article
+You know the saying: A picture is worth a thousand words. While there is
+a basis of truth to it, there are two problems. The first is that this is the
+case only when the concept represented is concrete and/or unequivocal.
+An example of the first case is Lady Justice (the Roman goddess of
+justice). To most of us, it is as clear as the nose on our faces but justice is
+a very abstract concept and without the necessary prior knowledge and
+cultural history, the statue doesn’t explain anything. Or take the term
+mammal. It would take countless pictures to get someone to understand/
+deduce what this term entails ranging from bumblebee bats, through
+tree shrews, to cows, people, elephants, and blue whales plus all their
+distinguishing features. The second problem is that it ignores the fact
+that the two can be/are cumulative.
+Going back to the first case, combining a picture of Lady Justice with
+an explanation of the purpose of the blindfold (symbol of impartiality
+without regard to wealth, power, or other status), scales (symbol of
+measuring the strength of a case’s support and opposition), sword
+(symbol of swift and final authority), and toga (symbol of status) makes
+the term, and its understanding, both possible and stronger. The same is
+true for the concept “mammal”, which can be determined based upon five
+simple principles, namely: females that bear live young and nurse them,
+PAPER
+“Dual coding theory and education”1
+ONE PICTURE AND ONE
+THOUSAND WORDS
+5
+
+5    ONE PICTURE AND ONE THOUSAND WORDS
+43
+being warm-blooded, having body hair, having a neocortex, and having
+three ear bones. It is questionable whether someone could deduce these
+things and successfully classify animals as mammals without a verbal
+(either textual or oral) explanation.
+The second problem, ignoring the fact that pictures and words can be
+additive in their impact, is the basis of Allan Paivio’s dual coding theory,
+the subject of this chapter.
+Abstract of the articles
+Dual coding theory explains human behaviour and experience in terms
+of dynamic associative processes that operate on a rich network of verbal
+and non-verbal (or imagery) representations that are specific to a certain
+modality. We first describe the underlying premises of the theory and
+then show how the basic dual coding theory mechanisms can be used
+to model diverse educational phenomena. The research demonstrates
+that concreteness, imagery, and verbal associative processes play
+major roles in various educational domains: the representation and
+comprehension of knowledge, learning and memory of school material,
+effective instruction, individual differences, achievement motivation
+and test anxiety, and the learning of motor skills. Dual coding theory also
+has important implications for the science and practice of educational
+psychology – specifically, for educational research and teacher education.
+We show not only that dual coding theory provides a unified explanation
+for diverse topics in education, but also that its mechanistic framework
+accommodates theories cast in terms of strategies and other high-level
+psychological processes. Although much additional research needs
+to be done, the concrete models that dual coding theory offers for
+the behaviour and experience of students, teachers, and educational
+psychologists further our understanding of educational phenomena and
+strengthen related pedagogical practices.
+The article
+In 1969, Allan Paivio published the article “Mental imagery in associative
+learning and memory” (Pavio, 1969). In that article, he posited that
+non-verbal imagery and verbal symbolic processes are operationally
+distinguishable from each other and are differentially available to a
+learner as associative mediators or memory codes.
+The verbal system processes information in the form of words; Paivio
+refers to these forms as logogens. The non-verbal system processes
+information in the form of the properties that occur in the real world,
+and this form is called imagens. For example, when we think of a tennis
+ball, we can recall the word (the logogens) for it, but we can also summon
+ASSOCIATIVE
+PROCESSES
+Creating
+connections
+between pieces of
+information
+NONVERBAL
+IMAGERY
+Visual representation
+associated with
+particular words.
+LOGOGENS
+Word
+IMAGENS
+Image associated
+with a word
+
+1
+HOW DOES OUR BRAIN WORK?
+44
+up how it feels to hold a tennis ball and how it looks and smells (the
+imagens). These imagens are directly related to the outside world, while
+the logogens are an abstraction, a symbol for something in the outside
+world.
+Furthermore, dual coding theory states that connections can arise
+within each system (i.e. associations). For example, you can associate a
+word like “school” with other words such as reading, writing, arithmetic,
+teacher, or classroom. And you can associate the image of a school
+with the smell of the gym or the instructional materials hanging on
+the classroom wall. Also, connections can also arise between the two
+systems (i.e. references). For example, the word “school” can evoke an
+image of your own school and the image of a school building can evoke
+words such as “class” and “learning” (and of course “school”). Paivio
+illustrated (see Figure 5.1) these systems and their relationships as
+follows:
+FIGURE 5.1
+DUAL CODING
+MODEL FOR
+PROCESSING
+WORDS AND
+IMAGES
+One of the most important predictions from dual coding theory is that
+the logogens and the imagens have additive effects on memory. In other
+words, you remember information better if you use both systems at the
+same time than if you use only one system. This, though today seen
+as common sense, was a watershed idea at the time. And what’s more,
+research clearly shows that this prediction is correct.
+
+45
+5    ONE PICTURE AND ONE THOUSAND WORDS
+Dual coding theory also explains why providing concrete things (e.g.
+examples, information, concepts) to a learner is important. Concrete
+things are easier to process because they’re more “appealing to the
+imagination”; they evoke images more quickly and more easily than
+abstract ones. Think about the difference between processing the
+Concrete examples
+are easier to process
+than abstract
+concepts.
+DCT AS BASIS FOR CLT AND CTMML
+DUAL CODING THEORY can be seen as part of the basis
+for a number of later theories. For example, John Sweller’s
+cognitive load theory (1988, see Chapter 3) and Richard Mayer’s
+cognitive theory of multimedia learning (2003) both build on Paivio’s
+work. Both theories hold that you remember information better
+if you process it both verbally and non-verbally. In CLT and
+CTMML at least three principles are directly related to Paivio’s
+work, namely the (1) modality or multimedia principle which states
+that words and graphics are more conducive to learning than
+just text or graphics alone; (2) redundancy principle which states
+that we learn better with animation and narration and that
+when visual text information is presented simultaneously with
+verbal information (e.g., when you read your slides to a class)
+this is redundant and impedes learning; and (3) spatial contiguity
+or split-attention principle which holds that we learn better when
+corresponding words and pictures are presented near rather
+than far from each other on a page or screen. An example of
+this can be seen in Figure 5.2.
+Dual coding
+theory as basis for
+cognitive theory of
+multimedia learning
+FIGURE 5.2
+SPLIT-ATTENTION
+PRINCIPLE WHERE
+CORRESPONDING
+TEXT AND
+PICTURES
+ARE EITHER
+SPLIT (LEFT)
+OR SPATIALLY
+CONTIGUOUS
+(RIGHT)
+
+1
+HOW DOES OUR BRAIN WORK?
+46
+concepts “tree” (concrete) versus “freedom” (abstract). For “tree”, images
+are more likely to pop up in your head than for “freedom”. To aid in
+the processing of abstract concepts, you can work with examples. For
+example, you can explain “freedom” by pointing out the difference
+between following a lesson in the classroom and playing in the break in
+the schoolyard.
+Also in mathematical education, examples prove their services. Many
+teaching methods begin by making use of real materials (such as marbles
+or buttons) and then proceeding to the numbers and numerals (just like
+words and symbols that refer to the imagens). Slowly you remove the
+support with the marbles and teach the students to count via symbols.
+Other examples are pies and slices of pizza to explain percentages or
+fractions. By making things concrete and using the non-verbal system
+well, we connect better to how our cognitive architecture works.
+Conclusions/implications of the work for educational
+practice
+Looking at teaching and learning through the dual coding lens is useful
+for educational practice, even if it’s only for choosing between the
+different methods that we have at our disposal: A method that properly
+combines both systems and uses examples is – from a dual coding theory
+perspective – preferred. A method that only caters to one system, either
+verbally or non-verbally, is less useful. And remember, nobody thinks or
+learns best (i.e. has a visual or a verbal learning style) in an environment
+that only makes use of one system. These so-called learning styles have
+been exposed as nonsense in research time after time. There are no
+“image thinkers” or “language thinkers”. Everyone thinks with both
+systems and everyone benefits from using both. The more often you use
+the two systems together, the stronger the trace in your memory and the
+better you will remember and thus will learn.
+How to use the work in your teaching
+The first way to make use of dual coding is to make proper use of images
+and words when teaching. One of the major mistakes made by teachers
+(but also by academics presenting at conferences) is that they fill their
+PowerPoint® slides with words and then proceed to read what’s on those
+slides to their students (audience). The mistake is understandable. You
+have the idea that by repeating orally what you have written on the
+slide (i.e. a form of redundancy in the ‘common’ meaning of the word)
+will strengthen the message. Unfortunately, this has been shown to
+be a misconception. Also, when explaining a diagram for example, do
+it verbally and not through text in or around the diagram. Try using
+LEARNING STYLES
+Bogus theory
+claiming learners
+learn best in a
+preferred style. (see
+Chapter 29)
+
+47
+5    ONE PICTURE AND ONE THOUSAND WORDS
+signalling (e.g. animations or highlighting) when you talk a class through
+a diagram or a formula. Don’t explain it in writing on the slide!
+When using dual coding theory, it’s extremely important to properly
+mix what you present in words (either orally or textually) with images
+that can illustrate, explain, and concretise the textual concept. A good
+example of this is when you try to explain a fairly complex and abstract
+idea like affordances3, which are the reciprocal relationships between
+artefacts and agents, and how designers neglect this in their design is to
+show someone trying to pull open a door with its handle while the door
+needs to be pushed open, which is completely obvious if there is a push-
+plate instead of a handle. In Figure 5.3 below, everyone knows instinctively
+to push and not pull on the left-hand side and vice versa on the right.
+AFFORDANCES
+The options an
+object offers the
+user
+3
+
+AFFORDANCES ARE THE PERCEIVED PROPERTIES OF A THING IN REFERENCE TO A USER THAT
+INFLUENCES HOW IT IS USED. SOME DOOR HANDLES LOOK LIKE THEY SHOULD BE PULLED. THEIR
+SHAPE LEADS OUR BRAINS TO BELIEVE THAT IS THE BEST WAY TO USE THEM. OTHER HANDLES LOOK
+LIKE THEY SHOULD BE PUSHED, A FEATURE OFTEN INDICATED BY A BAR SPANNING THE WIDTH OF
+THE DOOR OR EVEN A FLAT PLATE ON THE SIDE. ORIGINALLY PROPOSED BY JAMES GIBSON IN
+1977 (AND REFINED IN 1979), THE TERM AFFORDANCE REFERS TO THE RELATIONSHIP BETWEEN AN
+OBJECT’S PHYSICAL PROPERTIES (ARTEFACTS) AND THE CHARACTERISTICS OF AN AGENT (USER)
+THAT ENABLES PARTICULAR INTERACTIONS BETWEEN AGENT AND OBJECT. GIBSON DEFINED
+THAT “THE AFFORDANCE OF ANYTHING IS A SPECIFIC COMBINATION OF THE PROPERTIES OF ITS
+SUBSTANCE AND ITS SURFACES WITH REFERENCE TO AN ANIMAL” (GIBSON, 1977, P. 67). A POND,
+DUE TO THE SURFACE TENSION OF THE WATER, AFFORDS A SURFACE TO WALK ON FOR CERTAIN
+SPECIES OF FLIES WHILE ALSO AFFORDING A LIVING ENVIRONMENT FOR CERTAIN TYPES OF FISH.
+KNOBS ARE FOR TURNING AND SLOTS ARE FOR INSERTING THINGS. THESE PROPERTIES/ARTEFACTS
+INTERACT WITH POTENTIAL USERS AND PROVIDE STRONG CLUES AS TO THEIR OPERATION (THINK
+OF YOUR CHILD, HIS/HER PEANUT BUTTER SANDWICH AND THE SLOT IN YOUR VIDEO RECORDER!).
+FIGURE 5.3
+AN IMAGE THAT
+MAKES THE
+CONCEPT OF
+AFFORDANCES
+IMMEDIATELY
+CLEAR (HTTPS://
+MRJOE.UK/
+FLAT-DESIGN-
+AFFORDANCE-
+AND-USABILITY/)
+Or if you’re trying to make clear the concept that technology sometimes
+fails miserably (technology bites back), tell the class about how an
+escalator was expected to move people more quickly because the stairs
+move and you climb them too and then let them see an image of people
+
+1
+HOW DOES OUR BRAIN WORK?
+48
+crowding around the bottom of the escalator because everyone stands
+still once they set foot on the escalator (see Figure 5.4).
+4
+
+SHAKESPEARE, W. (1603). OTHELLO (ACT III, SCENE 3, LINE 169). AVAILABLE FROM HTTP://
+SHAKESPEARE.MIT.EDU/OTHELLO/FULL.HTML.
+FIGURE 5.4
+AN IMAGE THAT
+MAKES THE
+CONCEPT OF
+TECHNOLOGY
+BITING BACK
+IMMEDIATELY
+CLEAR. (PHOTO BY
+PAVEL LOSEVSKY/
+ADOBE STOCK)
+You can also use this by appealing to your students’ imagination
+(picture something in their mind’s eye). There are many ways to
+interweave this in educational practice. Examples are asking students
+to create a mental image of something that has just been discussed,
+especially if it is an abstract concept. These evoke images with the
+students more easily and help them to better understand abstract
+concepts and to remember them. For example, if teaching a play by
+Shakespeare with a large number of characters and related themes, you
+could ask them to create a mental image of those characters by focusing
+on their particular personality traits and how they link up with the
+thematic concerns of the play. Shakespeare does this quite well himself
+in fact and the keen reader will be able to conjure up the image of a
+‘green-eyed monster’4 when considering the character of Iago and the
+significance of jealousy in the play. Another way is to have them make
+a diagram of a concept with its sub-concepts in a concept-map. Finally,
+you can ask students to either illustrate written content or to write
+descriptions of visual content. In this way you help them on the one hand
+EXAMPLES
+Encourage learners
+to create mental
+images of abstract
+concepts.
+
+49
+5    ONE PICTURE AND ONE THOUSAND WORDS
+to create extra memory traces which strengthen the memory. On the
+other hand, you are asking them to retrieve information that they have
+already stored (i.e. retrieval practice) which also strengthens the memory.
+Takeaways
+■
+■Everyone has two cooperating memory systems, a non-verbal and a
+­verbal system.
+■
+■Both systems are active during learning. Image thinkers or language
+thinkers do not exist.
+■
+■The use of both systems is more effective in remembering things than
+using one system.
+■
+■Use examples to explain abstract concepts.
+■
+■Extensive experience with objects and environments is a rich basis for
+later verbal development.
+■
+■Offer images and text at the same time so that the learner doesn’t have
+to remember the one part while processing the other, like the image
+below.
+References
+CLARK, J. M., & PAIVIO, A. (1991). DUAL CODING THEORY AND EDUCATION. EDUCATIONAL
+PSYCHOLOGY REVIEW, 3(3), 149–210.
+GIBSON, J. J. (1977). THE THEORY OF AFFORDANCES. IN R. SHAW & J. BRANSFORD (EDS.),
+PERCEIVING, ACTING AND KNOWING (PP. 67–82). HILLSDALE, NJ: ERLBAUM.
+GIBSON, J. J. (1979). THE ECOLOGICAL APPROACH TO VISUAL PERCEPTION. NEW YORK, NY:
+HOUGHTON MIFFLIN.
+PAIVIO, A. (1969). MENTAL IMAGERY IN ASSOCIATIVE LEARNING AND MEMORY. PSYCHOLOGICAL
+REVIEW, 76, 241–263.
+PAIVIO, A. (1986). MENTAL REPRESENTATIONS: A DUAL-CODING APPROACH. NEW YORK, NY: OXFORD
+UNIVERSITY PRESS.
+Suggested readings and links
+MAYER, R.E., (2014). THE CAMBRIDGE HANDBOOK OF MULTIMEDIA LEARNING.
+CAMBRIDGE, MA: CAMBRIDGE UNIVERSITY PRESS.
+MAYER, R. E. & MORENO, R. (2003) NINE WAYS TO REDUCE
+COGNITIVE LOAD IN MULTIMEDIA LEARNING, EDUCATIONAL
+PSYCHOLOGIST, 38, 43–52. DOI:10.1207/S15326985EP3801_6
+AVAILABLE FROM  WWW.THEURBANCLIMATOLOGIST.
+COM/UPLOADS/4/4/2/5/44250401/
+MAYERMORENO2003REDUCINGCOGNITIVEOVERLOAD.PDF.
+THE LEARNING SCIENTISTS HAVE POSTED A VIDEO DISCUSSING
+HOW TO USE DUAL CODING AS A STUDY STRATEGY.
+AVAILABLE FROM WWW.YOUTUBE.COM/WATCH?V=6XCZ4XNKPCC.
+
+1
+HOW DOES OUR BRAIN WORK?
+50
+DUAL CODING THEORY & MULTIMEDIA LEARNING FROM CIAN
+MAC MAHON.
+AVAILABLE FROM HTTP://BLOGS.ONLINEEDUCATION.TOURO.EDU/
+THE-DUAL-CODING-THEORY-MULTIMEDIA-LEARNING/.
+LEARN MORE ABOUT DUAL CODING THEORY FROM SCIENCE
+DIRECT, WHICH CONTAINS A WEALTH OF INFORMATION
+RELATING TO THE THEORY ALONG WITH LINKS TO THE ORIGINAL
+SOURCES.
+AVAILABLE FROM WWW.SCIENCEDIRECT.COM/TOPICS/NEUROSCIENCE/
+DUAL-CODING-THEORY.
+DOUBLE-BARRELLED LEARNING FOR YOUNG & OLD BY PAUL
+ALONG WITH MIRJAM NEELEN.
+AVAILABLE FROM HTTPS://3STARLEARNINGEXPERIENCES.WORDPRESS.
+COM/2017/05/30/DOUBLE-BARRELLED-LEARNING-FOR-YOUNG-OLD/.
+DUAL CODING – WHAT, WHY AND HOW BY VICKI BARNETT
+(RESEARCH LEAD AT NOTRE DAME HIGH SCHOOL).
+AVAILABLE FROM HTTPS://NORWICH.RESEARCHSCHOOL.ORG.
+UK/2017/10/16/DUAL-CODING-A-USERS-GUIDE/.
+IF YOU WANT TO READ MORE ABOUT AFFORDANCES, ESPECIALLY
+AFFORDANCES WITH RESPECT TO EDUCATION, READ PAUL’S
+INAUGURAL ADDRESS AT THE OPEN UNIVERSITY.
+AVAILABLE FROM HTTPS://DSPACE.OU.NL/BITSTREAM/1820/1618/1/
+THREE%20WORLDS%20OF%20CSCL%20CAN%20WE%20SUPPORT%20CSCL.PDF.
+
+51
+II    PREREQUISITES FOR LEARNING
+“You can lead a horse to the water, but the only water that gets into his
+stomach is what he drinks”. This famous quote which comes from Ernst
+Rothkopf’s article on mathemagenic activities1 should be a wake-up call
+for all teachers: How do you help make sure that students start drinking
+and make use of what we offer them in the lessons?
+For students to learn effectively, efficiently and preferably also
+enjoyably, our instruction must try to meet certain conditions. At the
+risk of sounding trite, it often helps to have an enclosed space (though
+sometimes a museum or a walk in nature is also good), paper and pen/
+pencil (or computers or tablets when applicable), a teacher/instructor,
+learning materials, and so on. But there are also conditions in which
+students themselves play a role. These conditions are primarily
+psychological. For example, students must know and understand what
+they’re doing, have the feeling that they can handle what’s coming,
+be motivated to begin, want to learn or achieve, and feel that they
+themselves are the masters of their fates and captains of their souls. If
+students start working on something thinking that they won’t succeed,
+don’t understand what they’re doing, aren’t motivated to begin with, and
+think that their success is not up to them but that their fate lies in the
+hands of others, then chances are that they won’t learn very well.
+These and other conditions for learning that lie within the grasp of the
+student are discussed in this part.
+PREREQUISITES FOR LEARNING
+PART II
+1
+
+ROTHKOPF, E. Z. (1970). THE CONCEPT OF MATHEMAGENIC ACTIVITIES. REVIEW OF EDUCATIONAL
+RESEARCH, 40, 325–336.

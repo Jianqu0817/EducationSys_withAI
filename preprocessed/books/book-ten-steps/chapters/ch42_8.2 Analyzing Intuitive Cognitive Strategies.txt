@@ -1,0 +1,42 @@
+176  Step 5: Analyze Cognitive Strategies
+conditions. For instance, the shaded rectangles in Figure  8.1 list rules of
+thumb that may help learners understand the problem (the first main phase)
+and help introduce alternate processes (one of the subphases within the main
+phase ‘reformulate the problem’). Three guidelines for the specification of
+such rules of thumb are:
+1. Provide only rules of thumb not yet known by the learners and limit
+them to those rules of thumb necessary for performing the most impor-
+tant tasks.
+2. Formulate rules of thumb in a readily understandable way for learners
+and use the imperative to make clear that they are directions for desired
+actions.
+3. Make the text as specific as possible, but at the same time remain general
+enough to ensure the appropriateness of the rules of thumb for all situ-
+ations to which they apply.
+8.2  Analyzing Intuitive Cognitive Strategies
+The Ten Steps focuses on the analysis of effective cognitive strategies in
+SAPs. This is a rational analysis because it describes how the tasks should be
+performed. In addition to this, the designer may analyze which cognitive
+strategies are currently being used by the target learners. This is an empirical
+analysis because it describes how the tasks are actually performed. There may
+be large differences between SAPs which describe an effective approach as
+applied by competent task performers and intuitive or naïve cognitive strate-
+gies initially used by learners and identified in an empirical analysis.
+A common intuitive strategy for solving design problems, for example, is
+to follow a top-down depth-first approach. When novice researchers write
+a scientific article or when novice computer programmers write a com-
+puter program, they typically decompose the problem into subproblems that
+are dealt with in separate sections or subroutines. The detailed solution is
+then fully implemented for each subproblem before continuing with the
+next subproblem. In the two problems just presented, the complete text
+is written for one section (e.g., the introduction) or the full programming
+code is developed for one subroutine. As a result, novices easily lose track
+of the relationships between sections or subroutines (e.g., that the variables
+measured in the methods section must also be introduced in the theoreti-
+cal introduction) and spend large amounts of time linking pieces of text or
+code, repairing suboptimal texts or codes, and rewriting pieces of text or
+code afterwards. Experts, on the other hand, follow a top-down breadth-first
+approach. They decompose the problem into subproblems (sections, sub-
+routines), then decompose all subproblems into sub-subproblems, and so
+forth until the final solution is specified at the text or code level. Developing
+extensive and detailed outlines generates the solution in its full breadth.

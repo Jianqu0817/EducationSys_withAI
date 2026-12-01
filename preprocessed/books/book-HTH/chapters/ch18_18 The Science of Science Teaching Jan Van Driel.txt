@@ -1,0 +1,358 @@
+18   The Science of Science Teaching
+197
+DOI: 10.4324/9781003228165-22
+THE SCIENCE OF SCIENCE
+TEACHING
+JAN VAN DRIEL AND COLLEAGUES ON SCIENCE PCK
+18
+
+198
+4
+Pedagogical Content Knowledge
+18
+THE SCIENCE OF SCIENCE
+TEACHING
+ARTICLE
+Developing science teachers’ pedagogical content
+knowledge1
+QUOTE
+“As a consequence of this emphasis on general aspects of PCK, the
+explicit attention for science teachers’ knowledge and beliefs with
+respect to the teaching of specific topics is still marginal.”2
+Why You Should Read This Article
+If we were to pick a physical object that typifies how science is and has
+been taught it would probably be a pendulum. Of all school subjects,
+science possibly has the longest and most transitional history of
+approaches, swinging from lab apprenticeship to rote memorisation
+to a combination of labs and classroom work (and the fight between
+lab-classroom vs. classroom-lab) to discovery learning back to didactic
+instruction and then to constructivist enquiry. . . . Along with reading
+and mathematics, science forms the top-three of hotly debated school
+subjects in relation to its pedagogy. While it didn’t begin then, a key
+moment in our thinking about how to teach science occurred in 1957
+when the Soviet Union launched Sputnik 1, the world’s first artificial
+satellite. The Americans, to put it mildly, completely flipped out. There
+was now a “space gap” and the U.S. determined that this needed to be
+rectified as quickly as possible.3 To do this, they needed lots of new
+scientists and engineers and it was the job of schools to deliver them as
+quickly as possible. The knee-jerk reaction, which by the way sounded
+plausible at the time, was to look at how scientists do science and use this
+as template for how to teach and train new scientists. The reasoning was
+that the essence of the natural sciences is doing, experimenting, and
+1
+
+VAN DRIEL, J. H., VERLOOP, N., & DE VOS, W. (1998). DEVELOPING SCIENCE TEACHERS” PEDAGOGICAL
+CONTENT KNOWLEDGE. JOURNAL OF RESEARCH IN SCIENCE TEACHING, 35, 673–695.
+2
+IBID., P. 680.
+3
+
+FUN FACT: THIS ALSO LED TO THE ESTABLISHMENT OF ADVANCED RESEARCH PROJECTS AGENCY
+(ARPA, LATER DARPA) IN FEBRUARY 1958. ONE OF THE PROJECTS WAS DARPANET, THE FORERUNNER
+OF THE INTERNET!
+
+199
+18   The Science of Science Teaching
+inquiring. In those domains, scientists gain new knowledge by
+experimenting (both via physical- and thought experiments) and, thus,
+discovering new phenomena. This expert-approach quickly became the
+blueprint for teaching science. The problem here is that while scientists
+are doing science, learners are learning science and that learners
+should be aided in this learning through the application of an effective
+pedagogy and good instructional design. This means we should not use
+the epistemology of the scientist as pedagogy for the learner. Two ways
+of saying this are as follows: The science of learning and the learning
+of science are radically different but need to also work together and to
+become an expert scientist, don’t do what expert scientists do.
+We had a hard time here choosing between Jan van Driel, Nico Verloop,
+and Wobbe de Vos’ article on Developing Science Teachers’ Pedagogical
+Content Knowledge (1998) and Richard White and Richard Tisher’s (1986)
+chapter Research on Natural Sciences in the Handbook of Research on
+Teaching 3rd edition (1986). While van Driel et al. specifically discuss
+the concept of PCK within the context of science teaching, White and
+Tisher didn’t specifically discuss how to teach science but rather what
+research said about what’s needed to teach science well. After much soul-
+searching we chose the former, but definitely recommend everyone read
+the latter!
+Abstract of the Article
+This article discusses the concept of pedagogical content knowledge
+(PCK) within the context of science teaching. First, an attempt is made
+to define this concept within the tradition of research on teachers’ craft
+knowledge and to identify possible purposes of research on PCK. From
+this point of view, recent research on science teaching is investigated. This
+investigation identifies teaching experience as the major source of PCK,
+whereas adequate subject-matter knowledge appears to be a prerequisite.
+Finally, an empirical study is presented which focuses on PCK with
+respect to a specific topic – that is, chemical equilibrium. The effects on
+teachers’ PCK of participation in an in-service workshop and conducting
+an experimental course in classroom practice are reported. This leads to
+the identification of elements of PCK teachers can use to promote student
+understanding. It is concluded that research on topic-related PCK may
+complement research on student learning of specific topics.
+The Article
+Van Driel, Verloop, and de Vos’ article revolves around the question of
+to what extent PCK can been seen as “a valuable concept within the field
+of research on science teaching” (p. 673). They begin with a discussion
+
+200
+4
+Pedagogical Content Knowledge
+of what they call teachers’ craft knowledge which they see as “integrated
+knowledge which represents teachers’ accumulated wisdom with
+respect to their teaching practice. As this knowledge guides the teachers’
+actions in practice, it encompasses teachers’ knowledge and beliefs with
+respect to various aspects such as pedagogy, students, subject matter,
+and the curriculum” (p. 674). It’s neither about idiosyncratic examples
+of individual behaviour or a prescriptive knowledge base of teaching
+behaviour but rather to look at common patterns in craft knowledge to
+ultimately develop what Grimmett and MacKinnon (1992, in this article)
+call a “framework for helping prospective and experienced teachers
+develop their repertoire of responses, understandings, and magical
+tricks” (p. 674).
+Van Driel and colleagues see PCK as a specific type of teachers’
+craft knowledge where subject matter knowledge is transformed
+“so that it can be used effectively and flexibly in the communication
+process between teachers and learners during classroom practice”
+(p. 675). This could come from teachers’ own teaching practice
+from analysing problems they’ve had in their teaching and from
+in-service courses on student conceptions. This can be knowledge
+of (1) strategies and representations for teaching particular topics,
+(2) students’ understanding, conceptions, and misconceptions of these
+topics (see also Chapters 2 and 16; Lee Shulman), (3) the purposes for
+teaching particular topics, and (4) curriculum materials available for
+teaching. As such when teaching, their actions are determined primarily
+by their PCK.
+Transformation
+of subject matter
+knowledge
+NOTE HERE that they exclude pre-service instruction, and
+explicitly state that “PCK is developed through an integrative
+process rooted in classroom practice, implying that prospective
+or beginning teachers usually have little or no PCK at their
+disposal. This supports our view that PCK is indeed a specific
+type of teachers’ craft knowledge” (p. 677).
+They then discuss science teacher’s craft knowledge as being
+determined by teachers’ conceptions of the
+
+Q Nature of science – Science is dynamic and constantly in flux. What
+may have been “true” yesterday may be questioned today and be either
+amended or discarded tomorrow. This, unfortunately, isn’t always
+Nature of science
+Teachers’ craft
+knowledge
+
+201
+18   The Science of Science Teaching
+reflected in school or university curricula where it’s often taught as a
+series of truths and rules. Possibly as a result of this, science teachers
+appear to “possess limited knowledge of the history and philosophy of
+science’ and, thus, “hold inadequate or naive conceptions of the nature
+of science” along with “positivist views, believing that the substantive
+content of science is fixed and unchangeable rather than tentative”
+(p. 678).
+
+Q Teaching and learning of science – When the article was written (1998),
+in-service and pre-service teacher training programmes focussed
+teachers’ conceptions of teaching and learning in science, firmly rooted
+in a constructivist epistemology emphasising conceptual change
+which proved to be problematic as teachers’ positivist belief structures
+or their commitment to the existing curriculum appeared to hinder
+implementation.
+
+Q Relations between the two – Here we see a large difference between
+experienced and beginning teachers. Experienced teachers have a
+conceptual framework where their knowledge and beliefs about
+science, subject matter, teaching and learning, and students are
+coherently interrelated and are consistent with their teaching
+behaviour. Beginning teachers, on the other hand, don’t have this
+framework. They experience conflicts between their personal views of
+science and science teaching and their own actual classroom practice.
+The article then transitions from a discussion of teachers’ craft
+knowledge to their PCK in science. They note that when teaching
+unfamiliar topics, less-experienced teachers (1) are unaware of potential
+problems that students may incur and of their specific preconceptions
+(or to say this another way: not only don’t they know what they don’t
+know, but they also don’t know what their students don’t know!),
+(2) have problems choosing appropriate representations of subject
+matter to explain or illustrate concepts, (3) themselves tend to have
+more misconceptions about the topic in question, and (4) talk longer
+and more often limit themselves to posing questions of low cognitive
+level. Experienced teachers, on the other hand, “when teaching a topic
+out of their area of certification, seem to be sustained by their wealth
+of general pedagogical knowledge, while their PCK is limited” and
+“quickly learn the new content as well as adequate content-specific
+instructional strategies, while relying on their knowledge of general
+pedagogy” (p. 679). In other words, citing Sanders et al. (1993, p. 733)
+their general “pedagogical knowledge provides them with a framework
+for teaching that is filled in by content knowledge and pedagogical
+content knowledge . . . when teachers taught within and outside their
+science area”.
+Teaching and
+learning of science
+Problems of
+less-experienced
+teachers
+
+202
+4
+Pedagogical Content Knowledge
+Sobering, as far as what can and/or has been achieved in teacher
+training institutions (i.e., in pre-service teacher training) is their
+conclusion that knowledge of instructional strategies to teach their
+subject comes from the beginning teachers’ experiences as learners
+themselves and as teacher or teaching assistants, and not from their
+training. According to them, it’s not really realistic to expect them to
+have readily accessible subject-matter knowledge that’s translatable into
+classroom practice until they’ve gained adequate teaching experience
+and have mastered basic (i.e., generic) classroom skills. The changes in
+both teachers’ pedagogical knowledge and the subject-matter domain
+which are necessary to become good science teachers take place as a
+result of teaching experiences and, consequentially, preservice teachers
+don’t (or possibly can’t) integrate these domains. Van Driel et al.
+conclude that “with the benefit of experience and continual use of one’s
+subject matter structure for purposes of teaching, the division between
+pedagogical knowledge and subject matter knowledge may become
+blurred. Thus, the development of PCK may be postponed until teachers
+reach this stage” (p. 681). Or to say it another way, PCK is best developed
+when the teacher has a sufficient basis in both the subject matter itself
+and the general theories of teaching. Good coaching in the first years of
+teaching could help bridge this gap.
+PCK comes
+after domain
+knowledge and
+general pedagogic
+knowledge
+EXPERIENCED TEACHERS VS. EXPERT TEACHERS
+JOHN HATTIE (2003), in discussing the difference between
+experienced and expert teachers, noted that expert teachers:
+
+Q have deep conceptual representations of the learning content,
+the teaching of that content, and how learners learn. As a result
+of this, their knowledge is better organised, they’re better at
+seeing and explaining connections between (new) content and
+learners’ prior knowledge, are able to connect learning content
+to other topics in the curriculum, and so forth;
+
+Q set challenging goals for learners and give them difficult tasks; and
+
+Q are better at monitoring problems from learners and give the
+learners more relevant and useful feedback.
+The second and third characteristics of expert teachers
+are very close to what can be considered to be PCK: setting
+goals, designing tasks, monitoring the learning process, and giving
+feedback. These things are only possible if the first characteristic
+is the case.
+Experienced
+teachers vs. Expert
+teachers
+
+203
+18   The Science of Science Teaching
+The authors conclude with a description of their own empirical study
+on teachers’ PCK of a specific topic (i.e., chemical equilibrium) in the
+context of an “educational innovation” [our quotes] to promote conceptual
+change among students. They designed an experimental course for
+upper-secondary/high school students on chemical equilibrium for
+realising student conceptual change and implemented an in-service
+workshop for chemistry teachers to help them teach it. The results
+showed that, though the teachers were experienced, they
+lacked theoretical arguments to promote student understand­
+ing . . . [admitting] that their usual arguments are weak and not
+very convincing . . . [and that] the best they felt they could do was to
+demonstrate the dynamic equilibrium conception with the help of
+metaphors or analogies. In their eyes, the status quo isn’t adequate.
+(p. 686)
+Teachers’ need to supplement their subject-matter knowledge “by
+studying the structure and evolution of students’ ideas about particular
+topics” and that “teacher training programs should provide opportunities
+to use PCK in teaching situations and to reflect on these practical
+experiences” (p. 690). They go so far as to suggest teacher-training
+programmes include
+a course on topic-related PCK [that] includes activities which invite
+teachers to (a) critically review schoolbooks, (b) perform scientific
+experiments, and (c) study authentic student responses. Through
+specific assignments and discussions, participants may be stimulated
+to integrate these activities and to reflect on both academic subject
+matter and on classroom practice. In this way, participants’ PCK may
+be improved. (p. 691)
+Conclusions
+Teachers’ craft knowledge comprises a framework which integrates
+the teachers’ knowledge and beliefs about teaching and learning
+science, the nature of science, the subject matter, and students. Their
+conceptions about what teaching and learning science is are rather stable
+(i.e., positivist, constant) and are often formed in the time that they
+themselves were students. This exerts a major influence on their teaching
+practice.
+Studies on science teachers’ PCK indicate that a thorough coherent
+understanding of subject matter acting together with teaching
+experience are necessary but not sufficient for PCK development.
+What teacher-
+training programmes
+need
+
+204
+4
+Pedagogical Content Knowledge
+Even experienced teachers need in-service training around specific
+topics to develop PCK. This explains why future or beginning science
+teachers who may have the necessary subject-matter knowledge but
+who miss experience teaching that topic exhibit little to no PCK.
+Unfortunately, teacher training programs – at least when the article was
+published – seemed primarily to concentrate on general pedagogical
+knowledge and/or subject-matter knowledge and, thus, usually don’t
+exert a major influence on the development of science teachers’ PCK (see
+also Chapter 30 of this book).
+Takeaways
+
+Q The science of learning and the learning of science are radically
+different but need to also work together.
+
+Q PCK doesn’t come easy or quickly.
+
+Q General pedagogical knowledge functions as a supporting framework
+for the development of PCK.
+
+Q Familiarity with specific topics in combination with teaching
+experience therein positively contributes to PCK.
+
+Q Experienced science teachers’ PCK may differ considerably, even when
+their subject-matter knowledge is similar and when they teach the
+same curriculum.
+
+Q Preservice teacher training isn’t effective for helping prospective
+teachers gain the PCK they need to teach their subject properly.
+
+Q PCK is best developed when the teacher has a sufficient basis in both
+the subject matter itself and the general theories of teaching.
+References
+GRIMMETT, P., & MACKINNON, A. (1992). CRAFT KNOWLEDGE AND THE EDUCATION OF
+TEACHERS. IN G. GRANT (ED.), REVIEW OF RESEARCH IN EDUCATION (VOL. 18, PP. 385–456). AMERICAN
+EDUCATIONAL RESEARCH ASSOCIATION.
+HATTIE, J. A. C. (2003, OCTOBER). TEACHERS MAKE A DIFFERENCE: WHAT IS THE RESEARCH EVIDENCE?
+PAPER PRESENTED AT THE BUILDING TEACHER QUALITY: WHAT DOES THE RESEARCH TELL US
+ACER RESEARCH CONFERENCE, MELBOURNE, AUSTRALIA. AVAILABLE VIA HTTP://RESEARCH.ACER.
+EDU.AU/RESEARCH_CONFERENCE_2003/4.
+SANDERS, L. R., BORKO, H., & LOCKARD, J. D. (1993). SECONDARY SCIENCE TEACHERS’
+KNOWLEDGE BASE WHEN TEACHING SCIENCE COURSES IN AND OUT OF THEIR AREA OF
+CERTIFICATION. JOURNAL OF RESEARCH IN SCIENCE TEACHING, 3, 723–736.
+VAN DRIEL, J. H., VERLOOP, N., & DE VOS, W. (1998). DEVELOPING SCIENCE TEACHERS’
+PEDAGOGICAL CONTENT KNOWLEDGE. JOURNAL OF RESEARCH IN SCIENCE TEACHING, 35, 673–695.
+
+205
+18   The Science of Science Teaching
+Suggested Readings and Links
+KIND, V. (2009). PEDAGOGICAL CONTENT KNOWLEDGE IN SCIENCE
+EDUCATION: POTENTIAL AND PERSPECTIVES FOR PROGRESS. STUDIES IN
+SCIENCE EDUCATION, 45(2), 169–204.
+WHITE, R. T., & TISHER, R. P. (1986). RESEARCH ON NATURAL SCIENCES.
+IN M. C. WITTROCK (ED.), HANDBOOK OF RESEARCH ON TEACHING (3RD ED.,
+PP. 874–905). MACMILLAN.
+VIDEOS
+PRESENTATION BY JAN VAN DRIEL AT THE PCK SUMMIT
+AVAILABLE VIA WWW.YOUTUBE.COM/USER/BSCSVIDEOS
+WEBSITES
+PEDAGOGICAL CONTENT KNOWLEDGE IN SCIENCE TEACHING FROM THE
+SOURCEBOOK FOR TEACHING SCIENCE.
+INCLUDES A BIBLIOGRAPHY ON PCK, A BIBLIOGRAPHY ON PCK IN SCIENCE,
+AND FRAMEWORKS FOR REPRESENTING SCIENCE TEACHERS’ PCK
+AVAILABLE VIA WWW.CSUN.EDU/SCIENCE/REF/PEDAGOGY/PCK/

@@ -1,0 +1,1443 @@
+{
+ "4110653_19": {
+  "c_id": "4110653_19",
+  "lesson_topic": "3.6D.Decomposing Figures",
+  "c_h": [
+   {
+    "id": 19,
+    "text": "Sounds great.",
+    "time": "16:19",
+    "user": "tutor"
+   },
+   {
+    "id": 20,
+    "text": "Use the area formula to find the area of the current patio.",
+    "time": "16:25",
+    "user": "tutor"
+   },
+   {
+    "id": 21,
+    "text": "What is the area of the pink rectangle?",
+    "time": "16:37",
+    "user": "tutor"
+   },
+   {
+    "id": 22,
+    "text": "4 m",
+    "time": "17:13",
+    "user": "student"
+   }
+  ],
+  "c_r": [
+   {
+    "id": 23,
+    "text": "That's incorrect.",
+    "time": "17:51",
+    "user": "tutor"
+   },
+   {
+    "id": 24,
+    "text": "We have to multiply the 4 and 3.",
+    "time": "18:39",
+    "user": "tutor"
+   }
+  ],
+  "c_r_": [
+   {
+    "user": "tutor",
+    "text": "Hm, not quite",
+    "is_revised": true
+   },
+   {
+    "user": "tutor",
+    "text": "To get the area of a rectangle, we need to multiply the length and the width together. 4m is the length, could you tell me what the width is?",
+    "is_revised": true
+   }
+  ],
+  "c_revision": [
+   {
+    "user": "tutor",
+    "text": "Hm, not quite",
+    "is_revised": true
+   },
+   {
+    "user": "tutor",
+    "text": "To get the area of a rectangle, we need to multiply the length and the width together. 4m is the length, could you tell me what the width is?",
+    "is_revised": true
+   },
+   {
+    "user": "student",
+    "text": "3 m",
+    "is_revised": true
+   },
+   {
+    "user": "tutor",
+    "text": "That's right! Please multiply them together and let me know what you get",
+    "is_revised": true
+   },
+   {
+    "user": "student",
+    "text": "12",
+    "is_revised": true
+   },
+   {
+    "user": "tutor",
+    "text": "Well done! The area of the patio is 12 square meters",
+    "is_revised": true
+   }
+  ],
+  "e": "guess",
+  "z_what": "explain_concept",
+  "z_why": "clarify_misunderstanding"
+ },
+ "2927839_43": {
+  "c_id": "2927839_43",
+  "lesson_topic": "5.2B.Comparing Decimal Numbers (Review) - 1",
+  "c_h": [
+   {
+    "id": 43,
+    "text": "Sounds good.",
+    "time": "18:40",
+    "user": "tutor"
+   },
+   {
+    "id": 44,
+    "text": "This is our next question.",
+    "time": "18:57",
+    "user": "tutor"
+   },
+   {
+    "id": 45,
+    "text": "Would you like to give it a try?",
+    "time": "19:19",
+    "user": "tutor"
+   },
+   {
+    "id": 46,
+    "text": "0.231",
+    "time": "19:33",
+    "user": "student"
+   }
+  ],
+  "c_r": [
+   {
+    "id": 47,
+    "text": "Try to recheck your answer, [STUDENT].",
+    "time": "19:48",
+    "user": "tutor"
+   }
+  ],
+  "c_r_": [
+   {
+    "user": "tutor",
+    "text": "Great try! Can you explain how you got your answer?",
+    "is_revised": true
+   }
+  ],
+  "c_revision": [
+   {
+    "user": "tutor",
+    "text": "Great try! Can you explain how you got your answer?",
+    "is_revised": true
+   },
+   {
+    "user": "student",
+    "text": "Well i thought it was bigger because the 2 is bigger than 1",
+    "is_revised": true
+   },
+   {
+    "user": "tutor",
+    "text": "Ok great start! We want to look at the place value. Since the 1 is to the left of the decimal, it is larger.",
+    "is_revised": true
+   }
+  ],
+  "e": "diagnose",
+  "z_what": "ask_question",
+  "z_why": "diagnose_mistake"
+ },
+ "4293213_83": {
+  "c_id": "4293213_83",
+  "lesson_topic": "4.7A.Measuring Angles",
+  "c_h": [
+   {
+    "id": 83,
+    "text": "Keep going.",
+    "time": "33:30",
+    "user": "tutor"
+   },
+   {
+    "id": 84,
+    "text": "Keep up the good work.",
+    "time": "34:08",
+    "user": "tutor"
+   },
+   {
+    "id": 85,
+    "text": "What is your final answer?",
+    "time": "34:40",
+    "user": "tutor"
+   },
+   {
+    "id": 86,
+    "text": "85",
+    "time": "35:30",
+    "user": "student"
+   }
+  ],
+  "c_r": [
+   {
+    "id": 87,
+    "text": "Please recheck your answer.",
+    "time": "36:04",
+    "user": "tutor"
+   },
+   {
+    "id": 88,
+    "text": "Is this your final answer?",
+    "time": "37:04",
+    "user": "tutor"
+   }
+  ],
+  "c_r_": [
+   {
+    "user": "tutor",
+    "text": "Remember there are two ways to read the protractor, are you sure you used the right set of numbers?",
+    "is_revised": true
+   }
+  ],
+  "c_revision": [
+   {
+    "user": "tutor",
+    "text": "Remember there are two ways to read the protractor, are you sure you used the right set of numbers?",
+    "is_revised": true
+   },
+   {
+    "user": "student",
+    "text": "oh it's 95",
+    "is_revised": true
+   },
+   {
+    "user": "tutor",
+    "text": "Yes great job finding your mistake!",
+    "is_revised": true
+   }
+  ],
+  "e": "diagnose",
+  "z_what": "provide_hint",
+  "z_why": "hint_mistake"
+ },
+ "4054798_68": {
+  "c_id": "4054798_68",
+  "lesson_topic": "5.2A.Comparing Decimals",
+  "c_h": [
+   {
+    "id": 68,
+    "text": "Since 16.50 and 12.95 have less than 2 tens, we know that they are both less than 20.",
+    "time": "33:58",
+    "user": "tutor"
+   },
+   {
+    "id": 69,
+    "text": "Hence Marty saved less than his goal in May and July.",
+    "time": "34:49",
+    "user": "tutor"
+   },
+   {
+    "id": 70,
+    "text": "Do you understand what I did?",
+    "time": "35:05",
+    "user": "tutor"
+   },
+   {
+    "id": 71,
+    "text": "a little bit",
+    "time": "35:18",
+    "user": "student"
+   }
+  ],
+  "c_r": [
+   {
+    "id": 72,
+    "text": "Do you mind explaining which part you are not quite understanding?",
+    "time": "36:07",
+    "user": "tutor"
+   },
+   {
+    "id": 73,
+    "text": "Please reply through the chatbox.",
+    "time": "37:05",
+    "user": "tutor"
+   }
+  ],
+  "c_r_": [
+   {
+    "user": "tutor",
+    "text": "Let's try another problem. Let's say Marty is trying to save more than $40. If he saved $32.45, did he meet his goal?",
+    "is_revised": true
+   }
+  ],
+  "c_revision": [
+   {
+    "user": "tutor",
+    "text": "Let's try another problem. Let's say Marty is trying to save more than $40. If he saved $32.45, did he meet his goal?",
+    "is_revised": true
+   },
+   {
+    "user": "student",
+    "text": "no? because 3 is less than 4?",
+    "is_revised": true
+   },
+   {
+    "user": "tutor",
+    "text": "Correct!",
+    "is_revised": true
+   }
+  ],
+  "e": "guess",
+  "z_what": "provide_similar_problem",
+  "z_why": "support_thinking"
+ },
+ "6142712_45": {
+  "c_id": "6142712_45",
+  "lesson_topic": "5.1A.Multiplying Whole Numbers",
+  "c_h": [
+   {
+    "id": 45,
+    "text": "yay",
+    "time": "09:55",
+    "user": "student"
+   },
+   {
+    "id": 46,
+    "text": "Next, we have to find the value of 6 times 9 + 2.",
+    "time": "10:11",
+    "user": "tutor"
+   },
+   {
+    "id": 47,
+    "text": "What is the value of 6 times 9 + 2?",
+    "time": "10:21",
+    "user": "tutor"
+   },
+   {
+    "id": 48,
+    "text": "99",
+    "time": "10:50",
+    "user": "student"
+   }
+  ],
+  "c_r": [
+   {
+    "id": 49,
+    "text": "Very good try.",
+    "time": "11:04",
+    "user": "tutor"
+   },
+   {
+    "id": 50,
+    "text": "Try to recheck your answer once again.",
+    "time": "11:12",
+    "user": "tutor"
+   }
+  ],
+  "c_r_": [
+   {
+    "user": "tutor",
+    "text": "Can you explain your steps that got you that answer?",
+    "is_revised": true
+   }
+  ],
+  "c_revision": [
+   {
+    "user": "tutor",
+    "text": "Can you explain your steps that got you that answer?",
+    "is_revised": true
+   },
+   {
+    "user": "student",
+    "text": "I guessed",
+    "is_revised": true
+   },
+   {
+    "user": "tutor",
+    "text": "This topic might be tough, but if you try, I can help figure out where you are misunderstanding. If you guess, it's tough for me to help you understand",
+    "is_revised": true
+   }
+  ],
+  "e": "guess",
+  "z_what": "ask_question",
+  "z_why": "motivate_student"
+ },
+ "2949283_58": {
+  "c_id": "2949283_58",
+  "lesson_topic": "3.3F.Understanding Equivalent Fractions",
+  "c_h": [
+   {
+    "id": 58,
+    "text": "ohhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhhh  now i get it",
+    "time": "38:39",
+    "user": "student"
+   },
+   {
+    "id": 59,
+    "text": "Based on these models, 1/4 = 2/8.",
+    "time": "38:57",
+    "user": "tutor"
+   },
+   {
+    "id": 60,
+    "text": "Do you understand what I did?",
+    "time": "39:01",
+    "user": "tutor"
+   },
+   {
+    "id": 61,
+    "text": "seeeeee",
+    "time": "39:11",
+    "user": "student"
+   }
+  ],
+  "c_r": [
+   {
+    "id": 62,
+    "text": "+1 point for your effort!",
+    "time": "39:40",
+    "user": "tutor"
+   }
+  ],
+  "c_r_": [
+   {
+    "user": "tutor",
+    "text": "Great - let's try another problem. Can you reduce 3/15 to an equivalent fraction?",
+    "is_revised": true
+   }
+  ],
+  "c_revision": [
+   {
+    "user": "tutor",
+    "text": "Great - let's try another problem. Can you reduce 3/15 to an equivalent fraction?",
+    "is_revised": true
+   },
+   {
+    "user": "student",
+    "text": "1/5",
+    "is_revised": true
+   },
+   {
+    "user": "tutor",
+    "text": "Great!",
+    "is_revised": true
+   }
+  ],
+  "e": "imprecise",
+  "z_what": "provide_similar_problem",
+  "z_why": "motivate_student"
+ },
+ "6166030_45": {
+  "c_id": "6166030_45",
+  "lesson_topic": "5.6B.Using the Volume Formula",
+  "c_h": [
+   {
+    "id": 45,
+    "text": "ok",
+    "time": "15:46",
+    "user": "student"
+   },
+   {
+    "id": 46,
+    "text": "The length is 7 units.",
+    "time": "15:50",
+    "user": "tutor"
+   },
+   {
+    "id": 47,
+    "text": "What is the volume formula?",
+    "time": "16:11",
+    "user": "tutor"
+   },
+   {
+    "id": 48,
+    "text": "the volume is 14",
+    "time": "16:48",
+    "user": "student"
+   }
+  ],
+  "c_r": [
+   {
+    "id": 49,
+    "text": "Your answer is incorrect.",
+    "time": "17:05",
+    "user": "tutor"
+   },
+   {
+    "id": 50,
+    "text": "The volume is 70 cubic units.",
+    "time": "18:10",
+    "user": "tutor"
+   },
+   {
+    "id": 51,
+    "text": "Does the step make sense?",
+    "time": "18:27",
+    "user": "tutor"
+   }
+  ],
+  "c_r_": [
+   {
+    "user": "tutor",
+    "text": "Hm, not quite. Could you tell me how you got 14?",
+    "is_revised": true
+   }
+  ],
+  "c_revision": [
+   {
+    "user": "tutor",
+    "text": "Hm, not quite. Could you tell me how you got 14?",
+    "is_revised": true
+   },
+   {
+    "user": "student",
+    "text": "I multiplied the length and width",
+    "is_revised": true
+   },
+   {
+    "user": "tutor",
+    "text": "You're close! We also need to multiply the height to find volume",
+    "is_revised": true
+   }
+  ],
+  "e": "right-idea",
+  "z_what": "ask_question",
+  "z_why": "diagnose_mistake"
+ },
+ "2927490_31": {
+  "c_id": "2927490_31",
+  "lesson_topic": "4.5C.Perimeter",
+  "c_h": [
+   {
+    "id": 31,
+    "text": "First, we need to identify the given figure shape.",
+    "time": "07:51",
+    "user": "tutor"
+   },
+   {
+    "id": 32,
+    "text": "ok",
+    "time": "08:03",
+    "user": "student"
+   },
+   {
+    "id": 33,
+    "text": "Which shape is given in this question?",
+    "time": "08:06",
+    "user": "tutor"
+   },
+   {
+    "id": 34,
+    "text": "squre",
+    "time": "08:50",
+    "user": "student"
+   }
+  ],
+  "c_r": [
+   {
+    "id": 35,
+    "text": "That was a good try.",
+    "time": "09:06",
+    "user": "tutor"
+   },
+   {
+    "id": 36,
+    "text": "Go through the question once.",
+    "time": "09:23",
+    "user": "tutor"
+   },
+   {
+    "id": 37,
+    "text": "In this question, given by the information is the rectangular garden.",
+    "time": "09:57",
+    "user": "tutor"
+   }
+  ],
+  "c_r_": [
+   {
+    "user": "tutor",
+    "text": "A square has all equal sides and angles. Does this shape have all equal sides?",
+    "is_revised": true
+   }
+  ],
+  "c_revision": [
+   {
+    "user": "tutor",
+    "text": "A square has all equal sides and angles. Does this shape have all equal sides?",
+    "is_revised": true
+   },
+   {
+    "user": "student",
+    "text": "No",
+    "is_revised": true
+   },
+   {
+    "user": "tutor",
+    "text": "So, this shape is not a square. What other shape could this figure be?",
+    "is_revised": true
+   }
+  ],
+  "e": "diagnose",
+  "z_what": "ask_question",
+  "z_why": "explain_mistake"
+ },
+ "4110653_56": {
+  "c_id": "4110653_56",
+  "lesson_topic": "3.6D.Decomposing Figures",
+  "c_h": [
+   {
+    "id": 56,
+    "text": "What is the area of the bottom rectangle?",
+    "time": "32:05",
+    "user": "tutor"
+   },
+   {
+    "id": 57,
+    "text": "That's correct.",
+    "time": "34:46",
+    "user": "tutor"
+   },
+   {
+    "id": 58,
+    "text": "What is the area of the top rectangle?",
+    "time": "35:14",
+    "user": "tutor"
+   },
+   {
+    "id": 59,
+    "text": "es 50",
+    "time": "36:08",
+    "user": "student"
+   }
+  ],
+  "c_r": [
+   {
+    "id": 60,
+    "text": "You got it incorrect answer.",
+    "time": "36:38",
+    "user": "tutor"
+   },
+   {
+    "id": 61,
+    "text": "Let me show you.",
+    "time": "36:46",
+    "user": "tutor"
+   },
+   {
+    "id": 62,
+    "text": "The area of top rectangle is 10.",
+    "time": "38:20",
+    "user": "tutor"
+   },
+   {
+    "id": 63,
+    "text": "Add the areas of the two sections together.",
+    "time": "38:26",
+    "user": "tutor"
+   },
+   {
+    "id": 64,
+    "text": "The final answer is 45 square feet.",
+    "time": "38:44",
+    "user": "tutor"
+   },
+   {
+    "id": 65,
+    "text": "Did you understand?",
+    "time": "38:54",
+    "user": "tutor"
+   }
+  ],
+  "c_r_": [
+   {
+    "user": "tutor",
+    "text": "Ah, not quite. What is the length and the width of the top rectangle?",
+    "is_revised": true
+   }
+  ],
+  "c_revision": [
+   {
+    "user": "tutor",
+    "text": "Ah, not quite. What is the length and the width of the top rectangle?",
+    "is_revised": true
+   },
+   {
+    "user": "student",
+    "text": "2 and 5",
+    "is_revised": true
+   },
+   {
+    "user": "tutor",
+    "text": "Yes. Do you remember how to get the area of a rectangle?",
+    "is_revised": true
+   },
+   {
+    "user": "student",
+    "text": "we multiply",
+    "is_revised": true
+   },
+   {
+    "user": "tutor",
+    "text": "Yes, please multiply 2 x 5",
+    "is_revised": true
+   },
+   {
+    "user": "student",
+    "text": "10",
+    "is_revised": true
+   }
+  ],
+  "e": "right-idea",
+  "z_what": "provide_correction",
+  "z_why": "support_thinking"
+ },
+ "6137290_63": {
+  "c_id": "6137290_63",
+  "lesson_topic": "4.6A.Geometric Lines",
+  "c_h": [
+   {
+    "id": 63,
+    "text": "yes",
+    "time": "23:58",
+    "user": "student"
+   },
+   {
+    "id": 64,
+    "text": "Good job!",
+    "time": "24:14",
+    "user": "tutor"
+   },
+   {
+    "id": 65,
+    "text": "What is the answer?",
+    "time": "24:31",
+    "user": "tutor"
+   },
+   {
+    "id": 66,
+    "text": "the right i faster the the left",
+    "time": "24:47",
+    "user": "student"
+   }
+  ],
+  "c_r": [
+   {
+    "id": 67,
+    "text": "Plus one point for your effort, but the answer is a bit off.",
+    "time": "25:43",
+    "user": "tutor"
+   }
+  ],
+  "c_r_": [
+   {
+    "user": "tutor",
+    "text": "Let's try again.",
+    "is_revised": true
+   }
+  ],
+  "c_revision": [
+   {
+    "user": "tutor",
+    "text": "Let's try again.",
+    "is_revised": true
+   },
+   {
+    "user": "student",
+    "text": "okay. i'm not sure.",
+    "is_revised": true
+   },
+   {
+    "user": "tutor",
+    "text": "Let's review this problem again.",
+    "is_revised": true
+   }
+  ],
+  "e": "diagnose",
+  "z_what": "encourage_student",
+  "z_why": "motivate_student"
+ },
+ "2916421_82": {
+  "c_id": "2916421_82",
+  "lesson_topic": "5.3K.Decimal Numbers",
+  "c_h": [
+   {
+    "id": 82,
+    "text": "Here is your next question.",
+    "time": "38:26",
+    "user": "tutor"
+   },
+   {
+    "id": 83,
+    "text": "Go ahead.",
+    "time": "38:30",
+    "user": "tutor"
+   },
+   {
+    "id": 84,
+    "text": "Is that your final answer?",
+    "time": "40:48",
+    "user": "tutor"
+   },
+   {
+    "id": 85,
+    "text": "no mam",
+    "time": "41:16",
+    "user": "student"
+   }
+  ],
+  "c_r": [
+   {
+    "id": 86,
+    "text": "Please recheck your answer.",
+    "time": "41:25",
+    "user": "tutor"
+   }
+  ],
+  "c_r_": [
+   {
+    "user": "tutor",
+    "text": "Let's try another example. Put these number in order from greatest to least. {2.39, 2.91, 2.3, 2.01}",
+    "is_revised": true
+   }
+  ],
+  "c_revision": [
+   {
+    "user": "tutor",
+    "text": "Let's try another example. Put these number in order from greatest to least. {2.39, 2.91, 2.3, 2.01}",
+    "is_revised": true
+   },
+   {
+    "user": "student",
+    "text": "{2.91, 2.39, 2.3, 2.01}",
+    "is_revised": true
+   },
+   {
+    "user": "tutor",
+    "text": "Correct! Good job",
+    "is_revised": true
+   }
+  ],
+  "e": "diagnose",
+  "z_what": "provide_similar_problem",
+  "z_why": "understand_topic"
+ },
+ "4145096_55": {
+  "c_id": "4145096_55",
+  "lesson_topic": "5.2A.Place Value",
+  "c_h": [
+   {
+    "id": 55,
+    "text": "okay.",
+    "time": "36:38",
+    "user": "student"
+   },
+   {
+    "id": 56,
+    "text": "From the farthest right place value all the way up to the right of the 1, there are 4 jumps.  So, the exponent would be 10^4.",
+    "time": "37:04",
+    "user": "tutor"
+   },
+   {
+    "id": 57,
+    "text": "Did you get it?",
+    "time": "37:11",
+    "user": "tutor"
+   },
+   {
+    "id": 58,
+    "text": "yea kinda.",
+    "time": "37:41",
+    "user": "student"
+   }
+  ],
+  "c_r": [
+   {
+    "id": 59,
+    "text": "Do you mind explaining which part you do not quite understanding?",
+    "time": "38:05",
+    "user": "tutor"
+   }
+  ],
+  "c_r_": [
+   {
+    "user": "tutor",
+    "text": "Ah ok. Which part are you having trouble with?",
+    "is_revised": true
+   }
+  ],
+  "c_revision": [
+   {
+    "user": "tutor",
+    "text": "Ah ok. Which part are you having trouble with?",
+    "is_revised": true
+   },
+   {
+    "user": "student",
+    "text": "I thought the exponent was just the number on top, not the entire thing.",
+    "is_revised": true
+   },
+   {
+    "user": "tutor",
+    "text": "Oh shoot, you're right! I messed up earlier. The exponent is just the 4, not 10^4. Thank you for correcting me. +10^4 points for your brilliant effort!",
+    "is_revised": true
+   }
+  ],
+  "e": "The student has not made a mistake yet - in fact, I am pretty sure it was the tutor who made the mistake. The tutor said \"the exponent would be 10^4\", when I'm pretty sure the exponent is just 4. Maybe that's why the student only \"kinda\" gets it.",
+  "z_what": "provide_correction",
+  "z_why": "Provided a correction to the tutor's statement to not confuse the student."
+ },
+ "6383453_36": {
+  "c_id": "6383453_36",
+  "lesson_topic": "4.4G.Dividing with Remainders",
+  "c_h": [
+   {
+    "id": 36,
+    "text": "Consider the first digit in the given number.",
+    "time": "09:51",
+    "user": "tutor"
+   },
+   {
+    "id": 37,
+    "text": "How many times 4 go in 6?",
+    "time": "10:03",
+    "user": "tutor"
+   },
+   {
+    "id": 38,
+    "text": "Have you learned multiplication tables?",
+    "time": "10:25",
+    "user": "tutor"
+   },
+   {
+    "id": 39,
+    "text": "6",
+    "time": "10:37",
+    "user": "student"
+   }
+  ],
+  "c_r": [
+   {
+    "id": 40,
+    "text": "That was a good try, one point for trying.",
+    "time": "10:55",
+    "user": "tutor"
+   },
+   {
+    "id": 41,
+    "text": "Participation is the KEY ingredient for success in these tutoring sessions. The more effort you show, the more points I can add to your scoreboard.",
+    "time": "11:03",
+    "user": "tutor"
+   },
+   {
+    "id": 42,
+    "text": "I will write the table of 4 on the board.",
+    "time": "11:19",
+    "user": "tutor"
+   },
+   {
+    "id": 43,
+    "text": "Can you complete the answers for that?",
+    "time": "11:55",
+    "user": "tutor"
+   },
+   {
+    "id": 44,
+    "text": "What is 1*4?",
+    "time": "12:06",
+    "user": "tutor"
+   }
+  ],
+  "c_r_": [
+   {
+    "user": "tutor",
+    "text": "I can help you solve this problem. What if you had 6 apples, how many groups of 4 could you make?  ",
+    "is_revised": true
+   }
+  ],
+  "c_revision": [
+   {
+    "user": "tutor",
+    "text": "I can help you solve this problem. What if you had 6 apples, how many groups of 4 could you make?  ",
+    "is_revised": true
+   },
+   {
+    "user": "student",
+    "text": "1 group",
+    "is_revised": true
+   },
+   {
+    "user": "tutor",
+    "text": "Correct! There is one group and two single apples remaining. Good job.",
+    "is_revised": true
+   }
+  ],
+  "e": "guess",
+  "z_what": "provide_similar_problem",
+  "z_why": "understand_topic"
+ },
+ "4055603_31": {
+  "c_id": "4055603_31",
+  "lesson_topic": "3.2B.Multiples of Ten",
+  "c_h": [
+   {
+    "id": 31,
+    "text": "ok",
+    "time": "18:24",
+    "user": "student"
+   },
+   {
+    "id": 32,
+    "text": "Try to figure it out, and I can help you along the way.",
+    "time": "18:31",
+    "user": "tutor"
+   },
+   {
+    "id": 33,
+    "text": "What is the final answer?",
+    "time": "20:20",
+    "user": "tutor"
+   },
+   {
+    "id": 34,
+    "text": "90",
+    "time": "20:32",
+    "user": "student"
+   }
+  ],
+  "c_r": [
+   {
+    "id": 35,
+    "text": "That's incorrect.",
+    "time": "21:10",
+    "user": "tutor"
+   }
+  ],
+  "c_r_": [
+   {
+    "user": "tutor",
+    "text": "Good try! 90 is a multiple of 10. Can you provide another example of a number with a multiple of 10?",
+    "is_revised": true
+   }
+  ],
+  "c_revision": [
+   {
+    "user": "tutor",
+    "text": "Good try! 90 is a multiple of 10. Can you provide another example of a number with a multiple of 10?",
+    "is_revised": true
+   },
+   {
+    "user": "student",
+    "text": "50?",
+    "is_revised": true
+   },
+   {
+    "user": "tutor",
+    "text": "That is correct!",
+    "is_revised": true
+   }
+  ],
+  "e": "diagnose",
+  "z_what": "ask_question",
+  "z_why": "understand_topic"
+ },
+ "6207818_58": {
+  "c_id": "6207818_58",
+  "lesson_topic": "5.4G.Volume of Rectangular Prisms (Review) - 1",
+  "c_h": [
+   {
+    "id": 58,
+    "text": "It seems like we are running out of time.",
+    "time": "27:38",
+    "user": "tutor"
+   },
+   {
+    "id": 59,
+    "text": "oh ok",
+    "time": "27:45",
+    "user": "student"
+   },
+   {
+    "id": 60,
+    "text": "Do you have any questions regarding this topic?",
+    "time": "28:00",
+    "user": "tutor"
+   },
+   {
+    "id": 61,
+    "text": "no all good",
+    "time": "28:30",
+    "user": "student"
+   }
+  ],
+  "c_r": [
+   {
+    "id": 62,
+    "text": "Sounds good! Thank you for your efforts today!",
+    "time": "28:50",
+    "user": "tutor"
+   },
+   {
+    "id": 63,
+    "text": "Please fill in the feedback form as you leave.",
+    "time": "28:58",
+    "user": "tutor"
+   }
+  ],
+  "c_r_": [
+   {
+    "user": "tutor",
+    "text": "Ok great! Thank you for your effort today!",
+    "is_revised": true
+   }
+  ],
+  "c_revision": [
+   {
+    "user": "tutor",
+    "text": "Ok great! Thank you for your effort today!",
+    "is_revised": true
+   },
+   {
+    "user": "student",
+    "text": "thanks for your help!",
+    "is_revised": true
+   },
+   {
+    "user": "tutor",
+    "text": "Of course!",
+    "is_revised": true
+   }
+  ],
+  "e": "no error",
+  "z_what": "encourage_student",
+  "z_why": "motivate_student"
+ },
+ "6303295_3": {
+  "c_id": "6303295_3",
+  "lesson_topic": "Unknown",
+  "c_h": [
+   {
+    "id": 3,
+    "text": "Do you want me to end this sessiion?",
+    "time": "02:21",
+    "user": "tutor"
+   },
+   {
+    "id": 4,
+    "text": "yes",
+    "time": "02:31",
+    "user": "student"
+   },
+   {
+    "id": 5,
+    "text": "Before we end the session, is there anything else I can help you with?",
+    "time": "02:40",
+    "user": "tutor"
+   },
+   {
+    "id": 6,
+    "text": "no",
+    "time": "02:54",
+    "user": "student"
+   }
+  ],
+  "c_r": [
+   {
+    "id": 7,
+    "text": "Thank you for your efforts today! Please fill in the feedback form as you leave. See you next time ",
+    "time": "03:03",
+    "user": "tutor"
+   },
+   {
+    "id": 8,
+    "text": "Have a nice day.",
+    "time": "03:07",
+    "user": "tutor"
+   },
+   {
+    "id": 9,
+    "text": "Thank you.",
+    "time": "03:12",
+    "user": "tutor"
+   },
+   {
+    "id": 10,
+    "text": "Bye.",
+    "time": "03:14",
+    "user": "tutor"
+   }
+  ],
+  "c_r_": [
+   {
+    "user": "tutor",
+    "text": "ok great, have a great night!",
+    "is_revised": true
+   }
+  ],
+  "c_revision": [
+   {
+    "user": "tutor",
+    "text": "ok great, have a great night!",
+    "is_revised": true
+   },
+   {
+    "user": "student",
+    "text": "You too",
+    "is_revised": true
+   },
+   {
+    "user": "tutor",
+    "text": "Bye",
+    "is_revised": true
+   }
+  ],
+  "e": "End session",
+  "z_what": "End session",
+  "z_why": "End session"
+ },
+ "4136413_98": {
+  "c_id": "4136413_98",
+  "lesson_topic": "5.2B.Comparing Decimal Numbers",
+  "c_h": [
+   {
+    "id": 98,
+    "text": "Did you know the answer?",
+    "time": "50:11",
+    "user": "tutor"
+   },
+   {
+    "id": 99,
+    "text": "yes",
+    "time": "50:17",
+    "user": "student"
+   },
+   {
+    "id": 100,
+    "text": "What is your final answer?",
+    "time": "50:48",
+    "user": "tutor"
+   },
+   {
+    "id": 101,
+    "text": "19.80",
+    "time": "50:55",
+    "user": "student"
+   }
+  ],
+  "c_r": [
+   {
+    "id": 102,
+    "text": "But it looks like your answer is incorrect.",
+    "time": "51:14",
+    "user": "tutor"
+   },
+   {
+    "id": 103,
+    "text": "Plus 1 point for your great try.",
+    "time": "51:26",
+    "user": "tutor"
+   }
+  ],
+  "c_r_": [
+   {
+    "user": "tutor",
+    "text": "Ah, no not quite. This question is asking us to select the greatest decimal number out of all the options. ",
+    "is_revised": true
+   },
+   {
+    "user": "tutor",
+    "text": "Could you tell me why you picked 19.80 over 19.9?",
+    "is_revised": true
+   }
+  ],
+  "c_revision": [
+   {
+    "user": "tutor",
+    "text": "Ah, no not quite. This question is asking us to select the greatest decimal number out of all the options. ",
+    "is_revised": true
+   },
+   {
+    "user": "tutor",
+    "text": "Could you tell me why you picked 19.80 over 19.9?",
+    "is_revised": true
+   },
+   {
+    "user": "student",
+    "text": "80 is greater than 9",
+    "is_revised": true
+   },
+   {
+    "user": "tutor",
+    "text": "That's true, but remember we need to compare place values left to right. Notice how the value of 9 in the tenths place is greater than the value of 8 in the tenths place. Therefore 19.9 is greater than 19.80",
+    "is_revised": true
+   }
+  ],
+  "e": "guess",
+  "z_what": "ask_question",
+  "z_why": "diagnose_mistake"
+ },
+ "2961262_40": {
+  "c_id": "2961262_40",
+  "lesson_topic": "6.12C.Mean and Median",
+  "c_h": [
+   {
+    "id": 40,
+    "text": "108 students ÷ 4 classes = 27 students.",
+    "time": "16:06",
+    "user": "tutor"
+   },
+   {
+    "id": 41,
+    "text": "oh",
+    "time": "16:07",
+    "user": "student"
+   },
+   {
+    "id": 42,
+    "text": "Does the step make sense?",
+    "time": "16:18",
+    "user": "tutor"
+   },
+   {
+    "id": 43,
+    "text": "sorry & yes",
+    "time": "16:37",
+    "user": "student"
+   }
+  ],
+  "c_r": [
+   {
+    "id": 44,
+    "text": "+1 point for your effort.",
+    "time": "16:48",
+    "user": "tutor"
+   },
+   {
+    "id": 45,
+    "text": "Do you have any questions so far?",
+    "time": "17:02",
+    "user": "tutor"
+   }
+  ],
+  "c_r_": [
+   {
+    "user": "tutor",
+    "text": "Great! Could you try 96 ÷ 4 = ?",
+    "is_revised": true
+   }
+  ],
+  "c_revision": [
+   {
+    "user": "tutor",
+    "text": "Great! Could you try 96 ÷ 4 = ?",
+    "is_revised": true
+   },
+   {
+    "user": "student",
+    "text": "24",
+    "is_revised": true
+   },
+   {
+    "user": "tutor",
+    "text": "Yes, well done!",
+    "is_revised": true
+   }
+  ],
+  "e": "Student did not make a mistake",
+  "z_what": "ask_question",
+  "z_why": "Check whether the student really did understand as she said."
+ },
+ "6136394_57": {
+  "c_id": "6136394_57",
+  "lesson_topic": "5.4G.Volume of Rectangular Prisms",
+  "c_h": [
+   {
+    "id": 57,
+    "text": "ok",
+    "time": "23:21",
+    "user": "student"
+   },
+   {
+    "id": 58,
+    "text": "Keep going.",
+    "time": "25:03",
+    "user": "tutor"
+   },
+   {
+    "id": 59,
+    "text": "What is your final answer?",
+    "time": "25:34",
+    "user": "tutor"
+   },
+   {
+    "id": 60,
+    "text": "260",
+    "time": "25:44",
+    "user": "student"
+   }
+  ],
+  "c_r": [
+   {
+    "id": 61,
+    "text": "Please recheck your work.",
+    "time": "25:57",
+    "user": "tutor"
+   },
+   {
+    "id": 62,
+    "text": "You have got it correct now.",
+    "time": "27:15",
+    "user": "tutor"
+   },
+   {
+    "id": 63,
+    "text": "That was an impressive work on the whiteboard. Plus 1 point.",
+    "time": "27:33",
+    "user": "tutor"
+   },
+   {
+    "id": 64,
+    "text": "Try to solve this question.",
+    "time": "28:17",
+    "user": "tutor"
+   }
+  ],
+  "c_r_": [
+   {
+    "user": "tutor",
+    "text": "Not quite. The formula is w times h times l. What is the h?",
+    "is_revised": true
+   }
+  ],
+  "c_revision": [
+   {
+    "user": "tutor",
+    "text": "Not quite. The formula is w times h times l. What is the h?",
+    "is_revised": true
+   },
+   {
+    "user": "student",
+    "text": "3",
+    "is_revised": true
+   },
+   {
+    "user": "tutor",
+    "text": "Yes, now multiple the w times l. ",
+    "is_revised": true
+   },
+   {
+    "user": "tutor",
+    "text": "3 times 4 times 2 is 24. That is your final answer.",
+    "is_revised": true
+   }
+  ],
+  "e": "diagnose",
+  "z_what": "provide_example",
+  "z_why": "understand_topic"
+ }
+}

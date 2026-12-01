@@ -1,0 +1,1274 @@
+[
+ {
+  "temp": "TEMP_AUT_03",
+  "final": "GD_001",
+  "staging_file": "TEMP_AUT_03_emt_preparation.md",
+  "kb_file": "GD_001_emt_preparation.md"
+ },
+ {
+  "temp": "TEMP_BLM_02",
+  "final": "GD_002",
+  "staging_file": "TEMP_BLM_02_prerequisite_enhancement.md",
+  "kb_file": "GD_002_prerequisite_enhancement.md"
+ },
+ {
+  "temp": "TEMP_CID_01",
+  "final": "GD_003",
+  "staging_file": "TEMP_CID_01_three_pathologies.md",
+  "kb_file": "GD_003_three_pathologies.md"
+ },
+ {
+  "temp": "TEMP_CID_03",
+  "final": "GD_004",
+  "staging_file": "TEMP_CID_03_four_components.md",
+  "kb_file": "GD_004_four_components.md"
+ },
+ {
+  "temp": "TEMP_CID_05",
+  "final": "GD_005",
+  "staging_file": "TEMP_CID_05_pebble_design_flow.md",
+  "kb_file": "GD_005_pebble_design_flow.md"
+ },
+ {
+  "temp": "TEMP_DC_01",
+  "final": "GD_006",
+  "staging_file": "TEMP_DC_01_ten_components.md",
+  "kb_file": "GD_006_ten_components.md"
+ },
+ {
+  "temp": "TEMP_DC_03",
+  "final": "GD_007",
+  "staging_file": "TEMP_DC_03_goal_analysis.md",
+  "kb_file": "GD_007_goal_analysis.md"
+ },
+ {
+  "temp": "TEMP_DC_04",
+  "final": "GD_008",
+  "staging_file": "TEMP_DC_04_subordinate_skills.md",
+  "kb_file": "GD_008_subordinate_skills.md"
+ },
+ {
+  "temp": "TEMP_HKK_02",
+  "final": "GD_009",
+  "staging_file": "TEMP_HKK_02_abcd_verbs.md",
+  "kb_file": "GD_009_abcd_verbs.md"
+ },
+ {
+  "temp": "TEMP_HTH_03",
+  "final": "GD_010",
+  "staging_file": "TEMP_HTH_03_constructive_alignment.md",
+  "kb_file": "GD_010_constructive_alignment.md"
+ },
+ {
+  "temp": "TEMP_MER_01",
+  "final": "GD_011",
+  "staging_file": "TEMP_MER_01_five_principles_audit.md",
+  "kb_file": "GD_011_five_principles_audit.md"
+ },
+ {
+  "temp": "TEMP_MOE_01",
+  "final": "GD_012",
+  "staging_file": "TEMP_MOE_01_competency_wording.md",
+  "kb_file": "GD_012_competency_wording.md"
+ },
+ {
+  "temp": "TEMP_PLS_01",
+  "final": "GD_013",
+  "staging_file": "TEMP_PLS_01_knowledge_taxonomy.md",
+  "kb_file": "GD_013_knowledge_taxonomy.md"
+ },
+ {
+  "temp": "TEMP_PLS_03",
+  "final": "GD_014",
+  "staging_file": "TEMP_PLS_03_objective_statement.md",
+  "kb_file": "GD_014_objective_statement.md"
+ },
+ {
+  "temp": "TEMP_PLS_05",
+  "final": "GD_015",
+  "staging_file": "TEMP_PLS_05_two_dim_taxonomy.md",
+  "kb_file": "GD_015_two_dim_taxonomy.md"
+ },
+ {
+  "temp": "TEMP_PLS_06",
+  "final": "GD_016",
+  "staging_file": "TEMP_PLS_06_affective_psychomotor.md",
+  "kb_file": "GD_016_affective_psychomotor.md"
+ },
+ {
+  "temp": "TEMP_PLS_07",
+  "final": "GD_017",
+  "staging_file": "TEMP_PLS_07_task_analysis.md",
+  "kb_file": "GD_017_task_analysis.md"
+ },
+ {
+  "temp": "TEMP_PLS_08",
+  "final": "GD_018",
+  "staging_file": "TEMP_PLS_08_assimilation_modes.md",
+  "kb_file": "GD_018_assimilation_modes.md"
+ },
+ {
+  "temp": "TEMP_SOLO_06",
+  "final": "GD_019",
+  "staging_file": "TEMP_SOLO_06_task_design.md",
+  "kb_file": "GD_019_task_design.md"
+ },
+ {
+  "temp": "TEMP_SWE_05",
+  "final": "GD_020",
+  "staging_file": "TEMP_SWE_05_primary_secondary.md",
+  "kb_file": "GD_020_primary_secondary.md"
+ },
+ {
+  "temp": "TEMP_TLC_06",
+  "final": "GD_021",
+  "staging_file": "TEMP_TLC_06_planning_errors.md",
+  "kb_file": "GD_021_planning_errors.md"
+ },
+ {
+  "temp": "TEMP_TLC_15",
+  "final": "GD_022",
+  "staging_file": "TEMP_TLC_15_objectives_first.md",
+  "kb_file": "GD_022_objectives_first.md"
+ },
+ {
+  "temp": "TEMP_TLC_16",
+  "final": "GD_023",
+  "staging_file": "TEMP_TLC_16_double_plan.md",
+  "kb_file": "GD_023_double_plan.md"
+ },
+ {
+  "temp": "TEMP_TS_01",
+  "final": "GD_024",
+  "staging_file": "TEMP_TS_01_four_components_blueprint.md",
+  "kb_file": "GD_024_four_components_blueprint.md"
+ },
+ {
+  "temp": "TEMP_TS_03",
+  "final": "GD_025",
+  "staging_file": "TEMP_TS_03_task_classes_simplifying_conditions.md",
+  "kb_file": "GD_025_task_classes_simplifying_conditions.md"
+ },
+ {
+  "temp": "TEMP_TS_07",
+  "final": "GD_026",
+  "staging_file": "TEMP_TS_07_skill_hierarchy_decomposition.md",
+  "kb_file": "GD_026_skill_hierarchy_decomposition.md"
+ },
+ {
+  "temp": "TEMP_TS_08",
+  "final": "GD_027",
+  "staging_file": "TEMP_TS_08_objectives_classification.md",
+  "kb_file": "GD_027_objectives_classification.md"
+ },
+ {
+  "temp": "TEMP_UBD_01",
+  "final": "GD_028",
+  "staging_file": "TEMP_UBD_01_reverse_design.md",
+  "kb_file": "GD_028_reverse_design.md"
+ },
+ {
+  "temp": "TEMP_UBD_05",
+  "final": "GD_029",
+  "staging_file": "TEMP_UBD_05_big_idea_mining.md",
+  "kb_file": "GD_029_big_idea_mining.md"
+ },
+ {
+  "temp": "TEMP_UBD_06",
+  "final": "GD_030",
+  "staging_file": "TEMP_UBD_06_essential_questions.md",
+  "kb_file": "GD_030_essential_questions.md"
+ },
+ {
+  "temp": "TEMP_UBD_07",
+  "final": "GD_031",
+  "staging_file": "TEMP_UBD_07_understanding_phrasing.md",
+  "kb_file": "GD_031_understanding_phrasing.md"
+ },
+ {
+  "temp": "TEMP_AUT_06",
+  "final": "DG_001",
+  "staging_file": "TEMP_AUT_06_feature_by_level.md",
+  "kb_file": "DG_001_feature_by_level.md"
+ },
+ {
+  "temp": "TEMP_COP_03",
+  "final": "DG_002",
+  "staging_file": "TEMP_COP_03_novice_first.md",
+  "kb_file": "DG_002_novice_first.md"
+ },
+ {
+  "temp": "TEMP_DC_02",
+  "final": "DG_003",
+  "staging_file": "TEMP_DC_02_front_end_analysis.md",
+  "kb_file": "DG_003_front_end_analysis.md"
+ },
+ {
+  "temp": "TEMP_DC_05",
+  "final": "DG_004",
+  "staging_file": "TEMP_DC_05_entry_behaviors.md",
+  "kb_file": "DG_004_entry_behaviors.md"
+ },
+ {
+  "temp": "TEMP_DC_06",
+  "final": "DG_005",
+  "staging_file": "TEMP_DC_06_learner_context_analysis.md",
+  "kb_file": "DG_005_learner_context_analysis.md"
+ },
+ {
+  "temp": "TEMP_HKK_03",
+  "final": "DG_006",
+  "staging_file": "TEMP_HKK_03_learner_analysis.md",
+  "kb_file": "DG_006_learner_analysis.md"
+ },
+ {
+  "temp": "TEMP_HLH_01",
+  "final": "DG_007",
+  "staging_file": "TEMP_HLH_01_novice_not_little_expert.md",
+  "kb_file": "DG_007_novice_not_little_expert.md"
+ },
+ {
+  "temp": "TEMP_HLH_05",
+  "final": "DG_008",
+  "staging_file": "TEMP_HLH_05_prior_knowledge_activation.md",
+  "kb_file": "DG_008_prior_knowledge_activation.md"
+ },
+ {
+  "temp": "TEMP_HLH_16",
+  "final": "DG_009",
+  "staging_file": "TEMP_HLH_16_expertise_reversal_mathemathantic.md",
+  "kb_file": "DG_009_expertise_reversal_mathemathantic.md"
+ },
+ {
+  "temp": "TEMP_HLW_01",
+  "final": "DG_010",
+  "staging_file": "TEMP_HLW_01_prior_knowledge.md",
+  "kb_file": "DG_010_prior_knowledge.md"
+ },
+ {
+  "temp": "TEMP_HLW_03",
+  "final": "DG_011",
+  "staging_file": "TEMP_HLW_03_expectancy_value.md",
+  "kb_file": "DG_011_expectancy_value.md"
+ },
+ {
+  "temp": "TEMP_ICAP_04",
+  "final": "DG_012",
+  "staging_file": "TEMP_ICAP_04_icap_boundaries.md",
+  "kb_file": "DG_012_icap_boundaries.md"
+ },
+ {
+  "temp": "TEMP_NCK_02",
+  "final": "DG_013",
+  "staging_file": "TEMP_NCK_02_tutor_grade_routing.md",
+  "kb_file": "DG_013_tutor_grade_routing.md"
+ },
+ {
+  "temp": "TEMP_SOLO_04",
+  "final": "DG_014",
+  "staging_file": "TEMP_SOLO_04_hcs_vs_solo.md",
+  "kb_file": "DG_014_hcs_vs_solo.md"
+ },
+ {
+  "temp": "TEMP_SWE_03",
+  "final": "DG_015",
+  "staging_file": "TEMP_SWE_03_expertise_reversal.md",
+  "kb_file": "DG_015_expertise_reversal.md"
+ },
+ {
+  "temp": "TEMP_TLC_08",
+  "final": "DG_016",
+  "staging_file": "TEMP_TLC_08_excavate_error.md",
+  "kb_file": "DG_016_excavate_error.md"
+ },
+ {
+  "temp": "TEMP_TS_16",
+  "final": "DG_017",
+  "staging_file": "TEMP_TS_16_if_then_malrules.md",
+  "kb_file": "DG_017_if_then_malrules.md"
+ },
+ {
+  "temp": "TEMP_UBD_03",
+  "final": "DG_018",
+  "staging_file": "TEMP_UBD_03_misconception_rescue.md",
+  "kb_file": "DG_018_misconception_rescue.md"
+ },
+ {
+  "temp": "TEMP_VLH_04",
+  "final": "DG_019",
+  "staging_file": "TEMP_VLH_04_interactivity_over_experience.md",
+  "kb_file": "DG_019_interactivity_over_experience.md"
+ },
+ {
+  "temp": "TEMP_BLM_01",
+  "final": "PP_001",
+  "staging_file": "TEMP_BLM_01_mastery_loop.md",
+  "kb_file": "PP_001_mastery_loop.md"
+ },
+ {
+  "temp": "TEMP_BLM_03",
+  "final": "PP_002",
+  "staging_file": "TEMP_BLM_03_two_sigma_variables.md",
+  "kb_file": "PP_002_two_sigma_variables.md"
+ },
+ {
+  "temp": "TEMP_COL_07",
+  "final": "PP_003",
+  "staging_file": "TEMP_COL_07_sequencing_principles.md",
+  "kb_file": "PP_003_sequencing_principles.md"
+ },
+ {
+  "temp": "TEMP_COP_01",
+  "final": "PP_004",
+  "staging_file": "TEMP_COP_01_human_ai_architecture.md",
+  "kb_file": "PP_004_human_ai_architecture.md"
+ },
+ {
+  "temp": "TEMP_DC_09",
+  "final": "PP_005",
+  "staging_file": "TEMP_DC_09_strategy_components.md",
+  "kb_file": "PP_005_strategy_components.md"
+ },
+ {
+  "temp": "TEMP_HKK_01",
+  "final": "PP_006",
+  "staging_file": "TEMP_HKK_01_mode_switch.md",
+  "kb_file": "PP_006_mode_switch.md"
+ },
+ {
+  "temp": "TEMP_HKK_04",
+  "final": "PP_007",
+  "staging_file": "TEMP_HKK_04_teacher_led_strategies.md",
+  "kb_file": "PP_007_teacher_led_strategies.md"
+ },
+ {
+  "temp": "TEMP_HKK_05",
+  "final": "PP_008",
+  "staging_file": "TEMP_HKK_05_scaffolding.md",
+  "kb_file": "PP_008_scaffolding.md"
+ },
+ {
+  "temp": "TEMP_HKK_06",
+  "final": "PP_009",
+  "staging_file": "TEMP_HKK_06_anchored_random.md",
+  "kb_file": "PP_009_anchored_random.md"
+ },
+ {
+  "temp": "TEMP_HKK_07",
+  "final": "PP_010",
+  "staging_file": "TEMP_HKK_07_heuristic.md",
+  "kb_file": "PP_010_heuristic.md"
+ },
+ {
+  "temp": "TEMP_HLH_02",
+  "final": "PP_011",
+  "staging_file": "TEMP_HLH_02_work_forwards_cognitive_load.md",
+  "kb_file": "PP_011_work_forwards_cognitive_load.md"
+ },
+ {
+  "temp": "TEMP_HLH_03",
+  "final": "PP_012",
+  "staging_file": "TEMP_HLH_03_interleaving_variability.md",
+  "kb_file": "PP_012_interleaving_variability.md"
+ },
+ {
+  "temp": "TEMP_HLH_12",
+  "final": "PP_013",
+  "staging_file": "TEMP_HLH_12_direct_instruction_evidence.md",
+  "kb_file": "PP_013_direct_instruction_evidence.md"
+ },
+ {
+  "temp": "TEMP_HLW_02",
+  "final": "PP_014",
+  "staging_file": "TEMP_HLW_02_knowledge_organization.md",
+  "kb_file": "PP_014_knowledge_organization.md"
+ },
+ {
+  "temp": "TEMP_HLW_05",
+  "final": "PP_015",
+  "staging_file": "TEMP_HLW_05_goal_directed_practice.md",
+  "kb_file": "PP_015_goal_directed_practice.md"
+ },
+ {
+  "temp": "TEMP_HTH_01",
+  "final": "PP_016",
+  "staging_file": "TEMP_HTH_01_expert_teacher_signals.md",
+  "kb_file": "PP_016_expert_teacher_signals.md"
+ },
+ {
+  "temp": "TEMP_HTH_04",
+  "final": "PP_017",
+  "staging_file": "TEMP_HTH_04_pebble_first_principles.md",
+  "kb_file": "PP_017_pebble_first_principles.md"
+ },
+ {
+  "temp": "TEMP_HTH_06",
+  "final": "PP_018",
+  "staging_file": "TEMP_HTH_06_bruner_three_modes.md",
+  "kb_file": "PP_018_bruner_three_modes.md"
+ },
+ {
+  "temp": "TEMP_HTH_08",
+  "final": "PP_019",
+  "staging_file": "TEMP_HTH_08_desirable_difficulties.md",
+  "kb_file": "PP_019_desirable_difficulties.md"
+ },
+ {
+  "temp": "TEMP_HWL_08",
+  "final": "PP_020",
+  "staging_file": "TEMP_HWL_08_perceptual_learning_module.md",
+  "kb_file": "PP_020_perceptual_learning_module.md"
+ },
+ {
+  "temp": "TEMP_MER_02",
+  "final": "PP_021",
+  "staging_file": "TEMP_MER_02_problem_centered.md",
+  "kb_file": "PP_021_problem_centered.md"
+ },
+ {
+  "temp": "TEMP_MER_05",
+  "final": "PP_022",
+  "staging_file": "TEMP_MER_05_practice_consistency.md",
+  "kb_file": "PP_022_practice_consistency.md"
+ },
+ {
+  "temp": "TEMP_NCK_01",
+  "final": "PP_023",
+  "staging_file": "TEMP_NCK_01_dosage_rule.md",
+  "kb_file": "PP_023_dosage_rule.md"
+ },
+ {
+  "temp": "TEMP_NCK_03",
+  "final": "PP_024",
+  "staging_file": "TEMP_NCK_03_ratio_and_scheduling.md",
+  "kb_file": "PP_024_ratio_and_scheduling.md"
+ },
+ {
+  "temp": "TEMP_PLS_02",
+  "final": "PP_025",
+  "staging_file": "TEMP_PLS_02_three_stage_model.md",
+  "kb_file": "PP_025_three_stage_model.md"
+ },
+ {
+  "temp": "TEMP_PLS_09",
+  "final": "PP_026",
+  "staging_file": "TEMP_PLS_09_six_steps.md",
+  "kb_file": "PP_026_six_steps.md"
+ },
+ {
+  "temp": "TEMP_ROS_07",
+  "final": "PP_027",
+  "staging_file": "TEMP_ROS_07_guided_to_independent.md",
+  "kb_file": "PP_027_guided_to_independent.md"
+ },
+ {
+  "temp": "TEMP_ROS_08",
+  "final": "PP_028",
+  "staging_file": "TEMP_ROS_08_weekly_monthly_review.md",
+  "kb_file": "PP_028_weekly_monthly_review.md"
+ },
+ {
+  "temp": "TEMP_SOLO_08",
+  "final": "PP_029",
+  "staging_file": "TEMP_SOLO_08_plus_one.md",
+  "kb_file": "PP_029_plus_one.md"
+ },
+ {
+  "temp": "TEMP_SWE_01",
+  "final": "PP_030",
+  "staging_file": "TEMP_SWE_01_load_categories.md",
+  "kb_file": "PP_030_load_categories.md"
+ },
+ {
+  "temp": "TEMP_SWE_04",
+  "final": "PP_031",
+  "staging_file": "TEMP_SWE_04_material_integration.md",
+  "kb_file": "PP_031_material_integration.md"
+ },
+ {
+  "temp": "TEMP_TLC_20",
+  "final": "PP_032",
+  "staging_file": "TEMP_TLC_20_at_bats.md",
+  "kb_file": "PP_032_at_bats.md"
+ },
+ {
+  "temp": "TEMP_TS_02",
+  "final": "PP_033",
+  "staging_file": "TEMP_TS_02_transfer_paradox.md",
+  "kb_file": "PP_033_transfer_paradox.md"
+ },
+ {
+  "temp": "TEMP_TS_04",
+  "final": "PP_034",
+  "staging_file": "TEMP_TS_04_support_gradient_formats.md",
+  "kb_file": "PP_034_support_gradient_formats.md"
+ },
+ {
+  "temp": "TEMP_TS_06",
+  "final": "PP_035",
+  "staging_file": "TEMP_TS_06_problem_solving_guidance.md",
+  "kb_file": "PP_035_problem_solving_guidance.md"
+ },
+ {
+  "temp": "TEMP_TS_09",
+  "final": "PP_036",
+  "staging_file": "TEMP_TS_09_variability_interleaving.md",
+  "kb_file": "PP_036_variability_interleaving.md"
+ },
+ {
+  "temp": "TEMP_TS_10",
+  "final": "PP_037",
+  "staging_file": "TEMP_TS_10_sap_domain_model.md",
+  "kb_file": "PP_037_sap_domain_model.md"
+ },
+ {
+  "temp": "TEMP_TS_13",
+  "final": "PP_038",
+  "staging_file": "TEMP_TS_13_part_task_overlearning.md",
+  "kb_file": "PP_038_part_task_overlearning.md"
+ },
+ {
+  "temp": "TEMP_UBD_10",
+  "final": "PP_039",
+  "staging_file": "TEMP_UBD_10_whereto.md",
+  "kb_file": "PP_039_whereto.md"
+ },
+ {
+  "temp": "TEMP_VLH_01",
+  "final": "PP_040",
+  "staging_file": "TEMP_VLH_01_granularity_plateau.md",
+  "kb_file": "PP_040_granularity_plateau.md"
+ },
+ {
+  "temp": "TEMP_VLH_03",
+  "final": "PP_041",
+  "staging_file": "TEMP_VLH_03_macro_micro_adaptivity.md",
+  "kb_file": "PP_041_macro_micro_adaptivity.md"
+ },
+ {
+  "temp": "TEMP_AUT_01",
+  "final": "MS_001",
+  "staging_file": "TEMP_AUT_01_five_step_cycle.md",
+  "kb_file": "MS_001_five_step_cycle.md"
+ },
+ {
+  "temp": "TEMP_AUT_04",
+  "final": "MS_002",
+  "staging_file": "TEMP_AUT_04_deep_questions.md",
+  "kb_file": "MS_002_deep_questions.md"
+ },
+ {
+  "temp": "TEMP_AUT_05",
+  "final": "MS_003",
+  "staging_file": "TEMP_AUT_05_feedback_triad.md",
+  "kb_file": "MS_003_feedback_triad.md"
+ },
+ {
+  "temp": "TEMP_COL_01",
+  "final": "MS_004",
+  "staging_file": "TEMP_COL_01_visible_thinking.md",
+  "kb_file": "MS_004_visible_thinking.md"
+ },
+ {
+  "temp": "TEMP_COL_03",
+  "final": "MS_005",
+  "staging_file": "TEMP_COL_03_diagnosis_first_fading.md",
+  "kb_file": "MS_005_diagnosis_first_fading.md"
+ },
+ {
+  "temp": "TEMP_COL_04",
+  "final": "MS_006",
+  "staging_file": "TEMP_COL_04_articulation.md",
+  "kb_file": "MS_006_articulation.md"
+ },
+ {
+  "temp": "TEMP_COL_05",
+  "final": "MS_007",
+  "staging_file": "TEMP_COL_05_abstracted_replay.md",
+  "kb_file": "MS_007_abstracted_replay.md"
+ },
+ {
+  "temp": "TEMP_COP_02",
+  "final": "MS_008",
+  "staging_file": "TEMP_COP_02_strategy_pool.md",
+  "kb_file": "MS_008_strategy_pool.md"
+ },
+ {
+  "temp": "TEMP_HKK_08",
+  "final": "MS_009",
+  "staging_file": "TEMP_HKK_08_collaboration.md",
+  "kb_file": "MS_009_collaboration.md"
+ },
+ {
+  "temp": "TEMP_HLH_04",
+  "final": "MS_010",
+  "staging_file": "TEMP_HLH_04_deep_processing_moves.md",
+  "kb_file": "MS_010_deep_processing_moves.md"
+ },
+ {
+  "temp": "TEMP_HLH_08",
+  "final": "MS_011",
+  "staging_file": "TEMP_HLH_08_self_efficacy_anxiety.md",
+  "kb_file": "MS_011_self_efficacy_anxiety.md"
+ },
+ {
+  "temp": "TEMP_HLH_10",
+  "final": "MS_012",
+  "staging_file": "TEMP_HLH_10_scaffolding_fading.md",
+  "kb_file": "MS_012_scaffolding_fading.md"
+ },
+ {
+  "temp": "TEMP_HLH_11",
+  "final": "MS_013",
+  "staging_file": "TEMP_HLH_11_bloom_tutoring_random_feedback.md",
+  "kb_file": "MS_013_bloom_tutoring_random_feedback.md"
+ },
+ {
+  "temp": "TEMP_HLH_14",
+  "final": "MS_014",
+  "staging_file": "TEMP_HLH_14_three_loop_feedback.md",
+  "kb_file": "MS_014_three_loop_feedback.md"
+ },
+ {
+  "temp": "TEMP_HLW_06",
+  "final": "MS_015",
+  "staging_file": "TEMP_HLW_06_feedback_rules.md",
+  "kb_file": "MS_015_feedback_rules.md"
+ },
+ {
+  "temp": "TEMP_HLW_09",
+  "final": "MS_016",
+  "staging_file": "TEMP_HLW_09_practice_feedback_loop.md",
+  "kb_file": "MS_016_practice_feedback_loop.md"
+ },
+ {
+  "temp": "TEMP_HTH_07",
+  "final": "MS_017",
+  "staging_file": "TEMP_HTH_07_generative_learning_eight.md",
+  "kb_file": "MS_017_generative_learning_eight.md"
+ },
+ {
+  "temp": "TEMP_HTH_09",
+  "final": "MS_018",
+  "staging_file": "TEMP_HTH_09_worked_example_design.md",
+  "kb_file": "MS_018_worked_example_design.md"
+ },
+ {
+  "temp": "TEMP_HTH_11",
+  "final": "MS_019",
+  "staging_file": "TEMP_HTH_11_influence_proximity.md",
+  "kb_file": "MS_019_influence_proximity.md"
+ },
+ {
+  "temp": "TEMP_HWL_04",
+  "final": "MS_020",
+  "staging_file": "TEMP_HWL_04_incubation_breaks.md",
+  "kb_file": "MS_020_incubation_breaks.md"
+ },
+ {
+  "temp": "TEMP_HWL_06",
+  "final": "MS_021",
+  "staging_file": "TEMP_HWL_06_interleaving_mix_old.md",
+  "kb_file": "MS_021_interleaving_mix_old.md"
+ },
+ {
+  "temp": "TEMP_ICAP_02",
+  "final": "MS_022",
+  "staging_file": "TEMP_ICAP_02_icap_upgrade_moves.md",
+  "kb_file": "MS_022_icap_upgrade_moves.md"
+ },
+ {
+  "temp": "TEMP_MER_04",
+  "final": "MS_023",
+  "staging_file": "TEMP_MER_04_demonstration_consistency.md",
+  "kb_file": "MS_023_demonstration_consistency.md"
+ },
+ {
+  "temp": "TEMP_ROS_01",
+  "final": "MS_024",
+  "staging_file": "TEMP_ROS_01_small_steps.md",
+  "kb_file": "MS_024_small_steps.md"
+ },
+ {
+  "temp": "TEMP_ROS_02",
+  "final": "MS_025",
+  "staging_file": "TEMP_ROS_02_success_rate_gate.md",
+  "kb_file": "MS_025_success_rate_gate.md"
+ },
+ {
+  "temp": "TEMP_ROS_04",
+  "final": "MS_026",
+  "staging_file": "TEMP_ROS_04_question_stems.md",
+  "kb_file": "MS_026_question_stems.md"
+ },
+ {
+  "temp": "TEMP_ROS_06",
+  "final": "MS_027",
+  "staging_file": "TEMP_ROS_06_error_anticipation.md",
+  "kb_file": "MS_027_error_anticipation.md"
+ },
+ {
+  "temp": "TEMP_SOLO_05",
+  "final": "MS_028",
+  "staging_file": "TEMP_SOLO_05_probing_to_relational.md",
+  "kb_file": "MS_028_probing_to_relational.md"
+ },
+ {
+  "temp": "TEMP_SOLO_07",
+  "final": "MS_029",
+  "staging_file": "TEMP_SOLO_07_level_feedback.md",
+  "kb_file": "MS_029_level_feedback.md"
+ },
+ {
+  "temp": "TEMP_SWE_02",
+  "final": "MS_030",
+  "staging_file": "TEMP_SWE_02_worked_example_chain.md",
+  "kb_file": "MS_030_worked_example_chain.md"
+ },
+ {
+  "temp": "TEMP_SWE_06",
+  "final": "MS_031",
+  "staging_file": "TEMP_SWE_06_goal_free_problems.md",
+  "kb_file": "MS_031_goal_free_problems.md"
+ },
+ {
+  "temp": "TEMP_TLC_01",
+  "final": "MS_032",
+  "staging_file": "TEMP_TLC_01_no_self_report.md",
+  "kb_file": "MS_032_no_self_report.md"
+ },
+ {
+  "temp": "TEMP_TLC_02",
+  "final": "MS_033",
+  "staging_file": "TEMP_TLC_02_targeted_questioning.md",
+  "kb_file": "MS_033_targeted_questioning.md"
+ },
+ {
+  "temp": "TEMP_TLC_03",
+  "final": "MS_034",
+  "staging_file": "TEMP_TLC_03_standardize_format_tracking.md",
+  "kb_file": "MS_034_standardize_format_tracking.md"
+ },
+ {
+  "temp": "TEMP_TLC_04",
+  "final": "MS_035",
+  "staging_file": "TEMP_TLC_04_show_call.md",
+  "kb_file": "MS_035_show_call.md"
+ },
+ {
+  "temp": "TEMP_TLC_05",
+  "final": "MS_036",
+  "staging_file": "TEMP_TLC_05_aggressive_monitoring.md",
+  "kb_file": "MS_036_aggressive_monitoring.md"
+ },
+ {
+  "temp": "TEMP_TLC_09",
+  "final": "MS_037",
+  "staging_file": "TEMP_TLC_09_own_and_track.md",
+  "kb_file": "MS_037_own_and_track.md"
+ },
+ {
+  "temp": "TEMP_TLC_11",
+  "final": "MS_038",
+  "staging_file": "TEMP_TLC_11_right_is_right.md",
+  "kb_file": "MS_038_right_is_right.md"
+ },
+ {
+  "temp": "TEMP_TLC_12",
+  "final": "MS_039",
+  "staging_file": "TEMP_TLC_12_stretch_it.md",
+  "kb_file": "MS_039_stretch_it.md"
+ },
+ {
+  "temp": "TEMP_TLC_13",
+  "final": "MS_040",
+  "staging_file": "TEMP_TLC_13_format_matters.md",
+  "kb_file": "MS_040_format_matters.md"
+ },
+ {
+  "temp": "TEMP_TLC_17",
+  "final": "MS_041",
+  "staging_file": "TEMP_TLC_17_name_the_steps.md",
+  "kb_file": "MS_041_name_the_steps.md"
+ },
+ {
+  "temp": "TEMP_TLC_18",
+  "final": "MS_042",
+  "staging_file": "TEMP_TLC_18_board_is_paper.md",
+  "kb_file": "MS_042_board_is_paper.md"
+ },
+ {
+  "temp": "TEMP_TLC_19",
+  "final": "MS_043",
+  "staging_file": "TEMP_TLC_19_control_the_game.md",
+  "kb_file": "MS_043_control_the_game.md"
+ },
+ {
+  "temp": "TEMP_TLC_23",
+  "final": "MS_044",
+  "staging_file": "TEMP_TLC_23_cold_call.md",
+  "kb_file": "MS_044_cold_call.md"
+ },
+ {
+  "temp": "TEMP_TLC_24",
+  "final": "MS_045",
+  "staging_file": "TEMP_TLC_24_break_it_down.md",
+  "kb_file": "MS_045_break_it_down.md"
+ },
+ {
+  "temp": "TEMP_TLC_25",
+  "final": "MS_046",
+  "staging_file": "TEMP_TLC_25_pepper.md",
+  "kb_file": "MS_046_pepper.md"
+ },
+ {
+  "temp": "TEMP_TLC_26",
+  "final": "MS_047",
+  "staging_file": "TEMP_TLC_26_everybody_writes.md",
+  "kb_file": "MS_047_everybody_writes.md"
+ },
+ {
+  "temp": "TEMP_TLC_27",
+  "final": "MS_048",
+  "staging_file": "TEMP_TLC_27_art_of_sentence.md",
+  "kb_file": "MS_048_art_of_sentence.md"
+ },
+ {
+  "temp": "TEMP_TLC_28",
+  "final": "MS_049",
+  "staging_file": "TEMP_TLC_28_modeling_writing.md",
+  "kb_file": "MS_049_modeling_writing.md"
+ },
+ {
+  "temp": "TEMP_TLC_29",
+  "final": "MS_050",
+  "staging_file": "TEMP_TLC_29_do_it_again.md",
+  "kb_file": "MS_050_do_it_again.md"
+ },
+ {
+  "temp": "TEMP_TLC_30",
+  "final": "MS_051",
+  "staging_file": "TEMP_TLC_30_what_to_do.md",
+  "kb_file": "MS_051_what_to_do.md"
+ },
+ {
+  "temp": "TEMP_TLC_31",
+  "final": "MS_052",
+  "staging_file": "TEMP_TLC_31_positive_framing.md",
+  "kb_file": "MS_052_positive_framing.md"
+ },
+ {
+  "temp": "TEMP_TLC_32",
+  "final": "MS_053",
+  "staging_file": "TEMP_TLC_32_precise_praise.md",
+  "kb_file": "MS_053_precise_praise.md"
+ },
+ {
+  "temp": "TEMP_TLC_33",
+  "final": "MS_054",
+  "staging_file": "TEMP_TLC_33_warm_strict.md",
+  "kb_file": "MS_054_warm_strict.md"
+ },
+ {
+  "temp": "TEMP_TLC_34",
+  "final": "MS_055",
+  "staging_file": "TEMP_TLC_34_emotional_constancy.md",
+  "kb_file": "MS_055_emotional_constancy.md"
+ },
+ {
+  "temp": "TEMP_TS_11",
+  "final": "MS_056",
+  "staging_file": "TEMP_TS_11_jit_information_strategies.md",
+  "kb_file": "MS_056_jit_information_strategies.md"
+ },
+ {
+  "temp": "TEMP_TS_12",
+  "final": "MS_057",
+  "staging_file": "TEMP_TS_12_corrective_feedback.md",
+  "kb_file": "MS_057_corrective_feedback.md"
+ },
+ {
+  "temp": "TEMP_VLH_02",
+  "final": "MS_058",
+  "staging_file": "TEMP_VLH_02_step_level_feedback.md",
+  "kb_file": "MS_058_step_level_feedback.md"
+ },
+ {
+  "temp": "TEMP_AUT_02",
+  "final": "FS_001",
+  "staging_file": "TEMP_AUT_02_hint_ladder.md",
+  "kb_file": "FS_001_hint_ladder.md"
+ },
+ {
+  "temp": "TEMP_COL_02",
+  "final": "FS_002",
+  "staging_file": "TEMP_COL_02_coaching_three_questions.md",
+  "kb_file": "FS_002_coaching_three_questions.md"
+ },
+ {
+  "temp": "TEMP_ICAP_03",
+  "final": "FS_003",
+  "staging_file": "TEMP_ICAP_03_joint_dialogue_test.md",
+  "kb_file": "FS_003_joint_dialogue_test.md"
+ },
+ {
+  "temp": "TEMP_ROS_03",
+  "final": "FS_004",
+  "staging_file": "TEMP_ROS_03_check_understanding.md",
+  "kb_file": "FS_004_check_understanding.md"
+ },
+ {
+  "temp": "TEMP_TLC_10",
+  "final": "FS_005",
+  "staging_file": "TEMP_TLC_10_no_opt_out.md",
+  "kb_file": "FS_005_no_opt_out.md"
+ },
+ {
+  "temp": "TEMP_TLC_22",
+  "final": "FS_006",
+  "staging_file": "TEMP_TLC_22_wait_time.md",
+  "kb_file": "FS_006_wait_time.md"
+ },
+ {
+  "temp": "TEMP_COP_04",
+  "final": "RU_001",
+  "staging_file": "TEMP_COP_04_talk_quality_audit.md",
+  "kb_file": "RU_001_talk_quality_audit.md"
+ },
+ {
+  "temp": "TEMP_DC_07",
+  "final": "RU_002",
+  "staging_file": "TEMP_DC_07_performance_objectives.md",
+  "kb_file": "RU_002_performance_objectives.md"
+ },
+ {
+  "temp": "TEMP_DC_08",
+  "final": "RU_003",
+  "staging_file": "TEMP_DC_08_criterion_tests.md",
+  "kb_file": "RU_003_criterion_tests.md"
+ },
+ {
+  "temp": "TEMP_DC_10",
+  "final": "RU_004",
+  "staging_file": "TEMP_DC_10_formative_eval.md",
+  "kb_file": "RU_004_formative_eval.md"
+ },
+ {
+  "temp": "TEMP_DC_11",
+  "final": "RU_005",
+  "staging_file": "TEMP_DC_11_data_revision_sequence.md",
+  "kb_file": "RU_005_data_revision_sequence.md"
+ },
+ {
+  "temp": "TEMP_DC_12",
+  "final": "RU_006",
+  "staging_file": "TEMP_DC_12_transfer_followup.md",
+  "kb_file": "RU_006_transfer_followup.md"
+ },
+ {
+  "temp": "TEMP_GRN_02",
+  "final": "RU_007",
+  "staging_file": "TEMP_GRN_02_rejection_reasons_quality.md",
+  "kb_file": "RU_007_rejection_reasons_quality.md"
+ },
+ {
+  "temp": "TEMP_GRN_03",
+  "final": "RU_008",
+  "staging_file": "TEMP_GRN_03_statistical_cheat_detection.md",
+  "kb_file": "RU_008_statistical_cheat_detection.md"
+ },
+ {
+  "temp": "TEMP_GRN_04",
+  "final": "RU_009",
+  "staging_file": "TEMP_GRN_04_pvalue_vs_ci.md",
+  "kb_file": "RU_009_pvalue_vs_ci.md"
+ },
+ {
+  "temp": "TEMP_GRN_05",
+  "final": "RU_010",
+  "staging_file": "TEMP_GRN_05_rct_consort_checklist.md",
+  "kb_file": "RU_010_rct_consort_checklist.md"
+ },
+ {
+  "temp": "TEMP_GRN_06",
+  "final": "RU_011",
+  "staging_file": "TEMP_GRN_06_causation_hill_criteria.md",
+  "kb_file": "RU_011_causation_hill_criteria.md"
+ },
+ {
+  "temp": "TEMP_GRN_07",
+  "final": "RU_012",
+  "staging_file": "TEMP_GRN_07_systematic_review_questions.md",
+  "kb_file": "RU_012_systematic_review_questions.md"
+ },
+ {
+  "temp": "TEMP_GRN_08",
+  "final": "RU_013",
+  "staging_file": "TEMP_GRN_08_qualitative_nine_questions.md",
+  "kb_file": "RU_013_qualitative_nine_questions.md"
+ },
+ {
+  "temp": "TEMP_GRN_09",
+  "final": "RU_014",
+  "staging_file": "TEMP_GRN_09_questionnaire_ten_questions.md",
+  "kb_file": "RU_014_questionnaire_ten_questions.md"
+ },
+ {
+  "temp": "TEMP_HLH_13",
+  "final": "RU_015",
+  "staging_file": "TEMP_HLH_13_comments_only_assessment.md",
+  "kb_file": "RU_015_comments_only_assessment.md"
+ },
+ {
+  "temp": "TEMP_HTH_12",
+  "final": "RU_016",
+  "staging_file": "TEMP_HTH_12_formative_summative_gates.md",
+  "kb_file": "RU_016_formative_summative_gates.md"
+ },
+ {
+  "temp": "TEMP_HTH_13",
+  "final": "RU_017",
+  "staging_file": "TEMP_HTH_13_paraphrase_test_design.md",
+  "kb_file": "RU_017_paraphrase_test_design.md"
+ },
+ {
+  "temp": "TEMP_HTH_14",
+  "final": "RU_018",
+  "staging_file": "TEMP_HTH_14_teach_to_test_guardrails.md",
+  "kb_file": "RU_018_teach_to_test_guardrails.md"
+ },
+ {
+  "temp": "TEMP_ICAP_01",
+  "final": "RU_019",
+  "staging_file": "TEMP_ICAP_01_icap_mode_rubric.md",
+  "kb_file": "RU_019_icap_mode_rubric.md"
+ },
+ {
+  "temp": "TEMP_PLS_04",
+  "final": "RU_020",
+  "staging_file": "TEMP_PLS_04_objective_functions.md",
+  "kb_file": "RU_020_objective_functions.md"
+ },
+ {
+  "temp": "TEMP_SOLO_01",
+  "final": "RU_021",
+  "staging_file": "TEMP_SOLO_01_level_signals.md",
+  "kb_file": "RU_021_level_signals.md"
+ },
+ {
+  "temp": "TEMP_SOLO_02",
+  "final": "RU_022",
+  "staging_file": "TEMP_SOLO_02_multi_vs_relational.md",
+  "kb_file": "RU_022_multi_vs_relational.md"
+ },
+ {
+  "temp": "TEMP_SOLO_03",
+  "final": "RU_023",
+  "staging_file": "TEMP_SOLO_03_transitional.md",
+  "kb_file": "RU_023_transitional.md"
+ },
+ {
+  "temp": "TEMP_TLA_02",
+  "final": "RU_024",
+  "staging_file": "TEMP_TLA_02_evaluation_first.md",
+  "kb_file": "RU_024_evaluation_first.md"
+ },
+ {
+  "temp": "TEMP_TLA_03",
+  "final": "RU_025",
+  "staging_file": "TEMP_TLA_03_misalignment_signals.md",
+  "kb_file": "RU_025_misalignment_signals.md"
+ },
+ {
+  "temp": "TEMP_TLA_04",
+  "final": "RU_026",
+  "staging_file": "TEMP_TLA_04_webb_alignment_audit.md",
+  "kb_file": "RU_026_webb_alignment_audit.md"
+ },
+ {
+  "temp": "TEMP_TLC_21",
+  "final": "RU_027",
+  "staging_file": "TEMP_TLC_21_exit_ticket.md",
+  "kb_file": "RU_027_exit_ticket.md"
+ },
+ {
+  "temp": "TEMP_TS_15",
+  "final": "RU_028",
+  "staging_file": "TEMP_TS_15_miller_pyramid_assessment.md",
+  "kb_file": "RU_028_miller_pyramid_assessment.md"
+ },
+ {
+  "temp": "TEMP_UBD_02",
+  "final": "RU_029",
+  "staging_file": "TEMP_UBD_02_transfer_rubric.md",
+  "kb_file": "RU_029_transfer_rubric.md"
+ },
+ {
+  "temp": "TEMP_UBD_04",
+  "final": "RU_030",
+  "staging_file": "TEMP_UBD_04_six_facets.md",
+  "kb_file": "RU_030_six_facets.md"
+ },
+ {
+  "temp": "TEMP_UBD_08",
+  "final": "RU_031",
+  "staging_file": "TEMP_UBD_08_grasps.md",
+  "kb_file": "RU_031_grasps.md"
+ },
+ {
+  "temp": "TEMP_UBD_09",
+  "final": "RU_032",
+  "staging_file": "TEMP_UBD_09_rubric_validity.md",
+  "kb_file": "RU_032_rubric_validity.md"
+ },
+ {
+  "temp": "TEMP_COL_06",
+  "final": "MC_001",
+  "staging_file": "TEMP_COL_06_exploration.md",
+  "kb_file": "MC_001_exploration.md"
+ },
+ {
+  "temp": "TEMP_HLH_06",
+  "final": "MC_002",
+  "staging_file": "TEMP_HLH_06_srl_explicit_coaching.md",
+  "kb_file": "MC_002_srl_explicit_coaching.md"
+ },
+ {
+  "temp": "TEMP_HLH_07",
+  "final": "MC_003",
+  "staging_file": "TEMP_HLH_07_mastery_goal_framing.md",
+  "kb_file": "MC_003_mastery_goal_framing.md"
+ },
+ {
+  "temp": "TEMP_HLH_09",
+  "final": "MC_004",
+  "staging_file": "TEMP_HLH_09_attribution_5_questions.md",
+  "kb_file": "MC_004_attribution_5_questions.md"
+ },
+ {
+  "temp": "TEMP_HLH_15",
+  "final": "MC_005",
+  "staging_file": "TEMP_HLH_15_high_utility_study_schedule.md",
+  "kb_file": "MC_005_high_utility_study_schedule.md"
+ },
+ {
+  "temp": "TEMP_HLW_04",
+  "final": "MC_006",
+  "staging_file": "TEMP_HLW_04_attribution_retraining.md",
+  "kb_file": "MC_006_attribution_retraining.md"
+ },
+ {
+  "temp": "TEMP_HLW_07",
+  "final": "MC_007",
+  "staging_file": "TEMP_HLW_07_metacognition_loop.md",
+  "kb_file": "MC_007_metacognition_loop.md"
+ },
+ {
+  "temp": "TEMP_HLW_08",
+  "final": "MC_008",
+  "staging_file": "TEMP_HLW_08_mindset_persuasion.md",
+  "kb_file": "MC_008_mindset_persuasion.md"
+ },
+ {
+  "temp": "TEMP_HLW_10",
+  "final": "MC_009",
+  "staging_file": "TEMP_HLW_10_climate_stereotype.md",
+  "kb_file": "MC_009_climate_stereotype.md"
+ },
+ {
+  "temp": "TEMP_HTH_10",
+  "final": "MC_010",
+  "staging_file": "TEMP_HTH_10_reflection_in_action.md",
+  "kb_file": "MC_010_reflection_in_action.md"
+ },
+ {
+  "temp": "TEMP_HWL_01",
+  "final": "MC_011",
+  "staging_file": "TEMP_HWL_01_pretesting_self_test.md",
+  "kb_file": "MC_011_pretesting_self_test.md"
+ },
+ {
+  "temp": "TEMP_HWL_02",
+  "final": "MC_012",
+  "staging_file": "TEMP_HWL_02_spacing_ratio_schedule.md",
+  "kb_file": "MC_012_spacing_ratio_schedule.md"
+ },
+ {
+  "temp": "TEMP_HWL_03",
+  "final": "MC_013",
+  "staging_file": "TEMP_HWL_03_context_variation.md",
+  "kb_file": "MC_013_context_variation.md"
+ },
+ {
+  "temp": "TEMP_HWL_05",
+  "final": "MC_014",
+  "staging_file": "TEMP_HWL_05_percolation_three_steps.md",
+  "kb_file": "MC_014_percolation_three_steps.md"
+ },
+ {
+  "temp": "TEMP_HWL_07",
+  "final": "MC_015",
+  "staging_file": "TEMP_HWL_07_sleep_staging.md",
+  "kb_file": "MC_015_sleep_staging.md"
+ },
+ {
+  "temp": "TEMP_HWL_09",
+  "final": "MC_016",
+  "staging_file": "TEMP_HWL_09_fluency_illusion_persuasion.md",
+  "kb_file": "MC_016_fluency_illusion_persuasion.md"
+ },
+ {
+  "temp": "TEMP_MER_06",
+  "final": "MC_017",
+  "staging_file": "TEMP_MER_06_integration.md",
+  "kb_file": "MC_017_integration.md"
+ },
+ {
+  "temp": "TEMP_TLC_07",
+  "final": "MC_018",
+  "staging_file": "TEMP_TLC_07_error_culture.md",
+  "kb_file": "MC_018_error_culture.md"
+ },
+ {
+  "temp": "TEMP_TLC_14",
+  "final": "MC_019",
+  "staging_file": "TEMP_TLC_14_no_excuses.md",
+  "kb_file": "MC_019_no_excuses.md"
+ },
+ {
+  "temp": "TEMP_TS_14",
+  "final": "MC_020",
+  "staging_file": "TEMP_TS_14_second_order_scaffolding.md",
+  "kb_file": "MC_020_second_order_scaffolding.md"
+ },
+ {
+  "temp": "TEMP_UBD_11",
+  "final": "MC_021",
+  "staging_file": "TEMP_UBD_11_adult_rebuttals.md",
+  "kb_file": "MC_021_adult_rebuttals.md"
+ },
+ {
+  "temp": "TEMP_GRN_01",
+  "final": "DP_001",
+  "staging_file": "TEMP_GRN_01_bearings_three_questions.md",
+  "kb_file": "DP_001_bearings_three_questions.md"
+ },
+ {
+  "temp": "TEMP_HTH_02",
+  "final": "DP_002",
+  "staging_file": "TEMP_HTH_02_pck_six_domains.md",
+  "kb_file": "DP_002_pck_six_domains.md"
+ },
+ {
+  "temp": "TEMP_HTH_16",
+  "final": "DP_003",
+  "staging_file": "TEMP_HTH_16_reading_explicit_phonics.md",
+  "kb_file": "DP_003_reading_explicit_phonics.md"
+ },
+ {
+  "temp": "TEMP_NCK_04",
+  "final": "DP_004",
+  "staging_file": "TEMP_NCK_04_effect_baseline.md",
+  "kb_file": "DP_004_effect_baseline.md"
+ }
+]

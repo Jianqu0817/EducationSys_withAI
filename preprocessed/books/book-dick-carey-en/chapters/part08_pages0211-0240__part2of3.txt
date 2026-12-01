@@ -1,0 +1,877 @@
+shaping problem solutions.
+Self-regulation involves identifying learning outcomes of personal interest or
+value and choosing to pursue them. This goal is best supported by creating environ-
+ments in which students can practice choosing and pursuing their own learning goals.
+Less mature learners will typically require guidance as they learn through experience
+which goals are realistic, achievable, and personally rewarding. CLEs that use project-
+based learning can offer opportunities for students to choose among multiple prob-
+lem scenarios within the same general content domain.
+Mindful reflection and epistemic flexibility are reflected by learners who main-
+tain awareness of their own process of constructing knowledge and choosing ways of
+learning and knowing. Support for this goal is similar to support for cognitive flexi-
+bility but goes beyond providing multiple perspectives to encouraging students to
+weigh, compare, and decide on the merits of differing perspectives. If social negotia-
+tion of meaning requires discussion with others to construct meaning, then mindful
+reflection and epistemic flexibility can be thought of as a mental discussion with one-
+self about meaning, how one judges something to be true, and whether there are other,
+perhaps better, ways to know the truth. As with cognitive flexibility, self-assessment
+and collaborative assessment are critical in acquiring this goal.
+Now we will turn our
+attention to some considerations in planning and managing CLEs, providing a tem-
+plate for organizing design and development efforts.
+Planning Constructivist Learning Environments
+Whether to embark on a cognitive
+or constructivist instructional strategy or a blend thereof requires consideration of
+several factors, including how well any of the approaches meet the defined needs of
+the organization. The designer must also decide the best path for learners to achieve
+the instructional goal approved by the organization. Considerations of learners’ char-
+acteristics, including their ability, maturity, and experience, are certainly important
+factors. In choosing a constructivist strategy or blending constructivism with a cog-
+nitive strategy, the skills of the teacher, trainer, or instructional manager become an
+important consideration, because managing a CLE and the students engaged in the
+CLE is quite different from the pedagogical style with which most teachers are ac-
+customed. Moreover, the features of the performance and learning contexts, especially
+in light of resources, will influence the selection of the best strategy for learning.
+The planning that goes into CLEs was summarized in the right-hand column of
+Table 8.2 opposite the “Analyze” and “Design” phases, and the point was made that
+effective CLEs require thoughtful preparation. Table 8.2 could be used as a template
+for planning CLEs, but Table 8.3 is focused more on planning needs for a construc-
+tivist strategy. For Table 8.3 we assume the analysis and design steps through Chapter
+7 of this book have already been completed and the designer is choosing to use a CLE
+
+table
+pa)
+Concepts
+Planning for a Constructivist Learning Environment (CLE)
+Planning Needs
+Planning the Learning
+Environment
+Planning for Learner
+Engagement
+Planning Learning
+Guidance
+Planning Authentic
+Assessment
+Planning Activities
+Describe here the designs
+and materials needed to launch the CLE.
+Goal
+Learning objectives
+Rationale
+Constructivist focus
+Pedagogical model (problem-based, project-based, case-based,
+etc.)
+Scenario (overview of problem, project, case, etc.)
+Learning resource materials
+Learner groupings
+Delivery system, media, and personnel
+Describe here the procedures and activities anticipated during
+engagement given the nature of the learners, instructional goal,
+and pedagogical model.
+e Engage (first encounter with problem and material, gain
+attention, arouse curiosity, establish personal relevance in
+minds of learners)
+e Explore (involvement, questioning, hypothesizing, infor-
+mation seeking, interaction, sharing)
+¢ Explain (describe phenomena, use terminology, share
+ideas, propose explanations, test solutions, defend
+interpretations)
+e Elaborate (transfer and expand knowledge, apply in new
+settings, see relationships, recognize patterns, make con-
+nections, test in new contexts, relate to life experiences)
+e Evaluate (collaborate, negotiate outcomes, define criteria,
+diagnose and prescribe, note incremental improvement,
+provide product and performance rubrics, reflect, refine)
+Describe here materials and activities anticipated for adaptive
+learning guidance during learner engagement in the CLE.
+© Scaffolding
+© Models
+© Graphic organizers
+¢ Worked examples
+© Job aids
+¢ Concept maps
+© Questioning
+¢ Guided feedback
+¢ And so forth
+Coaching
+Modeling
+Tutoring and peer tutoring
+Mediated tutorials
+Direct instruction
+And so forth
+Describe here the materials and procedures anticipated for
+authentic assessment for the goal, the learners, and the CLE.
+¢ Rubrics and other instruments
+© Categories of criteria
+e Form
+¢ Function
+¢ Aesthetic
+© Legal
+¢ And so forth
+Prompts for reflection and self-assessment
+Model solutions
+And so forth
+ag
+
+194
+Chapter8 Developing an Instructional Strategy
+instead of the cognitive instructional strategy emphasized in this chapter. Under these
+assumptions, planning the CLE becomes a combination of modifying existing plan-
+ning so it addresses constructivist assumptions and addresses additional requirements
+that are unique to the CLE. Although the table divides planning activities into con-
+siderations for the learning environment, learner engagement, learning guidance, and
+assessment, most of the planning activities would be completed prior to launching
+the environment and engaging learners.
+Authentic assessment and learning guidance are, of course, part of learner engage-
+ment, but they are presented in separate rows of Table 8.3 because of their critical con-
+tributions to the success of students’ progress through CLEs. The popular 5 Es scheme
+developed by the Biological Science Curriculum Study (BSCS) team is included in the
+table for planning for learner engagement, but designers can substitute any scheme that
+matches their preferences and the pedagogical model being used. In the category of plan-
+ning for learning guidance in Table 8.3, everything could be considered scaffolding as
+long as it supports students as needed and is withdrawn as the student develops profi-
+ciency. Designers can structure this category in whatever manner suits their concept
+of learning guidance. See the Examples and Case Study sections at the end of this chap-
+ter as well as the appendixes for examples of how Table 8.3 would be filled out.
+Now we shift from our discussion of constructivist ID back to the design of an in-
+structional strategy per Figure 8.1, but first, one final note for those following the Dick
+and Carey Model. If the decision is made to use a constructivist instructional strategy
+(to blend CLEs into the model) and to do it with theoretical integrity, then recognize
+that some content-based assumptions of the Dick and Carey Model may be changed.
+This could have implications for the assessment of student learning outcomes, forma-
+tive evaluation, revision, accountability, and replicability of instruction. The instruc-
+tional strategy specified in the school learning case study in Appendix H is an example
+of blending a CLE into the Dick and Carey Model with no impact on the cognitive de-
+sign assumptions, because the problem-based student newsletter activities are used as
+authentic motivation for the middle-school students’ participation in the direct in-
+struction on using a variety of sentences when writing paragraphs. Beyond the
+instruction on sentence variety, the CLE would also have great utility for other direct
+instruction and for higher-order skills across the middle-school curriculum. This is a
+desirable blend of cognitive and constructive strategies, because the benefits of both mod-
+els will be realized. The instructional strategy specified in the group leadership case study
+at the end of this chapter is also an example of blending a CLE into the Dick and Carey
+Model, but in this instance there would be an impact on some of the cognitive design
+assumptions. Although the web-based instruction for participants would be provided
+within typical cognitive-design guidelines, the group-based problem-solving sessions, in
+which participants set their own agendas and choose their own priorities, would result
+in different learning outcomes for different groups and varying levels of mastery by in-
+dividual learners within groups. This makes replication with predictable outcomes dif-
+ficult, and the variability in performance presents problems for formative evaluation,
+revision, and certification of achievement. The authors, however, have chosen to spec-
+ify the CLE for the case study for two reasons. First, the prerequisite skills were cov-
+ered in the web-based instruction. Second, the group-based problem-solving sessions
+would elicit active participation in more authentic performance than could have been
+offered in direct instruction. As in most decisions for planning instruction, choosing
+instructional strategies will be guided by careful analysis of instructional goals and thor-
+ough understanding of the needs of learners and the parent organization.
+Student Groupings
+When you are planning the learning components of an instructional strategy, you
+also need to plan the details of student groupings and media selections. Although
+all three are considered simultaneously, the learning components of the strategy
+
+Concepts
+195
+remain the primary planning units, because they determine learning effectiveness.
+The emphasis should always be on planning student groupings and media selections
+within learning components. If a delivery system requiring distance learning or in-
+dividualized instruction has been prescribed, then some limits on student group-
+ings may exist; in most cases, however, this decision is in the hands of the
+instructional designer.
+The primary question to ask when making decisions about student groupings is
+whether requirements for social interaction exist in the performance and learning con-
+texts, in the statements of learning objectives, in the specific learning component be-
+ing planned, or in one’s foundational views of the teaching process. The type of
+student grouping (individual, pairs, small group, large group) depends on specific so-
+cial interaction requirements and is often mixed within and among the learning com-
+ponents in a lesson or unit. Remember that motivation is a key learning component
+and that social interaction and changes in student groupings provide variety and in-
+terest value even when not specifically required in the performance context or ob-
+jectives. In other instances, pedagogical methods such as active learning and
+problem-based learning employ a variety of student groupings for managing differ-
+ent learning components of the instructional strategy. The considerations for decid-
+ing about student groupings are the same whether meetings are face to face or
+mediated at a distance through technology.
+Selection of Media and Delivery Systems
+Selections of media and delivery systems share many considerations, so the two top-
+ics will be addressed together. As we begin this discussion of media selection, it is a
+good time for all of us to think back to our own school experiences. Do you remem-
+ber those few teachers who always seemed to have a video reserved for that last class
+on Friday afternoon? You remember the routine: class starts—lights off—video
+starts—video ends—lights on—bell rings—goodbye! Was that good instruction?
+Usually not, but why not? Think about the learning components of an instructional
+strategy described in this chapter. Would the Friday afternoon video be a complete
+strategy or just a part of an overall set of unit activities? The video probably could fit
+into a unit as part of preinstructional activities and content presentation, but what
+about the other learning components that are part of a complete strategy? They just
+did not happen on those Friday afternoons. This example illustrates the point of view
+in this chapter that media are useful to the extent that they effectively carry required
+learning components of an instructional strategy.
+This chapter’s initial discussion on the selection of a delivery system noted that
+it most often occurs early in the instructional design process. When working under
+the constraint of an assigned or assumed delivery system, media selection becomes a
+choice among those formats available in that system. There are two reasons why this
+limit on available media is not as problematic as one might think. First, research on
+effects of media on students’ learning—beginning with military training films in the
+1940s and continuing through radio, television, slide shows, computer-based multi-
+media and simulation, and web-based distance learning—generally concludes that the
+medium itself does not make a significant difference in how much students learn.
+Clark’s (1983) review of research established the basic argument that the design of
+instruction rather than the medium used to deliver it determines student learning.
+In a summary of research eighteen years later, Russell (2001), focusing more on dis-
+tance learners’ achievement, reached conclusions very similar to Clark’s. Although
+Russell’s updated web site (http://nosignificantdifference.wcet.info/about.asp) lists
+a number of studies reporting improved student performance in mediated distance
+learning, it is difficult to attribute the positive results to the medium itself because of
+changes in instructional strategies for the distance learning treatments that were not
+controlled in the studies. The implication for the instructional designer (with some
+
+196
+Chapter8 Developing an Instructional Strategy
+qualifications discussed in the following paragraphs) is that almost any media will
+work for most teaching-learning requirements.
+Second, designing instruction under an imposed delivery system does not partic-
+ularly limit the media formats available. Common media formats ranging from text,
+graphics, audio, hypertext, and motion video through simulations, real objects, and au-
+thentic environments can be displayed or represented in a low-tech delivery system
+with an instructor or AV equipment in a classroom or a high-tech delivery system via
+computer or the web. Regardless of whether instruction is low tech or high tech, the
+learning components of an instructional strategy are still the key predictors of learner
+success, and must be provided by the instructor, by mediated materials, or by class-
+mates, workmates, colleagues, family, friends, or the learners themselves.
+At this ideal point in the instructional design process, once decisions have been
+made about content sequencing and clustering and the learning components have been
+planned, appropriate decisions can be made regarding media selection and a delivery
+system. How are these choices made? Certainly there are practical considerations one
+immediately thinks of in terms of availability of resources and personnel. But there
+are prior decisions that should be made that relate to the selection of appropriate me-
+dia for the various domains of learning and for certain task requirements found in
+objectives.
+Media Selection for Domains of Learning
+Gagné et al. (2004) have developed a ma-
+trix for choosing effective instructional media and delivery methods. The matrix brings
+together considerations of domains of learning, Gagné’s events of instruction, delivery
+methods and strategies, and types of media. The matrix is accompanied by a table with
+summary decisions about media characteristics that should be excluded or selected for
+different domains of learning. Interested readers may want to consult the source for
+details of the media selection logic and the decision table. In our view the critical deci-
+sion points in the matrix and table can be distilled down to two questions: (1) Is prac-
+tice with intelligent, adaptive feedback required for learning? and (2) Is physical practice
+required for learning? The answers to both of these questions are found in the domain
+of learning represented by the objectives being taught.
+Intellectual Skills. Consider the analysis of media used to teach intellectual
+skills. Research suggests that learners should be provided precise corrective feedback
+to responses made during the learning process. Often there is more than one “correct
+answer.” In order to provide responsive feedback to learners’ practice, one would
+choose interactive media such as a human instructor, a peer tutor, a mentor, a trainer,
+or a computer-based smart system. If one-way media such as large-group lecture or
+informational web pages were chosen, then supplemental student materials that
+require responses and provide feedback could be developed, or study groups could be
+organized. The key is that the medium of choice must be intelligent and adaptive, be-
+cause feedback and guidance to learners will change based on their practice responses.
+Verbal Information. If the instructional goal is in the domain of verbal infor-
+mation, there is still the requirement of eliciting responses from learners, but there
+is less need for intelligent, adaptive feedback. Students can easily compare their own
+responses to the correct answers, so there is less need for interactive media with ver-
+bal information goals.
+Psychomotor Skills. When learning a motor skill begins by learning an execu-
+tive routine (describing what the learner will do and how under various circum-
+stances), this first phase can be treated as an intellectual skill. As the learner masters
+the executive routine, however, practice and feedback are required either using sim-
+ulators or in the real physical environment with any real equipment and objects de-
+scribed in the instructional goal. Simulators can be designed to provide feedback but
+an instructor often provides a debriefing that includes feedback after a simulation
+
+session. When psychomotor learning includes practice with real objects, a peer, coach,
+or instructor is often required for feedback; however, advanced learners can analyze
+their own performance using practice aids and/or audio-video recordings.
+Attitudes. Research about how we learn attitudes suggests that one of the most
+powerful methods is to observe a person we regard highly doing something for which
+they are rewarded or have received approval. It is then more likely that we will tend
+to make the same choice when we are in a similar situation. For teaching attitudes
+then, the visual media, such as television or digital video, are often suggested. Role
+playing, which is also effective for learning attitudes, requires interaction that can be
+face to face, online, or simulated in games or virtual meeting spaces.
+The purpose of this review has been to suggest that although media is less im-
+portant than other factors, some differences in learning outcomes are reflected in the
+media used to deliver instruction. However, it cannot be assumed that the objectives
+are all in the same domain. This choice will be simpler for a short lesson, in which
+all of the objectives might be intellectual skills or verbal information. As the size of
+instruction increases—for example, to a forty-hour course—there most likely will be
+a mixture of domains represented in the objectives, making it necessary to select me-
+dia for clusters of similar objectives or attempt to mix compatible media for a variety
+of objectives.
+Media Selection for Certain Learner Characteristics
+There are two instances in se-
+lecting media in which learner characteristics are critical considerations. First, media
+for learners with sensory, cognitive, or learning disabilities must comply with re-
+quirements of the Americans with Disabilities Act for accommodating disabilities, or
+assistive means must be chosen that supplement the media to accommodate the dis-
+abilities. Sometimes it is the design of the medium that enables accommodations for
+disabilities. For example, blind Internet users have access to design features such as
+screen reader software, speech-enabled browsing, or Braille display. The key for en-
+abling such access requires following established design standards for what are termed
+“accessible” web pages. The second instance in which learner characteristics can dic-
+tate media selection is for a target audience of nonreaders or which includes non-
+readers, for whom audio and pictorial media will have obvious benefits.
+Media Selection for Certain Task Requirements Found in Objectives
+In addition to
+matching media to learning domains and learner characteristics, task requirements
+found in objectives can limit media choices. First the designer should ask whether
+specific sensory discriminations (visual, auditory, tactile, etc.) are required to master
+the objective. If the answer is yes, then the medium or combination of media must be
+capable of managing the sensory requirements in content presentation, learner par-
+ticipation, and assessment. A second question the designer should ask is whether so-
+cial interaction is required for mastery of the objective. If the answer is yes, this
+requirement will need to be accommodated in learner participation and most certainly
+in assessment. As mentioned previously, social interaction may not require face-to-
+face encounters and could be managed for some purposes online or simulated in vir-
+tual reality.
+Media Selection for Replacing the Need for Instruction
+It is worth reminding de-
+signers at this point in the ID process that education and training are expensive; al-
+ternate paths to mastering skills and improving performance are worth considering.
+It is easy to focus one’s attention narrowly on the instruction to be developed when
+it is possible that job aids, performance support tools (PSTs), or electronic perfor-
+mance support systems (EPSSs) could replace some or all of the instruction. We men-
+tioned job aids and performance support earlier in this chapter but will provide more
+detail here because they are forms of media. Job aids are any tools that support
+Concepts
+197
+
+198
+Chapters Developing an Instructional Strategy
+performance of a task or skill. Some examples of
+job aids that replace instruction are
+informative signage in a library to guide students to information resources, a table of
+the periodic elements on the front wall for student reference in a chemistry classroom,
+a government employee’s “cheat sheet” of acronyms for different agencies, a decision
+map that an auto repair technician uses to troubleshoot your car, or a calculator pro-
+grammed to run quality control algorithms for a production manager. PSTs and EPSSs
+are higher-tech, computer-based forms of job aids. If there is a distinction between
+the PSTs and EPSSs, it would be that PSTs are more stand-alone and not as integrated
+into the performance context, but the distinctions between the two are disappearing
+in common usage. Performance support tools basically do three things: streamline and
+automate procedures, provide information needed for a task, and provide logic re-
+quired for making decisions. These three tasks are supported through such functional
+tools as databases, hypermedia, tutorials, expert systems, wizards, task tracking,
+process modeling and visualization, and so forth. Examples of performance support
+systems include the interview sequence in TurboTax, the wizards in Microsoft Office
+software, the tutorials in Adobe Photoshop, the customized software a day trader uses
+to track the market and time stock trades, and the incident-tracking software inte-
+grated with GPS that a police dispatcher uses to route officers to emergency calls.
+Using job aids or performance support as a substitute for instruction can be as
+simple as laminating a “how-to” card for use at a computer workstation or as involved
+as authoring a complex software system. In most instances job aids and performance
+support won’t eliminate instruction completely, but can shorten learning time and
+improve precision in job performance. For those interested in investigating job aids
+and performance support further, we recommend Gery’s (1991) original book on
+EPSSs, Brown’s (1996) book on developing EPSSs, Dickelman’s (2003) collection of
+articles, and Rossett and Schafer’s (2006) book on job aids and performance support.
+Practical Considerations in Choosing Media and Delivery Systems
+An important
+factor in delivery system selection is the projected availability of various media for
+the environment in which the instructional package will be used. If the materials will
+be used in the learning resource center of a public school, community college, or uni-
+versity, then a whole array of media devices would probably be available to the learner
+and instructor. In contrast, if the package is designed for home study or use on the
+job or
+acommunity center where equipment may be limited, you must either develop
+a means of making that equipment available or limit media selection to reasonable
+expectations of availability. The ubiquity of computers and online access in recent
+years has changed how we think about “reasonable expectations of availability.” If
+an Internet-capable computer is not available at home, then access can be obtained at
+work, school, or public library, thus opening media selection to the web and in some
+cases to CD, DVD, and proprietary software.
+Computers, the web, and broadband access have enabled delivery of text, graph-
+ics, audio, video, and interactivity by means of a single medium or as discrete items
+using a single access point. This consolidation of stimulus features into a single de-
+livery system simplifies media selection and distribution of instruction. Concerns re-
+garding the ability of instructors and students to manage the computer or web
+interface and associated software are decreasing as delivery of audio, video, and in-
+teractivity becomes more and more intuitive, seamless, and platform independent.
+This trend is seen most clearly in e-learning portals and the porting of web content
+for handheld computers, PDAs, and cell phones, and the ease of accessing/downloading
+blogs, RSS feeds, newsfeeds, webcasts, and podcasts, as well as photo, video, and audio
+sharing.
+A related factor in media selection is the ability of the designer or an available
+expert to produce materials in a particular medium. For example, you may find that
+computer-assisted instruction would be an ideal medium for a particular instructional
+objective, but because you do not already have the skills to develop instruction using
+
+Examples
+199
+computers or the time to learn them, or because there is no staff available
+to do it, an-
+other choice must be made.
+The flexibility, durability, and convenience of the materials within a specified
+medium are other factors. If the materials are designed so that they require equipment
+found only in a learning center, is there a learning center available? Is it open during
+hours when students can participate in independent study? Are the materials in a
+form that students can handle alone without destroying either the materials or equip-
+ment required for the materials? Should the materials be portable and, if so, how
+portable can they be with the media you have chosen?
+The final factor is the cost effectiveness, over the long run, of one medium com-
+pared to others. Some materials may be initially cheaper to produce in one medium
+than another, but these costs may be equalized when one considers costs in other ar-
+eas such as lecturers, evaluators, and feedback personnel. It might be cheaper to video-
+tape a lecture for a large group of students to view again and again as needed, which
+frees the lecturer or specialist to work with small groups of students or to help indi-
+viduals solve problems.
+All the factors discussed here represent either theoretical or practical criteria that
+must be met. These criteria illustrate the importance of media selection in the in-
+structional development process. In theory it would be ideal to delay the choice of a
+delivery system until media have been chosen for the components of the instructional
+strategy; however, in practice, nearly all projects begin with the delivery system al-
+ready established. Regardless of the circumstance, most delivery systems offer a range
+of media alternatives. Matched with a thorough front-end analysis and learning con-
+text analysis, the designer can maximize the effectiveness of the instruction with a
+variety of media formats in a course or workshop.
+Examples
+his Examples section synthesizes the steps a designer would take in the process
+of developing an instructional strategy. Procedures and criteria for evaluating the
+strategy are also described.
+The Process of Developing an Instructional Strategy
+Assigning objectives to lessons and consolidating media selections are two steps in
+developing an instructional strategy (Figure 8.1; p. 169) that have not yet been dis-
+cussed. Both of these are process steps that integrate some of the work of developing
+an instructional strategy, so they will be described in this section.
+Now that you have an idea of what is included in an instructional strategy, you
+can see that it would be inappropriate to go directly from a list of performance ob-
+jectives to writing instructional materials without first planning and documenting
+your instructional strategy. The instructional strategy is a product that can be used
+as any of the following:
+e Prescription to develop instructional materials
+e Set of criteria to evaluate existing materials
+¢ Set of criteria and a prescription to revise existing materials
+¢ Framework from which instruction can be organized and managed and student
+participation can be planned
+Regardless of the availability of existing instructional materials, the instructor should
+develop an instructional strategy for a set of performance objectives before selecting,
+adapting, or developing instruction.
+What is needed to develop an instructional strategy? The instructor should begin
+with an instructional design that includes: (1) an instructional goal and goal analysis,
+
+200
+Chapter8 Developing an Instructional Strategy
+(2) subskills identified through an instructional analysis, (3) a list of performance ob-
+jectives, (4) associated test items, (5) learner analysis, (6) learning context analysis,
+and (7) performance context analysis.
+Having completed all these steps, you are ready to develop your instructional strat-
+egy, realizing that you have already completed some of the work needed. You have
+already (1) identified objectives, (2) identified prerequisite knowledge (through your
+analysis of the relationship among subskills in the instructional analysis), (3) iden-
+tified the sequence for presenting instruction (when you completed your design eval-
+uation table and your analysis diagram), (4) identified the content required (when
+you analyzed the knowledge and skills during the instructional analysis), and (5) iden-
+tified appropriate test items for each objective. All this information, already included
+in your design evaluation table, will serve as input for the development of the in-
+structional strategy.
+Even though we recommend that learning components in an instructional strat-
+egy occur in the order presented in the previous section (preinstructional activities,
+presentation of content, student participation, assessment, and follow-through), we
+do not recommend that you try to develop your instructional strategy in this order.
+The developmental sequence differs from the suggested order in which students en-
+counter learning components during a lesson.
+The best sequence for developing your instructional strategy is as follows:
+1. Indicate the sequence of objectives and how you will cluster them for instruc-
+tion. To do this, consider both the sequence and the size of clusters that are ap-
+propriate for the attention span of students and the time available for each session.
+In designing the sequence, remember to include review or synthesizing activities
+when needed. The decisions you make about sequence and clusters can be sum-
+marized using a form such as that shown in Table 8.4. Later, this prescription
+will help you assign objectives to lessons.
+2. Indicate your approach to preinstructional activities, assessment, and follow-through.
+The relevant issues, listed in Figure 8.3, can be answered in narrative form with ref-
+erence to each of the headings in the figure. Note that decisions about student group-
+ings and media selection are made while these components of the strategy are
+Performance Objectives for Main Step 6 from Table 6.7
+Sequenced and Clustered
+8.4
+Clusters*
+Instructional Goal Steps
+1
+Main step 1: Prepare for discussion
+2
+Main step 2: Set agenda
+3
+Main step 3: Convene group
+4
+Main step 4: Introduce task
+5-8
+Main step 5: Manage thought line
+Cluster 5
+Cluster 6
+Cluster 7
+Cluster 8
+9-12
+Main step 6: Manage cooperative group interaction
+Cluster 9
+Cluster 10
+Cluster 11
+Cluster 12
+Objectives:
+Objectives:
+Objectives:
+Objectives:
+Giied
+6.3.1
+6.6.1
+Gaga
+6.11.1
+6.1: Main step 6
+6.1.2
+6.4.1
+6.6.2
+6.7.2
+6.12.1
+6.2.1
+6.4.2
+6.6.3
+6.8.1
+Gal2, 2:
+6.2.2
+6.5.1
+6.6.4
+6.9.1
+6.13.1
+6.6.5
+6.9.2
+6.14.1
+6.6.6
+6.10.1
+6.14.2
+6.6.7
+6.15.1
+13
+Main step 7: Summarize/conclude discussion
+Terminal objective
+*All clusters are designed to require approximately two hours (allocated time in learning center).
+
+i 1 Gg uTe
+Format for Writing Preinstructional, Assessment,
+Bins
+and Follow-Through Learning Components Including
+Their Student Groupings and Media Selections Plans
+PREINSTRUCTIONAL ACTIVITIES
+MOorTIVATION: Explain how you will gain learners’ attention and maintain it
+throughout instruction.
+OBJECTIVES: Explain how you will inform the learners about what they will be
+able to do when they finish your lesson. Explain why doing this is important to
+the learners.
+ENTRY SKILLS: Explain how you will inform learners about skills they should al-
+ready possess and how you will promote learners’ active recall of relevant men-
+tal contexts in which the new skills can be integrated.
+STUDENT GROUPINGS AND MEDIA SELECTIONS: Explain how you will group stu-
+dents (e.g., individualized, small subgroups, total group). Describe the media se-
+lection (e.g., live lecture, videotape, print, web-based).
+ASSESSMENT
+PRETEST: Explain whether you will test for entry skills and what you will do if a
+learner does not have them. Explain also whether you will test for skills you will
+teach.
+PRACTICE TESTS: Explain how you will use practice tests and rehearsal activities
+and where they will be located in the instruction.
+PosTTesT: Explain when and how the posttest will be administered.
+STUDENT GROUPINGS AND MEDIA SELECTIONS: Explain how you will group stu-
+dents for assessments (e.g., individualized, small subgroups, total group).
+Describe the media selection (e.g., paper and pencil, product development, live
+performance or video, computer-administered and scored).
+FOLLOW-THROUGH ACTIVITIES
+Memory AID: Describe any memory aids that will be developed to facilitate re-
+tention of information and skills.
+TRANSFER: Describe any special factors to be employed to facilitate performance
+transfer.
+STUDENT GROUPINGS AND MEDIA SELECTIONS: Explain how you will group stu-
+dents (e.g., individualized, small subgroups, total group). Describe the media
+selection (e.g., live lecture, videotape, print, web-based).
+planned. Note also that these components of the instructional strategy apply to all
+of your objectives; that is, they are normally planned once for your total unit or les-
+son. The next section will apply to individual objectives or clusters of objectives.
+. Indicate the content to be presented and student participation activities for each
+objective or cluster of objectives, for which you may wish to use a form similar
+to the one included in Figure 8.4. The objective number from your list of per-
+formance objectives is identified at the top of the form. Your form should include
+two main sections: content to be presented and student participation. The pre-
+sentation section should briefly describe the required content and learning guid-
+ance. In selecting examples for guidance, remember to choose congruent examples
+that are most likely to be familiar and interesting to learners. The participation
+section should illustrate a sample practice exercise and the type of feedback that
+will be provided in the instruction. Figure 8.4 will be used as part of the infor-
+mation required for assigning objectives to lessons and for developing or select-
+ing instructional materials. Don’t forget to include a component that indicates
+your strategy for teaching the terminal objective at the end of your instruction,
+and remember to include notes about student groupings and media selection.
+201
+
+202
+Chapter8 Developing an Instructional Strategy
+Format for Writing Content Presentation and Student
+Participation Learning Components
+Objective Number
+CONTENT PRESENTATION
+CONTENT:
+EXAMPLES:
+STUDENT GROUPINGS AND MEDIA SELECTIONS:
+STUDENT PARTICIPATION
+PRACTICE ITEMS AND ACTIVITIES:
+FEEDBACK:
+STUDENT GROUPINGS AND MEDIA SELECTIONS:
+4. Review your sequence and clusters of objectives, preinstructional activities, as-
+sessment, content presentation, student participation strategies, and student
+groupings and media selections. Using this information—coupled with the
+amount of time available for each lesson and the predicted attention span of tar-
+get learners—assign objectives to lessons or learning sessions. The first session
+will undoubtedly contain preinstructional activities, and the last will include the
+posttest or feedback from the posttest. Intervening lessons should include time
+for any needed review, presentation, and participation.
+5. Review the entire strategy again to consolidate your media selections and either
+(1) confirm that they fit an imposed delivery system or (2) select a delivery sys-
+tem that is compatible with the learning and performance context.
+Several things should be noted about developing an instructional strategy as out-
+lined here. First of all, certain instructional components must be considered in terms
+of the entire sequence of instruction; that is, preinstructional, assessment, and
+follow-through activities apply to the whole lesson. On the other hand, the content
+presentation, practice, and feedback sections must be completed for each objective or
+cluster of objectives, including your terminal objective. It is not intended that you write
+the whole lesson in the strategy. If you do, then you have written too much. The pur-
+pose of the written strategy is to require you to think through the entire lesson be-
+fore you start developing or selecting any instruction.
+Instructional Strategy Evaluation
+With the completion of the instructional strategy, you are at another important check-
+point in the instructional design process. Now is a good time to do some more check-
+ing with both SMEs and learners. Their reactions will save needless writing and
+revision later on. The time required is small compared to the value of the feedback.
+Subject-matter experts and individuals familiar with the needs, interests, and at-
+tention spans of learners can be asked to review all three of your strategy tables and
+to pinpoint potential problems. Spending a short time with selected reviewers now
+may save hours during later stages of the instructional development process. You may
+need to provide reviewers with additional information such as a description of your
+instructional goal, a list of your objectives, and a description of the characteristics of
+your intended learners. This information will help reviewers judge the quality of the
+information included in your strategy.
+Now is also the time to try out your instructional strategy and assessments with
+one or two learners. The procedure is to explain to the learners that you are de-
+veloping some instruction and would like to see whether you have an adequate out-
+line of what you are going to teach. Go through the strategy just as you have written
+it, but in this case simply explain it to the learners. You might show them some of
+
+Case Study: Group Leadership Training
+203
+the examples and ask them to do the practice activities. Do they understand, and
+can they participate? Give them some or all of your test items and see how they
+do. This is a very informal process, but it can yield valuable information that
+you can use to revise the strategy before you begin to write the instructional mate-
+rials or instructor guide, create a storyboard, or prepare a web-based instructional
+lesson.
+Case Study: Group Leadership Training
+here are two versions of an instructional strategy in this case study. The first ver-
+sion illustrates the five phases of a cognitive instructional strategy that follows
+the Dick and Carey model. The second version uses a constructivist learning envi-
+ronment for the same goal. For additional cognitive and constructivist examples of
+instructional strategies, refer to the school-based example in Appendixes F, G, and H
+at the end of the book.
+Cognitive Instructional Strategy
+The five phases to planning the cognitive instructional strategy for a unit of instruc-
+tion are as follows:
+1. Sequence and cluster objectives.
+2. Plan preinstructional, assessment, and follow-through activities for the unit with
+notes about student groupings and media selections.
+3. Plan the content presentations and student participation sections for each
+objective or cluster of objectives with notes about student groupings and media
+selections.
+4. Assign objectives to lessons and estimate the time required for each.
+5. Review the strategy to consolidate media selections and confirm or select a de-
+livery system.
+We will consider each of these in turn, with examples from the group leadership case
+study that we have carried throughout the book.
+Sequence and Cluster Objectives
+The first step in planning the instructional strat-
+egy is to sequence and cluster performance objectives. The subskills and instruc-
+tional goal from Figure 4.8 (p. 81), Lead Group Discussions Aimed at Solving
+Problems, are included in Table 8.4. Fourteen clusters of objectives are identified,
+and two hours of instruction are planned for each cluster. Although not broken out
+for this illustration, the objectives for main steps 1 through 4 are each assigned to
+their own cluster. The objectives for main step 5, “thought line,” are divided into
+four separate clusters. The objectives for main skill 6, “Manage cooperative group
+interaction,” are broken out into clusters 9 through 12. The content and nature of
+the objectives in each cluster were analyzed to ensure that they represented a log-
+ical set of skills. Cluster 9 contains the objectives related to recognizing and en-
+gendering cooperative behavior, and cluster 10 includes objectives for recognizing
+and defusing blocking behaviors of group members. Cluster 11 deals with recog-
+nizing and alleviating group stress. Cluster 12 focuses on objectives for all subor-
+dinate skills of main step 6 addressed together. Cluster 13 includes all objectives
+subordinate to main step 7, “Summarize/conclude discussion.” Cluster 14 contains
+the terminal objective of all seven main steps and their subordinate skills. This clus-
+ter reflects the entire leadership process.
+The clusters of subskills planned and the amount of time assigned may need to
+be revised as you continue to develop the strategy. This initial structure, however, will
+help you focus on lessons rather than on individual objectives.
+
+204
+cChapter8 Developing an Instructional Strategy
+Plan Preinstructional, Assessment, and Follow-Through Activities
+These learning
+components of the instructional strategy relate to the overall lesson or lessons and do
+not refer to individual instructional objectives within a lesson. First, how will you de-
+sign preinstructional activities? Remember, this area contains three separate sections:
+motivation, objectives, and entry skills. Figure 8.5 shows the instructional strategy plans
+for these components. Notice that the information used in the lessons is not included
+in the figure, the objectives are not written out, and the entry skills are not listed. Instead,
+what you will need to do when developing the instruction is briefly described, along
+with notes about student groupings and media selection.
+Focusing now on the assessment and follow-through phases of the instructional
+strategy for the instructional goal, how would you plan these activities for NCW lead-
+ers? Figure 8.6 includes plans for pretests, posttests, and follow-through activities. A
+pretest focused directly on the objectives included in each session will be adminis-
+tered at the beginning of the session except for clusters 8, 12, and 14. No pretest will
+be administered in these sessions because pretest data for these objectives, main steps
+5, 6, and the terminal objective, will have been collected in preceding sessions.
+Likewise, a cluster-focused posttest will be administered at the conclusion of each ses-
+sion. A terminal objective posttest will be administered during the final session. Given
+the characteristics of the leaders and their situation as volunteers in their neighbor-
+hoods, the posttests will be administered informally and represented as practice ac-
+tivities rather than as tests. It will be made clear to learners that the assessments are
+included to help them focus and practice skills and to help the staff learn about the
+strengths and weaknesses in the instruction.
+The bottom portion of Figure 8.6 contains the designers’ prescriptions for follow-
+through activities. Included are plans for memory aids and transfer support as lead-
+ers plan and conduct meetings in their neighborhoods. Student groupings and media
+selections are also noted in the figure.
+figure
+Sino
+Preinstructional Learning Components for Unit on Leading Group
+Discussion with Student Groupings and Media Selections
+PREINSTRUCTIONAL ACTIVITIES
+MotivaTION: Prior to main step 1, “Prepare for discussion,” the County NCW
+Coordinator will welcome the new leaders, provide praise for the volunteers,
+and discuss the critical role of NCW leaders in improving and maintaining the
+quality of life in the community. A uniformed police officer will welcome partic-
+ipants, discuss the relationship between NCW associations and the police de-
+partment, present statistics on current crime and trends in neighborhoods
+(nature and frequency) around the state, discuss the financial and emotional
+costs of such crimes to families, and present actual statistics on the effectiveness
+of local NCW programs in reducing neighborhood crime. Actual local instances
+of NCW leader effectiveness will be highlighted.
+—
+OpjecTIVEs: The critical role of the discussion leader in NCW groups will be de-
+scribed. An overview of the tasks leaders perform before and during meetings
+will be presented. A video of an actual group discussion, highlighting the role of
+the leader at each step, will be shown.
+ENTRY SKILLs: Learners will all have completed the instruction on problem-solving
+group discussion methods. They will be heterogeneous in their group discussion
+skill levels due to their varying ages, education levels, work experience, and group
+problem-solving experience. They will enter the leadership instruction regardless
+of their posttest performance levels in the group membership instruction.
+STUDENT GROUPINGS AND MEDIA SELECTIONS: Instructor-led, large-group discus-
+sion; video playback.
+
+figure
+8.6
+Case Study: Group Leadership Training
+Testing and Follow-Through Learning Components
+for Unit on Leading Group Discussion
+ASSESSMENT
+PRETESTS: Due to the heterogeneous nature of the NCW leaders and the varied
+group participation experiences they have had, a pretest will be administered at
+the beginning of each of the sessions. The pretest will be informal and adminis-
+tered as an instructional activity to be collected. For sessions 1 through 3, the
+pretest will be a print document. For sessions 4 through 14, it will consist of a
+staged NCW meeting (video) that leaders watch. During viewing, they will use
+an observation form to tally the number of times named leader behaviors occur
+in the meeting. After instructional materials are developed and formative evalua-
+tion activities are complete, trainers may choose to dispense with the pretest for
+evaluation purposes. They may choose, however, to maintain the pretest as a pre-
+instructional learning tool to focus learner attention on the objectives.
+STUDENT GROUPING AND MEDIA SELECTION: Individualized, web-based; streaming
+video; downloadable observation form.
+PosTTests: A small learning site posttest will be administered at the conclusion
+of each session. Clusters 8 and 12 will each consist of a performance posttest
+that requires leaders to manage the discussion thought line and manage the co-
+operative group interaction.
+A final posttest will be administered during the last evening of training. To
+maximize the authenticity of the assessment, the examination will be designed
+to accommodate learners who are volunteers in a community setting, and it will
+be completed in three sections: a product section, a process section, and an
+analysis/feedback section.
+The product part of the final posttest will require learners to complete the
+first three main steps (1. Prepare for discussion; 2. Set agenda; and 3. Convene
+group) in preparation for the first actual NCW meeting they will lead in their
+own neighborhoods. Leaders will independently make these preparations be-
+tween the thirteenth and fourteenth instructional sessions and bring copies of
+their plans and materials to the last session. They will submit one copy of their
+plans (product) for review.
+For the process portion of the posttest, leaders will break into small groups
+of four persons. Within their small groups, each member will lead a fifteen-
+minute group discussion on the “problem” topic he or she has prepared for the
+first community meeting. Their leadership performances will be videorecorded
+within each group.
+For the last part of the posttest, learners will discuss the leadership perfor-
+mances of members within their groups. During these discussions, members will
+focus on each leader’s strengths relative to introducing the task, managing the
+thought line, engendering cooperative member behaviors, defusing blocking be-
+haviors, and alleviating group stress. Through these discussions, members will
+receive feedback on the positive aspects of their performances. Leaders may also
+review the videos of their own meetings to “watch themselves in action.”
+The effectiveness of the overall instruction will be assessed through the
+plans learners submitted, the videos of their leadership, and the interactive dis-
+cussion in which learners critiqued each other’s performances.
+STUDENT GROUPING AND MEDIA SELECTIONS: Small and individual grouping;
+print, videorecording with playback.
+FOLLOW-THROUGH ACTIVITIES
+Memory A1p: Memory aids planned include checklists of member and leader be-
+haviors that leaders can use to focus their attention as they read meeting tran-
+scripts or view videos of simulated meetings. Leaders will take copies of the
+(continued)
+205
+
+206
+Chapter8 Developing an Instructional Strategy
+Continued
+8.6
+checklists with them for reference as they plan for meetings in their
+neighborhoods.
+TRANSFER: The NCW area coordinator schedules biannual meetings with NCW
+leaders. During these meetings successes, issues, and problems encountered in
+leading group discussions within the neighborhoods will be shared. In addition,
+the NCW coordinator will remain on call for leaders as they plan their meetings.
+Leaders will also be given names and telephone numbers of all NCW leaders at-
+tending the training sessions. Hopefully, these leaders will form a network of
+support for each other, sharing ideas and plans. Finally, a sample of leaders will
+be selected for a performance site posttest. Information gathered during these
+sessions on any assistance needed by leaders will be shared with the local NCW
+coordinator and local police representatives.
+STUDENT GROUPING AND MEDIA SELECTIONS: Individualized, large- or small-group
+discussion; print job aid.
+Plan Content Presentation and Learner Participation
+Content presentation and
+learner participation sections make up the interactive part of the lesson. They are
+considered the exchange or interface point. The presentation section has two parts—
+namely, the content and learning guidance. The learner participation compo-
+nent has two areas: sample practice items and activities and the planned feedback
+strategy.
+Figure 8.7 includes performance objectives for main step 6, “Manage coopera-
+tive interaction,” as an illustration of how this format is used to sketch out the in-
+structional strategy. Each objective is stated, followed by a description of the content
+and examples to be presented. In cases where videos will be used to present content,
+a description of the action is provided. All instruction and practice will be web-based
+up to objective 6.5.1. Notice that no new content about the objective is included
+for objective 6.5.1 because the skill-related content was presented online in the pre-
+ceding objectives. Instead, media, materials, and general instructions for interac-
+tive meetings are described. In this instance the content presentation and student
+participation components are intertwined. This example illustrates how hierarchi-
+cal skills build on each other and how the table format can be adapted for each
+objective.
+At this point, we have completed examples of how to design the instructional strat-
+egy for the following: (1) sequencing and clustering objectives; (2) planning prein-
+structional, assessment, and follow-through activities; and (3) identifying content
+presentation and learner participation activities. Student groupings and media selec-
+tions have also been noted as the learning components were planned.
+Assign Objectives to Lessons
+With this information complete, we should review it
+and allocate prescribed activities to lessons. Lesson prescriptions are included in
+Figure 8.8 on page 211. Compare the strategy for individual sessions in Figure 8.8 with
+the initial sequence and cluster of objectives in Table 8.4. Notice that we predicted a
+total of fourteen two-hour clusters in Table 8.4, but added an additional two hours
+of instruction for fifteen sessions in Figure 8.8. This was necessary to allow for pre-
+instructional, motivational, and pretest activities in the first session. Within the re-
+maining sessions, pretest and posttest activities are added. Again, you must consider
+the timelines tentative until you have developed the instruction and tested it with

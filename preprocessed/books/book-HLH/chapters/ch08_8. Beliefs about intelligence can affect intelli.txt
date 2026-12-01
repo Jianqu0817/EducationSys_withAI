@@ -1,0 +1,368 @@
+8    BELIEFS ABOUT INTELLIGENCE
+75
+8
+BELIEFS ABOUT INTELLIGENCE
+CAN AFFECT INTELLIGENCE
+MINDSET
+
+76
+II
+PREREQUISITES FOR LEARNING
+PAPER
+
+“A social-cognitive approach to motivation and
+personality”1
+BELIEFS ABOUT INTELLIGENCE
+CAN AFFECT INTELLIGENCE
+8
+QUOTE
+“Implicit beliefs about ability predict whether individuals will be
+oriented toward developing their ability or towards documenting the
+adequacy of their ability”.
+Why you should read this article
+When you see someone push a door that says “pull” on it, do you view
+that person as stupid or rather do you see them as someone of otherwise
+normal intelligence, merely doing an unintelligent thing in that
+moment? According to this article, your response to that question might
+reveal a lot more than you think about your self-concept, self-esteem, and
+your view of the external world.
+Carol Dweck’s work on motivation over the last 40 years has been
+hugely influential in education. It’s impossible to meet someone in
+education today who isn’t familiar with the term “growth mindset”,
+however her work is also one of the most misunderstood, with many
+schools reducing her work to cheesy motivational posters and assemblies
+and the misguided idea that innate ability doesn’t matter but effort does.
+Before the terms “growth mindset” and “fixed mindset” came along,
+there were the less catchy terms “entity theorist” and “incremental
+theorist” and a set of ideas which can be crudely summarised in the
+following sentence: The extent to which an individual believes change is
+possible, largely determines their ability to affect change.
+Although her work yielded promising results in the lab, more recent
+attempts to replicate her findings in the field have led to dubious results
+(Sisk et al., 2018), and suggest that attempts to change pupils’ intrinsic
+1
+
+DWECK, C. S., & LEGGETT, E. L. (1988) A SOCIAL-COGNITIVE APPROACH TO MOTIVATION AND
+PERSONALITY. PSYCHOLOGICAL REVIEW, 95, 256–273.
+GROWTH
+MINDSET
+The belief that
+intelligence is
+malleable
+FIXED MINDSET
+The belief that
+intelligence is fixed
+
+8    BELIEFS ABOUT INTELLIGENCE
+77
+beliefs about the nature of intelligence may not be as malleable as
+once thought. Despite this, her work in the 1980s is a hugely important
+contribution to the field of motivation and remains an important
+consideration for teachers today. If a student believes that they just can’t
+learn the material you’re teaching them then why would they bother?
+There’s something liberating about the belief in the basic mutability
+of the world around us and that we are not prisoners of our DNA. The
+notion that intelligence is not fixed but rather something that can be
+refined and improved through effort and embracing challenge is an
+important starting point for anyone standing in front of a class trying to
+motivate students to learn.
+Abstract of the article
+Past work has documented and described major patterns of adaptive
+and maladaptive behaviour: the mastery-oriented and the helpless
+patterns. In this article, we present a research-based model that accounts
+for these patterns in terms of underlying psychological processes. The
+model specifies how individuals’ implicit theories orient them towards
+particular goals and how these goals set up the different patterns. Indeed,
+we show how each feature (cognitive, affective, and behavioural) of the
+adaptive and maladaptive patterns can be seen to follow directly from
+different goals. We then examine the generality of the model and use it
+to illuminate phenomena in a wide variety of domains. Finally, we place
+the model in its broadest context and examine its implications for our
+understanding of motivational and personality processes.
+The article
+This article begins by outlining two patterns of behaviour in which
+individuals display adaptive (mastery-oriented) and maladaptive
+(helpless) dispositions. The helpless pattern of behaviour is characterised
+by “an avoidance of challenge and a deterioration of performance in the
+face of obstacles” (p. 256). In direct contrast to this, the mastery-oriented
+pattern of behaviour incorporates “the seeking of challenging tasks
+and the maintenance of effective striving under failure” (p. 259). Carol
+Dweck and Ellen Leggett then claim that this difference is not accounted
+for in terms of raw ability (with some of the brightest and most skilled
+individuals showing the helpless pattern of behaviour) but rather in the
+way in which both of these types set out to complete a task.
+In attempting to explain this phenomenon, they cite research which
+claims that both of these types of student might be pursuing very
+different types of goals (Dweck & Elliott, 1983). Researchers identified two
+types of goals: performance goals in which pupils are mostly concerned
+LEARNED
+HELPLESSNESS
+Not trying after
+experiencing
+repeated failures
+
+II
+PREREQUISITES FOR LEARNING
+78
+The big question at this point then is, why do certain students favour
+performance goals which focus on measuring their ability whereas
+other students choose behaviours focused on the increasing of their
+ability? For the researchers, this is accounted for by individual beliefs
+with measurable results such as exam scores and then learning goals
+(these are now referred to as mastery goals) in which pupils are more
+interested in improving their general competence and mastering the
+topic. As the authors neatly put it: “in challenging situations, helpless
+children might be pursuing the performance goal of proving their ability,
+whereas the mastery-oriented children might be pursuing the learning
+goal of improving their ability” (Dweck & Leggett, 1998, p. 259).
+In other words, if you want students to become proficient in a specific
+domain of knowledge then describing the desired outcome in terms of
+a target grade or exam score might actually be a poor way of achieving
+mastery in that domain. Why is this? Well the authors claim that it all
+comes down to implicit theories about the nature of intelligence and
+whether or not you think it is something that can be changed or is a
+static entity.
+To test this, researchers set up tasks where the stated goals at the
+outset were either mastery-oriented or performance-oriented. When
+children were given goals that were about the acquisition of skill over
+evaluation, their assessment of their current ability was irrelevant and
+they chose a task displaying a mastery-oriented pattern. However when
+children were given a goal-based evaluation, they chose tasks that they
+felt were consistent with their perceived ability. In short, if students
+believe that their ability is low and then ask them to do a test that will
+reveal that perceived ability, they will invariably shut down. Why would
+you take a test if you think you are going to fail it?
+Exam scores
+(performance) are
+not the same as
+learning
+TWO DIFFERENT INFERENCE RULES
+INTERESTINGLY, students with a performance goal have a
+perception of effort which is inversely related to ability. Their
+inverse rule states that if you need to put a lot of effort
+into something, then it must mean you aren’t very good at it.
+However students with a learning (mastery) goal tend to use a
+positive rule where effort and ability were positively related.
+They agreed with statements such as “when something comes
+easy to you, you don’t know how good you are at it”. (Jagacinski
+& Nicholls, 1983; Surber, 1984)
+Performance versus
+mastery
+
+8    BELIEFS ABOUT INTELLIGENCE
+79
+about intelligence. Students with an entity theory of intelligence
+believe that intelligence is fixed and something you cannot control.
+In contrast, students with an incremental theory of intelligence believe
+that intelligence is something which is malleable and can be improved
+through effort. In other words, they have what is more commonly known
+today as a growth mindset. The way in which an individual conceives of
+their own intelligence as being a fixed entity was associated with the
+performance orientation whereas a conception of intelligence as being
+malleable in nature was associated with a learning orientation.
+The authors then go on to generalise these claims and suggest that
+the two theories (entity and incremental) have an important part to play
+in terms of self-concept and self-esteem. For the student with an entity
+theory of intelligence (a fixed mindset), the self is conceptualised as a
+“collection of fixed traits that can be measured and evaluated” whereas for
+the incremental theorist (a growth mindset), the self is seen as a “system
+of malleable qualities that is evolving over time through the individual’s
+efforts” (p. 266). As a result of these two different self-concepts, the ways
+in which self-esteem is generated is different. Broadly speaking, self-
+concept is the beliefs you hold about yourself such as whether you are
+male or female or whether you are good at golf or not, whereas self-esteem
+is the level of satisfaction you have with these attributes. (If you don’t care
+about golf then you won’t care if you aren’t very good at it.)
+Earlier data collected by the researchers is offered to provide support
+for this assertion. After assessing their theories of intelligence, children
+were asked to describe when they felt smart in school, in other words
+when they felt high self-esteem. As predicted by the researchers, children
+with an entity (fixed) theory of intelligence reported that they felt smart
+when their work had no errors or mistakes or when the work was easy. In
+contrast, the children with an incremental (growth) theory of intelligence
+reported that they felt smart when they mastered difficult challenges
+such as when they overcame a task they were previously unable to do or
+when they were reading a difficult book.
+ENTITY THEORY
+OF INTELLIGENCE
+Fixed mindset
+INCREMENTAL
+THEORY OF
+INTELLIGENCE
+Growth mindset
+SELF-CONCEPT
+Core beliefs about
+oneself
+SELF-ESTEEM
+How happy you are
+with yourself
+WHAT ABOUT IQ?
+BUT ISN’T THE IDEA of a growth mindset at odds with
+the notion of IQ? Well perhaps not. Dweck and Leggett claim
+that Alfred Binet, the grand architect of intelligence testing, was
+“clearly an incremental theorist” who believed that intelligence
+(Continued)
+Alfred Binet’s growth
+mindset
+
+II
+PREREQUISITES FOR LEARNING
+80
+The authors then attempt to generalise the model beyond the self and
+consider the ways in which entity and incremental theorists view the
+external world. They suggest that fixed and uncontrollable things
+tend to be measured and judged whereas things viewed as malleable
+or controllable tend to be acted upon or developed. The authors posit
+the idea that individuals with an entity theory of their own intelligence
+based on test scores or a few mistakes might also judge others as being
+intrinsically untrustworthy or incompetent based on isolated factors
+and limited evidence without consideration of contextual factors or the
+perspective of the individual concerned. An entity theorist with a fixed
+view of the world might judge a person who makes a mistake as always
+being like that, whereas an individual with an incremental theory might
+view that person as a fallible individual whose mistake is a necessary
+stepping-stone to eventual success.
+Conclusions/implications of the work for educational
+practice
+It’s important to state here that motivational approaches which seek
+to deny the significance of inborn ability are destined to fail, because
+they’re not true. If you are trying to convince students that innate
+ability accounts for 0% of success and effort accounts for 100% of
+and general capacities for learning were improvable through his
+own training programme:
+It is in this practical sense, the only one accessible to us,
+that we say that the intelligence of these children has been
+increased. We have increased what constitutes the intelligence
+of a pupil: the capacity to learn and to assimilate instruction.
+(Binet, 1909/1973, p. 104)
+The authors go on to point out the irony that the assessment tool
+he developed is now widely associated with an entity theory of
+intelligence and a performance goal paradigm in which intelligence
+is measured as a largely stable entity. However, these two
+positions should not be polarised as Dweck & Elliott (1983) point
+out that one can recognise that there are individual differences in
+ability but still emphasise the potential for growth within those
+individuals.
+(Continued)
+
+8    BELIEFS ABOUT INTELLIGENCE
+81
+success then you are misleading them. Instead of saying to students
+“talent doesn’t matter, only effort matters”, what we should be saying to
+students is “yes, talent and natural ability play a big part in success but
+effort matters on the margins, and the marginal gains can go on to yield
+significant gains”.
+Furthermore, what is crucial to also understand is that these
+dispositions really only come into play in the face of struggle or
+failure. Both entity and incremental theorists show the same
+behaviours when the work is easy, but when effort is required, then
+these differences in behaviour become apparent and it is here that the
+authors suggest that students’ innate beliefs about intelligence can
+yield marginal gains.
+How to use the work in your teaching
+A key claim in this paper, and indeed this field, is that the adoption of
+an incremental theory of intelligence (growth mindset) is positively
+correlated with goal choice, and here is where teachers can have a
+big impact. If the objective or outcome of a lesson or unit of study is
+heavily performance based, that is to say one which leans heavily on
+target grades for example, then it is possible that many students might
+adopt an entity view of intelligence and choose performance goals
+over learning/mastery goals. Students who are set performance goals in
+the form of target grades will invariably ask the question, is my ability
+adequate? Whereas students who are set learning goals might ask the
+question, how can I improve my performance and ability? So instead
+of telling the class that success can be determined by an exam score,
+the teacher might define success in terms of specific knowledge-based
+targets such as understanding what certain vocabulary means or being
+able to perform a particular experiment or understanding a tricky
+philosophical concept.
+As stated earlier, the efforts to replicate growth mindset
+interventions in the field have often been patchy and so we might
+pause to consider if motivating students is the best way to motivate
+them? Is showing them “inspirational” videos or teaching them about
+the plasticity of the brain the best way to achieve a growth mindset
+or do students feel motivated when they achieve something? As
+Graham Nuthall (2007) reminds us: “Learning requires motivation,
+but motivation does not necessarily lead to learning” (p. 35). What
+if a growth mindset is viewed as more of a philosophy as opposed to
+an intervention? All teachers should believe at some level that their
+students’ intelligence is malleable and that they can help them improve
+it, otherwise why bother? It might be the case that recognising that
+EFFORT
+Can have an
+exponential effect
+Motivation through
+achievement ≠
+achievement through
+motivation
+GROWTH
+MINDSET
+Philosophy or
+intervention?
+
+II
+PREREQUISITES FOR LEARNING
+82
+novices and experts learn in different ways for example (as discussed in
+Chapter 1, A novice is not a little expert), and that novices in particular
+need highly scaffolded learning environments (as detailed in Chapter 7,
+Why independent learning is not a good way to become an independent
+learner) might be the best way to motivate them. It may be that we
+have the causal arrow the wrong way round. To put it another way,
+motivation doesn’t always lead to achievement, but achievement often
+leads to motivation.
+Takeaways
+■
+■An entity theory of intelligence is one that believes intelligence is
+largely fixed.
+■
+■An incremental theory of intelligence is one that believes that intelli-
+gence is changeable.
+■
+■A performance goal can lead to students adopting an entity theory
+(fixed mindset).
+■
+■A learning (mastery) goal can lead to students adopting an incremen-
+tal theory (growth mindset).
+■
+■Mastery-oriented children see difficult or unsolved problems as chal-
+lenges to be mastered through effort and not as failures.
+■
+■Innate ability does matter but effort can yield marginal gains.
+References
+BINET, A. (1973). LES IDEES MODERNES SUR LES ENFANTS [MODERN IDEAS ON CHILDREN], PARIS,
+FRANCE: FLAMARION. (ORIGINAL WORK PUBLISHED 1909).
+DWECK, C. S., & ELLIOTT, E. S. (1983). ACHIEVEMENT MOTIVATION. IN P. H. MUSSEN AND E.
+M. HETHERINGTON (EDS.), HANDBOOK OF CHILD PSYCHOLOGY: VOL. IV. SOCIAL AND PERSONALITY
+DEVELOPMENT (PP. 643–691). NEW YORK, NY: WILEY.
+DWECK, C. S., & LEGGETT, E. L. (1988) A SOCIAL-COGNITIVE APPROACH TO MOTIVATION
+AND PERSONALITY. PSYCHOLOGICAL REVIEW, 95, 256–273.
+JAGACINSKI, C., & NICHOLLS, J. (MARCH, 1983). CONCEPTS OF ABILITY. PAPER PRESENTED
+AT THE ANNUAL MEETING OF THE AMERICAN EDUCATIONAL RESEARCH ASSOCIATION, NEW
+YORK, NY.
+NUTHALL, G. (2007). THE HIDDEN LIVES OF LEARNERS. WELLINGTON, NEW ZEALAND: NEW
+ZEALAND COUNCIL FOR EDUCATIONAL RESEARCH PRESS.
+SISK, V. F., BURGOYNE, A. P., SUN, J., BUTLER, J. L., & MACNAMARA, B. N. (2018). TO WHAT
+EXTENT AND UNDER WHICH CIRCUMSTANCES ARE GROWTH MIND-SETS IMPORTANT TO
+ACADEMIC ACHIEVEMENT? TWO META-ANALYSES. PSYCHOLOGICAL SCIENCE, 29, 549–571.
+SURBER, C. F. (1984). INFERENCES OF ABILITY AND EFFORT: EVIDENCE FOR TWO DIFFERENT
+PROCESSES. JOURNAL OF PERSONALITY AND SOCIAL PSYCHOLOGY, 46, 249–268.
+Suggested readings and links
+ELLIOT, A. J. (1999). APPROACH AND AVOIDANCE MOTIVATION AND
+ACHIEVEMENT GOALS. EDUCATIONAL PSYCHOLOGIST, 34, 149–169.
+AVAILABLE FROM WWW.COMMUNICATIONCACHE.COM/
+UPLOADS/1/0/8/8/10887248/APPROACH_AND_AVOIDANCE_MOTIVATION_
+AND_ACHIEVEMENT_GOALS.PDF.
+
+8    BELIEFS ABOUT INTELLIGENCE
+83
+ELLIOT, A. J., & MCGREGOR, H. M. (2001). A 2×2 ACHIEVEMENT GOAL
+FRAMEWORK. JOURNAL OF PERSONALITY AND SOCIAL PSYCHOLOGY, 80, 501–519.
+AVAILABLE FROM HTTP://ACADEMIC.UDAYTON.EDU/JACKBAUER/
+READINGS%20361/ELLIOT%2001%20ACH%2GOAL%202X2.PDF.
+AN INTERESTING TABLE DELINEATING THE CHARACTERISTICS OF
+LEARNERS WITH MASTERY VS. PERFORMANCE GOALS IS
+AVAILABLE FROM WWW.WOU.EDU/~GIRODM/100/MASTERY_VS_
+PERFORMANCE_GOALS.PDF.
+A VIDEO ON ACHIEVEMENT GOAL THEORY IS
+AVAILABLE FROM WWW.YOUTUBE.COM/WATCH?V=R1CZ5K8NPSM.

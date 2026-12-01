@@ -1,0 +1,287 @@
+240  Step 9: Analyze Prerequisite Knowledge
+Prerequisite knowledge enables learners to correctly apply IF-THEN
+rules or to correctly carry out procedural steps. Prerequisite knowledge is
+the knowledge that must be acquired in order to be able to carry out the recur-
+rent aspects of a complex task. Learning prerequisite knowledge means that
+the knowledge becomes part of the cognitive rules that learners develop.
+This chapter focuses on the analysis of prerequisite knowledge in the form
+of concepts, plans, and principles, which may be further analyzed into facts
+and physical models. Sometimes, relevant IF-THEN rules, procedures, and
+associated prerequisite knowledge are already available in existing job aids,
+instructional materials, or other documents. If this is the case, then there is
+no need to analyze prerequisite knowledge. In all other cases, an analysis of
+cognitive rules should be undertaken first (Step 8), followed by an analysis of
+prerequisite knowledge (this step). The analysis of prerequisite knowledge is
+typically known as instructional analysis, or when performed in direct combi-
+nation with an analysis of rules or procedures, as combination analysis (Dick,
+Carey, & Carey, 2014). The results of the analysis of cognitive rules, together
+with the analysis of prerequisite knowledge, provide the basis for the design
+of procedural information.
+The structure of this chapter is as follows. Section 1 discusses the specifi-
+cation of prerequisite knowledge, including the identification of concepts,
+plans, and principles as well as their further analysis into facts and, if appli-
+cable, physical models. This analysis is hierarchical in nature and is reiterated
+until the prerequisite knowledge is specified at the entry level of the target
+group’s lowest-ability learner. Section 2 discusses the empirical analysis of
+misconceptions because they may interfere with the acquisition of prereq-
+uisite knowledge. Section 3 describes the use of prerequisite knowledge for
+the design process. Together with the analysis results of cognitive rules, the
+analysis of prerequisite knowledge yields the input for the design of proce-
+dural information. Misconceptions may affect the selection of instructional
+methods for presenting this information. The chapter concludes with a sum-
+mary of main guidelines.
+12.1 
+Specify Concepts, Facts, and
+Physical Models
+Conceptual knowledge can be described at different levels (see Figure 12.1).
+At the highest level, conceptual knowledge is described in terms of domain
+models, which offer rich descriptions of how the world is organized in a
+particular domain; these models use concepts, plans, and principles as their
+building blocks. Step 6 (Chapter 9) dealt with the analysis of mental models
+into such domain models and made a distinction between conceptual mod-
+els (What is this?), structural models (How is this built or organized?), and
+causal models (How does this work?). Domain models allow for problem
+solving, reasoning and decision making in a task domain and are less relevant
+
+Step 9: Analyze Prerequisite Knowledge  241
+to performing the recurrent aspects of a skill, which can be algorithmically
+described in terms of the application of rules and procedures.
+This chapter is primarily concerned with the two lowest levels of Fig-
+ure 12.1. It deals first with the level of concepts, plans (that relate two or
+more concepts by location-in-time or location-in-space relationships), and
+principles (that relate two or more concepts by cause-effect or natural-
+process relationships). Concepts are the basic building blocks at this level
+and may be further analyzed into facts and, especially for concrete concepts
+referring to tools and objects, physical models.
+The analysis of prerequisite knowledge starts from the IF-THEN rules
+and procedural steps that were identified in the analysis of cognitive rules.
+Thus, analyzing cognitive rules (Step 8, Chapter 11) must always precede
+analyzing prerequisite knowledge (Step 9). The analysis of IF-THEN rules
+and procedures focuses on the question of how a task is performed. Conse-
+quently, after Step 8 it is still not known what knowledge is prerequisite to
+the correct use of a rule or the carrying out of a procedural step. The basic
+question for the analysis of prerequisite knowledge, which must be asked
+for each identified rule and procedural step, is: Which concepts, plans, and/
+or principles does the learner need to know in order to learn to correctly
+apply the rule or perform the procedural step? It is precisely this knowledge
+that the learner needs to embed in to-be-developed cognitive rules, in the
+learning process called rule formation (see Box 10.1). It should be noted that
+the answers to the basic question might introduce yet other concepts that are
+Figure 12.1 Three levels to describe conceptual knowledge.
+
+242  Step 9: Analyze Prerequisite Knowledge
+not yet known by the learners; thus, the analysis is hierarchical in nature and
+should be reiterated until a level is reached where the learners are familiar
+with all of the concepts used. At the lowest level, these concepts may be
+defined by stating the facts or propositions that apply to them. Such proposi-
+tions are typically seen as the smallest building blocks of cognition, so that a
+further analysis is not possible.
+Identify Concepts, Plans, and Principles
+Concepts allow for describing and classifying objects, events, and processes
+(Tennyson & Cocchiarella, 1986). They enable us to give the same name to
+different instances that share some common characteristics (e.g., poodles,
+terriers, and Chihuahuas are all dogs). Concepts are important for all kinds
+of tasks because they allow task performers to talk about a domain using the
+appropriate terminology and to classify the things that have to be dealt with
+in this domain. For the analysis of prerequisite knowledge, the relevant ques-
+tion is: Are there any concepts that are not yet mastered by the learners but
+that are necessary for them to master in order to correctly apply a particular
+rule or to correctly perform a particular procedural step? For instance, in
+the domain of photography, a procedural step for repairing cameras might
+be “Remove the lens from the camera.” Presenting the concept ‘lens’ might
+be prerequisite for the correct application of this step. Whether this really is
+the case depends on the prior knowledge of the learners. It is only prereq-
+uisite if the lowest-ability learner does not yet know what a lens is. Another
+example in the domain of database management is the rule: “If you want to
+permanently delete a field, then choose Clear Field from the Edit Menu.”
+Here, the concept ‘field’ might be unfamiliar to the learners, and thus could
+be prerequisite to correct use of the rule.
+Plans relate concepts to each other in space to form templates or build-
+ing blocks or in time to form scripts. Plans are often important prerequisite
+knowledge for tasks involving the understanding, design, and repair of arti-
+facts such as texts, electronic circuits, machinery, and so forth. For analyzing
+prerequisite knowledge the relevant question is: Are there any plans that
+are not yet mastered by the learners but that are still necessary for them to
+master in order to correctly apply a particular rule or to correctly perform
+a particular procedural step? A rule in the domain of statistics, for exam-
+ple, might state “If you present descriptive statistics for normally distributed
+data sets, then report means and standard deviations. A simple template pre-
+requisite to the correct application of this rule may describe how means
+and standard deviations are typically presented in a scientific text, namely as
+“M = x.xx; SD = y.yy,” where x.xx is the computed mean and y.yy is the
+computed standard deviation, and both M and SD are capitalized and in
+italic. As another example, a rule in the domain of text processing might be
+“If you want to change a text from a Roman typeface to italic, then open
+
+Step 9: Analyze Prerequisite Knowledge  243
+the Context Menu, click Style, and click italic” (see Figure 12.2). A simple
+script that is prerequisite to correctly applying this rule may describe that
+for formatting a text, first the text that needs to be formatted is selected, and
+only after having done this can the desired formatting option be selected
+from the toolbar or keyed in. The reader should note that this script might
+also contain one or more new concepts that are not yet known by the learn-
+ers. For instance, the concept ‘Context Menu’ might be new to them and
+thus require further analysis.
+Principles relate concepts to each other with cause-effect or natural-­
+process relationships. They describe how changes in one thing are related to
+changes in another. Principles are often important prerequisite knowledge
+for tasks involving giving explanations and making predictions. They help
+learners understand why particular rules are applied or why particular pro-
+cedural steps are carried out. For the analysis of prerequisite knowledge, the
+relevant question is: Are there any principles that are not yet mastered by the
+learners, but which are yet necessary for them to master in order to correctly
+apply a particular rule or correctly perform a particular procedural step?
+For instance, the steps related to borrowing in the procedure for subtracting
+two-digit numbers from each other in the form ab are “Decrease a by 1”
+and “Add 10 to b.” A principle that may help perform these steps correctly
+is “Each column to the left indicates a tenfold of the column directly to
+its right.” This principle indicates that the rightmost column denotes units,
+the column left of that column denotes tens, the next column to the left
+denotes hundreds, and so forth (in a decimal number system). It provides
+an explanation for why particular steps are performed and is thus important
+to their effective application. To a certain degree, providing such principles
+distinguishes rote learning of a procedure from learning it with understand-
+ing. The principles allow the learner to understand why particular steps are
+Figure 12.2 
+Example of a JIT information display presenting the procedure for
+making text italic (taken from OpenOffice.org Writer).
+
+244  Step 9: Analyze Prerequisite Knowledge
+performed or why particular rules are applied. Be that as it may, principles
+at best yield some limited (thus, shallow) comprehension or understanding
+because deep understanding requires far more elaborated mental models.
+Furthermore, it should be noted that identified principles might contain
+new concepts not yet known by the learners. For instance, the concept ‘col-
+umn’ in the identified principle may be new to the learners and require
+further analysis.
+Identify Facts in Feature Lists
+Plans and principles may be analyzed into their constituting concepts. Con-
+cepts, in turn, may be further analyzed into facts and/or physical models that
+apply to instances of the concept. One common way to specify a concept
+is to list all facts that apply to its instances in a feature list. The features or
+facts that apply to instances of the concept take the form of propositions.
+A proposition consists of a predicate or relationship and at least one argu-
+ment. Examples of propositions or facts that characterize the concept ‘col-
+umn’ are, for instance:
+•
+A column is elongated—This is a proposition with one argument (col-
+umn, which is the subject) and the predicate ‘elongated.’
+•
+A column organizes items—This is a proposition with two arguments
+(column, which is the subject; items, which are the objects) and the
+predicate ‘organize.’
+•
+A text processor may construct columns using the table function—This
+is a proposition with three arguments (text processor, which is the sub-
+ject; column, which is the object; and table function, which is the tool)
+and the predicate ‘construct.’
+As indicated in Figure 12.3, propositions can be represented graphically. The
+basic format is simple. From a propositional node, one link points to the predi-
+cate and one or more links point to the argument or arguments. If desired,
+the links can be labeled as subject, object, and so on. Propositions are typi-
+cally seen as the smallest building blocks of cognition. There are no facts that
+enable learning other facts. The factual relationship conveys meaningless,
+arbitrary links (A predicates B). In a sense, facts or propositions cannot be
+understood but can only be memorized by learners. This is not to say that
+learners must actually learn all facts identified as prerequisite knowledge
+by heart. On the contrary, well-designed instruction ensures that knowl-
+edge prerequisite to the performance of particular procedural steps or to
+the application of particular rules is repeatedly presented precisely when it
+is needed to perform those steps or apply those rules. Then, the prerequisite
+knowledge is available in the learners’ working memory at the right time
+
+Step 9: Analyze Prerequisite Knowledge  245
+so that it can be embedded in the cognitive rules that develop as a function
+of practice.
+Propositions can be linked to one concept node and so make up a feature
+list for this concept. In Figure 12.3, the three propositions are linked to the
+concept node ‘column’ because they are part of a feature list that can be used
+to define this concept. The most salient features are usually included in a
+textual definition of the concept. For instance, a column may be defined as
+“one of the elongated sections of a vertically divided page, used to organize a
+set of similar items.” In the graphical representation, multiple concept nodes
+may be interrelated to each other to form higher-level conceptual models
+that allow for problem solving, reasoning, and decision making in a domain
+(see top of Figure 12.1 and Step 6 in Chapter 9).
+Identify Physical Models
+For concrete concepts (i.e., concepts referring to tangible and visible things),
+their acquisition may not only require learning their features but also learn-
+ing their physical images. The identification of physical models, for exam-
+ple, is often important for those objects and tools that have been specified
+as being part of performance objectives (see Section 5.2). Physical models
+describe the appearance or ‘external stimulus pattern’ of a tool or object
+Figure 12.3 Three propositions connected to a conceptual node.
+
+246  Step 9: Analyze Prerequisite Knowledge
+and its parts in pictures, drawings, graphics, schematic diagrams, and so forth
+(Figure 12.4 provides an example of a physical model of a resistor). They
+help learners develop mental images that enable them to look at the world
+with ‘expert eyes’ and to act according to this different view. In general, it is
+best to develop a physical model of the complete tool or object first. Then
+the model may be detailed by adding those parts and subparts that are neces-
+sary to perform particular procedural steps or to apply particular IF-THEN
+rules. Exploded views and 3D-models may help show these relevant parts
+(and subparts) of the object or tool, their location in relation to each other
+(i.e., the topology) and, if necessary, their appearance by sound, smell, or
+other senses. The model should not contain details that are irrelevant for per-
+forming identified procedural steps and IF-THEN rules. Thus, there should
+be a one-to-one mapping between the analysis of rules and procedures and
+the analysis of their related physical models.
+In conclusion, the analysis of prerequisite knowledge yields feature lists
+and definitions characterizing concepts, plans, and principles made up of
+those concepts, and, if appropriate, physical models that may help to clas-
+sify things as belonging to a particular concept. Thus, the concept ‘resistor’
+would specify the main attributes of a resistor in some kind of feature list
+(it impedes the flow of electric current, it looks like a rod with colored
+stripes, etc.), thereby enabling a task performer to classify something as either
+being a resistor or not. In addition, a physical model might be identified
+(see Figure 12.4), helping a task performer to recognize something as being
+a resistor or not. This example may also be used to illustrate the difference
+between the analysis of prerequisite knowledge and the analysis of mental
+Figure 12.4  Physical models of resistors.
+
+Step 9: Analyze Prerequisite Knowledge  247
+models into domain models. In the analysis of mental models, a conceptual
+model of ‘resistors’ (cf. top of Figure 12.1) would not only focus on the
+resistor itself but would also include comparisons with other components
+(e.g., transistors, capacitors, etc.); their function in relation to voltage, cur-
+rent, and resistance (including Ohm’s law); a description of different kinds
+(e.g., thermistors, metal oxide varistors, rheostats) and parts of resistors; and
+so on. The physical model would not only depict one or more isolated resis-
+tors but would be replaced by a functional model illustrating the working of
+resistors in larger circuits.
+Specification at the Entry Level of the Target Group
+Both the analysis of cognitive rules (Step 8) and the analysis of prerequisite
+knowledge (this step) are hierarchical in nature, meaning that the analy-
+sis is reiterated until it reaches a level where the prerequisite knowledge is
+already available to the lowest-ability learners in the target group prior to
+the instruction. An example of this hierarchical approach was already intro-
+duced in the previous examples:
+•
+Starting from the procedural steps for subtracting two-digit numbers
+(e.g., Decrease a by 1, Add 10 to b), the analyst might identify the fol-
+lowing principle as prerequisite knowledge: “Each column to the left
+indicates a tenfold of the column directly to its right.”
+•
+Newly introduced concepts in this principle are ‘column,’ ‘left,’ ‘tenfold,’
+and ‘right.’ The analyst might identify ‘left,’ ‘tenfold,’ and ‘right’ as con-
+cepts that are already familiar to the lowest-ability learner in the target
+group, indicating that their further analysis is not necessary. The concept
+‘column,’ however, may not yet be familiar to the learners and thus
+require further analysis.
+•
+An analysis of the concept ‘column’ in its main features may yield the
+definition: “One of the elongated sections of a vertically divided page,
+used to organize a set of similar items.” Newly introduced concepts
+in this definition are, among others, ‘section,’ ‘vertical,’ ‘page,’ and ‘item.’
+The analyst might identify some of those concepts as already familiar
+to the lowest-ability learners in the target group, indicating that further
+analysis is unnecessary. Again here, one or more concepts (e.g., ‘vertical’)
+may not yet be familiar to the learners and thus require further analysis.
+•
+An analysis of the concept ‘vertical’ in its main features yields again a
+definition that may contain both familiar and unfamiliar concepts. This
+process is reiterated until all identified concepts are at the entry level of
+the target group.
+The analyst should be aware not to stop this reiterative, hierarchical process
+too early. Learners’ prior knowledge is often overestimated by professionals

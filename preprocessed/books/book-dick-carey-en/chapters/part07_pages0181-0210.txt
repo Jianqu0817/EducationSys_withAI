@@ -1,0 +1,2019 @@
+Examples
+149
+The wording of the subordinate skills in the goal analysis diagram and the design
+evaluation table should be the same. Once this congruence is established, the goal
+analysis can be set aside. Your subordinate skills and performance objectives should
+differ only in that conditions and perhaps criteria have been added. Finally, deter-
+mine whether the performance objectives and test items match in conditions, per-
+formance, and criteria. Are students given the information and materials in the items
+that were prescribed in the objective? Once the design is parallel in content, evalua-
+tors can turn to examining the congruence between the performance objectives and
+the characteristics of the learners.
+Learner Characteristics. The third step is to compare the materials with the
+characteristics of the learners. For this analysis evaluators should judge the congru-
+ence between the materials and learners’ ability, vocabulary, interests, experiences,
+and needs. The best materials in the world are ineffective if intended learners can-
+not use them effectively. Do reviewers believe the performance objectives and as-
+sessments are set at the right scope and complexity for the defined target group? Are
+the objectives broken down finely enough or too much? Are the test items at the ap-
+propriate level of complexity for the learners?
+Contexts. The fourth step is to judge the congruence of the performance and
+learning contexts with the performance objectives and test items in the design eval-
+uation table. Reviewers should judge the authenticity of the tasks prescribed for the
+performance context because this authenticity helps ensure transfer of skills from the
+learning to the performance context. They should also examine the feasibility of
+the tasks for the learning context. Can the designer expect the resources required (e.¢.,
+costs, time, personnel, facilities, equipment) to implement the implied instruction and
+assessments to be available in the learning context?
+Materials Clarity. With congruence among the materials and the goal, contexts,
+and learners established, the final step is for reviewers to judge the clarity of the ma-
+terials. Unfortunately, this step is sometimes where the evaluation begins, but with-
+out determining the alignment of the design documents, clarity may be a moot point.
+During this step, evaluators should be asked whether the structure and scope of the
+goal analysis make sense to them. Are the subordinate and entry skills correctly iden-
+tified, and are they in the correct order? Are the performance objectives clearly writ-
+ten, and do they know what is meant by each? What is their perception of the quality
+of the test items including language clarity; vocabulary level; grammar, spelling, and
+punctuation; assessment format; and professional appearance?
+After you have received feedback concerning the adequacy of your design and
+made appropriate revisions in your framework, you will have the input required to
+begin work on the next component of the model, namely developing an instructional
+strategy. Having a good, carefully analyzed, and refined design at this point will fa-
+cilitate your work on the remaining steps in the process.
+Examples
+Wi you examine test items and assessments in this section, you can use the
+four categories of criteria summarized by the rubric at the end of the chapter
+to help focus your attention on particular aspects of the item.
+A Checklist for Evaluating Motor Skills
+In measuring the performance of motor skills, you will need instructions for the per-
+formance and a rubric you can use to record your evaluations of the performance.
+
+150
+cChapter7 Developing Assessment Instruments
+Directions for a Psychomotor Skill Test (Changing a Tire)
+Throat
+Using the equipment provided in the trunk of the car, remove from the car any
+one of the tires designated by the instructor. Replace that tire with the spare tire
+secured in the trunk. The test will be complete when you have (1) returned the
+car to a safe-driving condition, (2) secured all tools in their proper place in the
+trunk, (3) secured the removed tire in the spare tire compartment in the trunk,
+and (4) replaced any lids or coverings on the wheel or in the trunk that were dis-
+turbed during the test.
+Your performance on each step will be judged using three basic criteria.
+The first is that you remember to perform each step. The second is that you ex-
+ecute each one using the appropriate tools in the proper manner. The third is
+that you perform each step with safety in mind. For safety reasons, the exam-
+iner may stop you at any point in the exam and request that you (1) perform a
+step that you have forgotten, (2) change the manner in which you are using a
+tool or ask that you change to another tool, or (3) repeat a step that was not
+performed safely. If this occurs, you will not receive credit for that step.
+However, you will receive credit for correctly executed steps performed after
+that point.
+The examples provided are based on the automobile tire changing performance ob-
+jectives included in Table 6.3 (p. 122).
+The directions for the examinee are contained in Figure 7.1. The directions dif-
+fer slightly from the terminal objective in Table 6.3. For the examination, the car will
+not have the specified flat tire. Instead, the learner is to replace any tire designated
+by the examiner. Imagine the logistical problems of having to evaluate fifteen or twenty
+learners on these skills and having to begin each test with a flat tire on the car. Other
+information included in the instructions also is based on the practicality of adminis-
+tering the test. Notice that the student is required to return and secure all tools, equip-
+ment, and parts to their proper place. While helping to ensure that the examinee knows
+how to perform these tasks, it also ensures that the equipment and car are ready for
+the next examinee.
+Information is also provided for the examinee about how the performance will
+be judged. These instructions tell examinees that in order to receive credit, they must:
+(1) recall each step, (2) perform it using the appropriate tool, (3) use each tool prop-
+erly, and (4) always be safety conscious in performing each step. Given this infor-
+mation, they will understand that failure to comply with any one of these four criteria
+will mean a loss of credit for that step. They are also told that they can be stopped
+at any point during the test. Knowing that this can happen, why it can happen, and
+the consequences of it happening will lessen their anxiety if they are stopped during
+the exam.
+A partial checklist that can be used to evaluate performance is included in Figure
+7.2. Only main step 2, lifts car, is illustrated. Notice that the main headings within
+step 2 are numbered consistently with the steps in the goal analysis (Figure 4.11,
+p. 87) and the performance objectives in Table 6.3. The criteria listed in each objec-
+tive in Table 6.3 are paraphrased and assigned letters (e.g., a, b, c, etc.) for the check-
+list. Two columns are provided for the evaluator’s response.
+The next step in developing the instrument was to determine how learners’
+scores would be summarized. It was decided to obtain both main step scores (e.g.,
+lifts car) as well as a total score for the test. To facilitate this scoring plan, blanks
+are placed to the left of each main step. The total number of points possible in step
+2 is recorded in parentheses beneath the space. The number of points earned by
+each student can be determined by counting the number of Xs in the Yes column.
+This value can be recorded in the blank beside main step 2. In the example, you
+
+Examples
+151
+figure
+Tey:
+Partial Checklist for Evaluating a Psychomotor Skill (Changing a Tire)
+Name__Aaren
+Wacwser
+Cate
+Ss
+V2 Score
+1. Obtains spare and tools
+(11)
+2. Lifts car
+(13)
+2.1 Checks jack operation
+a. Attaches jack handle securely
+b. Pumps handle to lift jack
+c. Releases and lowers jack
+Yea
+oe
+ea Sa
+ft SS
+2.2 Positions jack
+a. Checks car location, stability
+ee
+b. Relocates car, if needed
+Xx
+c. Locates spot on frame to attach jack
+.% ___
+d. Positions jack in appropriate spot
+eat
+ee
+ih es
+ate
+whe
+a
+2.3 Attaches jack to car
+a. Raises jack to meet frame
+b. Evaluates contact between jack/car
+c. Adjusts jack location, if needed
+2.4 Places blocks beside wheels
+a. Locates appropriate blocks
+b. Places block before wheels
+c. Places block behind wheels
+3. Removes tire
+4. Replaces tire
+Etc.
+can see that the examinee earned eleven of the possible thirteen points. Summing
+the points recorded for each main step in the left-hand column will yield a total
+score for the test, which can be recorded at the top of the form beside the name.
+The total possible points for the test can be recorded in the parentheses beneath
+the total earned score.
+One final observation should be made. The evaluator needs to determine how to
+score items 2.2b and 2.3c when no adjustment to the car or jack is needed. One strat-
+egy would be to place an X in the column for each of these steps even when they are
+not needed. Simply leaving them blank or checking the No column would indicate
+that the student committed an error, which is not the case.
+Instrument for Evaluating Behaviors Related to Attitudes
+For rating behaviors from which attitudes can be inferred, you will need either a check-
+list, rating scale, or frequency count. Our example is based on the courteous bank teller
+illustrations in Chapter 2 and Table 6.5. Because a teller should be evaluated in the
+performance site using several example transactions with a customer, a frequency
+count response format will undoubtedly work best. A sample instrument is contained
+in Figure 7.3.
+Notice that at the top of the instrument there is space for identifying the teller
+and the date or dates of the observations. There is also space for tallying the number
+of transactions observed. This information will be needed later to interpret the data.
+
+152
+Chapter 7 Developing Assessment Instruments
+A Frequency Count Instrument for Evaluating Behaviors from Which
+Attitudes Will Be Inferred (Courteous Service)
+Name
+Robert Jones
+Date(s) _ 410, 17, 24
+Total Transactions Observed
+_#4 “+H Total TUS Ose es Total
+FcZ
+A. Customer Approaches and Teller:
+Ves
+No
+tte
+1. Smiles
+ttt
+tt
+2. Initiates verbal greeting
+DT a sa a
+3. Personalizes comments
+Te
+ee a es
+4. Excuses self when delayed
+Ul
+“
+5. Inquires about services
+ditte
+dite
+Ea
+6. Attends to all in line
+dt
+te
+Ut
+(. Other
+B. During Transaction, Teller:
+. Listens attentively
+. Requests clarifying information
+. Provides forms required
+Ht
+WE
+tt
+. Completes/amends forms
+Ht
+i//
+tt
+dt
+. Explains changes made
+. Explains materials returned
+HH-~
+MW
+NN]
+OD]
+Ot]
+BP]
+Ww]
+BO]
+eR
+. Other:
+C. Concluding Transaction, Teller:
+1. Inquires about other services
+Ht Att
+2. Says, “Thank you”
+Ht Ht tt
+3. Responds to customer comments
+Ht
+ttt
+ttt
+4. Makes concluding wish
+Wt
+ttf
+5. Other:
+There is also space to record the total number of positive and negative behaviors ex-
+hibited by the teller during the observations.
+The particular behaviors sought are paraphrased in the far left column. Similar
+to the checklist, there are two response columns for the evaluator. The only differ-
+ence is that space is provided in this example for tallying many behaviors during
+several different transactions.
+In determining how to score the instrument, both the behaviors perceived as
+positive (186) and those perceived as negative (19) were tallied. Reviewing the sum-
+mary of this simulated data, it appears that the teller behaved in a courteous man-
+ner toward customers in the vast majority of the instances. This information can
+be interpreted in two ways, depending on the teller’s knowledge of the observations.
+If the teller was unaware of the observations and chose to behave in this manner,
+then the evaluator could infer that the teller indeed displayed a positive attitude in
+providing courteous, friendly service. Conversely, if the teller was aware:of the ex-
+amination, then the evaluator could infer that the teller knew how to behave cour-
+teously during transactions with customers and chose to do so while under
+observation.
+
+Case Study: Group Leadership Training
+153
+Case Study: Group Leadership Training
+fe this point in the case study we have identified a goal and completed a goal analy-
+sis, a subskills analysis, an analysis of learners and contexts, and written per-
+formance objectives. Having demonstrated in the examples section procedures for
+developing instruments for a psychomotor skill and an attitude, in the case study that
+follows we demonstrate how test items would be written for several verbal informa-
+tion and intellectual skills objectives. We then pause in the ID process to evaluate the
+design work to this point.
+Test Items for Verbal Information and Intellectual Skills
+Sample performance objectives from Table 6.7 (p. 125; Instructional goal, “Lead group
+discussions aimed at solving problems”: Step 6, “Manage cooperative group interac-
+tion”) are repeated in column 1 of Table 7.4. A test item or set of items is illustrated
+for each of the objectives.
+Performance Objectives
+As you examine the test items, first notice the congruence
+between the performance objective and the item relative to objective conditions, be-
+havior, and criteria. For example, examine the congruence between performance ob-
+jective 6.5.1 and its corresponding test directions for learners on the right side of the
+table. The objective conditions prescribe a simulated meeting with the learner serv-
+ing as leader. The task directions to the learners describe them as leading the meet-
+ing. The behavior in the objective is to initiate actions to engender group members’
+cooperation. The task directions on the right side prescribe that the leader initiates
+actions to engender group members’ cooperation during the meeting. The criteria in
+the objective would appear on the designer’s rubric for observing leader behaviors
+during the meeting and not in the task directions to learners.
+Congruence with Learner Characteristics
+Second, examine items for their appro-
+priateness for the NCW leaders. You will need the test items (Table 7.4) and the de-
+scription of learner characteristics (Table 5.4, pp. 102-103) for this analysis. Judge the
+complexity of the language used in the items and the complexity of the tasks required.
+The language appears to be at an appropriate level for adults who have at least com-
+pleted high school. The task complexity also appears to be appropriate for adults who
+have volunteered for the training to become community leaders in the NCW program.
+Performance and Learning Sites
+Third, examine the test items (Table 7.4) for ap-
+propriateness in the learning and performance sites (Tables 5.5, p. 104, and 5.6,
+p. 106). The last section of Table 7.4 contains the learning site and performance site
+assessment for main step 6 to aid your assessment for this criterion. At the posttest
+point, learners will be observed as they lead group discussions and the evaluator will
+use an observation form in the learning site to note the behaviors exhibited by lead-
+ers and tally the frequency with which each occurs.
+Clarity
+Finally, examine the test items in Table 7.4 for their general clarity. Readers
+may want to use the rubric (pp. 158-159) to assist their evaluation. Note that key
+terms are highlighted in the items to direct learners’ attention. The items appear to
+be clear in that all information required to answer an item is presented before the
+learner is expected to respond. Grammar, punctuation, and spelling are correct, and
+the items have a professional appearance.
+Once the items and directions are written, evaluated, and refined, you are ready
+to create the design evaluation table and review the materials developed to this point.
+
+154
+table
+7.4
+Chapter 7 Developing Assessment Instruments
+Solving Problems”
+Performance Objectives
+for Subordinate Skills
+6.1.1 When requested in writing to name group
+member actions that facilitate cooperative in-
+teraction (CN), name those actions (B). At least
+six facilitating actions should be named (CR).
+6.1.2 When asked in writing to indicate what mem-
+bers should do when their ideas are questioned
+by the group (CN), name positive reactions that
+help ensure cooperative group interaction (B).
+Learner should name at least three possible re-
+actions (CR).
+6.2.1 Given written descriptions of a group mem-
+ber’s facilitating actions during a meeting
+(CN), indicate whether the actions are cooper-
+ative behaviors (B). Learner should correctly
+classify at least 80 percent of the actions de-
+scribed (CR).
+6.2.2 Given videos of staged NCW meetings depict-
+ing member’s actions (CN), indicate whether
+the actions are cooperative (B). Learner should
+classify correctly at least 80 percent of the ac-
+tions demonstrated (CR).
+6.3.1 When asked in writing to name leader actions
+that encourage and stifle member discussion
+and cooperation (CN), name these actions (B).
+Learner should name at least ten encouraging
+and corresponding stifling actions (CR).
+6.4.1 Given written descriptions of group leader’s
+actions during a meeting (CN), indicate
+whether the actions are likely to encourage or
+stifle cooperative group interaction (B).
+Learner should correctly classify at least 80
+percent of the actions depicted (CR).
+6.4.2 Given videos of staged NCW meetings depict-
+ing staged leader’s actions (CN), indicate
+whether the leader’s actions are likely to
+encourage or stifle member cooperation (B).
+Learner should classify correctly at least 80
+percent of the encouraging and stifling actions
+demonstrated (CR).
+Parallel Test Items for the Verbal Information and Intellectual Skills Performance
+Objectives in Table 6.7 for the Instructional Goal “Lead Group Discussions Aimed at
+Parallel Test Items
+1. List positive actions you and committee members
+should take to facilitate cooperative group interaction
+during NCW meetings. (Create response lines for nine
+responses.)
+1. Suppose you introduce a new idea during a NCW
+meeting and the value of your idea is questioned by
+one or more committee members. What positive
+reactions might you have to facilitate cooperative
+group interaction? (Create response lines for four
+responses.)
+1. Read the script of the NCW meeting. Each time the
+leader or a member of the NCW group exhibits a cooper-
+ative behavior, place a checkmark beside that line in the
+script.
+(Reader note: This video and response sheet are both located in
+the practice test section on the NCW web-based training site.)
+Directions
+Skill: Classify Cooperative
+NCW Leader and Member
+Actions. Click on the Videos button on the left of your
+screen and select Video 1 from the video table of contents
+that appears. Then:
+(a) Highlight and print the Leader Response Form for
+Video 1.
+(b) Study the response form, reading the directions for
+marking your responses.
+(c) Locate the Video 1 title button on your screen and click
+on the Video 1 title when you are ready to complete the
+assessment.
+(d) When you are finished (you may view the video twice
+in the process of completing your ratings), click on the
+Feedback-Video 1 title in the video menu.
+(e) Compare your ratings with those provided in the
+Feedback-Video 1 and note any discrepancies.
+(f) Keep your response form and notes about discrepancies, and
+bring them to the next instructional session at the center.
+List twelve positive actions and their corresponding stifling
+actions that you as an NCW leader can take to affect mem-
+ber interaction during NCW meetings. (Create double re-
+sponse lines for twelve responses with headings of Positive
+Actions and Stifling Actions.)
+-
+1. Read the script of an NCW meeting. Each time the leader
+of the NCW group exhibits a behavior that is likely to en-
+courage member cooperation, place a check mark (/) on
+the left side of the script in the corresponding script line.
+In contrast, each time the leader exhibits a behavior
+likely to stifle member cooperation, place a check mark
+on the right side of the script beside that line,
+(Reader note: This video and response sheet are both lo-
+cated in the practice test section on the NCW web-based
+training site.)
+Directions:
+Skill: Classify NCW Leader Actions Likely to Encourage
+and Stifle Member Cooperation.
+(a) Highlight and print the Leader Response Form 2.
+
+table
+7.4
+Continued
+Performance Objectives
+for Subordinate Skills
+6.5.1 In simulated NCW problem-solving meetings
+with learner acting as group leader (CN), initi-
+ate actions to engender cooperative behavior
+among members (B). Group members cooper-
+ate with each other and with leader during dis-
+cussion (CR).
+Performance Objective for Main Step
+6. During simulated NCW meetings comprised of
+new NCW leadership trainees and held at a
+county government training facility, manage
+cooperative group interaction. Discussion mem-
+bers should participate freely, volunteer ideas,
+cooperate fully with leader and other members.
+During actual NCW meetings held at a designated
+neighborhood site (e.g., member home, neighborhood
+social/meeting facility), lead group discussions aimed
+at solving crime problems currently existing in the
+neighborhood.
+Case Study: Group LeadershipTraining
+155
+Parallel Test Items
+(b) Study the sheet, reading the directions for marking
+your responses.
+(c) Locate Video 2 in the videos menu on your screen and
+click on the Video 2 title when you are ready to com-
+plete the assessment.
+(d) When you are finished (you may view the video twice
+in the process of completing your ratings), click on the
+Feedback-Video 2 title in the video menu.
+(e) Compare your ratings of the leader’s actions with those
+provided in the web site and note any discrepancies.
+(f) Keep Response Form 2 and notes about discrepancies,
+and bring them to the next instructional session at the
+center.
+Directions:
+Skill: Engender cooperative behavior among members.
+During the NCW meeting today, you will serve as NCW
+leader for thirty minutes. During your meeting, a member
+(staff) will introduce a problem not previously discussed in
+the group. You will lead the group discussion as the prob-
+lem is discussed and demonstrate personal actions before
+the group that you believe will engender members’ coopera-
+tive participation. If you have questions about your actions
+or the actions of others, do not raise them with staff or
+members of your group until the thirty minutes has passed.
+Prescription for Frequency Count Observation
+Instrument (used by evaluator during
+simulations and actual meetings)
+The following categories will be used relative to main step
+6: Manage cooperative group interaction in both the learn-
+ing and performance contexts.
+A. Engendering actions
+demonstrated
+Frequency
+i,
+2:
+(ete.)
+B. Defusing actions demonstrated
+Frequency
+if
+2)
+(etc.)
+C. Stress-alleviating actions demonstrated
+Frequency
+tk
+2
+(etc.)
+D. Rating of overall quality of cooperative group interac-
+tion (circle one)
+Mild
+1
+2
+3
+4
+5
+Excellent
+
+156
+Chapter7 Developing Assessment Instruments
+Your role will be to organize the materials, locate appropriate reviewers, facilitate
+the review process, explain materials, answer questions, and take notes. The re-
+viewers’ role will be to study the documents provided and make the requested
+judgments.
+Design Evaluation
+table
+Again, the four main criteria reviewers will use to judge the quality of the design to
+this point involve goal, learner, context, and assessment considerations. In evaluat-
+ing the congruence among the various design elements, the following steps were taken:
+1. Organize and present the materials.
+2. Judge the congruence among the materials and the instructional goal.
+3. Judge the appropriateness of the materials for the target learners.
+4. Judge the congruence of the performance objectives and test items with the per-
+formance and learning contexts.
+5. Judge the clarity of the materials.
+Organization
+‘Table 7.5 contains a partial design evaluation chart for the instructional
+goal on leading group discussions. The first column contains selected subordinate skills
+for step 6, “Manage cooperative group interaction,” the second column contains the per-
+formance objectives for the selected skills, and the third column includes matching test
+A Section of a Design Evaluation Chart for the Instructional Goal “Lead Group Discussions
+7a
+Aimed at Solving Problems,” Step 6, “Manage Cooperative Group Interaction”
+Performance
+Skill
+Objectives
+Test Items
+6.3 Name actions for
+6.3.1 When asked in writing to
+1. There are several strategies you can use as a
+encouraging
+name actions for encouraging
+NCW leader to encourage and stifle cooperative
+cooperation.
+and stifling discussion mem-
+discussion during your meetings. What direct
+ber cooperation, name these
+actions might you take as the leader to encour-
+actions. Learner should name
+age member participation and cooperation?
+at least ten ways.
+(Create response lines for ten responses.)
+6.4 Classify strategies
+6.4.1 Given written descriptions of
+Place a plus (+) before those group leader actions
+for encouraging
+group leader’s actions during —_ most likely to encourage and a minus (—) before those
+and stifling
+a meeting, indicate whether
+actions likely to stifle cooperative group interaction.
+cooperation.
+the actions are likely to en-
+___ 1. Introduces all members who attend the
+courage or stifle cooperative
+meeting.
+group interaction. Learner
+___ 2, Emphasizes status differences among
+should correctly classify at
+group members.
+least 80 percent of the actions
+___ 3. Glances around the group welcomingly.
+depicted.
+___ 4. Names a particular group member to start
+discussions,
+5. Comments positively after each person as
+commented. (etc.)
+6.5 Engender cooper-
+_—‘ 6.5.1 In simulated NCW problem-
+As you observe (name) manage the meeting, what
+ative member
+solving meetings with learner _ actions did he/she take to engender or encourage
+behaviors.
+acting as group leader, initiate
+cooperative group behavior?
+actions to engender coopera-
+Actions to Engender
+tive behavior among mem-
+Cooperation
+Frequency
+bers. Group members
+ilk
+cooperate with each other
+as
+and with leader during
+3
+discussion.
+(etc.)
+
+Case Study: Group Leadership Training
+items for each of the objectives. Only a few of the skills, objectives, and test items are
+needed to illustrate the analysis process. A thorough analysis would include all the skills,
+objectives, and items developed to this point. In addition to the chart, a copy of the goal
+analysis (Figure 4.8), learner characteristics (Table 5.4), performance site characteris-
+tics (Table 5.5), and learning site characteristics (Table 5.6), should be available for the
+reviewers. They could also benefit from the summary of assessment criteria included
+in the rubric. With the materials organized, the second step of judging the congruence
+between the materials and the goal can be undertaken.
+Congruence
+For this analysis reviewers will need the goal analysis (Figure 4.8) and
+the subordinate skills in Table 7.5. Notice that the subordinate skills illustrated are
+worded the same as those in the goal analysis except for the addition of the term stifling
+that has been added to subordinate skill 6.4. Reviewers and designers would need to
+discuss this addition to determine whether it was appropriate and intended or an in-
+advertent addition that should be corrected.
+Using Table 7.5 only, reviewers should compare the subordinate skills in column one
+with the performance objectives in column two. The skills do appear to be exactly the
+same except for skill 6.4 where the action term is classify whereas the objective specifies
+indicate. There is no meaningful difference between these two terms in this instance.
+Finally reviewers should compare the congruence between the performance ob-
+jectives in column two and the test items in column three. Examine the items for their
+congruence with the conditions, behavior, and criteria separately rather than holis-
+tically. Reviewers followed the same process the designer used in the previous sec-
+tion, and they judged the items and objectives to be congruent across conditions,
+behavior, and criteria.
+Contexts
+The third step is to judge the congruence of the performance and learn-
+ing contexts with the goal, objectives, and test items in the design evaluation table.
+Because reviewers have previously judged the goal, subordinate skills, and perfor-
+mance objectives for congruence and decided they were consistent, they can simply
+concentrate on the performance objectives (Table 7.5) and the description of contexts
+(Tables 5.5 and 5.6). Following their review, they believed that leaders could trans-
+fer the skills described in the materials to their community NCW meetings. The meet-
+ings will be informal and held in homes in the neighborhood or community centers.
+Little additional resources (e.g., costs, resources, time, personnel, and facilities) would
+be needed. They also thought it feasible to conduct the training in the counties’ learn-
+ing centers based on government support, grant funding, personnel, and the avail-
+ability of the Internet instructional system and training facilities.
+Learners
+The congruence among the goal, skills, objectives, and test items has al-
+ready been established; thus, reviewers will need to review the feasibility of the ma-
+terials (Figure 4.8 and Table 7.5) for the learner (Table 5.4). Reviewers who had
+greater familiarity with target learners concluded that attaining the instructional goal,
+“Lead group discussions aimed at solving problems,” appeared to be feasible for adult
+community NCW volunteers. They also believed that community volunteers would
+most likely succeed in managing cooperative meetings given instruction, and this
+might lead to better community participation. They thought the performance objec-
+tives and test items were reasonable and should assist the leaders in developing skills
+that would be usable not only in the community but also on their jobs. Additionally,
+they judged the materials to be free of bias (e.g., gender, cultural, or racial).
+Materials Clarity
+Finally reviewers considered the clarity of the materials; they
+needed the goal analysis (Figure 4.8) and the design evaluation chart (Table 7.5) to
+complete their work. They perceived the structure of the goal analysis to be logical
+with the six main steps describing the chronology of events in managing a meeting.
+157
+
+158
+Chapter 7 Developing Assessment Instruments
+The verbal information tables (e.g., Table 4.1) were judged to be necessary to illumi-
+nate the designer’s intended meaning of the linked subordinate skills. They thought
+that neither the learners nor the instructors would know what to do if these tables
+were eliminated from the materials. They also considered the content to be appro-
+priate in scope for NCW leaders and thought leaders could succeed given review and
+instruction in performing the tasks. Reviewers could interpret the performance ob-
+jectives and test items and thought these materials were clear. In addition, they judged
+the test items to be consistent with the assessment criteria stated in the rubric.
+Readers interested in school curriculum examples should review the subordinate
+skills, performance objectives, and corresponding assessments for the writing com-
+position case study in Appendix E.
+SUMMARY
+In order to develop criterion-referenced tests, you will
+need the list of performance objectives based on the in-
+structional analysis. The conditions, behavior, and cri-
+teria contained in each objective will help you determine
+the best format for your assessment instrument.
+An objective test format will be best for many ver-
+bal information and intellectual skill objectives; how-
+ever, you still must decide what objective-style item
+format would be most congruent with the prescribed
+conditions and behaviors. Objective items should be
+written to minimize the possibility of correctly guess-
+ing the answer, and they should be clearly written so
+that all stimuli or cues prescribed in the objective are
+present in the item or instructions. You must also de-
+cide how many items you will need to measure ade-
+quately student performance on each objective. In
+determining the number of items to produce, you need
+to consider how many times the information or skill
+RUBRIC FOR EVALUATING CRITERION-REFERENCED ASSESSMENTS
+will be tested. Enough items to support the construc-
+tion of pretests and posttests should be produced.
+Whenever possible, learners should be presented with
+a different item each time an objective is measured.
+Some intellectual skills cannot be measured using
+objective test items. Examples include writing a para-
+graph, making a persuasive speech, and analyzing and
+contrasting certain features of two different methods for
+predicting economic trends. Intellectual skills that result
+in a product or a performance, psychomotor skills, and
+behaviors related to attitudes should be measured using
+tests that consist of instructions for the learner and an
+observation instrument for the evaluator. In creating
+these instruments you must identify, paraphrase, and se-
+quence the observable elements of the product, perfor-
+mance, or behavior. You will also need to select a
+reasonable judgment format for the evaluator and de-
+termine how the instrument will be scored.
+The following rubric contains a summary of criteria to use in developing and evaluating criterion-referenced as-
+sessments. The first section contains criteria appropriate regardless of the assessment format, and the second
+section describes criteria appropriate for alternative assessments including product development, live perfor-
+mances, and attitudes.
+Designer note: If an element is not relevant for your plan, mark NA in the No column.
+No
+Some _ Yes
+A. All Assessement Formats (Objective and Alternative)
+1. Goal-Centered Criteria
+Are the items, directions, and rubrics congruent with the
+components of the terminal and performance objectives including:
+a. Conditions?
+b. Behavior?
+c. Content?
+d. Criteria?
+2. Learner-Centered Criteria
+Are the items and directions congruent with target learners’:
+a. Vocabulary, language level?
+b. Developmental level (e.g., complexity, abstractness, guidance)?
+c. Background, experience, environment?
+
+Practice
+159
+No
+Some
+Yes
+d. Experience with testing format and equipment?
+e. Motivation and interest?
+f. Cultural, racial, gender needs (lack bias)?
+3. Context-Centered Criteria for Assessments
+_Is/are:
+Items and directions authentic for the contexts?
+. Items and directions feasible for the contexts?
+. Required equipment/tools available?
+. Adequate time available for administration, scoring, analysis?
+. Adequate personnel available for administration?
+Como
+op
+4. Assessment-Centered Criteria
+Is/are:
+a. All information required to answer provided?
+. Language clear and parsimonious?
+. Grammar, spelling, and punctuation correct?
+. Item formatting rules followed (consult measurement text)?
+. Format feasible given resources (time, personnel, costs)?
+. Professional looking?
+A.
+oy
+Oo
+B. Product, Live Performance, and Attitude Assessments
+1. Directions
+Do directions clearly indicate:
+a. What is to be done?
+b. How it is to be done?
+c. Any needed resources, facilities, equipment?
+d. Any constraints on time, format, etc.?
+e. Appropriate guidance for task and learner needs?
+2. Elements or Features to be Rated
+Are elements:
+a. Important?
+b. Observable?
+c. Paraphrased?
+d. Sequenced in natural order of occurrence?
+e. Stated either neutrally or positively for consistent rating direction?
+3. Rating or Quality Judgment
+Are the rating categories:
+a. Consistent in directionality (Yes is positive rating, No is low)?
+b. Labeled using both numbers and verbal descriptions?
+c. Low in number of rating levels (rarely over three/four)?
+d. Fair in that “zero” used only when element is totally missing?
+e. Likely to yield reliable ratings (consistent across raters and time)?
+The quality of your items and instruments depends on the quality of your objectives, which in turn depends on
+the quality of your instructional analysis and goal statement. After reviewing the items you have developed for
+your objectives, you should stop forward progress in the design process and evaluate your overall design to this
+point, revising your work if needed for overall quality and congruence.
+Following this overall design evaluation, you can proceed to the next chapter on instructional strategies.
+During this phase of the design process, you will determine what tests to include in your instructional package
+and how they will be used. In the subsequent chapter on developing instructional materials, you will use your
+sample objective items and test plan to construct the objective tests you will need. If you have developed rating
+instruments instead of objective items, you will plan how and when to use these instruments related to the in-
+structional strategy and materials.
+PRACTICE
+Judge whether each of the following statements about
+1. A criterion-referenced test is composed
+criterion-referenced tests is correct. If it is, place a C
+of items that measure behavior.
+in the space before the item. If it is incorrect, state
+ __—_—__—2._ A criterion-referenced test is the same as
+briefly why it is incorrect. Check your answers in the
+an objective-referenced test.
+Feedback section.
+
+160
+Chapter7 Developing Assessment Instruments
+3. Test items in criterion-referenced tests
+need not measure the exact type of
+behavior described in a performance
+objective.
+4, Test items for criterion-referenced tests
+are developed directly from skills identi-
+fied in the instructional analysis.
+5. It is always a good idea to construct en-
+try skill test items for the pretest.
+6. Entry skill test items are developed to
+measure skills learners should possess
+before beginning instruction.
+7. Pretests are used before instruction to
+indicate students’ prior knowledge about
+what is to be taught as well as their
+knowledge of prerequisite entry skills.
+8. Criterion-referenced test items are
+written directly from performance
+objectives, which in turn are written
+directly from the skills in an instruc-
+tional analysis.
+Using the instructional analysis diagram that follows,
+indicate by box number(s) the skills that should be
+used to develop test items for the:
+9. Entry skills test
+TOs, Pretest
+11. Posttest
+Skills for instruction
+Entry skills
+Write parallel assessments for performance objectives.
+On a separate sheet of paper, write a test item or other
+assessment that is congruent with the conditions, be-
+havior, and content prescribed in each of the follow-
+ing performance objectives on writing composition.
+Assume the following:
+e Your target group consists of average and above-
+average middle school students.
+The performance and learning contexts are their
+school classroom and other areas of the school
+and community where they might be expected to
+write. In Appendix D students will have access to
+their teachers and to Blackboard for the instruc-
+tion and appropriate assessments.
+You can use the rubric as an aid to constructing your
+items and for evaluating those you create.
+te
+13,
+14.
+Write a terminal objective for the following: In
+written composition, use a variety of sentence
+types and accompanying punctuation based on
+the purpose, mood, and complexity of the sen-
+tence. Sentences will be judged on format for
+sentence type, punctuation, sentence type by
+sentence purpose, and sentence variety within
+paragraphs.
+Write performance objectives for the following
+items taken from Appendix D:
+5.6
+Given the terms declarative sentence and
+purpose, state the purpose of a declarative sen-
+tence. The purpose should include to convey/tell
+information.
+5.7
+Given several complete simple sentences
+that include declarative, interrogative, and ex-
+clamatory sentences that are correctly or incor-
+rectly closed using a period, locate all those that
+are declarative.
+5.11
+Write declarative sentences on: (1) selected
+topics and (2) topics of student choice. Sentences
+must be complete and closed with a period.
+Develop a test that includes instructions for the
+learner and evaluation forms for the psychomotor
+skill of putting a golf ball. The following perfor-
+mance objectives are based on the instructional
+analysis in Figure 4.6. The test should have two
+parts, including putting form and putting accuracy.
+Compare the instructions you write with the ones
+included in the corresponding item of the Feedback.
+Objectives: On a putting green and using a regu-
+lation ball and putter:
+5.1
+Demonstrate good form while putting the
+golf ball. The body must be relaxed and aligned
+with the target, and the club must be comfort-
+ably gripped at the correct height. The stroke
+must be the appropriate height, speed, and
+direction for the target and smoothly executed.
+The face of the putter should be square through-
+out the stroke.
+
+6.1
+Putt uphill, downhill, and across hill on a
+sloped putting green; from distances of ten, fif-
+teen, and twenty-five feet; putt accurately enough
+for the balls to reach a distance of no less than
+three feet from the cup.
+15. Plan a design evaluation, creating a chart with
+three columns: skills, objectives, and assess-
+ments. In addition to the design evaluation
+chart you construct, what design document will
+Feedback
+161
+help you determine the congruence of the in-
+formation in column 1 of your chart? What
+information will you need to judge the con-
+gruence and quality of the information in col-
+umn 2 of your chart? What information will
+you need to judge the congruence and quality
+of the information in column 3 of your chart?
+How are these various design elements related
+during the evaluation?
+FEEDBACK
+Cc
+C
+. They must measure the behavior in the objective.
+. They are derived from objectives.
+. There may be no entry skills that require testing.
+Cc
+Cc
+Cc
+9-11. Generally speaking, performance objectives
+for which test items should be included are:
+Entry skills: skills 1 through 4
+Pretest: skills 5 through 14
+Posttest: skills 5 through 14
+12-13. Compare your test items with those in
+Appendix E. In addition to these examples, you
+will want to review the more complete design eval-
+uation chart for writing composition located there.
+ONAN
+WH
+14. We have provided instructions to learners for the
+putting exam below and you can also compare the
+evaluation form you designed with the one con-
+tained in Figure 7.4.
+Putting Assessment Instructions
+The putting exam will consist of two parts: putting
+form and putting accuracy. You will be required to ex-
+ecute twenty-seven putts for the exam.
+Your putting form will be judged throughout the
+test using the top part of the attached rating sheet.
+The aspects of your form that will be rated are listed
+in columns A and B. Your score depends on the num-
+ber of OKs circled in the column labeled (1). You can
+receive a total score of ten on putting form if you do
+not consistently commit any of the mistakes named
+in the errors column. In the example, the student re-
+ceived a total score of seven. The errors consistently
+committed were all related to the swing: low back-
+swing and follow-through and slow swing speed.
+__-
+Your putting accuracy will also be judged on the
+‘seven putts. Nine of the putts will be uphill,
+j: ‘
+-
+nine will be downhill, and nine will be across the hill
+to the cup. From each area, three putts will be from
+ten feet, three from fifteen feet, and three from
+twenty-five feet. Your accuracy score will depend on
+the proximity of each putt to the cup. Three rings are
+painted on the green at one-foot intervals from the cup
+to make a target area. The following points will be
+awarded for each area:
+In cup = 4 points
+Within 1 foot = 3 points
+Within 2 feet = 2 points
+Within 3 feet = 1 point
+Outside 3 feet = 0
+Balls that land on a ring will be assigned the higher
+point value. For example, if a ball lands on the one-
+foot ring, you will receive three points.
+Each of your twenty-seven putts will be tallied on
+the form at the bottom of the sheet. The example is
+completed to show you how it will be done. Putting up-
+hill from ten feet, the student putted two balls in the
+cup and another within the one-foot ring. Eleven
+points (4 + 4 + 3) were earned for putting uphill
+from ten feet. Look at the fifteen feet across hill sec-
+tion. One putt was within a foot, one was within three
+feet, and one was outside three feet for a total of four
+points (3 + 1 + 0). Insumming the student’s scores,
+all putts from each distance and from each area are
+added. For example, the student has a ten-feet score of
+27 and an uphill score of 25. The student’s overall
+score is 56.
+The following score levels will be used to evalu-
+ate your overall putting performance on the test:
+Acceptable = 27 or (27 x 1)
+Good = 41 or (27 x 1.5)
+Excellent = 54 or (27 x 2)
+Perfect! = 108 or (27 x 4)
+Before reporting for your test, be sure to warm up by
+putting for at least fifteen minutes or thirty putts.
+Remain on the practice greens until you are called for
+the exam.
+15. See Figure 7.5 and the discussion in the text.
+
+fi Q UT C | checklist and Tally for Evaluating Putting Form
+on RTA
+ca
+Tk
+7.4
+and Accuracy
+A
+1. Body
+Name
+ange Oaueg
+a | bate 2
+eee
+(1)
+Type of Errors
+TNS
+RT
+LEE
+2. Grip
+Pressure
+O
+TNS
+Height
+HI
+LOW
+3. Backswing
+4. Follow-through
+OK
+Direction
+RT
+efaali
+OK
+HI
+Direction
+Ok)
+RT
+ie
+5. Speed
+OK
+FST
+6LW)
+—JKY
+6. Club face
+6k)
+OPN
+CLS
+Total
+7
+(10)
+Putting Accuracy Score
+Area:
+Uphill
+Downhill
+Across Hill
+Points:
+4
+ike
+25)
+Totals
+Instructional
+Analysis
+Learner
+Characteristics
+Performance
+Context
+Characteristics
+162
+Design Evaluation Chart
+Skills_|| Objectives ||
+Assessments |
+Totals
+Design Elements Gathered and Used in Conducting
+a Design Evaluation
+Checklist of Criteria
+for Assessment
+his
+foe
+de
+ae DA
+Learning Context
+Characteristics
+
+References and Recommended Readings
+163
+REFERENCES AND RECOMMENDED READINGS
+Airasian, P. W. (2007). Classroom assessment (6th ed.).
+New York: McGraw-Hill.
+Arter, J. A., & McTighe, J. (2001). Scoring rubrics in the
+classroom: Using performance criteria for assessing and
+improving student performance. Thousand Oaks, CA:
+Corwin Press. Integrating assessment with instruction
+to improve student performance.
+Carey, L. M. (2001). Measuring and evaluating school learn-
+ing (3rd ed.). Boston: Pearson. Deriving and writing
+test items, product, performance, attitude directions
+and rubrics, and portfolio assessment. Terminology is
+consistent with this text.
+Educational Testing Service, Stiggins, R., Arter, J. A.,
+Chappius,
+J., & Chappius, S. (2008). Classroom assess-
+ment for student learning: Doing it right—Using it well.
+Upper Saddle River, NJ: Prentice Hall.
+Educational Testing Service, Arter, J. A., & Chappius, J.
+(2008). Creating and recognizing quality rubrics. Upper
+Saddle River, NJ: Prentice Hall.
+Fishman, J. A. (2003). Introduction to test construction in
+the social and behavioral sciences: A practical guide.
+Lanham, MD: Rowman & Littlefield. Good perspective
+on test construction that begins with the end goal as a
+first consideration in instrument design.
+Gagné, R. M., Wager, W. W., Golas, K. C., & Keller, J. M.
+(2004). Principles of instructional design (5th ed.).
+Belmont, CA: Wadsworth/Thomson Learning. The
+chapter on assessing student performance includes not
+only the development of objective-referenced assess-
+ments, but also the concept of “mastery” and norm-
+referenced measures.
+Kubiszyn, T. (2007). Educational testing and measurement:
+Classroom application and practice (8th ed.). New York:
+Wiley. Good general textbook on criterion-referenced as-
+sessment. Contains information on item writing crite-
+ria, developing alternative assessments, and portfolio
+assessment.
+McMillan, J. H. (2007). Classroom assessment: Principles
+and practice for effective standards-based instruction (4th
+ed.). Boston: Allyn & Bacon.
+Miller, M. D., Linn, R. L., & Gronlund, N. E. (2009).
+Measurement and assessment in teaching (10th ed.).
+Upper Saddle River, NJ: Merrill.
+Nitko, A. J., & Brookhart, S. M. (2007). Educational as-
+sessment of students (4th ed.). Upper Saddle River, NJ:
+Merrill/Prentice Hall. Good section on assessment of
+higher-order thinking, problem solving, and critical
+thinking.
+Popham, W. J. (2008). Classroom assessment: What teach-
+ers need to know (5th ed.). Upper Saddle River, NJ:
+Prentice Hall.
+Shrock, S. A., & Coscarelli, W. C. (2007). Criterion-
+referenced test development: Technical and legal guide-
+lines for corporate training (3rd ed.). San Francisco:
+Pfeiffer.
+Stiggins, R. (2008). Introduction to student involved as-
+sessment for learning (5th ed.). Upper Saddle River, NJ:
+Merrill/Prentice Hall.
+
+Identify
+Instructional
+Goal(s)
+ee
+od
+obje
+Vv
+Conduct aa
+ott prseransenesnianninnsininnatnnmnenensanhanann ernehacinanemnaronsaaisnenascetartionaintey
+Revise
+esiruchona
+Instruction
+Analysis
+eaeneeneaiiinnss senile
+Y
+Y
+f
+Write
+I
+Develop
+Performance a
+Assessment
+Objectives
+Instruments
+t
+SEE at
+Analyze
+Learners and
+Contexts
+cetiameintiee ceaimaaiedl
+ctives
+Describe considerations in selecting an instructional delivery system.
+Sequence and arrange content in lesson-level clusters.
+Name the five learning components of an instructional strategy and list the primary
+considerations within each.
+Plan the learning components of an instructional strategy, including preinstructional
+activities, content presentation and learning guidance, learner participation, assessment,
+and follow-through activities, for a set of objectives for a particular group of learners.
+Specify learning components that are congruent with learners’ maturity and ability levels
+and the type of learning outcome.
+Select appropriate student groupings and media for the learning components of an
+instructional strategy.
+Consolidate media selections and confirm or select a delivery system.
+
+7
+AAO R OR ASH een anaeene ene ene mene nee mnn rae nan ane neernenennenna san aeeesnrneneensarsnseracnesereenencensenecnacnsesensecerecscsesenect
+————————————————
+Developing an
+Instructional Strategy
+Develop
+Instructional
+Strategy
+’
+Design and
+Develop
+Conduct
+and Select
+;
+:
+—————__
+Formative
+Instructional
+;
+:
+Evaluation
+Materials
+of Instruction
+Design and
+Conduct
+Summative
+Evaluation
+i
+z
+Background
+iA? the title indicates, this chapter addresses the ways that a designer identifies how
+instruction will be presented to and engage learners. The term instructional strat-
+egy suggests a huge variety of teaching/learning activities, such as group discussions,
+independent reading, case studies, lectures, computer simulations, worksheets, co-
+operative group projects, and so on. These are essentially microstrategies. They are only
+pieces of an overall macrostrategy that must take learners from a motivational intro-
+duction to a topic through learners’ mastery of the objectives. To examine the differ-
+ence between micro- and macrostrategies, consider the format of a typical textbook.
+If you have another textbook nearby, pick it up and look it over. In what ways is
+the book structured to facilitate learning by the reader? The typical text, particularly
+for adults, has an introduction, a body of information, references, and an index.
+Sometimes review questions have been prepared and appear at the end of the chap-
+ters, or test items may be included in an instructor’s manual. In essence, a textbook
+is a microstrategy that serves primarily as a source of information and, as such, is in-
+complete instruction. The macroinstructional strategy (the complete instruction) is
+usually created by an instructor who must do nearly everything to bring about learn-
+ing: define the objectives, write the lesson plan and tests, motivate the learners, pre-
+sent the content, engage the students as active participants in the learning process,
+and administer and score the assessments.
+165
+
+166
+Chapter8 Developing an Instructional Strategy
+A well-designed set of instructional materials contains many of the strategies or
+procedures that a good teacher might normally use with a group of learners. When
+designing instruction, it is necessary to develop an instructional strategy that employs,
+to the degree possible, the knowledge we have about facilitating the learning process.
+Educational psychologists have conducted much research over the past seventy-
+five years to determine how people learn. If you have read any of this research, you
+may feel that it often seems esoteric and generally removed from real-life learning sit-
+uations. Psychologists have been successful, however, in identifying several major
+components in the learning process that, when present, almost always facilitate learn-
+ing. Three of these components are motivation, prerequisite and subordinate skills,
+and practice and feedback.
+Many of the psychologists whose work influenced the original approaches to in-
+structional design thirty to forty years ago were behaviorists. Some behaviorist views
+were later modified by cognitive explanations of learning, with corresponding mod-
+ifications and amplifications to the instructional design process. More recently, con-
+structivists have made telling criticisms of instructional practices for higher-order
+learning and suggested new approaches. Several of their ideas are reflected in later
+sections of this chapter. The model used in this text can be viewed as a generic process
+in which experienced designers can accommodate a variety of psychological points
+of view.
+In this chapter, procedures will be described that can be used to design an
+instructional strategy for different types of instructional objectives. In the next chap-
+ter you will be shown how this instructional strategy applies directly to the selec-
+tion or development of instructional materials and the development of classroom
+procedures.
+Concepts
+he instructional design steps we have covered in previous chapters have basically
+dealt with the question of what to teach. With that now determined, we turn to
+the question of how to teach it. The term instructional strategy is used generally to
+cover the various aspects of choosing a delivery system, sequencing and grouping clus-
+ters of content, describing learning components that will be included in the instruc-
+tion, specifying how students will be grouped during instruction, establishing lesson
+structures, and selecting media for delivering instruction. Each of these pieces of an
+instructional strategy will be defined and described in turn through the rest of this
+chapter.
+Selection of a Delivery System
+In any kind of formal educational experience, there is usually a general methodol-
+ogy that is used for managing and delivering the teaching and learning activities that
+we call instruction. This general methodology is referred to as the delivery system.
+Delivery systems and instructional strategies are not synonymous. A delivery sys-
+tem is only part of an overall instructional strategy, and novice instructional designers
+must guard against being seduced by flashy technologies and ending up ascribing far
+too much weight to how instruction is packaged and delivered at the expense of the
+careful planning of the teaching-learning activities that should be included in the
+instruction. The delivery system is either an assumption that the designer takes into
+the development of an instructional strategy, or it is an active decision that is made
+as part of developing an instructional strategy. In either case, choosing a delivery sys-
+tem can be either a lesson-level, course-level, or curriculum-level management
+decision.
+
+The best way to define delivery system more precisely is through a list of exam-
+ples. The following are a few examples of common delivery systems (mixed in with
+some instructional methods) for conducting instruction:
+e Traditional model—instructor with group of learners in classroom, training cen-
+ter, or lab
+e Large-group lecture with small-group question and answer follow-up
+e Telecourse by broadcast, webcast, or two-way interactive videoconference
+¢ Computer-based instruction
+e Can range from independent study to instructor-facilitated
+e Can range from textual drill and practice to fully interactive multimedia
+e Can include simulation, gaming, intelligent tutoring, and virtual reality
+e Internet or intranet web-based instruction
+© Can range from independent study to instructor-facilitated
+e Can range from textual drill and practice to fully interactive multimedia
+¢ Can range from a simple online syllabus to a comprehensive solution organized
+within a learning portal that includes content, instruction, interaction, and
+assessment
+¢ Self-paced (sometimes open-entry, open-exit) programs that include a variety of
+combinations of instructor or tutor and print or mediated learning
+e Site-based internship and mentoring
+e Electronic performance support ranging from simple, searchable job aids to con-
+textually sensitive smart systems
+e Combinations and unique, custom systems
+In an ideal instructional design process, one would first consider the goal, learner
+characteristics, learning and performance contexts, objectives, and assessment re-
+quirements, and then work through the following considerations and decisions to ar-
+rive at the selection of the best delivery system:
+1. Review the instructional analysis and identify logical clusters of objectives that
+will be taught in appropriate sequences.
+2. Plan the learning components that will be used in the instruction.
+3. Choose the most effective student groupings for learning.
+4. Specify effective media and materials that are within the range of cost, conve-
+nience, and practicality for the learning context.
+. Assign objectives to lessons and consolidate media selections.
+6. Select or develop a delivery system that best accommodates the decisions made
+in steps 1 through 5.
+uw
+This represents an ideal path for choosing a delivery system because the choice is
+based on careful consideration of needs and requirements before a solution is named.
+In this view, selecting a delivery system (step 6) is an output of the process of care-
+ful deliberation about teaching/learning requirements (steps 2-5). Reversing the se-
+quence and choosing a delivery system first would impose a solution (and its inherent
+constraints) before the requirements for delivering effective instruction are fully
+known.
+There are three considerations to note about this ideal path to choosing a de-
+livery system. First is that it almost never happens this way! One reason is that in-
+structors and instructional designers often have preferred modes of course delivery,
+so in their minds the delivery system has been chosen before the instructional de-
+sign process has even begun. A second reason is that the delivery system can be dic-
+tated by the learning context in which the organization delivers its instruction. The
+designer is typically required to work within this context, changing it only slightly
+for any given course or workshop. If the designer is working within a public school
+context, then the assumption may be that the teacher in a traditional classroom
+Concepts
+167
+
+168
+Chapter8 Developing an Instructional Strategy
+setting will be the delivery system. The same assumption can be made regarding train-
+ing in business and industry that still is, for the most part, instructor-led platform
+instruction, in spite of the increase in business training that now assumes web de-
+livery at the outset. A third reason is the increasingly common situation in which
+new delivery systems such as proprietary software for e-learning portals have been
+purchased and installed and the designer is told that this system will be used for the
+delivery of instruction, often in an attempt to justify the purchase of the system. Now
+that Internet (and in some settings intranet) access is ubiquitous and web technol-
+ogy has advanced so rapidly, it is often chosen a priori as the delivery system when
+distribution of instruction to the home or desktop is desired across time and distance.
+When such preestablished situations prevail, as they usually do, the designer must
+be flexible and get everything out of the system that it is capable of delivering. If there
+is a mismatch between the skills to be taught and the system specified for delivering
+the instruction, then the designer must make appropriate adaptations or make the
+case and propose an alternative system. Figure 8.1 graphically depicts the develop-
+ment of an instructional strategy that distinguishes between assuming a delivery sys-
+tem at the outset of the process as opposed to selecting a delivery system as a logical
+conclusion of the process.
+A second consideration to note about the previously described ideal approach to
+selecting a delivery system is that the numbering 1 through 6 gives the appearance of
+a linear, stepwise sequence, when in fact steps 2, 3, and 4 are frequently considered
+at the same time. For example you may decide that a practice and feedback sequence
+is required for student mastery (step 2). While specifying that activity you would also
+be deciding that it would be most effective to do the practice and feedback in small
+groups of three to five learners (step 3) with three different scenarios prerecorded on
+a video (step 4). The parallel nature of these three steps is illustrated in Figure 8.1.
+Discussion will continue later in this chapter about putting together these pieces of
+an instructional strategy.
+A final note is that the systems design model you are using is equally applicable
+whether the delivery system is chosen earlier or later in the process, and the generic
+instructional design steps that you are taking in this model are as relevant for a print-
+based correspondence delivery system as for a digital, interactive multimedia deliv-
+ery system. We have included this discussion of selecting delivery systems at this point
+in the instructional strategy because it is where it usually happens in practice. The
+discussion will be reintroduced later in this chapter at the point where specifying
+media and selecting delivery systems would ideally occur.
+Content Sequencing and Clustering
+Content Sequence
+‘The first step in developing an instructional strategy is identi-
+fying a teaching sequence and manageable groupings of content. What sequence
+should you follow in presenting content to the learner? The most useful tool in de-
+termining the answer to this question is your instructional analysis. You would be-
+gin with the lower-level skills, that is, those just above the line that separates the entry
+skills from the skills to be taught and then progress up through the hierarchy. At no
+point would you present information on a particular hierarchical skill prior to hav-
+ing done so for all related subordinate skills.
+The instructional sequence for a goal would, of course, logically be sequenced from
+the left, or the beginning point, and proceed to the right. If there are subordinate
+capabilities for any of the major steps, then they would be taught prior to going on to
+the next major component.
+Because the goal analysis indicates each step that must be performed, and the sub-
+ordinate skills analysis indicates the skills that must be acquired prior to learning the
+major steps in the goal, the instructional sequence tends to be a combination of bot-
+tom to top and left to right. That is, the subordinate skills for step 1 are taught first,
+
+ABayeszs
+jeuoL}INAYsuj
+Ue
+Huidojanaq
+ainbiy
+ugnOnNsSU]
+|
+gO
+a
+a
+ee
+4
+eneyy
+F—
+—
+—
+—
+—
+——
+— ————
+j-—-—-—-—-—-—-—---—-—---—
+:
+JOpWwelshe's
+ee
+eee
+=
+Meanijaq
+seg
+ey}
+ON
+|
+dojeneg
+40
+j098|aS
+sjueuodwoy
+Buluwee7
+JOAI|8Q
+O}
+BIPSY
+OE|EaS
+SUOISSES
+Ewajshs
+Ewe}skS
+SUON}D9|9S
+Buiusee7]
+10
+A9A\\9Q
+one
+eIpeW
+SUOSSE7
+O}
+sjuauodwog
+Bulusee7
+JO}
+peop
+pet
+peubissy
+peubissy
+JO
+ayepljosuog
+senoelqo
+sHuldnoiy
+juapnys
+esooyo
+Pu
+8S
+JO
+pouunssy
+pewinssy
+ubissy
+Ue
+Ul
+YOM
+ABayesjg
+jeuolonsjsu|
+au}
+jo
+sjuauodwoy
+Bulusee7
+uel
+wajsks
+Aeniaq
+poubissy
+10
+pewnssy
+WuIJuoD
+169
+
+170
+Chapter8 Developing an Instructional Strategy
+then step 1. Next the subordinate skills for step 2 are taught, then step 2 itself. This
+sequence is continued until all the steps are taught. Finally, there is instruction on
+integrating and practicing all the steps in the instructional goal. See Figure 4.10 (p. 84)
+for an example of this approach. The boxes are numbered in the sequence in which
+they would be taught, beginning at the bottom, and working up to each major step.
+There are three exceptions to this general approach to sequencing. The first oc-
+curs when two or more steps in a goal are the same and/or have the same subordi-
+nate skills. In this situation, it is not necessary to teach these skills again. The learner
+can simply be informed that a skill that has been previously learned will be used again
+at this point in the procedure.
+A second exception to the general sequencing approach is when the instruction
+includes the use of several pieces of equipment or the parts of a single piece of equip-
+ment. The instructional analysis may indicate that the learner will be required, for
+example, to be able to identify and locate various pieces of equipment at various points
+in the instruction. To avoid having to go back and forth to make identifications, it is
+usually both possible and desirable to present all of this instruction at the beginning
+of your unit. Similarly, it is sometimes desirable to present all the lower-level verbal
+information objectives, such as definitions, at one time at the beginning of the in-
+struction. Use caution when doing this because you may be removing the context re-
+quired to make the definitions meaningful. It may also make it more difficult for
+learners to store the information in memory and to retrieve it using contextual cues.
+Learners may also think that learning verbal information out of context is irrelevant
+and boring.
+A third exception is when boredom would result from a predictable, tedious, step-
+by-step sequence. If this would be the result, it is better to sacrifice some of the effi-
+ciency of the ideal sequence and break it up to sustain interest and motivation.
+Clustering Instruction
+The next question in your instructional strategy deals with
+the size of the cluster of material you will provide in your instruction. At one extreme
+of the continuum is the linear programmed-instruction approach, which tends to break
+all the information down into very small units and requires constant responding by
+the learner. At the other extreme of the continuum is the conventional textbook in
+which a chapter is usually the unit of information. You may decide that you will pre-
+sent your information on an objective-by-objective basis with intervening activities,
+or you may wish to present the information on several objectives prior to any kind
+of learner activity.
+You should consider the following five factors when determining the amount of
+information to be presented (or the size of the “cluster”):
+1. The age level of your learners
+. The complexity of the material
+. The type of learning taking place
+. Whether the activity can be varied, thereby focusing attention on the task
+. The amount of time required to include all the events in the instructional strat-
+egy for each cluster of content presented
+mn
+B®
+W
+PL
+For example, how much time will be required for informing learners of the prereq-
+uisites, presenting content, and providing practice? For younger children it is almost
+always advisable to keep the instruction, and the clusters within it, relatively small.
+More mature learners will be able to handle larger clusters of content. Regardless of
+the age of the learners, when content is varied with performance and feedback ac-
+tivities, the learners do not seem to tire of the activity as quickly.
+The designer is often faced with clustering instruction into two- or three-day
+workshops or semester-long courses. How much goes into a half-day or a day? The
+nature of the delivery system will make a big difference. With self-instructional
+formats, such as stand-alone computer-based instruction and typical e-learning, the
+
+Concepts
+171
+designer need not worry about exact time constraints. The nature of these systems
+allows time to vary among learners; however, instructor-led, group process, and tele-
+vision or webcast approaches, for example, require accurate time estimates, and there
+are no magic formulas for predicting time requirements. Develop a typical segment
+of instruction and try it out to estimate how long a total course or workshop might
+take. If timing is an important issue, then do not wait until all of the instruction is
+developed to estimate how much time is required to deliver it.
+Learning Components of Instructional Strategies
+An instructional strategy describes the general components of a set of instructional
+materials and the procedures that will be used with those materials to enable student
+mastery of learning outcomes. You should note that an instructional strategy is more
+than a simple outline of the content that will be presented to the learner. For exam-
+ple, it would be insufficient to say that, in order to have students learn how to add
+two-digit numbers, you would first teach them single-digit numbers without carry-
+ing and then present the main concept of adding two-digit numbers. This is certainly
+a part of an instructional strategy and refers to content sequencing and clustering,
+but this says nothing about what you will do before you present that content, what
+learners will do with that content, or how it will be tested or transferred to a perfor-
+mance context.
+The concept of an instructional strategy originated with the events of instruction
+described in Gagné’s Conditions of Learning (1985). In this cognitive psychologist’s
+view, nine events represent external instructional activities that support internal men-
+tal processes of learning:
+. Gaining attention
+. Informing learner of the objective
+. Stimulating recall of prerequisite learning
+. Presenting the stimulus material
+. Providing learning guidance
+. Eliciting the performance
+. Providing feedback about performance correctness
+. Assessing the performance
+. Enhancing retention and transfer
+COCOnNonouwh
+WHY
+Gagné’s fifth event, providing learning guidance, has specific meaning within his sys-
+tem of instructional prescriptions for different domains of learning outcomes, but in
+a general sense, it is useful to think of all of the instructional events as forms of learn-
+ing guidance. Learning is internal, occurring in the mind of the learner, and the pur-
+pose for developing an instructional strategy is planning how to guide learners’
+intellectual processing through the mental states and activities that psychologists have
+shown will foster learning. Gagné’s cognitive view of instruction is often character-
+ized as quite purposeful and prescriptive, more teacher-centered than student-
+centered. The Dick and Carey model is based on this cognitive perspective, and we
+teach it in this text for several reasons:
+e It is grounded in learning theory.
+e It conforms to currently prevailing views of instruction in public education
+(standards-based accountability), higher education accreditation (outcomes as-
+sessment), and business/industry/military training (performance-based).
+e It is a necessary foundational system of instructional design for new students of
+the field and the most intuitive system to learn.
+Later in this chapter, after working through the cognitive approach to ID, we will offer
+our view of blending constructivist learning environments with more prescriptive
+strategies.
+
+172
+Chapter8 Developing an Instructional Strategy
+To facilitate the instructional design process, we have organized Gagné’s events
+of instruction into five major learning components that are part of an overall in-
+structional strategy:
+Preinstructional activities
+Content presentation
+. Learner participation
+Assessment
+. Follow-through activities
+We will briefly describe each of these components and then provide detailed ex-
+amples of how strategies could be developed for goals in each domain of learning.
+Preinstructional Activities
+Prior to beginning formal instruction, you should con-
+sider three factors. These factors include motivating the learners, informing them of
+what they will learn, and stimulating recall of relevant knowledge and skills that they
+already should know.
+Motivating Learners. One of the typical criticisms of instruction is its lack of
+interest and appeal to the learner. One instructional designer who attempts to deal
+with this problem in a systematic way is John Keller (1987), who developed the ARCS
+model based on his review of the psychological literature on motivation. The four parts
+of his model are Attention, Relevance, Confidence, and Satisfaction. In order to pro-
+duce instruction that motivates the learner, these four attributes of the instruction
+must be considered throughout the design of the instructional strategy.
+The first aspect of motivation is to gain the attention of learners and subsequently
+sustain it throughout the instruction. Learners must attend to a task in order to learn
+to perform it. Their initial attention can be gained by using emotional or personal in-
+formation, asking questions, creating mental challenges, and perhaps the best method
+of all, using human-interest examples.
+According to Keller, the second aspect of motivation is relevance. Although you
+may be able to gain learners’ attention for a short period of time, it will be difficult to
+sustain when they do not perceive the subsequent instruction as relevant to them.
+When instruction is thought irrelevant, learners ask, “Why do we have to study this?”
+and employees question the relationship between training and their jobs. When you
+use information from the learner and context analyses (Chapter 5) to help learners
+understand the relevance of the skills included in instruction, you will sustain their
+motivation; if not, you undoubtedly will lose them. In other words, instruction must
+be related to important goals in the learners’ lives.
+The third major component of the ARCS model is confidence. For learners to be
+highly motivated, they must be confident that they can master the objectives for the
+instruction. If they lack confidence, then they will be less motivated. Learners who
+are overconfident are also problematic; they see no need to attend to the instruction
+because they already know it all. The challenge with under- and overconfident learn-
+ers is to create the appropriate level of expectation for success. Learners who lack con-
+fidence must be convinced that they have the skills and knowledge to be successful,
+whereas overconfident learners must be convinced that there are important details
+in the instruction that remain to be learned. On the other hand, if learners have, in
+fact, already mastered the instruction, they should be given more advanced instruc-
+tion that more nearly meets the four aspects of the ARCS model.
+The final component of Keller’s model is satisfaction. High motivation depends
+on whether the learner derives satisfaction from the learning experience. Some would
+refer to this as reinforcement. Sometimes satisfaction is sustained through the use of ©
+extrinsic rewards for successful performance such as free time, a high grade, a pro-
+motion in the workplace, or some other form of recognition. Of greater importance
+is the intrinsic satisfaction a learner can gain by mastering a new skill and being able
+
+to use it successfully. Self-esteem can be greatly enhanced through meaningful learn-
+ing experiences.
+When taken alone, any of the four aspects of Keller’s model may not be sufficient
+to keep a learner on task in a learning situation. When you can incorporate all four—
+attention, relevance, confidence, and satisfaction—into your strategy, the likelihood
+of maintaining the learners’ interest is greatly increased.
+There is a direct relationship between the five main learning components of the
+instructional strategy and the four aspects of motivation included in Keller’s ARCS
+model. This relationship is illustrated in Figure 8.2. Following exposure to each com-
+ponent of the instruction, learners can ask themselves three questions. The first ques-
+tion relates to the relevance of the content presented or activity performed. If the
+materials are perceived as relevant to personal needs and interests, then attention is
+gained and maintained. The second relates to how confident they are that they can
+be successful. If they understand the material and are confident that they will be suc-
+cessful, then motivation is sustained. The third question relates to how satisfied they
+are that the content presented and activities provided meet their needs. If they are
+satisfied with each component, then motivation is maintained.
+In designing the instructional strategy, we must devise ways to present each com-
+ponent to help ensure that learners continue to answer the three questions affir-
+matively. In order to do this, we can use the content from the learner analysis. We
+must understand their needs, interests, and performance levels well enough to in-
+fer how they will perceive the content and activities. In designing each learning com-
+ponent of the instructional strategy for the goal, designers should ask, “How does
+this relate to the learners’ needs and interests and to their feelings of confidence and
+satisfaction?”
+The most important aspect of maintaining learners’ perceptions of relevance ap-
+pears to be the congruence between the learners’ expectations and the instruction they
+encounter. For example, the initial motivating material must be congruent with the
+learners’ perceptions of their needs and interests. What material would best meet
+learners’ initial expectations and hook them into the instruction? If you judge that
+the congruence of the material in any component would not be immediately obvious
+to the learner, then devise ways to illustrate the congruence so that they will perceive
+Learner will focus attention on instruction
+Preinstructional
+Is
+Am
+Did
+Presentation
+this
+| confident
+this
+material
+that | can
+satisfy
+Participation
+relevant to
+do this by
+my needs
+:
+my personal
+expending
+and
+Testing
+needs and
+reasonable
+interests?
+interests?,
+effort?
+Follow-through
+No
+Learner will focus attention elsewhere
+fi gure
+The Relationship between Each Major Component
+8.2
+of Instruction and ARCS
+Concepts
+173
+
+174
+cChapter8 Developing an Instructional Strategy
+it as relevant. Problems will result when learners fail to see the relationships among
+their initial expectations, the content presented, the examples described, the practice
+activities provided, and the test questions administered.
+As you develop the subsequent sections of your strategy, continued in the fol-
+lowing pages, you will want to continue to be aware of motivational concerns. For
+example, you will want to present the objectives so that the learners perceive them
+as achievable instead of overwhelming. A list of thirty or forty technically worded ob-
+jectives would be likely to shatter the learners’ confidence. A list of three or four global
+objectives written in the learners’ language would tend to build confidence. Learners
+who are sure that they have previously mastered all prerequisites will be more confi-
+dent than those who doubt their skill and knowledge.
+Learners will have an immediate reaction to the volume of material presented ini-
+tially; are learners more likely to feel comfortable and confident or overwhelmed with
+the amount of material you have chosen? Considering practice exercises, are learn-
+ers likely to succeed on those you have provided and thus gain confidence in them-
+selves? Has enough instruction preceded the practice for learners to be successful?
+You should also consider how learners will perceive pretests in deciding whether it
+is advisable to administer one. Will pretests demonstrate competence in the skills to
+be learned or create doubt and insecurity instead?
+Learner satisfaction is the third general area of consideration. Will learners be
+rewarded for learning the skills? Will they consider the proposed rewards as adequate
+for the amount of effort required? Should you provide additional content to point out
+potential rewards? On your practice exercises, are they likely to succeed and thus gain
+intrinsic feelings of satisfaction and accomplishment? Are they likely to perceive the
+feedback you have designed as verification of their success or as criticism? After they
+complete your posttest, are they likely to be satisfied with their progress? Will they
+perceive the effort they had to expend as justified by what they learned? Will they be-
+lieve that the promises you made in the preinstructional materials were realized? Will
+they feel that they can do something better? If they believed that the rewards would
+be forthcoming, yet the rewards failed to materialize, then your task in motivating
+them for a subsequent unit undoubtedly will be more difficult. Remember that the
+most powerful, long-lasting rewards are intrinsic feelings of accomplishment that are
+relevant to a learner’s own internal system of values.
+Informing the Learner of the Objectives. The second component of the pre-
+instructional activities is to inform the learners of the objectives for the instruction.
+Have you ever studied a text and wondered which key concepts you should be learn-
+ing? If you had been informed of the objectives, then you would have known what
+to memorize, to solve, or to interpret.
+By providing learners with the objectives, you help them focus their study strate-
+gies on these outcomes. They should not feel they are responsible for “knowing every-
+thing” but rather for being able to do certain specific things. Not only does this
+information help learners to use more efficient study strategies, but it also helps them
+determine the relevance of the instruction.
+Stimulating Recall of Prerequisite Skills. The third preinstructional compo-
+nent is informing learners of the prerequisite skills required to begin your instruc-
+tion, first as a quick reality check to make sure that learners get an initial view of the
+relationship between the new content and what they already know. This can be done
+either by briefly testing learners on entry skills and requiring demonstrated mastery
+before continuing or by briefly describing required entry skills and telling learners
+that instruction will proceed on the assumption that they can perform these skills.
+Informing learners of prerequisites prepares them for the instruction that is to fol-
+low. If a test is used, it provides designers with information on the variability of stu-
+dents’ entry skills, which helps an instructor plan remediation and interpret student
+achievement in the new instruction.
+
+The second, and more important, purpose for this component is to promote learn-
+ers’ active recall of relevant mental contexts in which the new content can be inte-
+grated. In fact, all three preinstructional activities, taken together, can be viewed as
+the important first step in activating the mental processing that will enable learners
+to tie what they are learning with what they already know. This linking of new with
+old makes initial learning easier and eventual recall more successful.
+Content Presentation and Learning Guidance
+‘The next step is to determine exactly
+what information, concepts, rules, and principles need to be presented to the learner.
+This is the basic explanation of what the unit is all about. Content presentation usu-
+ally follows one of two general patterns—deductive or inductive. In the deductive
+pattern, a textbook, an instructor, or mediated materials show the learner how to
+distinguish the pieces of new learning and the structural relationships among the
+pieces in order to put them all together into a coherent whole. The inductive pattern
+is most associated with discovery learning in which students are guided, or guide
+themselves, through experiences from which they glean the pieces of new learning
+and the structural relationships needed to build the coherent whole. If we consider
+those in our lives whom we consider to be good teachers, we can usually see how
+they were able to blend deductive and inductive patterns in their instruction.
+Content presentation is always interwoven with learning guidance, which con-
+cerns formatting new content in ways that help us “get it” and remember it when
+needed in the future. A textbook contains the simplest example of learning guidance
+in the way text is laid out with section headings, subheadings, paragraph headings,
+bulleted lists, and so forth. This embedded outline is our cue to the structure of the
+content and makes it easier to learn and remember. It is important not only to intro-
+duce new content but also to explain its structure and interrelationships with other
+content. Making learning more memorable by depicting structure and relationships
+can be accomplished in many ways—outlining (as in the textbook example), dia-
+gramming, modeling (two-dimensional representations and three-dimensional real ob-
+jects), illustrating with still and motion graphics, highlighting, flowcharting, talking
+through progressive levels of abstraction, ranking by size, importance, or complexity,
+and so forth.
+Another common form of learning guidance is the use of examples. You will need
+to determine the types and number of examples you will provide with the new con-
+tent. Many research studies have investigated how we use examples and nonexam-
+ples to learn new skills. A nonexample is a deliberate attempt by the designer to point
+out why a particular example is wrong. We know that learning is facilitated by the
+use of examples and nonexamples, so, generally, they should be included in your in-
+structional strategy. In a later section we will consider, in more detail, what learn-
+ing guidance should be included in content presentation and learner participation
+for objectives in different domains of learning. Throughout this and following chap-
+ters, we will use the term content presentation to mean the totality of what is to be
+learned along with relevant learning guidance in the form of examples and nonex-
+amples, illustrations, diagrams, demonstrations, model solutions, scenarios, case
+studies, sample performances, and so on. It is important to remember that the pri-
+mary error in this step is to present too much content, especially when much of it
+is unrelated to the objective.
+Learner Participation
+One of the most powerful components in the learning process
+is that of practice with feedback. You can enhance the learning process greatly by pro-
+viding learners with activities that are directly relevant to the objectives, giving learn-
+ers an opportunity to practice what you want them to be able to do. One approach is
+to embed practice tests (as described in Chapter 7) into the instruction. The more
+common approach is to provide informal opportunities within the instruction for
+students to “try out” what they are learning at the time that they are learning it.
+Concepts
+175
+
+176
+Chapter8 Developing an Instructional Strategy
+Not only should learners be able to practice, but they should also be provided feed-
+back or information about their performance. Feedback is sometimes referred to as
+knowledge of results. For simple learning tasks students can be told whether their an-
+swer is right or wrong or can be shown a copy of the right answer or an example from
+which they must infer whether their answer is correct. For more complex learning
+tasks students can also be told why their practice work is right or wrong, and guid-
+ance can be provided to help them understand, learn, and correct their work.
+Feedback may also be provided in the form of reinforcement. For adult learners,
+knowledge of correct completion of a task is often the best reinforcement and can be
+accompanied by positive statements such as “Great, you are correct.” Young children
+often respond favorably to forms of reinforcement such as an approving look from
+the teacher in classroom instruction, pop-up animations and audio flourishes in multi-
+media instruction, recognition in front of peers, special privileges, or the opportu-
+nity to do some other activity.
+When the learning components are chosen, it is typical to provide content, ex-
+amples, practice, and feedback for each objective in the instructional analysis.
+Sometimes, it is more efficient and appropriate to combine several objectives into a
+cluster in order to provide more integrated content, examples, and practice with feed-
+back. The decision to cluster the objectives is a subjective one, made by the designer
+based on knowledge of both the content and the learners. When it is an inappropri-
+ate decision, it will become apparent during the formative evaluations.
+The learning components chosen for teaching each objective should include com-
+ponents for the terminal objective. It cannot be assumed that just because you have
+taught each objective in your analysis that learners will be able to integrate all of the
+skills and information to perform the terminal objective. The final element of your
+content and learner participation should be a summary of all of the instruction. It is
+structured like any other objective; namely there is a summary of the content that
+has been presented and examples of how to perform the terminal objective. Then the
+learner is given the opportunity to do a sample activity that includes the terminal ob-
+jective and to receive feedback on the activity. When that is done, the learner will then
+complete the assessment described in the next section.
+Assessment
+Four basic criterion-referenced tests were described in Chapter 7: entry
+skills tests, pretests, practice tests, and posttests. The general function of each was
+described as well as how to develop them. At this point you must decide exactly what
+your strategy as a designer will be for assessing what learners have accomplished. This
+strategy may differ significantly from that which is eventually chosen by an instruc-
+tor who uses your completed instruction.
+First, you know that you will be using practice tests of some sort as part of the
+learner participation component of your instruction; then you must decide the
+following:
+e Will I test entry skills? When will the assessment be administered?
+e Will I have a pretest over the skills to be taught? When will it be administered?
+Exactly what skills will be assessed?
+¢ When and how will I administer the posttest?
+A careful distinction needs to be made here between developing draft materials
+in preparation for formative evaluation and producing materials in their final form after
+formative evaluation and revision. The draft form of your instruction developed at
+this stage may be “test heavy,” because you want to be able to locate missing entry
+skills and track student performance carefully to pinpoint ineffective sequences in
+the instruction.
+In addition to the formal testing that has been described, the designer may want
+to consider using embedded attitude questions, which indicate learners’ opinions of
+the instruction at the time that they encountered it. For example, rather than wait
+until the end of the unit of instruction to ask general questions about the quality of
+
+the illustrations, ask questions during the instruction about the illustrations
+just pre-
+sented. These attitude or opinion questions can be physically located directly in self-
+paced instruction or included in unit guides. Later, after formative evaluation and
+revision, the embedded attitude questions would probably be removed from the in-
+struction and the overall testing strategy would become “leaner.”
+What types of attitude items are most helpful? Items that are as specific as pos-
+sible will provide the most information to the designer when the time comes to do
+the formative evaluation. The questions could refer to such aspects of the instruction
+as the clarity of a specific example or illustration, the sufficiency of a set of practice
+problems, or the general interest level of the content.
+Sometimes there will be parts of the instruction in which the designer uses a spe-
+cial procedure or approach—either from a content or a pedagogical point of view. At
+these points in the instruction, the designer can insert very specific questions about
+learners’ reactions to what has been done. This approach does not seem to be dis-
+ruptive to the learners but instead provides on-the-spot specific reactions to the in-
+struction rather than the general reactions that are often received on a questionnaire
+administered at the end of an instructional unit. The end-of-unit questions can help
+the designer obtain an overall reaction to the instruction, but the embedded attitude
+questions will provide more precise, targeted information.
+Follow-Through Activities
+The final learning component in the instructional strat-
+egy, follow-through, is a review of the entire strategy to determine whether learner
+memory and transfer needs have been addressed. These questions can be answered
+first by reviewing the performance context analysis, which should describe the con-
+ditions under which the learners will have to perform the instructional goal.
+Memory Skills. Consider what learners will be doing when performing the in-
+structional goal and consider what they will have to recall from memory. Is there any-
+thing that must absolutely be retrieved from memory? Must it be done rapidly and
+without prompts or reference materials? If so, then many of the techniques suggested
+later in this chapter for teaching verbal information are critical for inclusion in the
+instructional strategy.
+Often the answer to the question of what learners need to remember is that mem-
+orization is not critical, just as long as they carry out the skill successfully. If this is
+the case with your goal, then you might want to consider the use of a job aid. A job
+aid is any device that is used by the performers to reduce their reliance on their mem-
+ory to perform a task. For example, could the learner follow a checklist while per-
+forming the task? If so, this would greatly reduce the need to memorize a lot of
+information and could possibly reduce the length of the instruction.
+Transfer of Learning. The second question to ask about your instructional goal
+is “What is the nature of the transfer of learning that will have to take place?” That
+is, “How different will the performance context be from the learning context?” Let’s
+look at two somewhat extreme examples to make our case.
+Suppose the instructional goal is to use a new computer application program, and
+it is taught in the training center on computers that are identical to those used in the
+workplace. During the training, learners work with actual forms used in their de-
+partment while learning to use the application. It is expected that the learners will
+use the new application after they have completed their training.
+From our description, it can be assumed that if the training is well designed, then
+there should be 100 percent transfer to the workplace. Transfer will occur because
+the systems and the application will be the same, and the forms will be similar to those
+used in training. The remaining components in the transfer context are the installa-
+tion of the application on the learners’ computers and the support environment es-
+tablished by their managers for learners’ successful use of the new application.
+Now consider a situation in which the instructional goal is to become effective
+participants in employee quality-improvement teams. The employees to be trained are
+Concepts
+177
+
+178
+Chapter8 Developing an Instructional Strategy
+from different divisions within the company; have various types of expertise, levels
+of education, commitment to the company, and attitudes about their supervisors; and
+face diverse problems in their respective divisions.
+A situation like this requires careful consideration of the transfer of skills learned
+during training. First of all, it is assumed that the designer has been able to determine
+the steps that lead to effective participation on a team. The content and examples
+should draw on a variety of situations from various parts of the company. The learn-
+ers should receive ample opportunities to practice working on a team that seeks new
+solutions to troublesome problems. Unfortunately, the trainer will not be able to cre-
+ate practice situations that exactly match the job conditions, because people mixes on
+quality-improvement teams will vary, as will the nature of the problems. Will the learn-
+ers be praised for using their new skills? Will anyone even notice them? Will they
+have the desired effect in terms of increasing the effectiveness of the teams?
+Research indicates that, in general, learners transfer only some of what they learn
+to new contexts (Schunk, 2004). Learning tends to be situation-specific. The designer
+must therefore be aware of the tendency of learning not to transfer and to use every
+means possible to counter this tendency. Broad and Newstrom (2001) have reviewed
+the literature on transfer and organized it in terms of what the trainer, the manager,
+and the learner can do to increase the probability that transfer will occur.
+In addition to making the training and performance as similar as possible, it is
+also very helpful to require learners to develop a plan that indicates how they will use
+their new skills in the transfer context. The plan should include a list of possible prob-
+lems the learner may have and suggestions for how these can be overcome.
+Commitment to the plan and periodic review of the plan will help to remind the learner
+of the skills that were learned and how they can be used.
+Transfer of training from the classroom to the performance site is emerging as one
+of the most critical concerns of educators and trainers. No longer is end-of-instruction
+posttest performance considered the major criterion by which instructional effective-
+ness will be judged. Instruction is effective if learners can use it to further their study
+of more advanced topics or to perform skills on the job that make a difference in their
+organization’s effectiveness. If these criteria are not met, then there are serious ques-
+tions about the need for the instruction. Was it the wrong instruction, was it not taught
+effectively, were learners not motivated, or did it simply not transfer to the performance
+site? When we examine instruction that does not work, we can find potential prob-
+lems at a variety of points in the instructional design process—from the needs assess-
+ment to the strategy for promoting transfer of learning.
+Summary of Learning Components
+The learning components of a complete in-
+structional strategy are summarized below in their typical chronological sequence.
+A. Preinstructional activities
+1. Gain attention and motivate learners
+2. Describe objectives
+3. Describe and promote recall of prerequisite skills
+B.
+Content presentation
+1. Content
+2. Learning guidance
+C.
+Learner participation
+1. Practice
+2. Feedback
+D. Assessment
+1. Entry skills test
+2. Pretest
+3. Posttest

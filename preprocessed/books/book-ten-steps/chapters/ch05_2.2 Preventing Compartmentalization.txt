@@ -1,0 +1,90 @@
+Four Blueprint Components  13
+4. Part-task practice: practice items provided to help learners reach a very
+high level of automaticity for selected routine aspects of a task. Part-task
+practice typically provides huge amounts of repetitive practice, but only
+starts after the routine aspect has been introduced in the context of a
+whole, meaningful learning task.
+The next three sections explain how these four components can help
+solve the problems of the compartmentalization of knowledge, skills, and
+attitudes; the fragmentation of what is learned in small parts; and the transfer
+paradox.
+2.2  Preventing Compartmentalization
+Complex learning always involves a learner trying to reach integrated sets
+of learning goals. Its ultimate aim is the integration of knowledge, skills, and
+attitudes in one rich, interconnected knowledge base. If people encounter a
+new and, thus, unfamiliar situation, such an interconnected knowledge base
+allows them to activate many different kinds of knowledge that may possibly
+help them to solve the problem or carry out the task. Figure 2.2 provides a
+schematic representation of the constituent skills and associated knowledge
+and attitudes that make up the moderately complex skill ‘searching for rel-
+evant research literature.’
+Figure 2.1 
+A schematic training blueprint for complex learning and the main
+features of each of the four components.
+
+14  Four Blueprint Components
+Figure 2.2 
+A  hierarchy of constituent skills with an indication of associated
+knowledge and attitudes for the moderately complex skill ‘search-
+ing for relevant research literature.’
+A well-designed training program for librarians or documentalists will
+not teach each of these individual constituent skills separately but will teach
+them in an integrated fashion by having the learners start with performing
+relatively simple literature searches followed by them performing increas-
+ingly more complex real-life literature searches for their (fictitious) clients.
+As can be seen from Figure 2.2, a hierarchy of constituent skills is used
+as an organizing framework for the whole knowledge base. Knowledge and
+attitudes are fully integrated in this framework, subordinate to the constitu-
+ent skills. Constituent skills that are horizontally adjacent to each other can
+be performed sequentially (e.g., you first ‘select an appropriate database’ and
+then ‘formulate the search query’ for the selected database) or simultaneously
+(e.g., you simultaneously ‘formulate a search query’ and ‘perform the search’
+until you have a relevant and manageable list of results). Constituent skills at
+a lower level on the vertical dimension enable the learning and performance
+of skills higher in the hierarchy (e.g., you must be able to ‘operate a search
+program’ in order to be able to ‘perform a search’).
+Furthermore, many constituent skills can only be performed if the learner
+has the necessary knowledge about the task domain (e.g., you can only
+‘select an appropriate database’ if you have the necessary knowledge about
+both the search question of the client and the databases available as well as
+their characteristics) and if the learner exhibits particular attitudes required
+to perform the skills in an acceptable fashion (e.g., ‘translating your cli-
+ent’s research question into relevant search terms’ requires a client-centered
+
+Four Blueprint Components  15
+attitude to ensure that the research question becomes fully clear in a discus-
+sion with her/him). Chapter 5 discusses the construction of a skill hierarchy
+in more detail.
+Learning Tasks
+Learners work on tasks that help them develop an integrated knowledge
+base through a process of inductive learning, in which they induce new
+knowledge from concrete experiences (see Box 4.1—Induction and Learn-
+ing Tasks). Therefore, each learning task should offer whole-task practice that
+confronts the learner with a set of constituent skills allowing for real-life
+task performance, together with their associated knowledge and attitudes
+(Van Merriënboer & Kester, 2008). In the literature-search example, the first
+learning task would ideally confront learners with the selection of appropri-
+ate databases, the formulation of a search query, the execution of the search,
+and the selection of results. All learning tasks are meaningful, authentic, and
+representative for the tasks that a professional might encounter in the real
+world. In this whole-task approach, learners develop a holistic vision of the
+task that is gradually embellished during the training. A sequence of learning
+tasks provides the backbone of a training program for complex learning. In
+a schematic blueprint, it simply looks like this:
+Variability of Practice
+The first requirement, thus, is that each learning task is a whole task to
+encourage the development of an integrated knowledge base. In addition
+to this, it is important that all learning tasks differ from each other on all
+dimensions on which tasks also differ in the real world, such as the context
+or situation in which they are performed, the way in which they are pre-
+sented, the saliency of the defining characteristics, and so forth. Thus, the
+learning tasks in a training program must be representative for the variety
+of tasks in the real world. The variation allows learners to generalize and
+abstract away from the details of each single task. For example, learning tasks
+for the literature-search example may differ with regard to the research field
+in which the search is performed, the bibliographical databases that need
+to be searched, and the way the client gives the assignment to the librar-
+ian (e.g., by phone, letter, email, face-to-face). There is strong evidence that
+such variability of practice is of utmost importance for achieving transfer of
+learning—both for relatively simple tasks and highly complex real-life tasks
+(Paas & van Merriënboer, 1994; Van Merriënboer, Kester, & Paas, 2006).

@@ -1,0 +1,4 @@
+dataset: Bridge (rosewang2008/bridge)
+repo_commit: a5b1d426ce517e0aeb4b7b2a64e842501c98e38f
+files: dataset/train.json dataset/validation.json dataset/test.json
+fetched: 2026-11-30T00:51:32Z

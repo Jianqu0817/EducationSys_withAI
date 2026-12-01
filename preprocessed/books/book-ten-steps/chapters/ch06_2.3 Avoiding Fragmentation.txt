@@ -1,0 +1,78 @@
+16  Four Blueprint Components
+2.3  Avoiding Fragmentation
+Complex learning is, to a large degree, learning to coordinate the—often
+many—constituent skills that make up real-life task performance. Note that
+the whole complex skill is clearly more than the sum of its parts; playing
+a musical piece on the piano with two hands is more than playing it with
+the left hand and right hand separately, and, in our example, ‘performing a
+search’ is meaningless if it is not coordinated with the formulation of search
+queries. Constituent skills thus often need to be controlled by higher-level
+strategies because they make little sense without taking their related con-
+stituent skills and associated knowledge and attitudes into account. For this
+reason, constituent skills are seen as aspects rather than parts of a complex
+skill, which, importantly, is also the reason that the term ‘constituent skill’ is
+used here and not the term ‘subskill’. In a whole-task approach, learners are
+directly confronted with many different constituent skills from the start of
+the training, although they cannot be expected to independently coordinate
+all those aspects at that moment. Thus, it is necessary to simplify the tasks and
+give learners sufficient support and guidance.
+Task Classes
+It is clearly not possible to begin a training program with very complex
+learning tasks, with high demands on coordination of many constituent
+skills. All tasks are made up of separate elements which can be more or less
+interrelated to each other (i.e., interact with each other). The number of ele-
+ments inherent to a task along with the degree of interaction between those
+elements determines the task’s complexity. The more elements that a task
+entails and the more interactions between them, the more complex the task.
+Please note, we are not talking about complex as opposed to easy, or simple
+as opposed to difficult, because easiness or difficulty are not only determined
+by task complexity but also by the level of expertise or prior knowledge
+of the learner (they are subjective terms). In our definition, a learning task
+with a particular complexity can thus be easy for a learner with high prior
+knowledge but difficult for a learner with low prior knowledge.
+Learners thus start working on relatively simple but whole learning tasks
+that make on appeal on only a part of all constituent skills (i.e., few elements)
+In the sequence of learning tasks, variability of practice is indicated by little
+triangles placed at different positions in the learning tasks. Schematically, it
+looks like this:
+
+Four Blueprint Components  17
+and progress toward more complex whole tasks that make an appeal to more
+constituent skills and thus also usually require more coordination (i.e., more
+interaction between the elements). Categories of learning tasks, each rep-
+resenting a version of the task with a particular level of complexity, are
+called task classes. For example, the simplest task class in the literature-search
+example can be defined as a category of learning tasks that confronts learners
+with situations where the search is performed in a field of study with clearly
+defined concepts, on titles and keywords in one particular bibliographical
+database, with very few search terms, and yielding a limited number of rel-
+evant articles. The most complex task class can be defined as a category of
+learning tasks that confronts learners with situations where concept defi-
+nitions within or between fields of study are very unclear or even differ,
+in which full-text searches have to be performed in several relevant data-
+bases, and with many search terms interconnected by Boolean operators in
+order to limit the otherwise large amount of relevant articles. Additional task
+classes of an intermediate complexity level can be added in between these
+two extremes.
+Learning tasks within a particular task class are always equivalent in the
+sense that the tasks can be performed based on the same body of knowl-
+edge. However, a more complex task class requires more knowledge or
+more embellished knowledge for effective performance than the preceding,
+simpler task classes. This is also one of the reasons we made a distinction
+between simple-complex and easy-difficult. Each new task class will contain
+more complex learning tasks than previous task classes. But because the
+learner will have increasingly more prior knowledge when dealing with
+subsequent task classes, s(he) will experience all learning tasks across task
+classes as more or less equally difficult. In the blueprint, the learning tasks
+are organized in an ordered sequence of task classes (i.e., the dotted boxes)
+that represent simple-to-complex versions of the whole task. Schematically,
+it looks like this:
+Support and Guidance
+When learners begin to work on a new, more complex task class, it is
+essential that they also receive the support and guidance needed for coor-
+dinating the different aspects of their performance (Kirschner, Sweller, &
+Clark, 2006). Support—actually task support—focuses on providing learn-
+ers with assistance with the task elements involved in the training, namely
+the steps in a solution that get them from the givens to the goals (i.e., it is
+product-­oriented). Guidance—actually solution-process guidance—focuses
+on providing learners with assistance with the processes inherent to finding

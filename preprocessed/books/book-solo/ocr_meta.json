@@ -1,0 +1,13 @@
+{
+ "id": "book-solo",
+ "source_file": "学习质量评价：SOLO分类理论（可观察的学习成果结构） (（澳）彼格斯，（澳）科利斯) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+ "pages": 319,
+ "ocr_range": [
+  1,
+  319
+ ],
+ "dpi": 200,
+ "engine": "rapidocr_onnxruntime",
+ "total_chars": 217392,
+ "status": "OCR-OK"
+}

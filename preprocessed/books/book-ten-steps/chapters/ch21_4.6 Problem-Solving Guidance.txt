@@ -1,0 +1,177 @@
+Step 1: Design Learning Tasks  75
+4.6  Problem-Solving Guidance
+Though different types of learning tasks provide different amounts of sup-
+port, depending on the information presented in the givens, goals, and/
+or solutions, they do not deal with the problem-solving process that needs
+to take place to generate an acceptable solution (see the bottom square in
+Figure 4.4). Another way to provide support is to guide learners through the
+problem-solving process. To provide such guidance, one could specify the
+phases an expert typically goes through when performing the task or solving
+the problem (think of the five phases of ADDIE discussed earlier), as well as
+the rules of thumb that may be helpful to successfully complete each of the
+phases. Such a Systematic Approach to Problem Solving (SAP) may result from
+an analysis of cognitive strategies (see Step 5 in Chapter 8). Problem-solving
+guidance may be provided in the form of modeling examples, process work-
+sheets, performance constraints, and/or tutor guidance.
+Modeling Examples
+Maximum guidance is provided by modeling examples or process-oriented
+worked examples because they confront learners with professionals per-
+forming the complex task, simultaneously explaining why the task is being
+performed the way it is. A modeling example is, thus, similar to a worked-
+out example studied and evaluated by the learner, but it also pays explicit
+attention to the processes needed to reach an acceptable solution (Van Gog,
+Paas, & van Merriënboer, 2006, 2008). According to cognitive apprenticeship
+(Collins, Brown, & Newman, 1989), where modeling is one of the main
+features, it is essential to present a credible, appropriate role model.
+Thinking aloud during the solution process may be a very helpful tech-
+nique for bringing the hidden mental problem-solving processes of the pro-
+fessional into the open (Van Gog, Paas, van Merriënboer, & Witte, 2005).
+The thinking-aloud protocol yields the information necessary to specify
+the process information in a modeling example, or the transcript may be
+directly presented to the learners. A related approach in perceptual domains
+(e.g., medical diagnosis, air traffic control) is the use of eye-movement modeling
+examples (Van Gog et al., 2009). Suppose that students in medicine must learn
+to diagnose infant patients displaying behavioral patterns that may signal epi-
+leptic seizures. Learners can study videos of infant patients suffering from
+these epileptic seizures. Eye-movement modeling examples would augment
+such videos with both a verbal explanation of an expert of what (s)he is
+looking at/for (and why) and the gaze focus of this expert superimposed
+onto the video; thus, for each moment in time the learner can see what the
+expert is looking at and in what sequence (Kok & Jarodzka, 2017). Learn-
+ers learn more from studying eye-movement modeling examples than from
+studying only videos ( Jarodzka et al., 2012). As for worked-out examples,
+
+76  Step 1: Design Learning Tasks
+learners who study modeling examples often can either be confronted with
+the ‘thinking’ or the ‘looking’ involved in the narrative of the case or can be
+asked to answer questions that provoke deep processing and abstraction of
+cognitive strategies supplemental to the narrative. By studying the modeling
+example, learners can get a clear impression of the problem-solving phases
+that professionals go through and the rules of thumb that they use to over-
+come impasses and complete each phase successfully.
+For the literature-search example, a modeling example might take the
+form of a one- or two-day internship that allows the learner to accompany
+and observe an experienced librarian. Observations would yield a complete
+picture of the whole task and include conversations the librarian has with cli-
+ents to determine the relevant field of study and select appropriate databases
+for the research question; formulating search queries including the use of the-
+sauri and the application of Boolean operators; performing the search with
+relevant search programs and different databases; and evaluating and selecting
+useful search results. The librarian should explain what (s)he is doing and why
+it is being done in a particular way. The modeling example should also allow
+the learner to see how SAPs and rules of thumb are used to reason through
+difficult situations. Of course, such modeling can also be ‘canned,’ using video
+or multimedia materials in which the model solves a problem while simulta-
+neously explaining what (s)he is doing (Hoogerheide et al., 2016).
+Process Worksheets
+A process worksheet (Van Merriënboer, 1997; Van Gog, Paas, & van Merriënboer,
+2004) provides learners with the phases they need to go through to solve a prob-
+lem and guides them through the problem-solving process. In other words, it
+provides them with a SAP and rules of thumb for performing the learning task.
+A process worksheet may be as simple as a sheet of paper with an indica-
+tion of the problem-solving phases (and, if applicable, subphases) that might
+be helpful for carrying out the learning task. The learner literally uses it as a
+guide for solving the problem. For each phase, rules of thumb are provided
+that may be helpful for successfully completing the phase. These rules of
+thumb may take the form of statements (e.g., when preparing a presenta-
+tion, consider the audience’s prior knowledge and take it into account) or be
+posed in the form of guiding questions (e.g., what aspect(s) of your audience
+should you take into account when preparing a presentation and why?). An
+advantage of using the interrogatory form (also known as epistemic ques-
+tions) is that learners are provoked to think about the rules of thumb. Fur-
+thermore, if they write down their answers to these questions on the process
+worksheet, it allows a teacher to observe their work and provide them with
+feedback on the applied problem-solving strategy. It should be clear that
+both the phases and the rules of thumb are heuristic in nature: They may
+help the learner to solve the problem, but they do not necessarily do so. This
+distinguishes them from algorithmic rules or procedures. Table 4.5 provides
+
+Table 4.5  Phases and rules of thumb for the complex skill ‘preparing a plea’.
+Phase in problem-solving process
+Rules of thumb/guiding questions
+1. 
+Order the documents in the file
+Try to order the documents chronologically, categorically (e.g., legal
+documents, letters, notes), or by relevance.
+2. 
+Get acquainted with the file
+Answer questions such as “Which subdomain of law is relevant here?”
+or “How do I estimate my client’s chances?”
+3.  Study the file thoroughly
+Answers questions such as “What is the specific legal question here?”
+“What sections of the law are relevant in this case?” or “What legal
+consequence is most convenient for my client?”
+4. 
+Analyze the situation for preparing and
+conducting the plea
+Answer questions such as “Which judge will try the case?” “Where
+will the trial take place?” or “At what time of day?”
+5. 
+Determine a useful strategy for preparing and
+conducting the plea
+Weigh the importance of the results of phases 3 and 4 and take your
+own capabilities (e.g., your plea-style) into account when deciding
+what to include in your plea.
+6. 
+Determine the way to proceed from strategy to
+plea
+Write a draft plea-note in spoken language using the results of phases
+3 and 5. Always keep your goal in mind and use a well-argumented
+style to express yourself.
+7. 
+Determine the way to proceed from the plea-
+note to conducting the plea
+Transform the plea-note into index cards containing the basic outline
+of your plea and practice the plea with the index cards, paying
+attention to verbal and nonverbal aspects of behavior.
+8. 
+Make the plea and practice it
+Ask friends to give you feedback on your plea, and record your
+practice pleas on videotape for self-evaluation.
+9.  Plead in court
+Pay attention to the reactions of the various listeners and adapt your
+style to them.
+Adapted from Nadolski et al. (2001).
+
+78  Step 1: Design Learning Tasks
+an example of phases in problem solving and rules of thumb used in a course
+for law students who were trained to carry out a plea in court.
+On the other hand, process worksheets can be complex and highly
+sophisticated. Computer-supported applications can add new functionali-
+ties to traditional process worksheets. Some SAPs, for example, might be
+branched such that certain phases may be different for different types of
+problems. With the aid of a computer, it is possible to change or adapt
+an electronic process worksheet according to the decisions the learners
+make, their progress through the problem solution, and the outcomes
+of the previous phases which have been completed. In addition to pro-
+viding a process worksheet to learners, one may also offer cognitive tools
+(Herrington & Parker, 2013; Jonassen, 2000) that help them perform the
+problem-solving activities for a particular phase. Cognitive tools are not
+pieces of specialized software that teach a subject (i.e., learning from the
+tool) but computer programs and applications that facilitate meaningful
+professional thinking and working (i.e., learning with the tool; Kirsch-
+ner & Davis, 2003; Kirschner & Wopereis, 2003). Such tools invite and
+help learners to approach the problem at hand as an expert would. For
+example, a cognitive tool could offer an electronic form for performing
+a situational analysis (phase 4 in Table 4.5), or another, more advanced
+tool could offer facilities for evaluating video recordings of pleas on their
+strong and weak points (phase 8).
+Performance Constraints
+Process worksheets are designed to guide learners through the problem-­
+solving process, but learners are free as to whether they use them and, if
+they do use them, skip phases, ignore rules of thumb, and so forth. A more
+directive approach to giving guidance uses performance constraints. The basic
+idea is to make particular actions that are not relevant in a particular phase of
+the ­problem-solving process unavailable to the learners in that phase. Those
+actions can only be taken after the learners have successfully completed the
+previous phase or phases and start to work on the new phase for which the
+actions are relevant. For instance, law students learning to prepare a plea for
+court would not be allowed to start reading documents (phase 2) before
+they have acceptably ordered all documents (phase 1); or they would not be
+allowed to use the electronic form for performing a situational analysis (a cog-
+nitive tool for phase 4) before thoroughly studying the whole file (phase 3;
+Nadolski, Kirschner, & van Merriënboer, 2006). Well-designed performance
+constraints might also reduce the number of phases or increase the complex-
+ity of each phase if learners acquire more expertise (Nadolski et al., 2005).
+Because performance constraints are more directive than process worksheets,
+they may be particularly useful for early phases in the learning process.

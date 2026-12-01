@@ -1,0 +1,114 @@
+2  A New Approach to Instruction
+would perform operations with the most basic set of instruments: a drill, a
+saw, forceps, and pliers for removing teeth. If a trained surgeon was not avail-
+able, it was usually the local barber who performed operations and removed
+teeth. The trained surgeon was more an ‘artist’ than a ‘scientist’. For example,
+because there were no anesthetics, surgeons prided themselves in the speed
+with which they operated; just a few minutes for a leg amputation. As far as
+progress toward new knowledge of anatomy, physiology, morphology, and
+medical techniques was concerned, it was very slow if at all. Although the
+microscope existed it was not powerful enough to see bacteria, and thus
+there was no progress in understanding the cause of disease. This meant that
+there was also little improvement in medical treatments.
+Compare this to the situation today where hardly a day goes by without
+new medical discoveries, new diseases, new drugs and treatments, and new
+medical and surgical techniques. Just a generation or two ago, medicine,
+medical knowledge and skills, and even attitudes of medical practitioners
+toward patients and the way patients approach and think about their doc-
+tors were radically different than they are today. It is no longer enough for
+surgeons to master the tools of the trade during their studies and then apply
+and perfect them throughout their careers. Competent surgeons today (and
+tomorrow) need to master complex skills and professional ­competencies—
+both technical and social—during their studies and never stop learning
+throughout their careers. This book is about how to design instruction for
+this complex learning.
+1.1  Complex Learning
+Complex learning involves integrating knowledge, skills, and attitudes;
+coordinating qualitatively different constituent skills; and often transferring
+what is learned in school or training settings to daily life and work settings.
+The current interest in complex learning is manifest in popular educational
+approaches that call themselves inquiry, guided discovery, case method, pro-
+ject based, problem based, design based, team based, and competency based,
+many of which have no solid basis in empirical research (Kirschner, Sweller, &
+Clark, 2006). Theoretical design models promoting complex learning are,
+for example, cognitive apprenticeship learning (Collins, Brown, & Newman,
+1989; Woolley & Jarvis, 2007), first principles of instruction (Merrill, 2012),
+constructivist learning environments (Jonassen, 1999), learning by doing
+(Schank, 2010), and the four-component instructional design model (4C/
+ID; Van Merriënboer, 1997). Though these approaches differ in many ways,
+they share a focus on learning tasks based on real-life authentic tasks as the
+driving force for teaching, training, and learning. The basic idea behind this
+focus is that such tasks help learners integrate knowledge, skills, and attitudes,
+stimulate them to learn to coordinate constituent skills, and facilitate transfer
+of what is learned to new problem situations (Merrill, 2012; Van Merriën-
+boer, 2007).
+
+A New Approach to Instruction  3
+The interest in complex learning has been rapidly growing since the
+beginning of the 21st century. It is an inevitable reaction of education and
+teaching to societal and technological developments as well as students’ and
+employers’ uncompromising views about the value of education and training
+for updating old knowledge and skills to prevent obsolescence (Hennekam,
+2015) and learning new ones. New technologies have allowed routine tasks
+to be taken over by machines, and the complex cognitive tasks that must be
+performed by humans are becoming increasingly complex and important
+(Benedikt-Frey & Osborne, 2017; Kester & Kirschner, 2012). Moreover, the
+nature of currently available jobs is not only changing because other skills
+are needed but also because the information relevant to carrying out those
+jobs quickly becomes obsolete. This poses higher demands on the workforce,
+with employers stressing the importance of problem solving, reasoning, deci-
+sion making, and creativity to ensure that employees can and will flexibly
+adjust to rapid changes in their environment.
+Two examples might drive this home. Many aspects of the job of an air
+traffic controller have been technically automated over the last decade. But
+even though this is the case, the complexity of what these controllers have
+to do is greater than ever before due to the enormous increase in air traffic,
+the growing number of safety regulations, and the advances in the technical
+aids themselves (see Figure 1.1). The same is true for the family doctor who
+Figure 1.1  Air traffic control screen.
+
+4  A New Approach to Instruction
+not only needs to care about physical, psychological, and social aspects of his
+or her patients but who is also confronted with a much more varied collec-
+tion of clients with different cultural backgrounds, a flood of new medicines,
+tools and treatments, and issues dealing with registration, liability, insurance,
+and so forth.
+The field of education and training has become increasingly conscious
+of these new demands posed by society, business, and industry. In response
+to these demands, there has been a concomitant increase in the attempts
+to better prepare graduates for the labor market and help them develop
+adaptive expertise (Carbonell et al., 2014). The aforementioned educational
+approaches that stress complex learning and the development of professional
+competencies throughout the curriculum are trying to reach this goal. But
+educational institutes lack proven design approaches. This often results in the
+implementation of innovations that undeniably aim at better preparation of
+students for the labor market but that do so with varying degrees of success
+(Dolmans, Wolfhagen, & van Merriënboer, 2013).
+An often-heard student complaint is that they experience their curriculum
+as a disconnected set of courses or modules, with only implicit relationships
+between the courses and an unclear relevance of what they are supposed to
+learn for their future professions and why. Often, as a compromise with those
+instructors who want to ‘teach their subject areas,’ curriculums implement
+a separate stream in which problems, projects, cases, or other learning tasks
+are used for the development of complex skills or competencies; hopefully
+in a, for the student, recognizable and relevant situation. However, even in
+those curriculums, students have difficulties relating what they are required
+to do in this stream to both the theoretical coursework, which is typically
+divided in traditional subjects, and what they perceive to be important for
+their future professions, which often lies at the basis of the learning tasks.
+Not surprisingly, students have difficulties combining all the things they
+learn into an integrated knowledge base and employing this knowledge base
+to perform real-life tasks and solve practical work-related problems once
+they have graduated. In other words, they do not achieve the envisioned and
+required ‘transfer of learning’ or ‘transfer of training’ (Blume et al., 2010).
+The fundamental problem facing the field of instructional design is the
+inability of education and training to achieve this necessary transfer. Design
+theory must support the development of training programs for learners
+who need to learn and transfer professional competencies or complex skills
+acquired in their study to an increasingly varied set of real-world contexts
+and settings. The Ten Steps to Complex Learning (from this point on referred
+to as the Ten Steps) claims that a holistic approach to instructional design is
+necessary to reach this goal (cf. Tracey & Boling, 2013). In the next section,
+this holistic design approach is discussed along with why it is thought to help
+improve transfer of learning. This discussion is followed by a positioning of
+the instructional design model discussed in this book in the field of learning

@@ -1,0 +1,596 @@
+15    Step for Step
+163
+DOI: 10.4324/9781003228165-18
+ROBERT ATKINSON AND COLLEAGUES ON EXAMPLES
+STEP FOR STEP
+15
+
+164
+3
+Teaching Techniques
+STEP FOR STEP
+ARTICLE
+Learning from examples: Instructional principles from the
+worked examples research
+1
+QUOTE
+“The worked examples literature is particularly relevant to
+programs of instruction that seek to promote skills acquisition,
+a goal of many workplace training environments as well as
+instructional programs in domains such as music, chess, athletics,
+programming, and (arguably) basic mathematics.” 
+2
+Why You Should Read This Article
+You’re just starting work on an essay for your CPD course about
+“Learning Styles: Myth or Reality?” so you have to collect the literature
+you’ll need. What we often see is that people (both students and adults)
+type “learning styles” into Google (that is, if they know that quotes
+bring back sources that contain these exact words in this exact order),
+see what comes up (8,180,000 Google results with and 1,180,000,000
+without quotes at the time of writing), choose some sources (from the
+more than eight million that Google returned!), and then begin reading
+and writing.
+A better way would be to first select proper databases to search.
+Google returns everything including the kitchen sink, ranging from
+scientific literature to book reviews to blogs and opinion pieces written
+by Eduquacks
+3 to paid content by companies propagating their own
+learning styles products for profit. Maybe it would be better to use a
+1
+ATKINSON, R. K., DERRY, S. J., RENKL, A.,  & WORTHAM, D. (2000). LEARNING FROM EXAMPLES:
+INSTRUCTIONAL PRINCIPLES FROM THE WORKED EXAMPLES RESEARCH. REVIEW OF EDUCATIONAL
+RESEARCH, 70(2), 181–214.
+2
+IBID., P. 185.
+3
+AN EDUQUACK (NEOLOGISM MADE UP BY PAUL YEARS AGO; PORTMANTEAU WORD COMBINING
+EDUCATION + QUACKERY) IS THE EDUCATIONAL VARIANT OF WHAT IS COMMONLY KNOWN AS A
+QUACKADEMIC: AN ACADEMIC WITH LITTLE OR NO REAL KNOWLEDGE OF WHAT THEY’RE TALKING
+ABOUT BUT WHO HAS NO PROBLEM VENTING THAT IGNORANCE. THE URBAN DICTIONARY
+CALLS THEM FRAUDULENT OR IGNORANT PRETENDERS; A QUACKISH OR PSEUDOSCIENTIFIC
+ACADEMIC.
+15
+
+165
+15    Step for Step
+more specific database like EBSCO or ERIC and to choose a time period.
+Next, instead of just using the term “learning styles” you might want
+to set up a proper search query. To do this you’ll need to choose proper
+search terms and operators to limit or expand your search (so-called
+Boolean operators such as “and”, “or”, not”, an asterisk (*) as a wildcard,
+and so forth). The next step would be to do the search which involves
+operating the chosen search programme (not all databases work the
+same) including determining which search-fields (e.g., author, title,
+abstract, book/article, patent) need to be chosen or not. Finally, you’ll
+need to select – out of all of the studies found – the ones most relevant
+to your question, download them from different online libraries or
+order them from physical ones, store them in a reference system like
+EndNote® or Mendeley® on your own computer, root out duplicates, and
+then finally read them. We’ve now explained how to carry out a proper
+literature search, but we wouldn’t be the least bit surprised if you, as
+novice “documentalist”, were now a bit dizzy and weren’t able to do this
+on your own.
+What would have been a lot better was to give you, for one or more
+similar search problems, examples of a proper search with the steps
+delineated with the results of each step and then let you take a stab at
+doing it yourself. In other words, if we had used worked examples (also
+called worked-out examples). In this chapter we’ll discuss an article by
+Robert Atkinson, Sharon Derry, Alexander Renkl, and Donald Wortham
+which reviewed research on worked examples and then synthesised it to
+present both principles and a framework for using worked examples in
+instruction.
+Abstract of the Article
+Worked examples are instructional devices that provide an expert’s
+problem solution for a learner to study. Worked-examples research
+is a cognitive-experimental program that has relevance to classroom
+instruction and the broader educational research community.
+A framework for organising the findings of this research is proposed,
+leading to instructional design principles. For instance, one
+instructional design principle suggests that effective examples have
+highly integrated components. They employ multiple modalities
+in presentation and emphasise conceptual structure by labelling or
+segmenting. At the lesson level, effective instruction employs multiple
+examples for each conceptual problem type, varies example formats
+within problem type, and employs surface features to signal deep
+structure. Also, examples should be presented in close proximity to
+matched practice problems. Moreover, learners can be encouraged
+
+166
+3
+Teaching Techniques
+through direct training or by the structure of the worked example to
+actively self-explain examples. Worked examples are associated with
+early stages of skill development . . .
+The Article
+Examples, though a staple in most teaching, were first studied by
+cognitive and educational psychologists starting in the 1950s. Worked
+examples, as such, were probably first studied by Micki Chi and her
+colleagues in 1989 (see Chapter 2 in HLH). In her research, she looked at
+the effect of the quality of the self-explanations that learners gave while
+solving problems after first receiving worked examples. Simply stated,
+worked examples are composed of three elements namely a problem
+statement with the givens of a problem (the what), a procedure for solving
+the problem set out in the steps – the solution steps – that need to be
+carried out to arrive at a solution (the how), and the final solution itself.
+Optimally, a worked example could also contain an explanation of why
+certain steps are carried out or certain information is used (the why), but
+this isn’t a requirement. “In a sense, they provide an expert’s problem-
+solving model for the learner to study and emulate” (pp. 181–182).
+Worked examples
+EXAMPLE OF A SIMPLE WORKED EXAMPLE
+GIVEN: You’re given a canvas bag containing four black and three
+white balls. You’re asked to put your hand in the bag and
+randomly pull out two balls, one at a time, without returning
+the ball you first chose to the bag. What’s the probability that
+you’ll first pull out a black ball and then a white ball?
+SOLUTION STEPS:
+STEP 1:
+Total number of balls: 7
+Number of black balls: 4
+Probability that you pick a black ball first: 4/7
+STEP 2:
+Total number of balls after your first draw: 6
+Number of white balls after the first draw: 3
+Probability that you pick a white ball second: 3/6
+STEP 3:
+Probability that you pick a black ball first and a white ball
+­second:
+4/7 * 3/6 = 12/42 = 2/7
+SOLUTION: The probability that you first pick a black ball and a
+white ball second is 2/7.
+
+167
+15    Step for Step
+The first wave of empirical studies on worked examples dealt primarily
+with how selecting and ordering examples to illustrate a principle or
+pattern affected learning. The next wave focussed on complex forms
+of knowledge and learning and more specifically on how experts and
+novices differ. This research showed that “experts typically focus on
+deeper structural aspects of problems, whereas novices are often misled
+by surface features” (p. 183). The third wave looked at how students
+acquire schemas or patterns that help them solve problems, focussing
+on how to increase novices’ awareness of problem structure through
+practice.
+WORKED EXAMPLES VS. PROCESS WORKSHEETS
+While worked examples are often, but not exclusively, usable in
+more exact domains (math, natural sciences, economics) where
+many of the tasks to be carried out or problems that need to
+be solved are algorithmic, there’s a sister approach that’s very
+usable for domains with more heuristic tasks or problems like
+writing or art; the process worksheet (Van Merriënboer &
+Kirschner, 2018). A process worksheet presents learners not with
+the exact steps, but rather with the phases for carrying out
+a task and guides them through the process. In other words
+it gives learners what’s known as a systematic approach to a
+problem-solving (SAP) and rules-of-thumb for carrying out the
+learning task.
+A process worksheet may be as simple as a sheet of paper
+indicating the problem-solving phases (and, if relevant, sub
+phases) that the learner uses to guide their work. Within the
+phases, rules-of-thumb that could help the learner to successfully
+finish the phase are provided, for example as statements (e.g.,
+when preparing a presentation, consider the audience’s prior
+knowledge and take it into account) or as guiding questions (e.g.,
+what aspect[s] of your audience should you take into account
+when preparing a presentation and why?).
+Process worksheet
+Worked Examples and Acquiring Cognitive Skills
+Worked examples are particularly useful for skills acquisition, and
+are most important in the early stages of acquisition. Atkinson and
+his colleagues frame this in Anderson et al. (1997) four-stage ACT-R
+model. In Stage 1, learners solve problems via analogies, referring
+ACT-R: Adaptive
+Control of
+Thought-Rational
+
+168
+3
+Teaching Techniques
+to known examples and then relating them to the problem at hand.
+Stage 2 finds learners developing “abstract declarative rules, verbal
+knowledge that guides their problem solving” (p. 185). After much
+practice, they move to Stage 3 where their skill performance becomes
+fluent. Here, learners no longer “follow their learned verbal rules,
+which is a slow process, but can deal with familiar problems or aspects
+of problems quickly and automatically, without using many attention
+resources” (p. 185). In Stage 4, learners have practiced so many
+different types of problems that they can retrieve a solution quickly
+and directly from memory. “From the viewpoint of skills acquisition,
+then, the importance of studying examples relative to pure problem
+solving practice is very high when a student is in the first stage
+(analogy) or is beginning to enter the second stage (abstract rules of
+learning)” (p. 186).
+Instructional Principles for Teaching by Worked
+Examples
+When using worked examples, it’s important to consider specific factors
+that can moderate their effectiveness. The authors divide these factors
+into three categories, namely: intra-example features (i.e., how they
+are designed), inter-example features (i.e., the relationships between
+multiple examples and practice problems), and individual differences
+in example processing by students, especially how they self-explain the
+examples.
+Intra-Example Features
+The design or structure of worked examples to a large part determines
+their effectiveness. To this end, the authors suggest three intra-example
+features which influence how they function.
+The first is integrating text and diagrams in the worked example. Here
+the authors directly reference what is known as the split-attention effect
+first posited by John Sweller where “requiring a student to split attention
+among multiple sources of information might impose a heavy cognitive
+load” (p. 186) which interferes “with the student’s acquisition of schemas
+representing the basic domain concepts and principles that students
+should learn from examples” (p. 187). In other words, a worked example
+that requires the student to attend to a number of different sources of
+information (e.g., text and accompanying diagrams) which subsequently
+have to be mentally integrated with each other (e.g., a diagram with the
+descriptive or clarifying text in a legend or in a paragraph apart from the
+Intra-example
+features
+Integrating text and
+diagrams
+Split-attention effect
+
+169
+15    Step for Step
+diagram) increases the cognitive demand on the student and interferes
+with, rather than facilitate, learning.
+The second is integrating aural and visual information in the worked
+example. Here the authors discuss the benefits of integrating aural (i.e.,
+spoken) and visual presentation of material boost to problem-solving
+performance and facilitate problem solving. This is often referred to as
+the modality effect which holds that we learn best from visuals and spoken
+words than from visuals and printed words as long as the two are not
+redundant (i.e., exactly the same).
+The final intra-example aspect is integrating steps and subgoals
+in the worked example. Based on research by Richard Catrambone,
+Atkinson et al. discuss how “formatting an example’s solution to
+accentuate its subgoals, by either affixing a label to them or simply
+visually isolating them, can assist a learner in actively inducing the
+example’s underlying goal structure, which can guide a learner to
+discovering useful generalizations” and that “these structural cues
+enhance learning by encouraging learners to determine first the goal
+or function of the subgoals and then to explain to themselves why a
+series of steps are grouped together [helping to] promote induction
+of deeper structure representing domain principles, or schemas”
+(p. 190).
+Inter-Example Features
+The sequencing and arrangement of worked examples in a lesson also
+plays a role in their effectiveness. To this end, the authors suggest four
+inter-example features which influence how they function.
+The first inter-example feature is the use of multiple examples.
+According to Atkinson and colleagues, research on worked examples
+ranging from Rand Spiro and colleagues (cognitive flexibility) to John
+Sweller (cognitive load) has found that multiple examples or analogues
+are needed if your goal is to have students learn complex concepts or
+skills during instruction. Also, students who receive a combination of
+simple and complex examples learn better than those who receive either
+a single example or even those who received an example along with
+procedures for solving the problem.
+The second deals with how and whether problem types should be varied
+within a lesson. While this now sounds trivial as know that variability of
+practice or interleaving as it is known has a positive effect on learning (see
+Chapter 14 and Chapter 21 in this book on desirable difficulties), in 2000
+this was a relatively open question. Citing research by Van Merriënboer
+Integrating aural and
+visual information
+Integrating steps and
+subgoals
+Inter-example
+features
+Using multiple
+examples
+Varying problem
+types
+
+170
+3
+Teaching Techniques
+and Paas, “increasing the variability [in problem type] within a lesson
+makes sense, if acquisition of robust problem-solving schemas depends
+upon understanding the range of conditions under which solution
+procedures may be effectively applied. On the other hand, increased
+variability in example design may increase cognitive demand, which
+interferes with learning” (p. 192). What they found was that variability in
+the types of problems to be solved did in fact lead to better transfer, but
+only when the rest of the instruction was designed to minimise cognitive
+load using worked examples.
+The third feature is how themes or “surface stories” might be varied.
+Often, if not always, you want your students to learn how to discriminate
+between two or more types of problems and solve each correctly.
+4 We
+know that sometimes things that look or sound the same or similar on
+the surface differ in their deeper structure.
+The problem you want to broach is the tendency of novices (i.e., your
+students) to base their choice of problem-solving strategy on the surface
+level attributes (see HLH, Chapter 1). You, thus, need to wean students
+“away from their reliance on superficial similarities until they are able
+to categorize the problems by structural aspects only” (p. 193). This
+means that you need to emphasise how, independent of the surface level
+features, underlying concepts can differ. This requires using what the
+authors call “structure-emphasising techniques” to demonstrate that a
+reliance on surface features doesn’t work.
+4
+HERE WE HAVE TO GO BACK TO CHI’S WORK ON HOW EXPERTS AND NOVICES LOOK AT AND
+INTERPRET PROBLEMS (HLH, CHAPTER  1) AND CRAIK AND LOCKHART’S WORK ON DEPTH OF
+PROCESSING (HLH, CHAPTER 3).
+Varying surface
+stories
+SURFACE AND DEEP FEATURES
+Baking bread at sea level or on a mountain top looks the same
+at the surface but at a deeper conceptual level the effect of
+atmospheric pressure on the process of rising and baking is
+different. On the other hand, things that look different on the
+surface can have the same deeper structure. For example, cooking
+spaghetti or boiling an egg on a mountain look different but at
+a deeper conceptual level, the effect of atmospheric pressure on
+water’s boiling point and a food’s cooking time is the same.
+
+171
+15    Step for Step
+The final feature is the intermingling of practice and worked examples.
+Simply stated, there are two approaches namely intermingling worked
+examples and practice problems throughout the lesson or blocking the
+examples followed by blocking the practice. It should by this time not be
+at all surprising to learn that intermingling works better both in terms of
+learning time and learning result.
+Explanation Effects
+This final factor doesn’t relate directly to the worked example, but rather
+to how the worked example is used and understood by the learner. More
+specifically, it’s about the learners’ practice of explaining the examples to
+themselves or others (see Chapter 13 on generative strategies). Going back to
+Chi and her colleagues, we know that students who explained to themselves
+what they were doing while studying examples learned more effectively
+(i.e., were more successful solving subsequent problems) than those who
+didn’t. She called this the self-explanation effect. But what to do with those
+learners (possibly most of them) who don’t do this spontaneously? Atkinson
+and colleagues present three approaches to remedy this.
+The first is fostering self-explanations through structural manipulations.
+They report, for example, how Catrambone assumed that that labelling
+subgoals would lead learners to group steps together and then to try to
+self-explain why those steps go together. What he found was that this
+labelling actually improved self-explanation and subsequent learning
+and transfer. Another approach reported was Robin Stark’s work on
+omitting text and inserting blanks into worked examples. “[C]ompared
+to studying complete examples, incomplete examples fostered
+explanations and reduced ineffective self-explanations, such as rereading
+or paraphrasing. As a consequence, incomplete examples enhanced the
+transfer of learned solution methods” (p. 198).
+The second is training self-explanations. Here, there are unequivocal
+results reported that explicitly training students to self-explain led to a
+fostering of self-explanations and concomitant better learning outcomes
+Finally, Atkinson et al. speak of the use of social incentives such as
+assigning a student to the role of explainer in cooperative/peer learning
+settings. The results here were less promising. In particular, students
+with little or no prior tutoring experience and who are also novices
+within the domain seem to experience stress and overload when asked to
+provide instructional explanations.
+Atkinson and colleagues summed up the causal relationships among
+the three categories of factors influencing learning from worked
+examples in Figure 15.1.
+Intermingling
+practice and worked
+examples
+Self-explanation
+effect
+Fostering
+self-explanations
+Training
+self-explanations
+
+172
+3
+Teaching Techniques
+Conclusions
+It’s clear that worked examples are very useful for making learning and
+instruction more effective, more efficient, and more enjoyable. First, it
+challenges the teacher to think through all of the steps that the learner
+needs to carry out a task or solve a problem. In this way they can partially
+alleviate the curse of expertise that teachers can experience (i.e., they
+don’t remember what it was to be a novice) as well as allow the teacher
+to double check if all of the required knowledge and skills have already
+been covered by them. Also, when designed and implemented properly,
+worked examples can facilitate both the learning of the procedures and
+skills needed to solve particular problems as well as the transfer of what
+has been learnt to novel problems and new situations. Well-designed
+modelling examples or process-oriented worked examples provide
+maximum guidance because they confront learners with how they should
+carry out the task, explaining why the task is being performed the way it is
+and how to do it. What’s especially interesting is that worked examples can
+be used in all types of instructional settings ranging from the “traditional
+classroom” through so-called authentic learning environments.
+Takeaways
+
+Q Worked examples, when used properly, really work for both learning
+and transfer of skills.
+
+Q Structure worked examples to include cues that highlight meaningful
+chunks of information which emphasise a problem’s underlying
+conceptual meaning.
+I. Lesson & Example Design
+I.a. Inter-Example Features
+• Multiple examples per problem type
+• Multiple forms per problem type
+• Surface features that encourage
+• search for deep structure
+• Examples in proximity to matched
+• problems
+II. Quality of Students’
+Self Explanations
+(e.g., covert and explicit
+statements about
+anticipated next steps,
+the meaning and
+principles behind a
+procedure)
+III. Quality of Outcomes:
+Transfer Performance
+(e.g., early schemas and
+declarative knowledge
+structures representing
+concepts illustrated in
+examples)
+IV. Situational Factors
+• Short training/prompting
+• to self explain examples
+• (Social incentives to
+• explain examples)
+V. Personal Self-Explanation
+Style
+(e.g., principle-based
+explainers, anticipative
+reasoners)
+I.b. Intra-Example Features
+• Integration of example parts
+• Use of multiple modalities
+• (aural, visual, etc)
+• Clarity of subgoal structure
+• Completeness/incompleteness
+• of example
+FIGURE 15.1 
+FRAMEWORK
+OF FACTORS
+INFLUENCING
+LEARNING
+FROM WORKED
+EXAMPLES (FROM
+ATKINSON
+ET AL., LEARNING
+FROM EXAMPLES:
+INSTRUCTIONAL
+PRINCIPLES FROM
+THE WORKED
+EXAMPLES
+RESEARCH,
+70:20, P. 203,
+©2000, BY SAGE
+PUBLICATIONS.
+REPRINTED BY
+PERMISSION
+OF SAGE
+PUBLICATIONS).
+
+173
+15    Step for Step
+
+Q Transfer is enhanced when there are at least two examples presented
+for each type of problem taught.
+
+Q Have students “experience a variety of different problem cases and
+example solutions for each to-be-learned concept” (p. 206).
+
+Q Represent the different to-be-solved problems by worked examples
+with a limited set of cover stories that are used across the various
+problem types.
+
+Q Pair worked examples with practice problems in close proximity to
+each other rather than using a blocked series of practice problems.
+
+Q Prompting students to self-explain improves transfer of learning.
+
+Q Social incentives to explain don’t foster self-explanation.
+References
+ANDERSON, J. R., FINCHAM, J. M., & DOUGLASS, S. (1997). THE ROLE OF EXAMPLES AND
+RULES IN THE ACQUISITION OF A COGNITIVE SKILL. JOURNAL OF EXPERIMENTAL PSYCHOLOGY:
+LEARNING, MEMORY, AND COGNITION, 23, 932–945.
+ATKINSON, R. K., DERRY, S. J., RENKL, A., & WORTHAM, D. (2000). LEARNING FROM
+EXAMPLES: INSTRUCTIONAL PRINCIPLES FROM THE WORKED EXAMPLES RESEARCH. REVIEW OF
+EDUCATIONAL RESEARCH, 70(2), 181–214.
+CHI, M. T. H., BASSOK, M., LEWIS, M. W., REIMANN, P., & GLASER, R. (1989). SELF-
+EXPLANATIONS: HOW STUDENTS STUDY AND USE EXAMPLES IN LEARNING TO SOLVE PROBLEMS.
+COGNITIVE SCIENCE, 13, 145–182.
+VAN MERRIËNBOER, J. J. G., & KIRSCHNER, P. A. (2018). TEN STEPS TO COMPLEX LEARNING:
+A SYSTEMATIC APPROACH TO FOUR-COMPONENT INSTRUCTIONAL DESIGN. ROUTLEDGE.
+Suggested Readings and Links
+RENKL, A. (1997). LEARNING FROM WORKED-OUT EXAMPLES: A STUDY ON
+INDIVIDUAL DIFFERENCES. COGNITIVE SCIENCE, 21, 1–29.
+RENKL, A., STARK, R., GRUBER, H., & MANDL, H. (1998). LEARNING
+FROM WORKED-OUT EXAMPLES: THE EFFECTS OF EXAMPLE VARIABILITY AND
+ELICITED SELF-EXPLANATIONS. CONTEMPORARY EDUCATIONAL PSYCHOLOGY, 23,
+90–108.
+SWELLER, J., & COOPER, G. A. (1985). THE USE OF WORKED EXAMPLES AS
+A SUBSTITUTE FOR PROBLEM SOLVING IN LEARNING ALGEBRA. COGNITION
+AND INSTRUCTION, 2, 59–89.
+WEBSITES
+ONLINE CPD: MAKING THE MOST OF WORKED EXAMPLES
+Craig Barton presents here an online course on worked examples. He teaches
+about four significant mistakes he used to make with his worked examples and
+goes through how he uses worked examples, incorporating the principles of
+Example-Problem Pairs, Silent Teacher, Show Call and more.
+AVAILABLE VIA HTTPS://TINYURL.COM/ED94AK7P
+THREE BLOGS BY MIRJAM NEELEN AND PAUL A. KIRSCHNER
+Designing Winning Worked Examples 1 – Intra Example Features
+AVAILABLE VIA HTTPS://TINYURL.COM/2WNBBPA6
+
+174
+3
+Teaching Techniques
+DESIGNING WINNING WORKED EXAMPLES 2 – INTER EXAMPLE
+FEATURES
+AVAILABLE VIA HTTPS://TINYURL.COM/UDKZPJYZ
+DESIGNING WINNING WORKED EXAMPLES 3 – EXPLANATION
+EFFECTS
+AVAILABLE VIA HTTPS://TINYURL.COM/DRMYKMTC
+
+4     Pedagogical Content Knowledge
+175
+DOI: 10.4324/9781003228165-19
+SECTION 4
+A piece of personal history. Before Paul studied psychology and then
+majored in educational psychology, he was an electrical engineering
+major. After a year at Syracuse University, a semi-Ivy league university
+where his fellow students were more interested in fast expensive cars and
+drinking at fraternities than societal problems and the war in Vietnam,
+he transferred to SUNY at Stony Brook; a more down-to-earth, state
+university to continue his studies. In his first semester there, he took a
+required engineering course in calculus from a professor at the university
+who was a Nobel prize winner in physics (he shall remain nameless).
+The man was a theoretical physicist who specialised in statistical
+mechanics, integrable systems, gauge theory, and both particle physics
+and condensed matter physics. As such, you can probably assume that he
+also had a comprehensive knowledge of calculus. While acing his courses
+at Syracuse including the math courses and having never received less
+than an A at the Bronx High School of Science, Paul was at a loss in that
+calculus course. It didn’t matter what he did, how hard he worked, how
+many questions he asked in the class, the course was a lost cause for him.
+Long story short, this experience caused him to change majors and the
+rest is history.
+What went wrong? One plausible explanation could be that while
+this Nobel prize winner was a great scientist and probably also a great
+mathematician, he wasn’t a great teacher. The National Association for
+Research on Science Teaching (NARST) would say that he missed the
+type of knowledge that differentiates science teachers from scientists.
+“Teachers differ from scientists, not necessarily in the quality or quantity
+of their subject matter knowledge, but in how that knowledge is
+organized and used”.
+1 Specifically, teachers’ knowledge is organised with
+teaching in mind and has the aim of developing students’ understanding,
+while scientists’ knowledge is organised with the domain itself in mind
+and has the aim of developing new knowledge in that domain. In other
+1
+HTTPS://NARST.ORG/RESEARCH-MATTERS/PEDAGOGICAL-CONTENT-KNOWLEDGE
+PEDAGOGICAL CONTENT
+KNOWLEDGE
+
+176
+4
+Pedagogical Content Knowledge
+words, that professor lacked pedagogical content knowledge (PCK); the
+combination of what they know about teaching and what they know
+about what they teach. He didn’t understand where his students (or at
+least where Paul) were coming from or what they needed when it came to
+the subject he was teaching.
+Thanks to this professor’s lack of PCK, the world might have lost a
+great engineer or even physicist, but it gained a dedicated, enthusiastic,
+and sometimes grumpy educational psychologist. You decide whether
+you should blame or thank that professor!
+This section is about PCK. It looks at what PCK is, what PCK looks like
+in different domains such as math, science, and language. Finally it takes
+on a new branch on the PCK tree, namely Technological Pedagogical
+Content Knowledge (TPACK).
+If you want to learn about PCK before reading the chapters, here’s
+a nice video of Lee Shulman, the godfather of PCK about the missing
+paradigm – PCK – as the “essence of great teaching”. Likening the art of
+teaching to a seemingly ordinary game of golf, Shulman explains the
+importance of a “pedagogical swing” that must change to fit current
+needs and conditions.
+WWW.YOUTUBE.COM/WATCH?V=TOKLQND5BSI

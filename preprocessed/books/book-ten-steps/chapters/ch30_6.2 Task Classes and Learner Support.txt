@@ -1,0 +1,93 @@
+Step 3: Sequence Learning Tasks  119
+In conclusion of this section, it should be noted that the different methods
+for whole-task sequencing can be easily combined. Usually, simplifying con-
+ditions is tried out first. If it is hard to find sufficient simplifying conditions,
+either emphasis manipulation or a combination of simplifying conditions
+with emphasis manipulation may be applicable. For instance, the first task
+class for training patent examination (see the top row in Table 6.1) may be
+further divided into simpler task classes by emphasizing the analysis of appli-
+cations, the performance of searches, the writing of pre-examination results,
+the performance of substantive examinations, and finally all those aspects at
+the same time (and in that order). Knowledge progression is only applicable
+if in-depth task and knowledge analyses have been conducted in Steps 5 and
+6. If these analysis results are available, they are particularly useful for refining
+an already existing global description of task classes.
+6.2 Task Classes and Learner Support
+Built-in task support and problem-solving guidance should decrease as
+learners acquire more expertise (see Step 1 in Chapter 4). This pattern of
+diminishing support and guidance (i.e., scaffolding) is repeated in each task
+class. Once the task classes are defined, any already developed learning tasks
+can be classified accordingly, and/or additional learning tasks can be devel-
+oped. Such a clear specification of task classes is very helpful for finding
+real-life tasks that serve as the basis for learning tasks. A sufficient number of
+different learning tasks is needed for each task class to ensure that learners
+can practice carrying out the tasks until mastery (i.e., until the standards are
+met) and are confronted with a set of varied tasks (i.e., variability of prac-
+tice), before they continue to a next task class with more complex learning
+tasks. The descriptions of the task classes may guide the process of finding
+useful real-life tasks and developing—additional—learning tasks. One could,
+for example, specifically ask an experienced librarian to come up with con-
+crete examples of tasks in which a successful search has been performed
+in a clearly defined research field, on keywords that can be used in several
+databases, with many search terms that had to be connected with Boolean
+operators, and which yielded a large number of articles (i.e., tasks that fit the
+second task class in Table 6.2, noted later). In general, a clear specification of
+task classes is very helpful for finding appropriate real-life tasks that serve as
+the basis for learning tasks.
+Repeating the pattern of diminishing support and guidance in each task
+class yields a saw-tooth pattern of support and guidance throughout the
+whole training program (see Figure 6.3).
+Combined with the ‘variability of practice’ principle (see Chapter  4)
+this results in a training blueprint consisting of (a) simple-to-complex task
+classes, (b) a varied set of learning tasks within each task class, and (c) learn-
+ing tasks with high support and guidance at the beginning of the task class
+
+Table 6.2 
+A preliminary training blueprint: Task classes and learning tasks with
+decreasing support in each task class for the moderately complex
+skill ‘searching for relevant research literature.’
+Task Class 1
+Learners are confronted with situations where the concepts in the to-be-
+searched domain are clearly defined. Only a small number of articles have
+been written about the subject, and articles have only been written in one
+field of research. Therefore, the search needs only be performed on very
+specific keywords in one database from the particular field of research.
+There are only a few search terms needed to perform the search, and the
+search will yield a limited number of articles.
+Learning Task 1.1: Case Study
+Learners receive three worked-out (good) examples of literature searches.
+Each example describes a different research question in the same subject
+matter domain, the search query, and the produced list of articles. The
+learners have to study the examples and explain why the different search
+queries produced the desired results.
+Learning Task 1.2: Completion
+Learners receive a research question and an incomplete search query that
+produces a list also containing many irrelevant items. They must refine the
+search query using additional search terms, perform the search, and select
+the relevant articles.
+Learning Task 1.3: Conventional
+Learners receive a research question. They must perform a literature search
+for the ten most relevant articles.
+Task Class 2
+Learners are confronted with situations where the concepts in the to-be-
+searched domain are clearly defined. A large number of articles have been
+written about the subject, but only in one field of research. Therefore, the
+search needs only to be performed on titles of articles in one database
+from the particular field of research. However, many search terms need
+to be interconnected with Boolean operators to limit the otherwise large
+number of articles the search can yield.
+Learning Task 2.1: Imitation + Constraints
+Learners receive a worked-out example of a research question, a list of
+articles, and an elaborate Boolean search query to produce the list of
+articles. They receive a similar research question and a goal to produce a
+list with a limited amount of relevant articles. By imitating the example,
+they formulate the search query, perform the search, and select relevant
+articles. They can only perform the search after the search query is
+approved.
+Learning Task 2.2: Completion
+Learners receive a research question and a list of search terms. They have
+to formulate a search query by combining the given search terms using
+Boolean operators
+Learning Task 2.3: Conventional
+Learners receive a research question. They have to perform a literature
+search for the ten most relevant articles.

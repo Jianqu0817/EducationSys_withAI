@@ -1,0 +1,13 @@
+{
+ "id": "book-pi-liansheng",
+ "source_file": "教学设计 (皮连生主编, 皮连生主编 , 王小朋, 胡谊副主编, 皮连生, 王小朋, 胡谊) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+ "pages": 643,
+ "ocr_range": [
+  1,
+  643
+ ],
+ "dpi": 200,
+ "engine": "rapidocr_onnxruntime",
+ "total_chars": 473072,
+ "status": "OCR-OK"
+}

@@ -1,0 +1,40 @@
+DocumentgeneratedbyAnna'sArchivearound2023-2024aspartoftheDuXiucollection
+(https://annas-blog.org/duxiu-exclusive.html).
+Images have been losslessly embedded. Information about the original file can be found in PDF attachments. Some stats (more in the
+PDF attachments):
+{
+"before_pdg2pic_conversion":{
+"filename":"MTIzOTMoOTUuemlw",
+"filename_decoded":"12393495.zip",
+"filesize":48793938,
+"md5":"bd8b958edaa6ed10a5ce1c45cbf5b16c"
+"header_md5":"e752723cc58284e47873d4b2332c5f7f",
+"sha1":"2e63ccaeeb30e673d7ab0307ed0f5025c28ac5e9",
+"sha256":"7cc7cbe02826e399029f3ec1016aeeefa358d28e20a47aef8d1a15a7b8148a5b"，
+"crc32":3131205378,
+"zip_password": "",
+"uncompressed_size":56578189,
+"pdg_dir_name":"\u255c\u2560\u2564\u00ba\u2554\u03a6\u255d\u255e_12393495",
+"pdg_main_pages_found": 430,
+"pdg_main_pages_max": 430,
+"total_pages": 439,
+"total_pixels":79072320
+1,
+"after_pdg2pic_conversion":{
+"filename":"MTIzOTMOOTUuemlw",
+"filename_dec0ded":"12393495.zip",
+"filesize":89421634,
+"md5":"2e2343bab9a4f06da85390a6220799b6",
+"header_md5":"82255cfa5fdd27eee2205df58a2c4559",
+"sha1":"6a03b55fc7990d8ad5f5d427652c2a3ba3a147a3",
+"sha256":"ac0c13bc648d1d0658a232003c36ccc62e53e33bd735126190594c5f79bd26be"，
+"crc32":1762952498,
+"zip_password": ",
+"uncompressed_size":99826506,
+"pdg_dir_name": ",
+"pdg_main_pages_found": 430,
+"pdg_main_pages_max": 430,
+"total_pages": 439,
+"total_pixels":2314183232
+"pdf_generation_missing_pages":false
+{

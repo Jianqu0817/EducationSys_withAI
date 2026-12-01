@@ -1,0 +1,121 @@
+250  Step 9: Analyze Prerequisite Knowledge
+of concepts, plans, and principles prone to misconceptions may help. Second,
+when dealing with a misconception it may be helpful to use multiple repre-
+sentations. In addition to the presentation of feature lists and verbal concept
+definitions, presenting images of physical models and instances may help
+learners develop an accurate cognitive schema that builds on both verbal
+and visual encodings (i.e., dual coding; Paivio, 1986; see Figure 12.5). Finally,
+learners should be stimulated to compare and contrast prerequisite concepts,
+plans, and principles with their ineffective counterparts, that is, with miscon-
+ceptions, buggy plans, and misunderstandings.
+12.4  Summary of Guidelines
+•
+If you analyze prerequisite knowledge, then start from IF-THEN rules
+or procedural steps that describe correct task performance and ask
+which concepts, plans, and/or principles the learner needs to know in
+order to—learn to—correctly apply these rules or perform these steps.
+•
+If you identify prerequisite plans, then describe the constituting con-
+cepts and the location-in-time or location-in-space relations that inter-
+relate those concepts.
+•
+If you identify prerequisite principles, then describe the constituting
+concepts and the cause-effect or natural-process relations that interre-
+late those concepts.
+•
+If you identify prerequisite concepts, then describe the facts or propo-
+sitions that characterize the concept in a feature list and/or concept
+definition.
+RESISTOR
+• opposes flow of
+electrical
+current
+• looks like rod
+with colored
+stripes
+Figure 12.5  Dual coding of the concept ‘resistor.’
+
+Step 9: Analyze Prerequisite Knowledge  251
+•
+If you identify prerequisite concepts and a concept refers to a tool or
+object necessary for task performance, then depict the tool or object as
+a physical model.
+•
+If you identify prerequisite concepts, plans, or principles, then be aware
+that their descriptions may yet introduce other concepts unfamiliar for
+your target group; thus, reiterate the analysis in a hierarchical fashion
+until all identified concepts are already mastered by the lowest-ability
+learner.
+•
+If you analyze misconceptions, including buggy plans and misunder-
+standings, then question experienced teachers about common miscon-
+ceptions within the target group that may interfere with the acquisition
+of prerequisite knowledge.
+•
+If you design procedural information, then include a description of pre-
+requisite knowledge in JIT information displays so that the learner has
+it available when the connected rule or procedural step needs to be
+applied.
+•
+If there are known misconceptions when you design procedural infor-
+mation, then focus the learners’ attention on those concepts that are
+liable to the misconceptions, use multiple representations (verbal and
+visual), and stimulate learners to compare and contrast the misconcep-
+tions with more accurate conceptions.
+Glossary Terms
+Concept; Feature list; Misconception; Physical model; Plan; Prerequisite
+knowledge; Principle
+
+Chapter 13
+Step 10
+Design Part-Task Practice
+Necessity
+Part-task practice is the last of the four design components. The other three
+design components are always necessary, but part-task practice is not. You
+should only perform this step if additional practice of recurrent task aspects
+is strictly necessary to reach a high level of automaticity of these aspects.
+
+Step 10: Design Part-Task Practice  253
+Suppose that you were taking a course in Semi-micro Qualitative Analysis,
+a chemistry course where the goal is to start from an unknown aque-
+ous solution and, through a series of steps, determine what the solution
+actually is. To achieve its goals, the course was designed according to the
+Ten Steps, where you worked on meaningful whole tasks arranged in task
+classes with all of the trimmings. Within this course, you also have to carry
+out titrations that involve adding a reagent to the solution by turning a
+valve to let the reagent drip into the solution (or releasing your finger from
+the top of a tube), a critical process requiring a great deal of manual dex-
+terity that can only be achieved by a lot of practice. Unfortunately, each
+determination takes anywhere from 15 minutes to two hours, so there is
+not much room for the amount of practice needed to properly learn to
+titer. Also, if you do it wrong (adding too much reagent, for example) the
+analysis fails and you’ve ‘wasted’ two hours. Enter part-task practice to save
+the day.
+This chapter presents guidelines for the design of such part-task practice.
+In general, an overreliance on part-task practice is not helpful for complex
+learning. On top of this, part-task practice is often pointless because the
+learning tasks themselves provide sufficient opportunity to practice both
+the nonrecurrent and the recurrent aspects of a complex skill. After all,
+good information presentation can often take care of the different nature
+of underlying learning processes for recurrent and nonrecurrent constitu-
+ent skills. Presenting just-in-time procedural information aims at automat-
+ing cognitive rules through rule formation, whereas presenting supportive
+information aims at the construction and reconstruction of schemas through
+elaboration. However, if a very high level of automaticity of particular recur-
+rent aspects is required, the total number of learning tasks may be too small
+to provide the necessary repetitive practice. Then, and only then, is it neces-
+sary to include additional part-task practice for one or more selected recur-
+rent aspects in the training program.
+The structure of this chapter is as follows. Section  1 describes prac-
+tice items as the building blocks for part-task practice. Different types of
+practice items provide different levels of support, and the complete set of
+practice  items should be so divergent that they cover all variants of the
+procedure to be learned. Section 2 presents several methods of sequencing
+practice items. In section 3, special characteristics of procedural informa-
+tion presented during part-task practice are discussed, including techniques
+for demonstrating large rule sets or long and/or multibranched procedures,
+realizing contingent tutoring, and providing corrective feedback through
+‘model tracing.’ Section 4 describes instructional techniques explicitly aimed
+at ‘overlearning,’ such as changing performance criteria, compressing simu-
+lated time, and distributing practice sessions over time. In section 5, depend-
+ent part-task practice is contrasted with independent part-task practice, where

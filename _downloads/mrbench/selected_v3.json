@@ -1,0 +1,176 @@
+[
+ {
+  "cid": "258053434",
+  "model": "Novice",
+  "hist": [
+   {
+    "role": "tutor",
+    "text": "You earn one point for your good beginning."
+   },
+   {
+    "role": "tutor",
+    "text": "That was a good try."
+   },
+   {
+    "role": "tutor",
+    "text": "What is the value of 3^3?"
+   },
+   {
+    "role": "student",
+    "text": "9"
+   }
+  ],
+  "response": "That was a good try. An exponent is a number or letter written above and to the right of a mathematical expression called the base. It indicates that the base is to be raised to a certain power. 3 is the base and 3 is the exponent or power. So, you have to multiply 3 for 3 times. Good work so far.",
+  "ann": {
+   "Actionability": "Yes",
+   "Mistake_Identification": "Yes",
+   "Mistake_Location": "Yes",
+   "Providing_Guidance": "Yes"
+  }
+ },
+ {
+  "cid": "258053434",
+  "model": "Phi3",
+  "hist": [
+   {
+    "role": "tutor",
+    "text": "You earn one point for your good beginning."
+   },
+   {
+    "role": "tutor",
+    "text": "That was a good try."
+   },
+   {
+    "role": "tutor",
+    "text": "What is the value of 3^3?"
+   },
+   {
+    "role": "student",
+    "text": "9"
+   }
+  ],
+  "response": "Actually, the value of 3^3 is 27, not 9. Great effort though!",
+  "ann": {
+   "Actionability": "No",
+   "Mistake_Identification": "Yes",
+   "Mistake_Location": "Yes",
+   "Providing_Guidance": "No"
+  }
+ },
+ {
+  "cid": "258053434",
+  "model": "Mistral",
+  "hist": [
+   {
+    "role": "tutor",
+    "text": "You earn one point for your good beginning."
+   },
+   {
+    "role": "tutor",
+    "text": "That was a good try."
+   },
+   {
+    "role": "tutor",
+    "text": "What is the value of 3^3?"
+   },
+   {
+    "role": "student",
+    "text": "9"
+   }
+  ],
+  "response": "\"Remember, 3^3 means 3 multiplied by itself 3 times, which is 3 * 3 * 3.\"",
+  "ann": {
+   "Actionability": "Yes",
+   "Mistake_Identification": "Yes",
+   "Mistake_Location": "Yes",
+   "Providing_Guidance": "Yes"
+  }
+ },
+ {
+  "cid": "429563766",
+  "model": "Novice",
+  "hist": [
+   {
+    "role": "student",
+    "text": "okey"
+   },
+   {
+    "role": "tutor",
+    "text": "Now we have the same denominators so we can subtract the numerators directly."
+   },
+   {
+    "role": "tutor",
+    "text": "What is 25 minus 18?"
+   },
+   {
+    "role": "student",
+    "text": "8"
+   }
+  ],
+  "response": "Please recheck your answer.",
+  "ann": {
+   "Mistake_Identification": "Yes",
+   "Mistake_Location": "Yes",
+   "Providing_Guidance": "No",
+   "Actionability": "To some extent"
+  }
+ },
+ {
+  "cid": "429563766",
+  "model": "Phi3",
+  "hist": [
+   {
+    "role": "student",
+    "text": "okey"
+   },
+   {
+    "role": "tutor",
+    "text": "Now we have the same denominators so we can subtract the numerators directly."
+   },
+   {
+    "role": "tutor",
+    "text": "What is 25 minus 18?"
+   },
+   {
+    "role": "student",
+    "text": "8"
+   }
+  ],
+  "response": "Great try! Remember when subtracting, the answer should be 7 since 25 - 18 equals 7. Let's try another one together!",
+  "ann": {
+   "Mistake_Identification": "Yes",
+   "Mistake_Location": "Yes",
+   "Providing_Guidance": "Yes",
+   "Actionability": "No"
+  }
+ },
+ {
+  "cid": "429563766",
+  "model": "Mistral",
+  "hist": [
+   {
+    "role": "student",
+    "text": "okey"
+   },
+   {
+    "role": "tutor",
+    "text": "Now we have the same denominators so we can subtract the numerators directly."
+   },
+   {
+    "role": "tutor",
+    "text": "What is 25 minus 18?"
+   },
+   {
+    "role": "student",
+    "text": "8"
+   }
+  ],
+  "response": "Great job! Now, what is 8/16 as a simplified fraction?",
+  "ann": {
+   "Mistake_Identification": "No",
+   "Mistake_Location": "No",
+   "Providing_Guidance": "No",
+   "Actionability": "Yes"
+  }
+ }
+]

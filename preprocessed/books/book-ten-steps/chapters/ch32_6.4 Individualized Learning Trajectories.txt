@@ -1,0 +1,600 @@
+Step 3: Sequence Learning Tasks  129
+unclear and incomplete replies from the applicant as well as a need for inter-
+locutory revisions during the examination process. Each task class is now
+further divided into three subclasses representing parts of the task that are
+carried out in the following order: Learners (a) reexamine applications on
+the basis of given search reports and communications/votes; (b) issue com-
+munications/votes and reexamine applications on the basis of given search
+reports, and (c) prepare search reports, issue communications/votes, and
+reexamine applications. Thus, each task class ends with the whole task at an
+increasingly higher level of complexity.
+6.4  Individualized Learning Trajectories
+The previous sections described several techniques for sequencing learn-
+ing tasks from simple to complex task classes, with support and guidance in
+each task class ranging from high to low. Obviously, the developed sequence
+might be used as a uniform training blueprint where all learners receive
+the same sequence of learning tasks (i.e., one-size-fits-all). This is a viable
+and cost-effective thing to do for educational programs with homogeneous
+groups of learners. But alternatively, a structure of task classes with a multi-
+tude of learning tasks with different levels of support and guidance can be
+used to develop a task database from which tasks that best fit the learning
+needs of individual learners can be dynamically selected (please refer back to
+Figure 2.3). The effect of this approach is that there is not one educational
+program for all learners but that each individual learner has his or her own
+individualized learning trajectory that provides him or her with the best
+opportunities for performance improvement.
+Figure 6.6 depicts the cyclical process necessary for individual learning
+trajectories. The process starts with presenting a learner with a learning task
+that has been selected for him or her from the task database; that is, there is
+some form of formative assessment prior to beginning. To enable this selec-
+tion, each task in the task database is characterized by metadata related to
+(a) context features that enable variability of practice, such as descriptions of
+dimensions on which tasks differ from each other in the real word, (b) task
+complexity, which describes the task class to which it belongs, and (c) level
+of support/guidance such as task format (e.g., worked-out example, com-
+pletion task, conventional task, etc.) and/or available guidance (e.g., avail-
+able process worksheets, adopted performance constraints). Furthermore,
+metadata specify the performance standards that are relevant to it for each
+task. After the learner has completed a learning task, performance is assessed
+based on the relevant standards and assessment results are added to the devel-
+opment portfolio, which contains an overview of all learning tasks previ-
+ously performed as well as their assessment results (see Step 2 in the previous
+chapter). Based on the information in the development portfolio, a new task
+is selected from the task database that best fulfills the learner’s learning needs;
+
+130  Step 3: Sequence Learning Tasks
+that is, a task that offers the best opportunity to work on identified points
+of improvement and/or that offers further practice on an optimal level of
+complexity, support, and guidance. After a learning task has been selected,
+the learner works on this new task and the cycle begins again.
+The next subsections elaborate on three main elements of Figure 6.6:
+(1) performance assessment, (2) development portfolio, and (3) task selec-
+tion. First, for assessing performance on relevant standards, it will be argued
+that the use of different assessment formats and different assessors is benefi-
+cial to the cyclical process. Second, for the development portfolio, the proto-
+col portfolio scoring will be discussed as a systematic approach to gathering
+assessment results, storing them, and using them for task selection. Third,
+second-order scaffolding is discussed as a systematic way to help learners
+develop self-directed learning skills necessary for fruitful task selection.
+Assessment Formats and Assessors
+The development of scoring rubrics for performance assessment is part of
+Step 2 and has been described in the previous chapter. Yet, when perfor-
+mance assessments are used for selecting learning tasks two further ques-
+tions need to be answered: (1) Which assessment methods to use? (2) Who
+will take care of the assessments? With regard to the first question, there
+are several methods for assessing task performance. Situational judgment tests
+Figure 6.6  A cyclical model for the individualization of learning trajectories.
+
+Step 3: Sequence Learning Tasks  131
+(Lievens & De Soete, 2015), an approach often used in personnel selec-
+tion, describe work-related situations or case studies and require learners to
+choose a course of action by responding to questions (e.g., What would you
+do first? What is the most important action to take?). Simulation-based perfor-
+mance tests (Reigeluth, Watson, & Watson, 2012) require learners to perform
+tasks in a simulation-based setting. Work sample tests (Thornton & Kedhar-
+nath, 2013) require learners to perform tasks similar to those performed on
+the job. And on-the-job performance assessments (Jelley et al., 2012) observe
+learners’ task performance under normal working conditions. There are
+many other performance assessment methods, and a full discussion of them
+falls beyond the scope of this book, but the point is that they all have their
+own advantages and disadvantages (Baartman et al., 2006). Therefore, the Ten
+Steps recommends using a mix of performance assessment methods, which
+is also a natural consequence of using different learning tasks with varying
+degrees of support and guidance. This way, the disadvantages of particular
+assessment methods are counterbalanced by the strengths of other methods.
+With regard to the second question, important assessors include teachers,
+instructors, and other experts in the task domain; clients, customers, and
+other people served by the learners; and employers and responsible man-
+agers. The whole group of assessors should be able to provide 360-degree
+assessments, taking different perspectives on a learner’s performance (Slui-
+jsmans & Moerkerke, 1999). Mixing assessors helps in getting a complete
+picture of the learner’s level of performance and creates a strong basis for
+decision making, answering questions such as: What are important points of
+improvement for this learner? Which learning tasks should this learner do
+next? The selection of assessors may introduce biases, because they might be
+inclined, for example, to use only the positive part of the scale so as not to
+compromise their relationship with the learner or to avoid the extra work
+that is often contingent on giving more negative evaluations (Bullock et al.,
+2009). In order to reduce biases, assessors should be well trained in the use
+of the assessment instruments, assessment inconsistencies should be discussed
+between assessors, and formative roles (e.g., coach) should be separated from
+summative roles (e.g., examiner; see Chapter 15).
+Another important assessor is the learner him- or herself. The literature,
+however, is clear with regard to the quality of self-assessment: Learners are
+poor self-assessors and often overconfident (Davis et al., 2006; Dunning,
+Heath, & Suls, 2004; Eva & Regehr, 2007). Further, those performing least
+well as determined by external assessment procedures also have been found
+to self-assess less well. Nevertheless, there are at least two strong argu-
+ments for including self-assessments in the whole assessment process. First,
+incorporating learners in the assessment process helps them feel respon-
+sible for their own learning process and has been shown to have positive
+effects on enthusiasm and motivation (Boud, 1995). Second, the develop-
+ment of self-assessment skills is important because they are a critical aspect
+
+132  Step 3: Sequence Learning Tasks
+of self-directed learning skills and lifelong learning (Van Merriënboer et
+al., 2009). Whereas self-assessment can never stand on its own and should
+always be triangulated with other assessment information, the practice of
+relating self-assessments with information from others is an effort that pays
+off in the long run because it stimulates development of self-directed learn-
+ing skills.
+A final group of possible assessors is formed by peer learners (Prins et
+al., 2005; Sluijsmans, Brand-Gruwel,  & van Merriënboer, 2002; Topping,
+1998). Peer assessment can be seen as a stepping stone from being assessed
+by others to self-assessment: Assessing others helps develop skills that are also
+valuable for self-assessment (Van Zundert, Sluijsmans, & van Merriënboer,
+2010). Another, more trivial reason for using peer assessment concerns the
+efficiency of the assessment process. Obviously, frequent assessment of learn-
+ing tasks is an extremely labor-intensive job for a teacher or instructor and
+is impossible if there are many students. Therefore, the Ten Steps promotes
+using self-assessment and peer assessments to replace some of the assessments
+made by teachers and others, provided that the balance does not tip in the
+direction of self- and peer assessment (Sluijsmans et al., 2003, 2004).
+Protocol Portfolio Scoring
+Protocol portfolio scoring (Sluijsmans, Straetmans,  & van Merriënboer,
+2008) builds on the organization of a development portfolio as a ‘standards-
+tasks matrix’ (see Figure 5.4 in the previous chapter). It uses a constant set
+of standards for assessing performance, stores assessment results from a mix
+of methods and assessors, and allows for both vertical and horizontal assess-
+ments. Table 6.6 provides an example of protocol portfolio scoring. Each
+row corresponds to one learning task.
+The first four columns present the task class number, task number, task
+assessment format (i.e., the kind of task and how it is assessed), and assessor.
+The next eight columns relate to eight aspects on which performance is
+vertically assessed. This constant set of standards may refer to criteria, values,
+and/or attitudes for both routine and problem-solving aspects of behavior.
+In the example, vertical standards are set to 4.7 for the first aspect, 3.5 for the
+second aspect, 2.5 for the third aspect, and so forth on a 6-point scale (it is
+not important here to discuss what these standards entail). Performance on
+each learning task is assessed on all aspects relevant for the particular task.
+Table 6.6 indicates, for example, that assessor HK (AHK) judges the first aspect
+(shaded column) on the first learning task with a score of 3, well below the
+vertical standard of 4.7. This yields a negative decision, meaning that this
+aspect remains a point for improvement for following tasks. The learner self-
+assesses the first aspect for the second learning task with a score of 5, yielding
+an average score over the first two learning tasks of 4.0. This moving average
+is still below the standard of 4.7, and thus the first aspect continues to be a
+
+Step 3: Sequence Learning Tasks  133
+point for improvement. Assessor GS (AGS) judges the first aspect for perfor-
+mance on the third learning task with a score of 6, yielding an average score
+over the first three learning tasks of 4.7. This moving average is now equal to
+the standard, meaning that there is no longer a need to consider this aspect a
+point for improvement. The other seven aspects of performance are assessed
+in the same way. Vertical assessment results mainly indicate which perfor-
+mance aspects should be emphasized or de-­emphasized in to-be-selected
+learning tasks. Thus, they indicate which learning task or tasks would best
+be selected from the task database because they (a) require the application of
+standards that have not yet been met and (b) do not require the application
+of standards that have already been met.
+The final three columns in Table 6.6 concern the horizontal assessments.
+The horizontal standard is the mean of the measured vertical standards; the
+mean horizontal score is the mean of all measured vertical scores. Continu-
+ing with the previous example, the overall assessment score of assessor HK
+for the first learning task is 3.0 (see shaded column; sum of 15.0 divided by
+5 measured aspects), which is below the horizontal standard of 3.74 (also
+computed over 5 measured aspects). This yields a negative decision, meaning
+that the next task should again include learner support. The learner self-
+assesses the second learning task with a score of 2.8, which is still below the
+horizontal standard of 3.71 (now computed over all 8 aspects). Performance
+is declining, so the next task will provide additional support: it will be a
+worked-out example instead of a completion assignment. Assessor GS gives
+an overall assessment score for the third learning task of 3.8, which is above
+the horizontal standard. Therefore, the next learning task will be a conven-
+tional task without support or guidance. A peer gives an overall assessment
+score for the fourth, unsupported task of 3.7, which is still a little below the
+horizontal standard. Therefore, the next task will again provide support and
+guidance. Assessor HK gives an overall assessment score for the fifth task of
+4.0, which is above the horizontal standard. Consequently, the next task is a
+conventional task without support. Assessor AH gives an overall assessment
+of the sixth, unsupported task of 4.3, which is well above the horizontal
+standard. Consequently, the next learning task will be more complex, that is,
+will be part of a second task class.
+This example shows that horizontal assessments are critical for selecting
+learning tasks with the right amount of support/guidance and at the right
+level of complexity. Support decreases when horizontal assessment results
+improve; support increases when horizontal assessment results decline, and
+support is stopped when horizontal assessment results are above the standard
+(cf. Figure 2.3 in Chapter 2). With regard to the desired level of complexity,
+horizontal assessment of unsupported tasks is critical: The learner progresses to
+a next task class or complexity level only when assessment results for unsup-
+ported tasks are above the horizontal standard. This process repeats itself until
+the learner successfully performs the conventional, unsupported tasks in the
+
+Table 6.6  Example of a fictitious protocol portfolio scoring.
+Vertical standards (for 8 aspects)
+Class
+Task
+Format
+Assessor
+4.7
+3.5
+2.5
+3.5
+3.5
+3.5
+4.0
+4.5
+Horizontal standards (over scored aspects)
+Score per aspect (Maximum score = 6 for
+each aspect)
+Horizontal standard
+Mean score
+Decision
+1
+1.1
+WOE-MCT
+AHK
+3
+3
+4
+2
+3
+average
+3.0
+3.0
+4.0
+2.0
+3.0
+3.74
+3.0
+−
+decision
+−
++
++
+−
+−
+1
+1.2
+COM-SJT
+SA
+5
+2
+1
+3
+3
+4
+2
+average
+4.0
+2.0
+2.0
+3.0
+3.5
+3.0
+2.0
+3.0
+3.71
+2.8
+−
+decision
+−
+−
+−
+−
++
+−
+−
+−
+1
+1.3
+WOE-WST
+AGS
+6
+5
+5
+5
+6
+6
+5
+average
+4.7
+3.5
+3.0
+3.0
+4.0
+4.0
+4.0
+4.0
+3.71
+3.8
++
+decision
++
++
++
+−
++
++
++
+−
+1
+1.4
+CON-POJ
+PA
+3
+4
+2
+4
+3
+4
+average
+4.3
+3.7
+3.0
+2.5
+4.0
+4.0
+3.7
+4.0
+3.71
+3.7
+−
+decision
+−
++
++
+−
++
++
+−
+−
+
+1
+1.5
+COM-WST
+AHK
+5
+4
+5
+6
+5
+6
+5
+average
+4.3
+4.0
+3.3
+3.3
+4.4
+4.3
+4.3
+4.3
+3.71
+4.0
++
+decision
+−
++
++
+−
++
++
++
+−
+1
+1.6
+CON-POJ
+AAH
+5
+6
+6
+5
+6
+6
+average
+4.4
+4.0
+3.8
+4.0
+4.5
+4.3
+4.6
+4.6
+3.71
+4.3
++
+decision
+−
++
++
++
++
++
++
++
+2
+2.1
+WOP-MCT
+PA
+2
+5
+3
+3
+5
+4
+average
+2.0
+5.0
+3.0
+3.0
+5.0
+4.0
+3.9
+3.7
+-
+decision
+−
++
+−
+−
++
+−
+Et cetera
+Note:
+Format: WOE‑MCT  =  worked-out example with multiple-choice test; COM‑SJT  =  completion assignment with situational judgment test;
+WOE‑WST = worked-out example with work sample test; CON‑POJ = conventional task with performance on-the-job assessment; COM-WST = com-
+pletion assignment with work sample test; WOP‑MCT = worked-out example plus process support with multiple-choice test.
+Assessor: SA = self-assessment; PA = peer assessment; A = assessments by others (subscript is the initial of the other assessor).
+
+136  Step 3: Sequence Learning Tasks
+most complex task class. Thus, it yields a unique learning trajectory that is
+optimized for an individual learner.
+Second-Order Scaffolding for Teaching
+Task-Selection Skills
+Selection of learning tasks can be done by an intelligent agent (i.e., adap-
+tive learning, for example by using the protocol portfolio scoring) or by the
+self-directed learner in a system of on-demand education. Yet on-demand
+education will only be effective if learners already possess the self-directed
+learning skills necessary for selecting appropriate learning tasks. The problem
+here is that this will often not be the case. Then, task-selection skills can be
+taught in a process of second-order scaffolding (for an example, see Kostons,
+van Gog, & Paas, 2012). This requires shared control over task selection where
+the learner and teacher/system work together to plan an optimal individual-
+ized learning trajectory (Corbalan, Kester, & van Merriënboer, 2009b). The
+responsibility for selecting learning tasks is then gradually shifted from the
+teacher/system to the learner (Kicken, Brand-Gruwel, & van Merriënboer,
+2008).
+For first-order scaffolding, a distinction has been made between built-in
+task support and problem-solving guidance (see Step 1 in Chapter 4). The
+same distinction can be made for second-order scaffolding. Built-in task sup-
+port can, for example, be provided by limiting the number of learning tasks
+the learner can choose from. The idea is that the number of tasks the learner
+may choose from should neither be too low nor too high. Furthermore,
+this optimum should increase as the learner’s self-directed learning skills
+further develop, or, in other words, the number of tasks to choose from and
+the number of decisions to make should always be in the learner’s zone
+of proximal development. A shared-control model in which an intelligent
+agent makes a preselection of suitable learning tasks from all available tasks
+(system control) and in which the learner makes a final selection from this
+preselected subset (learner control; cf. Table 2.1) allows for a gradual transfer
+of responsibility over task selection from the system to the learner and helps
+the learner develop the self-directed learning skills necessary for task selec-
+tion. Table 6.7 describes four phases (analogous to the scaffolding of built-in
+task support) in an educational program that gives increasing control over
+task selection to learners.
+Normally, built-in task support must be complemented by giving problem-
+solving guidance for task selection: The learner is then prompted by the teacher
+or system to reflect upon the choices made and the results of those choices
+with respect to the context features, standards that need improvement, the
+amount of support/guidance given, and the level of complexity of the tasks.
+Giving guidance requires knowledge of a learner’s performance, progress,
+and points of improvement, precisely the information that is available in
+
+Step 3: Sequence Learning Tasks  137
+Table 6.7 
+Second-order scaffolding of built-in task support—gradually
+increasing the number of learning tasks that learners may choose
+from in order to facilitate their development of task-selection skills.
+Phase
+Preselection of tasks by teacher
+or system (system control)
+Final selection of tasks by learner
+(learner control)
+1.
+Preselect tasks with a suitable
+level of complexity, a
+suitable level of support/
+guidance, and the
+associated standards that
+make it possible to work
+on identified points of
+improvement.
+The learner’s final selection is
+based on context features
+of the tasks and should thus
+ensure variability among
+learning tasks (e.g., select
+on the basis of cover stories
+varying on dimensions that also
+vary in the real world).
+2.
+Preselect tasks with a suitable
+level of complexity and a
+suitable level of support/
+guidance.
+The learner’s final selection is
+based on context features
+and the presence of standards
+that make it possible to
+work on identified points of
+improvement (indicated by
+vertical assessments).
+3.
+Preselect tasks of suitable
+level of complexity.
+The learner’s final selection is
+based on context features,
+presence of standards that
+need improvement, and offered
+support and guidance (e.g.,
+study a worked-out example,
+finish a completion assignment,
+work on a conventional
+problem, etc.).
+4.
+No preselection by teacher or
+system.
+The self-directed learner’s
+task selection should now be
+based on context features, the
+presence of standards that
+need improvement, the available
+support/guidance (indicated
+by horizontal assessments
+of supported tasks), and the
+level of complexity (indicated
+by horizontal assessments of
+unsupported tasks).
+a development portfolio. So guidance will often be provided in regularly
+planned coaching meetings in which the development portfolio is discussed
+with the learner. In such coaching meetings, reflection on previous learning
+tasks takes place, specific points for improvement are identified, the overall
+level of the learner’s performance is assessed, and future learning tasks are
+
+138  Step 3: Sequence Learning Tasks
+planned (Van den Boom, Paas, & van Merriënboer, 2007; Van der Klink,
+Gielen, & Nauta, 2001). Thus, one function of the meetings is to look back
+at the tasks that have been performed and their specific points of improve-
+ment and overall level of performance, but an equally important second
+function is to look forward and select future tasks that best help to work on
+these points of improvement and raise overall performance.
+Electronic development portfolios, as described in Step 2 in the previous
+chapter, may free both the coach and the learner from many administra-
+tive and arithmetic duties. They make it easy to look back because they
+provide a systematic overview of performed tasks and their vertical and
+horizontal assessment results, for example, by using the protocol portfolio
+scoring. Moreover, possible conflicts between assessments made by differ-
+ent assessment methods or different assessors (including self-assessments) can
+be automatically detected by the portfolio and used as input for discussion
+in the coaching sessions. Confronting learners with conflicts between self-
+assessments and assessments of others, for example, helps them reflect on and
+further develop their own self-assessment skills. Thus, electronic develop-
+ments portfolios may support a process of reflection (Beckers, Dolmans, &
+van Merriënboer, 2016). They also make it easy to look forward because
+they can provide a systematic overview of characteristics of potential future
+learning tasks (i.e., relevant standards, context features, support/guidance,
+and complexity). Thus, they may also support a process of planning or ‘pre-
+flection’ (Lehmann, Hähnlein, & Ifenthaler, 2014). As a result, coaches and
+learners can use the electronic development portfolio for selecting future
+learning tasks that best help improve specific aspects of the learner’s perfor-
+mance and, eventually, overall performance.
+In the coaching meetings, explicit attention should be given to how to
+systematically approach the process of task selection. The model presented in
+Figure 2.3 or the protocol portfolio scoring can then be seen as a systematic
+approach to problem solving (SAP) on which a ‘second-order’ process work-
+sheet can be based. This worksheet, or the explanation of the worksheet by
+the coach, guides the learners in identifying the conditions that should lead
+them to select simpler, equally complex, or more complex tasks; to select
+tasks with less, equal, or more support; and to select tasks enabling them to
+focus on specific points of improvement. In principle, the guidance could
+take the form of procedural advice by giving learners the same algorithmic
+rules that would be applied to implement system control over task selection
+(note that ‘task selection’ is then actually classified as a recurrent skill). But
+to enable learners flexibly using acquired task-selection skills, it is better to
+provide strategic advice by giving them a SAP and general rules of thumb
+for task selection (Taminiau et al., 2013, 2015). Finally, it is important to
+decrease the guidance as learners’ self-directed learning skills develop; thus
+both the frequency of coaching meetings and the level of detail of given
+advice should be gradually diminished.

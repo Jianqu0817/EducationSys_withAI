@@ -1,0 +1,136 @@
+Step 1: Design Learning Tasks  81
+learners have already acquired the cognitive schemas that guide their
+­problem-solving, reasoning, and decision-making processes; they have their
+own, proven personal and/or idiosyncratic ways of working. These cogni-
+tive schemas may interfere with the examples, process worksheets, or other
+means of support and guidance provided to them. Rather than risking con-
+flict between the experienced learners’ available cognitive schemas and the
+support and guidance provided by the instruction, it is preferable to elimi-
+nate the support and guidance. This means that large amounts of support and
+guidance should be given for learning tasks early in a task class (when the
+learners are novices for the tasks at a particular level of complexity), whereas
+no support and guidance should be given for the final learning tasks in this
+task class (when these same learners have become experienced at this level
+of complexity).
+One especially powerful approach to scaffolding is known as the com-
+pletion strategy (Van Merriënboer, 1990; Van Merriënboer  & de Croock,
+1992), where learners first study cases, then work on completion tasks,
+and finally perform conventional tasks (Appendix 2 presents an example
+of this strategy). Such completion tasks offer a bridge between case stud-
+ies and conventional tasks because case studies can be seen as completion
+tasks with a fully given solution, while conventional tasks can be seen as
+completion tasks with no given solution. This strategy was implemented
+in an e-learning program for introductory computer programming (Van
+Merriënboer & Luursema, 1996). Learners studied, evaluated, and tested
+existing computer programs at the beginning of their training so that they
+could develop cognitive schemas of the templates (i.e., stereotyped pat-
+terns of code) used in computer programs. In the course of the train-
+ing, learners had to complete larger and larger parts of given computer
+programs. The completion tasks were (dynamically) constructed such that
+learners received a partial program consisting of templates for which they
+had not yet constructed cognitive schemas and had to complete this par-
+tial program with templates for which they already had useful schemas in
+memory. Finally, they had to independently design and write full computer
+programs from scratch. This completion strategy has been applied in several
+other domains, and experimental studies carried out there have consist-
+ently shown positive effects on learning and transfer (Nuckles et al., 2010;
+Renkl & Atkinson, 2003).
+4.8  Summary of Guidelines
+•
+If you design learning tasks, you need to take real-life tasks as a starting
+point for design.
+•
+If you design task environments, you need to consider starting with
+safe and simulated task environments and work via increasingly higher-
+fidelity task environments toward the real task environment.
+
+82  Step 1: Design Learning Tasks
+•
+If you design learning tasks, their psychological fidelity should always
+be high but the functional and physical fidelity of the environment in
+which the tasks are performed may gradually change from low to high
+in order to limit the amount of seductive and irrelevant details for nov-
+ice learners.
+•
+If you design a sequence of equally complex learning tasks, you need to
+ensure that they vary on the dimensions that also vary in the real world
+and that they are sequenced in a randomized order.
+•
+If you design learner support for learning tasks, you need to distinguish
+between built-in task support and problem-solving guidance.
+•
+If you design task support, you need to consider the use of case studies,
+reverse tasks, imitation tasks, tasks with a-specific goals, and completion
+tasks.
+•
+If you design problem-solving guidance for problem solving, you need
+to consider the use of modeling examples, process worksheets, perfor-
+mance constraints, and tutor guidance.
+•
+If you design a sequence of learning tasks, you need to ensure that
+learners start with learning tasks with a high level of support and guid-
+ance but end with tasks without support and guidance (this is called
+‘scaffolding’).
+Glossary Terms
+Authentic task; Case method; Case study; Cognitive tool; Completion
+strategy; Completion task; Contextual interference; Conventional task;
+Expertise reversal effect; Fidelity; Functional fidelity; Guidance; Imitation
+task; Interprofessional learning; Means-ends analysis; Modeling example;
+Nonspecific goal task; Performance constraint; Physical fidelity; Primary
+medium; Problem-based learning; Process worksheet; Project-based learn-
+ing; Psychological fidelity; Reverse task; Scaffolding; Support; Variability of
+practice; Worked-out example
+
+Chapter 5
+Step 2
+Design Performance Assessments
+Necessity
+An integrated set of performance objectives provides standards for accept-
+able performance. Assessment instruments use these standards for perfor-
+mance assessment. It is strongly recommended that this step be performed.
+
+84  Step 2: Design Performance Assessments
+For children to get their first swimming diploma in the Netherlands, they
+have to tread water for 15 seconds fully clothed, swim 25 meters with two
+different strokes (crawl and backstroke), and swim under water for 3 meters.
+These performance objectives are defined by the Royal Dutch Swimming
+Federation, and the swimming lessons help children to reach them. Each of
+these ‘performances’ is further defined, for example, with respect to things
+such as what constitutes ‘fully clothed’ (i.e., pants, shirt, and shoes), that they
+have to swim under water through a hoop, how deep the hoop has to be
+placed under water, that they have to make a turn along the axis of their
+body from crawl to backstroke, that there is a specific minimum time for
+treading water and a maximum time for completing the two strokes, et cet-
+era. Children get their first diploma only when they have met all of these
+standards for acceptable performance.
+This chapter discusses the identification, formulation, and classification
+of performance objectives and their use for developing performance assess-
+ments. Learning tasks as specified in the previous chapter already give a
+good impression of what learners will do during and after the training. But
+performance objectives give more detailed descriptions of the desired ‘exit
+behaviors,’ including the conditions under which the complex skill needs to
+be performed (e.g., fully clothed), the tools and objects that can or should be
+used during performance (e.g., through a hoop), and, last but not least, the
+standards for acceptable performance (e.g., 25 meters, turning along their
+body axis). According to Ten Steps, learners learn from and practice almost
+exclusively on whole tasks intended to help them acquire an integrated set
+of performance objectives representing many different aspects of the com-
+plex skill. What performance objectives do is help designers differentiate the
+many different aspects of whole-task performance and to connect the front
+end of training design (i.e., what do learners need to learn?) to its back end
+(i.e., did they learn what they were supposed to learn?). Performance assess-
+ments make it possible to determine whether standards have been met and
+to provide informative feedback to learners.
+The structure of this chapter is as follows. Section 1 describes skill decom-
+position as a process for identifying relevant constituent skills and their
+interrelationships. The result of this decomposition is a skill hierarchy. Sec-
+tion 2 discusses the formulation of a performance objective for each con-
+stituent skill in this hierarchy. The whole set of objectives provides a concise
+description of the contents of the training program and sets the standards for
+acceptable performance. In section 3, performance objectives for particular
+constituent skills are classified as being either nonrecurrent or recurrent.
+Nonrecurrent constituent skills always involve problem solving, reasoning
+or decision making and require presenting supportive information, while
+recurrent constituent skills involve the application of rules or procedures
+and require presenting procedural information. Further classifications con-
+cern to-be-automated recurrent constituent skills (which require part-task

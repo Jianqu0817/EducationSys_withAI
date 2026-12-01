@@ -1,0 +1,42 @@
+[
+ {
+  "removed": "TEMP_CID_02",
+  "into": "TEMP_TS_02",
+  "note": "迁移悖论同题：保留Ten Steps版（含取舍流程），吸收4CID论文的随机序列示例与出处"
+ },
+ {
+  "removed": "TEMP_CID_04",
+  "into": "TEMP_TS_04",
+  "note": "支持撤除连续体并入五格式卡：吸收支持/指导两向撤除顺序"
+ },
+ {
+  "removed": "TEMP_TS_05",
+  "into": "TEMP_SWE_02",
+  "note": "完成策略并入teacher任务链：吸收缺口设计原则（缺口=未建图式部分）"
+ },
+ {
+  "removed": "TEMP_ROS_05",
+  "into": "TEMP_COL_01",
+  "note": "出声思维示范并入含挣扎版：吸收'示范1轮后切换学习者出声'步骤"
+ },
+ {
+  "removed": "TEMP_MER_03",
+  "into": "TEMP_HLH_05",
+  "note": "激活旧知并入先验三档接入：吸收Merrill激活原则出处"
+ },
+ {
+  "removed": "TEMP_HTH_05",
+  "into": "TEMP_DC_07",
+  "note": "Mager目标三要素并入Dick&Carey绩效目标卡（DC版含六步序列与可测性双重检验）"
+ },
+ {
+  "removed": "TEMP_TLA_01",
+  "into": "TEMP_HTH_03",
+  "note": "三因素对齐审计并入建构性对齐门控：吸收学-教/教-评/评-学两两核验与实证权重"
+ },
+ {
+  "removed": "TEMP_HTH_15",
+  "into": "TEMP_TLC_22",
+  "note": "等待时间同题：保留TLAC版（含narration），吸收Rowe 0.8秒→3秒证据与答错先问分支"
+ }
+]

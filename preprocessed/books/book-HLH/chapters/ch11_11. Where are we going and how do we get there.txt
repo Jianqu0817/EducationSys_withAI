@@ -1,0 +1,464 @@
+105
+11   WHERE ARE WE GOING AND HOW DO WE GET THERE?
+11
+WHERE ARE WE GOING AND
+HOW DO WE GET THERE?
+GOAL ORIENTATION
+
+106
+II
+PREREQUISITES FOR LEARNING
+PAPER
+
+“Multiple goals, multiple pathways: The role of goal
+­orientation in learning and achievement”1
+WHERE ARE WE GOING AND
+HOW DO WE GET THERE?
+11
+QUOTE
+“Future research on achievement goals needs to move beyond a
+simplistic mastery goals (good) versus performance goals (bad)
+­characterization to consider multiple goals, multiple outcomes,
+and multiple pathways to learning and achievement in multiple
+contexts”2.
+Why you should read this article
+People who seem to be doing the same thing are often doing it based on
+different reasons. Take practising on a squash court. While some people
+might go to the squash court or sign up for lessons because they want to
+master the strategies, tactics, and techniques of playing the game well
+(i.e., they want to master the game), others might seemingly do the same
+thing because they want to win (i.e. they want to be better than others in
+the game). While some people might spend a lot of time practising alone
+and with others because they don’t want to make silly mistakes when
+they play (i.e. they’re trying to avoid mistakes), others also spend a lot
+of time practising to ensure that they don’t play worse than others (i.e.
+they’re afraid of losing). All four of these squash players have different
+motivations to take lessons and practice. In research into the people’s
+motivation (and students are people), we try to take this into account. We
+also try to look at other things that influence what they do and why they
+do it, such as whether people think that they are capable of achieving
+1
+
+PINTRICH, P.  R. (2000). MULTIPLE GOALS, MULTIPLE PATHWAYS: THE ROLE OF GOAL ORIENTATION
+IN LEARNING AND ACHIEVEMENT. JOURNAL OF EDUCATIONAL PSYCHOLOGY, 92, 544–555.
+2
+
+PINTRICH, P. R. (2000). A MOTIVATIONAL SCIENCE PERSPECTIVE ON THE ROLE OF STUDENT
+MOTIVATION IN LEARNING AND TEACHING CONTEXTS. JOURNAL OF EDUCATIONAL PSYCHOLOGY, 95,
+667–686.
+
+107
+11   WHERE ARE WE GOING AND HOW DO WE GET THERE?
+their goals and to what extent they can influence the outcome. We came
+across some of these things in Chapter 8, Beliefs about intelligence can
+affect intelligence and Chapter 10, How you think about achievement
+is more important than the achievement itself. In addition to these two
+important determinants of what we actually learn, we can also look
+at the goals that students have when they study. Paul Pintrich shows
+in his article on goal orientation that students have different reasons
+for starting on a task that can be divided into two categories: namely
+learning or performing.
+Abstract of the articles
+Mastery goals have been linked to adaptive outcomes in normative goal
+theory and research; performance goals, to less adaptive outcomes.
+In contrast, approach performance goals may be adaptive for some
+outcomes under a revised goal theory perspective. The current study
+addresses the role of multiple goals, both mastery and approach
+performance goals, and links them to multiple outcomes of motivation,
+affect, strategy use, and performance. Data were collected over 3 waves
+from 8th and 9th graders (N  =  150) in their math classrooms using both
+self-report questionnaires and actual math grades. There was a general
+decline in adaptive outcomes over time, but these trends were moderated
+by the different patterns of multiple goals. In line with normative goal
+theory, mastery goals were adaptive; but also in line with the revised goal
+theory perspective, approach performance goals, when coupled with
+mastery goals, were just as adaptive.
+The article
+At the end of the 1980s – thanks to Paul Pintrich – goal theory emerged
+to explain student motivation in an educational setting. In his view,
+this motivation had three components, namely: “(a) value (including
+task value and achievement goal orientation), (b) expectancies
+(including control beliefs, self-efficacy beliefs, and expectancy for
+success), and (c) affect (focusing primarily on test anxiety and self-
+esteem)” (Harackiewicz & Linnenbrink, 2005, p. 76). Combining
+multiple theoretical perspectives, he noted the importance of
+integrating the study of task value with achievement goal research, as
+a learner’s achievement goal orientation might help determine her/his
+achievement behaviour, while value would affect the strength of the
+learner’s behaviour.
+Building on Dweck (1986) and Dweck and Leggett’s (1988) work
+on motivation and learning (see Chapter 8, Beliefs about intelligence
+can affect intelligence) Pintrich’s work concerned the motivation
+ADAPTIVE
+OUTCOMES
+Results which
+change based on
+process
+THREE
+COMPONENTS OF
+MOTIVATION:
+•	Value
+•	Expectancies
+•	Affect
+
+108
+II
+PREREQUISITES FOR LEARNING
+that students need to start working on a task at all: the so-called goal
+orientation. He distinguished between mastery goals (goals aimed at
+learning and understanding the material) and performance goals (goals
+focused on performance). Mastery-oriented students start working on a
+task because they want to learn and understand how to carry out the task
+and are intrinsically motivated to do so. On the other hand, performance-
+oriented students are focused on the grade that they can earn by
+completing a task; they start working on a task to score and, preferably,
+get a better grade than their classmates. Their motivation is extrinsic. In
+Pintrich’s (2000) words:
+mastery goals orient students to a focus on learning and mastery
+of the content or task … In contrast, performance goals orient
+students to a concern for their ability and performance relative to
+others and seem to focus the students on goals of doing better than
+others or of avoiding looking incompetent or less able in compari-
+son to others
+(p. 544).
+It’s important to note here that a person’s goal orientation isn’t general,
+but depends on the subject area or even the specific task because goal
+orientation is affected by a student’s feelings of efficacy, task value,
+interest, positive affect, etc. A high school student learning words in
+a foreign language might focus on getting good grades on the weekly
+exams so as to score better than classmates, but be intrinsically motivated
+in mathematics and simply want to master the material, regardless of
+how others perform.
+In addition to the distinction between mastery and performance
+orientation, Pintrich brings in a second important difference in goal
+orientation, namely approach and avoidance. While important for both
+mastery and performance orientations, this difference is especially
+important for the latter. If your performance goals are approach oriented,
+then you want to do better than others and demonstrate your ability
+and competence (i.e. you want to outperform others). In contrast, if
+your performance goals are avoidance oriented, then you want to avoid
+looking stupid or incompetent (i.e. you want to avoid looking bad). This
+difference also exists with regard to mastery orientation. If your mastery
+goals are approach oriented, then you’ll work on a task because you want
+to really learn how to do something well. In contrast, if your mastery
+goals are avoidance oriented, then you’ll work on a task because you’re
+afraid that if you don’t, you won’t master the material or learn everything
+that can be learnt (see Tables 11.1 and 11.2).
+Goal orientation is
+domain specific
+APPROACH
+Demonstrate ability
+AVOIDANCE
+Avoid looking bad
+Mastery versus
+performance goals
+
+109
+11   WHERE ARE WE GOING AND HOW DO WE GET THERE?
+Research carried out by Pintrich and his colleagues has revealed that
+these four different goal orientations are related to different outcomes in
+the class such as grades, motivation, choice of strategy, and so forth.
+What does this all mean? Let’s first take a look at those learners
+with a performance approach goal orientation. Research (e.g. Senko,
+Hulleman, & Harackiewicz, 2011) has revealed that these learners are
+motivated to be the best (not the best that they can be but the best within
+their class), to appear to be the smartest and most competent in the class.
+As a result, they work hard, put in a lot of effort in exceeding their peers,
+and generally score well on exams. Learning is not their goal per se;
+they work to learn but for what we might call “the wrong reason”. These
+learners work hard, but aren’t very engaged in their learning and often
+resort to superficial learning strategies aimed at showing proficiency like
+memorising.
+A bigger problem are those learners with a performance avoidance
+goal orientation. These learners try, at all costs, to avoid making mistakes
+so as not to appear to be incompetent. They are generally very anxious,
+study in a disorganised way, avoid help offered (accepting help is seen
+as an admission of incompetence), often get low marks, and have little
+interest in their work. In their studies, they’ll avoid taking risks so as to
+Mastery goals
+Performance goals
+Approach
+orientation
+Focus on mastering the task
+Own subjective or personal
+standards for success,
+progress, understanding
+Focus on performing/
+looking better than others
+Normative standards such
+as grades, class ranking
+Avoidance
+orientation
+Focus on avoiding
+misunderstanding
+Own subjective or personal
+standards for what isn’t good
+Focus on avoiding
+appearing to be stupid and/
+or worse than others
+Normative standards such
+as grades, class ranking
+TABLE 11.1
+FOUR DIFFERENT
+GOAL
+ORIENTATIONS
+WHEN TACKLING
+A TASK
+Mastery goals
+Performance goals
+Approach
+orientation
+I want to be able to read
+and write well in Spanish so
+I practice this a lot, both at
+school and at home.
+I practice the Spanish words
+in the workbook every day
+because I want to get the
+best grade in Spanish.
+Avoidance
+orientation
+I do all of the Spanish
+exercises in the workbook
+because I’m afraid that if I
+don’t, then I won’t learn to
+read and write Spanish well.
+I practice the Spanish words
+in the workbook every day
+because otherwise I’ll get
+the lowest grade in my class.
+TABLE 11.2
+FOUR DIFFERENT
+GOAL
+ORIENTATIONS
+WHEN TACKLING
+A TASK WITH
+RESPECT TO A
+SUBJECT
+PERFORMANCE
+ORIENTATION
+Concerned with
+exam results
+
+110
+II
+PREREQUISITES FOR LEARNING
+lessen their chances of failing, leading them to take well-trodden paths
+and choose tasks that are simple and don’t challenge them. If they fail,
+then they often become frustrated and give up.
+Mastery learners, on the other hand, are less of a problem, regardless
+of whether they have an approach or an avoidance orientation. In their
+research, Senko, Hulleman, and Harackiewicz (2011) showed that students
+who are focused on mastering a task, that is, have a mastery orientation,
+are very positive about their learning process. They often enjoy their
+lessons, continue when tasks become difficult, find help easily, can manage
+themselves well, use in-depth learning strategies, experience positive
+emotions in the classroom, and see the assignments they have to make as
+valuable. According to Lisa Bloom (2009), “mastery goals may be optimal
+for academic engagement” (p. 179). Learners with a mastery goal orientation
+tend to have higher feelings of self-efficacy, become – via their success –
+more self-motivated, try harder and work longer, and seek challenges.
+Mastery avoiders are generally very concerned, disorganised in their study
+habits, avoid help offered, often get low marks and have little interest in
+their work. When they “fail”, they don’t give up, but rather try harder.
+MASTERY
+ORIENTATION
+Learning and
+understanding as
+ends in themselves
+CAN STUDENTS PURSUE MULTIPLE GOALS AT THE
+SAME TIME?
+PINTRICH (2000) asked students to fill in a questionnaire
+about their goal orientation. It showed that students can pursue
+multiple goals at the same time. They can work for a subject
+because they want to master the subject, but also because they
+want to get a good grade. These two orientations are, thus, not
+mutually exclusive. In fact, pursuing both goals at the same time
+should yield a theoretical advantage; these learners are not only
+intrinsically motivated, but also want to get good grades. The
+question is to what extent it’s possible for students to pursue
+both goals, because the different goals also require a different
+focus during learning. This can be solved if learners, for example,
+focus on learning during the semester, but shift their focus to
+getting a good grade when studying for a test (Senko, Hulleman,
+& Harackiewicz, 2011).
+Mastery and
+performance are not
+mutually exclusive
+Conclusions/implications of the work for educational
+practice
+Goal theory gives teachers insight into how students can think and how
+they can perform tasks. It helps to understand why students do or do not
+do certain things. The results show that certain orientations in learning
+
+111
+11   WHERE ARE WE GOING AND HOW DO WE GET THERE?
+are indeed better than others. An orientation to mastery itself will help
+students develop an intrinsic motivation for a certain subject or task. By
+learning for mastery they will learn for the long-term and not just for a
+test. A focus on performance can help students perform better and help
+them get the best out of themselves, but is often short-term learning. The
+student learns for the exam, gets a good grade, and then often forgets
+what has been learnt. Nicholas Soderstrom and Robert Bjork (2015)
+discuss this in their article “learning versus performance: An integrative
+review”. They write:
+The primary goal of instruction should be to facilitate long-term
+learning – that is, to create relatively permanent changes in
+comprehension, understanding, and skills of the types that will
+support long-term retention and transfer. During the instruction
+or training process, however, what we can observe and measure
+is performance, which is often an unreliable index of whether
+the relatively long-term changes that constitute learning have
+taken place.
+(p. 176).
+Both orientations can occur at the same time and both can help
+students with their learning process. The combination is the most
+beneficial as the student gets a good grade while learning for the
+long-term. Only the avoiding orientations have the opposite and
+deleterious effect.
+How to use the work in your teaching
+Learning is a risky business because, by definition, learning means doing
+something you don’t know how to do. It is, thus, important to make it
+less risky by reducing the cost of failure. There are a number of ways
+that you can do this. You can, for example, make sure that your reaction
+to a mistake is one of interest and support rather than of criticism. It’s
+also a good idea to give your students the chance to view their “failures”
+(i.e. mistakes) constructively. Give them additional opportunities to
+learn what they can’t do without harsh consequences, giving them
+the opportunity and even the drive to identify their mistakes and
+correct them.
+Of course, as a teacher, you also have to grade your students, so make
+sure that your students maintain a positive outlook and don’t act based
+on fear or other negative emotions. Grades can stimulate learners if
+they feel that a good grade is within their reach if they do their best, but
+grades are counterproductive if they make students anxious or insecure,
+especially if they have an avoidance orientation. In that case focus on
+Failure can be a
+powerful learning
+tool when viewed
+constructively
+RETENTION AND
+TRANSFER
+Not just
+remembering
+information but
+being able to use it
+
+112
+II
+PREREQUISITES FOR LEARNING
+increasing their intrinsic motivation by using formative assessment
+(see Chapter 19, Assessment for, not of learning), giving good feedback
+(Chapter 20, Feed up, feedback, feed forward), and giving them tasks at
+their own level (Chapter 12, Why scaffolding is not as easy as it looks).
+To improve intrinsic motivation, emphasise that learning is not about
+grades; that you’re more interested in whether they understand how to
+solve a task and how to apply the right strategy than whether the answer
+is correct (see Figure 11.1). In other words, move the focus more to the
+learning process and less on the result. If you do this, then mistakes may
+no longer be seen as something to be anxious about and to avoid, but
+rather as interesting because you can learn from them.
+FIGURE 11.1
+THE SWEET
+SPOT WHERE
+PERFORMANCE
+MEETS MASTERY
+Takeaways
+■
+■There are two different goals that play a role in how the learner stud-
+ies: they can want to master a subject or they can want to perform well.
+■
+■Both goals can have positive consequences: the mastery goal learners
+are often intrinsically motivated, the performance goal-oriented learn-
+ers often achieve higher marks.
+■
+■Learning because you are trying to avoid failure (or even not mas-
+tering the subject) has negative effects on the learning processes of
+students.
+■
+■Students can pursue both orientations (i.e. mastery and performance)
+at the same time.
+■
+■Teach students that making mistakes is neither scary nor bad because
+you can learn from those mistakes.
+■
+■This means that you need to make the classroom a safe place so that
+students will take the risks involved in learning.
+■
+■When you give your students a learning task, design them just beyond
+their current ability level but within their reach.
+■
+■Try to encourage performance goal approach learners to learn in a
+deeper way (i.e. not just memorise, but understand) and to discourage
+“avoiders” from choosing the easiest way for the easiest tasks.
+
+113
+11   WHERE ARE WE GOING AND HOW DO WE GET THERE?
+References
+BLOOM, L. A. (2009). CLASSROOM MANAGEMENT: CREATING POSITIVE OUTCOMES FOR ALL STUDENTS.
+UPPER SADDLE RIVER, NJ: PEARSON EDUCATION.
+DWECK, C., & LEGGETT, E. (1988). A SOCIAL-COGNITIVE APPROACH TO MOTIVATION AND
+PERSONALITY. PSYCHOLOGICAL REVIEW, 95, 256–273. AVAILABLE FROM HTTP://CITESEERX.IST.PSU.EDU/
+VIEWDOC/DOWNLOAD?DOI=10.1.1.583.9142&REP=REP1&TYPE=PDF.
+DWECK, C. S. (1986). MOTIVATIONAL PROCESSES AFFECTING LEARNING. AMERICAN
+PSYCHOLOGIST, 41, 1040–1048.
+HARACKIEWICZ, J. M., & LINNENBRINK, E. A. (2005). MULTIPLE ACHIEVEMENT GOALS
+AND MULTIPLE PATHWAYS FOR LEARNING: THE AGENDA AND IMPACT OF PAUL R. PINTRICH.
+EDUCATIONAL PSYCHOLOGIST, 40(2), 75–84. AVAILABLE FROM WWW.RESEARCHGATE.NET/
+PUBLICATION/247522707_MULTIPLE_ACHIEVEMENT_GOALS_AND_MULTIPLE_PATHWAYS_FOR_
+LEARNING_THE_AGENDA_AND_IMPACT_OF_PAUL_R_PINTRICH.
+MISCHEL, W., EBBESEN, E. B., & RASKOFF ZEISS, A. (1972). COGNITIVE AND ATTENTIONAL
+MECHANISMS IN DELAY OF GRATIFICATION. JOURNAL OF PERSONALITY AND SOCIAL PSYCHOLOGY, 21,
+204–218. AVAILABLE FROM HTTPS://PAGES.UCSD.EDU/~NCHRISTENFELD/DOG_READINGS_FILES/
+CLASS%203%20-%20MISCHEL%201972.PDF.
+PINTRICH, P. R. (2000). MULTIPLE GOALS, MULTIPLE PATHWAYS: THE ROLE OF GOAL
+ORIENTATION IN LEARNING AND ACHIEVEMENT. JOURNAL OF EDUCATIONAL PSYCHOLOGY, 92,
+544–555.
+SENKO, C., HULLEMAN, C. S., & HARACKIEWICZ, J. M. (2011). ACHIEVEMENT GOAL THEORY
+AT THE CROSSROADS: OLD CONTROVERSIES, CURRENT CHALLENGES, AND NEW DIRECTIONS.
+EDUCATIONAL PSYCHOLOGIST, 46(1), 26–47.
+SODERSTROM, N. C., & BJORK, R. A. (2015). LEARNING VERSUS
+PERFORMANCE: AN INTEGRATIVE REVIEW. PERSPECTIVES ON PSYCHOLOGICAL
+SCIENCE, 10, 176–199. AVAILABLE FROM WWW.RESEARCHGATE.NET/
+PUBLICATION/275355435_LEARNING_VERSUS_PERFORMANCE_AN_INTEGRATIVE_REVIEW.
+Suggested readings and links
+SVINICKI, M. D. (2005). STUDENT GOAL ORIENTATION,
+MOTIVATION, AND LEARNING. IDEA PAPER #41. MANHATTAN, KA:
+THE IDEA CENTER.
+AVAILABLE FROM WWW.DOE.IN.GOV/SITES/DEFAULT/FILES/CTE/NCTEB-
+STUDMOTIV.PDF.
+GOAL ORIENTATION THEORIES. IN THIS VIDEO PROFESSOR BRETT
+JONES SHOWS WHAT GOAL THEORY IS AND ITS IMPLICATIONS
+FOR EDUCATION.
+AVAILABLE FROM WWW.YOUTUBE.COM/WATCH?V=IONAS7_9Q34.
+THE MARSHMALLOW TEST – THIS “TEST” (MISCHEL, EBBESEN,
+& RASKOFF ZEISS, 1972) WAS MEANT TO DETERMINE HOW
+YOUNG CHILDREN DEAL WITH FRUSTRATION AND DELAYING
+GRATIFICATION.
+AVAILABLE FROM WWW.YOUTUBE.COM/WATCH?V=QX_OY9614HQ.
+
+115
+III   WHICH LEARNING ACTIVITIES SUPPORT LEARNING
+Back in the dark ages of teaching, we thought of students as either blank
+slates or sponges. They know nothing when they begin and we offer them
+information that they can suck up like a sponge sucks up water. Languid
+and completely dependent on others, they merely respond to external
+stimuli without thinking.
+Admittedly, sometimes this behaviourist approach works pretty well.
+Think of practising addition and multiplication tables by repeating them
+together with the rest of the class in first or second grade or repeatedly
+making maths sums through a computer program (i.e. drill-and-
+practice). This way you learn to automatise math skills without having
+to think about it too deeply, which makes more complex math tasks a lot
+easier.
+But since the 1960s we know that in most cases students are neither
+blank slates nor sponges and that learning really requires thinking and
+focused learning activities. In this section we cover some of the ways that
+teachers can support learning activities that students must undertake
+to effectively, efficiently, and enjoyably learn. Topics covered include
+the role of scaffolding for learning, tutoring and other instructional
+techniques, effective problem-solving, and mathemagenic activities
+(those activities that give birth to learning).
+WHICH LEARNING ACTIVITIES SUPPORT
+LEARNING
+PART III

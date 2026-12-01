@@ -1,0 +1,337 @@
+117
+12   WHY SCAFFOLDING IS NOT AS EASY AS IT LOOKS
+SCAFFOLDING
+WHY SCAFFOLDING IS NOT
+AS EASY AS IT LOOKS
+12
+
+118
+III
+WHICH LEARNING ACTIVITIES SUPPORT LEARNING
+PAPER
+
+“The role of tutoring in problem solving”1
+WHY SCAFFOLDING IS NOT
+AS EASY AS IT LOOKS
+12
+QUOTE
+“Well executed scaffolding begins by luring the child into actions
+that produce recognizable-for-him solutions. Once that is achieved,
+the tutor can interpret discrepancies to the child. Finally the tutor
+stands in a confirmatory role until the tutee is checked out to fly on
+his own”.
+Why you should read this article
+How do young meerkats learn to hunt and eat scorpions without being
+killed? More importantly, how do adult meerkats “teach” them? Well
+first the adults provide them with a dead scorpion with the stinger
+removed to allow them to begin the process. Next they bring them a dead
+scorpion with the stinger attached to take things up a notch and finally
+they bring them a live scorpion with all guns blazing to complete their
+training. This would seem that meerkats are expert teachers who can
+differentiate learning to suit the learner but actually it is thought that
+they are responding to pup calls and carrying out this task on instinct
+instead of complex thought.2 What makes teaching a distinctly human
+affair is characterised by what Gergely and Csibra (2011, p. 1149) describe
+as “the cognitive mechanisms that enable the transmission of cultural
+knowledge by communication between individuals”.
+At the time this paper was written, there was a belief that humans were
+really the only species who truly teach in an “intentional” way (Bruner,
+1972; Hinde, 1971). The young meerkat may well be learning how to
+hunt scorpions but to what extent are they being purposefully instructed
+through communication? The authors of this paper, David Wood,
+1
+
+WOOD, D., BRUNER, J., & ROSS, G. (1976). THE ROLE OF TUTORING IN PROBLEM SOLVING.
+JOURNAL OF CHILD PSYCHOLOGY AND CHILD PSYCHIATRY, 17, 89−100.
+Intentional teaching
+versus instinctive
+teaching
+2
+WWW.YOUTUBE.COM/WATCH?TIME_CONTINUE=60&V=48RHTGTNXRI.
+
+119
+12   WHY SCAFFOLDING IS NOT AS EASY AS IT LOOKS
+Jerome Bruner, and Gail Ross sought to explore how purposeful and
+communicative instruction happens between humans, specifically an
+adult and a group of 3, 4, and 5-year-olds as they try and solve a problem
+using wooden blocks.
+Prior to the publishing of this article, problem-solving or skill
+acquisition activities were traditionally seen as lone activities, and social
+interaction was usually framed as modelling and imitation. However
+situations where there is a tutor or teacher involved (i.e. someone who
+is an expert and knows how to resolve a particular problem) involve a
+much more nuanced dynamic. The term given to this process by the
+authors was “scaffolding”, and in doing so they created one of the most
+influential and commonly used terms in teacher training today. However
+as we shall see, the term covers a highly complex process requiring great
+skill and deftness from the teacher and, like the meerkat learning to hunt
+scorpions, it can very easily go wrong if not done properly.
+Abstract of the article
+The study examines the process of tutoring where an adult or expert
+assists someone who is not an adult or an expert. This is explored through
+a task where an adult tutor teaches children aged between 3 and 5 to build
+a model of something which is, at first, outside their range of ability.
+This tutorial process is somewhat different to a traditional one where the
+expert knows the answer and the tutor does not. We examine a ‘natural’
+tutorial to further understanding regarding natural and automated
+teaching approaches. This study is not the testing of an hypothesis but
+rather a systematic description of how the children react to these different
+forms of assistance. The focus here is on problem-finding activities as
+opposed to problem-solving activities (Mackworth, 1965).
+The article
+This article focuses on a study in which the authors examined how 30
+children aged 3, 4, and 5 responded to an adult teacher giving them
+assistance in a task where they had to fit together 21 blocks into a
+pyramid. The tasks were designed to be entertaining in order to engage
+the children but also challenging and within their capabilities. A central
+aim of the teacher was to allow the children to figure things out for
+themselves as much as possible, and to provide only verbal support
+initially and intervene only if necessary. The relative success or failure of
+the child would determine the actions of the teacher.
+As the children attempted to solve the problem, the teacher responded
+to three types of behaviour. First, if the child ignored the task and simply
+played with the blocks she would present constructed pairs of blocks to
+SCAFFOLDING
+Guided support
+given to
+learners which
+is systematically
+removed as
+they learn
+Provide support
+and intervene when
+necessary
+
+120
+III
+WHICH LEARNING ACTIVITIES SUPPORT LEARNING
+get them started. If the child had begun to construct but had overlooked
+a feature, the teacher would gently use a verbal cue to get them back on
+task. Lastly, if the child began to construct in the way modelled to them,
+the teacher would allow them to correct any errors that they encountered.
+THE EXPERIMENTAL TASK
+THE TASK was to build a pyramid of blocks that would
+fit together (see Figure 12.1). After 5 minutes of playfully
+experimenting with the blocks, the actual task began. Usually the
+teacher then showed the child how to connect two blocks, but,
+if they had already connected two blocks together, she picked
+them up as an example and asked the student to make more. If
+the student simply ignored the question, the teacher showed the
+connected blocks to them again. If the child had started with the
+blocks but forgotten something, the teacher drew attention to it
+verbally. Where possible, she let the student go ahead.
+As you might expect, the behaviour varied between the 3-, 4-, and
+5-year-olds and each group had different needs. Interestingly, there was
+a difference in how effective the help offered was. For example, when
+teachers attempted to explain the solution to the 3-year-olds, it was only
+effective one out of every five times; however this method worked more
+than 50% of the time with 5-year-olds. Clearly, different age groups
+required different levels of assistance. For the 3-year-olds, the proportion
+of completely unassisted constructions was 64–65%, for the 4-year-olds it
+was 79.3%, and for the 5-year-olds it was 87.5%.
+FIGURE 12.1
+A REPRESENTATION
+OF THE BLOCK
+TASK OF WOOD
+ET AL.
+
+121
+12   WHY SCAFFOLDING IS NOT AS EASY AS IT LOOKS
+The researchers concluded that the role of the teacher with the
+3-year-olds was mainly to keep them on task. It will come as no surprise
+to any parent that these children completely ignored the teacher’s
+suggestions, despite the fact that they could recognise the beginning of
+an effective solution such as fitting two blocks together. With the 4-year-
+olds, there was more listening to the teacher, who was able to provide
+encouragement and correction as the task proceeded. The 5-year-olds
+were able to ask the teacher for support and check their solutions.
+Crucially, the authors claim that scaffolding “withers away” for the
+5-year-old children and they speculate that for a 6-year-old, that support
+would be unnecessary.
+From these observations, the authors define scaffolding as helping
+the child into actions that have a recognisable-for-him [sic] solution. In
+other words, the teacher is able to assist the child in recognising the
+journey they are about to take. As the authors state, “comprehension of the
+solution must precede production. That is to say, the learner must be able to
+recognise a solution to a particular class of problems before he is himself
+able to produce the steps leading to it without assistance” (p. 90). The
+important point here is that the child must understand the relationship
+between means and ends before they begin the task or as the authors
+neatly put it, “comprehension precedes production” (p. 94).
+Another important element of this process is the way in which the
+teacher needs to keep two opposing things in mind at once. Not an easy
+task, but then teaching is a complex business. Problem-solving has
+a deep structure that is not always apparent until nearing the end of
+production and in providing effective scaffolding, the teacher needs to
+not only bear in mind the deep structure and correct solution but also the
+tutee’s current conception of that deep structure and possible solution.
+Only then will a teacher be able to offer the right form of assistance.
+As the authors state, this means that, in effect, the teacher needs two
+theories to bear in mind during instruction.
+UNDERSTANDING
+THE DESIRED
+OUTCOME IS KEY
+Comprehension
+precedes production
+THE TWO THEORIES
+Without both of these, he [sic] can neither generate feedback
+nor devise situations in which his feedback will be more
+appropriate for this tutee in this task at this point in task
+mastery. The actual pattern of effective instruction, then, will be
+both task and tutee dependent, the requirements of the tutorial
+being generated by the interaction of the tutor’s two theories.
+(p. 94)
+TWO THEORIES
+Instructor must keep
+in mind the deep
+structure and the
+current state
+
+122
+III
+WHICH LEARNING ACTIVITIES SUPPORT LEARNING
+Conclusions/implications of the work for educational
+practice
+The key element of this article is the close definition of scaffolding, which
+the authors then systematically describe more precisely as having six
+different “functions”:
+1. Recruitment: The teacher must somehow elicit the problem solver’s
+interest in the task and the kinds of skills needed to complete it.
+2. Reduction in degrees of freedom: This essentially refers to the teacher sim-
+plifying the task to a much smaller number of possibilities so that the
+tutee is not overwhelmed. For the confused novice, the choice between
+a right step and an obviously wrong one is much easier than a wide
+array of different steps which they can’t tell apart.
+3. Direction maintenance: Keeping the tutee interested and focused on the task
+in hand is a vital part of scaffolding, especially when (s)he would experi-
+ence success on a simpler part of the overall task such as pairing two blocks
+and want to keep doing that repeatedly as opposed to taking the next step.
+4. Marking critical features: The teacher should mark out or emphasise
+key milestones in the development of the task. The key thing here is to
+make visible discrepancies between where the child is at the moment
+and where they need to go next.
+5. Frustration control: Having empathy concerning the possible frustra-
+tion of the child is a vital aspect of scaffolding and requires deft skill as
+there is a danger that if the teacher makes it too easy, then the child can
+develop too much dependency on the teacher.
+6. Demonstrating: It is not enough to simply model solutions to a task, the effec-
+tive teacher will perform an “idealization” of the task to be performed. This can
+be an execution of the problem to be solved by the child, who may have already
+partially executed the problem. By elaborately performing the task, the teacher
+allows the child to more easily imitate the steps required to solve the problem.
+The six functions of
+scaffolding
+Higher versus lower
+order skills
+COMBINING SKILLS
+WHEN SOLVING A PROBLEM, there is a hierarchical skills
+structure. Before you can take on a higher level of skills, you
+must first master the underlying skill. If we translate this into the
+block problem that Wood and his colleagues used, you could say
+that pupils first have to learn how to recognise blocks and learn
+how to connect them. Once they have mastered these two skills,
+they can combine them into the skill where they immediately
+take two matching blocks and connect them. It is therefore
+important that the lower order skills are achieved first.
+
+123
+12   WHY SCAFFOLDING IS NOT AS EASY AS IT LOOKS
+How to use the work in your teaching
+Scaffolding is a highly complex process requiring a wide range of skills
+from the instructor or teacher. To properly scaffold, the teacher needs
+to possess and show a range of emotional skills such as empathy and
+patience. (S)he also needs to know when and how to provide close
+support and also when and how to take it away. Finally, they need to
+be able to hold two mental models at once; their own mental model of
+the overall problem to be solved and crucially, the child’s mental model
+to be solved. Leading the child to being able to see the discrepancies
+between where they are at in their own journey and the problem to be
+solved is the key skill required and not an easy thing to do. Rather like
+the delicate task of building a pyramid of blocks used in this study, if any
+part of the scaffolding is shaky, then the whole thing can come crashing
+down. Possibly the first thing to think about when introducing novel
+things to your students, of course after determining what the learning
+goal is, is to not make the lesson too long. Model and/or demonstrate
+what the student needs to do. We know that modelling, especially when
+you also verbalise what you’re doing, including your thought processes
+(primarily for older students), is a very effective way of teaching
+something new. This is closely related to what is known as the zone of
+proximal development (Vygotsky, 1978). You then need to give your student
+sufficient time to practice constantly checking for understanding or
+skill, but – and here’s the complication – don’t let them flounder too
+long. At this point you need to give just-in-time and “level appropriate”
+assistance. Finally, remove the scaffolding when the learner is capable of
+doing it alone!
+Takeaways
+■
+■Pupils from different levels need different ways of guidance while
+solving a problem.
+■
+■Scaffolding is actually a form of differentiation.
+■
+■Students must first master a low-level skill before they can handle a
+skill of the next level.
+■
+■With scaffolding you offer the right support (i.e. support that is just
+above the level of the student; this helps you to reach a higher level for
+the student).
+■
+■The scaffolding must be reduced as the pupil can do it alone.
+■
+■It’s crucial to not only understand the problem to be solved but also to
+be able to see the learners’ conceptions of the problem to be solved and
+help them see the difference.
+ZONE OF
+PROXIMAL
+DEVELOPMENT
+Difference between
+what the learner can
+do without guidance
+and what they can
+do with it
+
+124
+III
+WHICH LEARNING ACTIVITIES SUPPORT LEARNING
+References
+BRUNER, J. S. (1972). NATURE AND USES OF IMMATURITY. AMERICAN PSYCHOLOGIST, 27, 1–22.
+CSIBRA, G., & GERGELY, G. (2011). NATURAL PEDAGOGY AS EVOLUTIONARY
+ADAPTATION. PHILOSOPHICAL TRANSACTIONS OF THE ROYAL SOCIETY OF LONDON. SERIES B,
+BIOLOGICAL SCIENCES, 366(1567), 1149–1157. AVAILABLE FROM WWW.RESEARCHGATE.NET/
+PUBLICATION/50226360_NATURAL_PEDAGOGY_AS_EVOLUTIONARY_ADAPTATION.
+HINDE, R. A. (1971). DEVELOPMENT OF SOCIAL BEHAVIOUR. IN A. M. SCHRIER AND F. STOLLNITZ
+(EDS.) BEHAVIOR OF NON-HUMAN PRIMATES, (VOL. 3, PP. 1–60). NEW YORK, NY: ACADEMIC PRESS.
+MACKWORTH, N. H. (1965). ORIGINALITY. AMERICAN PSYCHOLOGIST, 20(1), 51–66.
+VYGOTSKY, L. S. (1978). MIND IN SOCIETY: THE DEVELOPMENT OF HIGHER PSYCHOLOGICAL
+PROCESSES. CAMBRIDGE, MA: HARVARD UNIVERSITY PRESS.
+WOOD, D., BRUNER, J., & ROSS, G. (1976). THE ROLE OF TUTORING IN PROBLEM SOLVING.
+JOURNAL OF CHILD PSYCHOLOGY AND CHILD PSYCHIATRY, 17, 89−100. AVAILABLE FROM
+WWW.RESEARCHGATE.NET/PUBLICATION/228039919_THE_ROLE_OF_TUTORING_IN_PROBLEM_
+SOLVING.
+Suggested readings and links
+SAUGSTAD, P., & RAAHEIM, K. (1960). PROBLEM-SOLVING, PAST
+EXPERIENCE AND
+AVAILABILITY OF FUNCTIONS. BRITISH JOURNAL OF PSYCHOLOGY, 51,
+97–104.
+FISHER, D., & FREY, N. (2010). SCAFFOLDS FOR LEARNING: THE
+KEY TO GUIDED INSTRUCTION. IN GUIDED INSTRUCTION: HOW
+TO DEVELOP CONFIDENT AND SUCCESSFUL LEARNERS, CHAPTER 1.
+ALEXANDRIA, VA: ASCD.
+AVAILABLE FROM  HTTP://WWW.ASCD.ORG/PUBLICATIONS/
+BOOKS/111,017/CHAPTERS/SCAFFOLDS-FOR-LEARNING@-THE-KEY-TO-
+GUIDED-INSTRUCTION.ASPX
+MULVAHILL, E. (AUGUST 31, 2018). 10 WAYS TO SCAFFOLD
+LEARNING RUNG BY RUNG (BLOG).
+AVAILABLE FROM
+ WWW.WEARETEACHERS.COM/WAYS-TO-SCAFFOLD-LEARNING/.
+THE ROOM 241 TEAM (OCTOBER 2, 2012). FOR TEACHERS: SIMPLE
+TIPS TO UTILIZE SCAFFOLDING IN EDUCATION.
+AVAILABLE FROM  HTTPS://EDUCATION.
+CU-PORTLAND.EDU/BLOG/CLASSROOM-RESOURCES/
+SCAFFOLDING-IN-EDUCATION-AND-HOW-YOU-CAN-UTILIZE-IT/.
+A VIDEO ABOUT SCAFFOLDING CHILDREN’S LEARNING IS
+AVAILABLE FROM  WWW.YOUTUBE.COM/WATCH?V=5HWDBSX_KDO.
+JEROME BRUNER – HOW DOES TEACHING INFLUENCE LEARNING?
+JEROME S. BRUNER, HAD JUST TURNED 99 LESS THAN A WEEK
+BEFORE THIS VIDEO WAS FILMED.
+AVAILABLE FROM WWW.YOUTUBE.COM/WATCH?V=ALJVAUXQHDS.

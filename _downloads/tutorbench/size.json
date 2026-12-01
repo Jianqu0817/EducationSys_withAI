@@ -1,0 +1,39 @@
+{
+ "size": {
+  "dataset": {
+   "dataset": "tutorbench/tutorbench",
+   "num_bytes_original_files": 12410855,
+   "num_bytes_parquet_files": 12410855,
+   "num_bytes_memory": 12546875,
+   "num_rows": 30,
+   "estimated_num_rows": null
+  },
+  "configs": [
+   {
+    "dataset": "tutorbench/tutorbench",
+    "config": "default",
+    "num_bytes_original_files": 12410855,
+    "num_bytes_parquet_files": 12410855,
+    "num_bytes_memory": 12546875,
+    "num_rows": 30,
+    "num_columns": 10,
+    "estimated_num_rows": null
+   }
+  ],
+  "splits": [
+   {
+    "dataset": "tutorbench/tutorbench",
+    "config": "default",
+    "split": "train",
+    "num_bytes_parquet_files": 12410855,
+    "num_bytes_memory": 12546875,
+    "num_rows": 30,
+    "num_columns": 10,
+    "estimated_num_rows": null
+   }
+  ]
+ },
+ "pending": [],
+ "failed": [],
+ "partial": false
+}

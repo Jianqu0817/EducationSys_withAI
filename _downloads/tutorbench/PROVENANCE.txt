@@ -1,0 +1,5 @@
+dataset: TutorBench (tutorbench/tutorbench)
+method: HuggingFace datasets-server rows API (split=train, num_rows_total=30 -> full split sampled)
+url: https://datasets-server.huggingface.co/rows?dataset=tutorbench%2Ftutorbench&config=default&split=train&offset=0&length=100
+fetched: 2026-11-30T00:53Z (UTC)
+files: sample.json (30 rows), size.json

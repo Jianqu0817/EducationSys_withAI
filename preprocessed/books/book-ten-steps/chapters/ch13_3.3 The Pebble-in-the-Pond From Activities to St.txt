@@ -1,0 +1,126 @@
+46  Ten Steps
+Again, the analysis necessary to determine which existing media files are
+needed to create a mash-up is probably much less detailed than the analysis
+necessary to develop those materials from scratch.
+Zigzag Design
+As indicated in the previous sections, designers reiterate activities and often
+do not carry out some of the activities, or at least choose not to perform
+all activities at the same high level of detail. In addition, for some of the
+activities there is no preferred order whatsoever. For example, in Figure 3.1,
+there is no preferred order for analyzing the nonrecurrent and the recurrent
+aspects of the skill, no preferred order for the design of supportive informa-
+tion, procedural information, and part-task practice, and, finally, no neces-
+sity of completing one step before beginning on another. Taken together,
+iterations, layers of necessity, and switches between independent activities
+result in highly dynamic, nonlinear forms of zigzag design. Nevertheless, it
+is important to prescribe the basic execution of the ten activities in an order
+that gives optimal guidance to designers. This is discussed in the next section.
+3.3 
+The Pebble-in-the-Pond:
+From Activities to Steps
+M. David Merrill (2012) proposed a pebble-in-the-pond approach for
+instructional design that is fully consistent with the Ten Steps (see Fig-
+ure 3.3). It is a content-centered modification of traditional instructional
+design in which the contents to be learned and not the abstract learning
+objectives are specified first. The approach consists of a series of expanding
+activities (i.e., the ripples in the pond) initiated by first casting a metaphoric
+pebble in the pond: designing one or more whole tasks of the type that
+learners will be taught to accomplish by the instruction. This simple little
+pebble initiates further ripples in the design pond. Thus, whereas the Ten
+Steps acknowledges that designers do not design in a linear fashion and
+allows for zigzag design behaviors, the steps are ordered according to the
+pebble-in-the-pond approach. This way of presenting the steps is believed
+to be workable and useful for teachers and other practitioners in the field of
+instructional design.
+A Backbone of Learning Tasks: Steps 1, 2, and 3
+The first three steps aim at the development of a series of whole tasks that
+serve as the backbone for the educational blueprint:
+•
+Step 1: Design Learning Tasks
+•
+Step 2: Design Performance Assessments
+•
+Step 3: Sequence Learning Tasks
+
+Ten Steps  47
+The first step, the pebble which is thrown in the pond, is to specify a set
+of typical learning tasks that represent the whole complex skill that the
+learner will be able to perform after following the whole of the instruc-
+tion. In this way, it becomes clear from the beginning, and at a very con-
+crete level, what the training program aims to achieve. The first ripple
+in the design pond, Step 2, pertains to the articulation of standards that
+learners must reach if we are to conclude that they can carry out the tasks
+in an acceptable fashion. The design of performance assessments makes
+it possible to (a) determine whether the standards have been met and
+(b) give learners the necessary feedback on the quality of their perfor-
+mance. By first specifying the learning tasks and, only after having done
+this, the standards and performance assessments, the pebble-in-the-pond
+approach avoids the common design problem that learning objectives that
+are determined early in the process are abandoned or revised later in the
+process to correspond more closely to the content that has finally been
+developed (Merrill, 2012). The next ripple in the design pond, Step 3,
+pertains to the sequencing of learning tasks. When there is a set of learning
+tasks and an instrument to assess performance, the tasks need to be ordered
+in such a way that the learning process is optimized. On the one hand, this
+is done by specifying a progression of tasks of increasing complexity and,
+at each level of complexity, decreasing the support and guidance such that
+if learners are able to successfully carry out all of the tasks identified, they
+are seen to have mastered the knowledge, skills, and attitudes that are to
+be taught. On the other hand, this can also be done by using performance
+assessments to dynamically select learning tasks that best meet the learning
+needs of individual learners.
+Whole Task
+Progression
+Components
+Strategy
+Interface
+Production
+Pebble-in-the-Pond Instructional Design
+Figure 3.3  M. David Merrill’s pebble-in-the-pond.
+
+48  Ten Steps
+Component Knowledge, Skills, and Attitudes:
+Steps 4 to 10
+Further ripples in the design pond identify the knowledge, skills, and atti-
+tudes necessary to perform each learning task in the progression of tasks.
+This results in the remaining blueprint components, which are subsequently
+connected to the backbone of learning tasks. A distinction is made between
+supportive information, procedural information, and part-task practice. The
+steps followed for designing and developing supportive information are:
+•
+Step 4: Design Supportive Information
+•
+Step 5: Analyze Cognitive Strategies
+•
+Step 6: Analyze Mental Models
+Supportive information is that information which helps learners carry out
+the nonrecurrent aspects of the learning tasks related to problem solving,
+reasoning, and decision making. Units of supportive information are con-
+nected to task classes, and more complex task classes typically require more
+detailed or more embellished supportive information than simpler task
+classes. If useful instructional materials are already available, Step 4 may be
+limited to reorganizing existing instructional materials and assigning them to
+task classes. Steps 5 and 6 can then be skipped. But if instructional materials
+need to be designed and developed from scratch, it may be helpful to per-
+form Step 5 where the cognitive strategies which proficient task performers
+use to solve problems in the domain are analyzed in SAPs, and/or Step 6,
+where the mental models that describe how the domain is organized are
+analyzed into domain models. The results of the analyses in Steps 5 and 6
+provide the basis for designing supportive information. Analogous to the
+design and development of supportive information, the steps for designing
+and developing procedural information are:
+•
+Step 7: Design Procedural Information
+•
+Step 8: Analyze Cognitive Rules
+•
+Step 9: Analyze Prerequisite Knowledge
+Procedural information is that information necessary for carrying out the
+recurrent aspects of the learning tasks. It specifies exactly how to carry these
+aspects out (in the terminology of the Ten Steps, these aspects are procedural)
+and is preferably presented just in time; precisely when learners need it while
+working on the learning tasks. For subsequent learning tasks, this procedural
+information is appropriately faded, often replaced by new specific infor-
+mation for carrying out new recurrent task aspects. If useful instructional
+materials such as job aids or quick reference guides are available (nowadays
+often in the form of an app for a mobile device), Step 7 may be limited to

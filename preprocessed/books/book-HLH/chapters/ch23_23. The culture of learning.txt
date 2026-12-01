@@ -1,0 +1,399 @@
+231
+23   THE CULTURE OF LEARNING
+THE CULTURE OF LEARNING
+CULTURE OF LEARNING
+23
+
+232
+V
+LEARNING IN CONTEXT
+1
+
+BROWN,  J. S., COLLINS,  A., & DUGUID,  P. (1989). SITUATED COGNITION AND THE CULTURE
+OF LEARNING. EDUCATIONAL RESEARCHER, 18(1), 32–42.
+QUOTE
+“The breach between learning and use, which is captured by the
+folk categories ‘know what’ and ‘know how’, may well be a product
+of the structure and practices of our education system”.
+Why you should read this article
+As we saw in the chapter discussing David Geary’s biologically primary
+and biologically secondary learning, some things appear to be learnt
+almost “by themselves” without any real explicit instruction while other
+things take a lot of effort and are best learnt through proper instruction.
+Learning and communicating in our native language belongs to
+the former category. Children learn to communicate, first through
+simple sounds and gestures, and then through their native language
+by interacting – that is by listening and speaking with others in their
+direct environment. According to Miller and Gildea (1987), during their
+early years children acquire an average of 5000 new words per year
+(approximately 13 new words per day) by listening, speaking, and later
+reading. This process seems to be effortless and quick, especially if the
+child grows up in a rich linguistic environment. This is also the case for
+a second language, albeit to a lesser degree in families where multiple
+languages are spoken. But what happens when these same children go
+to school and try to learn new words in a foreign language there (or even
+new words in their own language from a vocabulary list)? Although we
+have no exact numbers here, we think that we can agree that the number
+is quite a bit lower and that it takes quite a lot of effort. Miller and Gildea
+put the number in the vicinity of 100 to 200 words. How does this
+happen? One would think that learning words in daily life doesn’t differ
+Biologically primary
+and secondary
+knowledge (see
+Chapter 4)
+PAPER
+“Situated cognition and the culture of learning”1
+THE CULTURE OF LEARNING
+23
+
+233
+23   THE CULTURE OF LEARNING
+that much from learning words at school. However, it does. As discussed
+in Chapter 2, one reason is that learning to communicate with others in
+our direct environment (let’s call this our “culture”) is an evolutionary
+necessity. In their article, John Seely Brown, Allan Collins, and Paul
+Duguid add a second dimension to this, namely that the context in
+which you learn makes a difference, and might even determine, what
+you learn.
+Abstract of the article
+Many teaching practices implicitly assume that conceptual knowledge
+can be abstracted from the situations in which it is learned and used. This
+article argues that this assumption inevitably limits the effectiveness
+of such practices. Drawing on recent research into cognition as it is
+manifested in everyday activity, the authors argue that knowledge is
+situated, being in part a product of the activity, context, and culture in
+which it is developed and used. They discuss how this view of knowledge
+affects our understanding of learning, and they note that conventional
+schooling too often ignores the influence of school culture on what
+is learned in school. As an alternative to conventional practices, they
+propose cognitive apprenticeship (Collins, Brown, & Newman, 1989),
+which honors the situated nature of knowledge. They examine two
+examples of mathematics instruction that exhibit certain key features of
+this approach to teaching.
+The article
+John Seely Brown and his colleagues distinguish between how students
+learn at school, which focuses on context-free rules, algorithms, well-
+defined assignments and answers, and how people learn in their work
+and everyday life, which focuses on contextualised experiences bound to
+different situations (i.e. situated learning) and with real, vaguely defined
+problems with multiple solutions.
+In both, the learner responds to things from the environment; in
+school it’s a sum in a book or on the black, green, white, or interactive
+whiteboard, and in real life (e.g. a kitchen) on a recipe for four that
+needs to be expanded to seven people. In each of these situations, the
+person doing the calculations must solve the problem within these
+environments. The student writes down numbers and signs in a notebook
+or on an electronic device and carries out the solution algorithm or
+script, while the cook weighs the ingredients, judges the size of the eggs
+or broccoli, and chooses the proper pots, pans, and cooking times. For
+Brown et al., how they solve the problem depends greatly on the situation
+or context in which they find themselves. For example, a student is
+Knowledge is
+situated
+
+234
+V
+LEARNING IN CONTEXT
+usually not allowed the freedom to approximate and the cook does not
+have an algorithm for calculating temperatures and cooking times for a
+recipe and choosing pots and pans for a 75% increase in dinner guests.
+What’s common to both is that each knows what the authors call the
+“cultural rules” that apply to these situations. They know what materials
+they have at their disposal and what is expected of them. They have
+learnt that calculating a sum in school is different from resizing a recipe
+in a kitchen.
+In contemporary education, the idea of situational or contextual
+learning is less earth-shattering than it was at the time this article
+was written. It has received much attention in schools, research,
+textbooks, and even standardised tests. More and more often, the
+material to be learnt is placed in an authentic context that pupils may
+also encounter in daily life. This, however, has also led to excesses.
+Realistic mathematics, discovery and enquiry learning, and so-called
+twenty-first century skills have focused so much on context and
+“realism” that some educators, schools, and even curricula have
+nearly banned the tuition and learning of facts, concepts, algorithms,
+heuristics, and the like.
+According to the authors, learning is contextual and is a process of
+enculturation in which one makes the rules and culture of a certain
+setting their own. Learning is not merely context-sensitive but is actually
+context-dependent. In their view, “by ignoring the situated nature of
+cognition, education defeats its own goal of providing useable, robust
+knowledge” (p. 32) for applying what is learnt in real-life practice. As
+a new cook you learn how to deal with different ingredients, what you
+can and can’t do, and how to handle a recipe in the “right way”. As a
+student, you learn how to use an algorithm or a script that you have to
+use to carry out the tasks prescribed by the teacher or the textbook, and
+how to perform them. Viewed in this way, learning at school might look
+similar to learning in everyday situations, but the problem is that in
+school, we’re trying to teach things that the learners can use outside of
+school, while this is not always the case in practice. According to Brown
+and colleagues, this is because school and life have become2 two different
+cultures with different sets of rules, and this means that students cannot
+simply apply what they’ve learnt in one culture to another. For example,
+a student can get a very good score on her geography test, but sitting
+next to her parents in the car she may have no idea where the cities are
+in relation to each other and the mountains between them! The authors
+feel that
+CULTURAL RULES
+problem-solving is
+context specific
+ENCULTURATION
+The gradual
+acquisition of
+cultural norms/
+customs
+2
+
+AS YOU WILL READ IN CHAPTER 24 (MAKING THINGS VISIBLE) ON COGNITIVE APPRENTICESHIP,
+WHAT YOU LEARNED YOU LEARNED IN THE REAL-LIFE SETTING.
+
+23   THE CULTURE OF LEARNING
+235
+we should abandon any notion that [concepts] are abstract, self-­
+contained entities. Instead, it may be more useful to consider
+­conceptual knowledge as, in some ways, similar to a set of tools…
+It is quite possible to acquire a tool but to be unable to use it.
+(p. 33)
+For Brown and his colleagues, the problem is that school learning
+has become divorced from the practice where it needs to be applied.
+Students learn to work with symbols and standardised strategies to gain
+abstract knowledge, based on the idea that they can then use it in other
+situations. According to them, nothing is less true. Because the cultural
+rules at school are so different from those in everyday contexts, transfer
+is problematic.
+To solve this problem, they argue that school learning should look
+more like everyday learning. They call this situated learning. For them,
+knowing cannot be separated from doing because all knowledge is
+situated in activities that are bound to social, cultural, and physical
+contexts (i.e. all cognition is situated). To stimulate such learning
+in schools, they provide examples from arithmetic and vocabulary
+education. One example from Lampert (1986) concerns a math lesson
+on multiplication where students make use of coins. After mastering
+simple problems, the teacher then asks them to think of more maths
+money problems that deal with multiplication. Because the students
+think of and carry out many multiplication problems, they discover that
+multiplication happens in many different situations. Ultimately, the
+teacher teaches them the more abstract rules, concepts, and algorithms
+that are important in multiplication. In this way they also learn the
+“essence of multiplication”, independently of a context, and they can also
+use this numeracy in new, unknown situations. First, a word of caution
+is needed here. Situated cognition isn’t discovery learning. Instruction
+plays an important role here.
+Through this method, students develop a composite understand-
+ing of four different kinds of mathematical knowledge: (a) intuitive
+knowledge, the kind of short cuts people invent when doing multipli-
+cation problems in authentic settings; (b) computational knowledge,
+the basic algorithms that are usually taught; (c) concrete knowledge,
+the kind of concrete models of the algorithm associated with the
+­stories the students created; and (d) principled knowledge, the prin-
+ciples such as associativity and commutativity that underlie the
+algorithmic manipulations of numbers.
+(p. 38)
+TRANSFER
+The ability to use
+learning from one
+context in another
+SITUATED
+LEARNING
+Learning should
+be situated in the
+real-world
+Instruction is an
+important part of
+situated cognition
+
+236
+V
+LEARNING IN CONTEXT
+FOUR COMPONENT INSTRUCTIONAL DESIGN AND
+COMPLEX LEARNING
+JEROEN VAN MERRIËNBOER AND PAUL KIRSCHNER
+(2018) present a teaching/training blueprint (see Figure 23.1)
+based upon four interrelated components, namely:
+1. Learning tasks: authentic whole-task experiences based on real-
+life tasks and situations that aim at integrating knowledge, skills,
+and attitudes.
+2. Supportive information: information helpful for learning and per-
+forming the problem-solving, reasoning, and decision-making
+aspects of learning tasks, explaining how a domain is organised
+and how problems in that domain are (or should be) approached.
+3. Procedural information: information prerequisite for learning and
+performing routine aspects of learning tasks. Procedural informa-
+tion specifies exactly how to perform the routine aspects of the
+task (i.e. how-to instructions) and is best presented just in time;
+precisely when learners need it.
+4. Part-task practice: practice items provided to help learners reach a
+very high level of automaticity for selected routine aspects of a task.
+This approach offers a solution for three problems, namely
+■
+■compartmentalisation: teaching knowledge, skills, and attitudes
+separately which hinders complex learning and competence
+development,
+■
+■fragmentation: splitting a complex learning domain in small pieces
+which often correspond with specific learning objectives, and
+then teaching the domain piece-by-piece without paying atten-
+tion to the relationships between pieces, and
+■
+■the transfer paradox: using instructional methods that are highly
+efficient for achieving specific learning objectives (e.g. blocked
+practice), but that are not efficient for reaching transfer of learning.
+Four component
+instructional design
+(4C/ID)
+Brown, Collins, & Duguid stress the use of authentic activities which they
+define as ordinary practices of the culture. These activities are framed by
+their culture and are meaningful, coherent, and purposeful. The parts are
+embedded in the whole activity so that the relationships are apparent. In
+this way it is very similar to what Van Merriënboer and Kirschner (2018)
+speak of when designing for complex learning.
+
+23   THE CULTURE OF LEARNING
+237
+Conclusions/implications of the work for educational
+practice
+To make situated cognition and learning possible, learning experiences
+must become less abstract and more embedded in authentic tasks
+and contexts. To do this, you need to build your lessons, as in the
+maths lesson example, from authentic, context-specific practice to
+a more abstract level. In this context the authors speak of cognitive
+apprenticeship (see Chapter 24, Making things visible). In cognitive
+apprenticeship, the teacher is a (role) model who applies or uses what
+(s)he knows and can do to teach and guide students through authentic
+learning activities. If students have gained some confidence and
+have become somewhat familiar with the material, the teacher then
+challenges them to apply what they know and can do in different
+situations. This is often done in teams or in whole-class dialogues
+so that the students create a common language pertaining to the
+knowledge, skills, and attitudes to elevate it to a more abstract,
+conceptual level. To this end, collaboration is important. While working
+together, pupils must articulate their thinking and sense/meaning-
+making becomes social. After all, when they work together they have to
+look for a solution with each other and need to agree on what is needed
+to solve a particular problem in a particular situation. This is very
+similar to how people solve problems and gain knowledge in everyday
+situations, facilitating the transfer of school knowledge to everyday
+situations.
+FIGURE 23.1
+A SCHEMATIC
+TRAINING
+BLUEPRINT
+FOR COMPLEX
+LEARNING
+AND THE MAIN
+FEATURES
+OF EACH OF
+THE FOUR
+COMPONENTS OF
+INSTRUCTIONAL
+DESIGN (VAN
+MERRIËNBOER &
+KIRSCHNER, 2018)
+
+238
+V
+LEARNING IN CONTEXT
+How to use the work in your teaching
+Instruction, and especially direct instruction, has almost become a dirty
+word, which is not what Brown, Collins, and Duguid proposed. It has also
+led to standardised tests, for example in mathematics, that test reading
+and text-interpretation to the detriment of students from different
+cultures and/or with other first languages than the predominant
+language.
+FUTUREPROOF LEARNING?
+THERE’S A LIVELY DEBATE at the moment on twenty-
+first century skills. While many are finally aware of the fact that
+twenty-first century skills are the emperor’s new clothes. First
+off, twenty-first century skills aren’t twenty-first century; we’ve
+worked together, solved problems, been creative, and so forth
+since “the birth of civilization” in Mesopotamia around the
+sixtieth century BCE. They are presented as generic skills (like
+communication and problem-solving) which don’t exist as all
+skills are domain specific. At best we can learn domain-general
+procedures (how to organise a report or article, the steps in
+dissecting a problem, etc.), but knowing the procedure for doing
+something isn’t the same as having a skill to do it. Finally, many
+of the so-called twenty-first century skills are actually character
+traits and not skills (e.g. flexibility, leadership, perseverance)
+whose development can be stimulated or inhibited, but cannot
+be taught. Be this as it may, politicians, businesses, and worst
+of all eduquacks insist on building curricula around this myth.
+Kirschner and Stoyanov (2018) present a way to help students
+and workers to learn in a future-proof way so as to acquire the
+skills and attitudes necessary to continue to learn in a stable,
+lasting way in our rapidly changing world.
+Twenty-first century
+skills aren’t twenty-
+first century
+Making your teaching more contextual is a good way to ensure that your
+students can use what they learn in your classroom in their daily lives.
+For example, in vocabulary education, don’t offer single words, but
+teach in the context of a sentence or situation in which the words are
+often used. Then have the students practice the new words by inventing
+sentences and contexts themselves. With geography ask students
+to map out routes through the places they have learnt, and not only
+on traditional maps but also on maps where the terrain is visible (a
+mountain will add a lot of travel time if there’s no tunnel). And so on.
+Teaching in context
+
+23   THE CULTURE OF LEARNING
+239
+Finally, make good use of authentic whole tasks, but don’t forget
+to present students with the necessary supportive and procedural
+information and knowledge needed to carry out those tasks. Don’t make
+them discover it themselves as that doesn’t work (see Chapter 2, Take
+a load off me and Chapter 17, Why discovery learning is a bad way to
+discover things/Why inquiry learning isn’t). Only in this way can you
+guide students towards substantive understanding.
+Takeaways
+■
+■Typical learning in schools is often devoid of the context (and thus the
+culture) in which the knowledge acquired is abstract and difficult for
+students to translate into everyday situations.
+■
+■Contextualised authentic learning environments help students trans-
+late what they are learning from school to the world.
+■
+■Authentic whole tasks allow for such contextualisation and, thus, help
+avoid compartmentalisation and fragmentation of learning.
+■
+■Discussion, collaboration, and extensive practice promote situational
+cognition and learning.
+■
+■Many so-called “twenty-first century skills” are actually traits that
+cannot be taught.
+References
+BROWN, J. S., COLLINS, A., & DUGUID, P. (1989). SITUATED COGNITION AND THE CULTURE
+OF LEARNING. EDUCATIONAL RESEARCHER, 18(1), 32–42. AVAILABLE FROM HTTPS://PEOPLE.UCSC.
+EDU/~GWELLS/FILES/COURSES_FOLDER/ED%20261%20PAPERS/SITUATED%20COGNITION.PDF.
+COLLINS, A., BROWN, J. S., & NEWMAN, S. E. (1989). COGNITIVE APPRENTICESHIP: TEACHING
+THE CRAFTS OF READING, WRITING, AND MATHEMATICS. IN L. B. RESNICK (ED.), KNOWING,
+LEARNING, AND INSTRUCTION: ESSAYS IN HONOR OF ROBERT GLASER (PP. 453–494). HILLSDALE, NJ:
+ERLBAUM.
+KIRSCHNER, P. A., & STOYANOV, S. (2018, ONLINE FIRST). EDUCATING YOUTH FOR NON-
+EXISTENT/NOT YET EXISTING PROFESSIONS. EDUCATIONAL POLICY. DOI: 10.1177/0895904818802086.
+LAMPERT, M. (1986). KNOWING, DOING, AND TEACHING MULTIPLICATION. COGNITION
+AND INSTRUCTION, 3, 305–342. AVAILABLE FROM HTTP://EDUCATION.MSU.EDU/IRT/PDFS/
+OCCASIONALPAPERS/OP097.PDF.
+MILLER, G. A., & GILDEA, P. M. (1987). HOW CHILDREN LEARN WORDS. SCIENTIFIC AMERICAN,
+257 (3), 94–99. AVAILABLE FROM HTTP://WEB.PDX.EDU/~FISCHERW/COURSES/ADVANCED/METHODS_
+DOCS/PDF_DOC/WBF_COLLECTION/0001_0050/0046_SA1987_HOWCHILDRENLEARNWORDS.PDF.
+VAN MERRIËNBOER, J. J. G., & KIRSCHNER, P. A. (2018). TEN STEPS TO COMPLEX LEARNING (3RD
+ED.). NEW YORK, NY: ROUTLEDGE.
+
+240
+V
+LEARNING IN CONTEXT
+Suggested readings and links
+SITUATED COGNITION. LEARNING THEORIES PROVIDES A SHORT
+SUMMARY OF SITUATED COGNITION.
+AVAILABLE FROM WWW.LEARNING-THEORIES.COM/SITUATED-
+COGNITION-BROWN-COLLINS-DUGUID.HTML.
+SITUATED COGNITION AND LEARNING ENVIRONMENTS: ROLES,
+STRUCTURES, AND IMPLICATIONS FOR DESIGN.
+AVAILABLE FROM HTTP://TECFAETU.UNIGE.CH/STAF/STAF-E/PELLERIN/
+STAF15/SITUACOGN.HTM.
+A PRESENTATION ON THE ESSENTIALS OF SITUATED COGNITION
+AND ITS RELATION TO OTHER LEARNING THEORIES IS
+AVAILABLE FROM HTTPS://PREZI.COM/FHCFJSKNEMWA/
+SITUATED-COGNITION-AND-SITUATED-LEARNING-ACTIVITIES/.

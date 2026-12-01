@@ -1,0 +1,34 @@
+第十章设计和实施形成性评价·/9
+ser ,R. A. , & Dempsey,J. V. (Eds.). Trends and issues in instructional design and technology. Upper
+Saddle River , NJ and Columbus,OH: Merrill Prentice Hall.
+Dick , W. ,& Carey ,L. M. (1991). Formative evaluation. In Briggs ,L. J. ,Gustafson , K. L. ,& Tillman,M.
+H. ( Eds. ） , Instructional Design: Principles and Applications. Englewood Cliffs , NJ: Educational Tech-
+nology Publications.
+Dick ,W. ,& King, D. (1994 ). Formative evaluation in the performance context. Performance and Instruc-
+tion.33（9），3一10.讨论了在工作场所的跟踪评估。
+Flagg,B. N. ( 1990 ). Formative evaluation for educational technologies. Hillsdale , NJ : Lawrence Erlbaum
+Associates.书中提供了一些在开发复杂教学系统时应用形成性评价策略的例子。
+Morison,G. R. ,Ross,S. M. ,& Kemp. J. E. (2004). Designing effective instruction (4th ed. ). Hoboken,
+NJ：Wiley.这一版涵盖了很多当前的教学设计概念，介绍了项目管理和教学实施的规划问题。同
+时，它也包含了设计、数据展示和解释等方面的内容。
+Nathenson , M. B. ,& Henderson ,E. S. (1980). Using student feedback to improve learning materials. Lon-
+don：CroomHelm.详细介绍了在英国的开放大学课程中运用形成性评价的情况。
+andlearning.EnglewoodCliffs,NJ：PrenticeHall.这是一部优秀著作，探讨了在学校情境下如何进
+行教学设计以及如何将计算机融人教学过程等问题。
+PerformanceandInstructionJournal,22（5），1983.形成性评价的专辑。这一期刊登了--些令教学设计
+者感兴趣的文章。值得特别注意的文章是：Wager，“One-to-OneandSmallGroupFormativeEualua-
+tion; Komoski, Formative Evaluation; Lowe, Clinical Approach to Formative Evaluation” 和 Golas,
+" Formative Evaluation Effectiveness and Cost. "
+Royse ,D. D. (2001 ). Program evaluation: an introduction. Belmont , CA : Brooks/Cole-Wadsworth Thomp-
+Russell ,J. D. ,& Blake ,B. L.(1988). Formative and summative evaluation of instructional products and
+learners.EducationalTechnology，28（9），22一28.这篇文章区分了对教学的形成性评价和对学习者
+的形成性评价。
+Scott ,R. O. ,& Yelon, S. R. (1969 ). The student as a coauthor—The first step in formative evaluation.
+成性评价的程序的文章之一。
+Scriven,M. , Tyler, R. ,& Gagne , R. (1967 ). Perspectives of curriculum evaluation. AERA Monograph
+总结性评价在功能上作了区分。
+Shambaugh,R. N. ,& Magliaro ,S. G. (1997). Mastering the possibilities. Boston, MA: Allyn & Bacon.
+Tessmer,M.(1993）.Planning and conducting formative evaluations. London:Kogan Page.完整地描述了
+形成性评价的主要阶段。
+Tessmer ,M. (1996). Formative evaluation. In Kommers , P. , Grabinger, S. , & Dunlap, J. C. ( Eds. ).
+Hypermedia learning environments : Instructional design and integration. Mahwah , NJ: Lawrence Earl-

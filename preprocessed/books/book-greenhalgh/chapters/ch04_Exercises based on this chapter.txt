@@ -1,0 +1,2038 @@
+290  How to read a paper
+Chapter 19
+­abortion. The basis of this dissent was that the majority opinion had assumed
+XXX but the liberal judges were firmly of the view that this was NOT the case;
+rather, they took the opposite position YYY. Disagreement is a more neutral
+and versatile term indicating a difference of opinion; natural (and inevitable)
+for any consensus exercise involving people with different perspectives, expe-
+riences and backgrounds, for example. Example of disagreement in clinical
+consensus include when to start investigating (or screening), where to draw
+the line between normal and abnormal in a continuously varying biomarker,
+and when to start actively treating a condition. For the Oxford consensus [3],
+we performed a formal dissent analysis, including outlier analysis, bipolarity
+analysis and stakeholder group analysis. Following the two-­round Delphi
+exercise, we organised online mixed stakeholder group meetings co-­led by
+steering group members and patient partners (we called it the ‘interacting
+group process’ part of our consensus exercise). During these meetings,
+experts discussed topics of dissent and disagreement (we reported summa-
+ries of these discussions in boxes one to four in the published paper [3]).
+Question ten: Did the  researchers produce a  clear bottom line for
+decision-­makers?
+Even small consensus exercise studies generate a lot of data. Did the authors
+discuss their results in the context of existing literature and clinical applica-
+tion? And, importantly, did they present the results (often a long list of state-
+ments!) in a way that makes it easy for the reader to understand and apply? Did
+the authors discuss the ‘so what?’ and ‘what now?’ questions? Did the authors
+address the limitations of their consensus exercise and how these might have
+influenced their conclusions? In short, are you able to read the consensus
+paper and feel more informed about your own practice or policy decision?
+In sum, we hope that this chapter will help you to think critically when
+reading a consensus method paper and that you feel more equipped to per-
+form a basic consensus method paper appraisal. The three exercises based on
+this chapter will help to further cement some of the key aspects relevant to
+most consensus method papers.
+Exercises based on this chapter
+1. Read and apply the ten appraisal questions to Nurek et al.’s paper on long
+COVID [23]:
+a. Why was the specific topic important?
+b. Who were the experts and how was the consensus exercise facilitated
+(methods)?
+c. Did the authors capture marginalised and dissenting views (focusing
+on the processes outside the formal group process)?
+
+Papers that report consensus exercises  291
+Chapter 19
+2. Find a consensus method paper in your clinical or research area of ­interest.
+Use the ten questions above to appraise this paper. After your appraisal,
+could you trust the consensus paper’s results? Were all the different views
+on the topic considered and reported?
+3. Compare the consensus methods used by the ACCORD  [16] and
+REFORMS  [24] reporting guideline research teams. Would you have
+approached the consensus exercise differently?
+References
+1. Greenhalgh T, Ozbilgin M, Contandriopoulos D. Orthodoxy, illusio, and playing
+the scientific game: a Bourdieusian analysis of infection control science in the
+COVID-­19 pandemic. Wellcome Open Research 2021; 6: 126.
+2. Haslam A, Livingston C, Prasad V. Medical reversals in family practice: a review.
+Current Therapeutic Research 2020; 92: 100579.
+3. Dijkstra HP, McAuliffe S, Ardern CL, et al. Oxford consensus on primary cam
+morphology and femoroacetabular impingement syndrome. Part 1: definitions,
+terminology, taxonomy and imaging outcomes. British Journal of Sports Medicine
+2022; 57: 325–­41.
+4. Dijkstra HP, McAuliffe S, Ardern CL, et al. Oxford consensus on primary cam
+morphology and femoroacetabular impingement syndrome. Part 2: research
+­priorities on conditions affecting the young person’s hip. British Journal of Sports
+Medicine 2022; 57: 342–­58.
+5. Khodyakov D, Grant S, Kroger J, et  al. RAND Methodological Guidance for
+Conducting and Critically Appraising Delphi Panels. Santa Monica, CA: RAND
+Corporation; 2023. https://doi.org/10.7249/TLA3082-­1.
+6. Fitzgerald Jones K, Khodyakov D, Arnold R, et al. Consensus-­based guidance on
+opioid management in individuals with advanced cancer-­related pain and opioid
+misuse or use disorder. JAMA Oncology 2022; 8: 1107–­14.
+7. Van de Ven A, Delbecq AL. Nominal versus Interacting Group Processes for
+Committee Decision-­Making Effectiveness. Academy of Management Journal
+1971; 14: 203–­12.
+8. McMillan SS, King M, Tully MP. How to use the nominal group and Delphi tech-
+niques. International Journal of Clinical Pharmacology 2016; 38: 655–­62.
+9. Soligard T, Schwellnus M, Alonso J-­M, et al. How much is too much? (Part 1)
+International Olympic Committee consensus statement on load in sport and risk
+of injury. British Journal of Sports Medicine 2016; 50: 1030–­41.
+10. Helmer-­Hirschberg O. Systematic Use of Expert Opinions. Document no. P-­3721.
+Santa Monica, CA: RAND Corporation; 1967. https://www.rand.org/pubs/
+papers/P3721.html (accessed 25 March 2024).
+11. Khodyakov D, Grant S, Kroger J, et al. Disciplinary trends in the use of the Delphi
+method: a bibliometric analysis. PLoS One 2023; 18: e0289009.
+12. Dalkey N, Helmer O. An experimental application of the delphi method to the use
+of experts. Management Science 1963; 9: 458.
+
+292  How to read a paper
+Chapter 19
+13. Delbecq AL, Van de Ven AH. A group process model for problem identification
+and program planning. Journal of Applied Behavioral Science. 1971; 7: 466–­92.
+14. Ferguson JH. The NIH Consensus Development Program: the evolution of guide-
+lines. International Journal of Technology Assessment in Health Care 1996;
+12: 460–­74.
+15. Bibbins-­Domingo K, Helman A (eds). Improving Representation in Clinical Trials
+and Research: Building research equity for women and underrepresented groups.
+Washington DC: National Academies Press; 2022. https://doi.org/10.17226/
+26479.
+16. Gattrell WT, Logullo P, Zuuren EJ van, et al. ACCORD (ACcurate COnsensus
+Reporting Document): A reporting guideline for consensus methods in biomedi-
+cine developed via a modified Delphi. PLoS Medicine 2024; 21: e1004326.
+17. Patricios JS, Schneider KJ, Dvorak J, et al. Consensus statement on concussion in
+sport: the 6th International Conference on Concussion in Sport–­Amsterdam,
+October 2022. British Journal of Sports Medicine 2023; 57: 695–­711.
+18. Lazarus JV, Romero D, Kopka CJ, et al. A multinational Delphi consensus to end
+the COVID-­19 public health threat. Nature 2022; 611: 332–­45.
+19. Dijkstra HP, Ardern CL, Serner A, et al. Primary cam morphology; bump, burden
+or bog-­standard? A concept analysis. British Journal of Sports Medicine 2021;
+55: 1212–­21.
+20. Santaguida P, Dolovich L, Oliver D, et al. Protocol for a Delphi consensus exercise
+to identify a core set of criteria for selecting health related outcome measures
+(HROM) to be used in primary health care. BMC Family Practice 2018; 19: 152.
+21. von der Gracht HA. Consensus measurement in Delphi studies: review and impli-
+cations for future quality assurance. Technological Forecasting and Social Change
+2012; 79: 1525–­36.
+22. Greenhalgh T, Thompson P, Weiringa S, et al. What items should be included in
+an early warning score for remote assessment of suspected COVID-­19? Qualitative
+and Delphi study. BMJ Open 2020; 10: e042626.
+23. Nurek M, Rayner C, Freyer A, et al. Recommendations for the recognition, diag-
+nosis, and management of long COVID: a Delphi study. British Journal of General
+Practice 2021; 71: e815–­25.
+24. Kapoor S, Cantrell E, Peng K, et al. REFORMS: consensus-­based recommenda-
+tions for machine-­learning-­based science. Science Advances 2024; 10(18): https://
+doi.org/10.1126/sciadv.adk3452.
+
+How to Read a Paper: The Basics of Evidence-Based Healthcare, Seventh Edition.
+Trisha Greenhalgh and Paul Dijkstra.
+© 2025 John Wiley & Sons Ltd. Published 2025 by John Wiley & Sons Ltd.
+Criticisms of evidence-­based
+healthcare
+Chapter 20
+What’s wrong with evidence-­based healthcare when it’s
+done badly?
+There is, quite appropriately, a growing body of scholarship that offers
+­legitimate criticisms of evidence-­based healthcare (EBHC)’s assumptions
+and core approaches. There is also a somewhat larger body of misinformed
+critique, and a grey zone of ‘anti-­EBHC’ writing that contains more than a
+grain of truth but is itself one-­sided and poorly argued. This chapter seeks to
+set out the criticisms that are fair and reasonable, and point the interested
+reader towards more in-­depth arguments.
+This chapter draws on a number of sources, including a book by
+Timmermans and Berg  [1] called The Gold Standard: The challenge of
+evidence-­based medicine and standardization in health care; a paper by
+Timmermans and Mauck  [2] on the promises and pitfalls of EBM; Ben
+Goldacre’s book Bad Pharma  [3] and a paper written by Trisha and col-
+leagues, called ‘Evidence based medicine –­ a movement in crisis?’ [4]. That
+paper was published in the BMJ in 2014 and has so far been cited almost 2000
+times, which suggests that a lot of people are interested in the flaws of EBHC
+as well as its benefits. However, it is also worth pointing out that soon after
+Trisha published the paper examining some of the flaws of EBHC, she devel-
+oped a potentially life-­threatening cancer and was treated (with surgery,
+chemotherapy and something called molecular targeted therapy) in accord-
+ance with the results of randomised controlled trials (RCTs), meta-­analyses
+and clinical practice guidelines. She’s now approaching 10 years from being
+declared cancer free. So while EBHC isn’t perfect, Trisha’s the first to admit
+that she owes her life to it.
+The first thing we need to get clear is the distinction between EBHC when
+it is practised badly (this section) and EBHC when it is practised well (next
+
+294  How to read a paper
+Chapter 20
+section). As a starter for this section, we reproduce two paragraphs from the
+preface to this book, written for the first edition way back in 1995 and still
+more or less unchanged in this seventh edition:
+Many of the descriptions given by cynics of what evidence-­based medicine
+is (the glorification of things that can be measured without regard for the
+usefulness or accuracy of what is measured, the uncritical acceptance of
+published numerical data, the preparation of all-­encompassing guidelines
+by self-­appointed ‘experts’ who are out of touch with real medicine, the
+debasement of clinical freedom through the imposition of rigid and
+dogmatic clinical protocols, and the over-­reliance on simplistic,
+inappropriate, and often incorrect economic analyses) are actually
+criticisms of what the evidence-­based medicine movement is fighting
+against, rather than of what it represents.
+Do not, however, think of me as an evangelist for the gospel according to
+evidence-­based medicine. I believe that the science of finding, evaluating
+and implementing the results of medical research can, and often does,
+make patient care more objective, more logical, and more cost-­effective.
+If I didn’t believe that, I wouldn’t spend so much of my time teaching it
+and trying, as a general practitioner, to practise it. Nevertheless, I believe
+that when applied in a vacuum (that is, in the absence of common sense
+and without regard to the individual circumstances and priorities of the
+person being offered treatment or to the complex nature of clinical
+practice and policymaking), ‘evidence-­based’ decision-­making is
+a reductionist process with a real potential for harm.
+Let’s unpack these issues further. What does ‘EBHC practised badly’ look
+like? Trisha once gave a lecture called ‘Is evidence-­based medicine bro-
+ken?’  on  the difference between ‘real’ and ‘rubbish’ EBHC (you can see it
+on 
+YouTube 
+if
+you’re
+interested:
+https://www.youtube.com/
+watch?v=qYvdhA697jI&t=203s). ‘Rubbish EBHC’ is EBHC practised badly.
+What do we mean by that?
+First, rubbish EBHC cites numbers derived from population studies but
+asks no upstream questions about where those numbers (or studies) came
+from. If you have spent time on the wards or in general practice, you will
+know the type of person who tends to do this: a fast-­talking, technically adept
+individual who appears to know the literature and how to access it (perhaps
+via applications on their state-­of-­the-­art tablet computer) and who always
+seems to have a number needed to treat or odds ratio at their fingertips. But
+the fast talker is less skilled at justifying why this set of ‘evidence-­based’
+­figures should be privileged over some other set of figures. Their evidence,
+
+Criticisms of evidence-­based healthcare  295
+Chapter 20
+for example, may come from a single trial rather than a high-­quality and
+recent meta-­analysis of all available trials. Self-­appointed EBHC ‘experts’
+tend to be unreflective (i.e. they don’t spend much time thinking deeply
+about things) and they rarely engage critically with the numbers they are cit-
+ing. They may not, for example, have engaged with the arguments about sur-
+rogate endpoints we set out in Chapter 6.
+Rubbish EBHC considers the world of published evidence to equate to the
+world of patient need. Hence, it commits two fallacies: it assumes that if (say)
+an RCT exists that tested a treatment for a ‘disease’, that disease is necessarily
+a real medical problem requiring treatment; and it also assumes that if ‘meth-
+odologically robust’ evidence does not exist on a topic, that topic is unimpor-
+tant. This leads to a significant bias. The evidence base will accumulate in
+conditions that offer the promise of profit to the pharmaceutical and medical
+device industries, such as the detection, monitoring and management of cho-
+lesterol level (a risk factor for cardiovascular disease) [6], the development
+and testing of new drug entities for diabetes [7] or the creation and treatment
+of non-­diseases such as ‘female hypoactive sexual desire’ [8]). Evidence will
+also accumulate in conditions that government chooses to recognise and pri-
+oritise for publicly funded research, but it will fail to accumulate (or will
+accumulate much more slowly) in Cinderella conditions that industry and/or
+government deem unimportant, hard to classify or ‘non-­medical’. One exam-
+ple is the paucity of trials which addressed the question ‘What is the impact
+of giving disadvantaged children a free meal at school?’ [9]. On the one hand,
+perhaps we don’t need too many studies asking whether it’s a good idea to
+feed starving children. But on the other hand, some governments have been
+slow to support school feeding programmes because of an alleged lack of
+evidence!
+Rubbish EBHC has little regard for the patient perspective and fails to
+acknowledge the significance of clinical judgement. As we pointed out in
+Chapter 16, the ‘best’ treatment is not necessarily the one shown to be most
+efficacious in RCTs but the one that fits a particular set of individual circum-
+stances and aligns with the patient’s preferences and priorities.
+Finally, rubbish EBHC draws on rubbish research; for example, research
+that has used weak sampling strategies, unjustified sample sizes, inappropri-
+ate comparators, statistical trick-­cycling and so on. Chapter 6 set out some
+specific ways in which research (and the way it is presented) can mislead.
+While people behaving in this way will often claim to be members of the
+EBHC community (e.g. their papers may have ‘evidence-­based’ in the title),
+the more scholarly members of that community would strongly dispute such
+claims. Indeed, in our ‘movement in crisis’ paper, we gave examples of how
+the pharmaceutical industry has learnt to ‘game’ the quality standards and
+risk-­of-­bias tools beloved of the EBHC movement [5].
+
+296  How to read a paper
+Chapter 20
+What’s wrong with evidence-­based healthcare when it’s
+done well?
+While we worry as clinicians about EBHC done badly, EBHC also has some
+important limitations even when done well. This is because there are good
+philosophical reasons why EBHC will never be the fount of all knowledge.
+A significant criticism of EBHC, highlighted by Timmermans and col-
+leagues [2,3], is the extent to which EBHC is a formalised method for impos-
+ing an unjustifiable degree of standardisation and control over clinical
+practice. These authors argue that in the modern clinical world, EBHC can
+be more or less equated with the production and implementation of clinical
+practice guidelines. ‘Yet’, argue Timmermans and Berg [2, p. 3]:
+such evidence is only rarely available to cover all the decision moments of
+a guideline. To fill in the blanks and to interpret conflicting statements
+that might exist in the literature, additional, less objective steps [such as
+consensus methods] are necessary to create a guideline [2].
+It is for this reason that we have included a new chapter on consensus meth-
+ods in this edition of the book (Chapter 19).
+Because of these (sometimes subtle) gaps in the research base, Timmermans
+and Berg contend that an ‘evidence-­based’ guideline is usually not nearly as
+evidence-­based as it appears to be. But the formalisation of the evidence into
+guidelines, which may then become ossified in protocols or computerised
+decision support programmes, lends an unjustified level of significance –­
+and sometimes coercion  –­ to the guideline. The rough edges are sanded
+down, the holes are filled in and the resulting recommendations start to
+acquire biblical significance!
+One nasty side effect of this ossification is that yesterday’s best evidence
+drags down today’s guidelines and clinical pathways. An example is the lower-
+ing of blood glucose in type 2 diabetes. For many years, the ‘evidence-­based’
+assumption was that the more intensively a person’s blood glucose was con-
+trolled, the better the outcomes would be. But more recently, a large meta-­
+analysis showed that intensive glucose control had no benefit over moderate
+control but was associated with a two-­fold increase in the incidence of severe
+hypoglycaemia [10]. Yet for some years after it was published, UK general prac-
+titioners were still being performance managed through a scheme called the
+Quality and Outcomes Framework (QOF) to strive for intensive glucose control
+after the publication of that meta-­analysis had shown an adverse benefit–­harm
+ratio [11]. This is because it takes time for practice and policy to catch up with
+the evidence, but the existence of the QOF, introduced to make care more
+evidence-­based, actually had the effect of making it less evidence-­based!
+
+Criticisms of evidence-­based healthcare  297
+Chapter 20
+Perhaps the most powerful criticism of EBHC is that, if over-­assiduously
+applied, it dismisses the patient’s own perspective on the illness in favour of
+an average effect on a population sample or a column of quality-­adjusted life-­
+years (see Chapter 11) calculated by a medical statistician. Some writers on
+EBHC are enthusiastic about using a decision-­tree approach to incorporate
+the patient’s perspective into an evidence-­based treatment choice. In prac-
+tice, this often proves impossible because, as we pointed out in Chapter 16,
+patients’ experiences are complex stories that refuse to be reduced to a tree of
+yes/no (or ‘therapy on, therapy off’) decisions.
+The (effective) imposition of standardised care reduces the clinician’s abil-
+ity to respond to the idiosyncratic, here-­and-­now issues emerging in a par-
+ticular consultation. The very core of the EBHC approach is to use a
+population average (or more accurately, an average from a sample that is
+hopefully representative of the population) to inform decision-­making for
+that patient. But as many others before me have pointed out, a patient is not
+a mean or a median but an individual, whose illness inevitably has unique
+and unclassifiable features. Not only does over-­standardisation make the care
+offered less aligned to individual needs, it also de-­skills practitioners so that
+they lose the ability to customise and personalise care (or, in the case of
+recently trained clinicians, fails to gain that ability in the first place).
+As Spence [12] put it:
+Evidence engenders a sense of absolutism, but absolutism is to be feared
+absolutely. “I can’t go against the evidence” has produced our reduction-
+ist flowchart medicine, with thoughtless polypharmacy, especially in
+populations with comorbidity. Many thousands of people die directly
+from adverse drug reactions as a result.
+Here is another example. Trisha recently undertook some research that
+required her to spend a long period of time watching junior doctors in an
+emergency department. She discovered that whenever a child was seen with
+an injury, the junior doctor completed a set of questions on the electronic
+patient’s record. These questions were based on an evidence-­based guideline
+to rule out non-­accidental injury. But because the young doctors filled these
+boxes for every child, it seemed to her that the ‘hunch’ that they might have
+had in the case of any particular child was absent. This standardised approach
+contrasted to Trisha’s own junior doctor days 30 years ago, when there were
+no guidelines but doctors spent quite a bit of time playing and honing their
+hunches.
+Another concern about ‘EBHC done well’ is the sheer volume of evidence-­
+based guidance and advice that now exists. As we describe in Chapter 10,
+even 20 years ago, the guidelines needed to manage the handful of patients
+
+298  How to read a paper
+Chapter 20
+seen on a typical 24-­hour acute take ran to over 3000 pages and would have
+required over a week of reading by a clinician [13]. And that doesn’t include
+point-­of-­care prompting for other evidence-­based interventions (e.g. risk
+factor management) in patients seen in a non-­acute setting. For a time,
+whenever a general practitioner saw a patient of between 16 and 25 years, a
+pop-­up prompt would remind them to ‘offer chlamydia screening’. Such
+advice may, on one level, be ‘evidence based’, but it takes no account of the
+interactional dynamics of abruptly introducing the possibility of a sexually
+transmitted infection when the patient has attended for something else.
+Qualitative research has shown how disruptive such electronic prompts are
+to the dynamic of the clinician–­patient consultation, whatever the clinical
+indication [14].
+A more philosophical criticism of EBHC is that it is predicated on a
+simplistic and naïve version of what knowledge is. The assumption is that
+knowledge can be equated with ‘facts’ derived from research studies that can
+be formalised into guidelines and ‘translated’ (i.e. implemented by
+practitioners and policymakers). But as Trisha has argued elsewhere,
+knowledge is a complex and uncertain beast [15]. For one thing, only some
+knowledge can be thought of as something an individual can know as a ‘fact’;
+there is another level of knowledge that is collective –­ that is, socially shared
+and organisationally embedded [16]. As Tsoukas and Vladimirou [17] put it:
+Knowledge is a flux mix of framed experiences, values, contextual
+information and expert insight that provides a framework for evaluating
+and incorporating new experiences and information. It originates and is
+applied in the minds of knowers. In organizations, it often becomes
+embedded not only in documents or repositories but also in organizational
+routines, processes, practices, and norms.
+Gabbay and May [18] illustrated this collective element of knowledge in
+their study of clinical mindlines. While these researchers, who watched GPs
+in action for several months, never observed the doctors consulting guide-
+lines directly, they did observe them discussing and negotiating these guide-
+lines among themselves and also acting in a way that showed they had
+somehow absorbed and come to embody the key components of many
+evidence-­based guidelines ‘by osmosis’. These collectively embodied, socially
+shared elements of guidelines are what Gabbay and May called mindlines.
+Facts held by individuals (e.g. a research finding that one person has dis-
+covered on a thorough literature search) may become collectivised through a
+variety of mechanisms, including efforts to make it relevant to colleagues
+(timely, salient, actionable), legitimate (credible, authoritative, reasonable)
+and accessible (available, understandable, assimilable) and to take account of
+
+Criticisms of evidence-­based healthcare  299
+Chapter 20
+the points of departure (assumptions, world views, priorities) of a particular
+audience.
+These mechanisms reflect a body of research on the philosophy of
+­knowledge –­ a major topic that is beyond the scope of this book. The key
+point here is that to present EBHC purely as the sequence of individual tasks
+set out in earlier chapters is over-­simplistic. If you are comfortable with the
+basics of EBHC, you may wish to pursue the literature on these wider dimen-
+sions of knowledge [15–­21].
+Why is ‘evidence-­based policymaking’ so hard to achieve?
+For some people, the main criticism of EBHC is that it fails to get evidence
+simply and logically into policy. And the reason why policies don’t flow sim-
+ply and logically from research evidence is that there are so many other fac-
+tors involved.
+Take the question of publicly funded treatments for infertility, for example.
+You can produce a stack of evidence as high as a house to demonstrate that
+intervention X leads to a take-­home baby rate of Y% in women with charac-
+teristics (such as age or comorbidity) Z, but that won’t take the heat out of the
+decision to sanction infertility treatment from a limited health care budget.
+To use a real example from a few years ago, local policymakers operating with
+a finite budget had to balance this decision against competing options (out-
+reach support for first episode of psychosis, for example, or a community-­
+based diabetes specialist nurse for epilepsy). It wasn’t that the members of the
+policy forum ignored the evidence –­ they had plenty –­ it was that values,
+rather than evidence, were what the final decision hung on. And as many
+have pointed out, policymaking is as much about the struggle to resolve con-
+flicts of values in particular local or national contexts as it is about getting
+evidence into practice [22].
+In other words, the policymaking process cannot be considered as a
+‘macro’ version of the sequence depicted in section 1.1 (‘convert our informa-
+tion needs into answerable questions . . .’ etc.). Like other processes that fall
+under the heading ‘politics’ (with a small ‘p’), policymaking is fundamentally
+about persuading one’s fellow decision-­makers of the superiority of one
+course of action over another. This model of the policymaking process is
+strongly supported by research studies, which suggest that at its heart lies
+unpredictability, ambiguity, and the possibility of alternative interpretations
+of the ‘evidence’ [22–­24].
+The quest to make policymaking ‘fully evidence based’ may actually not be
+a desirable goal, as this benchmark arguably devalues democratic debate
+about the ethical and moral issues faced in policy choices. A mantra used in
+many political manifestos claims that ‘what matters is what works’. But what
+
+300  How to read a paper
+Chapter 20
+matters, surely, is not just what ‘works’, but what is appropriate in the circum-
+stances, and what is agreed by society to be the overall desirable goal.
+Deborah Stone, in her book Policy Paradox, argues that much of the policy
+process involves debates about values masquerading as debates about facts
+and data. In her words:
+The essence of policymaking in political communities [is] the struggle
+over ideas. Ideas are at the centre of all political conflict . . . Each idea is
+an argument, or more accurately, a collection of arguments in favour of
+different ways of seeing the world [23].
+One of the most useful theoretical papers on the use of evidence in
+healthcare policymaking is by Dobrow and colleagues [24]. They distin-
+guish the philosophical–­normative orientation (that there is an objective
+reality to be discovered and that a piece of ‘evidence’ can be deemed ‘valid’
+and ‘reliable’ independent of the context in which it is to be used) from the
+practical–­operational orientation, in which evidence is defined in relation
+to a specific decision-­making context, is never static, and is characterised by
+emergence, ambiguity and incompleteness. From a practical–­operational
+standpoint, research evidence is based on designs (such as randomised tri-
+als) that explicitly strip the study of contextual ‘contaminants’ and which
+therefore ignore the multiple, complex and interacting determinants of
+health. It follows that a complex intervention that ‘works’ in one setting at
+one time will not necessarily ‘work’ in a different setting at a different time,
+and one that proves ‘cost-­effective’ in one setting will not necessarily provide
+value for money in a different setting. Many of the arguments raised about
+EBHC in recent years have addressed precisely this controversy about the
+nature of knowledge.
+Questioning the nature of evidence –­ and indeed, questioning evidential
+knowledge itself –­ is a somewhat scary place to end a basic introductory text-
+book on EBHC, because most of the previous chapters in this book assume
+what Dobrow would call a philosophical–­normative orientation. Here’s
+some advice: if you are a humble student or clinician trying to pass your
+exams or do a better job at the bedside of individual patients, and if you feel
+thrown by the uncertainties we’ve raised in this final section, you can prob-
+ably safely ignore them until you’re actively involved in policymaking your-
+self. But if your career is at the stage when you’re already sitting on
+decision-­making bodies and trying to work out the answer to the question
+posed in the title to this section, we suggest you explore some of the papers
+and books referenced below. Do watch for the next generation of EBHC
+research, which increasingly addresses the fuzzier and more contestable
+aspects of this important topic.
+
+Criticisms of evidence-­based healthcare  301
+Chapter 20
+Exercises based on this chapter
+1. Take a look at these papers arguing that evidence-­based medicine/­
+healthcare is ‘too simplistic’: Fernandez et al. [25], ‘too utilitarian’ Anjum
+et al. [26] and ‘doesn’t answer the question about the individual patient’
+Horwitz et al. [27].
+2. Read the paper by Te Meerman et al. [28] on how the disease of attention
+deficit hyperactivity disorder is ‘constructed’ differently by different
+scholars and clinicians. What are the implications for the evidence base on
+this condition?
+3. Now look at this paper published by two of the founding fathers (sic) of
+evidence-­based medicine: Djulbegovic and Guyatt  [29], and this one,
+Ioannidis [30], published by a epidemiologist scholar who likes to play
+devil’s advocate. Both are arguing that the advantages of EBHC outweigh
+the downsides. To what extent do you think these writers have engaged
+with the philosophical criticisms of EBHC rather than simply reiterating
+its well-­rehearsed strengths?
+References
+1. Timmermans S, Berg M. The Gold Standard: The challenge of evidence-­based medi-
+cine and standardization in health care. Philadelphia, PA: Temple University Press;
+2003.
+2. Timmermans S, Mauck A. The promises and pitfalls of evidence-­based medicine.
+Health Affairs 2005; 24): 18–­28.
+3. Goldacre B. Bad Pharma: How drug companies mislead doctors and harm patients.
+London: Fourth Estate; 2013.
+4. Greenhalgh T, Howick J, Maskrey N. Evidence based medicine: a movement in
+crisis? BMJ 2014; 348: g3725.
+5. Jauho M. Patients-­in-­waiting or chronically healthy individuals? People with
+­elevated cholesterol talk about risk. Sociology of Health and Illness 2019;
+41: 867–­81.
+6. Hunt LM, Arndt EA, Bell HS, Howard HA. Are corporations re-­defining illness
+and health? The diabetes epidemic, goal numbers, and blockbuster drugs. Journal
+of Bioethical Inquiry 2021; 18: 477–­97.
+7. Kleinplatz PJ. History of the treatment of female sexual dysfunction (s). Annual
+Review of Clinical Psychology 2018; 14: 29–­54.
+8. Lugtenberg M, Burgers JS, Clancy C, et al. Current guidelines have limited applica-
+bility to patients with comorbid conditions: a systematic analysis of evidence-­based
+guidelines. PloS One 2011; 6: e25987.
+9. Kristjansson E, Osman M, Dignam M, et al. School feeding programs for improv-
+ing the physical and psychological health of school children experiencing socioec-
+onomic disadvantage. Cochrane Database of Systematic Reviews 2022; 2022(8):
+CD014794.
+
+302  How to read a paper
+Chapter 20
+10. Boussageon R, Bejan-­Angoulvant T, Saadatian-­Elahi M, et al. Effect of intensive
+glucose lowering treatment on all cause mortality, cardiovascular death, and
+microvascular events in type 2 diabetes: meta-­analysis of randomised controlled
+trials. BMJ 2011; 343: d4169.
+11. Calvert M, Shankar A, McManus RJ, et al. Effect of the quality and outcomes
+framework on diabetes care in the United Kingdom: retrospective cohort study.
+BMJ 2009; 338: b1870.
+12. Spence D. Why evidence is bad for your health. BMJ 2010; 341: c6368.
+13. Allen D, Harkins K. Too much guidance? Lancet 2005; 365: 1768.
+14. Swinglehurst D, Greenhalgh T, Roberts C. Computer templates in chronic disease
+management: ethnographic case study in general practice. BMJ Open 2012;
+2: e001754.
+15. Greenhalgh T. What is this knowledge that we seek to ‘exchange’? Milbank
+Quarterly 2010; 88: 492–­9.
+16. Contandriopoulos D, Lemire M, DENIS JL, et al. Knowledge exchange processes
+in organizations and policy arenas: a narrative systematic review of the literature.
+Milbank Quarterly 2010; 88: 444–­83.
+17. Tsoukas H, Vladimirou E. What is organizational knowledge? Journal of
+Management Studies 2001; 38: 973–­3.
+18. Gabbay J, May Al. Evidence based guidelines or collectively constructed “mind-
+lines?” Ethnographic study of knowledge management in primary care. BMJ
+2004; 329: 1013.
+19. Greenhalgh T, Wieringa S. Is it time to drop the ‘knowledge translation’ meta-
+phor? A critical literature review. Journal of the Royal Society of Medicine 2011;
+104: 501–­9.
+20. Wieringa S, Engebretsen E, Heggen K, Greenhalgh T. Has evidence-­based medi-
+cine ever been modern? A Latour-­inspired understanding of a changing EBM.
+Journal of Evaluation in Clinical Practice 2017; 23: 964–­70.
+21. Wieringa S, Engebretsen E, Heggen K, Greenhalgh T. Rethinking bias and truth
+in evidence-­based health care. Journal of Evaluation in Clinical Practice 2018;
+24: 930–­8.
+22. Greenhalgh T, Russell J. Evidence-­based policymaking: a critique. Perspectives in
+Biology and Medicine 2009; 52: 304–­18.
+23. Stone DA. Policy Paradox:The art of political decision making. New York:, NY:
+Norton; 1997.
+24. Dobrow MJ, Goel V, Upshur R. Evidence-­based health policy: context and utilisa-
+tion. Social Science and Medicine 2004; 58: 207–­17.
+25. Fernandez A, Sturmberg J, Lukersmith S, et al. Evidence-­based medicine: is it a
+bridge too far? Health Research Policy and Systems 2015; 13: 66.
+26. Anjum RL, Mumford SD. A philosophical argument against evidence-­based
+­policy. Journal of Evaluation in Clinical Practice 2017; 23: 1045–­50.
+27. Horwitz RI, Hayes-­Conroy A, Caricchio R, Singer BH. From evidence based
+medicine to medicine based evidence. American Journal of Medicine 2017;
+130: 1246–­50.
+
+Criticisms of evidence-­based healthcare  303
+Chapter 20
+28. Te Meerman S, Freedman JE, Batstra L. ADHD and reification: Four ways a psy-
+chiatric construct is portrayed as a disease. Frontiers in Psychiatry 2022; 13: 2713.
+29. Djulbegovic B, Guyatt GH. Progress in evidence-based medicine: a quarter cen-
+tury on. Lancet 2017; 390: 415–23.
+30. Ioannidis JP. Hijacked evidence-­based medicine: stay the course and throw the
+pirates overboard. Journal of Clinical Epidemiology 2017; 84: 11–­13.
+
+How to Read a Paper: The Basics of Evidence-Based Healthcare, Seventh Edition.
+Trisha Greenhalgh and Paul Dijkstra.
+© 2025 John Wiley & Sons Ltd. Published 2025 by John Wiley & Sons Ltd.
+Appendix 1
+Unless otherwise stated, these checklists can be applied to randomised ­controlled
+trials, other controlled clinical trials, cohort studies, case–­control studies or any
+other research evidence.
+Is my practice evidence-­based? A context-­sensitive
+checklist for individual clinical encounters (see
+Chapter 1)
+1. Have I identified and prioritised the clinical, psychological, social and
+other factor(s) taking into account the patient’s perspective?
+2. Have I performed a sufficiently competent and complete examination to
+establish the likelihood of competing diagnoses?
+3. Have I considered additional issues and risk factors that may need
+opportunistic attention?
+4. Have I, where necessary, sought evidence (from systematic reviews, guide-
+lines, clinical trials and other sources) pertaining to the problems?
+5. Have I assessed and taken into account the completeness, quality and
+strength of the evidence?
+6. Have I applied valid and relevant evidence to this particular set of
+problems in a way that is both scientifically justified and intuitively
+sensible?
+7. Have I presented the pros and cons of different options to the patient in a
+way they can understand, and incorporated the patient’s preferences into
+the final recommendation?
+8. Have I arranged review, recall, referral or other further care as necessary?
+Checklists for finding,
+appraising and implementing
+evidence
+
+Appendix 1  305
+Appendix 1
+Checklist for searching (see Chapter 2)
+1. Decide on the purpose of your search: browsing, seeking an answer to a
+clinical question or a comprehensive review (e.g. prior to undertaking a
+piece of research) and design your search strategy accordingly (see
+­section ‘What are you looking for?’).
+2.  Go for the highest level of evidence you can (see section ‘Levels upon levels
+of evidence’). For example, high-­quality synthesised sources (e.g. system-
+atic reviews and evidence-­based summaries and syntheses such as Clinical
+Evidence or NICE guidelines; see section ‘Synthesised sources: systems,
+summaries and syntheses’) represent a very high level of evidence.
+3.  For keeping abreast of new developments, use synopses such as POEMS
+(‘patient-­oriented evidence that matters’), ACP Journal Club or Evidence-
+­Based Medicine journal (see section ‘Pre-appraised sources: synopses of
+systematic reviews and primary studies’).
+4.  Make yourself familiar with the specialised resources in your own field
+and use these routinely (see section ‘Specialised resources’).
+5.  When searching the PubMed database for primary research, you will
+greatly increase the efficiency of your search if you do two broad searches
+and then combine them, or if you use tools such as the ‘limit set’ or ‘clinical
+queries’ function (see section ‘Primary studies: tackling the jungle’).
+6.  A very powerful way of identifying recent publications on a topic is to
+‘citation chain’ an older paper (i.e. use a special electronic database to
+find which later papers have cited the older paper; see section ‘Primary
+studies: tackling the jungle’).
+7.  Federated search engines such as TRIP search multiple resources simul-
+taneously and are free (see section ‘One-­stop shopping: federated search
+engines’).
+8.  Experiment with artificial intelligence search tools such as Scite, but
+check the findings carefully (see section ‘Using artificial intelligence to
+search the literature’).
+9.  Human sources (expert librarians, experts in the field) are an important
+component of a thorough search (see section ‘Asking for help and asking
+around’).
+10.  To improve your skill and confidence in searching, try an online self-­
+study course (see section ‘Online tutorials for effective searching’).
+Checklist to determine what a paper is about
+(see Chapter 3)
+1. Why was the study performed (what clinical question did it address)?
+2. What type of study was performed?
+
+306  Appendix 1
+Appendix 1
+•• Primary research (experiment, randomised controlled trial, other con-
+trolled clinical trial, cohort study, case–­control study, cross-­sectional
+survey, longitudinal survey, case report or case series)?
+•• Secondary research (simple overview, systematic review, meta-­analysis,
+decision analysis, guideline development, economic analysis)?
+3. Was the study design appropriate to the broad field of research
+addressed (therapy, diagnosis, screening, prognosis, causation)?
+4. Did the study meet expected standards of ethics and governance?
+Checklist for the methods section of a paper
+(see Chapter 4)
+1. Was the study original?
+2. Who is the study about?
+•• How were participants recruited?
+•• Who was included in, and who was excluded from, the study?
+•• Were the participants studied in ‘real-­life’ circumstances?
+3. Was the design of the study sensible?
+•• What intervention or other manoeuvre was being considered?
+•• What outcome(s) were measured, and how?
+4. Was the study adequately controlled?
+•• If a randomised controlled trial, was randomisation truly random?
+•• If a cohort, case–­control or other non-­randomised comparative study,
+were the controls appropriate?
+•• Were the groups comparable in all important aspects except for the
+variable being studied?
+•• Was assessment of outcome (or, in a case–­control study, allocation of
+caseness) ‘blind’?
+5. Was the study large enough, and continued for long enough, and
+was follow-­up complete enough, to make the results credible?
+Checklist for the statistical aspects of a paper
+(see Chapter 5)
+1. Have the authors set the scene correctly?
+•• Have they determined whether the study arms are comparable and, if
+necessary, adjusted for baseline differences?
+•• What sort of data have they produced and have they used appropriate
+statistical tests?
+•• If the statistical tests in the paper are obscure, why have the authors
+chosen to use them?
+•• Have the data been analysed according to the original study protocol?
+
+Appendix 1  307
+Appendix 1
+2. Paired data, tails and outliers:
+•• Were paired tests performed on paired data?
+•• Was a two-­tailed test performed whenever the effect of an intervention
+could conceivably be a negative one?
+•• Were outliers analysed with both common sense and appropriate statis-
+tical adjustments?
+3. Correlation, regression and causation:
+•• Has correlation been distinguished from regression and has the correlation
+coefficient (‘r-­value’) been calculated and interpreted correctly?
+•• Have assumptions been made about the nature and direction of
+causality?
+4. Probability and confidence:
+•• Have ‘p-­values’ been calculated and interpreted appropriately?
+•• Have confidence intervals been calculated and do the authors’ conclu-
+sions reflect them?
+5. Have the authors expressed their results in terms of the likely harm or
+benefit that an individual patient can expect, such as:
+•• relative risk reduction?
+•• absolute risk reduction?
+•• number needed to treat?
+Checklist for material provided by a pharmaceutical
+company representative (see Chapter 6)
+See particularly Table  6.1 for questions on randomised trials based on the
+CONSORT statement.
+1. Does this material cover a subject that is clinically important in my
+practice?
+2. Has this material been published in independent peer-­reviewed journals?
+Has any significant evidence been omitted from this presentation or with-
+held from publication?
+3. Does the material include high-­level evidence such as systematic reviews,
+meta-­analyses or double-­blind randomised controlled trials against the
+drug’s closest competitor given at optimal dosage?
+4. Have the trials or reviews addressed a clearly focused, important and
+answerable clinical question that reflects a problem of relevance to
+patients? Do they provide evidence on safety, tolerability, efficacy and
+price?
+5. Has each trial or meta-­analysis defined the condition to be treated, the
+patients to be included, the interventions to be compared and the out-
+comes to be examined?
+
+308  Appendix 1
+Appendix 1
+6. Does the material provide direct evidence that the drug will help my
+patients live a longer, healthier, more productive and symptom-­free life?
+7. If a surrogate outcome measure has been used, what is the evidence that it
+is reliable, reproducible, sensitive, specific, a true predictor of disease and
+rapidly reflects the response to therapy?
+8. Do trial results indicate whether (and how) the effectiveness of the treatments
+differed and whether there was a difference in the type or frequency of
+adverse reactions? Are the results expressed in terms of numbers needed to
+treat, and are they clinically as well as statistically significant?
+9. If large amounts of material have been provided by the representative,
+which three papers provide the strongest evidence for the company’s
+claims?
+Checklist for a paper describing a study of a complex
+intervention (see Chapter 7)
+1.  What is the problem for which this complex intervention is seen as a
+possible solution?
+2.  What was done in the developmental phase of the research to inform the
+design of the complex intervention?
+3.  What were the core and non-­core components of the intervention?
+4.  What was the theoretical mechanism of action of the intervention?
+5.  What outcome measures were used and were they sensible?
+6.  What were the findings?
+7.  What process evaluation was performed and what were the key findings
+from it?
+8.  If the findings were negative, to what extent can this be explained
+by  implementation failure and/or inadequate optimisation of the
+intervention?
+9.  If the findings varied across different subgroups, to what extent have the
+authors explained this by refining their theory of change?
+10.  What further research do the authors believe is needed and is this
+justified?
+Checklist for a paper that claims to validate a diagnostic
+or screening test (see Chapter 8)
+1. Is this test potentially relevant to my practice?
+2. Has the test been compared with a true gold standard?
+3. Did this validation study include an appropriate spectrum of
+participants?
+4. Has workup bias been avoided?
+
+Appendix 1  309
+Appendix 1
+5. Has observer bias been avoided?
+6.  Was the test shown to be reproducible both within and between
+observers?
+7.  What are the features of the test as derived from this validation study?
+8.  Were confidence intervals given for sensitivity, specificity and other fea-
+tures of the test?
+9.  Has a sensible ‘normal range’ been derived from these results?
+10.  Has this test been placed in the context of other potential tests in the
+diagnostic sequence for the condition?
+Checklist for a systematic review or meta-­analysis
+(see Chapter 9)
+1. Did the review address an important clinical question?
+2. Was a thorough search carried out of the appropriate database(s) and were
+other potentially important sources explored?
+3. Was methodological quality (especially factors that might predis-
+pose to bias) assessed and the trials weighted accordingly?
+4. How sensitive are the results to the way the review has been performed?
+5. Have the numerical results been interpreted with common sense and due
+regard to the broader aspects of the problem?
+Checklist for a set of clinical guidelines (see Chapter 10)
+1. Did the preparation and publication of these guidelines involve a signifi-
+cant conflict of interest?
+2. Are the guidelines concerned with an appropriate topic and do they state
+clearly the goal of ideal treatment in terms of health and/or cost
+outcome?
+3. Was a specialist in the methodology of secondary research (e.g. meta-­
+analyst) involved?
+4. Have all the relevant data been scrutinised and are guidelines’ con-
+clusions in keeping with the data?
+5. Are the guidelines valid and reliable?
+6. Are they clinically relevant, comprehensive and flexible?
+7. Do they take into account what is acceptable to, affordable by, and practi-
+cally possible for patients?
+8. Do they take account of the realities of clinical practice in a particular
+locality (e.g. availability of particular services or drugs, affordability of
+interventions, presence of trained staff)?
+9. Do they include recommendations for their own dissemination, imple-
+mentation and periodic review?
+
+310  Appendix 1
+Appendix 1
+Checklist for an economic analysis (see Chapter 11)
+1.  Is the analysis based on a study that answers a clearly defined clinical
+question about an economically important issue?
+2.  From whose viewpoint are costs and benefits being considered?
+3.  Have the interventions being compared been shown to be clinically
+effective?
+4.  Are the interventions sensible and workable in the settings where they are
+likely to be applied?
+5.  Which method of economic analysis was used, and was this appropriate?
+•• if the interventions produced identical outcomes ⇒ cost-­minimisation
+analysis
+•• if the important outcome is unidimensional ⇒ cost-­effectiveness
+analysis
+•• if the important outcome is multidimensional ⇒ cost-­utility analysis
+•• if the cost–­benefit equation for this condition needs to be compared with
+cost–­benefit equations for different conditions ⇒ cost-­benefit analysis
+•• if a cost–­benefit analysis would otherwise be appropriate but the pref-
+erence values given to different health states are disputed or likely to
+change ⇒ cost-­consequences analysis.
+6.  How were costs and benefits measured?
+7.  Were incremental, rather than absolute, benefits compared?
+8.  Was health status in the ‘here and now’ given precedence over health
+status in the distant future?
+9.  Was a sensitivity analysis performed?
+10.  Were ‘bottom-­line’ aggregate scores overused?
+Checklist for a qualitative research paper (see
+Chapter 12)
+1. Did the article describe an important clinical issue addressed via a clearly
+formulated question?
+2. Was a qualitative approach appropriate?
+3. How were: (i) the setting, and (ii) the participants selected?
+4. What was the researcher’s perspective and has this been taken into account?
+5. What methods did the researcher use for collecting data and are these
+described in enough detail?
+6. What methods did the researcher use to analyse the data and what quality
+control measures were implemented?
+7. Are the results credible and, if so, are they clinically important?
+8. What conclusions were drawn and are they justified by the results?
+9. Are the findings of the study transferable to other clinical settings?
+
+Appendix 1  311
+Appendix 1
+Checklist for a paper describing questionnaire research
+(see Chapter 13)
+1.  What did the researchers want to find out and was a questionnaire the
+most appropriate research design?
+2.  If an ‘off the peg’ questionnaire (i.e. a previously published and vali-
+dated one) was available, did the researchers use it (and if not, why
+not)?
+3.  What claims have the researchers made about the validity of the
+questionnaire (its ability to measure what they want it to measure) and
+reliability (its ability to give consistent results across time and within/
+between researchers)? Are these claims justified?
+4.  Was the questionnaire appropriately structured and presented, and were
+the items worded appropriately for the sensitivity of the subject area and
+the health literacy of the respondents?
+5.  Were adequate instructions and explanations included?
+6.  Was the questionnaire adequately piloted and was the definitive version
+amended in the light of pilot results?
+7.  Was the sample of potential participants appropriately selected, large
+enough and representative enough?
+8.  How was the questionnaire distributed (e.g. by post, email, telephone)
+and administered (self-­completion, researcher-­assisted completion) and
+were these approaches appropriate?
+9.  Were the needs of particular subgroups taken into account in the design
+and administration of the questionnaire? For example, what was done to
+capture the perspective of illiterate respondents or those speaking a dif-
+ferent language from the researcher?
+10.  What was the response rate and why? If the response rate was low
+(<  70%), have the researchers shown that no systematic differences
+existed between responders and non-­responders?
+11.  What sort of analysis was carried out on the questionnaire data and was
+this appropriate? Is there any evidence of ‘data dredging’ (i.e. analyses
+that were not hypothesis driven)?
+12.  What were the results? Were they definitive (statistically significant),
+and were important negative and non-­significant results also
+reported?
+13.  Have qualitative data (e.g. free-­text responses) been adequately inter-
+preted (e.g. using an explicit theoretical framework)? Have quotes been
+used judiciously to illustrate more general findings rather than to add
+drama?
+14.  What do the results mean and have the researchers drawn an appropriate
+link between the data and their conclusions?
+
+312  Appendix 1
+Appendix 1
+Checklist for a paper describing a quality improvement
+study (see Chapter 14)
+1.  What was the context?
+2.  What was the aim of the study?
+3.  What was the mechanism by which the authors hoped to improve quality?
+4.  Was the intended quality improvement initiative evidence based?
+5.  How did the authors measure success and was this method reasonable?
+6.  How much detail was given on the change process and what insights can
+be gleaned from it?
+7.  What were the main findings?
+8.  What was the explanation for the success, failure or mixed fortunes of
+the initiative and was this reasonable?
+9.  In the light of the findings, what do the authors feel are the next steps in
+the quality improvement cycle locally?
+10.  What did the authors claim to be the generalisable lessons for other
+teams and was this assessment reasonable?
+Checklist for a paper describing a genetic association
+study (see Chapter 15)
+1.  What was the research question (and to what extent was it hypothesis driven)?
+2.  What was the population studied and was this appropriate? (Consider
+especially ethnic mix.)
+3.  Did the study follow established methodological quality criteria for an
+observational study (cohort or case–­control)?
+4.  Were the alleles of interest distributed as expected in the population (i.e.
+can you reasonably assume that inbreeding and migration had not biased
+the genetic sample)?
+5.  Were phenotypes defined precisely and using standardised criteria?
+6.  How technically robust was the genetic analysis?
+7.  Are the findings consistent with other studies?
+8.  How large and how precise are the associations?
+9.  Are the conclusions justified by the findings?
+10.  What (if any) are the implications for patient care in my practice?
+Checklist for involving patients in clinical decision-­
+making (see Chapter 16)
+1.  Am I familiar with patient-­reported outcome measures in my patient’s
+condition?
+2.  Am I familiar with relevant shared decision-­making tools (e.g. applica-
+tions, option grids) for this condition?
+
+Appendix 1  313
+Appendix 1
+3.  When selecting a shared decision-­making tool, have I taken account of
+quality features (e.g. does the tool take adequate account of):
+•• the condition the patient wants treating
+•• likely prognosis with and without treatment
+•• all relevant treatment and self-­management options (including doing
+nothing) and the outcome probabilities of each
+•• degree of uncertainty of the evidence
+•• diagrams and other visuals to help communicate
+•• a means of helping the patient clarify their preferences
+•• references and sources of further information
+•• possible
+conflicts
+of
+interest
+(e.g.
+offered
+by
+a
+drug
+manufacturer).
+4.  Do I have a good, democratic clinical relationship with this patient so
+they feel able to converse (and disagree with me if they wish to)?
+5.  Have I created the time, privacy and permissive atmosphere for shared
+decision-­making?
+6.  Have I portrayed equipoise where appropriate (e.g. when discussing
+active intervention versus non-­interventional options)?
+7.  Have I ascertained and taken account of how much the patient wants to
+be involved in this decision (and/or whether they would like a relative to
+help decide on their behalf)?
+8.  Have I adapted the information and/or the tool to suit the patient’s cul-
+tural background, educational level, health literacy and so on?
+9.  Have I explored the patient’s concerns and attitudes about potential
+outcomes?
+10.  Have I offered the option of going away to think about it and having
+another appointment?
+Checklist for a paper describing an artificial intelligence
+study (see Chapter 17)
+1. What is the intended use of the artificial intelligence (AI) system and who
+are the intended users? Based on this, is the AI system relevant to your
+patients and practice?
+2. Is it clear what type of AI study is reported in the paper?
+3. Who participated in the study (patients and users)?
+4. What AI system was used in this study?
+5. What are the clinical setting(s) and clinical workflow/pathway in which
+the AI system was evaluated?
+6.  Were possible errors, including algorithm and use errors, and malfunctions
+of the supporting software/hardware) defined, described and reported?
+Did the authors describe their approach to mitigate safety concerns or
+
+314  Appendix 1
+Appendix 1
+patient harm? Did the authors report and discuss any safety concerns or
+instances of harm?
+7.  How did the authors deal with human factors?
+8.  What is the approach to ethical use of the AI system?
+9.  Did the authors share the code and data used to train and validate their
+AI system?
+10.  What kind of collaborative model between authors was used to build
+the AI system?
+Checklist for a paper on mechanistic evidence
+(see Chapter 18)
+1. Have I understood what the term ‘mechanistic evidence’ means?
+2. What kind of mechanistic evidence is relevant to my chosen topic? This
+might be at any level from molecular to societal, including molecules,
+genes, drugs, receptors, immune responses (antibodies, cells), people’s
+thought processes or emotional reactions, cultural movements, laws, poli-
+cies or the entire economy.
+3. What is the quality and consistency of evidence supporting a causal
+mechanism?
+4. What is the quality and consistency of evidence refuting a causal
+mechanism?
+5. Overall, what is the level of mechanistic evidence (see Table 19.1)?
+6. How does the mechanistic evidence align with the randomised controlled
+trial evidence (if any exists)?
+7. What further studies, of what kind, are needed to strengthen the evidence
+base on causality in this topic?
+Checklist for a paper describing a consensus study
+(see Chapter 19)
+1. What is the consensus topic? Is this topic potentially important to my
+patients and my practice?
+2. Why is a consensus on the topic needed?
+3. Who directed the consensus exercise and were all [conflicts of] interest
+declared?
+4. Who was in the room and what kind of expertise did they have? Were
+patients included (if not, why not)?
+5. How did the consensus authors address equity, diversity and inclusion?
+6.  How did the experts work towards consensus (i.e. the method)?
+7.  Was a definition of consensus set before the start of the consensus
+exercise?
+
+Appendix 1  315
+Appendix 1
+8.  Did the researchers perform an appropriate analysis of all the panelist
+responses (quantitative and qualitative) and was this made available?
+9.  How did the researchers deal with dissent? Did they report it? Did they
+perform a proper dissent analysis?
+10.  Did the researchers produce a clear bottom line for decision-­makers
+and, if so, what was it?
+
+Appendix 2
+How to Read a Paper: The Basics of Evidence-Based Healthcare, Seventh Edition.
+Trisha Greenhalgh and Paul Dijkstra.
+© 2025 John Wiley & Sons Ltd. Published 2025 by John Wiley & Sons Ltd.
+Assessing the effects
+of an intervention
+Group
+Outcome event
+Total
+Yes
+No
+Control
+a
+b
+a + b
+Experimental
+c
+d
+c + d
+If outcome event is undesirable (e.g. death)
+Control event rate (CER) = risk of undesirable outcome in control group =
+a/(a + b)
+Experimental event rate (EER) = risk of undesirable outcome in experimental
+group = c/(c + d)
+Relative risk of undesirable event in experimental versus control group =
+EER/CER
+Absolute risk reduction in treated group (ARR) = CER − EER
+Number needed to treat = 1/ARR = 1/(CER − EER)
+If outcome event is desirable (e.g. cure)
+CER = risk of desirable outcome in control group = a/(a + b)
+EER = risk of desirable outcome in experimental group = c/(c + d)
+Relative benefit increase in treated versus control group = EER/CER
+Absolute benefit increase in treated versus control group = EER − CER
+Number needed to treat = 1/ARR = 1/(EER − CER)
+Acknowledgement
+Thanks to Paul Glasziou from the Oxford Centre for Evidence-­Based
+Medicine for clarification on these concepts.
+
+How to Read a Paper: The Basics of Evidence-Based Healthcare, Seventh Edition.
+Trisha Greenhalgh and Paul Dijkstra.
+© 2025 John Wiley & Sons Ltd. Published 2025 by John Wiley & Sons Ltd.
+χ2‐test see chi‐squared test
+absolute risk reduction (ARR)  76–79
+absolutism  297
+academic detailing  84, 211–217
+accessible standards  152
+ACCORD (ACcurate COnsensus
+Reporting Document)  285
+‘accountability culture’  154
+accuracy  109, 112, 113, 189, 216
+ACP PIER  21
+ACP Smart Medicine  21
+additional risk  39
+advertising, direct to consumer  83
+AGREE instrument  155–157
+allocation concealment, CONSORT
+checklist  92
+Alzheimer’s disease  222
+analysis of variance  67
+anecdotes  5–6, 84, 209
+anticoagulant therapy  130, 132
+anti‐inflammatory drugs, non‐
+steroidal  244
+applicability
+clinical  2
+guidelines  156
+appraisal, critical see critical appraisal
+APPRAISE‐AI tool  256
+ARR (absolute risk reduction)  76–79
+artificial general intelligence  253
+artificial intelligence  249–264
+appraising papers  256–260
+association  253
+classification  253
+decision support systems  260–264
+ethical principles  255–256
+four visions of  250
+methodological challenges  260
+optimisation  253
+prediction  253
+reporting guidelines  257–258
+terminology and definitions  251–253
+artificial narrow intelligence (ANI)  252
+artificial super intelligence  253
+‘ASReview’  146
+assessment
+‘blind’  54–55, 117
+clinical guidelines  155
+methodological quality  31–32,
+45–60, 134–135
+needs 197
+assumptions, unquestioned  101–102
+attrition bias  37
+baseline data, CONSORT checklist  93
+baseline differences  64, 65
+bias
+attrition  37
+detection  37
+expectation  54, 117
+Index
+
+318  Index
+hidden  36
+performance  37
+recruitment  46
+risk  134–135
+sampling  231
+selection  37, 129
+significant  295
+systematic  49–53
+uptake  37
+work‐up (verification)  116–117
+big data  230, 251, 253–254
+biological markers (biomarkers) 
+87, 222
+bipolarity analysis  290
+‘blind’ assessment  54–55, 117
+blinding, CONSORT checklist  92
+blobbogram see forest plot
+Bonferroni test  75
+boundaries, fuzzy  212
+Bradford Hill, Austin  270–272
+browsing, informal  16
+care pathways, integrated
+(critical)  212
+care, quality of  38
+case–control studies  40, 231
+systematic bias  53
+case reports  41–42
+case studies  33, 208–217
+causation  34, 64, 72–74
+tests for  75
+CBT (cognitive behaviour
+therapy)  138–139
+CENT publication guidelines  246
+Central Register of Controlled Trials
+(CENTRAL)  22
+Centre for Evidence‐Based Medicine,
+Oxford (CEBM)  43
+CHAIN (Contact, Help, Advice and
+Information Network)  26
+CHART (chatbot assessment reporting
+tool)  256, 257
+ChatGPT  254–255
+cheating with statistical tests  64–65
+checklist  115
+CONSORT  92
+context‐sensitive  3
+systematic reviews data sources  133
+chi‐squared test  60, 142–143
+choice, informed  240
+cholesterol  116, 141–142
+hypercholesterolaemia  24, 225
+Cinderella conditions  295
+citation chaining  24
+CLAIM  257
+clinical applicability  2
+clinical decision‐making  6
+clinical disagreement  54
+clinical evidence  19
+clinical freedom  152
+clinical guidelines  151
+clinical heterogeneity  143
+clinical prediction rules  122–124
+leaky prognostic model adoption
+pipeline  123
+PROGRESS framework  124
+‘clinical queries’  24
+clinical questions  12
+clinical trials  33, 82–95
+non‐randomised controlled  50–51
+RCT see randomised controlled
+trials
+Cochrane Collaboration  18, 128,
+139–140, 145
+Cochrane EPOC see EPOC group
+cohort studies  38–40, 231
+systematic bias  51–53
+collection of data  186
+collective knowledge  298
+common sense  72, 136
+comparable groups  65
+COMPASEN format  209
+complex interventions  82, 99–106, 268
+confidence intervals  64, 74–77
+diagnostic tests  118
+conflict of interest  157
+consensus  278–290
+COVID‐19 pandemic  280
+eight‐step exercise  280–281
+bias (cont’d)
+
+Index  319
+‘expert friends’  279–280
+meetings or conferences  285
+methods  281–283
+Oxford  290
+consent  58–59
+consistency  130
+CONSORT‐AI  256, 257, 260
+CONSORT statement  38, 210
+RCTs  91, 95
+Contact, Help, Advice and Information
+Network (CHAIN)  26
+context
+context‐sensitive checklist  3
+quality improvement case
+studies,  211
+continuous results  118
+control group 35,  51, 54, 65, 79, 103,
+105, 138, 139
+controlled clinical trials,
+nonrandomised  50–51
+controlled trials, randomised see
+randomised controlled trials
+conversational format  255
+coronavirus disease 2019 (COVID‐19)
+vaccines  94–95
+correlation  72–74
+correlation coefficient  64
+cost analysis  164–166
+cost–benefit analysis  165
+cost–effectiveness analysis, 
+164, 165
+cost–minimisation,  10–11
+analysis,  164, 165
+‘cost per case’  174
+cost–utility analysis  165
+counting‐and‐measuring
+perspective  179
+covariables  73
+COVID‐19 pandemic  272–275
+COVID‐19 vaccines  94–95
+critical appraisal  3, 31–32, 47, 210
+pre‐appraised sources  21–22
+qualitative papers  182
+critical care pathways  212
+Crockett, Molly  250
+cross‐sectional surveys  40–41
+cumulative meta‐analyses  140–141
+current practice  173
+cut‐off point  75
+DALY (disability‐adjusted life year)  171
+data
+baseline  93
+big  230
+collection  186
+dredging  70, 204, 230
+paired  71–72
+pooled  139
+skewed  66, 72
+databases  15, 17
+Database of Abstracts of Reviews of
+Effectiveness (DARE)  19, 22
+Database of Genotype and Phenotype
+(dbGaP)  224
+primary studies  23–25
+systematic reviews  132–133
+TRIP 25
+see also sources, resources
+data leakage  251, 254
+DECIDE‐AI  257, 258–259, 260
+decision aids  240, 242, 245
+decision algorithm  240
+decision‐making  5–11
+evidence‐based  243
+shared  240–242
+therapy  84
+decision support systems  260–264
+deduction  180
+deep venous thrombosis
+(DVT)  211–217
+definitive  270
+Delphi method  280–281, 282, 284
+design
+complex interventions 
+101, 102, 103
+RCT  34–36
+research  33–34
+studies  47–49
+detailing, academic  84, 211–217
+detection bias  37
+
+320  Index
+diabetes  110–115, 168–169, 170
+qualitative research  189
+risk scores for  225, 226, 233
+shared decision‐making  242
+yoga control  100–101, 105
+diagnosis  34
+diagnostic sequence  119
+diagnostic tests  109–124
+validation  110–115
+dichotomy  75, 76, 132, 180
+qualitative‐quantitative  180–181
+direct costs  165, 167, 168
+direct‐to‐consumer‐advertising
+(DTCA)  83
+disability‐adjusted life year (DALY)  171
+disagreement, clinical  54
+discourse analysis  181
+dissent analysis  289–290
+DNA probes  220
+‘doing nothing’  173
+Donald, Anna  1
+dose‐response relationship  39, 75, 89,
+228
+dredging, data  70, 204, 230
+‘drug reps’ see ‘detailers’
+drug treatments  138
+drugs see also therapy, treatments
+duration of follow‐up 56–57
+DVT (deep venous thrombosis) 
+211–217
+DynaMed  20
+EBM see evidence‐based medicine
+EBM+  268–275
+definition  270
+mechanistic evidence  271–272
+probabilistic evidence  271–272
+economic evaluation  164–176
+RCT  166–167
+simulation modelling  166–167
+editorial independence  156
+educational intervention  104
+education for patients  99
+Edwards, Adrian  240
+effective searching  26–27
+effect size  223
+efficacy analysis  58
+eligibility criteria  129
+Elwyn, Glyn  240
+embodied knowledge  158
+empirical studies  33
+endpoints, surrogate  49, 84,
+87–90, 213
+epigenetics  228–230
+epilepsy  185, 247
+‘epistemic risk’  250
+equipoise  241
+ethical considerations  10, 246
+consent  58–59
+drug trials  85
+publication  59
+QALYs  171
+RCTs  37–38
+sham operation  55
+ethnograph  181
+Evans, Sir John Grimley  153, 157
+evidence
+application on patients  237–246
+formalisation  296
+hierarchy of  18, 42–43
+level of  17–18
+‘methodologically robust’  295
+preliminary hierarchy of  269–270
+‘evidence‐based’ approach  275
+evidence‐based decision‐making  243
+evidence‐based guidelines  151
+evidence‐based healthcare (EBHC) 
+1, 269
+criticisms of  293–300
+philosophical criticism  298
+practised badly  294–295
+practised well  293–295, 296–299
+evidence‐based medicine (EBM),  294
+criticisms  294
+definition  238
+essential steps  2
+reading papers  1–13
+web‐based resources  3
+evidence‐based policymaking  299–300
+expectation bias  54, 117
+
+Index  321
+‘expert opinion’  152
+harmful practices  8–9
+explanation of results  105, 190
+surrogate endpoints  36, 49, 84,
+87–90
+explicit methods  130
+explicit standards  152
+external validity  136
+‘eXtra’ material  214
+Eysenck, Hans  144
+F‐test  67
+falsifiable hypotheses  33
+federated search engines  25
+‘female hypoactive sexual desire’  295
+Fitzpatrick, Ray  239
+focus groups  181
+focusing, progressive  183
+follow‐up 56–57
+forest plot  19 138
+formalisation of evidence  296
+formulation of problems  11–13
+freedom, clinical  152
+fuzzy boundaries  212
+‘geeks’  244
+gene mapping  220–221
+general health questionnaire
+SF‐36,  169
+generalisability  130, 217
+CONSORT checklist  93
+generative artificial intelligence 
+252, 254–255
+genetic association studies  220–234
+eras of  220–222
+genetic linkage studies  221
+genetic testing, direct‐to‐consumer 
+226–227
+genome‐wide association study
+(GWAS)  222–224, 233–234, 272
+clinical applications of  225–226
+GIDEON (Global Infectious Diseases
+and Epidemiology Network)  22
+GIGO (garbage in, garbage out) 
+189, 196
+GOBSAT (good old boys sat around
+a table)  7–9, 279
+gold standard test  110–115
+good clinical questions  12
+Google Scholar  25
+groups
+comparable,  65
+focus,  181
+subgroups  70, 106
+guidelines  151–161
+practice  20
+SQUIRE  210–211
+guiding principles  158
+Guyatt, Gordon  71, 75–76
+Hardy–Weinberg equilibrium
+(HWE)  231
+harmful practices
+‘expert opinion’  8–9
+health professionals  196, 197
+evidence‐based practice  4–5
+shared decision‐making  241
+health‐related lifestyle  166, 197
+health states  168–169
+Health Technology Assessments
+(HTAs)  19
+Helman, Cecil  180
+heterogeneity  130, 142–144
+hierarchy of evidence  18
+pharmaceutical industry  83
+traditional  42–43
+histogram  66, 137, 288
+holistic perspective  179
+human genome mapping 
+220–222
+Huntington’s disease  220–221
+hypercholesterolaemia  24, 225
+hypothesis, null  32
+illness scripts  5
+IMRAD format  30, 190, 209
+inadequate optimisation  101, 105
+inception cohort  37
+incremental cost  175
+independence, editorial  156
+
+322  Index
+indirect costs  165, 167, 168
+individual clinical judgement 
+238, 239
+individualised approaches  244–246
+induced delivery  186
+inductive reasoning  181
+industry, pharmaceutical see
+pharmaceutical industry
+infertility  10, 169
+informal browsing  16
+information ‘jungle’  15–16, 21
+informed choice  240
+informed consent  59
+intangible costs  167, 168
+integrated care pathways  212
+interacting group process  290
+internet‐accessible format  214
+interquartile range (IQR)  288
+inter‐rater reliability  182, 199
+interventions,  37, 77–79
+complex  99–106
+CONSORT checklist  92
+cost analysis  165–168
+effect of  72
+meta‐analyses  139
+organisational  99
+simple  82–95
+interview
+qualitative research  181
+see also questionnaire
+invited review  128
+items (questionnaire)  188, 199
+iterative approach  183–185
+‘J‐curve’  52
+journalistic review  128
+‘jungle’, information  15–16, 21
+Kappa score  54
+knowledge, collective  298
+Kohane, Isaac  249
+laboratory experiments  33
+large language models (LLMs)  252,
+254–255
+large multimodal models (LMMs) 
+252, 254–255
+Lee, Peter  249
+length of stay  211, 212
+level of evidence  17–18
+lifestyle
+health‐related  166, 197
+risk factors  226, 227
+likelihood ratio  110, 112, 113, 114,
+119–122
+nomogram  121
+line of no difference  139
+linkage disequilibrium  223
+literature searching  15–27
+longitudinal survey  37
+long‐term effects  93, 138
+looking for answers  16
+‘lumpers and splitters’  144
+machine learning  252, 254
+mammogram  114
+Marinker, Marshall  237
+marketing  83–86
+masking see blinding
+McMaster Health Utilities Index
+Questionnaire  169
+mean inhibitory concentration
+(MIC)  87
+mean (statistical)  55
+mean inhibitory concentration (MIC)  87
+measurements  180
+mechanistic approach  184
+mechanistic evidence  268–275
+COVID‐19 pandemic  272–275
+definition  268–269
+preliminary hierarchy  269–270
+types of  269–270
+median  288
+medicine
+evidence‐based see evidence‐based
+medicine
+narrative based  238
+Medline  15, 23
+systematic reviews  132, 133
+Mendelian disorders  220
+
+Index  323
+Mendelian randomisation  227–228
+meta‐analyses  137–142
+interventions  139
+meta‐narrative review  145
+methodological quality
+assessment  31–32, 45–60
+problematic descriptions  48
+systematic reviews  134–135, 136
+methylated DNA (mDNA)  229
+microarrays  222, 234
+mindlines  298
+missed heritability  224, 226
+mixed method case study  209
+monoclonal antibodies  225
+monogenic diseases  223
+multiple interacting components  99
+N of  1 trial, 244–246
+‘narrative‐based medicine’  238
+narrative interview  181
+National Guideline Clearinghouse  21
+needs assessment  197
+negative predictive value109, 
+112, 113
+‘negative’ trials  76–77, 89, 135
+NICE (National Institute for
+Health and Care Excellence) 
+21, 154, 158
+9‐point Likert scale  288
+NNT (number needed to treat)  6
+nominal group technique (NGT) 
+282, 283, 284–285
+nomogram, likelihood ratio  121
+non‐medical factors  152
+non‐medical treatments  13
+non‐normal data see skewed data
+non‐parametric tests  64, 65–66
+non‐randomised controlled clinical
+trials  50–51
+non‐significant results, relevant  204
+non‐steroidal anti‐inflammatory drug
+(NSAID)  244
+normal distribution  65, 66
+normal range  118–119
+Nottingham Health Profile  168–169
+null hypothesis  32
+number needed to treat  77
+objective of treatment  86
+one‐stop shopping  25
+online material  214
+online tutorials, effective searching 
+26–27
+OpenSAFELY  253
+opportunity samples, questionnaire
+research  201
+option grids  243–244
+option talk  244
+organisational interventions  99
+original studies  45–46
+original study protocol 
+64, 70–71
+CONSORT checklist  92
+other‐language studies  133
+outcome measures  104, 239
+‘outcomes research’  240
+outliers  64, 71–72, 289, 290
+p‐value,  64, 73–75
+paired data  71–72
+papers  278–290
+consensus statement  285–290
+economic evaluation  164–176
+guidelines  151–161
+meta‐analyses  137–142
+methodological quality  45–60
+qualitative research  179–191
+quality improvement case
+studies  208–217
+questionnaire research  195–205
+reading  1–13
+rejection  31
+systematic reviews  128–131
+‘trashing  30
+participant  46–47
+qualitative research  185–186
+spectrum of  116
+patient choice  238–239
+patient‐reported outcome measures
+(PROMs)  239–240, 244
+
+324  Index
+patients  46
+advice or education for  99
+evidence application  237–246
+patient’s perspective  237–239, 244
+‘typical’  160
+viewpoint  172–173
+withdrawal from studies  57, 58, 64
+Pearson correlation coefficient 
+64, 68
+peer review  31
+performance bias  37
+per‐protocol analysis  58
+personal experiences  237
+‘personalised medicine’  246
+perspective
+counting‐and‐measuring  179
+holistic  179
+patient’s  237–239, 244
+researcher’s  186
+pharmaceutical industry  83, 84–95,
+212, 213–214
+grey literature  133
+pharmacokinetic measurements  87
+pharmacotherapy (PHA) see drug
+treatments
+phenotypic characteristics  232
+philosophical‐normative
+orientation  300
+pie charts  243
+PIER see ACP PIER
+piloting, questionnaire research  200
+pilot trial  100
+placebo effect  12, 13, 84, 85, 86, 90,
+133, 244
+clinical research studies  35–36
+methodological quality  48
+point‐of‐care resources  19
+policymaking  151
+evidence‐based  299–300
+polycystic kidney disease  220
+polygenic diseases  223
+pooled data  139
+populations  1, 73, 114, 230
+cohort studies  38–40, 51–53
+guidelines  156
+qualitative research  186
+questionnaire research  198–199,
+200–202
+positive predictive value  109, 112, 113
+postal questionnaire  200, 203
+post‐test probability  120, 121
+power  278–279
+practical‐operational orientation  300
+practice guidelines  20
+pre‐appraised sources  21–22
+precision  136
+prediction rules, clinical  122–124
+preliminary hierarchy of evidence 
+269–270
+preliminary statistical questions  55–58
+pre‐test probability  120
+prevalence  116
+primary studies  23–25
+PRISMA statement  131, 210
+probabilistic evidence  271–272
+probability  74–77
+pre‐/post‐test  120, 121
+problem formulation  11–13
+process evaluation  105
+professional behaviour  197
+prognosis  34
+PROGRESS framework  124
+progressive focusing  183
+‘Project RAND’  281
+PROMs (patient‐reported outcome
+measures)  239–240, 244
+prostate cancer  228
+prostate‐specific antigen (PSA) test  120
+protocols  151
+original study protocol  64, 70–71, 92
+per‐protocol analysis  58
+protocol‐driven approach  184
+Psychiatry Online  22
+psychometric validity  169
+PubMed  15, 23–24, 249
+purposive sample  190
+QALY (quality‐adjusted life year) 
+10, 169–171, 175
+Q‐Genie tool  230
+
+Index  325
+qualitative research  179–191
+quality
+methodological  31–32, 45–60
+trial design  18
+Quality and Outcomes Framework
+(QOF)  296
+quality improvement case studies 
+208–217
+quality improvement cycle  216–217
+‘quality of care’  38
+quality of life  12, 104, 166, 167, 169
+PROMs  239
+queries, clinical  24
+questionnaire  102
+questionnaire research  195–205
+SF‐36 general health  169
+questions
+good clinical  12
+preliminary statistical  55–58
+QUORUM statement  205
+quota sampling frame  201
+r‐value  64, 66
+randomised controlled trials (RCTs) 
+34–38, 196, 228
+advantages  36
+checklist  92
+CONSORT statement  91, 95
+cumulative meta‐analyses  141
+disadvantage  36
+economic evaluation  166–167
+hierarchy of evidence  42
+impractical  37
+inappropriate  37–38
+mechanistic evidence  268–275
+pragmatic  38
+systematic bias  50
+systematic review  129
+unnecessary  37
+vaccine trials,  94–95
+random samples, questionnaire
+research  201
+rating scale measurements  169
+reading papers  1–13
+realist review  145
+‘real‐life’ circumstances  47
+recruitment bias  46
+recruitment dates, CONSORT
+checklist  92
+reflexivity  182
+regression (statistical)  68, 72–74
+rejection, papers  31
+relative risk  77
+relative risk of death  78
+relevant non‐significant results  204
+reliability, inter‐rater  182, 199
+reporting format, structured  205
+reports, case  41–42
+reproducible tests  117
+research
+design  33–34
+outcomes  240
+qualitative  179–191
+questionnaire  195–205
+researcher’s perspective  186
+research question  32–33
+secondary  33, 158
+research governance  58
+resources, point‐of‐care  19
+response rate  202–203
+retrospective subgroup analysis  70
+Rett’s syndrome  220
+reviews
+clinical guidelines  161
+peer  31
+systematic  18–19
+risk difference see absolute risk
+reduction
+risk, additional  39
+risk‐benefit balance  12
+risk scores, diabetes  225, 226, 233
+robustness of genetic analysis  232
+role preference  241
+safety improvement case studies  209
+sample size  55–56
+CONSORT checklist  92
+sampling bias  231
+sciatica  243
+scientific jargon  27, 199
+
+326  Index
+screening  34
+mammogram  114
+tests  109–124
+SD (standard deviation)  55
+search engines, federated  25
+searching
+effective  26–27
+literature  15–27
+secondary research  33
+clinical guidelines  158
+selection bias  37, 129
+semi‐structured interview  181
+sensitivity  109, 112, 113, 114
+sensitivity analysis  136, 175–176
+sequence generation, CONSORT
+checklist  92
+SF‐36 general health questionnaire  169
+shared decision‐making  240–242
+sickle cell disease  222
+significance, statistical  30, 55
+significant bias  295
+simple interventions  82–95
+simulation modelling  166
+single‐gene diseases  220, 223
+single nucleotide polymorphisms
+(SNPs)  221, 222–223, 224,
+233–234
+missense  225
+skewed data  66, 72
+snowball samples, questionnaire
+research  201
+‘social stigma’  168
+soft science  49, 191
+source control  274
+sources
+pre‐appraised  21–22
+synthesised  18–21
+Southern blot technique,  220
+specialised resources  22–23
+specificity  109, 112, 113, 114
+spectrum of participants  116
+SPIRIT‐AI  256, 257
+sponsors and stakeholders  155
+spreadsheets  243
+SQUIRE guidelines  210–211
+stakeholder group analysis  290
+stakeholders  155, 203
+standard current practice  173
+standard deviation (SD)  55
+standard gamble
+measurements  169
+standardisation  102
+standards, explicit and accessible  152
+STARD‐AI  256, 257
+statin therapy  242
+statistical questions, preliminary 
+55–58
+statistical significance  30, 55
+statistical tests
+appropriate  65–70
+evaluation  63–65
+statistics  63–79
+STEP (safety, tolerability, efficacy,
+price)  93
+stratified random samples  201
+stringent criteria  111
+stroke  11–13, 174
+anticoagulants  132, 135
+methodological quality  55
+structured reporting format  205
+studies
+case‐control  40, 53
+cohort  38–40, 51–53
+design  47–49
+in‐/exclusion of participants  47
+organisational case  209
+original protocol  70–71, 92
+other‐language,  133
+patients  46
+primary  23–25
+process evaluation  105
+research question  32–33
+(un)original  45–46
+validation  111, 262
+withdrawal of patients  57, 58, 64
+subgroups
+complex interventions  106
+retrospective analysis  70
+
+Index  327
+subjective judgements  158
+surrogate endpoints  36, 49, 84, 87–90, 239
+surveys
+cross‐sectional  40–41
+literature  17
+longitudinal  37
+Swinglehurst, Deborah  151, 155
+synopses  21–22
+synthesised sources  18–21
+systematically skewed samples  202
+systematic bias  49–53
+systematic reviews  18–19, 128–131
+databases  132–133
+evaluation  131–136
+t‐test  67
+table, two‐by‐two  109–110, 112
+tails  71–72
+target population  50, 136, 156, 199
+target variable  73
+tests
+diagnostic  109–124
+‘gold standard’  110–115
+non‐parametric  64, 65–66
+PSA  120
+reproducible  117
+screening  109–124
+statistical  63–70
+The AI Revolution in Healthcare  249
+theoretical sampling  185
+therapy  34
+anticoagulant  130, 132
+cognitive behaviour (CBT)  138–139
+decision‐making  84
+‘dice’  135
+see also treatments
+therapy studies, trial design  18
+thrombosis, DVT  211–217
+time trade‐off measurements  169
+traditional hierarchy of evidence 
+42–43
+transferable results  116, 190–191,
+209, 217
+‘trashing’ papers  30
+treatments
+non‐medical  13
+objective of  86
+see also therapy
+trials
+design  18
+N of  1 244–246
+negative  76–77, 89, 135
+non‐randomised controlled clinical 
+50–51
+pilot  100
+randomised controlled (see
+randomised controlled trials)
+vaccine  94–95
+triangulation  182
+TRIP 25
+TRIPOD‐AI  256, 257
+TRIPOD statement  123
+tutorials, online  26–27
+two‐by‐two matrix see two‐by‐two
+table
+two‐by‐two table 109–110,  112
+‘typical’ patients  160
+unoriginal studies  45
+unquestioned assumptions  101–102
+uptake bias  37
+vaccine trials  94–95
+validation
+clinical guidelines  155
+diagnostic tests  110–115
+validity  181
+external  136
+psychometric  169
+variables
+statistical regression  73
+variations in genetic make‐up 221
+verification bias  116–117
+viewpoint of economic
+analyses  172–173
+washout periods  244–245
+Wastell, David  229
+
+328  Index
+web‐based resources, EBM  3
+Wells rule  123
+White, Sue  229
+whole‐genome sequencing  226
+Whole Systems Demonstrator  103
+Winner’s curse  233
+workflow/care pathway  262
+work‐up bias  116–117
+xenophobia  46
+yoga  100–101, 105

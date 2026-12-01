@@ -1,0 +1,459 @@
+319
+29   Why Teaching to the Test Is So Bad
+DOI: 10.4324/9781003228165-35
+DANIEL KORETZ ON GRADE INFLATION
+WHY TEACHING TO THE TEST
+IS SO BAD
+29
+2000
+2005
+2010
+2015
+2020
+F
+D
+C
+B
+A
+
+320
+6
+Assessment
+WHY TEACHING TO THE
+TEST IS SO BAD
+ARTICLE	Alignment, high stakes, and the inflation of test scores1
+QUOTE
+“If the system measures what is valuable and rewards and
+punishes educators, and sometimes students, for their degree of
+success in producing it, students and teachers will be motivated to
+produce more.” 2
+Why You Should Read This Article
+In the 1980s Garrison Keillor created a fictional town called Lake
+Wobegon (pronounced Woe Be Gone) for his much-lauded radio
+programme A Prairie Home Companion. The location, a small rural town
+in central Minnesota, served as a backdrop for a cast of local characters
+who Keillor used to tell touching and often humorous stories of human
+struggle in a rapidly changing America. The residents were marked
+out by a strange collective delusion however where “all the women are
+strong, all the men are good-looking, and all the children are above
+average” (Garrison Keillor in Phelps, 2005, p. 2). Around the same
+time in 1987, a physician called John Cannell published the results of a
+study looking at national test scores in elementary schools. He noticed
+that West Virginia students kept scoring above the national average
+on a norm-referenced standardised test. He found this quite strange
+considering the fact that West Virginia students scored much lower on
+other measures of academic performance. He subsequently then looked
+at other states’ performance and noticed that they too reported that
+their students were above the national average which led him to dub this
+phenomenon the Lake Wobegon Effect.
+1
+
+KORETZ, D. (2005). ALIGNMENT, HIGH STAKES, AND THE INFLATION OF TEST SCORES. IN J. HERMAN &
+E. HAERTEL (EDS.), USES AND MISUSES OF DATA IN ACCOUNTABILITY TESTING. YEARBOOK OF THE NATIONAL
+SOCIETY FOR THE STUDY OF EDUCATION (VOLUME 104, PART 2, P. 99–118). BLACKWELL PUBLISHING.
+2
+IBID., P. 17.
+The Lake Wobegon
+Effect
+29
+
+321
+29   Why Teaching to the Test Is So Bad
+The Lake Wobegon effect would have serious implications, most
+alarmingly the conclusion that “half the school superintendents in the
+country were lying about their schools” academic achievement. It further
+implied that, with poorer results, the other half might lie, too” (Phelps,
+2005, p. 3). This phenomenon is a stunning example of Campbell’s
+law which states: “The more any quantitative social indicator is used
+for social decision-making, the more subject it will be to corruption
+pressures and the more apt it will be to distort and corrupt the social
+processes it is intended to monitor” (Campbell, 1979, p. 87). In other
+words, the perverse incentives of this system led to teachers teaching to
+the test which then inflated test scores.
+In this article, Daniel Koretz explores how high stakes assessment can
+lead to some quite nefarious practices where learning comes second to
+scoring a grade and worse still, the whole enterprise creates an inaccurate
+picture of achievement in the form of grade inflation which Koretz neatly
+defines as “a gain in scores that substantially overstates the improvement
+in learning it implies” (p. 1). Koretz looks at three specific aspects of
+teaching to the test which he calls reallocation, alignment, and coaching.
+Abstract of the Article
+There are many reasons to align tests with curricular standards, but this
+alignment is not sufficient to protect against score inflation. This report
+explains the relationship between alignment and score inflation by
+clarifying what is meant by inappropriate test preparation. It provides a
+concrete, hypothetical example that illustrates a process by which scores
+become inflated and follows this with more complete discussion of the
+mechanisms of score inflation and their link to teachers’ responses to
+high-stakes testing. Policymakers embarking on an effort to create a
+more effective system less prone to the drawbacks of simple test-based
+accountability cannot rely solely on alignment and should consider
+several additional steps: redesigning external tests in other ways to
+minimise inflation, setting attainable performance targets, relying on
+multiple measures, and re-establishing a role for professional judgment.
+Developing more effective alternatives will take us beyond what is well
+established and will require innovation, experimentation, and rigorous
+evaluation.
+The Article
+Koretz defines inappropriate test preparation as essentially teaching to
+the test. This is a problem which has two aspects. First, it leads to the
+inflation of test scores and the second is what he calls “undesirable
+pedagogy” where the lessons are exclusively focused on what might turn
+Teaching to the test
+
+322
+6
+Assessment
+up in the test and negates content not likely to be tested. The former is
+also known as intentional learning and the latter incidental learning. Of
+course, these two elements are inextricably linked: if a teacher teaches
+to the test focusing not on mastering a domain of knowledge but rather
+mastering a one-hour exam, then grades for the class will most likely be
+inflated. By measuring the wrong thing, policymakers and school leaders
+risk creating a set of perverse incentives which may lead to short term
+gains but ultimately result in long term problems. This is a good example
+of the Cobra Effect.
+THE COBRA EFFECT
+During Colonial rule of India, governors within the British
+Empire were very concerned about the number of venomous
+cobras in Delhi and decided to offer a bounty for every dead
+cobra handed into authorities. Initially this scheme seemed to
+work very well with record numbers of dead cobras being
+culled but some enterprising locals realised they could make a
+lot more by breeding cobras rather than hunting them so there
+began to be several cobra farms around the city. When the
+authorities were alerted to this fact, they scrapped the bounty
+scheme and as a result, the cobra farmers released all the snakes
+back into the wild. So, by the end of this intervention there
+were actually more dangerous snakes in the city than before.
+This anecdote by Horst Siebert is the basis for the Cobra
+effect where perverse incentives can lead to unintended
+consequences. The story may well be apocryphal but it
+illustrates very nicely a key point about incentives or rather
+incentivising the wrong thing and this is the key point made by
+Harvard professor Daniel Koretz in this article. As we have seen
+elsewhere in this section, assessment in the form of standardised
+testing can have the veneer of certainty, after all what can be
+more certain than numbers? But often those “certainties” can
+mask some serious deficiencies.
+The Cobra Effect
+Tests are essentially a sample of performance in order to make
+judgements about a student’s proficiency in a broad domain of
+knowledge. However we should make a distinction between performance
+and learning (see Chapter 14 on desirable difficulties). Some domains
+are so large that if we were to assess them in all areas of knowledge,
+students would be doing a 12-hour test. So, we use a small sample and
+then generalise from that regarding their relative proficiency. The
+
+323
+29   Why Teaching to the Test Is So Bad
+relative quality of that inference is what is meant by validity. Koretz gives
+a neat example to illustrate some of these issues in Figure 29.1. Let’s say
+you wanted to test a range of graduate students who have applied to
+work on a new journal and you decide that their vocabularies are a good
+way to differentiate between them. So, you choose a range of 40 words
+with which to do this and create three lists (A, B, and C). With list A the
+words are highly specialised and so very few students would know them,
+meaning you’d get very few right answers and thus this would be a poor
+way of measuring their relative vocabulary. In contrast list B is made
+up of very simple words and so you’d have the same problem in reverse:
+they would know all the words this time so again, you’d have no way of
+differentiating their relative strengths. List C has a group of words that
+are not too difficult but not easy either, so list C is the best option because
+it allows you to more accurately gauge how good their vocabulary is.
+A
+siliculose
+vilipend
+epimysium
+B
+bath
+travel
+carpet
+C
+feckless
+disparage
+miniscule
+FIGURE 29.1  AN
+EXAMPLE FROM
+KORETZ, D. (2005).
+ALIGNMENT, HIGH
+STAKES, AND THE
+INFLATION OF
+TEST SCORES.
+IN J. HERMAN
+AND E. HAERTEL
+(EDS.), USES
+AND MISUSES
+OF DATA IN
+ACCOUNTABILITY
+TESTING.
+YEARBOOK OF
+THE NATIONAL
+SOCIETY FOR
+THE STUDY OF
+EDUCATION
+(VOLUME 104,
+PART 2, PP. 99–118).
+BLACKWELL
+PUBLISHING.
+Now let’s say that on the way to the test, someone told the students
+all the words that would come up. Again, this would ruin the validity of
+the test because you would have a group of candidates who have perfect
+or near perfect scores and so are indistinguishable. This is a form of
+teaching to the test which would appear to improve performance but if
+we say that the average candidate roughly knows 20 out of 40 words and
+then learned the other 20 that would be on the test through cheating.
+So they may score very highly on that one test but in real terms, this
+would have improved their vocabularies by a tenth of one percent
+which is a trivial amount. It would thus be very misleading to claim that
+these students had dramatically improved vocabularies and so the test
+would not be representative of the domain of words which the test was
+supposed to be testing. In other words, this test would give a hugely false
+impression of the relative ability of the people taking it.
+This is a hypothetical example of the problem with grade inflation
+but Koretz then gives examples in real life where a school district in
+1986 used a multiple-choice achievement test. During the years up to
+1986 scores on this test had increased substantially however in 1987, the
+district changed to a competing test by another provider and the scores
+dropped by half an academic year (average grade equivalent). However,
+Grade inflation
+
+324
+6
+Assessment
+over the next three years, the average score on the same test increased to
+the same level of the test originally taken in 1986. This is an example of
+the sawtooth effect as when viewed on a graph, the data takes on a shape
+similar to the teeth on a saw.
+THE SAWTOOTH EFFECT
+The Sawtooth effect
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+Year
+Assessment
+Reform
+The Sawtooth Effect
+The Sawtooth Effect is where cohort performance on high-stakes assessments
+drops after asssessment reform, and then improves over time as test familiarity
+increases (Cuff, Meadows, & Black, 2019, p. 321).
+FIGURE 29.2  THE
+SAWTOOTH EFFECT
+(CUFF, 2016).
+Forms of Test Preparation
+Koretz then examines how some of these considerations play out in
+practice. Some forms of test preparation may result in “unambiguous,
+meaningful gains in performance. Teachers may work harder, for
+example, or they may find ways to teach more effectively. They may
+also teach more by providing remedial instruction outside of regular
+school hours” (p. 12). These sorts of outcomes are seen as desirable but
+at the other end of the spectrum, teachers or students (or both) may
+cheat where teachers give advance access to test material, change wrong
+answers after the test or provide assistance during the test. Whatever the
+method, we cannot call the gains made here in any sense meaningful.
+Test preparation
+
+325
+29   Why Teaching to the Test Is So Bad
+Reallocation
+Reallocation refers to a change in instructional resources where teachers
+focus more on material expected to be covered on the test than the whole
+domain of knowledge. Reallocation is seen as one of the most important
+factors in causing the sawtooth pattern seen in Figure 29.2. As Koretz
+puts it “when reallocation inflates scores, it does so by making the
+score created from the tested elements unrepresentative of the domain
+about which inferences are drawn” (p. 13). For example, let’s say a class
+is taking a unit on the second World War. There’s a broad domain of
+knowledge that needs to be mastered to understand, for example, the
+causes of the war but a teacher might know from experience that the test
+doesn’t require students to explicitly know this and so doesn’t cover this
+crucial aspect in as much detail as the area they’re expecting to come up
+in the test. The class may then perform very well on the test but if they
+have a shallow knowledge of the causes of World War II, then in what
+meaningful sense could we say they are knowledgeable about it?
+Alignment
+Content and standards are essentially things that someone has
+considered to be important enough to test someone on. Alignment refers
+to the correlation between tests and standards so that a teacher will align
+their instruction to meet those standards. This is different from what
+Biggs calls constructive alignment (see Chapter 7). No tests, no matter
+how well aligned, can produce more than a small sample of the material
+implied by the standards and so a key problem here is that “alignment
+of instruction with the test is likely to produce incomplete alignment
+of instruction with the standards, even if the test is aligned with the
+standards” (p. 14). In other words, if the performance on the emphasised
+elements of their course increases then scores will become inflated and it
+will be merely the scores that improve, not “actual mastery of the content
+standards” (p. 14).
+Coaching
+Coaching here refers to instruction that is focused on the “narrow,
+substantive aspects of a test” (p. 15). For example, on certain test
+questions a particular kind of phrasing is used to ask certain questions.
+Over a number of years teachers become familiar with these kinds of
+questions and will coach students to respond to the question in certain
+ways in order to achieve higher marks. The worst example of this would
+be where a teacher sets a mock exam or test with a question phrased one
+way and then the real test is phrased in an almost identical way but with
+Reallocation
+Alignment
+Coaching
+
+326
+6
+Assessment
+the content slightly changed. In this case the question is different but
+also exactly the same. See Figure 29.3
+FIGURE 29.3 
+AN EXAMPLE
+OF COACHING
+(KORETZ, 2009,
+P. 10).
+We all want pupils to not only be knowledgeable about certain
+domains but we want them to be able to transfer that knowledge to
+novel situations and to be able to make new connections and ways of
+understanding the world. If we focus however on test scores, we risk
+sending the message that the only reason to know this stuff is to score
+a certain grade. As every teacher can attest, the most dispiriting thing
+a teacher can hear when discussing some aspect of their subject they
+are passionate about is “but will this be in the exam?” This may not be a
+deficiency in the pupil either because, as Baker reminds us, high stakes
+testing can “lead teachers, school personnel, parents, and students to
+focus on just one thing: raising the test score by any means necessary”
+(Baker, 2000, p. 18).
+Conclusions/Implications of the Work for Educational
+Practice
+It’s important for educators to consider carefully what tests actually
+measure. As Koretz notes, test scores “do not provide a direct and
+complete measure of educational achievement. Rather, they are
+incomplete measures, proxies for the more comprehensive measures
+that we would ideally use, but that are almost always unavailable to us”
+(Koretz, 2008, p. 25). If we want to test a cohort of students’ proficiency
+in a particular domain, such as say English literature, we need to review
+what we consider to be the benchmarks of that proficiency. If we take
+something like Shakespeare for example, which play? Which part of
+that play? Do we focus on language, structure, or themes? Now an exam
+board/school/teacher might consider all of these things important
+but the next question is how we measure these things and if there’s
+an excessive focus at a school and teacher level to achieve a certain
+standard of test scores then we risk the cobra effect where schools are
+Will this be in the
+exam?
+What do tests
+actually measure?
+The question on the review sheet for . . . [the] exam . . . reads in
+part:
+The average amount that each band member must raise
+is a function of the number of band members, b, with the rule
+f(b)=12000/b.
+The question on the actual test reads in part:
+The average amount each cheerleader must pay is a function of
+the number of cheerleaders, n, with the rule f(n)=420/n.
+
+327
+29   Why Teaching to the Test Is So Bad
+likely instead to “produce substantial inflation of scores and a variety of
+undesirable changes in instruction, such as excessive focus on old tests,
+inappropriate narrowing of instruction, and a reliance on test-taking
+tricks” (Koretz, 2008, p. 25).
+Of course there needs to be a way of differentiating students through
+performance for a range of purposes, but a system where schools are
+teaching to the test and coaching students on test techniques rather than
+the broader domain of knowledge and how to make connections to other
+domains of knowledge then to what extent are we preparing them for the
+world of university and beyond?
+A central claim in this article and indeed in Koretz’s work overall is
+that we should closely look at the validity of score gains. Almost every
+year we see news reports about end of school test scores being “higher
+than ever” or achievement gaps between ethnic groups narrowing but
+what does this actually mean and can it be trusted? Not according to
+Koretz who claims that what we call academic progress is often just a
+form of inflation which “creates an illusion of overall progress and can be
+misleading in other ways as well. For example, variations in the amount
+of inflation can incorrectly suggest that some programs or schools are
+more effective than others” (p. 16).
+At a whole school, district, or policy level there needs to be an evaluation
+of what’s important. If teachers are spending the majority of their time
+preparing for tests, marking tests, and directing their instruction towards
+tests then something is seriously wrong. If the system rewards students for
+the wrong thing such as knowing how to pass a test and punishes them for
+less testable things such as knowing a lot about a domain then we should
+be looking at the incentives we are giving. In other words, if students are
+using techniques to pass an exam rather than their own knowledge and
+understanding then this represents a debased form of teaching where the
+primacy of the subject comes second to a test score.
+Takeaways
+
+Q High stakes testing can create perverse incentives which diminish
+what they’re trying to test.
+
+Q Direct students to the domain of knowledge to be mastered not
+“techniques” for the test.
+
+Q Don’t focus on a narrow part of the curriculum just because it might
+come up on the exam.
+
+Q Mock exams which are almost identical to the real exam are not really
+a test.
+
+Q Redesign tests where adding tests items that are sufficiently different
+to alleviate the danger of coaching and large-scale evaluations.
+The dubious validity
+of test score gains
+
+328
+6
+Assessment
+References
+BAKER, E. L. (2000). UNDERSTANDING EDUCATIONAL QUALITY: WHERE VALIDITY MEETS
+TECHNOLOGY. IN WILLIAM H. ANGOFF MEMORIAL LECTURE. EDUCATIONAL TESTING SERVICE. POLICY
+INFORMATION CENTER.
+BJORK, E. L., & BJORK, R. A. (2011). MAKING THINGS HARD ON YOURSELF, BUT IN A GOOD WAY:
+CREATING DESIRABLE DIFFICULTIES TO ENHANCE LEARNING. IN M. A. GERNSBACHER, R. W. PEW,
+L. M. HOUGH, & J. R. POMERANTZ (EDS.), PSYCHOLOGY AND THE REAL WORLD: ESSAYS ILLUSTRATING
+FUNDAMENTAL CONTRIBUTIONS TO SOCIETY (PP. 56–64). WORTH.
+CAMPBELL, D. T. (1979). ASSESSING THE IMPACT OF PLANNED SOCIAL CHANGE. EVALUATION AND
+PROGRAM PLANNING, 2, 67–90.
+CANNELL, J. J. (1987). NATIONALLY NORMED ELEMENTARY ACHIEVEMENT TESTING. IN AMERICA’S
+PUBLIC SCHOOLS: HOW ALL 50 STATES ARE ABOVE THE NATIONAL AVERAGE (2ND ED.). FRIENDS OF
+EDUCATION.
+CUFF, B. M. P. (2016). AN INVESTIGATION INTO THE ‘SAWTOOTH EFFECT’ IN GCSE AND AS/A LEVEL
+ASSESSMENTS. OFFICE OF QUALIFICATIONS AND EXAMS REGULATION.
+KORETZ, D. M. (2005). ALIGNMENT, HIGH STAKES, AND THE INFLATION OF TEST SCORES. IN J.
+HERMAN & E. HAERTEL (EDS.), USES AND MISUSES OF DATA IN ACCOUNTABILITY TESTING. YEARBOOK OF
+THE NATIONAL SOCIETY FOR THE STUDY OF EDUCATION (VOL. 104, PART 2, PP. 99–118). BLACKWELL
+PUBLISHING.
+KORETZ, D. M. (2008). A MEASURED APPROACH: VALUE-ADDED MODELS ARE A PROMISING
+IMPROVEMENT, BUT NO ONE MEASURE CAN EVALUATE TEACHER PERFORMANCE. AMERICAN
+EDUCATOR, 3(2), 18–39. AVAILABLE VIA WWW.AFT.ORG/SITES/DEFAULT/FILES/PERIODICALS/KORETZ.
+PDF
+KORETZ, D. M. (2009). HOW DO AMERICAN STUDENTS MEASURE UP? MAKING SENSE OF
+INTERNATIONAL COMPARISONS. FUTURE OF CHILDREN, 19(1), 37–51.
+Suggested Readings and Links
+KORETZ, D. M. (2008). MEASURING UP: WHAT EDUCATIONAL TESTING REALLY
+TELLS US. HARVARD UNIVERSITY PRESS.
+PHELPS, R. P. (1999). EDUCATION ESTABLISHMENT BIAS? A LOOK AT THE
+NATIONAL RESEARCH COUNCIL’S CRITIQUE OF TEST UTILITY STUDIES. THE
+INDUSTRIAL-ORGANIZATIONAL PSYCHOLOGIST, 36(4), 37–49.
+PHELPS, R. P. (2005). THE SOURCE OF LAKE WOBEGON. NONPARTISAN
+EDUCATION REVIEW, 1(2). AVAILABLE VIA HTTPS://FILES.ERIC.ED.GOV/FULLTEXT/
+ED499390.PDF
+WEB
+ENGAGING AND INSIGHTFUL INTERVIEW WITH DANIEL KORETZ:
+WHEN TESTING TAKES OVER
+AVAILABLE VIA WWW.GSE.HARVARD.EDU/NEWS/UK/17/11/WHEN-TESTING-
+TAKES-OVER
+VERY USEFUL BLOG BY DAISY CHRISTODOULOU: HOW USEFUL
+ARE TESTS?
+AVAILABLE VIA HTTPS://DAISYCHRISTODOULOU.COM/2013/12/HOW-
+USEFUL-ARE-TESTS/
+VIDEO
+WIDE RANGING DISCUSSION WITH DANIEL KORETZ AND RICK
+HESS ON WHY TESTING HAS LED TO CHEATING AND POOR
+INSTRUCTION: HTTPS://YOUTU.BE/T4G7-NCTRLI

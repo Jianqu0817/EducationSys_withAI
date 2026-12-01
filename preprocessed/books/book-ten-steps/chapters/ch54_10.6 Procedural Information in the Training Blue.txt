@@ -1,0 +1,91 @@
+222  Step 7: Design Procedural Information
+10.6 
+Procedural Information in the
+Training Blueprint
+In the training blueprint, procedural information is specified per learning
+task, enabling learners to perform the recurrent aspects of those tasks. A dis-
+tinction can be made between (a) JIT information displays that spell out
+appropriate rules or procedures and their prerequisite knowledge elements,
+(b) examples of the information given in the displays (i.e., demonstrations
+and instances), and (c) corrective feedback. At the very least, JIT informa-
+tion displays are coupled to the first learning task for which they are relevant,
+though they may also be coupled to subsequent tasks that involve the same
+recurrent aspects. The JIT information displays are best exemplified by ele-
+ments of the learning task itself, so that learners see how demonstrations
+and/or instances fit into the context of the whole task. This requires the
+use of learning tasks that present a part of the problem-solving process or
+of the solution (e.g., modeling examples, case studies, completion tasks) and
+indicates the use of a deductive-expository strategy where the JIT informa-
+tion displays are illustrated by simultaneously presented examples. Corrective
+feedback on recurrent aspects of task performance is best given immediately
+after misapplication of a rule or procedural step. Whereas JIT information
+displays and related examples can often be designed before learners actually
+participate in an educational program, this may be impossible for corrective
+feedback because it depends on the behaviors of each individual learner.
+Nevertheless, some preplanning might be possible if typical errors of the
+target group can be and have been analyzed beforehand.
+If procedural information is not only coupled to the first learning task for
+which it is relevant but also to subsequent tasks, this is done via a process
+of fading. Fading ensures that the procedural information is repeatedly pre-
+sented, but in ever decreasing amounts until learners no longer need it. For
+instance, a help system may first systematically present relevant JIT informa-
+tion displays including a description of procedural steps and a demonstra-
+tion thereof as well as prerequisite information and instances exemplifying
+this information. In a second stage, the help system may only present the
+procedural steps and prerequisite information (i.e., leave out the examples).
+In a third stage, it may only present the procedural steps (i.e., also leave out
+the prerequisite information). And in a final stage, no information might be
+provided at all. As another example, a particular task environment may first
+explain why there is an error, then present only right/wrong feedback, and
+finally provide no corrective feedback at all. Fading not only insures that
+learners receive procedural information as long as they need it but also pro-
+vides better opportunities to present a divergent set of demonstrations and/
+or instances. Ideally, the whole set of examples should be representative for
+all situations that the presented rules or procedures can deal with.
+Concluding this chapter, Table  10.3 presents one task class out of the
+training blueprint for the moderately complex skill ‘searching for research
+
+Table 10.3 
+Preliminary training blueprint for the moderately complex skill ‘searching for relevant research literature.’ For one task
+class, a specification of the procedural information has been added to the learning tasks.
+Task Class 1
+Learners are confronted with situations where the concepts in the to-be-searched domain are clearly defined. Only a small
+number of articles are written about the subject, and articles are only written in one field of research. Therefore, the search
+needs only be performed on titles of articles in one database from the particular field of research. There are only a few search
+terms needed to perform the search, and the search will yield a limited amount of articles.
+Supportive Information: Modeling example
+Learners watch an expert perform a literature search and explain his or her actions while doing so.
+Supportive Information: Presentation of cognitive strategies
+• 
+SAP of the four phases involved in performing a literature search: (a) selecting an appropriate database, (b) formulating a
+search query, (c) performing the search, and (d) selecting results.
+• 
+SAPs for quickly scanning the relevance of scientific articles.
+Supportive Information: Presentation of mental models
+• 
+Conceptual model of literature-search concepts
+• 
+Structural model of how databases are organized and can be used
+•  Conceptual model of different types of scientific articles and how they are organized
+Learning Task 1.1: Case study
+Learners receive three worked-out (good) examples of literature searches. Each example describes different research questions
+in the same subject matter domain, the search query, and the produced list of articles. The learners have to study the
+examples and explain why the different search queries produced the desired results.
+Learning Task 1.2: Completion
+Learners receive a research question and an incomplete search
+query that produces a list containing irrelevant items. They
+must refine the search query using additional search terms,
+perform the search, and select the relevant articles.
+Procedural Information
+• 
+Procedures for operating the search program
+• 
+Procedures for using a thesaurus
+Learning Task 1.3: Conventional
+Learners receive a research question. They have to perform a
+literature search for the ten most relevant articles.
+Procedural Information
+• 
+Procedures for operating the search program (fading)
+• 
+Procedures for using a thesaurus (fading)

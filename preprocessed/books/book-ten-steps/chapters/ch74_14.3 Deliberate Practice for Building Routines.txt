@@ -1,0 +1,134 @@
+288  Domain-General Skills
+secondary training blueprint for the domain-general skill of information lit-
+eracy. For the sake of simplicity, procedural information and part-task prac-
+tice have not been included (for complete training blueprints for teaching
+information literacy skills, see Frerejean et al., 2016; Wopereis, Frerejean, &
+Brand-Gruwel, 2015). Note that what is—unspecified—supportive infor-
+mation in the primary blueprint is a learning task in the secondary blue-
+print! After all, the main goal of the information literacy learning tasks in
+the secondary blueprint is to identify the supportive information needed to
+carry out the domain-specific learning tasks in the primary blueprint.
+Intertwining training blueprints for domain-specific skills and domain-
+general skills is largely uncharted territory in the field of instructional
+design. For information literacy skills, the basic principle is to replace sup-
+portive information in the primary blueprint with learning tasks in the
+secondary blueprint and thus require learners to search for precisely this
+supportive information. Then, supportive information, procedural infor-
+mation, and part-task practice can be added to this secondary blueprint.
+In Table 14.3, supportive information has been specified at three levels of
+complexity for the domain-specific skills (i.e., three task classes for patent-
+examination learning tasks), but the three information literacy learning tasks
+connected to this supportive information are treated as being all on the same
+level of complexity (i.e., there is only one task class for information literacy
+learning tasks).
+Is Table 14.3 reflecting the optimal way of intertwining the two blue-
+prints? We have no definite answer to this question. It might possibly be
+better to distinguish task classes for both the patent-examination tasks and
+the information literacy tasks. This would have made the development of
+information literacy skills ‘smoother’ (due to a more gradual increase of task
+complexity), but the intertwining of the two blueprints more complex. In the
+combined blueprint in Table 14.3, learners also immediately have to search
+for the supportive information that they need in order to perform the first
+patent-examination learning tasks (tasks 1.1–1.3 in the primary blueprint).
+Thus, patent-examination skills and information literacy skills are developed
+in parallel right from the start of the training program. This approach, how-
+ever, might lead to a great deal of cognitive load and thus might impede
+learning of the primary task, the secondary task, or both. If this is the case,
+it might be preferable to start with the development of information literacy
+skills only after the patent-examination skills have been mastered on a basic
+level of complexity. In short, there are many open questions with regard to
+intertwining blueprints that can only be answered by future research.
+14.3  Deliberate Practice for Building Routines
+Ericsson and Lehman (1996; see also Ericsson, 2015) define the concept of
+deliberate practice as “the individualized training activities specially designed
+
+Domain-General Skills  289
+by a coach or teacher to improve specific aspects of an individual’s perfor-
+mance through repetition and successive refinement” (pp. 278–279; italics
+added), and they add that “to receive maximal benefit from feedback, indi-
+viduals have to monitor their training with full concentration, which is effort-
+ful and limits the duration of daily training” (p. 279; italics added). In the Ten
+Steps, deliberate practice thus is primarily concerned with the automation
+of recurrent aspects of performance, which relates to the presentation of
+procedural information and the provision of part-task practice. Furthermore,
+it aims to help learners monitor and control their performance, which relates
+to second-order scaffolding, so that learners gradually take over the regula-
+tion of their own learning. This will be further explained in the following
+subsections.
+Deliberating the Need for Procedural Information
+If we want learners to become involved in deliberate practice, it is important
+that they learn to make optimal use of procedural information that can help
+them improve recurrent aspects of their task performance. This procedural
+information can be in the form of JIT information displays with how-to
+instructions, but more often it will have the form of demonstrations that are
+carefully studied. For example, in sports, athletes will study video recordings
+of their main competitors in order to find out how particular routine behav-
+iors are precisely performed by them, with the main aim to learn from them
+and successively refine their own routine behaviors, or they may study video
+recordings of themselves, which they then analyze with their coaches to
+determine (a) what they are doing right or wrong, (b) how to improve what
+they are doing wrong, and (c) how to create a training regime to strengthen
+what they are doing right and correct what they are doing wrong. In Chap-
+ter 7, we already described how the golf player Tiger Woods meticulously
+studies video tapes of his opponents in order to refine his own techniques,
+that is, specific aspects of his own performance. As another example, sur-
+geons in training will observe expert surgeons in order to study how they
+operate particular tools, with the main aim to learn from them and practice
+operating the tools in the same way as they do. In order to scaffold the learn-
+er’s development of deliberate practice skills related to consulting procedural
+information, the support and guidance given to the learner must gradually
+decrease in a process of second-order scaffolding. This entails a gradual shift
+from unsolicited information presentation to solicited information presenta-
+tion (see Section 10.3). The following serves as an example:
+•
+In a first phase of learning, the teacher provides demonstrations, JIT
+information displays, and feedback precisely when the learner needs
+it (i.e., unsolicited information presentation through ‘contingent
+tutoring’).
+
+290  Domain-General Skills
+•
+In a second phase, the learner is free to consult demonstrations and/or
+JIT information displays when needed, but the teacher closely observes
+the learner, provides corrective feedback, and helps to find relevant pro-
+cedural information when this might help to improve performance (i.e.,
+solicited information presentation with guidance).
+•
+In a third phase, the learner is free to consult demonstrations and/or
+JIT information displays when needed, but there is no more guidance
+or feedback from the teacher (i.e., solicited information presentation
+without guidance).
+•
+In a fourth phase, the learner may be required to perform the tasks
+without the option to consult demonstrations and/or JIT information
+displays. This final phase only makes sense if the learner is expected to
+fully automate the recurrent task aspects under consideration. Yet full
+automation through part-task practice will typically be an important
+part of deliberate practice.
+Deliberating the Need for Part-Task Practice
+If we want learners to become involved in deliberate practice, we should also
+make them aware of how part-task practice can help to successively refine
+and fully automate recurrent aspects of their performance (Van Gog, Erics-
+son et al., 2005). Such deliberate practice can sometimes even lead to tem-
+porary drops in performance. For example, some years ago the golf player
+Tiger Woods announced that he wanted to improve one particular swing
+technique. He predicted a temporary drop of his position in the world rank-
+ings because ‘unlearning’ the old swing technique and learning the new
+one would take a lot of time-consuming part-task practice, resulting in a
+temporary drop in whole-task performance as reflected in these world rank-
+ings. This is precisely what happened! As another example, a surgeon who
+is confronted with new operating tools (e.g., a new laparoscope or hyst-
+eroscope) may decide to extensively practice the use of these tools on a
+part-task trainer available in a simulation lab before trying it on patients,
+because part-task practice will help improve whole-task performance in the
+operating room. In order to scaffold the learner’s development of deliber-
+ate practice skills related to independent part-task practice, the support and
+guidance given to the learner must again gradually decrease in a process of
+second-order scaffolding. This entails a gradual shift from dependent part-
+task practice to independent part-task practice (see Section 13.5). The fol-
+lowing serves as an example:
+•
+In a first phase, the teacher provides part-task practice to the learners
+and explains the most important principles underlying it (e.g., distribute
+practice sessions over time, practice under speed stress, intermix part-
+task practice with whole-task practice).

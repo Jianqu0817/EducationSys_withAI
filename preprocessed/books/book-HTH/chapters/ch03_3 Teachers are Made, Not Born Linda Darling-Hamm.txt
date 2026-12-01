@@ -1,0 +1,502 @@
+3   Teachers are Made, Not Born
+23
+DOI: 10.4324/9781003228165-4
+LINDA DARLING-HAMMOND ON TEACHER TRAINING
+TEACHERS ARE MADE,
+NOT BORN
+3
+
+24
+3
+1
+Teacher Effectiveness, Development, Growth
+TEACHERS ARE MADE,
+NOT BORN
+ARTICLE	Teacher quality and student achievement
+1
+QUOTE
+“Differential teacher effectiveness is a strong determinant of
+differences in student learning.” 
+2
+Why You Should Read This Article
+In his book Thinking in Jazz, Paul F. Berliner (2004) explores
+the layered complexities of an art form that is all-too-often
+misunderstood. Unlike Classical musicians who often have bestowed
+upon them words like “rigour” and “discipline”, Jazz is often dealt
+the back-handed compliment that comes with being a “knack” – in
+other words, something that you either have a feel for or you don’t.
+As Berliner puts it of Jazz players, “their skills are poorly understood,
+even downright misunderstood, and their knowledge undervalued by
+outsiders” (p. 5).
+In many ways, teaching might be the Jazz of the professional world.
+Like Jazz, teaching appears at first glance to be a loosely structured,
+fluid exercise, heavily dependent on improvisation. Like Jazz,
+teaching’s surface features shroud an underlying structure that is more
+nuanced and complex by comparison and which can be broken down,
+understood and improved upon in systematic ways. Like Jazz, teaching
+is subject to the diminishing characterisation of something one is
+“born-to-do” – for if becoming good at something is simply a case of
+having a knack for it, what does that say about the seriousness of the
+pursuit?
+Excellence in teaching, as with all other fields (including Jazz), is
+actually based on specific things one has learnt and can do to get better.
+Although there are many excellent teachers who have had no formal
+1
+DARLING-HAMMOND, L. (2000). TEACHER QUALITY AND STUDENT ACHIEVEMENT: A REVIEW OF
+STATE POLICY EVIDENCE. EDUCATION POLICY ANALYSIS ARCHIVES, 8(1), 1–44.
+2
+IBID., P. 2
+
+25
+3   Teachers are Made, Not Born
+training nor ever read any research, it is still fair to suggest that good
+teaching isn’t inborn, it doesn’t happen by accident, and seeing it as
+such fundamentally undervalues its richness, the challenge associated
+with doing it well, and the effort that good teachers have put into
+becoming good. Worse still, when teaching is relegated to the status
+of a “knack” profession in this way, decisions about how to fund the
+systems that prepare and develop teachers tend to adopt the same lack
+of seriousness.
+In giving teaching its due, researchers and educators alike have
+strived to better understand which factors contribute to effective
+teachers and subsequent achievement in students. To address this
+directly, we might first ask “What makes for a good teacher?” and
+then, “What conditions help connect teacher preparation, teacher
+effectiveness, and positive student outcomes?” These were some of the
+questions Linda Darling-Hammond sought to answer in her influential
+examination of the relationship between teacher quality and student
+achievement.
+Abstract of the Article
+Using data from a 50-state survey of policies, state case study analyses,
+the 1993–94 Schools and Staffing Surveys (SASS), and the National
+Assessment of Educational Progress (NAEP), this study examines the
+ways in which teacher qualifications and other school inputs are related
+to student achievement across states. The findings of both the qualitative
+and quantitative analyses suggest that policy investments in the quality
+of teachers may be related to improvements in student performance.
+Quantitative analyses indicate that measures of teacher preparation and
+certification are by far the strongest correlates of student achievement in
+reading and mathematics, both before and after controlling for student
+poverty and language status. State policy surveys and case study data
+are used to evaluate policies that influence the overall level of teacher
+qualifications within and across states. This analysis suggests that
+policies adopted by states regarding teacher education, licensing, hiring,
+and professional development may make an important difference in
+the qualifications and capacities that teachers bring to their work. The
+implications for state efforts to enhance quality and equity in public
+education are discussed.
+The Article
+Prior to Darling-Hammond’s work, little had been done within the US
+education context to examine the connection between education policy,
+teacher preparation, and student learning with such a systematic lens.
+
+26
+1
+Teacher Effectiveness, Development, Growth
+In order to yoke the big-picture of education policy to the specific
+conditions necessary for effective teacher preparation, she first set out
+to define, through reference to the existing literature, those factors most
+worthy of consideration when understanding the anatomy of an effective
+teacher. She names them as follows:
+
+Q General Intelligence.
+
+Q Subject Matter Knowledge.
+
+Q Knowledge of Teaching and Learning.
+
+Q Teaching Certification Status.
+First is the question of whether general intelligence and subject matter
+knowledge are prerequisites for teaching effectiveness. In the case of
+the former, most studies reveal a small and statistically insignificant
+relationship between teachers’ intelligence or general academic ability
+and their teaching performance. In the case of the latter, the extent of the
+relationship between subject matter knowledge and teacher effectiveness
+is shown to be “not as strong and consistent as one might suppose” (p. 3).
+The reason for this is that subject matter alone, without an appreciation
+and knowledge of teaching and learning, is a necessary but insufficient
+component of effective teaching.
+When compared to subject matter knowledge alone, knowledge
+of teaching and learning has a stronger and more positive effect on
+teacher effectiveness, as well as having a regulating relationship
+with subject specific knowledge. As Darling-Hammond puts it: “It
+may be that the positive effects of subject matter knowledge are
+augmented or offset by knowledge of how to teach the subject to
+various kinds of students. That is, the degree of pedagogical skill
+may interact with subject matter knowledge to bolster or reduce
+teacher performance” (p. 5).
+In other words, it isn’t so much a question of what teachers know or
+what they’re able to do but rather what teachers know and are able to do
+with what they know that has the most influence on the success of their
+practice.
+Grounded in this rationale, Darling-Hammond identifies “certification
+status” as the most reliable predictor of teacher effectiveness, precisely
+because effective teacher preparation combines aspects of subject matter
+knowledge with an understanding of teaching and learning that does
+justice to both. The operative word here is, of course, effective and, since
+not all teacher preparation experiences are created equal, it follows that
+the variance in standards of preparation counts for a lot when it comes to
+the teacher-quality-to-student-achievement dynamic. But what precisely
+accounts for these differences?
+Teacher effectiveness
+Teacher preparation
+and certification
+
+27
+3   Teachers are Made, Not Born
+IF IT’S NOT IN THE COURSE TEXTBOOKS, IS IT
+TAUGHT?
+POMERANCE ET AL. (2016) looked at the preparation of
+teachers by examining textbooks used in teacher education
+programmes in the United States for coverage of six learning/
+teaching strategies that have been shown to work: that is, proven
+practices that promote learning for all students, regardless of
+grade or subject, and that are especially potent with struggling
+students (Pashler et al., 2007). These strategies were pairing
+graphics with words, linking abstract concepts with concrete
+representations, posing probing/epistemic questions, alternating
+problems with their solutions provided and problems that
+students must solve, distributed practice, and retrieval practice.
+What they found was very sparse coverage and discussion of
+evidence-informed strategies in those textbooks and a logical
+conclusion is that if the textbooks don’t cover the topics, that the
+teachers also don’t. Tim Surma and his colleagues replicated this
+study for a subset of effective teaching practice (i.e., distributed
+practice and retrieval practice) in the Netherlands and Flanders,
+Belgium, and found the same disappointing results (2018).
+Where Do Differences in Teacher Preparation and Effectiveness
+Come From?
+In response to this question, much has been written about the
+implications of various school-based conditions and their effect-size on
+student achievement. For instance, minimising class sizes and improving
+pupil-teacher ratios are often seen as an aspirational goal on the road to
+improved outcomes for students.
+What makes Darling-Hammond’s study so interesting and influential is
+the way she exposes many of these assumed factors as either insignificant
+or secondary to the importance of investing in teacher quality. To do this,
+she examines data on public school teacher qualifications, as well as
+student characteristics and achievement over time. Her headline findings
+regarding teacher preparedness go a long way to dispelling (or at the very
+least repositioning) many of the assumptions we might hold around what
+gives rise to teacher effectiveness and student achievement. She concludes
+the following:
+
+Q Teacher quality characteristics such as certification status and degree
+in the field to be taught are very significantly and positively correlated
+Variance in teacher
+preparation
+Teacher quality
+characteristics
+
+28
+1
+Teacher Effectiveness, Development, Growth
+with student outcomes. Characteristics such as education level
+(percentage of teachers with master’s degrees) show positive but less
+strong relationships with education outcomes.
+
+Q Student characteristics such as poverty, non-English language status,
+and minority status are negatively correlated with student outcomes,
+and usually significantly so. These student characteristics are also
+significantly and negatively correlated with the qualifications of
+teachers; that is, the more socially advantaged the students, the more
+likely teachers don’t hold full certification and a degree in their field and
+the more likely they are to have entered teaching without certification.
+
+Q Other school resources, such as pupil-teacher ratios, class sizes, and
+the proportion of all school staff who are teachers, show very weak
+and rarely significant relationships to student achievement when
+aggregated.
+Examining the Impact of Teacher (In)Effectiveness on Student
+Achievement
+To underline the extent of the impact such factors determining the
+quality of teacher preparation can make, Darling-Hammond turns to
+Ferguson (1991) whose analysis of over 900 school districts in Texas
+arrived at a striking conclusion. In the study, Ferguson found that teacher
+expertise accounted for more of the inter-district variation in students’
+reading and mathematics achievement (and achievement gains) in
+grades 1 through 11 than student socioeconomic status. Indeed, Darling-
+Hammond highlights how the span of teacher expertise is so wide that
+if you control for socioeconomic status the differences in achievement
+between black and white students can be attributed more than any other
+factor to the differences in qualifications and expertise of their teachers.
+The Ferguson study is presented in conjunction with others which
+together offer an increasingly troubling picture, especially with concern
+to educational equity. Numerous studies found evidence of strong bias
+when it came to which students were allocated effective and less effective
+teachers (Jordan et al., 1997), as well as studies showing that African
+American students are nearly twice as likely to be assigned to the most
+ineffective teachers and half as likely to be assigned to the most effective
+teachers (Sanders & Rivers, 1996).
+These disparities in teacher preparedness are presented as the result of
+another disparity: the type and extent of teacher preparation investment
+from state to state in the US. The size of the gulf between states can be
+seen in international maths and science assessments, where top-ranking
+US states are on a par with the highest-scoring countries in the world
+and lower-ranking states score similarly to the bottom-ranked countries
+Student
+characteristics
+Investing in teachers
+
+29
+3   Teachers are Made, Not Born
+worldwide. This is to say, there are similar degrees of variance in student
+performance found within the United States alone as there are between
+countries around the world.
+As Darling-Hammond points out, the disparities in teacher
+investment, as well as the implications this has for student achievement,
+can be attributed as much to choice as necessity. She illustrates how
+“a number of high-growth states have enacted and maintained high
+standards for entry to teaching while many low-growth states have not”
+and that “policies appear to be at least as important as demographics in
+determining the qualifications of teachers hired and retained” (p. 11).
+A MATTER OF POLICY
+TO ILLUSTRATE The choices available to those considering
+the optimal approach to teacher preparation, Darling-Hammond
+sets out the policy-based variables that lead to effective teaching
+practice, or its inverse. Specifically, she shows how differences in
+teacher investment play out according to the following:
+The standards set for acceptance into
+and graduation from teacher preparation
+programmes.
+In a high-standards state (i.e., Minnesota) anyone wishing to
+teach high school “must complete a bachelor’s degree that
+includes a full major in the subject area to be taught plus
+coursework covering learning theory, child and adolescent
+development, subject matter teaching methods, curriculum,
+effective teaching strategies, uses of technology, classroom
+management, behavior and motivation, human relations, and the
+education of students with special needs. In the course of this
+work, the teacher must complete at least a college semester
+of student teaching under the supervision of a cooperating
+teacher who meets minimum standards”. In comparison, in a
+low-standards state (i.e., Louisiana), “Prospective high school
+teachers can be licensed without even a minor in the field
+they will be teaching. The state does not require them to have
+studied curriculum, teaching strategies, classroom management,
+uses of technology, or the needs of special education students,
+and they can receive a license with only six weeks of student
+teaching” (NASDTEC, 1997; Darling-Hammond, 1997).
+High standards for
+teachers
+Low standards for
+teachers
+(Continued)
+
+30
+1
+Teacher Effectiveness, Development, Growth
+The extent to which those standards are
+enforced.
+Comparing states that don’t allow for the hiring of unqualified
+teachers with those that consistently accept teachers who
+have not met their standards she states how, “in Wisconsin
+and eleven other states, for example, no new elementary or
+secondary teachers were hired without a license in their field in
+1994”. while “in Louisiana, 31% of new entrants were unlicensed
+and another 15% were hired on substandard licenses. At least
+six other states allowed 20% or more of new public school
+teachers to be hired without a license in their field (Darling-
+Hammond, 1997, Appendix A)”.
+Funding allocation for pre- and in-service teacher
+education and the extent to which induction
+supports for beginning teachers are funded or
+required.
+The extent of funding allocation differentials across states,
+particularly when it comes to the minimum requirements and
+mandates, is tied to funding. She found that “Student teaching
+requirements ranged from five weeks in Massachusetts to 18
+weeks in Wisconsin. As of 1994, the proportions of academic
+high school teachers teaching with both a 12 of 44 license and a
+major in their field ranged from a low of 52% to a high of 85%
+across states. The proportions of mathematics teachers teaching
+with less than a minor in the field ranged from a low of 9% to a
+high of 56% (Darling-Hammond, 1997, Appendices A and B)”.
+Standards
+enforcement
+Funding allocation
+(Continued)
+A Tale of Two States
+Darling-Hammond further shows how policy choices play out in
+real-world contexts, with telling exemplifications of what she calls
+“geographically proximate, demographically similar states” (p. 21)
+adopting differing approaches to the preparation and support of
+teachers over time. She refers to multiple states with varying conditions
+and fortunes across the span of the paper but two places in particular,
+North Carolina and Georgia, help to illustrate her point. Examining
+a period roughly spanning the mid-1980s to late 1990s, a compelling
+picture is offered of what happens when you prioritise effective teacher
+preparation, and what happens when you don’t.
+Priorities in
+education policy
+
+31
+3   Teachers are Made, Not Born
+Starting with North Carolina, Darling-Hammond presents a case of
+sustained, multi-faceted investment in teachers, showing how the state
+“coupled major statewide increases in teacher salaries and improvements
+in teacher salary equity with intensive recruitment efforts and initiatives
+to improve preservice teacher education, licensing, beginning teacher
+mentoring, and ongoing professional development” (p. 15). In the
+aftermath of this many-fronted policy push, Darling-Hammond points
+out that North Carolina saw the most significant improvement in
+mathematics and reading of any state in the nation, with an eleven-point
+gain in NAEP scores from 1992–1996.
+During roughly that same period in the 1980s, Georgia launched
+their own broad-based educational reforms. In their case, efforts were
+not centred around teacher investment but instead involved big bets
+on student testing as a driver of change. Extensive testing systems
+were created, with corresponding rewards and sanctions for students,
+teachers, and schools.
+Even though Georgia mandated tests for teachers, Darling-Hammond
+points out a critical flaw in the approach when she highlights how “they
+did not link these assessments to emerging knowledge about teaching
+or to new learning standards, nor did they invest in improving schools of
+education or ongoing professional development” (p. 18). This, coupled
+with the fact that “few districts in [Georgia] required teachers to hold a
+degree in the field to be taught and full state certification as a condition
+of hiring” (p. 18), is presented as a significant factor explaining flat-line
+student achievement in mathematics and declining scores in reading for
+Georgia during the same period when North Carolina experienced its
+significant gains.
+We have already identified how subject matter knowledge alone offers
+little without an appreciation of teaching and learning. Here, Darling-
+Hammond extends that conception to highlight the positive impact
+thoughtful, robust investment in teachers can have: Investment that
+acknowledges teachers’ emergent knowledge in both subject matter
+and teaching practice, and which organises its structures of support and
+accountability in keeping with that conception of teacher excellence and
+growth.
+Conclusions
+We started this chapter by saying that teachers are not born but made. In
+order to better understand what goes into their making, Linda Darling-
+Hammond offers a roadmap for moving the field from a place where
+“differential teacher effectiveness is a strong determinant of differences
+in student learning” (p. 2) towards a professional body of teachers “who
+
+32
+1
+Teacher Effectiveness, Development, Growth
+are more knowledgeable in their field and are skillful at teaching it to
+others” (p. 33).
+What makes her articulation of that change so compelling is the way
+she considers not only what we should expect from a good teacher, but
+also how we might create the conditions necessary for the forging of
+good teachers. Darling-Hammond:
+Prior to Darling-Hammond’s work, little had been done within the
+US education context to examine the connection between education
+policy, teacher preparation, and student learning with such a system­
+atic lens. In order to yoke the big-picture of education policy to the
+specific conditions necessary for effective teacher preparation, she
+first set out to define, through reference to the existing literature,
+those factors most worthy of consideration when understanding
+the anatomy of an effective teacher, namely: General Intelligence,
+Subject Matter Knowledge, Knowledge of Teaching and Learning, and
+Teaching Certification Status.
+Takeaways
+
+Q Two kinds of knowledge are necessary for teachers to succeed: subject
+matter knowledge and knowledge of teaching and learning.
+
+Q These two types of knowledge are interdependent variables: more
+powerful in concert than when they stand alone.
+
+Q Teacher certification, when delivered well, is the best pathway for
+developing good teachers since it brings together subject matter
+expertise and knowledge about teaching and learning together to
+optimal effect.
+
+Q Policies and priorities concerning the type and extent of investment
+in teacher preparation account for much of the difference found
+in teacher preparedness and, subsequently, differences in student
+achievement.
+
+Q While student demographic characteristics are strongly related to
+student outcomes, this is because less socially advantaged students
+are less likely to encounter teachers who are adequately certified and
+prepared to teach.
+
+Q A reconsideration of the standards applied to teacher preparation,
+the extent to which those standards are enforced, and the degree
+of investment in teacher preparation are all necessary factors in
+reforming teacher preparation.
+
+Q Investment should aim at improving that point of confluence where
+teachers’ growing knowledge of their subject meets their emerging
+understanding of teaching and learning.
+
+33
+3   Teachers are Made, Not Born
+References
+BERLINER, P. F. (2004). THINKING IN JAZZ: THE INFINITE ART OF IMPROVISATION. UNIVERSITY OF
+CHICAGO PRESS.
+DARLING-HAMMOND, L. (1997). DOING WHAT MATTERS MOST: INVESTING IN QUALITY TEACHING.
+NATIONAL COMMISSION ON TEACHING AND AMERICA’S FUTURE.
+DARLING-HAMMOND, L. (2000). TEACHER QUALITY AND STUDENT ACHIEVEMENT: A REVIEW
+OF STATE POLICY EVIDENCE. EDUCATION POLICY ANALYSIS ARCHIVES, 8(1), 1–44.
+FERGUSON, R. F. (1991, SUMMER). PAYING FOR PUBLIC EDUCATION: NEW EVIDENCE ON HOW
+AND WHY MONEY MATTERS. HARVARD JOURNAL ON LEGISLATION, 28(2), 465–498.
+JORDAN, H. R., MENDRO, R. L., & WEERSINGHE, D. (1997). TEACHER EFFECTS ON LONGITUDINAL
+STUDENT ACHIEVEMENT: A PRELIMINARY REPORT ON RESEARCH ON TEACHER EFFECTIVENESS. PAPER
+PRESENTED AT THE NATIONAL EVALUATION INSTITUTE. CREATE, WESTERN MICHIGAN UNIVERSITY,
+INDIANAPOLIS, IN.
+NATIONAL ASSOCIATION OF STATE DIRECTORS OF TEACHER EDUCATION
+AND CERTIFICATION. (1997). MANUAL ON CERTIFICATION AND PREPARATION OF EDUCATIONAL
+PERSONNEL IN THE UNITED STATES AND CANADA. NASDTEC.
+PASHLER, H., BAIN, P. M., BOTTGE, B. A., GRAESSER, A., KOEDINGER, K., MCDANIEL, M.,
+ET AL. (2007). ORGANIZING INSTRUCTION AND STUDY TO IMPROVE STUDENT LEARNING. IES PRACTICE
+GUIDE (NCER 2007–2004). NATIONAL CENTER FOR EDUCATION RESEARCH. AVAILABLE VIA HTTP://
+IES.ED.GOV/NCEE/WWC/PDF/PRACTICEGUIDES/20072004.PDF
+POMERANCE, L., GREENBERG, J., & WALSH, K. (2016, JANUARY). LEARNING ABOUT LEARNING:
+WHAT EVERY NEW TEACHER NEEDS TO KNOW. NATIONAL COUNCIL ON TEACHER QUALITY.
+AVAILABLE VIA WWW.NCTQ.ORG/DMSVIEW/LEARNING_ABOUT_LEARNING_REPORT.
+SANDERS, W. L., & RIVERS, J. C. (1996). CUMULATIVE AND RESIDUAL EFFECTS OF TEACHERS ON
+FUTURE STUDENT ACADEMIC ACHIEVEMENT. UNIVERSITY OF TENNESSEE VALUE-ADDED RESEARCH
+AND ASSESSMENT CENTER.
+SURMA, T., VANHOYWEGHEN, K., CAMP, G., & KIRSCHNER, P. A. (2018). DISTRIBUTED
+PRACTICE AND RETRIEVAL PRACTICE: THE COVERAGE OF LEARNING STRATEGIES IN FLEMISH AND
+DUTCH TEACHER EDUCATION TEXTBOOKS. TEACHING AND TEACHER EDUCATION, 74, 229–237.
+Suggested Readings and Links
+POMERANCE, L., GREENBERG, J., & WALSH, K. (2016, JANUARY).
+LEARNING ABOUT LEARNING: WHAT EVERY NEW TEACHER NEEDS TO KNOW.
+NATIONAL COUNCIL ON TEACHER QUALITY.
+AVAILABLE VIA WWW.NCTQ.ORG/DMSVIEW/LEARNING_ABOUT_
+LEARNING_REPORT
+SCOTT, C., & DINHAM, S. (2008). BORN NOT MADE: THE NATIVIST MYTH
+AND TEACHERS’ THINKING, TEACHER DEVELOPMENT, 12(2), 115–124.
+AVAILABLE VIA WWW.RESEARCHGATE.NET/PUBLICATION/39729741_
+BORN_NOT_MADE_THE_NATIVIST_MYTH_AND_TEACHERS’_THINKING
+VIDEOS
+IN THIS VIDEO,
+LINDA DARLING-HAMMOND, MADELYN GARDNER,
+AND MARIA E. HYLER FROM THE LEARNING POLICY INSTITUTE REACT
+TO THE TRUMP ADMINISTRATION’S 2017 PROPOSAL TO ELIMINATE
+$2.1 BILLION IN FEDERAL FUNDING DESIGNATED FOR TITLE II OF THE EVERY
+STUDENT SUCCEEDS ACT (ESSA). THEY ASK: DOES INVESTING IN TEACHER
+PROFESSIONAL DEVELOPMENT MAKE A DIFFERENCE? IF SO, WHAT SEPARATES
+EFFECTIVE PROFESSIONAL DEVELOPMENT FROM INEFFECTIVE OFFERINGS?
+AVAILABLE VIA WWW.YOUTUBE.COM/V/IKSCLXDEPFE&T=535S?START=
+424&END=1483
+
+34
+1
+Teacher Effectiveness, Development, Growth
+IN THIS VIDEO,
+MARY M. BRABECK, PHD, PROFESSOR OF APPLIED
+PSYCHOLOGY AND DEAN EMERITA OF THE STEINHARDT SCHOOL OF
+EDUCATION AT NEW YORK UNIVERSITY, TALKS ABOUT THE CHALLENGES
+ASSOCIATED WITH DETERMINING THE EFFICACY OF TEACHER PREPARATION
+PROGRAMS, AND SUGGESTS STRATEGIES FOR ADDRESSING THAT
+CHALLENGE, INCLUDING THE EFFECTIVE USE OF DATA.
+AVAILABLE VIA WWW.YOUTUBE.COM/WATCH?V=2XDBXILF6UK&LIST=
+PLXF85IZKTYWIRKVD3INQYG2Q7FXLMFUMD
+WEBSITES
+THE LEARNING POLICY INSTITUTE:
+EFFECTIVE TEACHER PROFESSIONAL
+DEVELOPMENT – REPORT AND ACCOMPANYING MATERIALS
+AVAILABLE VIA HTTPS://LEARNINGPOLICYINSTITUTE.ORG/PRODUCT/
+EFFECTIVE-TEACHER-PROFESSIONAL-DEVELOPMENT-REPORT
+DEANS FOR IMPACT:
+BUILDING BLOCKS OF EFFECTIVE TEACHER
+PREPARATION.
+AVAILABLE VIA HTTPS://DEANSFORIMPACT.ORG/BUILDING-BLOCKS/

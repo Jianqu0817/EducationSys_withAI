@@ -1,0 +1,511 @@
+22   WHY CONTEXT IS EVERYTHING
+221
+CONTEXT
+WHY CONTEXT IS EVERYTHING
+22
+
+222
+V
+LEARNING IN CONTEXT
+1
+
+ZIMMERMAN B. J. (1983). SOCIAL LEARNING THEORY: A CONTEXTUALIST ACCOUNT OF
+COGNITIVE FUNCTIONING. IN: C. J. BRAINERD (SERIES ED.) SPRINGER SERIES IN COGNITIVE
+DEVELOPMENT, RECENT ADVANCES IN COGNITIVE-DEVELOPMENTAL THEORY: PROGRESS IN COGNITIVE
+DEVELOPMENT RESEARCH (PP. 1–50). NEW YORK, NY: SPRINGER.
+QUOTE
+Learning is more than knowing what to do. It also involves knowing
+how to do it.
+Why you should read this chapter
+If you walk around the streets of Amsterdam, you hear lots of different
+languages spoken. Of course, much of what you hear is standard
+language spoken either by Dutch people or by tourists and landed
+immigrants. But there’s also a language that you hear that’s spoken
+primarily by Dutch youths that seems to bear resemblance to many
+languages, but can’t be pinned down to any one standard language: street
+language. As Amsterdam has a large population of residents from the
+Netherlands itself, first and second generation residents from former
+colonies (e.g. Aruba, Bonaire, Curacao, Suriname), and children of former
+economic “guest workers” from primarily Turkey or Morocco who’ve
+remained in the Netherlands, what you hear is a rich street language
+which is a strange cocktail of all of those. This language isn’t spoken
+at home nor is it taught in school, but is rather an example of social
+learning. This language is acquired either in action or from observing
+peers. And this isn’t only the case for “cognitive” learning. Social learning
+plays a role in acquiring attitudes, behaviours, and values and even in
+acquiring physical skills. When a child sees another child receive a treat,
+either as a reward for behaving politely or as a placation of a tantrum,
+then the child will possibly imitate the other child in the hope of also
+getting a treat. When a teenager sees a peer smoking a cigarette or
+PAPER
+
+“Social learning theory: A contextualist account of
+­cognitive functioning”1
+WHY CONTEXT IS EVERYTHING
+22
+
+223
+22   WHY CONTEXT IS EVERYTHING
+consuming alcohol, (s)he might be tempted to do the same, especially if
+these behaviours are likely to gain them more social acceptance.
+This chapter shows that learning occurs socially in terms of the
+modelling and imitation of specific tasks and behaviours but more
+importantly, it makes the claim that learning is highly contextual in
+nature (see also Chapter 23, The culture of learning) and is dependent
+largely on the prior knowledge of the learner and also on the way in
+which tasks are modelled. Put simply, social learning theory is the view
+that people learn by observing others. Though Albert Bandura published
+on social learning theory earlier than Barry Zimmerman, we chose his
+chapter as we feel it’s more relevant to education. It was a toss-up and
+Barry won.
+Abstract
+Social learning theory grew out of the efforts of Bandura and Walters
+(1959, 1963) to explain how children acquired information and behavior
+by observing people in natural settings. Initially they investigated
+youngsters’ simple imitation of common responses, such as aggression,
+by a model. Favorable results of this research prompted study of more
+complex classes of social learning, such as the development of emotional
+reactions (attraction and avoidance), cognitive and linguistic rules,
+self-regulating responses, personal standards, expectations, and self-
+efficacy judgments. This social interactionist approach to development
+revealed a distinctive but widely underestimated feature of children’s
+knowledge: At all levels of complexity, it remained highly dependent on
+the social environmental context from which it sprang. This property of
+thought also became evident to other theorists as they began to study
+cognitive functioning in naturalistic settings. Several of these theorists
+have discussed the implications of their research on the basis of a general
+epistemology termed “contextualism”.
+The chapter
+Zimmerman begins the chapter (p. 2) by stating that social learning
+theory “grew out of the efforts of Bandura and Walters to explain how
+children acquired information and behavior by observing people in
+natural settings”. It’s often seen as a bridge between behaviourist and
+cognitive learning theories encompassing attention, memory, and
+motivation. It can be seen as a reaction to the two prevalent – classical –
+explanations of learning, namely behaviourist models which saw
+behaviour as an internal mechanism which could be affected by classical
+conditioning and operant conditioning and cognitivist theories that saw
+learning as something that occurred in the brain. Both saw learning as
+Social context and
+individual behaviours
+SOCIAL LEARNING
+THEORY
+We learn by
+observing others
+Social interactionist
+approach
+CONTEXTUALISM
+Viewing cognitive
+processes in the real
+world
+CLASSICAL
+CONDITIONING
+Involuntary stimulus
+and response
+OPERANT
+CONDITIONING
+Voluntary stimulus
+and response
+
+V
+LEARNING IN CONTEXT
+224
+unrelated to its surroundings and independent of contextual factors. It
+also formed a shift away from studying cognition in laboratory settings
+to studying in more naturalistic settings broadly grouped under the
+category of “contextualism” (Jenkins, 1974; Labouvie-Vief & Chandler,
+1978; Pepper, 1970). The central claims of contextualism are:
+1. Person–environment interaction. Individuals make meaning through
+their interaction and relationship with the broader environment,
+where “environment” refers not just to the physical world but also the
+thoughts and actions of others (see Figure 22.1).
+People interact with
+their environment
+FIGURE 22.1
+AN INTERA­
+CTIONIST VIEW
+OF SUBJECT AND
+ENVIRONMENTAL
+CONTRIBUTIONS
+TO CAUSATION
+OF EVENTS
+(ZIMMERMAN,
+1983, P. 8)
+2. Events as holistic phenomena. Events in the world are not experienced
+by the individual as discrete episodes but rather as “cognitively unified
+phenomenon” (p. 8). An event is broken down into elements called
+strands and the relationships between those strands are called textures.
+An example of this is sentence comprehension (Jenkins, 1974) where
+the individual words in a sentence can be understood as strands and
+their relationships as textures. If one person asks another “when will it
+come?”, the meaning of this question is dependent on a range of other
+factors such as intonation, facial expression, the individual character
+of the person, and the location of the individuals. In this case we’re
+speaking about a bus stop where an agitated pedestrian who’s late for
+an appointment (intonation, facial expressions) refers to “it” (the bus
+as he’s standing at a bus stop).
+3. Contextualism is comprehensive and dynamic. William James observed
+that it’s almost impossible to analyse cognitive process in an elemental
+way because the human mind is always reacting to its environment.
+He suggested that “the human mind should be studied ‘in motion’ as
+a person adapted to changing environmental contexts” (p. 11). For the
+contextualist, the idea that psychological events can be reduced to a
+set of basic associations such as computer programs or logic, as early
+cognitivists did, needed to be rejected (Jenkins, 1974; Labouvie-Vief &
+Chandler, 1978; Neisser, 1976).
+Events are made
+up of strands and
+textures
+
+22   WHY CONTEXT IS EVERYTHING
+225
+Development is ongoing and diverse. Contextualists take issue with
+stage-theorists and their claims of the universal nature of cognitive
+development; that human development is universal, sequential and
+hierarchical. They claim that social developments such as entering
+school or changes in their home life affect performance shifts with a
+greater degree of accuracy than age or a stage of development.
+4. Research methods and goals must be revised. The contextualist view
+takes issue with traditional methods of research as “little attention
+is given to the confounding effects of historical and social context
+variables on age” (p. 14). Many researchers will compare research
+done in the laboratory with research done in the field, which raises
+the question of ecological validity or “the extent to which the envi-
+ronment experienced by the subjects in a scientific investigation has
+the properties it is supposed or assumed to have by the investigators”
+(Bronfenbrenner, 1979, p. 29).
+According to Zimmerman, contextualists “assume that reality is dynamic
+and continuous in flow and that knowledge is the ever-changing
+cumulative product of one’s personal transactions with the proximal and
+distal environment” (p. 17). This contextualist worldview is often contrasted
+with what is called the realist worldview which is often pejoratively
+characterised as a mechanistic, reductionist, or even cognitivist worldview.
+Table 22.1 summarises the differences between the two. We (the authors)
+must note here that a third worldview is often added here – the relativist
+worldview – but this falls outside of the scope of this chapter.
+STAGE-THEORY
+Belief that cognitive
+development is in
+stages and can be
+observed as such
+Ecological validity
+BELIEF
+REALIST WORLDVIEW
+CONTEXTUALIST WORLDVIEW
+Ontological:
+Nature of reality
+and standards
+for judging truth
+Reality is objective: Truth
+corresponds to external
+reality and universal
+standards.
+There is no objective reality: Truth
+is consensual based on negotiated
+standards.
+Epistemological:
+Nature of
+knowledge and
+knowing
+Knowledge and knowing is:
+■
+■Objective and universal
+■
+■Independent of knower
+■
+■Relatively unchanging
+Knowledge and knowing is:
+■
+■Situational
+■
+■Adapted by knower to fit
+contextual demands
+■
+■Changes consensually
+Pedagogical:
+Nature of
+teaching and
+learning
+Teaching and learning is:
+■
+■Transmissive
+■
+■Teacher-centred
+■
+■Expert dissemination
+to passive but self-
+regulating recipients
+with little peer role
+Teaching and learning is:
+■
+■Transactional
+■
+■Student and group-centred
+■
+■Supportive co-collaborator
+and co-participant with
+self-regulating students and
+collaborative peers
+TABLE 22.1
+A COMPARISON
+OF THREE BELIEFS
+ACROSS TWO
+EPISTEMOLOGICAL
+WORLDVIEWS
+(BASED ON
+SCHRAW &
+OLAFSON, 2002)
+
+V
+LEARNING IN CONTEXT
+226
+Based on the contextualist view, it is argued that the beginning of social
+learning theory starts with Bandura’s social learning formulation (Bandura
+& Walters, 1959, 1963) in which Bandura argued that social modelling and
+experience has a determining influence of child development. Bandura’s
+theory (1971) claimed that there were four subprocesses in human learning
+behaviour; two which are cognitive (attention and retention) and two
+which are noncognitive (motivation and motoric). As Zimmerman notes
+“for children to learn from models, they must perceive and attend to such
+models” (p. 19). “Cognitive rule learning” refers to the fact that individuals
+will form a hierarchy of rules through the observation of others
+performing the task. Social learning theorists have noted that learning is
+possible without social models but that they are often inefficient as they
+depend on previous rule learning and naturalistic reinforcement.
+In terms of cognitive functioning, social learning theorists take the view
+that a child’s level of task-specific knowledge is a critical factor rather than
+their age, and that this knowledge is based on their prior experience with
+family members and peers. Physical maturation is believed to have a lesser
+role in development since experience is dependent on the child’s physical
+capabilities at a certain age. In other words, it is not so much the age of the
+child which determines their cognitive functioning but rather the social
+conditions in which they have been. Critically, what is expected of them
+at that particular age will determine how an adult will relate to them. For
+example, you would not expect a 2-year-old to read a Modernist novel but
+you would expect them to “read” a picture book. Zimmerman notes that
+Myers and Perlmutter (1978) conducted a study on word recall by 2-year-
+olds and 4-year-olds and discovered that “age-related improvements in
+recall were uncorrelated with the use of such general strategies as rehearsal,
+elaboration, or organization. They concluded that age differences in recall
+were due to the older children’s superior content knowledge” (p. 28).
+Zimmerman puts forward the hypothesis that where experience is
+unrelated to someone’s age, that variable of experience is a strong predictor
+of learning. “Experience” is more specifically defined as “familiarity with
+a task or object” (p. 28). This was explored in a study by Micki Chi (1978)
+where adults and 10-year-olds were tested on their predictive skills on
+chess tasks with the “twist” being that the 10-year-olds were chess experts
+and the adults were novices. Both groups were asked to examine an
+arrangement of chess pieces for 10 seconds and then recall it from memory
+and they were also asked to predict how many trials they would need
+to get it correct. Not only were the children better in recalling the chess
+pieces but they were also better at predicting how many attempts they
+would need to get it correct. The conclusion was that “specific task-related
+knowledge outweighed all other factors (including information processing
+capacity measures) in explaining age differences in recall” (p. 28).
+COGNITIVE
+FUNCTIONING
+Specific knowledge
+matters more than
+age
+EXPERIENCE
+Degree of familiarity
+
+22   WHY CONTEXT IS EVERYTHING
+227
+In linguistic acquisition, several social elements are reported to be
+highly salient factors such as parent facial cues and reinforcement
+(Brown, 1976), which indicated that comprehension and imitation
+were highly dependent on the “specific dynamic experience” (p. 35)
+of observing others. A final key point made by Zimmerman is that
+universal theories of learning have become increasingly unsatisfactory
+as “evidence of the contextual dependency of children’s knowledge
+continues to mount” (p. 39).
+Conclusions/implications of the work for educational
+practice
+The central idea from this work is that people learn through observing
+others and so it’s of vital importance to educators to consider exactly
+what students will be observing. Learners need not only to see tasks
+being performed but learners, particularly novices, need to see
+the performance and execution of those tasks broken down into
+constituent parts, which is where teachers need to consider how they
+are sequencing and modelling curriculum content (see also Chapter 24,
+Making things visible). This chapter also illustrates a common theme
+in this book, namely that most learning does not happen in a context-free
+way and that generic skill approaches to learning are often ineffective.
+It is particularly important that a requisite amount of context-specific
+knowledge is gained before attempting most tasks.
+UNIVERSAL
+THEORIES OF
+LEARNING
+A problem when
+context is taken into
+account
+THE IMPORTANCE OF CONTEXT-SPECIFIC
+KNOWLEDGE
+IN 1988, Donna Recht and Lauren Leslie did a study in which
+they asked seventh and eighth graders to read a passage about
+baseball. They used four groups: one group had kids who were
+strong readers (top 30%) who knew a lot about baseball, one had
+struggling readers (bottom 30%) who knew a lot about baseball,
+one had strong readers with who knew little about baseball, and
+one had struggling readers who knew little about baseball.
+EXAMPLE
+Importance of prior
+knowledge
+When, after reading a paragraph about baseball, the kids were
+asked a series of comprehension questions, Recht and Leslie saw
+results which they didn’t really expect. Strong readers with a high
+knowledge of baseball performed best, but a close second were the
+struggling readers who knew a lot about baseball. These readers even
+outperformed their strong reading peers! The graph below shows
+how important context-specific knowledge is (see Figure 22.2).
+
+V
+LEARNING IN CONTEXT
+228
+FIGURE 22.2
+THE
+IMPORTANCE OF
+CONTEXT-
+SPECIFIC
+KNOWLEDGE
+FOR READING
+COMPREHENSION
+(RECHT & LESLIE,
+1988)
+The term social learning implies that children learn in a social way as
+advocated by constructivists and while an element of this is true, an
+important factor often ignored is the previous knowledge of the child
+and the completeness of the modelled example. Social learning is not
+always positive; for example, unstructured experiences where children
+are engaging in low-level discussion about a play or even outright
+misconceptions of the parts of an atom are not useful at all. In that sense, it
+is vital that teachers consider the previous knowledge of the students and
+the types of modelling that is happening in their classroom; specifically
+whether real learning is actually happening or whether the students are just
+being busy. So the implication here is clear: children need clear modelled
+examples of how to succeed and secondly, they need a pre-requisite of
+specific knowledge in order to “unlock” the skills from the specific task.
+How to use the work in your teaching
+Modelling does not just refer to the teacher instructing a student. Other
+powerful ways of harnessing the tenets of social learning theory include
+peer teaching, where one student will instruct another student in an area in
+which they are particularly proficient. Setting up a mentorship programme
+where certain students are paired with others can have a powerful effect
+on learning as children are most likely to imitate the behaviour of their
+peers, particularly if the outcomes are seen as favourable. Possibly the
+most straightforward and powerful way of enacting social learning is to
+ask students to read out a piece of work that is an exemplar model of how
+to solve a problem or express an idea. If this becomes a regular part of class
+feedback on classroom assessments, the gains can be significant as peers
+can frame the steps to success in a way that teachers sometimes can’t.
+Social learning is
+not as simple as it
+sounds
+Students often pay
+more attention to
+peers than adults
+
+22   WHY CONTEXT IS EVERYTHING
+229
+One of the more subtle claims that this chapter makes is that
+modelling needs to be relatively complete in order to be effective and for
+children to learn the “rules” of a given task or objective. For example,
+Zimmerman (1974) instructed preschool children in a new method of
+grouping pictures that differed from a spontaneous method used by the
+children. The older children were able to switch back and forth between
+methods but the 3- and 4-year-olds were unable to until they were shown
+a method that flexibly used both methods together. In other words, these
+children needed to have explicit modelling not just of both methods but
+of using them interchangeably in order to be successful, and interestingly,
+individual differences between the children disappeared when this was
+done. The important point here is that when modelling something such
+as how to complete an equation or write an introduction to an essay, the
+crucial aspect is the completeness of the modelling. In cases where there
+are gaps in what is being modelled, the students with the stronger prior
+knowledge in these areas will be more successful. So, when teaching
+something (especially to novices) be as explicit as possible, otherwise you
+are just widening the gap between the students who have knowledge and
+those who don’t.
+A good example of this is in teaching students to write well. English
+teachers can be particularly effective if they model ways in which
+students can learn vicariously. They can do this in two ways: firstly by
+actually explicitly modelling to the class by writing a full essay or creative
+piece themselves “live” in front of the class, where they break down
+exactly what choices they have made and why, either by using a visualiser
+or simply typing on a screen. Secondly, as mentioned above, they can
+facilitate peer teaching by asking one of their students to model to their
+peers how they constructed a particular piece of writing by handing our
+copies of a particularly good piece of writing and having them break it
+down to the rest of the class step by step.
+Takeaways
+■
+■Social learning is highly contextual in nature and this is often ignored.
+■
+■Universal accounts of cognitive functioning are problematic.
+■
+■It’s not so much a child’s age that determines performance but rather
+their previous knowledge based in their social experience.
+■
+■When learning rules to complete a task, the key element for novices is
+the completeness of the modelling.
+■
+■Carefully sequenced and explicit modelling of tasks is more effective
+than unstructured, naturalistic modelling experiences.
+■
+■Techniques such as peer teaching, imitation, role playing, and so forth
+are good examples of ways to facilitate social learning.
+Modelling needs
+to be a complete
+model to function
+well
+
+V
+LEARNING IN CONTEXT
+230
+References
+BANDURA, A. (1971). PSYCHOLOGICAL MODELING – CONFLICTING THEORIES. CHICAGO, IL:
+ATHERTON/ALDINE.
+BANDURA, A., & WALTERS, R. (1963). SOCIAL LEARNING AND PERSONALITY DEVELOPMENT. NEW
+YORK, NY: HOLT.
+BANDURA, A., & WALTERS, R. H. (1959). ADOLESCENT AGGRESSION. NEW YORK, NY: RONALD
+PRESS.
+BRONFENBRENNER, U. (1979). THE ECOLOGY OF HUMAN DEVELOPMENT. CAMBRIDGE, MA:
+HARVARD UNIVERSITY PRESS.
+BROWN, I., JR. (1976). ROLE OF REFERENT CONCRETENESS IN THE ACQUISITION OF PASSIVE
+SENTENCE COMPREHENSION THROUGH ABSTRACT MODELING. JOURNAL OF EXPERIMENTAL CHILD
+PSYCHOLOGY, 22, 185–199.
+CHI, M. T. (1978). KNOWLEDGE STRUCTURES AND MEMORY DEVELOPMENT. IN R. S. SIEGLER
+(EDS.), CHILDREN’S THINKING: WHAT DEVELOPS?. HILLSDALE, NJ: ERLBAUM.
+JENKINS, J. J. (1974). REMEMBER THAT OLD THEORY OF MEMORY? WELL, FORGET IT!. AMERICAN
+PSYCHOLOGIST, 29, 785–795.
+LABOUVIE-VIEF, G., & CHANDLER, M. J. (1978). COGNITIVE DEVELOPMENT: IDEALISM VS.
+CONTEXTUALISM. IN P. B. BALTES (ED.), LIFE SPAN DEVELOPMENT AND BEHAVIOR (PP. 181–210). NEW
+YORK: ACADEMIC PRESS.
+MYERS, N. A., & PERLMUTTER, M. (1978). MEMORY IN THE YEARS TWO TO FIVE. IN P. H.
+ORNSTEIN (ED.), MEMORY DEVELOPMENT IN CHILDREN (PP. 191–218). HILLSDALE, NJ: ER1BAUM.
+NEISSER, U. (1976). COGNITION AND REALITY. SAN FRANCISCO, CA: W.H. FREEMAN.
+PEPPER, S. C. (1970). WORLD HYPOTHESES. BERKELEY, CA: UNIVERSITY OF CALIFORNIA PRESS.
+RECHT, D. R., & LESLIE, L. (1988). EFFECT OF PRIOR KNOWLEDGE ON GOOD AND POOR
+READERS’ MEMORY OF TEXT. JOURNAL OF EDUCATIONAL PSYCHOLOGY, 80, 16–20.
+SCHRAW, G., & OLAFSON, L. (2002) TEACHERS’ EPISTEMOLOGICAL WORLDVIEWS AND
+EDUCATIONAL PRACTICES. ISSUES IN EDUCATION, 8 (2), 99–149.
+ZIMMERMAN, B. J. (1983). SOCIAL LEARNING THEORY: A CONTEXTUALIST ACCOUNT OF
+COGNITIVE FUNCTIONING. IN C. J. BRAINERD (SERIES ED.), SPRINGER SERIES IN COGNITIVE
+DEVELOPMENT, RECENT ADVANCES IN COGNITIVE-DEVELOPMENTAL THEORY: PROGRESS IN COGNITIVE
+DEVELOPMENT RESEARCH (PP. 1–50). NEW YORK, NY: SPRINGER.
+ZIMMERMAN, B. J., & ROSENTHAL, T. L. (1974). CONSERVING AND RETAINING EQUALITIES
+AND INEQUALITIES THROUGH OBSERVATION AND CORRECTION. DEVELOPMENTAL PSYCHOLOGY,
+10, 260–268.
+Suggested readings and links
+A SHORT VIDEO ON THE IMPORTANCE OF BANDURA’S BOBO
+DOLL EXPERIMENT WHERE SOCIAL LEARNING IS ACHIEVED VIA
+MODELLING OF BEHAVIOUR IS
+AVAILABLE FROM HTTPS://YOUTU.BE/ZERCK0LRJP8.
+BANDURA’S FOUR PRINCIPLES OF SOCIAL LEARNING THEORY.
+AVAILABLE FROM WWW.TEACHTHOUGHT.COM/LEARNING/PRINCIPLES-
+OF-SOCIAL-LEARNING-THEORY/.
+A VIDEO EXPLAINING RECHT AND LESLIE’S (1988) BASEBALL
+STUDY IS
+AVAILABLE FROM WWW.YOUTUBE.COM/WATCH?V=
+QP6QPSRR3CG.

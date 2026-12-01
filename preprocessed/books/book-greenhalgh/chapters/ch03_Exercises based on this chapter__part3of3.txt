@@ -1,0 +1,794 @@
+review of mask trials which did measure compliance demonstrated a ‘dose–­
+response’ effect; that is, the more the trial participants actually wore masks,
+the less likely they were to become infected [18].
+In short, RCTs of masks in the control of respiratory infections include
+some that were well designed and reflected what is known about mechanism
+of transmission and some whose authors ignored mechanistic evidence both
+when they designed the intervention and when they interpreted their
+findings.
+Thousands of lives were probably lost as a result of what was incorrectly
+claimed to be an ‘evidence-­based’ approach, dismissing or downgrading
+mechanistic evidence, over-­valuing findings from poorly designed or irrele-
+vant RCTs and advocating for inaction where RCT evidence was lacking. As
+we argued in ‘Adapt or die’ [5], the mask example put EBM/EBHC in a poor
+light. This and other examples from the COVID-­19 pandemic should be seen
+as an epistemic opportunity for the EBHC movement to come to better
+understand, debate and embrace EBM+.
+One final word of warning. Mechanistic evidence comes in many forms,
+and you may or may not be an expert in the kind of research presented in a
+paper which purports to demonstrate causality. The critical appraisal of
+mechanistic evidence is beyond the scope of this book, but before you accept
+a published mechanistic study as evidence of causality, do ask an expert in
+the relevant scientific subfield to help you interpret it.
+Exercises based on this chapter
+1. Take a look at Beaulé and colleagues’ paper on mechanistic evidence on
+the significance of cam morphology in the development of hip osteoar-
+thritis [19]. They apply the Bradford Hill criteria to examine whether cam
+morphology (a bony bump at the head-­neck junction of the hip on x-­ray
+or scan), which is relatively common in adolescent athletes and often
+asymptomatic, is causally linked to the development of hip arthritis at an
+early age. On the basis of the evidence they present, do you believe that
+cam morphology causes arthritis?
+2. Consider the question of whether repetitive head trauma in sport leads to
+brain damage (chronic traumatic encephalopathy). Some sports involve
+this kind of trauma, and ex-­athletes may develop premature dementia, but
+did the repetitive head trauma cause the condition? Read the paper by
+Nowinski et al. [20], then make a list of arguments for and against a causal
+link.
+
+276  How to read a paper
+Chapter 18
+References
+1. Kristjansson EA, Robinson V, Petticrew M, et al. School feeding for improving the
+physical and psychosocial health of disadvantaged elementary school children.
+Cochrane Database of Systematic Reviews 2007; (1): CD004676.
+2. Greenhalgh T, Kristjansson E, Robinson V. Realist review to understand the
+­efficacy of school feeding programmes. BMJ 2007; 335: 858–­61.
+3. Tresker S. Treatment effectiveness and the Russo–­Williamson thesis, EBM+, and
+Bradford Hill’s viewpoints. International Studies in the Philosophy of Science 2021;
+34: 131–­58.
+4. Aronson JK, Auker-­Howlett D, Ghiara V, et al. The use of mechanistic reasoning
+in assessing coronavirus interventions. Journal of Evaluation in Clinical Practice
+2021; 27: 684–­93.
+5. Greenhalgh T, Fisman D, Cane DJ, et al. Adapt or die: how the pandemic made the
+shift from EBM to EBM+ more urgent. BMJ Evididence-­Based Medicine 2022; 27:
+253–­60.
+6. Clarke B, Gillies D, Illari P, et al. Mechanisms and the evidence hierarchy. Topoi
+2014; 33: 339–­60.
+7. Williamson J. Establishing causal claims in medicine. International Studies in the
+Philosophy of Science 2019; 32: 33–­61.
+8. Williamson J. Establishing the teratogenicity of Zika and evaluating causal crite-
+ria. Synthese 2021; 198: 2505–­18.
+9. Bradford Hill A. The environment and disease: association or causation?
+Proceedings of the Royal Society of Medicine 1965; 58: 295–­300.
+10. Fedak KM, Bernal A, Capshaw ZA, Gross S. Applying the Bradford Hill criteria in
+the 21st century: how data integration has changed causal inference in molecular
+epidemiology. Emerging Themes in Epidemiology 2015; 12:14.
+11. Russo F, Williamson J. Interpreting causality in the health sciences. International
+Studies in the Philosophy of Science 2007; 21: 157–­70.
+12. Parkkinen V-­P, Wallmann C, Wilde M, et al. Evaluating Evidence of Mechanisms
+in Medicine: Principles and procedures. Berlin: Springer Nature; 2018.
+13. Greenhalgh T, MacIntyre CR, Baker MG, et al. Masks and respirators for preven-
+tion of respiratory infections: a state of the science review. Clinical Microbiology
+Reviews 2024; 37:e00124-­23. doi: 10.1128/cmr.00124-­23.
+14. Kutter JS, de Meulder D, Bestebroer TM, et al. SARS-­CoV and SARS-­CoV-­2 are
+transmitted through the air between ferrets over more than one meter distance.
+Nature Communications 2021; 12: 1653.
+15. Greenhalgh T, Jimenez JL, Prather KA, et al. Ten scientific reasons in support of
+airborne transmission of SARS-­CoV-­2. Lancet 2021; 397: 1603–­5.
+16. Greenhalgh T, Ozbilgin M, Tomlinson D. How covid-­19 spreads: narratives,
+counter narratives, and social dramas. BMJ 2022; 378: e069940.
+17. Abaluck J, Kwong LH, Styczynski A, et  al. Impact of community masking on
+COVID-­19: a cluster-­randomized trial in Bangladesh. Science 2022; 375: eabi9069.
+18. Kollepara PK, Siegenfeld AF, Taleb NN, Bar-­Yam Y. Unmasking the mask studies:
+why the effectiveness of surgical masks in preventing respiratory infections has
+been underestimated. Journal of Travel Medicine 2021; 28: taab144.
+
+EBM+: the importance of mechanistic evidence  277
+Chapter 18
+19. Beaulé PE, Grammatopoulos G, Speirs A, et al. Unravelling the hip pistol grip/
+cam deformity: origins to joint degeneration. Journal of Orthopaedic Research
+2018; 36: 3125–­35.
+20. Nowinski CJ, Bureau SC, Buckland ME, et al. Applying the Bradford Hill criteria
+for causation to repetitive head impacts and chronic traumatic encephalopathy.
+Frontiers in Neurology 2022; 13: 938163.
+
+How to Read a Paper: The Basics of Evidence-Based Healthcare, Seventh Edition.
+Trisha Greenhalgh and Paul Dijkstra.
+© 2025 John Wiley & Sons Ltd. Published 2025 by John Wiley & Sons Ltd.
+Papers that report consensus
+exercises
+Chapter 19
+Think about the last time you and fellow students or colleagues discussed a
+contentious healthcare topic –­ say a journal club on the benefits and possible
+harms of intermittent fasting, or the appropriate level of medical intervention
+during pregnancy and labour. Why was this topic important enough to be
+discussed? Did everyone in the room have a good grasp of the current
+evidence? How did you and your colleague-­friends interpret the evidence?
+Did everyone agree? When sharing their views, were some people more
+passionate than others? Did you appreciate how different priorities, different
+professional or cultural backgrounds, different experiences, and maybe
+different ages and genders shaped opinions? Did one or two people perhaps
+dominate the discussion? Who facilitated the discussion and how did they
+do? How were differences of opinion reconciled? Did you reach consensus?
+And, importantly, were you still good colleagues at the end of the discussion?
+Consensus in healthcare is difficult. Even when good evidence on a topic
+exists, ‘experts’ often disagree on, for example, how to interpret and apply
+evidence (in clinical practice, research agendas, policy etc). Opinions matter,
+especially in the absence of good or high-­quality evidence. Even high-­quality
+evidence is contextual; do you and your colleagues always agree how to apply
+the evidence in your specific context? Probably not! A consensus exercise on
+a controversial healthcare topic is therefore often necessary to define the level
+of agreement and, importantly, surface areas of tension, dissent and disagree-
+ment. Here, power matters –­ who (individual or group) in a consensus dis-
+cussion could potentially dominate –­ and how can we ensure that all voices
+are heard?
+When consensus researchers neglect to specifically address power dynam-
+ics in their expert panels, marginalised and minoritised individuals and
+groups will be even more sidelined. And the consensus exercise will dismally
+fail in its objective to represent the views of a group of experts on a topic.
+A detailed discussion of power (and its influence on consensus discussions) is
+
+Papers that report consensus exercises  279
+Chapter 19
+beyond the scope of this chapter. If you are interested in this topic, you might
+want to read social science studies of the links between power, status and
+knowledge in science (one example is a paper by Trisha and co-­authors [1]).
+This chapter orients you to think critically when reading a consensus
+method paper and equips you with a basic appraisal framework: ten ­questions
+to ask about such a paper.
+Why are consensus method papers important?
+Uncertainty fuels anxiety, especially in healthcare. Clinician and patient
+uncertainty breed decision-­making anxiety that could lead to medical errors
+and resource overuse. On the other hand, when clinicians struggle to embrace
+uncertainty, their overconfidence could inevitably lead to medical reversal
+(when well-­designed trials prove popular health practices, like arthroscopy for
+knee osteoarthritis, wrong [2]). The quest for more certainty in healthcare is
+therefore one of the main drivers of consensus exercises. During a consensus
+exercise, a group of ‘experts’, ideally using ­consensus methods, come together
+to agree on (or rate the importance of) ­several items (e.g. actions or statements)
+to bridge the gap between empirical evidence on a specific topic and what to
+do. Such consensus from a group of experts using formal methods is generally
+more reliable than individual opinions or experiences.
+Consensus methods are used in different areas of healthcare, especially
+when ‘experts’ need to agree on definitions, taxonomy (e.g. classification of
+disease), patient-­reported outcome measures, clinical practice guidelines,
+diagnostic guidelines, research priority setting, forecasting, healthcare rationing,
+policy and research reporting guidelines and so on. The International Olympic
+Committee (IOC), for example, has published 29 consensus statements on
+topics like relative energy deficiency in sport (REDs), concussion and mental
+health in elite athletes (https://olympics.com/ioc/medical-­scientific).
+How do experts choose and reach consensus
+on a specific topic?
+A consensus exercise is hard work. It always involve differences of opinion,
+emotions and tension (and, as mentioned above, power!) that must be
+­grappled with for it to be a true ‘consensus exercise’. This is important. We
+often see haphazard GOBSATs (‘good old boys sat around a table’; see
+Chapter 1) reported as a ‘consensus agreement’. While we might read: ‘Experts
+agreed on…’, it is obvious that a small group of ‘expert friends’ (often pre-
+dominantly white, medically qualified men) reached consensus without any
+mention of grappling with disagreement and tension! Minoritised groups or
+less powerful individuals (e.g. patient) were either not present or not heard…
+
+280  How to read a paper
+Chapter 19
+Before discussing the most-­used consensus methods and ten questions to
+ask when appraising a consensus method paper, a few words on our own
+research and the influence of the COVID-­19 pandemic on consensus
+research. The COVID-­19 pandemic disrupted not only clinical services but
+also research, including consensus method research. Largely driven by lock-
+downs and governments banning group meetings in early 2020, consensus
+researchers (like us!) were forced to explore alternatives, including online
+consensus methods. During this time, Paul, as part of his doctoral studies
+(with Trisha supervising), led the Oxford consensus studies on primary cam
+morphology (a bony bump that develops, due to high-­load sporting activity,
+at the head–­neck junction of the femur in the hip joint of many young
+­athletes) and femoroacetabular impingement syndrome [3,4].
+Why was this topic important enough for a consensus exercise? Apart from
+the fact that primary cam morphology is highly prevalent among some athletes
+(such as competitive football players) and could lead to early hip osteoarthritis
+in an unfortunate few, the clinical and research community at the time had to
+agree on five key aspects, including: a new conceptual definition for primary
+cam morphology; best terminology to use; taxonomy distinguishing between
+primary and secondary cam morphology; how to operationalise primary cam
+morphology using radiographs and more advanced imaging; and a prioritised
+research agenda for the field. What was originally planned as a relatively small
+in-­person consensus meeting of ­15–­20 experts changed into a much larger
+(and more rigorous) online Delphi method consensus involving 65 experts
+and six different stakeholder groups, including patient partners.
+Following the two-­round Delphi panel, steering group members and patient
+partners, co-­led online discussions to grapple with areas of tension, dissent and
+disagreement. These discussions, reported separately in the consensus paper,
+captured the views of potentially marginalised groups like athlete coaches and
+people from the Global South. The Oxford consensus highlights three key
+aspects of any consensus exercise: the topic (why was the specific topic chosen?),
+the experts (who were the experts and why them?) and, the process (what
+formal consensus method was used and how were dissenting views captured?).
+Figure 19.1 represents eight steps of an example consensus exercise:
+Step 1:
+Choose the consensus topic (an important, or rare, healthcare topic
+with emergent, inconsistent or limited evidence, for example).
+Step 2:
+Consider research methodology (the philosophy that guides how and
+when to apply specific research methods).
+Step 3:
+Design the study (including the formal consensus method, e.g. Delphi;
+consider publishing a protocol).
+Step 4:
+Prepare for the study (confirm methods; recruit experts; synthesis of
+current evidence, e.g. scoping or systematic review(s); prepare
+
+Papers that report consensus exercises  281
+Chapter 19
+consensus items/statements –­ this could be round 0 of a Delphi panel;
+procure software; prepare panel information pack; agree on a
+consensus definition).
+Step 5:
+Execute the study (e.g. a Delphi panel: two to four formal scoring or
+voting rounds with between round data analysis and individual
+­panellist feedback).
+Step 6:
+Feedback and discussion (following the formal Delphi rounds, for
+example; important to capture and document dissenting views,
+­especially of potentially minoritised groups).
+Step 7:
+Analyse data (quantitative and qualitative; could include a formal
+­dissent analysis).
+Step 8:
+Disseminate and implement study findings (data visualisation;
+­peer-­reviewed publications, including infographic(s); conference
+presentations; policy).
+Consensus methods
+Since the late 1940s, RAND Corporation (it started as ‘Project RAND’ in the
+aftermath of World War II when key military and industry leaders in the
+United States realised the importance of connecting military planning with
+research and development decisions: www.rand.org) has played a key role in
+shaping how ‘experts’ work towards consensus (while also surfacing areas of
+tension, dissent or disagreement).
+By now, you should appreciate that research teams planning a consensus
+exercise should use formal consensus methods; group interaction methods
+can have a significant influence on the results and output of a consensus
+3
+4
+5
+6
+8
+7
+2
+1
+Choose the topic
+Design the study
+Scoring rounds
+Data analysis
+Delphi method consensus example
+Consider methodology
+• Example: pragmatic approach
+ informed by co-production of
+ knowledge,
+Prepare
+• Method(s) e.g. Delphi
+• Recruit experts – including patient partners
+• Ethical considerations
+• Prepare consensus items (often round 0 of
+ Delphi)
+• Procure Delphi software
+• Prepare the panel information pack
+• Agree on a consensus definition
+Feedback
+• Feedback and discussion
+ involving the Delphi panel
+ (e.g. interacting group
+ process)
+• Important to capture
+ dissenting views,
+ especially of potentially
+ minoritised groups
+1
+Disseminate and
+implement study findings
+• Publications, including
+ infographic(s)
+• Conference presentations
+• Policy
+Choose the topic
+• Assemble study steering group
+• Define topic and state why a
+ consensus exercise is important
+• Perform and describe pre-
+ consensus data synthesis
+Design the study
+• Decide on consensus
+ method (e.g. Delphi
+ method: nominal group
+ technique)
+• Feedback and discussion
+ (in-person or online)
+Scoring rounds
+• Multiple scoring/voting
+ rounds (usually 2 but could
+ be more)
+• Between round data analysis
+• Between round feedback
+Data analysis
+• Descriptive statistics (quantitative)
+ • Consensus (e.g. mean, median)
+ • Stability
+• Dissent analyses
+• Qualitative (e.g. thematic analysis)
+Figure 19.1  Example of an eight-­step consensus exercise.
+
+282  How to read a paper
+Chapter 19
+exercise. Applying best consensus methods, however, is easier said than
+done. In what follows, we briefly describe the most common consensus
+methods used in health studies: Delphi method (including modified
+Delphi), nominal group technique (NGT), and consensus meetings
+(Table 19.1).
+Table 19.1  Some consensus methods in healthcare
+Method
+What is it?
+Key characteristics
+Comments
+examples
+Delphi
+A series of
+structured
+rounds in
+which
+panelists rank
+a set of
+statements for
+their
+importance
+and
+relevance;
+statements
+may be
+modified in
+subsequent
+rounds
+Anonymity: panellists
+provide rankings and
+give their opinions
+anonymously. Iteration:
+iteration takes place
+over multiple rounds of
+voting. Feedback:
+formal individual
+feedback after each
+voting round (each
+panelist is told how
+their own ranking
+compares to others’).
+Analysis: analysis of
+group responses
+(statistical and
+qualitative)
+See RAND
+Methodological
+Guidance for
+Conducting and
+Critically
+Appraising Delphi
+Panels [5]
+Modified Delphi,
+e.g. RAND/
+UCLA
+appropriateness
+method (RAM)
+A shorter and
+more
+formalised
+version of a
+Delphi
+exercise,
+using fewer
+panelists
+RAM introduced five
+important changes to
+classical Delphi [5]:
+number of rounds was
+specified and limited;
+review of evidence
+shared with experts
+before the first Delphi
+round (replacing the
+open-­ended round of
+the classical Delphi);
+in-­person discussion
+round added between
+two Delphi rounds;
+number of panelists
+limited number of
+panelists to 9-­18
+experts, with emphasis
+on complimentary
+expertise; 9-­point Likert
+scales with formal
+measure of consensus
+Consensus-­Based
+Guidance on
+Opioid
+Management in
+Individuals
+With Advanced
+Cancer-­Related
+Pain and
+Opioid Misuse
+or Use
+Disorder [6]
+
+Papers that report consensus exercises  283
+Chapter 19
+Table 19.1  (Continued)
+Method
+What is it?
+Key characteristics
+Comments
+examples
+Nominal group
+technique
+(NGT) [7,8]
+A structured
+brainstorming
+exercise in
+which a large
+group is
+divided into
+smaller
+groups
+(or into
+individuals);
+after an
+idea-­
+generating
+stage, each
+person (or
+small group)
+in turn
+offers one
+suggestion,
+continuing
+until all
+suggestions
+have been
+shared and
+discussed
+Silent writing exercise.
+Good for generating
+new ideas, information
+and for fact-­finding.
+Outspoken individuals
+cannot dominate the
+process. Modified NGT
+include four stages:
+silent and solo idea
+generation; round robin
+idea feedback (one idea
+per person per round);
+clarification through
+discussion; voting
+(ranking or rating)
+Note the
+difference
+originally
+described
+between NGT
+and Interacting
+Group
+Process [7]:
+group of
+individuals
+interacting;
+individuals
+considering
+other
+dimensions of
+a problem;
+help
+synthesising
+and evaluating
+alternative
+solutions;
+good process
+to elaborate,
+modify, and
+work toward a
+consensus
+when
+implementing
+solutions to
+problems
+Consensus
+meetings (or
+conference/
+workshop)
+Real-­time
+(traditionally
+in-­person)
+meeting to
+discuss
+evidence
+and its
+implications
+for practice
+Face-­to-­face (or online)
+meetings, with some
+form of pre-­meeting
+evidence synthesis by
+experts in the field (e.g.
+reviews –­ narrative,
+scoping of systematic),
+with semi-­structured
+discussion and voting
+International
+Olympic
+Committee
+consensus
+statements, e.g.
+How much is too
+much? (Part 1)
+International
+Olympic
+Committee
+consensus
+statement on load in
+sport and risk of
+injury [9]
+
+284  How to read a paper
+Chapter 19
+Delphi method
+The Delphi method is an iterative and anonymous group-­based exercise to
+elicit and aggregate experts’ opinions on a topic with the goal to explore
+(and work towards) consensus and, importantly, surface areas of tension,
+dissent or disagreement [10,11]. It has four key characteristics (Table 19.1):
+­anonymity, iteration, feedback and statistical analysis of responses. The
+Delphi method remains one of the most popular consensus methods in
+healthcare; two-­thirds of all Delphi method peer-­reviewed articles (since
+the first peer-­reviewed article on the Delphi method was published in
+1963 [12]) have been in health journals [11]. The classical Delphi usually
+begins with a series of open-­ended questions to panellists (round 0),
+­asking them to nominate ­statements or issues to be considered for
+future rounds.
+Following this open round, the study steering group aggregate and
+synthesise panellists’ statements and craft final statements for panellists to
+judge (and explain their responses) in at least two more rounds. Between
+rounds, the study steering group collate responses and provide an anonymised
+group summary to each panellist (including each panellist’s original
+responses). After the final round, individual judgements are aggregated and
+summarised as one or more measures of central tendency (e.g. median) and
+dispersion (e.g. interquartile range). Statistical consensus is determined by
+calculating the percent responses above and below a certain point (for the
+Oxford consensus studies discussed earlier, for example, consensus was
+defined as 70% or more of responses 7 to 9, and less than 15% of responses
+1–­3 on a 1–­9 Likert scale). Panellists’ qualitative feedback is also analysed
+(e.g. thematic analysis) and reported.
+A recently published manual by Rand Corporation provides a very com-
+prehensive overview for conducting and appraising Delphi panels  [5]. In
+addition to the classical Delphi, the authors describe four more Delphi types:
+policy Delphi, modified Delphi, E-­Delphi and real-­time Delphi.
+Nominal group technique
+The NGT is a highly structured face-­to-­face group interaction  [8] and,
+­therefore, when described in the majority of consensus studies, most likely
+not ‘nominal’ (as originally described) but ‘interacting’ or a combination
+of the two. The word ‘nominal’ refers to something that exists in name only
+(a nominal ruler in a constitutional monarchy like the UK, for example).
+Therefore, purists might argue an NGT is not a real group technique; it was
+described as a silent group process, with the emphasis on writing, not talking.
+This is how Delbecq and Ven de Ven described NGT in their seminal 1971
+paper: ‘nominal groups’ refer to groups in which individuals work in the
+
+Papers that report consensus exercises  285
+Chapter 19
+presence of one another (nowadays online too!) but do not interact [7]. They
+argued that NGT is good for fact-­finding and ‘generating’ information, while
+interacting group processes is preferred when the focus is information
+synthesis, evaluation or group consensus [7,13]. Interestingly, when group
+members don’t interact (nominal technique) when they create key problem
+variables, their views on problems are richer (more multidimensional), they
+produce more high-­quality suggestions and they craft a greater number of
+possible solutions to the problem [13]. NGT has evolved into a group process
+with four key stages (Table 19.1): silent generation, round robin, clarification
+and voting [8].
+Consensus meetings, workshops or conferences
+Commonly used in health research, consensus meetings or conferences
+are organised meetings of experts in a given field. Usually face to face
+(but, increasingly, online since the COVID-­19 pandemic), these meetings
+of 10–­15 panel members are flexible, interactive and foster dialogue,
+debate and discussion. For 37  years (1977–­2013), the US National
+Institutes of Health (NIH) produced more than 160 consensus statements
+on important and controversial topics in medicine –­ all based on their
+consensus development conference method [14]. Several other organisa-
+tions have adopted and adapted this method for in-­person or online
+­consensus meetings, workshops or conferences; for example, the National
+Academies (e.g. Improving Representation in Clinical Trials and Research –­
+Building research equity for women and underrepresented groups [15]) and
+the IOC’s consensus statements mentioned earlier in this chapter
+(https://olympics.com/ioc/documents/athletes/medical-­and-­scientific-
+­consensus-­statements).
+Ten questions to ask about a paper that reports
+a consensus statement
+The questions you should ask about a specific consensus methods paper
+obviously depend on the specific consensus method. For a Delphi method
+paper, for example, it is important to ask if the consensus process was truly
+anonymous and how between-­round feedback was given.
+The ten questions below apply to any consensus method paper. In prepar-
+ing these questions, we have drawn on the ACCORD (ACcurate COnsensus
+Reporting Document) reporting guideline for consensus methods in
+­biomedicine [16]. The 35 ACCORD items relate to the article title (1 item),
+introduction (3  items), methods (21  items), results (5  items), discussion
+(2 items) and other information (3 items).
+
+286  How to read a paper
+Chapter 19
+Question one: What is the consensus topic? Is this topic potentially important
+to my patients and my practice?
+This question is about relevance. Consensus statements are often detailed,
+pernickety and time-­consuming to read. They matter greatly to frontline
+practitioners and policymakers in a particular topic area, but unless you
+specialise in that area yourself you may not need this level of detail and
+nuance. You might be a family physician or physiotherapist providing care
+to players from a local rugby club. A consensus statement on concussion
+in sport might therefore be relevant to you; see Patricios et al. [17]. You
+might be working for a large organisation planning the delivery of care
+during pandemics. The recommendations of this multinational Delphi
+consensus on the COVID-­19 public health threat might therefore be of
+interest [18].
+Question two: Why is a consensus on the topic needed?
+Not every topic needs a consensus exercise. If the evidence is strong, defini-
+tive and with unambiguous implications for practice, there may be little
+need to discuss it. On the other hand, if the evidence is ambiguous or if
+there is wide dissent among experts about what it means for practice or
+policy, a consensus exercise may provide a way forward. You should check
+whether the consensus exercise was preceded by a thorough review of the
+literature (either scoping, narrative or systematic review etc.) and whether
+the points of tension and disagreement were clearly highlighted in the brief-
+ing materials. The Oxford consensus on primary cam morphology and
+related conditions, built on recommendations from previous consensus
+research in the field and the results of a systematic review-­informed concept
+analysis [19].
+Question three: Who directed the consensus exercise and were all [conflicts of]
+interest declared?
+Was the consensus exercise led by a chairperson, co-­chairs and/or a steering
+group? If so, who were they and how were they chosen? Look for a paragraph
+or table describing the steering group’s demographics and their relevant
+expertise and experience. Some papers might also include a steering group
+positionality statement. Another important aspect is consensus researchers’
+conflict of interest; were they declared for all members of the steering group
+and panellists? It is important to note that there is no ‘view from nowhere’; in
+other words, everyone on a steering group or panel is likely to have some
+‘skin in the game’. Some may have had paid consultancies to a drug company
+which makes a treatment for the condition; others may have written a
+­previous article questioning whether the condition exists at all. We need to
+know, so we can take these perspectives into account.
+
+Papers that report consensus exercises  287
+Chapter 19
+Question four: Who was in the room and what kind of expertise did they have?
+Were patients included (if not, why not)?
+As you will be aware, there are many kinds of expert, including experts in
+research or systematic reviewing, experts in clinical practice and experts in
+lived experience. Different clinical experts bring contrasting perspectives (it is
+sometimes said, for example, that midwives bring expertise in normal births
+and obstetricians bring expertise in abnormal births). You need to consider
+what kinds of expertise would enrich your chosen topic and whether that
+expertise was represented among the consensus experts (the panellists who
+would score the statements, for example). It is also useful to consider how
+these experts were identified and recruited. A key –­ and often neglected –­
+expert group are patients (people who know the condition from having lived
+it) and the public (people who bring a commonsense perspective). For the
+Oxford consensus studies, the steering group applied the ‘closeness contin-
+uum’ to recruit panellists. The closeness continuum represents a more inclu-
+sive approach to identifying experts, including people with: (i) subjective
+closeness (people with deep experiential knowledge or real-­life experiences,
+e.g. patients); (ii) mandated closeness (people with professional and/or legal/
+ethical responsibility, e.g. clinicians managing patients with the specific
+health condition being discussed), and (iii) objective closeness (people who
+study the topic, exploring and inquiring without preconceived bias, e.g.
+researchers) to the topic of interest (see figure 2 and table 1 of the Oxford
+consensus paper) [3].
+Question five: How did the  consensus authors address equity, diversity
+and inclusion?
+Equity, a multidimensional concept, is about treating people with fairness
+and recognising and addressing systemic barriers for marginalised individu-
+als and groups. For example, people from low-­income countries and people
+with a disability are often excluded from consensus panels. This may not be
+direct or planned exclusion, but when an in-­person consensus conference is
+hosted in an expensive high-­income country, panellists from low-­income
+countries may not be able to afford to travel or may have their visa applica-
+tions rejected! Diversity is complex and includes people’s and groups’ unique
+experiences and perspectives relevant to the consensus topic. Here, individ-
+ual characteristics (such as personality) and identity (race, ethnicity, sex/gen-
+der etc.) matter; diverse perspectives and experiences are key for rich
+consensus discussions. If consensus panels are dominated by white men from
+the Global North, their deliberations, however well-­informed by evidence
+and good intentions, will be less rich. Finally, inclusion includes efforts to
+enable members of the consensus group (or panel) to feel valued, supported
+and respected. For this, consensus authors should pay special attention to
+
+288  How to read a paper
+Chapter 19
+those with support needs (e.g. the patient on a panel may value a mentor, a
+‘buddy’ or a named member of staff as a point of contact).
+Question six: How did the experts work towards consensus? (The method)
+Based on the consensus methods discussed earlier in this chapter, did the
+authors describe their consensus method in detail? Did they use a modified
+Delphi method or NGT, or a combination, for example? Importantly, did the
+authors justify why they chose the specific consensus method or combination
+of methods? After reading their justification, are you convinced that the
+authors chose the most appropriate consensus method? Is there evidence that
+all the key steps in the method were followed? You might have access to a
+protocol in the form of a peer-­reviewed paper (like this one [20]), as a sup-
+plementary file to the published consensus paper (e.g. data supplement 1 of
+the Oxford Consensus study [3]) or preregistered online (e.g. Open Science
+Framework). If the authors, for example, described a modified Delphi method
+consensus, did they clarify how their Delphi method was different from the
+classical Delphi method?
+Question seven: Was  a definition of  consensus set before the  start of  the
+consensus exercise?
+It is important for consensus researchers to agree on a consensus definition
+prior to the consensus rounds or meeting. For the Oxford consensus on pri-
+mary cam morphology and femoroacetabular impingement syndrome [3], for
+example, we defined consensus prior to the Delphi rounds (see table 2 of the
+open access paper). Panellists scored statements using a 9-­point Likert scale
+ranging from 1 (‘not important/disagree’) to 9 (‘critical/agree’). For ‘consensus
+in’ or ‘high agreement’, 70% or more panel members must have scored 7–­9 and
+less than 15% of panel members scored 1–­3. Several other consensus measures,
+using either descriptive statistics or qualitative analysis, have been used [21].
+Question eight: Did the  researchers perform an  appropriate analysis of  all
+the  panellist responses (quantitative and  qualitative) and  was this made
+available?
+Usually, data analyses include simple descriptive statistics to communicate
+quantitative results: how panellists on average scored each statement. In the
+data analysis section of the Oxford consensus [3], for example, we described
+the quantitative analyses, including, for each statement, the overall median
+and interquartile range (IQR), reported for each of the two Delphi rounds in
+table 4 of the published paper. In addition to medians and IQRs, we visually
+reported (using histograms) how stakeholder groups scored statements in
+each Delphi round. Panellists had access to this report and their individual
+scores after the first Delphi round. Based on this between-­round individual
+
+Papers that report consensus exercises  289
+Chapter 19
+feedback, they could then reconsider their scores in the next Delphi round
+(see data supplement 5: https://bjsm.bmj.com/content/bjsports/suppl/2022/
+12/06/bjsports-­2022-­106085.DC1/bjsports-­2022-­106085supp005_data_
+supplement.pdf).
+Another important construct is the stability of responses for each statement
+between rounds, relevant to the Delphi method. Stability of experts’ responses
+is an indication of whether agreement (or dissensus or disagreement) is pre-
+sent throughout and whether it develops between rounds. Stable disagreement
+across rounds, for example, could highlight differences in experts’ opinions
+and stimulate discussion about future research. Some Delphi methodologists
+advocate for group stability as a good criterion for stopping a Delphi study (in
+other words, the study is topped when members agree to disagree).
+Did the authors conduct a qualitative analysis of panellists’ answers to
+any open-­ended questions or explanations of their numeric responses?
+Consensus authors should therefore integrate qualitative and quantitative
+analyses to inform a rich discussion of the consensus exercise results. In a
+Delphi exercise on assessing the severely unwell patient with acute
+COVID-­19, for example, Trisha identified high agreement among an online
+panel on two items (the cut-­off for ‘red flag’ levels of pulse and respiratory
+rate), but there was a single ‘outlier’ who was sure the cut-­off values should
+be different. This individual declared themselves as an experienced first
+responder who had attended hundreds of respiratory emergencies (and, in
+retrospect, probably had more accumulated experience in assessing vital
+signs in this context than most of the rest of the panel put together). The
+first responder had used the free-­text box to write a detailed justification of
+their ranking (including references to peer-­reviewed publications) and
+explain that this issue was often misunderstood by clinicians. When their
+argument was circulated to the wider panel, almost everyone changed their
+rankings in line with the ‘outlier’ [22].
+Finally, did the authors specify their plan for handling missing data? This
+is important as panellist attrition is common over Delphi rounds. Authors
+should also explore any patterns (e.g. demographic) of panellists who did not
+complete all rounds.
+Question nine: How did the researchers deal with dissent? Did they report it?
+Did they perform a proper dissent analysis?
+Dissent and disagreement are important constructs in any consensus exer-
+cise. Note the subtle but important difference between these two words.
+Dissent refers to strong opposition (and refusal to conform). In 2022, for
+example, three liberal justices (Breyer, Kagan and Sotomayor) wrote a strong
+dissenting opinion when the majority US Supreme Court justices voted to
+overturn Roe v. Wade and remove the constitutional right to receive an

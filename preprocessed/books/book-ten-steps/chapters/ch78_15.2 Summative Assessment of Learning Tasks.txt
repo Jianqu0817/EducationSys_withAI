@@ -1,0 +1,75 @@
+300  Programs of Assessment
+learning tasks, including unsupported/unguided learning tasks, up to all the
+standards, one might reasonably assume that they have also mastered the
+underlying—supportive and procedural—knowledge and routine skills. But,
+as indicated, there might be reasons for implementing a more complete
+program of—summative—assessment. The elements of such a program are
+described in the next sections for, in order, assessment of learning tasks,
+assessment of supportive information, and assessment of part-task practice in
+combination with procedural information.
+15.2  Summative Assessment of Learning Tasks
+When learning tasks are formatively assessed, with the goal of identifying
+points of improvement and supporting further learning, the distinction
+between tasks with support and guidance and tasks without support and
+guidance is largely irrelevant. Therefore, in the Ten Steps both types appear
+in the same standards-tasks matrix (cf. Figure 5.4; Table 6.6) and in the same
+development portfolio (cf. Figure 5.6). Yet, especially for summative assess-
+ment purposes, it might be necessary to focus on tasks performed without any
+support and guidance in real-life situations (see Figure 15.2; it concerns the
+‘empty’ circles that may also be called ‘test tasks’). If unsupported/unguided
+tasks on the does-level of Miller’s pyramid occur in each task class or on
+each level of complexity (this is for example true in many double-blended
+learning programs), summative assessments may be used to define so-called
+‘entrustable professional activities’ (EPAs; Ten Cate, 2013).
+Assessment of Tasks at the Does Level
+On the does-level, learners will often perform tasks in a professional setting
+(e.g., internships, placements, clerkships), and the tasks are then professional
+Formative assessment
+Summative assessment
+Figure 15.2 
+Summative assessment based on test tasks in the backbone of an
+educational program set up according to the Ten Steps.
+
+Programs of Assessment  301
+tasks not designed beforehand. Whereas the guidelines for assessment dis-
+cussed in Step 2 (Chapter 5) also apply here, the professional setting has some
+important additional implications for the assessment process. With regard to
+the nature of the standards, the generic aspects of professional competen-
+cies will often be especially important on the does-level. For example, in
+the health-professions domain, standards related to ‘collaborating’ and ‘com-
+municating’ become prevalent: When things go wrong in medical practice,
+shortcomings in these aspects are often at stake. But exactly those aspects
+of performance are the most difficult ones to grasp. Attempts to define,
+for example, ‘professionalism’ in detail and to measure it with quantitative
+checklists easily risks trivialization (Norman, van der Vleuten, & de Graaff,
+1991). Yet we all have an intuitive notion of what is meant by professional-
+ism, especially when we see it (or, more often, do not see it) in actual per-
+formance. Narrative expert judgments are thus required to make assessment
+of generic aspects work at the does-level.
+With regard to the function of assessment, it should be clear that in an
+educational setting (shows-how level) performance assessment is typically
+seen as an integral part of the learning process, but in a professional set-
+ting (does-level) this is—unfortunately—not always the case. This creates an
+interesting paradox. On the one hand, summative assessment is best done at
+the does-level because “the proof of the pudding is in its eating.” But on the
+other hand, these summative assessments must also perform a strong forma-
+tive function, because otherwise they become trivialized and will not work.
+For example, if learners prepare and submit self-assessments in their develop-
+ment portfolio primarily to please the assessment committee or meet a for-
+mal requirement, then the self-assessments will have no significance to the
+learner, and the members of the committee will provide judgments without
+much information and quickly return to their daily work routine. Especially
+in a professional setting, summative assessments will only work if they also
+succeed in driving the learning process, become part of existing routines,
+and ultimately appear indispensable for the learning practice.
+Entrustable Professional Activities
+Workplace supervisors traditionally judge the maturity of learners by their
+ability to bear responsibility and to safely perform their professional tasks
+without supervision. These tasks are called entrustable professional activities
+(EPAs) and are defined as responsibilities entrusted to a learner to execute,
+unsupervised, once (s)he has obtained adequate competence (Ten Cate,
+2013). EPAs closely resemble task classes in the Ten Steps. The main differ-
+ence is that task classes define a set of learning tasks at a particular level of
+complexity that must help the learner to reach particular standards, while
+EPAs define a set of professional tasks at a particular level of complexity for
+which the learner has already reached the standards—as determined through

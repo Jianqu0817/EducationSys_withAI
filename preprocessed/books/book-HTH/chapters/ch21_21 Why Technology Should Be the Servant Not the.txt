@@ -1,0 +1,487 @@
+21   Why Technology Should Be the Servant
+229
+DOI: 10.4324/9781003228165-25
+WHY TECHNOLOGY
+SHOULD BE THE SERVANT
+NOT THE MASTER
+MATTHEW KOEHLER AND PUNYA MISHRA ON PCK AND
+TECHNOLOGY
+TP A CK
+21
+
+230
+4
+Pedagogical Content Knowledge
+21
+WHY TECHNOLOGY
+SHOULD BE THE SERVANT
+NOT THE MASTER
+ARTICLE
+What is technological pedagogical content
+knowledge?1
+QUOTE
+“Teachers need to master more than the subject matter they
+teach; they must also have a deep understanding of the manner in
+which the subject matter (or the kinds of representations that can
+be constructed) can be changed by the application of particular
+technologies.”2
+Why You Should Read This Article
+On November 8, 1895, Wilhelm Conrad Roentgen made a startling
+discovery. While testing whether cathode rays could pass through glass
+he noticed a strange green light on a screen nine feet away. This was
+hard to explain as the cathode tube was wrapped in thick black paper. He
+discovered that this strange light would pass through most substances
+but leave impressions of more solid objects. One of his early experiments
+was on his wife’s hand, with her wedding ring clearly visible. He referred
+to these rays as “X” as they were unknown and thus the “X-ray” was born.
+Within a year this new technology was being used to see items within the
+human body such as bullets, kidney stones and broken bones resulting in
+a complete revolution in healthcare. In 1901, Roentgen was awarded the
+first Nobel Prize in physics and when asked what his thoughts were at the
+moment of his discovery he replied “I didn’t think, I investigated”. Spoken
+like a true scientist.
+1
+
+KOEHLER, M. J.,  & MISHRA, P. (2009). WHAT IS TECHNOLOGICAL PEDAGOGICAL CONTENT
+KNOWLEDGE ? CONTEMPORARY ISSUES IN TECHNOLOGY AND TEACHER EDUCATION, 9(1), 60–70.
+REPRODUCED BY PERMISSION OF THE PUBLISHER, © 2012 BY TPACK.ORG.
+2
+IBID., P. 65
+The invention of the
+X-ray
+
+231
+21   Why Technology Should Be the Servant
+However, what made this so effective was not the technology itself but
+rather the ways in which it could be used in conjunction with knowledge
+about human anatomy. This intersection between technology and content
+knowledge is what the authors of this paper call Technology Knowledge
+(TK) where specific domain knowledge used in conjunction with rapidly
+developing technology can have transformative effects. This element is
+just one part of a broader construct they term TPACK where knowledge of
+technology, pedagogy and subject content are vital interleaving elements
+of teacher effectiveness. They claim that “understanding the impact of
+technology on the practices and knowledge of a given discipline is critical
+to developing appropriate technological tools for educational purposes”
+(p. 65). In other words, teachers need to not only know the content they are
+teaching, how they should teach it but also how technology can change
+the ways in which their subject matter is represented or understood.
+Abstract of the Article
+This paper describes a framework for teacher knowledge for technology
+integration called technological pedagogical content knowledge
+(originally TPCK, now known as TPACK, or technology, pedagogy,
+and content knowledge). This framework builds on Lee Shulman’s
+construct of pedagogical content knowledge (PCK) to include technology
+knowledge. The development of TPACK by teachers is critical to effective
+teaching with technology. The paper begins with a brief introduction to
+the complex, ill-structured nature of teaching. The nature of technologies
+(both analogue and digital) is considered, as well as how the inclusion
+of technology in pedagogy further complicates teaching. The TPACK
+framework for teacher knowledge is described in detail as a complex
+interaction among three bodies of knowledge: content, pedagogy,
+and technology. The interaction of these bodies of knowledge, both
+theoretically and in practice, produces the types of flexible knowledge
+needed to successfully integrate technology use into teaching.
+The Article
+As should be obvious by now, teaching is a messy business. Not only
+do teachers need to have a strong knowledge of what they’re teaching
+and how to teach it but they also need to know how students learn it.
+Indeed, the authors in this article describe teaching as “an ill structured
+discipline” (p. 61) which requires teachers to apply varying structures of
+knowledge across a range of radically different contexts. Much of this is
+covered in Lee Shulman’s work on PCK covered in Chapters 2 and 16, and
+TPACK: Technology,
+pedagogy and
+content knowledge
+
+232
+4
+Pedagogical Content Knowledge
+in this article Matthew Koehler and Punya Mishra offer a framework to
+include technology knowledge within that construct.
+The word technology covers many things, even just in an educational
+context. For example, a pencil is a form of technology but unlike modern
+technology, a pencil has a fairly obvious and straightforward application:
+you write with it. In contrast to this, digital technologies such as
+computers, handheld devices, and phones are “protean (usable in many
+different ways; (Papert, 1980); unstable (rapidly changing); and opaque
+(the inner workings are hidden from users” (p. 61). As is the case with all
+technology,3 digital technology is neither neutral nor unbiased but can
+offer radically different possibilities depending, among other things, on the
+medium. For example, video calling offers synchronous communication
+where tone and expression can play a key role whereas the medium
+of email or discussion forums do not. In addition, the technological
+conditions under which different teachers work are very different as is the
+teacher’s own knowledge and training in how to incorporate technology.
+The authors claim that teaching should be seen as an “interaction
+between what teachers know and how they apply what they know in the
+unique circumstances or contexts within their classrooms” (p. 61) where
+there are three core components; technology, pedagogy, and content
+knowledge which form the basis of the (TPACK) framework. Of vital
+importance is not just these different elements as discrete elements but
+also the intersections between them (see Figure 21.1).
+Technological
+Knowledge
+(TK)
+Technological
+Pedagogical
+Knowledge
+(TPK)
+Technological
+Content
+Knowledge
+(TCK)
+Technological
+Pedagogical Content
+Knowledge
+(TPACK)
+Pedagogical
+Knowledge
+(PK)
+Pedagogical
+Content
+Knowledge
+Content
+Knowledge
+(CK)
+Co
+nt
+ex
+ts
+3
+
+IF YOU’RE INTERESTED IN READING MORE ABOUT THIS WE CAN OFFER YOU TWO READING
+SUGGESTIONS NAMELY:
+
+A CLASSIC ARTICLE BASED ON A VIADUCT IN NEW YORK: WINNER, L. (1980). DO
+ARTIFACTS HAVE POLITICS? DAEDALUS, 109(1), 121–36. AVAILABLE VIA WWW.CC.GATECH.
+EDU/~BEKI/CS4001/WINNER.PDF OR THE BOOK “WEAPONS OF MATH DESTRUCTION”
+BY CATHY O’NEIL
+Technology isn’t
+neutral
+FIGURE 21.1
+THE TPACK
+FRAMEWORK AND
+ITS KNOWLEDGE
+COMPONENTS.
+(FROM KOEHLER &
+MISHRA, 2009, P. 63.
+REPRODUCED BY
+PERMISSION OF THE
+PUBLISHER, © 2012
+BY TPACK.ORG).
+THE INTERSECTING
+ELEMENTS ARE PCK
+(PEDAGOGICAL
+CONTENT
+KNOWLEDGE), TCK
+(TECHNOLOGICAL
+CONTENT
+KNOWLEDGE),
+AND TPK
+(TECHNOLOGICAL
+PEDAGOGICAL
+KNOWLEDGE).
+
+233
+21   Why Technology Should Be the Servant
+Content Knowledge (CK) refers to the subject specific knowledge
+teachers need to know to teach what they are teaching. However, it’s
+not enough just to know the material to be taught, content knowledge
+as understood within Shulman’s paradigm, also includes “knowledge
+of concepts, theories, ideas, organizational frameworks, knowledge
+of evidence and proof, as well as established practices and approaches
+toward developing such knowledge” (p. 63). For example, to teach
+Shakespeare effectively, an English teacher needs to know not only the
+play they’re teaching but also something of the history of the time in
+which the play was written, possibly the changing meaning of specific
+words through time and, some knowledge of the life of the writer
+themself. To make this more complicated, all of this of course is also
+under debate within a broader curricular context in almost all domains
+where the question of whether a curriculum should be knowledge rich or
+general skill directed is being hotly debated. At any rate, as we claimed in
+Chapter 2, those who understand teach and those who do not understand
+what they are teaching can do great harm causing students to develop
+deep misunderstandings about the material they are being taught which
+can affect future learning (National Research Council, 2000; Pfundt &
+Duit, 2000).
+Pedagogical Knowledge (PK) refers to what we might more commonly
+term “teaching” where teachers have a sound knowledge of classroom
+management, lesson planning assessment but should also include
+broader educational purposes, values, and aims. This means
+teachers should have a good knowledge of how learning happens
+(see our first book) and a real understanding of “cognitive, social,
+and developmental theories of learning” (p. 64). Closely related to
+this is the notion of PCK which really refers to the specific kind of
+alchemy that teachers use when transforming the base metals of
+content into the gold of student understanding. More specifically,
+this transformation occurs when the teacher “interprets the subject
+matter, finds multiple ways to represent it, and adapts and tailors the
+instructional materials to alternative conceptions and students’ prior
+knowledge (p. 64). This also means that teachers not only need to
+know one way of teaching content but also several ways of teaching it.
+For example, the ways in which students learn on a Monday morning
+can be very different to how they learn on a Friday evening and
+can be very different at different times of the year. To make it even
+more complicated, each student has a different set of psychological
+and emotional factors which can affect their learning and having a
+sophisticated working knowledge of different techniques to help them
+is a key characteristic of the effective teacher.
+The TPACK
+framework
+The importance
+of knowing how
+learning happens
+
+234
+4
+Pedagogical Content Knowledge
+Technology Knowledge (TK) is inherently different than the other
+elements in this framework in the sense that it is in a constant state of
+flux. If you want a clear (and sometimes funny) example of this, look at
+how to use examples of technology in the classroom from 20 or even
+10 years ago. Tips on how to use technology don’t always age well, for
+example it was fairly de rigeur post 2000 for classes to use Google to
+“research” a domain of knowledge such as a certain historical figure but
+this has been proved to be largely a fruitless exercise. (See Chapter 29
+from HLH on why you can’t “just Google it”.) However, the authors
+stress that there are some general principles that are useful and that
+the teacher who’s effectively able to incorporate technology into their
+practice will “understand information technology broadly enough to
+apply it productively at work and in their everyday lives, to recognize
+when information technology can assist or impede the achievement of
+a goal, and to continually adapt to changes in information technology”
+(p. 64).
+Technology and Content Knowledge (TCK) have a long and synergistic
+relationship in fields as diverse as physics, medicine, psychology,
+and archaeology where technological developments when used in
+conjunction with specific knowledge can have a huge impact, for
+example Roentgen’s aforementioned discovery of X-rays or the ways
+in which the calculator has transformed humankind’s ability to
+manipulate and understand data. TCK refers to the ways in which
+technology can not only assist instruction but also the ways in which
+it can constrain it. For example, using an interactive map of the world
+can be a very useful tool for a Geography teacher but perhaps not
+as useful in other subjects. Knowing how content and technology
+intersect is vital.
+In contrast, Technological Pedagogical Knowledge (TPK) refers to the
+ways in which technology can offer new ways of how content can be
+taught. More specifically it means knowing the “pedagogical affordances
+and constraints of a range of technological tools as they relate to
+disciplinarily and developmentally appropriate pedagogical designs
+and strategies” (p. 65). The authors note that TPK becomes particularly
+important as most popular software programmes such as Microsoft
+Office are not designed with education in mind and so teachers need
+to look past their “functional fixedness” (Duncker, 1945) and consider
+new ways of using them. We would add however that many software
+programmes have changed since the writing of this article in 2009 and
+there are now many more bespoke educational functions in software
+programmes today.
+Knowing where to
+use technology
+
+235
+21   Why Technology Should Be the Servant
+Technology, Pedagogy, and Content Knowledge (TPACK; also called
+Technological Pedagogical Content Knowledge) is what the authors refer
+to as an emergent form of knowledge that transcends the three “core”
+components (content, pedagogy, and technology). In order for teachers to
+be able to assimilate all these strands into effective teaching practice they
+need to be open to the following:
+1. Concepts from the content being taught can be represented using
+technology
+2. Pedagogical techniques can communicate content in different ways
+using technology
+3. Different content concepts require different skill levels from students,
+and edtech can help address some of these requirements
+4. Students come into the classroom with different backgrounds –
+including prior educational experience and exposure to technology –
+and lessons utilising edtech should account for this possibility
+5. Educational technology can be used in tandem with students’
+existing knowledge, helping them either strengthen prior
+epistemologies or develop new ones (Kurt, 2018)
+TEXT PROCESSOR OR TECHNOLOGICAL
+PEDAGOGICAL TOOL?
+MILOU DE SMET ET AL. (2011, 2014) studied how using
+the outline function of Microsoft Word (we assume that most
+of you don’t know of this functionality and if you do, that you’ve
+never used it yourself or with your students) affects learning,
+argumentative writing performance products, and mental effort.
+The function allows students to first write an outline of an
+essay or report, fold and unfold the different heading levels,
+move them around, and so forth. This can then be sent to the
+teacher who can comment on the form, structure, and proposed
+content. The teacher can at this point make suggestions and/or
+changes before the essay/report has been written thus helping
+the student avoid major mistakes and helping them gather
+their thoughts and structure the final product. This saves time
+and effort for the student who doesn’t hear afterwards that
+the whole essay needs to be restructured and rewritten and
+for the teacher when assessing the final product as they’ve
+received a well-structured product. And it also leads to better
+argumentative essays and better learning!
+
+236
+4
+Pedagogical Content Knowledge
+All of this requires that teachers are able to “flexibly navigate the spaces”
+(p. 66) of the three elements of content, pedagogy, and technology.
+Once again, this highlights a common theme in this book: the notion
+that creativity and what appears like effortless capability is usually
+characterised by a deep body of domain specific knowledge. As the
+authors point out in a previous article, the process of incorporating these
+separate knowledge strands is an
+analytic act and one that is difficult to tease out in practice. In actu­
+ality, these components exist in a state of dynamic equilibrium or, as
+the philosopher Kuhn (1977) said in a different context, in a state of
+‘essential tension’ . . . . Viewing any of these components in isolation
+from the others represents a real disservice to good teaching.
+(Mishra & Koehler, 2006, p. 1029)
+Conclusions
+Teaching is messy. Teachers need “flexible access to rich, well-organized
+and integrated knowledge from different domains” (p. 61). In effect, TPACK
+represents the culmination of three core forms of knowledge around
+using technology and a close examination of how “technology-related
+professional knowledge is implemented and instantiated in practice”
+(p. 67). It’s an important approach because too often in the classroom
+technology is the cart before the horse and school leaders can ask the
+wrong question such as “how can we use technology in the classroom?”
+whereas this framework grounds the adoption of knowledge within the
+more important aspects of knowledge and asks “how do technology,
+content, and pedagogy work together to improve student outcomes?”
+One of the central problems with technology in education is the
+use of technology for technology’s sake. This leads to often gimmicky
+approaches which might look impressive but not very effective for
+student learning. Bells and whistles might look fancy but without a solid
+understanding of what is being taught and the ways in which technology
+can be harnessed in how to teach that content, then it’s likely to be a waste
+of time. For example, take the well-meaning history teacher who gets
+his class to use the Internet to research the French Revolution and create
+presentations using PowerPoint. What often ends up happening is that
+students spend more time on the superficial aspects of the task such as
+what font/colour/PowerPoint design they will use rather than thinking of
+the content and how that relates to what they already know. Additionally,
+they will often copy and paste dates, facts, and pictures from their research
+and create what, on the surface, looks like an impressive presentation but
+in actuality is merely an assemblage of information not an assimilation of
+knowledge. As the saying goes, “all the gear but no idea”.
+Content, pedagogy
+and technology
+knowledge need to
+work in tandem
+Using technology
+for technology’s
+sake is unlikely to be
+effective
+
+237
+21   Why Technology Should Be the Servant
+Takeaways
+
+Q Content should inform what technology should be used, not the other
+way round.
+
+Q Technology can be useful in representing subject content in novel ways.
+
+Q Different forms of technology should be used with different subjects.
+
+Q Knowledge of content, pedagogy and technology should be considered
+together.
+
+Q Using technology for technology’s sake is unlikely to be effective.
+References
+C3 TEACHERS. (2021, SEPTEMBER 29). DID THE PRINTING PRESS PRESERVE THE PAST OR INVENT
+THE FUTURE? [SAMPLE LESSON PLAN]. AVAILABLE VIA HTTPS://C3TEACHERS.ORG/WP-CONTENT/
+UPLOADS/2015/09/NEWYORK_9_PRINTING_PRESS.PDF
+DE SMET, M. J. R., BRAND-GRUWEL, S., LEIJTEN, M., & KIRSCHNER, P. A. (2014).
+ELECTRONIC OUTLINING AS A WRITING STRATEGY: EFFECTS ON STUDENTS’ WRITING
+PRODUCTS, MENTAL EFFORT AND WRITING PROCESS. COMPUTERS & EDUCATION, 78, 352–366.
+DE SMET, M. J. R., BROEKKAMP, H., BRAND-GRUWEL, S., & KIRSCHNER, P. A. (2011).
+EFFECTS OF ELECTRONIC OUTLINING ON STUDENTS” ARGUMENTATIVE WRITING PERFORMANCE.
+JOURNAL OF COMPUTER ASSISTED LEARNING, 27, 557–574.
+DUNCKER, K. (1945). ON PROBLEM SOLVING. PSYCHOLOGICAL MONOGRAPHS, 58(5), 1–110.
+KOEHLER, M. J., & MISHRA, P. (2009). WHAT IS TECHNOLOGICAL PEDAGOGICAL CONTENT
+KNOWLEDGE? CONTEMPORARY ISSUES IN TECHNOLOGY AND TEACHER EDUCATION, 9(1), 60–70.
+KUHN, T. (1977). THE ESSENTIAL TENSION. THE UNIVERSITY OF CHICAGO PRESS.
+KURT, S. (2018, MAY 12). TPACK: TECHNOLOGICAL PEDAGOGICAL CONTENT KNOWLEDGE
+FRAMEWORK WEBSITE. AVAILABLE VIA HTTPS://EDUCATIONALTECHNOLOGY.NET/
+TECHNOLOGICAL-PEDAGOGICAL-CONTENT-KNOWLEDGE-TPACK-FRAMEWORK/
+MISHRA, P., & KOEHLER, M. J. (2006). TECHNOLOGICAL PEDAGOGICAL CONTENT
+KNOWLEDGE: A FRAMEWORK FOR INTEGRATING TECHNOLOGY IN TEACHER KNOWLEDGE.
+TEACHERS COLLEGE RECORD, 108(6), 1017–1054.
+NATIONAL RESEARCH COUNCIL. (2000). HOW PEOPLE LEARN: BRAIN, MIND, EXPERIENCE, AND
+SCHOOL. NATIONAL ACADEMY PRESS.
+PAPERT, S. (1980). MINDSTORMS: CHILDREN, COMPUTERS AND POWERFUL IDEAS. BASIC BOOKS.
+PFUNDT, H., & DUIT, R. (2000). BIBLIOGRAPHY: STUDENT’S ALTERNATIVE FRAMEWORKS AND SCIENCE
+EDUCATION (5TH ED.). UNIVERSITY OF KIEL.
+Suggested Readings and Links
+CLARK, R. E. (1983). RECONSIDERING RESEARCH ON LEARNING FROM
+MEDIA. REVIEW OF EDUCATIONAL RESEARCH, 53, 445–459. AVAILABLE VIA WWW.
+UKY.EDU/~GMSWAN3/609/CLARK_1983.PDF
+GLASER. R. (1984). EDUCATION AND THINKING: THE ROLE OF KNOWLEDGE.
+AMERICAN PSYCHOLOGY, 39(2), 93–104.
+KOEHLER, M. J., & MISHRA, P. (2008). INTRODUCING TPCK. IN AACTE
+COMMITTEE ON INNOVATION AND TECHNOLOGY (ED.), THE HANDBOOK
+OF TECHNOLOGICAL PEDAGOGICAL CONTENT KNOWLEDGE FOR EDUCATORS
+(PP. 3–29). LAWRENCE ERLBAUM ASSOCIATES.
+MISHRA, P., & KOEHLER, M. J. (2006). TECHNOLOGICAL PEDAGOGICAL
+CONTENT KNOWLEDGE: A FRAMEWORK FOR TEACHER KNOWLEDGE.
+TEACHERS COLLEGE RECORD, 108(6), 1017–1054.
+
+238
+4
+Pedagogical Content Knowledge
+VIDEOS
+
+“TPACK IN TWO MINUTES”
+THIS IS A QUICK INTRODUCTION TO THE DYNAMIC FRAMEWORK, TPACK
+(MISHRA & KOEHLER, 2006). IT IS NOT MEANT TO BE AN IN-DEPTH VIEW OF
+THE FRAMEWORK.
+AVAILABLE VIA HTTPS://YOUTU.BE/FAGVSQLZELY
+TO DIG A LITTLE BIT DEEPER, YOU CAN VIEW THIS VIDEO FEATURING ONE OF
+THE TPACK FOUNDERS, DR PUNYA MISHRA
+AVAILABLE VIA HTTPS://YOUTU.BE/WN4ELDEZQEM
+A USEFUL WEBSITE CREATED BY THE AUTHORS DETAILING MANY OF THE
+CONCEPTS THEY’VE OUTLINED IN THE ORIGINAL PAPER:
+AVAILABLE VIA HTTP://TPACK.ORG/
+WEBSITES
+
+PUNYA MISHRA’S WEB: TPACK NEWSLETTER ARCHIVE, TPACK VIDEOS, SILLY
+TPACK IMAGES (OVER THE YEARS), AND TPACK FUN
+AVAILABLE VIA HTTPS://PUNYAMISHRA.COM/RESEARCH/TPACK/
+INTERESTING ARTICLE ON THE NEUTRALITY OF TECHNOLOGY AND
+INANIMATE OBJECTS: “DO ARTIFACTS HAVE POLITICS?”
+AVAILABLE VIA WWW.CC.GATECH.EDU/~BEKI/CS4001/WINNER.PDF
+
+5     In the Classroom
+239
+DOI: 10.4324/9781003228165-26
+IN THE CLASSROOM
+There have been many memorable fictional educators down the years,
+but ask a teacher whether they recognise these characters as realistic
+depictions of what it means to teach and you’ll likely get a “mixed”
+response.
+This is because depictions of teachers in film and fiction tend to
+exaggerate, compartmentalise, or thinly represent the real stuff of
+teaching. If the world of make-believe was to be believed, we would be
+forgiven for thinking that the world is full of teachers who are effortlessly
+inspirational (John Keating from Dead Poets Society); who break all the
+rules but somehow make it work (Dewey Finn from School of Rock); who
+are boring, ineffective, and largely ignored (The Economics teacher from
+Ferris Bueller’s Day Off); or whose sole purpose in life is to make their
+students’ lives a living hell (Miss Trunchbull from Matilda).
+In reality, the persona of the teacher and the dynamic they create with
+the students in their charge goes well beyond such shallow caricatures.
+The world of the classroom is complex and nuanced in ways that are easy
+to gloss over. Indeed, it’s even tempting for teachers to assume something
+closer to a caricatured version of themselves because more nuanced
+approaches are harder to understand and enact.
+Thankfully, there are ways in which we have come to understand
+how teachers and students come together to create productive working
+relationships defined by mutual respect; just as we have come to
+understand what tends to go wrong when the opposite is the case.
+In this section of the book, we’ll step inside the classroom by asking
+the following questions: What does it mean to be an authentic teacher?
+How do teacher-student relationships effect student outcomes? and How
+do effective teachers manage their classrooms?
+SECTION 5

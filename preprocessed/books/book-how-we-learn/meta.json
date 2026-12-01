@@ -1,0 +1,149 @@
+{
+ "book_id": "book-how-we-learn",
+ "title": "如何学习 (Benedict Carey)",
+ "source_file": "如何学习 (本尼迪克特·凯里,Benedict Carey,玉冰) (z-library.sk, 1lib.sk, z-lib.sk).epub",
+ "format": "epub",
+ "text_layer": true,
+ "chapters": [
+  {
+   "seq": 1,
+   "title": "推荐序 成为人人羡慕的第三类学生",
+   "file": "chapters/ch01_推荐序 成为人人羡慕的第三类学生.txt",
+   "chars": 1575
+  },
+  {
+   "seq": 2,
+   "title": "中文版序 理想的学习",
+   "file": "chapters/ch02_中文版序 理想的学习.txt",
+   "chars": 1973
+  },
+  {
+   "seq": 3,
+   "title": "目 录",
+   "file": "chapters/ch03_目 录.txt",
+   "chars": 1191
+  },
+  {
+   "seq": 4,
+   "title": "引言 为什么学习最好的不是最用功的学生",
+   "file": "chapters/ch04_引言 为什么学习最好的不是最用功的学生.txt",
+   "chars": 6119
+  },
+  {
+   "seq": 5,
+   "title": "第一部分 基础理论 学习时大脑是如何运作的",
+   "file": "chapters/ch05_第一部分 基础理论 学习时大脑是如何运作的.txt",
+   "chars": 433
+  },
+  {
+   "seq": 6,
+   "title": "01 编故事的能手：大脑学习的机制",
+   "file": "chapters/ch06_01 编故事的能手 大脑学习的机制.txt",
+   "chars": 13537
+  },
+  {
+   "seq": 7,
+   "title": "02 遗忘的威力：过滤干扰信息，激活深处的宝藏",
+   "file": "chapters/ch07_02 遗忘的威力 过滤干扰信息,激活深处的宝藏.txt",
+   "chars": 16639
+  },
+  {
+   "seq": 8,
+   "title": "第二部分 增强记忆 我们怎样才能记住新东西",
+   "file": "chapters/ch08_第二部分 增强记忆 我们怎样才能记住新东西.txt",
+   "chars": 477
+  },
+  {
+   "seq": 9,
+   "title": "03 打破学习的好习惯：环境对学习的影响",
+   "file": "chapters/ch09_03 打破学习的好习惯 环境对学习的影响.txt",
+   "chars": 16538
+  },
+  {
+   "seq": 10,
+   "title": "04 拉开时间间隔：化整为零才能记得持久",
+   "file": "chapters/ch10_04 拉开时间间隔 化整为零才能记得持久.txt",
+   "chars": 12220
+  },
+  {
+   "seq": 11,
+   "title": "05 先考试后学习：利用无知的潜在价值",
+   "file": "chapters/ch11_05 先考试后学习 利用无知的潜在价值.txt",
+   "chars": 17577
+  },
+  {
+   "seq": 12,
+   "title": "第三部分 解答难题 如何完成生活与工作中的复杂课题",
+   "file": "chapters/ch12_第三部分 解答难题 如何完成生活与工作中的复杂课题.txt",
+   "chars": 562
+  },
+  {
+   "seq": 13,
+   "title": "06 孵化：沉淀思维离不开分心与分享",
+   "file": "chapters/ch13_06 孵化 沉淀思维离不开分心与分享.txt",
+   "chars": 18628
+  },
+  {
+   "seq": 14,
+   "title": "07 渗滤：适度中断，预冲向前，先退一退",
+   "file": "chapters/ch14_07 渗滤 适度中断,预冲向前,先退一退.txt",
+   "chars": 14379
+  },
+  {
+   "seq": 15,
+   "title": "08 交替：混杂在一起印象更深刻",
+   "file": "chapters/ch15_08 交替 混杂在一起印象更深刻.txt",
+   "chars": 16961
+  },
+  {
+   "seq": 16,
+   "title": "第四部分 潜入意识的深海 学霸的终极武器",
+   "file": "chapters/ch16_第四部分 潜入意识的深海 学霸的终极武器.txt",
+   "chars": 520
+  },
+  {
+   "seq": 17,
+   "title": "09 不加思考地习得：把握感知的力量",
+   "file": "chapters/ch17_09 不加思考地习得 把握感知的力量.txt",
+   "chars": 13718
+  },
+  {
+   "seq": 18,
+   "title": "10 打个盹儿，就能赢：让睡眠来巩固你的学习成果",
+   "file": "chapters/ch18_10 打个盹儿,就能赢 让睡眠来巩固你的学习成果.txt",
+   "chars": 13533
+  },
+  {
+   "seq": 19,
+   "title": "尾声 终身学习用好大脑",
+   "file": "chapters/ch19_尾声 终身学习用好大脑.txt",
+   "chars": 7818
+  },
+  {
+   "seq": 20,
+   "title": "不能错过的彩蛋 有关学习的11个关键问题",
+   "file": "chapters/ch20_不能错过的彩蛋 有关学习的11个关键问题.txt",
+   "chars": 3709
+  },
+  {
+   "seq": 21,
+   "title": "致谢",
+   "file": "chapters/ch21_致谢.txt",
+   "chars": 793
+  },
+  {
+   "seq": 22,
+   "title": "译者后记",
+   "file": "chapters/ch22_译者后记.txt",
+   "chars": 947
+  },
+  {
+   "seq": 23,
+   "title": "doc-23",
+   "file": "chapters/ch23_doc-23.txt",
+   "chars": 596
+  }
+ ],
+ "total_chars": 180443,
+ "status": "OK"
+}

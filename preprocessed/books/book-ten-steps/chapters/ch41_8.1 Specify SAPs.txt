@@ -1,0 +1,199 @@
+Step 5: Analyze Cognitive Strategies  171
+We all have previously encountered a problem or have had to carry out a
+task that looks familiar to us and for which we think we’ve had quite a lot
+of experience. Unfortunately, while solving the problem or carrying out
+the task, we come across some aspect of it that we have never encountered
+before. At this point, our available routines are insufficient and we have to
+make use of a different type of knowledge—strategic knowledge—to solve
+the problem or carry out the task. Such strategic knowledge helps us to
+systematically approach new problems and efficiently marshal the necessary
+resources for solving them. This chapter focuses on the analysis of cognitive
+strategies for dealing with unfamiliar aspects of new tasks. The results of the
+analyses take the form of SAPs that specify how competent task perform-
+ers organize their own behaviors; that is, which phases they go through
+while solving problems and which rules of thumb they use to successfully
+complete each phase. Systematic descriptions of how to approach particular
+problems in a subject matter domain are sometimes already available in the
+form of existing job descriptions, instructional materials, or other docu-
+ments. If this is the case, then there is no need to carry out the activities
+described in this chapter. In all other cases, the analysis of cognitive strate-
+gies may be important for designing problem-solving support for learning
+tasks (e.g., process worksheets), for refining a chosen sequence of task classes,
+and, last but not least, for designing an important part of the supportive
+information.
+The structure of this chapter is as follows. Section 1 discusses the speci-
+fication of SAPs, including the identification of phases in problem solving
+and the rules of thumb that may help to successfully complete each phase.
+Section 2 discusses the analysis of intuitive cognitive strategies because the
+existence of such strategies may interfere with the acquisition of more effec-
+tive strategies. Section 3 describes the use of SAPs in the design process
+because SAPs are helpful for designing problem-solving guidance, refining
+a sequence of task classes, and designing supportive information. For each
+of those activities, the existence of intuitive strategies may affect the selec-
+tion of instructional methods. The chapter concludes with a summary of the
+main guidelines.
+8.1  Specify SAPs
+SAPs are prescriptive plans that specify the goals and subgoals to be reached
+by learners when solving problems in a particular domain, plus the rules of
+thumb that may help them to reach those goals and subgoals. Thus, SAPs
+describe the control structures that steer the performance of competent
+task performers. It is important to note that SAPs are always heuristic. Thus,
+though they may help a learner solve problems or carry out a task in the task
+domain, their application does not guarantee solution of the problem or cor-
+rectly completing the task. Although they are in this way less powerful than
+
+172  Step 5: Analyze Cognitive Strategies
+algorithmic procedures, power is exchanged for flexibility, because SAPs may
+be helpful in many more situations than an algorithm. For designing instruc-
+tion, analyzing cognitive strategies for inclusion in SAPs serves three goals:
+1. Provide the basis for developing task and problem-solving guidance
+such as process worksheets or performance constraints (see Section 4.6).
+2. Help refine a sequence of task classes such as identifying a progression
+from simple to more complicated cognitive strategies (see Section 6.1).
+3. Provide the basis for developing an important part of the supportive
+information (see Section 7.1 in the previous chapter).
+The analysis of phases and rules of thumb will typically be based on inter-
+viewing and observing experts who work on concrete, real-life tasks. It
+naturally follows the analytical activities described in Step 2, especially skill
+decomposition and the formulation and classification of performance objec-
+tives (Sections 5.1 to 5.3). In Step 2, the main question to be answered was:
+What are the constituent skills or subcompetencies necessary to perform
+real-life tasks? This step yielded a description of all constituent skills and
+performance objectives relevant to the complex skill taught. The result-
+ing documents may help the analyst (i.e., the instructional designer) prop-
+erly prepare the interviews and observations for the follow-up analyses as
+described in the current chapter for Step 5. In Step 5, the main question to
+be answered is: How are the nonroutine aspects of real-life tasks performed?
+The constituent skills and associated performance objectives that were clas-
+sified in Step 2 as being nonrecurrent provide a good starting point for the
+analysis of cognitive strategies (cf. Table 5.2).
+Asking expert task performers to think aloud while they perform real-life
+tasks may help identify the phases they go through and the rules of thumb
+they apply; alternatively, task performance may be recorded on video and
+the recordings be used as ‘cues’ for retrospective reporting of the thinking
+processes going on (cued retrospective reporting; Van Gog, Paas, van Merriën-
+boer, & Witte, 2005). To keep the analysis process manageable, it is best
+to have it progress from (a) relatively simple tasks from early task classes
+to more complex tasks from later task classes and (b) general phases and
+associated rules of thumb to more specific subphases and rules of thumb.
+According to this stepwise approach, the analyst first confronts a compe-
+tent task performer with a relatively simple task. If task classes have been
+defined as part of Step 3 (i.e., sequence learning tasks), it is thus best to
+start with tasks from the first task class. The expert’s high level approach
+is described in terms of phases, with their related goals and applied rules
+of thumb, that may help reach the goals identified for each phase. Then,
+each phase may be further specified into subphases and, again, rules of
+thumb may be identified for each subphase. After the analysis has been
+completed for tasks at a particular level of complexity, the analyst confronts
+
+Step 5: Analyze Cognitive Strategies  173
+the task performer with progressively more complex tasks. These tasks typ-
+ically require additional phases and/or additional rules of thumb, and thus
+relate to nonrecurrent constituent skills and associated performance objec-
+tives that were not dealt with before. This continues as an iterative process
+until the analysis of the most complex tasks has been completed—by then,
+all nonrecurrent constituent skills and associated performance objectives
+should have been dealt with. At each level of iteration, phases in task com-
+pletion and rules of thumb are identified.
+Identifying Phases in Problem Solving
+SAPs describe the successive phases in a problem-solving process as an
+ordered set of goals to be reached by the task performer so that they can sys-
+tematically be used to approach tasks through optimally sequencing actions
+and decisions in time. The ordered set of phases with their associated goals
+and subphases with their associated subgoals are also called plans or prescrip-
+tive scripts. The phases will typically correspond with the (nonrecurrent)
+constituent skills in a skill hierarchy (see Section 5.1), the subphases with
+the constituent skills one level lower in the skill hierarchy, the sub-subphases
+with the constituent skills again one level lower in the skill hierarchy, and so
+forth. Some SAPs are ordered in a linear fashion, while others are ordered in
+a nonlinear fashion by taking particular decisions made during task comple-
+tion into account. For SAPs that are ordered in a linear fashion, the constitu-
+ent skills in the corresponding skill hierarchy will be linked to each other by
+temporal relationships (i.e., the skill on the left-hand side is always performed
+before the skill to the right of it; see Figure 5.1). A highly familiar linear
+sequence of five phases in the field of instructional design is, for example,
+the ADDIE model:
+•
+Phase 1: Analyze—The goal of this phase is to analyze the context in
+which the training takes place, the characteristics of the target group, and
+the task to be carried out or the content to be taught and/or learned.
+•
+Phase 2: Design—The goal of this phase is to devise a blueprint or lesson
+plan for the training program.
+•
+Phase 3: Develop—The goal of this phase is to develop or produce the
+instructional materials to be used in the training program.
+•
+Phase 4: Implement—The goal of this phase is to implement the training
+program in the organization, taking the available resources and organi-
+zational structures into account.
+•
+Phase 5: Evaluate—The goal of this phase is to evaluate the training pro-
+gram and gather information that may be used to improve it.
+Obviously, these phases may be further specified into subphases. For instance,
+subphases for the first phase include: (a) analyze the context, (b) analyze the
+
+174  Step 5: Analyze Cognitive Strategies
+Figure 8.1 
+SAP for solving thermodynamics problems, showing phases, sub
+phases, and examples of rules of thumb (shaded rectangles) for one
+phase and one sub phase.
+target group, and (c) analyze the task or content domain. Sometimes, the
+subphases need to be further specified into sub-subphases, and so forth.
+For SAPs ordered in a nonlinear fashion, a number of constituent skills in
+the corresponding skill hierarchy may be linked to each other by simultane-
+ous or transposable relationships, indicating that they are not always performed
+in the same order. Figure 8.1 provides an example of a nonlinear sequence
+of phases for solving thermodynamics problems (Mettes, Pilot, & Roossink,
+1981). The action in each nonshaded rectangle corresponds with a goal or
+subgoal to be reached, and particular decisions made during problem solving
+are taken into account (indicated by the hexagons). This kind of SAP takes
+the form of a flowchart (see Section 11.1) and may also be called a SAP-
+chart (refer back to Figure 7.1 for another example). It is typically used when
+reaching particular goals is dependent on the success or failure of reaching
+other goals. In this particular thermodynamics SAP, the phase ‘reformulate the
+problem’ is only relevant if the problem is not a standard problem. Further-
+more, this phase may be further specified into the subphases ‘identify key rela-
+tionships,’ ‘convert to standard problem,’ and ‘introduce alternate processes.’
+
+Step 5: Analyze Cognitive Strategies  175
+Identifying Rules of Thumb
+Rules of thumb take the general form: ‘If you want to reach X, you may
+try to do Y’ and are often used by competent task performers for generating
+a solution to a particular problem that is appropriate for dealing with the
+given situation and its particular set of circumstances. Rules of thumb are
+also called heuristics or prescriptive principles. The basic idea is that some of
+the principles that apply in a particular domain may be formulated in a pre-
+scriptive way to yield useful rules of thumb. For instance, one well-known
+principle in the field of learning and instruction is:
+There is a positive relationship between the amount of practice and the level of
+performance.
+This principle can also be formulated in a prescriptive format as a
+rule-of-thumb:
+If you want learners to reach a high level of performance, consider providing them
+with large amounts of practice.
+If one thinks of a continuum with highly domain-specific, algorithmic rules
+at one extreme and highly domain-general problem-solving methods at the
+other, rules of thumb would typically be situated somewhere in the middle.
+While they are still linked to a particular domain, they merely indicate a
+good direction to search for a solution (i.e., generate a procedure) rather than
+algorithmically specifying a part of this solution (i.e., perform a procedure; see
+Section 11.1). Some other examples of rules of thumb are:
+•
+If you are driving a car and have difficulties with curves, try to estimate
+the angle of the curve and turn the steering wheel appropriate to that
+angle.
+•
+If you are defending in a soccer game, try to watch the ball rather than
+the person being defended against.
+•
+If you are controlling air traffic and are overwhelmed by the task, try to
+control the aircraft by making as few corrections as possible.
+•
+If you are giving a presentation at a conference, try to adapt the amount
+of information that you present to the prior knowledge of your audience.
+As part of a SAP analysis, the analysis of rules of thumb is conducted for each
+phase and may be repeated for each subphase. Each specified goal may then
+be used to define a category of rules of thumb dealing with similar causes
+and effects. The ‘IF-sides’ of the rules of thumb typically refer to the gen-
+eral goal of the phase under consideration but may also include additional

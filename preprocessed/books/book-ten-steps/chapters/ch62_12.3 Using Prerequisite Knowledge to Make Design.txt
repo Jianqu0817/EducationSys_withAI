@@ -1,0 +1,40 @@
+Step 9: Analyze Prerequisite Knowledge  249
+my target group that may interfere with the acquisition of this concept, plan,
+or principle? Experienced teachers are often the best sources of information
+to answer this question.
+12.3 
+Using Prerequisite Knowledge to
+Make Design Decisions
+Step 9 will only be performed if prerequisite knowledge is not yet available
+in existing instructional materials, job aids, or help systems and must always
+be carried out after Step 8. The results of this analysis provide the basis for
+designing an important part of the procedural information. Identification of
+misconceptions and misunderstandings may affect design decisions.
+Designing Procedural Information
+The results of the analysis of prerequisite knowledge, together with the
+description of IF-THEN rules or procedures from Step 8, yield the main
+input for designing procedural information, in particular JIT information
+displays. Procedural information may be presented to learners while they
+are carrying out their learning tasks (Step 1), where it is only relevant to the
+recurrent task aspects, and when they perform part-task practice (Step 10),
+where it is relevant to the entire recurrent task that is practiced. Because of
+the analysis previously sketched, this information is organized in small units
+according to the rules and procedural steps that describe the correct per-
+formance of recurrent task aspects. Thus, all concepts, plans, and principles
+that are prerequisites for applying one particular rule or performing one
+particular procedural step are connected to this rule or step. This is an optimal
+form of organization because JIT information displays are best presented
+precisely at the moment that learners must apply a new rule or carry out
+a new procedural step. Then, at the level of the lowest-ability learner, the
+displays present the necessary rule or step (i.e., how-to information) together
+with the information prerequisite for correctly performing this rule or step
+(refer back to Figure 10.1 for an example). As learners acquire more exper-
+tise, the JIT information displays fade. This type of information presentation
+facilitates rule formation (see Box 10.1) because it helps learners embed
+presented prerequisite knowledge in to-be-learned cognitive rules.
+Dealing with Misconceptions
+Identification of misconceptions may affect decision making when design-
+ing procedural information. First, it is important to focus the learners’ atten-
+tion on those concepts, plans, and principles for which misconceptions may
+occur. Unsolicited JIT information presentation, relatively slow fading of
+presented information, and using many instances that give concrete examples

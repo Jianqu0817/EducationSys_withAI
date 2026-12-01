@@ -1,0 +1,127 @@
+Step 1: Design Learning Tasks  53
+Traditional school tasks are highly constructed, well defined, short, oriented
+toward the individual, and designed to best fit the content to be taught
+instead of reality. An archetypical problem of this type is: ‘Two trains trave-
+ling toward each other at a speed of . . . leave their stations at . . . o’clock.
+How long will it take . . .?’ Such tasks, though often seen as highly suitable
+for acquiring simple skills, are neither representative for the type of prob-
+lems that students perceive as relevant (unless you are a rail traffic controller
+whose job it is to determine when trains will crash), nor have they proven to
+be especially effective for acquiring complex skills and competencies or for
+achieving transfer of learning.
+This chapter presents guidelines for the design of learning tasks, the first
+design component of the Ten Steps and basic to it. It is the pebble that is
+cast in the pond. These tasks immediately clarify what the learners will
+be required to do during and after the training. Traditional instructional
+design models typically use the presentation of subject matter as the skel-
+eton of the training and then add learning tasks, often called practice items,
+as meat on these bones. In contrast, the Ten Steps starts from the design
+of meaningful whole-task practice tasks, which are subsequently used as
+the backbone for connecting the other design components, including the
+subject matter.
+The structure of this chapter is as follows. Section 1 describes how real-
+life tasks serve as the basis for designing learning tasks. Section 2 discusses
+how learners perform these tasks in real and/or simulated task environ-
+ments. Such environments might range from low to high fidelity but
+should always allow learners to work on the learning tasks. In section 3,
+the importance of using a varied set of learning tasks is emphasized. This
+variability of practice is probably the most powerful instructional method
+for achieving transfer of learning. Section  4 explains the concepts of
+built-in task support and problem-solving guidance. Sections  5 and 6
+discuss, in order, learning tasks with different levels of built-in support,
+including conventional tasks, imitation tasks, and cases, among others,
+and different approaches to give problem-solving guidance to learners
+who are working on the tasks. Section 7 explains the principle that both
+support and guidance should be diminished in a process of scaffolding
+as learners acquire more expertise. The chapter concludes with a brief
+summary.
+4.1  Real-Life Tasks
+Real-life tasks as seen in this book differ from typical school tasks on at
+least three dimensions. First, they are almost always ill-structured rather than
+well-structured. Second, they are multidisciplinary rather than fitting in a
+single-discipline. Third, they may be team tasks rather than individual tasks.
+
+54  Step 1: Design Learning Tasks
+Ill-structured Problems
+School tasks are usually well-structured: They present all elements of the
+problem to the learner, require the application of a limited number of rules
+and/or procedures, and have knowable, comprehensible solutions. They are
+also convergent in nature, which is to say that there is one ‘good’ answer.
+Real-life tasks, in contrast, are ill-structured problems which confront the
+task performer with unknown elements, have multiple acceptable solutions
+(or even no solution at all!), possess multiple criteria for evaluating solutions,
+and often require learners to make judgments (Jonassen, 1997). Rittel and
+Webber (1973) took this a step further in discussing some real-life problems
+which are ‘wicked.’ Such problems are not only difficult but are sometimes
+impossible to solve because of incomplete, contradictory, and/or changing
+requirements.
+Thus, ill-structured (and wicked) problems cannot be solved by applying
+rules or procedures but require knowledge of the domain (mental models)
+and knowledge about how to approach problems in the domain (cogni-
+tive strategies) to find an acceptable solution. This is also the reason that,
+by default, the Ten Steps treats complex skills and their constituent skills as
+being nonrecurrent. These skills are knowledge-based and may allow one
+to solve problems in a particular domain of learning but do not guarantee
+that a solution is reached: They are heuristic (i.e., an approach employing a
+general method not guaranteed to be optimal or perfect, but sufficient for
+their solution) rather than algorithmic (i.e., follow a fixed set of rules and
+procedures for their solution).
+Whereas the distinction between ill-structured and well-structured prob-
+lem solving is valid from a theoretical point of view, real-life tasks will almost
+without exception require a mix of ill-structured and well-structured prob-
+lem solving (Van Merriënboer, 2013b). In addition, the cognitive processes
+responsible for ill-structured problem solving (i.e., nonrecurrent skills) and
+well-structured problem solving (i.e., recurrent skills) must be coordinated
+by the task performer. Proficient task performers will typically need their
+mental models and cognitive strategies to complete a real-life task, but they
+are able to do so because they can apply rules or automated schemas for
+the familiar, routine aspects of performing the task, “making available con-
+trolled-processing resources for the novel aspects of problem solving” (Fred-
+eriksen, 1984, p. 365).
+Multidisciplinary Tasks
+Whereas well-structured problems are often limited to one subject matter
+domain or discipline, real-life tasks almost always require knowledge from
+different disciplines. A medical doctor diagnosing a patient needs knowledge
+of anatomy, physiology, pathology, pharmacology, and other medicine-related
+
+Step 1: Design Learning Tasks  55
+disciplines as well as from ethics, law, and social psychology to relate to the
+patient. A researcher who is setting up an experiment needs knowledge of
+the theoretical field the study contributes to, methodology, statistics, research
+ethics, and other disciplines, plus (s)he must be able to communicate the
+findings and thus use writing skills, logic, rhetoric, and so forth. Finally, a
+hairdresser cutting a client’s hair needs knowledge of modern hairstyles, cur-
+rent societal trends, chemistry (for safely dealing with hair colorings and
+styling), hairstyling products, payment methods, and other disciplines. Thus,
+when real-life tasks are used as a basis for the design of learning tasks, it is
+inevitable that the supportive information for those tasks has a multidisci-
+plinary nature.
+Team Tasks and Interprofessional Education
+It is often the case that real-life tasks are performed by a team rather than by a
+sole individual. This is obvious for professional tasks performed by the police,
+firefighters, and in the military. But this is also often the case in many other
+areas. Team tasks often also require the collaboration of professionals from
+different fields. Emergency teams in medicine include doctors, nurses, and
+paramedics; development teams in Web design include creative designers, ICT
+specialists, and programmers; design teams for a new product include cus-
+tomer researchers, materials experts, engineers, marketing peoples, and jurists;
+and government teams preparing environmental policies include ecologists,
+health scientists, jurists, and others. If real-life tasks are team tasks, according to
+the Ten Steps, the learning tasks based on those real-life tasks will also be team
+tasks. Consequently, educational programs developed with the Ten Steps may
+include interprofessional education (Hammick et al., 2007), where learners
+from different disciplines work together on learning tasks.
+From Real-Life Tasks to Learning Tasks
+Real-life tasks that can be used as a basis for designing learning tasks are best
+identified by interviewing both professionals working in the task domain
+and trainers with experience teaching in that domain. Preparatory activi-
+ties typically include studying documentation materials such as technical
+handbooks, on-the-job documentation, and function descriptions, as well
+as existing educational programs and open educational resources so as to
+avoid duplicate work. The document study should provide an instructional
+designer with enough background information to effectively and efficiently
+interview professionals. In later phases of the design process, it will be help-
+ful to include subject matter experts from different disciplines in order to do
+justice to the multidisciplinary nature of the tasks.
+Using real-life tasks as the basis for learning tasks ensures that the learn-
+ing tasks engage learners in activities that directly involve them with the

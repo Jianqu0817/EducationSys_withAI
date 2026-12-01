@@ -1,0 +1,84 @@
+166  Step 4: Design Supportive Information
+these things are combined, it is also called Web 3.0). When properly used,
+social media may stimulate learners to elaborate and deeply process newly
+presented information, but when improperly used, they may also lead to
+superficial learning or no learning at all (Kirschner, 2015). As for all edu-
+cational media, in the end it is not the medium that counts but what is
+done with it.
+7.6 
+Supportive Information in the
+Training Blueprint
+In the training blueprint, SAPs, domain models, modeling examples, and
+case studies are specified per task class. They enable learners to perform the
+nonrecurrent aspects of the learning tasks at the level of difficulty that is
+characteristic for the task class under consideration. For each subsequent task
+class, the supportive information is an extension or enrichment of the infor-
+mation presented for the previous task classes, allowing learners to perform
+more complex versions of the task under more difficult conditions. Thus,
+each new task class attempts to bring the learners’ knowledge, skills, and
+attitudes to a higher plane. This approach resembles both Bruner’s (1960)
+conception of a spiral curriculum and Ausubel’s (1968) ideas about progressive
+differentiation.
+Positioning General Information and Examples
+The position of general information within a task class depends on the cho-
+sen presentation strategy. In a deductive strategy, learners first study the gen-
+eral information (in SAPs and domain models) by reading textbooks, going
+to lectures, studying multimedia materials, and so forth. This information is
+then either illustrated in the first learning tasks, which will usually take the
+form of modeling examples and case studies (i.e., deductive-expository strat-
+egy), or the learners are asked to come up with examples themselves (i.e.,
+deductive-inquisitory strategy). Typically, the general information will not
+only be available to the learners before they start working on the learning
+tasks but also while they work on those tasks. Thus, if questions arise dur-
+ing practice they may consult their textbooks, teachers, Internet sites, or any
+other background materials containing relevant information for performing
+the tasks.
+In an inductive strategy, learners begin by studying modeling examples
+and case studies that lead them to the general information relevant for per-
+forming the remaining learning tasks. Then, there are three options. First, in
+an inductive-expository strategy, the general information is explicitly made
+available to the learners and can be consulted by them at any time. In the Ten
+Steps, this is the default strategy when dealing with novice learners. Second,
+
+Step 4: Design Supportive Information  167
+in an inductive-inquisitory strategy, guided discovery is used, and learners
+are asked leading questions to guide them to the general information that
+has been illustrated in the examples. Third, a system of resource-based learn-
+ing can be applied in which self-directed learners are required to search
+for the general information in the library, in a ‘study landscape,’ or on the
+Internet. This approach may be particularly useful if learners need to develop
+information literacy skills (see Chapter 14).
+It should be clear that the selection of a presentation strategy is not a
+single design choice but rather a decision that needs to be made for each
+task class. It is quite common that learners have no relevant prior knowl-
+edge when they start a training program, which would be a reason to
+apply an inductive strategy in the first task classes (default is an inductive-
+expository strategy). As learners acquire some of the necessary relevant
+knowledge of the task domain during the training, it becomes possible
+to apply a deductive strategy in later task classes (default is a deductive-
+inquisitory strategy).
+Positioning Cognitive Feedback
+Cognitive feedback on nonrecurrent aspects of task performance is only
+provided after learners have finished one or more learning tasks. Because
+there is often no clear distinction between correct and incorrect behav-
+iors or between correct and incorrect solutions, it is not possible to pro-
+vide immediate feedback while the learners are working on the learning
+tasks (note that this is advisable for recurrent aspects of performance!). For
+problem-solving, reasoning and decision-making aspects of a task, learners
+must be allowed to experience the advantages and disadvantages of applying
+particular approaches and rules of thumb. For instance, it is clearly impos-
+sible to provide feedback on ‘errors’ for learners composing a search query,
+because there is no single procedure or list of search terms that will lead to
+a correct solution. Instead, many approaches are possible, and the learner
+might apply many rules of thumb in order to reach a more or less ade-
+quate solution. Cognitive feedback can thus only be given—and fully be
+designed—retrospectively.
+To conclude this chapter, Table 7.4 presents one task class out of a training
+blueprint for the moderately complex skill ‘searching for research literature’
+(you may refer back to Table 6.2 for a description of the other task classes).
+A specification of the supportive information has been added to the speci-
+fication of the task class and the learning tasks. As can be seen, part of the
+supportive information is made available to the learners before they start
+to work on the learning tasks (a case study and an inquiry for structural
+models), and part of it is presented after they finish (cognitive feedback). See
+Appendix 2 for the complete training blueprint.

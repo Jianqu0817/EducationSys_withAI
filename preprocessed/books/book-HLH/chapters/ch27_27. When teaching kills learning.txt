@@ -1,0 +1,422 @@
+273
+27   WHEN TEACHING KILLS LEARNING
+WHEN TEACHING KILLS
+LEARNING
+27
+WHAT DOESN’T WORK
+
+274
+VI CAUTIONARY TALES
+1
+
+CLARK, R. E. (1989) WHEN TEACHING KILLS LEARNING: RESEARCH ON MATHEMATHANTICS. IN
+H. MANDL, E. DE CORTE, N. BENNETT, & H. F. FRIEDRICH (EDS.), LEARNING AND INSTRUCTION. EUROPEAN
+RESEARCH IN AN INTERNATIONAL CONTEXT (VOL. II). OXFORD, UK: PERGAMON.
+2
+
+THE GERMAN PHILOSOPHER FRIEDRICH NIETZSCHE’S WROTE “WAS MICH NICHT UMBRINGT MACHT
+MICH STÄRKER”. IT COMES FROM THE “MAXIMS AND ARROWS” SECTION OF NIETZSCHE’S BOOK,
+TWILIGHT OF THE IDOLS (1888).
+3
+
+THE BRITISH GOVERNMENT IN INDIA OFFERED A BOUNTY FOR DEAD COBRAS TO DECREASE
+THEIR NUMBERS. SOME PEOPLE SAW A CHANCE AND BEGAN BREEDING COBRAS TO MAKE MONEY.
+WHEN THE BRITS REALISED THIS AND SCRAPPED THE PROGRAMME, THE BREEDERS SET THE NOW-
+WORTHLESS SNAKES FREE, RESULTING IN AN INCREASE IN THE COBRA POPULATION.
+QUOTE
+“A central objective of educational research is to identify ‘mathema-
+genic’ instructional methods (i.e. those that ‘give birth’ to learning).
+Yet there has been increasing evidence for ‘mathemathantic’ effects
+in instructional research (i.e. where instruction ‘kills’ learning)”
+Why you should read this article
+Nothing ventured, nothing gained. There’s no harm in trying. What
+doesn’t kill me makes me stronger.2 How often have you heard these
+maxims? But is this really the case? As far as Richard Clark is concerned,
+with respect to education, the answer is no. Sometimes, research shows
+that a certain classroom intervention, no matter how well-intentioned,
+didn’t have the intended effect. This is somewhat similar to the cobra
+effect3 in policy and/or economics where an attempted solution to a
+problem makes the problem worse. What is often the case is that there
+was no effect for the intervention in comparison to the control condition;
+usually the “standard” teaching practice. It may have taken more effort
+by the teacher or learner or required more resources, but the kids learnt
+as well as the control, so no harm done; in any event with respect to
+learning. If we know this, then we don’t have to spend the extra time,
+effort, and/or money on something that doesn’t work. But sometimes
+THE COBRA
+EFFECT
+Law of unintended
+consequences
+PAPER
+
+“When teaching kills learning: Research on
+mathemathantics”1
+WHEN TEACHING KILLS
+LEARNING
+27
+
+275
+27   WHEN TEACHING KILLS LEARNING
+something else happens. Sometimes, the students who received the new
+approach actually performed worse than the students in the control
+group and/or performed worse after the intervention than before. In
+educational research we find few publications about these types of results
+(i.e. what doesn’t work or works worse) because many people think that
+the goal of educational research is only to discover robust instructional
+methods that do work. This so-called publication bias (the distortion
+that arises when only positive results are published, but not the negative
+results) is a shame because we can also learn a lot from what doesn’t
+work. In this article, Clark draws attention to the fact that what doesn’t
+work also tells us something about the relationship between learning
+and instruction. He shows how certain learning activities can be counter-
+productive to learning. These so-called “mathemathantic activities”
+(cf. mathemagenic, Chapter 15; manthanein = learning + thanatos =
+death), a term first used by Richard Snow in an address to the American
+Educational Research Association in 1972, are instructional methods
+that unintentionally create conditions whereby pupils learn less well
+or even lose knowledge through the offered material (Snow, 1972). The
+theory of mathemathantic activities clearly shows why differentiation is
+also important for the more gifted pupils; after all, these students have
+something to lose, their existing knowledge.
+Abstract of the article
+Instructional research is reviewed where teaching failures have produced
+students who are less able to use learning skills or had less access
+to knowledge than before they were taught. Three general types of
+“mathemathantic” (i.e. where instruction “kills” learning) effects are
+hypothesized, theoretical explanations for each effect are examined
+and representative studies in each area are described. The three types of
+effects described are where instruction serves to: 1) substitute learning
+procedures (e.g. novel learning strategies are hypothesized to interfere
+with the learning of higher general ability learners and inadequate
+learning strategies are provided to those with lower general ability); 2)
+impose less desirable motivational goals on learners (e.g. when teaching
+methods lead constructively motivated learners to believe that failure
+avoidance has replaced achievement directed goals and, conversely, when
+defensively motivated students believe that achievement directed goals
+have replaced the opportunity to avoid failure); and 3) substitute student
+control for system control over instructional method (e.g. by allowing
+lower cognitive load instructional methods to be chosen by high general
+ability, constructive students and/or by allowing higher cognitive load
+methods to be chosen by defensive students who have low general ability).
+MATHEMATHANTIC
+ACTIVITIES
+Activities that kill
+learning
+
+VI CAUTIONARY TALES
+276
+The article
+The holy grail of educational research is to invent and/or identify
+instructional methods that are mathemagenic (see Chapter 15, Activities
+that give birth to learning). If the idea, theory, or hypothesis fails, they
+generally expect that the achievement or skills of the participants either
+remain at pre-experiment levels or are the same as those who didn’t
+take part in the study. Clark was triggered to write this article by what he
+called “increasing evidence for ‘mathemathantic’ effects in instructional
+research” (p. 1).
+He operationally defined a mathemathantic effect as when an
+intervention has one of four different effects. First, we see such an effect
+when the control group – the group of students that doesn’t receive the
+intervention – significantly outperforms the experimental group that did.
+That is to say, instruction without the intervention led to more learning
+than with. The second is when pre-test scores for the intervention group
+are significantly higher than their post-test scores. Here, the intervention
+led to a loss of knowledge or skill. The third is when there are “significant
+disordinal interactions between student’s aptitudes and instructional
+treatments” (p. 2); that is, an aptitude-treatment interaction (Cronbach &
+Snow, 1977) is observed. In plain terms, this is when one intervention
+leads to better learning in a certain type of learner but to poorer results for
+another. In Figure 27.1, a contrast of student-centred (i.e. unstructured,
+discovery) and teacher-centred (i.e. directed, monitored) instruction
+with students with different levels of anxiety is shown. Higher anxiety
+students profited from the greater structure provided by a teacher-
+centred approach while lower anxiety students profited more from
+a student-centred approach. Finally, we see a mathemathantic effect
+when increasing amounts of some approach to instruction produces
+significantly negative correlations with learning; that is “more is worse”.
+In Clark’s view, the interpretation of negative research results (i.e.
+mathemathantic effects) requires analysing the role that individual
+differences play in learning from instruction. “What is mathemathantic for
+MATHEMAGENIC
+ACTIVITIES
+Activities that give
+birth to learning
+Aptitude-treatment
+interaction is similar
+to learning styles
+FIGURE 27.1
+DISORDINAL
+INTERACTION
+WITH ANXIETY
+PREDICTING QUIZ
+SCORES UNDER
+MORE AND LESS
+STRUCTURED
+TREATMENTS
+FOLLOWING
+DOWALIBY AND
+SCHUMER (1973)
+
+27   WHEN TEACHING KILLS LEARNING
+277
+one aptitude level may be mathemagenic for another” (p. 2). This means
+that when offering instruction, we must take a good look at the match or
+possible mismatch between the instruction and individual learner. Clark
+focuses on two possible areas where a mismatch can arise, namely learning
+strategies and learning environments. What the mismatch looks like
+depends on the prior knowledge and abilities of the learner.
+Learning strategies mismatch
+When implementing an instructional treatment where the learner
+replaces an effective strategy that (s)he already uses with a new and often
+unfamiliar one, learning is often depressed. This strategy substitution
+can take two forms. First, substituting an existing strategy with a novel
+strategy mainly affects higher aptitude students as they often replace
+an automated effective strategy with a less familiar one. These novel
+strategies interfere with these learners’ existing skill repertoires.
+However, the same strategies that are mathemathantic for higher
+aptitude learners often benefit low aptitude students who lack an
+effective approach (see below).
+The second is where inadequate strategies are introduced that provide
+learners with unsuccessful and/or incomplete learning procedures. This
+is, for example, the case for discovery learning which might work by
+experts but not by novices (see Chapter 1, A novice is not a little expert).
+Such strategies negatively affect lower aptitude students as they’re
+often too abstract and are based on partly automated knowledge which
+beginners don’t possess. He gives an example where math teachers
+discourage using concrete “finger counting”, a strategy that slower math
+learners use while performing arithmetic operations, and encouraging
+more “abstract” learning strategies was mathemathantic for lower
+aptitude or younger learners. These inexperienced learners not only
+know less, but their cognitive schemata – how their knowledge, skills,
+and strategies are stored in their brains – are also very different from
+experienced ones. As a result, the information they receive isn’t complete
+and their learning process falters.
+STRATEGY
+SUBSTITUTION
+Effective methods
+for ineffective ones
+EXAMPLE
+Introducing an
+inadequate strategy
+PRIOR KNOWLEDGE AND EXPERTISE REVERSAL
+IF THE INSTRUCTION WORKS BETTER for more
+expert learners than for beginners – or vice versa – we speak
+of an “expertise reversal effect”, a concept introduced by
+Kalyuga, Ayres, Chandler, and Sweller (2003), and Kalyuga (2007).
+
+(continued)
+
+VI CAUTIONARY TALES
+278
+Learning environment mismatch
+Learning strategy substitution only partly explains the mathemathantic
+effects of certain forms of instruction. A second source lies in
+motivational variables affecting learners. For example, a learning
+environment can be very structured and guiding, limiting learner choice,
+or more open and less structured, giving more choice. Research shows
+that learners have different goals in learning, for example some learners
+do their best to be successful while others do their best because they
+fear failing (i.e. failure avoidance). Learners who fear failure are better
+served by structured and guiding environments where they feel safe and
+do their best. Learners focused on success work better in less structured
+environments where they can show what they’re worth and later thank
+their success to themselves. For both groups, if they have to perform in
+an environment that does not fit well with their, say, motivational style,
+they won’t perform well. The learning environment can then be counter-
+productive for learning.
+Does this mean that we should differentiate by giving in to learner
+preferences for a learning environment so that each learner can choose
+something that suits her or him? No! Students do not make good choices.
+Those with little prior knowledge or who experience performance anxiety
+often opt for an unstructured environment where they can make many
+choices with little support. In such an environment, they can discreetly
+fail. Also, learners with little prior knowledge also tend to overestimate
+LEARNING
+ENVIRONMENT
+MISMATCH
+The same classroom
+can have very
+different outcomes
+As prior knowledge is the most important factor in learning
+(see Chapter 6, What you know determines what you learn), it’s
+clear that instruction should take the learners’ prior knowledge
+into account. Instruction and/or guidance that’s essential for
+beginners (for example what is given in worked examples) can
+hamper learning in more experienced learners by making them
+do things that are contrary to what they already can effectively
+do, especially if these learners can’t ignore or otherwise avoid
+the redundant information and guidance. In the same way, what
+works for more experienced learners hampers beginners who
+need the explicit support and guidance. To optimise cognitive
+load in each student (see Chapter 2, Take the load off me),
+suitable instruction and support should be given to novice
+learners, while unnecessary guidance and instruction should
+be removed or remembered as pupils acquire higher levels of
+competence in a specific domain.
+Instruction must
+consider learner
+prior knowledge
+
+(continued)
+
+27   WHEN TEACHING KILLS LEARNING
+279
+themselves. We see this when students are asked to evaluate their
+own learning (judgements of learning). This is close to the Dunning–
+Kruger effect; a psychological phenomenon where people who are less
+competent in a certain area assess themselves too positively. On the
+other hand, better learners who would like to experience success often
+opt for the structured environment, because they expect to score better
+there. In addition, they sometimes have the tendency to underestimate
+themselves (also part of the Dunning–Kruger effect), in order to secure
+success. These choices are the exact opposite of what both groups need.
+It is therefore up to the teacher to properly align both the instruction and
+the learning environment with each learner.
+Conclusions/implications of the work for educational
+practice
+Teachers should take into account the different levels of knowledge and
+skills of individual students when teaching. This also includes attending
+to their levels of strategy use, such that experienced (i.e. more expert)
+learners are allowed to use their existing strategies when carrying out
+a task while beginners (i.e. novices) are given step-by-step support
+and guidance. In addition, teachers must motivate their students in
+a “prescriptive” way so that learners who are afraid of failure aren’t
+put under too much pressure while learners who go for high grades
+are challenged. Finally, learners need to be guided in the choice of
+assignments. Good pupils who don’t want to fail need to be inhibited in
+their tendency to opt for easier assignments. The table below shows the
+most common mathemathantic effects. In these cases instruction fails or
+is even harmful.
+How to use the work in your teaching
+This chapter makes clear what you intuitively already knew: what
+works for one student can be counter-productive to the other. Clark
+gives some rules of thumb that provide guidance in tailoring your
+instruction and teaching activities to the needs of individual students.
+Students with little prior knowledge benefit from small concrete steps,
+while pupils with a lot of prior knowledge actually thrive in a setting in
+which they can use this knowledge. They must be given the opportunity
+to use their strategies and automated knowledge. In addition, help
+learners with a fear of failure by providing structure and support.
+Learners who want to and can perform on their own, thrive better in
+an open learning environment. Remember that you often know better
+what a student needs than himself. Students often underestimate or
+overestimate themselves.
+THE DUNNING–
+KRUGER EFFECT
+Mistakenly predicting
+your ability as better
+than it is
+Students with
+greater knowledge
+benefit from more
+independence
+
+VI CAUTIONARY TALES
+280
+Knowing what doesn’t work (i.e. approaches that are mathemathantic)
+is just as important as knowing what works (i.e. approaches that are
+mathemagenic). That’s why we conclude this chapter with an overview of
+the most common mathemathantic effects; that is where instruction fails
+or is counter-productive.
+4
+
+THIS PHRASE IS OFTEN ATTRIBUTED TO THE HIPPOCRATIC OATH, BUT IT ACTUALLY DOESN’T
+APPEAR IN THE OATH ITSELF.
+Takeaways
+■
+■What works for one learner doesn’t work for the other, or even worse it
+can be counter-productive and hurt learning.
+■
+■Beginners benefit from a great deal of structure and guidance, while
+more experienced learners benefit from more space and independence.
+■
+■You know best what your students need – they often over- or underestimate
+themselves; catering to their preferences – often seen as learning styles – is
+not the way to go because they usually do not know what’s best for them.
+■
+■There are ways to avoid the expertise reversal effect such as gradually
+reducing support (so-called fading of scaffolding) as learners progress.
+■
+■When designing your instruction, make sure what you do adhere
+to the medical-ethical maxim “to do no harm”.4 This means that it’s
+sometimes better not to do something, or even to do nothing, than to
+do more harm than good.
+Mathemathantic effects occur if learners…
+learning strategies
+… have little prior knowledge
+but are given strategies which assume the
+availability of (partially) automated strategies,
+knowledge, and skills
+… have much prior knowledge
+but are given strategies which interfere with
+already available and automated strategies,
+knowledge, and skills
+motivational goals
+… are afraid of failing
+but are placed / allowed to learn in minimally
+structured and guided environments
+… want to achieve success
+but are placed / allowed to learn in highly structured
+environments with much support and guidance
+learning environments
+… need a lot of support and
+guidance
+but are made to work in an open environment
+that asks a lot of them
+… need little support and
+guidance
+but are made to work in a highly structured and
+controlled environment
+TABLE 27.1 
+WHEN
+MATHEMATHANTIC
+EFFECTS OCCUR
+
+27   WHEN TEACHING KILLS LEARNING
+281
+References
+CLARK, R. E. (1989). WHEN TEACHING KILLS LEARNING: RESEARCH ON MATHEMATHANTICS.
+LEARNING AND INSTRUCTION: EUROPEAN RESEARCH IN AN INTERNATIONAL CONTEXT,
+2, 1–22. AVAILABLE FROM WWW.RESEARCHGATE.NET/PROFILE/RICHARD_CLARK3/
+PUBLICATION/234744652_WHEN_TEACHING_KILLS_LEARNING_TYPES_OF_MATHEMATHANTIC_
+EFFECTS/LINKS/56DEFD8608AEC8C022CF35ED/WHEN-TEACHING-KILLS-LEARNING-TYPES-OF-
+MATHEMATHANTIC-EFFECTS.PDF.
+CRONBACH, L., & SNOW, R. (1977). APTITUDES AND INSTRUCTIONAL METHODS: A HANDBOOK FOR
+RESEARCH ON INTERACTIONS. NEW YORK, NY: IRVINGTON.
+DOWALIBY, F. J., & SCHUMER, H. (1973). TEACHER-CENTERED VS. STUDENT-CENTERED MODE
+OF COLLEGE CLASSROOM INSTRUCTION AS RELATED TO MANIFEST ANXIETY. JOURNAL OF
+EDUCATIONAL PSYCHOLOGY, 64, 125–132. THESIS AVAILABLE FROM HTTPS://SCHOLARWORKS.UMASS.
+EDU/CGI/VIEWCONTENT.CGI?ARTICLE=2602&CONTEXT=THESES.
+KALYUGA, S. (2007). EXPERTISE REVERSAL EFFECT AND ITS IMPLICATIONS FOR LEARNER-
+TAILORED INSTRUCTION. EDUCATIONAL PSYCHOLOGY REVIEW, 19, 509–539.
+KALYUGA, S., AYRES, P., CHANDLER, P., & SWELLER, J. (2003). THE EXPERTISE REVERSAL
+EFFECT. EDUCATIONAL PSYCHOLOGIST, 38, 23–31. AVAILABLE FROM HTTP://RO.UOW.EDU.AU/
+EDUPAPERS/136/.
+SNOW, R. E. (APRIL 1972). INDIVIDUAL DIFFERENCES IN LEARNING-RELATED PROCESSES.
+PAPER PRESENTED AT THE ANNUAL MEETING OF THE AMERICAN EDUCATIONAL RESEARCH ASSOCIATION,
+CHICAGO, IL..
+Suggested readings and links
+PRINCIPLE TO PRACTICE 3: EXPERTISE REVERSAL EFFECT AND
+WORKED EXAMPLES.
+AVAILABLE FROM HTTPS://FURTHEREDAGOGY.WORDPRESS.
+COM/2018/07/21/PRINCIPLE-TO-PRACTICE-3-EXPERTISE-REVERSAL-EFFECT-
+AND-WORKED-EXAMPLES/.
+THE DUNNING–KRUGER EFFECT: A POISONOUS PARADOX.
+AVAILABLE FROM HTTPS://3STARLEARNINGEXPERIENCES.WORDPRESS.
+COM/2016/09/06/DE-DUNNING-KRUGER-EFFECT-A-POISONOUS-PARADOX/.
+Psychologists Justin Kruger and David Dunning published
+an article in 1999; Unskilled and unaware of it: How
+difficulties in recognizing one’s own incompetence lead to
+inflated self-assessments. The Dunning-Kruger effect means
+that incompetent people (in this case, people with little
+to no knowledge on the topic at hand) are not capable –
+because of their incompetency – to see that their reasoning,
+choices and/or conclusions are just plain wrong.
+LEARNING ORIENTATION RESEARCH: INDIVIDUAL DIFFERENCES
+IN LEARNING.
+LEE CRONBACH’S AND RICHARD SNOW’S IMPORTANT LESSONS
+FROM THE PAST: HISTORICAL PERSPECTIVE.
+AVAILABLE FROM WWW.TRAININGPLACE.COM/SOURCE/RESEARCH/
+CRONBACH.HTM.
+THE COBRA EFFECT – PREFERABLY APA6.
+AVAILABLE FROM WWW.YOUTUBE.COM/WATCH?V=F0Y79KUEVXQ.

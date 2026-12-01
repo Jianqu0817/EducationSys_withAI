@@ -1,0 +1,275 @@
+18  Four Blueprint Components
+a solution (i.e., it is process-oriented). These two topics will be discussed in
+more depth in Chapter 4.
+Support and guidance diminish in a process of scaffolding as learners acquire
+more expertise (Reiser, 2004). The continuum of learning tasks with high
+support to learning tasks without support is exemplified by the continuum
+of support techniques ranging from case studies to conventional tasks. The
+highest level of support in the literature-search example could, for instance,
+be provided by a case study where learners receive a description of an inter-
+esting literature search and are asked questions about the effectiveness of
+the approach taken (i.e., the given solution), possible alternative approaches,
+the quality of the final list of selected articles, the thought processes of the
+problem solver, and so on. Intermediate support might be provided by an
+incomplete case study where the learners receive a research question, a set
+of search queries, and a list of potential articles, from which they have to
+make a final selection of relevant articles by further specifying the queries
+(i.e., they have to complete a given, partial solution). Finally, no support is
+given by a conventional task, for which learners have to perform all actions
+by themselves. This type of scaffolding, known as the completion strategy
+(Van Merriënboer, 1990; Van Merriënboer & de Croock, 1992) or fading-
+guidance strategy (Renkl & Atkinson, 2003), has been shown to be highly
+effective. In the schematic training blueprint, each task class starts with one
+or more learning tasks with a high level of support and guidance (indicated
+by the gray in the circles), continues with learning tasks with a lower level
+of support and guidance, and ends with conventional tasks without any sup-
+port and guidance:
+2.4  Dealing With the Transfer Paradox
+Figure  2.2 illustrates another typical characteristic of complex learning
+outcomes, namely that for expert task performers, there are qualitative dif-
+ferences between constituent skills involved (Kahneman, 2011; Van Mer-
+riënboer, 2013b). Some constituent skills are controlled, schema-based
+processes performed in a variable way from problem situation to problem
+situation. For example, ‘formulating a search query’ involves problem solv-
+ing, reasoning, and decision making to cope with the specific requirements
+of each new search. Experienced librarians can carry out such skills effec-
+tively because they possess knowledge in the form of cognitive schemas or
+concrete memories that they can interpret so as to be able to reason about
+the task domain (i.e., in the form of mental models) and guide their actions
+in this domain (i.e., in the form of cognitive strategies). These constituent
+
+Four Blueprint Components  19
+skills, thus, involve the different use of the same knowledge in a new task situa-
+tion. Sometimes, generalized cognitive schemas are interpreted by the task
+performer so as to generate new behavior, and sometimes concrete cases
+retrieved from memory serve as an analogy.
+Other constituent skills, positioned lower in the skill hierarchy, may be
+rule-based processes performed in a highly consistent way from problem
+situation to problem situation. For example, ‘operating the search program’
+is a constituent skill that does not require any problem solving, reasoning, or
+decision making from an experienced librarian. (S)he ‘just does it.’ Experts
+can effectively perform such constituent skills because they have formed
+cognitive and psychomotor rules (Anderson & Lebière, 1998) that directly
+drive particular actions under particular circumstances, such as when the
+finger movements of a touch-typist are directly driven by reading a text or
+hearing someone speak. These constituent skills thus involve the same use
+of the same knowledge in a new problem situation (i.e., the touch-typist uses
+the same finger movements regardless of whether the text is science or his-
+tory). It might even be argued that these skills do not rely on ‘knowledge’
+at all because this knowledge is fully embedded in rules. Indeed, the rules
+are often difficult to articulate by an expert and are not open to conscious
+inspection. Experts may reach a level of performance where they operate the
+search program fully ‘automatically,’ without paying any attention at all to it.
+Conscious control is no longer required because the rules have become fully
+automated. The result is—in our example—that trained experts are able to
+focus their attention on other things while operating the search program.
+It is important to note here that they are not ‘multitasking’ in the strict
+sense as this process no longer needs any information processing or thinking
+(Kirschner & van Merriënboer, 2013).
+Although they simultaneously occur in complex learning situations,
+schema-based and rule-based processes develop in fundamentally different
+ways (Van Merriënboer, 2013b). As already indicated in Section  2.2, the
+key to the development of schema-based processes is variability of practice. In
+a process of schema construction, learners construct general schemas that
+abstract information from the details and provide models and approaches
+that can be used in a wide variety of situations. In contrast, the key to the
+development of rule-based processes is repetitive practice. In a process of rule
+or schema automation, learners develop highly specific cognitive and psy-
+chomotor rules that evoke particular—mental or physical—actions under
+particular conditions.
+Constituent skills are classified as nonrecurrent skills if they need to be per-
+formed as schema-based processes after the training: These are the problem-
+solving, reasoning, and decision-making aspects of behavior that can nonetheless
+be quite efficient because of available mental models and cognitive strategies.
+Constituent skills are classified as recurrent skills if they will be performed as rule-
+based processes after the training, routine aspects and sometimes fully automatic
+
+20  Four Blueprint Components
+aspects of behavior. For instance, constituent skills that may be classified as
+recurrent in the literature-search example are ‘using thesauri,’ ‘using Boolean
+operators,’ and ‘operating the search program’ because the performance of these
+skills is highly consistent from problem situation to problem situation (note that
+in Figure 2.2, these skills are indicated in italics and do not have any knowledge
+associated with them!). The classification of skills as nonrecurrent or recurrent
+is important in the Ten Steps because instructional methods for the effective
+and efficient acquisition of them are very different.
+Supportive Versus Procedural Information
+Supportive information is important for those constituent skills classified
+as nonrecurrent. It explains to learners how a task domain is organized and
+how to approach problems in that domain. It is made available to learners
+to work on the problem-solving, reasoning, and decision-making aspects of
+learning tasks within the same task class (i.e., equivalent learning tasks that
+can be performed based on the same body of knowledge). In the literature-
+search example, supportive information would explain how bibliographic
+databases are organized with their hierarchies, levels and types of search
+terms, and so forth (i.e., to help learners build a mental model of databases)
+and could present heuristics for translating a research question into relevant
+search terms (i.e., to help learners build a cognitive strategy). Instructional
+methods for the presentation of supportive information should facilitate
+schema construction such that learners are encouraged to deeply process
+the new information, in particular by connecting the new information to
+already existing schemas in memory in a subprocess of schema construction
+called elaboration (see Box 7.1). Because supportive information is relevant to
+all learning tasks within the same task class, it may be presented before learn-
+ers start to work on a new task class and/or it may be made available to them
+during their work on the learning tasks in this task class. This is indicated in
+the L-shaped shaded areas in the schematic training blueprint:
+Procedural information is primarily important for those constituent skills
+classified as recurrent. It specifies how to perform the routine aspects of
+learning tasks (how-to instructions) and preferably takes the form of direct,
+step-by-step instruction. In the literature-search example, procedural infor-
+mation could be presented in a quick reference guide or learning aid with
+operating instructions for the search program, or in the case of an e-learning
+
+Four Blueprint Components  21
+application it could be presented with the aid of clickable hot-words linked
+to the information or windows that become visible when the cursor is
+moved to a certain area of the screen. Instructional methods for the presen-
+tation of procedural information should facilitate schema automation and
+should make the information available during task performance so that it
+can be easily embedded in cognitive rules in a subprocess of schema auto-
+mation called rule formation (see Box 10.1). Because procedural information
+is relevant to routine aspects of learning tasks, it is best presented to learn-
+ers exactly when they first need it to perform a task (i.e., just in time), after
+which it is faded for subsequent learning tasks as the learner masters it. In the
+schematic blueprint, the procedural information (black beam with upward
+pointing arrows) is thus linked to the separate learning tasks:
+Part-Task Practice
+Learning tasks, as described in the previous sections, only provide whole-task
+practice. The shift from part-task training to whole-task training, which is
+characteristic of the Ten Steps, prevents compartmentalization and fragmen-
+tation but may not always be sufficient. There are situations where it may be
+necessary to include additional part-task practice in a training program. This
+is usually the case when a very high level of automaticity is desired for par-
+ticular recurrent aspects of a task. In such a case, the series of learning tasks
+may not provide enough repetition to reach that level. For those aspects clas-
+sified as to be automated recurrent constituent skills, additional part-task practice
+may be provided—such as when children drill and practice multiplication
+tables, medical students drill and practice suturing wounds, or musicians drill
+and practice specific musical scales.
+In the literature-search example, part-task practice could be provided for
+learning to use Boolean operators (Carlson, Sullivan, & Schneider, 1989; see
+Section 13.5 for an example). The instructional methods used for part-task
+practice facilitate schema automation and, in particular, a subprocess called
+strengthening, whereby cognitive rules accumulate strength each time they
+are successfully applied by the learner (see Box 13.1). Part-task practice for
+a particular recurrent aspect of a task should only begin after it has been
+introduced in a meaningful whole learning task. In this way, the learners
+start their practice in a fruitful cognitive context. For the literature search,
+learners would only start to practice constructing and using Boolean opera-
+tors after they had studied them in the context of a whole learning task. As
+
+22  Four Blueprint Components
+for recurrent aspects of learning tasks, procedural information might also
+be relevant for part-task practice because this always concerns a recurrent
+constituent skill (note that according to the Ten Steps, no part-task practice
+for nonrecurrent constituent skills is provided!). In the schematic training
+blueprint, part-task practice is indicated by series of small circles (i.e., prac-
+tice items):
+This concludes the construction of the training blueprint and completes
+the schematic outline originally introduced in Figure 2.1. A well-designed
+training blueprint ensures that learners are not overwhelmed with the com-
+plexity of a task, because tasks are ordered from simple to complex, support
+and guidance are given when needed, and different types of information
+and part-task practice are presented precisely at the right time (see Box 2.1,
+which relates the four components to Cognitive Load Theory; Kirschner,
+Ayres, & Chandler, 2011; Paas, Van Gog, & Sweller, 2010). All tasks through-
+out the training program will be experienced by the learner as being more
+or less equally difficult because as tasks become more complex, the learner
+will have mastered increasingly more knowledge and skills. As a result, learn-
+ers do not need all their cognitive resources for performing the learning tasks
+but are also able to invest sufficient mental effort (P. Kirschner & Kirschner,
+2012) in genuine learning, that is, schema construction and schema auto-
+mation. Only then can transfer of learning to daily or professional life be
+expected.
+Box 2.1  Cognitive Load Theory and the
+Four Components
+Recent instructional theories such as those discussed in this book
+stress the use of authentic, whole tasks as the driving force for learn-
+ing. A severe risk of the use of such tasks, however, is that learners have
+difficulty learning because they are overwhelmed by task complexity.
+John Sweller’s Cognitive Load Theory offers guidelines to deal with the
+very limited processing capacity of the human mind.
+
+Four Blueprint Components  23
+Cognitive Load Theory (CLT)
+Central to CLT is the notion that human cognitive architecture should
+be a major consideration when designing instruction. According to
+CLT, this cognitive architecture consists of a severely limited working
+memory with partly independent processing units for visual/spatial
+and auditory/verbal information, which interacts with a compara-
+tively unlimited long-term memory. The theory distinguishes between
+three types of cognitive load, dependent on the type of processing
+causing it, namely:
+1. Intrinsic cognitive load, which is a direct function of performing
+the task, in particular, of the number of elements that must be
+simultaneously processed in working memory (‘element interac-
+tivity’). For instance, a task with many constituent skills that must
+be coordinated (e.g., writing grammatically correct sentences in
+a foreign language) yields a higher intrinsic load than a task with
+fewer constituent skills that need to be coordinated (e.g., translat-
+ing single words to a foreign language). Intrinsic load is greatly
+affected by expertise because more expert learners combine mul-
+tiple elements into one element that can be processed in working
+memory (i.e., chunking).
+2. Extraneous cognitive load, which is the extra load beyond the intrin-
+sic cognitive load mainly resulting from poorly designed instruc-
+tion. For instance, if learners must search in their instructional
+materials for information needed to perform a learning task (e.g.,
+searching for the translation of a word in a dictionary), this search
+process itself does not directly contribute to learning and thus
+causes extraneous cognitive load.
+3. Germane cognitive load, which is related to processes that directly
+contribute to learning, in particular to schema construction and
+schema automation. For instance, consciously connecting new
+information with what is already known (e.g., comparing and
+contrasting grammatical rules of a foreign language with similar
+rules from one’s own language) is a process that yields germane
+cognitive load.
+A basic assumption of CLT is that an instructional design that results
+in unused working-memory capacity due to low extraneous cognitive
+load because of appropriate instructional procedures may be further
+improved by encouraging learners to engage in conscious cognitive
+processing directly relevant to learning. Intrinsic, extraneous, and
+
+24  Four Blueprint Components
+germane cognitive load are additive in that, if learning is to occur, the
+total load of the three together cannot exceed the working-memory
+resources available. Consequently, the greater the proportion of ger-
+mane cognitive load created by the instructional design, the greater
+the potential for learning.
+Four Components and Cognitive Load
+1. The cognitive load associated with performing learning tasks is
+controlled in two ways. First, intrinsic cognitive load is man-
+aged by organizing the learning tasks in simple-to-complex task
+classes. For learning tasks within a simpler task class, there is less
+element interactivity in that fewer elements and fewer interac-
+tions between the elements need to be processed simultaneously
+in working memory; as the task classes become more complex,
+the number of elements and interactions between the elements
+increases. Second, extraneous cognitive load is managed by pro-
+viding a large amount of support and guidance for the first learn-
+ing task(s) in a task class, thus preventing weak-method problem
+solving and its associated high extraneous load. This support and
+guidance decreases as learners gain more expertise (‘scaffolding’).
+2. Because supportive information typically has high element interac-
+tivity, it is preferable not to present it to learners while working on
+the learning tasks. Simultaneously performing a task and studying
+the information would almost certainly cause cognitive overload.
+Instead, supportive information is best presented before learners
+start working on a learning task, or at least apart from working
+on a learning task. In this way, a cognitive schema can be con-
+structed in long-term memory that can subsequently be activated
+in working memory during task performance. Retrieving the
+already constructed cognitive schema is expected to be less cog-
+nitively demanding than activating the externally presented com-
+plex information in working memory during task performance.
+3. Procedural information consists of step-by-step instructions and cor-
+rective feedback and typically has much lower element interac-
+tivity than supportive information. Furthermore, the formation
+of cognitive rules requires that relevant information is active
+in working memory during task performance so that it can be
+embedded in those rules. Studying this information beforehand
+has no added value whatsoever; therefore, procedural information
+is preferably presented precisely when learners need it. This is, for
+example, the case when teachers give step-by-step instructions to

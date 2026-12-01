@@ -1,0 +1,971 @@
+without, the condition?
+Sensitivity/
+(1 − specificity)
+a The post-­test probability of a negative test is (1 − NPV).
+
+Papers that report diagnostic or screening tests  113
+Chapter 8
+test was valid (see question seven below). The validity of urine testing for
+glucose in diagnosing diabetes was assessed many years ago by Andersson
+and colleagues [5], whose data we have used in the example in Figure 8.3.
+The original study was performed on 3268 participants, of whom 67 either
+refused to produce a specimen or, for some other reason, were not ade-
+quately  tested. For simplicity’s sake, we have ignored these irregularities
+and expressed the results in terms of a denominator (total number tested)
+of 1000 participants.
+In actual fact, these data came from an epidemiological survey to detect the
+prevalence of diabetes in a population; the validation of urine testing was a
+side issue to the main study. If the validation had been the main aim of the
+study, the participants selected would have included far more diabetic indi-
+viduals, as question two below shows [5]. If you look up the original paper,
+you will also find that the gold standard for diagnosing true diabetes was not
+the oral glucose tolerance test but a more unconventional series of observa-
+tions. Nevertheless, the example serves its purpose, as it provides us with some
+figures to put through the equations listed in the last column of Table 8.1. We
+can calculate the important features of the urine test for diabetes as follows:
+•• sensitivity = a/(a + c) = 6/27 = 22.2%
+•• specificity = d/(b + d) = 966/973 = 99.3%
+•• positive predictive value = a/(a + b) = 6/13 = 46.2%
+•• negative predictive value = d/(c + d) = 966/987 = 97.9%
+•• accuracy = (a + d)/(a + b + c + d) = 972/1000 = 97.2%
+•• likelihood ratio of a positive test = sensitivity/(1 − specificity) = 22.2/0.7 = 32
+•• likelihood ratio of a negative test = (1 − sensitivity)/specificity = 77.8/
+99.3 = 0.78.
+Result of urine test
+for glucose
+13 people
+27 people
+987 people
+973 people
+6
+21
+7
+966
+Result of glucose
+tolerance test
+Diabetes positive
+Glucose present
+True positive
+False positive
+Glucose absent
+False negative
+True negative
+Diabetes negative
+Figure 8.3  2 × 2 table showing results of a validation study of urine glucose testing
+for diabetes against the gold standard of glucose tolerance test. Source: based on
+Andersson et al. [5].
+
+114  How to read a paper
+Chapter 8
+From these features, you can probably see why we should not share the GP
+assistant’s assurance that the thirsty middle-­aged man did not have diabetes.
+A positive urine glucose test is only 22% sensitive, which means that the test
+misses nearly four-­fifths of people who really do have diabetes. In the pres-
+ence of classical symptoms and a family history, the patient’s baseline odds
+(pre-­test likelihood) of having the condition are pretty high, and they are
+only reduced to about four-­fifths of this (the negative likelihood ratio, 0.78;
+see section ‘Likelihood ratios’) after a single negative urine test. In view of his
+symptoms, this man clearly needs to undergo a more definitive test for dia-
+betes [6]. Note that as the definitions in Table 8.1 show, if the test had been
+positive the patient would have good reason to be concerned, because even
+though the test is not very sensitive (i.e. it is not good at picking up people
+with the disease), it is pretty specific (i.e. it is good at excluding people without
+the disease).
+Despite the findings of these studies from over 30 years ago, urine testing
+to ‘exclude diabetes’ is still common in some (especially low-­resource) set-
+tings. But the academic argument has long shifted to the question of whether
+the HbA1c blood test is sufficiently sensitive and specific to serve as a screen-
+ing test for diabetes [7] and (in a recent meta-­analysis by Trisha’s own team)
+for the intermediate state of ‘pre-­diabetes’ [8]. The arguments have become
+far more complex as epidemiologists have weighed in with evidence on early
+(subclinical) microvascular damage, but the essential principles of the
+2 × 2 matrix and the questions about false positives and false negatives still
+apply. In short, the test performs very well but it does require a blood test and
+the costs are not insignificant.
+Students often get mixed up about the sensitivity/specificity dimension of
+a test and the positive/negative predictive value dimension. As a rule of
+thumb, the sensitivity or specificity tells you about the test in general, whereas
+the predictive value tells you about what a particular test result means for the
+patient in front of you. Hence, sensitivity and specificity are generally used
+more by epidemiologists and public health specialists whose day-­to-­day
+work involves making decisions about populations.
+A screening mammogram (breast x-­ray) might have an 80% sensitivity
+and a 90% specificity for detecting breast cancer, which means that the test
+will pick up  80% of cancers and exclude 90% of women without cancer.
+But imagine you were a GP or practice nurse and a patient comes to see you
+for the result of her mammogram. The question she will want answered is
+(if the test has come back positive), ‘What is the chance that I’ve got cancer?’
+or (if it has come back negative) ‘What is the chance that I can now forget
+about the possibility of cancer?’ Many patients (and far too many health
+­professionals) assume that the negative predictive value of a test is 100% –­
+that is, if the test is ‘normal’ or ‘clear’ they think there is no chance of the
+
+Papers that report diagnostic or screening tests  115
+Chapter 8
+disease being present –­ and you only need to read the confessional stories in
+magazines (‘I was told I had cancer but tests later proved the doctors wrong’)
+to find examples of people who have assumed that the positive predictive
+value of a test is 100%.
+Ten questions to ask about a paper that claims
+to validate a diagnostic or screening test
+In preparing these tips, we have drawn on Guyatt et  al. ’s classic chapter
+‘Evaluating diagnostic tests’ [9]. Like many of the checklists in this book,
+these are no more than pragmatic rules of thumb for the novice critical
+appraiser. For a much more comprehensive and rigorously developed set of
+criteria, see the work of the Cochrane Diagnostic Test Accuracy Working
+Group [10]. Lucas and colleagues have since produced a checklist that is simi-
+lar but not identical to the questions listed here [11]. If you are interested in
+comprehensive quality assessment tools of diagnostic and prognostic accu-
+racy studies respectively, you might want to read the QUADAS-­2 (A Revised
+Tool for the Quality Assessment of Diagnostic Accuracy Studies) [12], and
+QUAPAS (An Adaptation of the QUADAS-­2 Tool to Assess Prognostic
+Accuracy Studies)  [13] papers. In addition, the STARD (Standards for
+Reporting of Diagnostic Accuracy Studies) statement, ­originally published in
+2003 and updated in 2015, was developed ‘to improve the completeness and
+transparency of reports of diagnostic accuracy studies’ [14].
+Question one: Is this test potentially relevant to my patients and my practice?
+This is the ‘so what?’ question, which epidemiologists call the utility of the
+test. Even if this test were 100% valid, accurate and reliable, would it help me?
+Would it identify a treatable disorder? If so, would I use it in preference to the
+test I use now? Could I (or my patients or the taxpayer) afford it? Would my
+patients consent to it? Would it change the probabilities for competing diag-
+noses sufficiently for me to alter my treatment plan? If the answers to these
+questions are all ‘no’, you may be able to reject the paper without reading
+further than the abstract or introduction.
+Question two: Has the test been compared with a true gold standard?
+You need to ask, first, whether the test has been compared with anything at
+all! Papers have occasionally been published in which nothing has been done
+except perform the new test on a few dozen participants. This exercise may
+give a range of possible results for the test, but it certainly does not confirm
+that the ‘high’ results indicate that target disorder (the disease or risk state
+that you are interested in) is present or that the ‘low’ results indicate that
+it isn’t.
+
+116  How to read a paper
+Chapter 8
+Next, you should verify that the ‘gold standard’ test used in the survey mer-
+its the term. A good way of assessing a gold standard is to use the ‘so what?’
+questions listed earlier. For many conditions, there is no absolute gold stand-
+ard diagnostic test that will say for certain if it is present or not. Unsurprisingly,
+these tend to be the very conditions for which new tests are most actively
+sought! Hence, the authors of such papers may need to develop and justify a
+combination of criteria against which the new test is to be assessed. One spe-
+cific point to check is that the test being validated here (or a variant of it) is
+not being used to contribute to the definition of the gold standard.
+Question three: Did this validation study include an  appropriate spectrum
+of participants?
+If you validated a new test for cholesterol in 100 healthy male medical stu-
+dents, you would not be able to say how the test would perform in women,
+children, older people, those with diseases that seriously raise the cholesterol
+level, or even those who had never been to medical school. Although few
+people would be naive enough to select quite such a biased sample for their
+validation study, it is surprisingly common for published studies to omit to
+define the spectrum of participants tested in terms of age, gender, symptoms
+and/or disease severity and specific eligibility criteria.
+Defining both the range of participants and the spectrum of disease to be
+included is essential if the values for the different features of the test are to
+be worth quoting; that is, if they are to be transferable to other settings. A
+particular diagnostic test may, conceivably, be more sensitive in female par-
+ticipants than in male participants, or in younger rather than in  older
+participants. For the same reasons, the participants on which any test is
+verified should include those with both mild and severe disease, treated and
+untreated and those with different but commonly confused conditions.
+While the sensitivity and specificity of a test are virtually constant what-
+ever the prevalence of the condition, the positive and negative predictive
+values are crucially dependent on prevalence. This is why GPs are, often
+rightly, sceptical of the utility of tests developed exclusively in a secondary
+care population, where the severity of disease tends to be greater, and why a
+good diagnostic test (generally used when the patient has some symptoms
+suggestive of the disease in question) is not necessarily a good screening test
+(generally used in people without symptoms, who are drawn from a popula-
+tion with a much lower prevalence of the disease).
+Question four: Has work-­up (verification) bias been avoided?
+This is easy to check. It simply means, ‘Did everyone who got the new diag-
+nostic test also get the gold standard, and vice versa?’. We hope you have no
+problem spotting the potential bias in studies where the gold standard test is
+
+Papers that report diagnostic or screening tests  117
+Chapter 8
+only performed on people who have already tested positive for the test being
+validated. There are, in addition, a number of more subtle aspects of work-­up
+or verification bias that are beyond the scope of this book but which are cov-
+ered in specialist statistics textbooks [15].
+Question five: Has expectation bias been avoided?
+Expectation bias occurs when pathologists and others who interpret ­diagnostic
+specimens are subconsciously influenced by the knowledge of the particular
+features of the case (e.g. the presence of chest pain when ­interpreting an ECG).
+In the context of validating diagnostic tests against a gold standard, the ques-
+tion means, ‘did the people who interpreted one of the tests know what result
+the other test had shown on each particular ­participant?’. As we explained in
+section ‘Was assessment “blind”?’, all ­assessments should be ‘blind’; that is, the
+person interpreting the test should not be given any inkling of what the result
+is expected to be in any particular case.
+Question six: Was the test shown to be reproducible both within and between
+observers?
+If the same observer performs the same test on two occasions on a partici-
+pant whose characteristics have not changed, they will get different results in
+a proportion of cases. All tests show this feature to some extent, but a test
+with a reproducibility of 99% is clearly in a different league from one with a
+reproducibility of 50%. A number of factors that may contribute to the poor
+reproducibility of a diagnostic test are the technical precision of the equip-
+ment, observer variability (e.g. in comparing a colour with a reference chart),
+arithmetical errors and so on.
+Look back again at section ‘Was assessment “blind”?’ in Chapter  4 to
+remind yourself of the problem of interobserver agreement. Given the same
+result to interpret, two people will agree in only a proportion of cases, gener-
+ally expressed as the kappa score. If the test in question gives results in terms
+of numbers (such as the serum cholesterol level in millimole per litre), inter-
+observer agreement is hardly an issue. If, however, the test involves reading
+x-­rays (such as the mammogram example in the section ‘Was assessment
+“blind”?’ in Chapter 4) or asking a person questions about their drinking
+habits [16], it is important to confirm that reproducibility between observers
+is at an acceptable level.
+Question seven: What are the features of the test as derived from this validation
+study?
+All these standards could have been met, but the test may still be worthless
+because the test itself is not valid (i.e. its sensitivity, specificity and other cru-
+cial features are too low. That is clearly the case for using urine glucose to
+
+118  How to read a paper
+Chapter 8
+screen for diabetes; see section ‘Ten questions to ask about a paper describing
+a complex intervention’ in Chapter 7). After all, if a test has a false-­negative
+rate of nearly 80%, it is more likely to mislead the clinician than assist the
+diagnosis if the target disorder is actually present.
+There are no absolutes for the validity of a screening test, because what
+counts as acceptable depends on the condition being screened for. Few of us
+would quibble about a test for colour blindness that was 95% sensitive and
+80% specific, but nobody ever died of colour blindness. The Guthrie heel-­
+prick screening test for congenital hypothyroidism, performed on all babies
+in the UK soon after birth, is over 99% sensitive but has a positive predictive
+value of only 6% (in other words, it picks up almost all babies with the con-
+dition at the expense of a high false-­positive rate) [15], and rightly so. It is
+far more important to pick up every single baby with this treatable condi-
+tion who would otherwise develop severe mental handicap than to save
+hundreds of parents the relatively minor stress of a repeat blood test on
+their baby.
+Question eight: Were confidence intervals given for sensitivity, specificity and
+other features of the test?
+As section ‘Probability and confidence’ explained, a confidence interval,
+which can be calculated for virtually every numerical aspect of a set of
+results, expresses the possible range of results within which the true value
+will lie. Go back to the jury example at the beginning of this chapter. If
+they had found just one more murderer not guilty, the sensitivity of their
+verdict would have gone down from 67% to 33%, and the positive predic-
+tive value of the verdict from 33% to 20%. This enormous (and quite
+unacceptable) sensitivity to a single case decision is because we only vali-
+dated the jury’s performance on 10 cases. The confidence intervals for the
+features of this jury are so wide that our computer programme refuses to
+calculate them! Remember, the larger the sample size, the narrower the
+confidence interval, so it is particularly important to look for confidence
+intervals if the paper you are reading reports a study on a relatively small
+sample. If you would like the formula for calculating confidence intervals
+for diagnostic test features, see the excellent textbook Statistics with
+Confidence [16].
+Question nine: Has a sensible ‘normal range’ been derived from these results?
+If the test gives non-­dichotomous (continuous) results. In other words, if it
+gives a numerical value rather than a yes/no result, someone will have to say
+at what value the test result will count as abnormal. Many of us have been
+there with our own blood pressure reading. We want to know if our result is
+‘okay’ or not, but the doctor insists on giving us a value such as ‘142/92’.
+
+Papers that report diagnostic or screening tests  119
+Chapter 8
+If  140/90  mmHg were chosen as the cut-­off for high blood pressure, we
+would be placed in the ‘abnormal’ category, even though our risk of prob-
+lems from our blood pressure is very little different from that of a person
+with a blood pressure of 138/88 mmHg. Quite sensibly, many practising doc-
+tors and nurses advise their patients, ‘Your blood pressure isn’t quite right,
+but it doesn’t fall into the danger zone. Come back in three months for
+another check’. Nevertheless, the clinician must at some stage make the deci-
+sion that this blood pressure needs treating with tablets but this one does not.
+When and how often to repeat a borderline test is often addressed in guide-
+lines; you might, for example, like to look up the detailed guidance and
+prevailing controversies on how to measure blood pressure [17]. Defining
+relative and absolute danger zones for a continuous physiological or patho-
+logical variable is a complex science, which should take into account the
+actual likelihood of the adverse outcome that the proposed treatment aims to
+prevent. This process is made considerably more objective by the use of like-
+lihood ratios (see section below).
+Question ten: Has this test been placed in the context of other potential tests
+in the diagnostic sequence for the condition?
+In general, we treat high blood pressure on the basis of the blood pressure
+reading alone (although as mentioned, guidelines recommend basing man-
+agement on a series of readings rather than a single value). Compare this
+with the sequence we use to diagnose stenosis (‘hardening’) of the coronary
+arteries. First, we select patients with a typical history of effort angina (chest
+pain on exercise). Next, we usually do a resting ECG, an exercise ECG, and
+perhaps a radionuclide scan of the heart to look for areas short of oxygen.
+Most patients only come to a coronary angiogram (the definitive investiga-
+tion for coronary artery stenosis) after they have produced an abnormal
+result on these preliminary tests.
+If you took 100 people off the street and sent them straight for a coronary
+angiogram, the test might display very different positive and negative
+­predictive values (and even different sensitivity and specificity) than it did in
+the sicker population on which it was originally validated. This means that
+the various aspects of validity of the coronary angiogram as a diagnostic test
+are virtually meaningless unless these figures are expressed in terms of what
+they contribute to the overall diagnostic work-­up.
+Likelihood ratios
+Question nine described the problem of defining a normal range for a
+­continuous variable. In such circumstances, it can be preferable to express
+the test result not as ‘normal’ or ‘abnormal’ but in terms of the actual chances
+
+120  How to read a paper
+Chapter 8
+of a patient having the target disorder if the test result reaches a particular
+level. Take, for example, the use of the prostate-­specific antigen (PSA) test to
+screen for prostate cancer. Most men will have some detectable PSA in their
+blood (say, 0.5 ng/ml), and most of those with advanced prostate cancer
+will have very high levels of PSA (above about 20 ng/ml). But a PSA level of,
+say, 7.4 ng/ml may be found either in a perfectly normal man or in someone
+with early cancer. There simply is not a clean cut-­off between normal and
+abnormal [18].
+We can, however, use the results of a validation study of the PSA test
+against a gold standard for prostate cancer (say, a biopsy) to draw up a whole
+series of 2 × 2 tables. Each table would use a different definition of an abnor-
+mal PSA result to classify patients as ‘normal’ or ‘abnormal’. From these
+tables, we could generate different likelihood ratios associated with a PSA
+level above each different cut-­off point. Then, when faced with a PSA result
+in the ‘grey zone’, we would at least be able to say, ‘this test has not proved that
+the patient has prostate cancer, but it has increased [or decreased] the odds of
+that diagnosis by a factor of x’. In fact, as we mentioned earlier, the PSA test
+is not a terribly good discriminator between the presence and absence of
+cancer, whatever cut-­off value is used. In other words, there is no value for
+PSA that gives a particularly high likelihood ratio in cancer detection. The
+latest advice is to share these uncertainties with the patient and let him decide
+whether to have the test [18].
+Although the likelihood ratio is one of the more complicated aspects of a
+diagnostic test to calculate, it has enormous practical value, and it is becom-
+ing the preferred way of expressing and comparing the usefulness of different
+tests. The likelihood ratio is a particularly helpful test for ruling a particular
+diagnosis in or out. For example, if a person enters your consulting room
+somewhere in the UK with no symptoms at all, you know (on the basis of
+some rather old epidemiological studies) that they have a 5% chance of hav-
+ing iron-­deficiency anaemia, because around one person in 20 in the UK
+population has this condition. In the language of diagnostic tests, this means
+that the pre-­test probability of anaemia, equivalent to the prevalence of the
+condition, is 0.05.
+Now, if you carry out a diagnostic test for anaemia, the serum ferritin level,
+the result will usually make the diagnosis of anaemia either more or less likely.
+A moderately reduced serum ferritin level (between 18 and 45 μg/l) has a likeli-
+hood ratio of 3, so the chances of a patient with this result having iron-­deficiency
+anaemia is generally calculated as 0.05 × 3 –­ or 0.15 (15%). This value is known
+as the post-­test probability of the serum ferritin test. (Strictly speaking, likeli-
+hood ratios should be used on odds rather than on probabilities, but the
+simpler method shown here gives a good approximation when the pre-­test
+probability is low. In this example, a pre-­test probability of 5% is equal to a
+
+Papers that report diagnostic or screening tests  121
+Chapter 8
+pre-­test odds of 0.05/0.95 or 0.053; a positive test with a likelihood ratio of 3
+gives a post-­test odds of 0.158, which is equal to a post-­test probability of
+14%) [19].
+Figure 8.4 shows a nomogram adapted by Sackett and colleagues from an
+original paper by Fagan [20], for working out post-­test probabilities when the
+Likelihood ratio nomogram
+Pre-test
+probability
+Post-test
+probability
+B
+A
+C
+Likelihood
+ratio
+99
+95
+90
+80
+70
+60
+50
+40
+30
+20
+10
+5
+2
+1
+0.5
+0.2
+0.1
+99
+95
+1000
+500
+200
+100
+50
+20
+10
+5
+2
+1
+0.5
+0.2
+0.1
+0.05
+0.02
+0.01
+0.005
+0.002
+0.001
+90
+80
+70
+60
+50
+40
+30
+20
+10
+5
+2
+1
+0.5
+0.2
+0.1
+Figure 8.4  Using likelihood ratios to calculating the post-­test probability of someone
+being a smoker.
+
+122  How to read a paper
+Chapter 8
+pre-­test probability (prevalence) and likelihood ratio for the test are known.
+The lines A, B and C, drawn from a pre-­test probability of 25% (the preva-
+lence of smoking among British adults) are, respectively, the trajectories
+through likelihood ratios of 15, 100 and 0.015 –­ three different (and all some-
+what old) tests for detecting whether someone is a smoker. Actually, test C
+detects whether the person is a non-­smoker, as a positive result in this test
+leads to a post-­test probability of only 0.5%.
+In summary, as we said at the beginning of this chapter, you can go a long
+way with diagnostic tests without referring to likelihood ratios. We avoided
+them ourselves for years. But if you put aside an afternoon to get to grips with
+this aspect of clinical epidemiology, we predict that your time will have been
+well spent.
+Clinical prediction models
+In the previous section, we took you through a rather heavy-­going example
+of the PSA test and concluded that there is no single, clear-­cut value that reli-
+ably distinguishes ‘normal’ from ‘abnormal’. This is why the recommended
+approach to assessing a man’s risk of prostate cancer is a combination of sev-
+eral ‘predictors’, including the overall clinical assessment and a digital rectal
+examination [18].
+More generally, you can probably see why, in general, clinicians tend to use
+a combination of several different diagnostic tests (including their clinical
+examination, blood tests, x-­rays, etc.) to build up a picture of what is wrong
+with the patient. While any one test has a fuzzy boundary between normal
+and abnormal, combining them may sharpen the diagnostic focus. So, for
+example, a woman who presents with a breast lump tends to be offered three
+different tests, none of which is especially useful when used in isolation: fine
+needle aspiration, x-­ray (mammogram) and ultrasound [21].
+By following large cohorts of patients with particular symptoms and
+­carefully recording the findings of clinical examinations and diagnostic tests
+in all of them, we can come up with numerical estimates of the chance of
+a  person having (or going on to develop) disease X in the presence of
+­symptom A, physical sign B, diagnostic test C and so on, or any combination
+of these. Interest in –­ and research into –­ clinical prediction rules has been
+growing rapidly in recent years, partly because the growth of information
+technology means that very large numbers of patients can be entered onto
+online databases by clinicians in different centres.
+Clinical prediction models, therefore, play an increasingly important role
+in contemporary health care and combine several characteristics related to
+the patient, disease or treatment to predict a diagnostic (estimate an indi-
+vidual’s probability of a specific health condition –­ often a disease –­ being
+
+Papers that report diagnostic or screening tests  123
+Chapter 8
+currently present) or prognostic (predicting a future occurrence of a spe-
+cific health outcome over a specific time period) outcome [22–­24].
+Prediction models in healthcare enhance (shared) decision-­making, patient
+outcomes and resource allocation. The Wells rule to aid the diagnosis of
+deep venous thrombosis (DVT) is an example of a diagnostic prediction
+model [25]. Applying this model successfully decreased the number of
+unnecessary referrals of low-­risk primary care patients suspected of DVT to
+secondary care. In the mental health field, prognostic models have been
+developed using routine healthcare data to identify children at risk for
+­mental health conditions [26]. However, implementation of prediction
+models in clinical practice is easier said than done! See Figure 8.5 for exam-
+ples of reasons for failed prediction model adoption in clinical practice,
+reproduced from [27]. The TRIPOD (Transparent Reporting of a multivari-
+able prediction model for Individual Prognosis or Diagnosis) statement is a
+22-­item checklist aiming to improve the reporting of studies developing,
+validating, or updating a prediction model, whether for diagnostic or prog-
+nostic purposes [24,28].
+Not fit for purpose
+No validation
+No implementation
+Not adopted
+Developed on wrong
+patient population
+Lack of data or
+incentive to pursue
+validation studies
+No impact on decision
+making or patient
+(health) outcomes
+Prediction
+(perceived
+as) not useful
+Expensive or
+non-available predictors
+Incompletely
+reported prediction
+model
+No software developed
+to implement and use
+the model
+Predictions not
+trusted
+Time intensive to
+use model
+Poorly developed
+or overfitted model
+Requirements for
+adherence to (medical
+device) regulations
+Model not
+transparent
+enough, or no
+tools available to
+enhance its use in
+practice
+Outcome measured
+unreliably
+Proprietary model
+code
+Cost(-effectiveness)
+of use proprietary
+model
+Model (perceived
+as) outdated
+Figure 8.5  Leaky prognostic model adoption pipeline. Examples of reasons for failed
+prediction model adoption in clinical practice. Source: reproduced from van Royen
+et al. [27] with permission of the European Respiratory Society.
+
+124  How to read a paper
+Chapter 8
+The PROGRESS (PROGnosis RESearch Strategy) framework classifies
+prognosis research into four main types of study (see https://www.
+prognosisresearch.com/progress-­framework): (i) overall prognosis research
+(studies that summarise the average risk of an outcome, such as death,
+or expected value of an outcome, such as a pain score, among people with
+the  health condition of interest in a particular healthcare setting.) [29];
+(ii) prognostic factor research (studies that identify factors whose values or
+levels are associated with changes in the outcome’s risk or expected value.)
+[30]; (iii) prognostic model research (studies that develop, validate or assess
+the impact of a prognostic model to predict an individual’s outcome risk or
+expected outcome value using combinations of prognostic factors.) [31]; and,
+(iv) predictors of treatment effect research (studies that identify how to tailor
+treatment decisions for individual patients according to whether they are likely
+to benefit from particular treatments) [32]. If you are interested in prognosis
+research, you might want to read the excellent book by Richard Riley and
+­colleagues [33].
+For examples of how clinical prediction rules can help us work through
+some of the knottiest diagnostic challenges in health care, see these papers:
+how to predict whether a head-­injured child should be sent for a computed
+tomography (CT) scan, Maguire et  al. [34]; whether someone with early
+arthritis is developing rheumatoid arthritis, Kuriya et al. [35]; and which
+combinations of tests best predict whether an acutely ill child has anything
+serious wrong with him or her, Verbakel et al. [36]. A paper in the JAMA
+series ‘Users’ Guides to the Medical Literature’ addresses clinical prediction
+rules [37].
+Exercises based on this chapter
+1. Think about the last diagnostic test you used on a patient (or, if you prefer,
+the last one you had yourself). Search the literature for evidence on that
+test. What is its sensitivity, specificity, positive predictive value and nega-
+tive predictive value? What is its overall accuracy? Did you interpret the
+test result as definitive –­ and have you now changed your mind?
+2. Using the results of the previous exercise, design a leaflet or website to
+explain to patients what your chosen test is and how it might mislead them.
+3. Search the literature for a clinical prediction rule on a topic you are
+­interested in. Would you actually use this rule in practice? If not, why not?
+Why do you think clinicians are not currently using it?
+4. Cardiac screening for athletes is a hot topic in sports medicine, and is
+­contested. In Italy, everyone who wants to participate in competitive
+sports must have their heart screened; do you agree with this? If so, what
+
+Papers that report diagnostic or screening tests  125
+Chapter 8
+are the risks and benefits? Are you concerned about overdiagnosis and
+over-­treatment? Would this type of screening be practical in your setting?
+5. You may have self-­tested for COVID-­19 during the pandemic with a
+­lateral flow test and wondered how accurate such tests are compared with
+sending a swab to the laboratory for polymerase chain reaction (PCR)
+testing. Review the paper by Leber et al. ‘Comparing the diagnostic accu-
+racy of point-­of-­care lateral flow antigen testing for SARS-­CoV-­2 with
+RT-­PCR in primary care (REAP-­2)’ [38]. What is the sensitivity, specific-
+ity, positive predictive value and negative predictive value of the point-­of-­
+care lateral flow antigen test? How does the overall accuracy of these two
+tests compare?
+References
+1. National Institute for Health and Care Excellence. When should I suspect type 2
+diabetes in adults? Clinical Knowledge Summaries. https://cks.nice.org.uk/topics/
+diabetes-­type-­2/diagnosis/diagnosis-­in-­adults (accessed 9 September 2023).
+2. World Health Organization. Definition and Diagnosis of Diabetes Mellitus and
+Intermediate Hyperglycaemia: Report of a WHO/IDF consultation. Geneva:
+WHO; 2006.
+3. World Health Organization. Use of Glycated Haemoglobin (Hba1c) in Diagnosis
+of Diabetes Mellitus: Abbreviated report of a WHO consultation. Geneva:
+WHO; 2011.
+4. Wei OY, Teece S. Urine dipsticks in screening for diabetes mellitus. Emergency
+Medicine Journal 2006; 23: 138.
+5. Andersson D k. g., Lundblad E, Svärdsudd K. A model for early diagnosis
+of  type  2  diabetes mellitus in primary health care. Diabetic Medicine 1993;
+10: 167–­73.
+6. Friderichsen B, Maunsbach M. Glycosuric tests should not be employed in
+­population screenings for NIDDM. Journal of Public Health 1997; 19: 55–­60.
+7. Lu ZX, Walker KZ, O’Dea K, et al. A1C for screening and diagnosis of type 2
+­diabetes in routine clinical practice. Diabetes Care 2010; 33: 817–­19.
+8. Barry E, Roberts S, Oke J, et al. Efficacy and effectiveness of screen and treat
+­policies in prevention of type 2 diabetes: systematic review and meta-­analysis of
+screening tests and interventions. BMJ 2017; 356: i6538.
+9. Guyatt G, Sackett D, Haynes B. Evaluating diagnostic tests. In: Haynes RB,
+Sackett DL, Guyatt GH, et al., eds. Clinical Epidemiology: How to do clinical prac-
+tice research. Philadelphia, PA: Lippincott Williams & Wilkins; 2006.
+10. Deeks JJ, Bossuyt PM, Leeflang MM, Takwoingi Y (eds). Cochrane Handbook for
+Systematic Reviews of Diagnostic Test Accuracy. Chichester: Wiley; 2023.
+11. Lucas NP, Macaskill P, Irwig L, et al. The development of a quality appraisal tool
+for studies of diagnostic reliability (QAREL). Journal of Clinical Epidemiology
+2010; 63: 854–­61.
+
+126  How to read a paper
+Chapter 8
+12. Whiting PF, Rutjes AWS, Westwood ME, et al. QUADAS-­2: A revised tool for the
+quality assessment of diagnostic accuracy studies. Annals of Internal Medicine
+2011; 155: 529–­36.
+13. Lee J, Mulder F, Leeflang M, et al. QUAPAS: An adaptation of the QUADAS-­2 tool
+to assess prognostic accuracy studies. Annals of Internal Medicine 2022; 175:
+1010–­18.
+14. Bossuyt PM, Reitsma JB, Bruns DE, et al. STARD 2015: an updated list of essential
+items for reporting diagnostic accuracy studies. BMJ 2015; 351: h5527.
+15. Lu Y, Dendukuri N, Schiller I, et  al. A Bayesian approach to simultaneously
+adjusting for verification and reference standard bias in diagnostic test studies.
+Statistics in Medicine. 2010; 29: 2532–­43.
+16. Altman DG, Machin D, Bryant TN, et  al., eds. Statistics with Confidence:
+Cconfidence intervals and statistical guidelines. 2nd edn. London: BMJ Books;
+2011.
+17. Stergiou GS, Parati G, McManus RJ, et  al. Guidelines for blood pressure
+­measurement: development over 30 years. Journal of Clinical Hypertension
+(Greenwich) 2018; 20: 1089–­91.
+18. Qaseem A, Barry MJ, Denberg TD, et al. Screening for prostate cancer: a guidance
+statement from the Clinical Guidelines Committee of the American College of
+Physicians. Annals of Internal Medicine 2013; 158: 761–­9.
+19. Guyatt GH, Patterson C, Ali M, et al. Diagnosis of iron-­deficiency anemia in the
+elderly. American Journal of Medicine 1990; 88: 205–­9.
+20. Fagan T. Nomogram for Bayes’s theorem. New England Journal of Medicine. 1975;
+293: 257.
+21. National Institute for Health and Care Excellence. Breast Cancer. Quality
+Standard QS12. London: NICE; 2016. https://www.nice.org.uk/Guidance/QS12
+(accessed 4 December 2023).
+22. Steyerberg EW. Introduction. In: Steyerberg EW, ed. Clinical Prediction Models:
+A practical approach to development, validation, and updating. Cham, Switzerland:
+Springer; 2019. pp. 1–­11.
+23. Smeden M van, Reitsma JB, Riley RD, et al. Clinical prediction models: diagnosis
+versus prognosis. Journal of Clinical Epidemiology 2021; 132: 142–­5.
+24. Moons KGM, Altman DG, Reitsma JB, et al. Transparent Reporting of a multi-
+variable prediction model for Individual Prognosis Or Diagnosis (TRIPOD):
+explanation and Eeaboration. Annals of Internal Medicine 2015; 162: W1.
+25. Geersing GJ, Zuithoff NPA, Kearon C, et al. Exclusion of deep vein thrombosis
+using the Wells rule in clinically important subgroups: individual patient data
+meta-­analysis. BMJ 2014; 348: g1340.
+26. Koning NR, Büchner FL, Vermeiren RRJM, et al. Identification of children at risk
+for mental health problems in primary care: development of a prediction model
+with routine health care data. eClinicalMedicine 2019; 15: 89–­97.
+27. van Royen FS, Moons KGM, Geersing G-­J, et al. Developing, validating, updating
+and judging the impact of prognostic models for respiratory diseases. European
+Respiratory Journal 2022; 60: 2200250.
+
+Papers that report diagnostic or screening tests  127
+Chapter 8
+28. Collins GS, Reitsma JB, Altman DG, et  al. Transparent reporting of a
+­multivariable prediction model for individual prognosis or diagnosis (TRIPOD):
+the TRIPOD statement. BMJ 2015; 350: g7594.
+29. Hemingway H, Croft P, Perel P, et al. Prognosis research strategy (PROGRESS) 1:
+a framework for researching clinical outcomes. BMJ 2013; 346: e5595.
+30. Riley RD, Hayden JA, Steyerberg EW, et  al. Prognosis Research Strategy
+(PROGRESS) 2: Prognostic Factor Research. PLOS Medicine 2013; 10: e1001380.
+31. Steyerberg EW, Moons KGM, van der Windt DA, et  al. Prognosis Research
+Strategy (PROGRESS) 3: prognostic model research. PLoS Medicine 2013; 10:
+e1001381.
+32. Hingorani AD, van der Windt DA, Riley RD, et al. Prognosis research strategy
+(PROGRESS) 4: stratified medicine research. BMJ 2013; 346: e5793.
+33. Riley RD, van der Windt D, Croft P, eds. Prognosis Research in Healthcare:
+Concepts, methods, and impact. Oxford: Oxford University Press; 2019.
+34. Maguire JL, Boutis K, Uleryk EM, et al. Should a head-­injured child receive a
+head ct scan? A systematic review of clinical prediction rules. Pediatrics 2009;
+124: e145–­54.
+35. Kuriya B, Cheng CK, Chen HM, et  al. Validation of a prediction rule for
+­development of rheumatoid arthritis in patients with early undifferentiated
+arthritis. Annals of the Rheumatic Diseases 2009; 68: 1482–­5.
+36. Verbakel JY, Van den Bruel A, Thompson M, et al. How well do clinical prediction
+rules perform in identifying serious infections in acutely ill children across an
+international network of ambulatory care datasets? BMC Medicine 2013; 11: 10.
+37. Alba AC, Agoritsas T, Walsh M, et al. Discrimination and calibration of clinical
+prediction models: users’ guides to the medical literature. JAMA 2017; 318:
+1377–­84.
+38. Leber W, Lammel O, Siebenhofer A, et al. Comparing the diagnostic accuracy of
+point-­of-­care lateral flow antigen testing for SARS-­CoV-­2  with RT-­PCR in
+­primary care (REAP-­2). EClinicalMedicine 2021; 38: 101011.
+
+How to Read a Paper: The Basics of Evidence-Based Healthcare, Seventh Edition.
+Trisha Greenhalgh and Paul Dijkstra.
+© 2025 John Wiley & Sons Ltd. Published 2025 by John Wiley & Sons Ltd.
+Papers that summarise other
+papers (systematic reviews
+and meta-­analyses)
+Chapter 9
+When is a review systematic?
+Remember the essays you used to write when you first started college? You
+would rummage around the Internet (or mooch round the library), browsing
+through the indexes of books and journals. When you came across a paragraph
+that looked relevant, you cut and pasted or copied it out, and if anything you
+found did not fit in with the theory you were proposing, you left it out. This,
+more or less, constitutes the journalistic review –­ an overview of research and
+other articles that have not been identified or analysed in a systematic (i.e.
+standardised and objective) way. Most journalists get paid according to how
+much they write rather than how much they read or how critically they process
+it, which explains why most of the ‘new scientific breakthroughs’ you read in
+your newspaper today will probably be discredited before the year is out. A
+common variant of the journalistic review is the invited review, written when
+an editor asks one of their friends to pen a piece, and summed up by this
+fabulous title: ‘The invited review? Or, my field, from my standpoint, written by
+me using only my data and my ideas, and citing only my publications’ [1]! (We
+are here critiquing a certain kind of journalism, and doing so to set up an
+extreme position from which we will then depart. High-­quality investigative
+journalism is an altogether different art –­ but that is a topic for a different book).
+In contrast, a systematic review is an overview of primary studies which:
+•• contains a statement of objectives, sources and methods
+•• has been conducted in a way that is explicit, transparent and reproducible,
+and therefore in itself original research (Figure 9.1).
+The most enduring and reliable systematic reviews, notably those
+undertaken by the Cochrane Collaboration (discussed later in this chapter)
+are periodically updated to incorporate new evidence.
+
+Papers that summarise other papers  129
+Chapter 9
+As Paul Knipschild observed some years ago, Nobel Prize winner Linus
+Pauling [2] once published a review, based on selected referencing of the
+studies that supported his hypothesis, showing that vitamin C cured the
+common cold. A more objective analysis showed that while one or two studies
+did indeed suggest an effect, a true estimate based on all the available
+studies suggested that vitamin C had no effect at all on the course of the
+common cold. Pauling probably did not deliberately intend to deceive his
+readers, but because his enthusiasm for his espoused cause outweighed
+his scientific objectivity, he was unaware of the selection bias influencing his
+choice of papers. Evidence shows that if we were to attempt what Pauling did
+(i.e. hunt through the medical literature for ‘evidence’ to support our pet
+theory), we would make an equally idiosyncratic and unscientific job of
+it [3]. Some advantages of the systematic review are given in Box 9.1.
+Experts who have been steeped in a subject for years and know what the
+answer ‘ought’ to be were once shown to be significantly less able to produce
+State the objectives of the review of RCTs and outline the
+eligibility criteria
+Search for trials that seem to meet the eligibility criteria
+Apply the eligibility criteria and justify any exclusions
+Compare the alternative analyses, if appropriate and possible
+Prepare a critical summary of the review, stating aims, describing
+materials and methods and reporting results
+Tabulate characteristics of each trial identified
+and assess its methodological quality
+Assemble the most complete dataset feasible,
+with assistance from investigators, if possible
+Analyse the results of eligible RCTs using statistical synthesis
+of data (meta-analysis) if appropriate and possible
+Figure 9.1  Method for a systematic review of randomised controlled trials (RCTs).
+
+130  How to read a paper
+Chapter 9
+an objective review of the literature in their subject than non-­experts [4].
+This would have been of little consequence if experts’ opinion could be relied
+upon to be congruent with the results of independent systematic reviews but,
+at the time, they most certainly couldn’t [5]. These condemning studies are
+still widely quoted by people who would replace all subject experts (such as
+cardiologists) with search-­and-­appraisal experts (people who specialise in
+finding and criticising papers on any subject). But no one in more recent
+years has replicated the findings. In other words, perhaps we should credit
+today’s experts with more of a tendency to read the systematic reviews in
+their own topic area. As a general rule, if you want to seek out the best
+objective evidence of the benefits of (say) different anticoagulants in atrial
+fibrillation, you should ask someone who is an expert in systematic reviews
+to work alongside an expert in atrial fibrillation.
+To be fair to Pauling [2], he did mention a number of trials whose results
+seriously challenged his theory that vitamin C prevents the common cold.
+But he described all such trials as ‘methodologically flawed’. So were many of
+the trials that Pauling did include in his analysis, but because their results
+were consistent with Pauling’s views, he was, perhaps subconsciously, less
+critical of weaknesses in their design [7].
+We mention this example to illustrate the point that, when undertaking a
+systematic review, not only must the search for relevant articles be thorough
+and objective but the criteria used to reject articles as ‘flawed’ must be explicit
+and independent of the results of those trials. In other words, you don’t dis-
+card a trial because all other trials in this area showed something different
+Box 9.1  Advantages of systematic reviews [6]
+•
+• Explicit methods limit bias in identifying and rejecting studies.
+•
+• Conclusions are hence more reliable and accurate.
+•
+• Large amounts of information can be assimilated quickly by healthcare
+­providers, researchers and policymakers.
+•
+• Delay between research discoveries and implementation of effective
+­diagnostic and therapeutic strategies is reduced.
+•
+• Results of different studies can be formally compared to establish
+­generalisability of findings and consistency (lack of heterogeneity) of results.
+•
+• Reasons for heterogeneity (inconsistency in results across studies) can be
+identified and new hypotheses generated about particular subgroups.
+•
+• Quantitative systematic reviews (meta-­analyses) increase the precision of
+the overall result (see sections ‘Were preliminary statistical questions
+addressed?’ and ‘Ten questions to ask about a paper that claims to validate
+a diagnostic or screening test’).
+
+Papers that summarise other papers  131
+Chapter 9
+(see section ‘Explaining heterogeneity’); you discard it because, whatever the
+results showed, the trial’s objectives or methods did not meet your inclusion
+criteria and quality standards.
+Evaluating systematic reviews: five questions to ask
+One of the major developments in evidence-­based healthcare since the first
+edition of this book in 1995 has been the agreement on a standard, structured
+format for writing up and presenting systematic reviews. The original version
+of this was called the QUOROM statement (equivalent to the CONSORT
+format for reporting randomised controlled trials discussed in Chapter 6). It
+was subsequently updated as the Preferred Reporting Items for Systematic
+Reviews and Meta-­Analyses (PRISMA) statement  [8], and PRISMA-­P for
+protocols [9]. Following these structured checklists makes systematic reviews
+and meta-­analyses a whole lot easier to find your way around. However,
+remember that these checklists are designed to guide researchers when they
+write a report of their research; they should not be used uncritically to assess
+the quality of a published research paper. There is another tool for this task:
+AMSTAR (A MeaSurement Tool to Assess systematic Reviews) 2, a critical
+appraisal checklist with 16  items for systematic reviews that include
+randomised or non-­randomised studies of healthcare interventions, or
+both [10]. If you are keen on systematic review methodology, you may also
+like to consult the book that systematic reviewers call their ‘bible’: the Cochrane
+Handbook of Systematic Reviews (but be warned –­ it’s a weighty tome) [11].
+Here are some questions based on AMSTAR 2 and PRISMA (greatly
+shortened and simplified) to ask about any systematic review of quantitative
+evidence. For qualitative systematic reviews, see Chapter 12.
+Question one: What is the  important clinical question that the  review
+addressed?
+Look back to Chapter 3, in which we explained the importance of defining
+the question when reading a paper about a clinical trial or other form of
+primary research. We called this getting your bearings because one sure way
+to be confused about a paper is to fail to ascertain what it is about. The
+definition of a specific answerable question is, if anything, even more
+important (and even more frequently omitted!) when preparing an overview
+of primary studies. If you have ever tried to pull together the findings of a
+dozen or more clinical papers into an essay, editorial or summary notes for an
+examination, you will know that it is all too easy to meander into aspects of
+the topic that you never intended to cover.
+The question addressed by a systematic review of quantitative evidence
+should include components of PICO (population, intervention arm, control
+
+132  How to read a paper
+Chapter 9
+arm and outcome), and sometimes a timeframe too (producing the acronym
+‘PICOT’). The question needs to be defined very precisely, as the reviewer
+must make a dichotomous (yes/no) decision as to whether each potentially
+relevant paper will be included or, alternatively, rejected as irrelevant. The
+question, ‘do anticoagulants prevent strokes in patients with atrial fibrillation?’
+sounds pretty specific, until you start looking through the list of possible
+studies to include. What kind of anticoagulants? Anticoagulants compared to
+what? Does ‘atrial fibrillation’ include both rheumatic and non-­rheumatic
+forms (which are known to be associated with very different risks of stroke)?
+Does it include intermittent atrial fibrillation? Trisha’s grandfather, for
+example, used to go into this arrhythmia for a few hours on the rare occasions
+when he drank coffee and would have counted as a ‘grey case’ in any trial.
+Does ‘stroke’ include both ischaemic stroke (caused by a blocked blood
+vessel in the brain) and haemorrhagic stroke (caused by a burst blood vessel)?
+And, talking of burst blood vessels, shouldn’t we be weighing the adverse
+effects of anticoagulants against their possible benefits? Should the review
+cover trials on people who have already had a previous stroke or transient
+ischaemic attack (a mild stroke that gets better within 24 hours) or should it
+be limited to trials on individuals without these major risk factors for
+a further stroke? Finally, what about ‘high-­risk’ subpopulations; for example,
+patients with chronic kidney disease (who are challenging to manage because
+they are more vulnerable to both thrombotic stroke and bleeding
+complications)? The ‘simple’ question posed earlier needs to be refined, for
+example as follows:
+What is the efficacy, tolerability and safety of different oral anticoagulants,
+including direct oral anticoagulants and warfarin, in patients with both
+atrial fibrillation and chronic kidney disease? How do the different
+anticoagulants compare in this population for prevention of
+thromboembolic events, bleeding complications, and death from any
+cause? [12].
+Question two: Was a thorough search carried out of the appropriate database(s)
+and were other potentially important sources explored?
+As Figure 9.1 illustrates, one of the benefits of a systematic review is that,
+unlike a narrative or journalistic review, the author is required to tell you
+where the information in it came from and how it was processed. As we
+explained in Chapter 2, searching the PubMed database for relevant articles
+is a sophisticated science, and even the best PubMed search will miss impor-
+tant papers. Some additional sources are shown in Box 9.2. The reviewer who
+seeks a comprehensive set of primary studies must approach the many other
+databases listed in Chapter 2 (and perhaps others too –­ ask your librarian).
+
+Papers that summarise other papers  133
+Chapter 9
+In the search for trials to include in a review, try to avoid linguistic
+imperialism. As much weight must be given, for example, to the expressions
+‘Eine Placebo-­kontrollierte Doppel-­blindstudie’ and ‘une étude randomisée a
+double insu face au placebo’ as to ‘a double-­blind RCT’ [7], although omission
+of other-­language studies is not, generally, associated with biased results [13].
+Furthermore, particularly where a statistical synthesis of results (meta-­
+analysis) is contemplated, it may be necessary to write and ask the authors of
+the primary studies for data that were not originally included in their
+published review.
+Even when all this has been done, the systematic reviewer’s search for
+material has hardly begun. As Knipschild and colleagues [7] showed when
+they searched for trials on vitamin C and cold prevention, their electronic
+databases only gave them 22 of their final total of 61 trials. Another 39 trials
+were uncovered by hand searching the manual precursor to the Medline
+database, the Index Medicus (14 trials not identified previously), and
+searching the references of the trials identified in Medline (15 more trials),
+the references of the references (9 further trials) and the references of the
+references of the references (one additional trial not identified by any of the
+previous searches).
+Don’t be too hard on a reviewer, however, if they have not followed this
+counsel of perfection to the letter. Knipschild et al.’s additional papers from
+lesser-­known databases added little to the overall synthesis. There is growing
+evidence that most high-­quality studies can be identified by searching a
+limited number of databases [14] and by ‘citation chaining’ studies that are
+Box 9.2  Checklist of data sources for a systematic review
+•
+• Medline database
+•
+• Cochrane Central Register of Controlled Trials (CENTRAL)
+•
+• Other medical and paramedical databases
+•
+• Non-­English language literature
+•
+• ‘Grey literature’ (theses, internal reports, non-­peer-­reviewed journals,
+­pharmaceutical industry files)
+•
+• References (and references of references, etc.) listed in primary sources
+•
+• Other unpublished sources known to experts in the field (seek by personal
+communication)
+•
+• Raw data from published trials (seek by personal communication)
+•
+• Trial registries (e.g. the US National Institutes of Health List of Registries:
+https://www.nih.gov/health-­information/nih-­clinical-­research-­trials-­you/
+list-­registries)
+See Chapter 2 for more ideas.
+
+134  How to read a paper
+Chapter 9
+seminal in the field [15]. Indeed, growing evidence that exhaustive searching
+tends to produce diminished returns (not to mention exhausted reviewers)
+has informed the new science of ‘rapid systematic review’, defined as ‘a form
+of knowledge synthesis in which components of the systematic review
+process are simplified or omitted to produce information in a timely
+manner’ [16].
+The COVID-­19 pandemic exposed several problems with systematic
+reviews [17], including time to complete a systematic review (on average
+67.3 weeks [18]). This was clearly too long to produce timely evidence to

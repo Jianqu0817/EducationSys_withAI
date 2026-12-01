@@ -1,0 +1,139 @@
+Step 1: Design Learning Tasks  67
+A special kind of variability deals with the issue of how to order learning
+tasks at the same level of complexity (i.e., in the same task class). If adjacent
+learning tasks cause learners to practice exactly the same constituent skills,
+then so-called contextual interference is low. If, on the other hand, adjacent
+learning tasks cause learners to practice different—versions of—constituent
+skills, contextual interference is high and will help learners develop a more
+integrated knowledge base (this is also called ‘interleaving’; Birnbaum et al.,
+2013). For example, if a medical student learns to diagnose three diseases
+(d1, d2, d3) with 12 different patients, it is better to use a random practice
+schedule (d3-d3-d2-d1, d1-d3-d2-d1, d2-d2-d1-d3) than a blocked practice
+schedule (d1-d1-d1-d1, d2-d2-d2-d2, d3-d3-d3-d3). Studies on contextual
+interference thus show that it is not only the variability per se but also the
+way in which this variability is structured across learning tasks that deter-
+mines the extent of learning transfer. Learners who practice under high
+contextual interference are stimulated to compare and contrast adjacent tasks
+and to mindfully abstract away from them, as a result of which they show
+higher transfer of learning than learners who practice under low contextual
+interference (for examples, see De Croock & van Merriënboer, 2007; Hels-
+dingen, van Gog, & van Merriënboer, 2011a, 2011b).
+Summarizing, it is advisable to use a varied set of learning tasks in which
+tasks differ from each other on both surface and structural features and to
+sequence those tasks randomly. Although variability and random sequenc-
+ing may lead to a longer training time and/or to a higher number of learn-
+ing tasks needed to reach a prespecified performance level, every bit of it
+pays itself back in higher transfer of learning. This is an example of what has
+been called the transfer paradox in Chapter 1. If you want learners to reach
+transfer of learning, they need to work a bit harder and longer. As the saying
+goes: “No pain, no gain.” Therefore, it may be helpful to tell learners that
+variability is applied, and explain to them in some detail why it is applied
+to increase their awareness and their willingness to invest effort in mindful
+abstraction.
+4.4  Learner Support and Guidance
+Learning tasks, whether performed in a real or in a simulated task environ-
+ment, should provide support and guidance to learners (Kirschner, Sweller, &
+Clark, 2006). To design support and guidance, it is of the utmost importance
+not to merely describe the real-life tasks on which the learning tasks are
+based in terms of a given situation professionals might encounter in their
+domain but as a fully worked-out example including acceptable solutions for
+the problem and, if possible, the problem-solving processes that can or have
+been used for generating the solution(s). In other words, both an acceptable
+solution (that can be used to design built-in task support) and the process-
+related information used to reach this solution (that can be used to design
+
+68  Step 1: Design Learning Tasks
+problem-solving guidance) are necessary for designing suitable learning tasks
+and the associated support and guidance structures.
+A general framework of human problem solving (Newell & Simon, 1972)
+helps distinguish between task support and guidance. According to this
+framework, four elements are needed to fully describe the learner’s work on
+a learning task or problem: (a) the given state a learner is confronted with;
+(b) the criteria for an acceptable goal state; (c) a solution, that is, a sequence
+of operators that enables the transformation from the given state to the goal
+state; and (d) a problem-solving process, which may be seen as the tentative
+application of mental operations or the learner’s attempts to reach a solution
+(see Figure 4.4).
+For complex learning, the nonrecurrent aspects of learning tasks are ill-
+structured; there is not one optimal solution but rather many acceptable
+solutions. Furthermore, there may be several intermediate solutions in addi-
+tion to the final solution. There may also be a number of acceptable solution
+paths to arrive at similar or different solutions. And finally, the goal states and
+given states may also be ill-defined, requiring problem analysis on the part
+of the learner (which is then one of the constituent skills involved). Taken
+together, these characteristics sometimes make it difficult to analyze a real-
+life task in its given state, goal state, acceptable solution, and problem-solving
+process for generating a solution. Table 4.3 provides some examples.
+Figure 4.4 
+A model to distinguish task support provided by different types of
+learning tasks and guidance provided by measures that guide learn-
+ers through the problem-solving process.
+
+Table 4.3 
+Short description of given(s), goal(s), acceptable solution, and problem-solving process for four real-life tasks.
+Real-life task
+Given(s)
+Goal(s)
+Acceptable solution
+Problem-solving process
+Performing literature
+searches
+Client’s research
+question
+List with relevant
+research articles
+One or more search
+queries that can be run
+on selected database(s)
+to produce a list of
+relevant articles
+Applying rules of thumb
+to interview clients
+and to construct
+search queries
+Troubleshooting
+electrical circuits
+Electrical circuit with
+unknown status
+Tested electrical circuit
+with known status
+Series of actions (e.g.,
+traversing a fault tree,
+diagnostic testing)
+necessary to reach the
+goal state
+Reasoning about the
+mal/functioning of the
+system to come up
+with a solution
+Controlling air traffic Radar and voice
+information reflecting
+a potentially dangerous
+situation
+Radar and voice
+information reflecting
+a safe situation
+Series of actions (e.g.,
+ascertaining aircraft
+speeds and directions,
+giving flight directions
+to pilots) necessary to
+preserve or reach a safe
+situation
+Continuously devising
+strategies that may
+help maintain or reach
+a safe situation
+Designing buildings
+List of requirements,
+building location
+Blueprint and detailed
+building plan
+Actions taken (e.g.,
+requirement specification,
+drafting blueprint) to
+design a building plan
+Creating alternative and
+aesthetic solutions
+within the constraints
+of given requirements

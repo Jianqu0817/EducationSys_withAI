@@ -1,0 +1,116 @@
+150  Step 4: Design Supportive Information
+Such models help learners answer the question: How does this work? The
+simplest causal model that relates an action or event to an effect is called
+a principle. A principle allows learners to draw implications by predicting
+a certain phenomenon that is the effect of a particular change (e.g., If A,
+then B), or to make inferences by explaining a phenomenon as the effect
+of a particular change (e.g., B has not happened, so A was probably not the
+case). Principles may refer to very general change relationships, in which
+case they often take the form of laws (e.g., law of supply and demand, law of
+conservation of energy) or to highly specific relationships in one particular
+technical system (e.g., opening valve C leads to an increase of steam supply
+to component X).
+Causal models that explain natural phenomena by means of an inter-
+related set of principles are called theories; causal models that explain the
+working of engineered systems are called functional models. For instance,
+knowledge about how components of a chemical plant function, and how
+each component affects all other components, helps process operators with
+their troubleshooting task. For the presentation of causal models, additional
+methods to stress relationships are (see methods 7 and 8 in Table 7.1):
+•
+Make a prediction of future states. If a meteorological model is discussed,
+you may give weather forecasts in different given situations.
+•
+Explain a particular state of affairs. If a theory of why particular objects
+are subject to corrosion is discussed, you could state the factors causing
+corrosion for one metal object such as iron and not causing corrosion
+for another metal object such as stainless steel.
+Note that the expository methods in Table 7.1 do not provide any kind of
+‘practice’ for the learners because they are not explicitly stimulated to
+actively process the new information. The methods are typically used in
+expository texts and traditional one-way lectures. In such situations, the
+most common way to increase learner understanding is paraphrasing, where
+learners are asked or required to express the meaning of the newly presented
+information “in their own words.” There is an enormous amount of edu-
+cational literature on writing instructional texts and preparing instructional
+presentations that discusses many more explanatory methods than the ones
+presented in Table 7.1 (e.g., Hartley, 1994).
+7.2  Illustrating SAPs and Domain Models
+An especially important relationship is the experiential relationship, which
+relates the general, abstract information discussed in the previous section
+(i.e., an educational specification of SAPs and domain models) to concrete,
+familiar examples that illustrate this information. According to the Ten Steps,
+you should never present SAPs or domain models without illustrating them
+
+Step 4: Design Supportive Information  151
+with relevant examples. This position is taken because cognitive strategies
+and mental models may not only contain general, abstract knowledge rep-
+resented by SAPs and domain models but also memories of concrete cases
+exemplifying this knowledge. When people perform real-life tasks, they may
+use both their general knowledge of how to approach problems in that task
+domain and how the domain is organized as well as their specific memories
+of concrete cases that refer to similar tasks that they have carried out. In a
+process of case-based reasoning, the memories may be used as an analogy for
+solving the problem at hand. And in a process of inductive learning (refer
+back to Box 4.1 in Chapter 4 for a short description of this basic learning
+process), they may be used to refine the general knowledge.
+In instructional materials, modeling examples and case studies (i.e.,
+worked-out examples with equivocal solutions) are the external coun-
+terparts of internal memories, providing a bridge between the supportive
+information and the learning tasks. For providing supportive information,
+modeling examples illustrate SAPs and case studies illustrate domain models
+while these same two approaches may be seen as learning tasks with maxi-
+mum task support (see Figure 7.2). They are important for learners at all
+levels of expertise, ranging from beginners to true experts. For instance, it
+is known that Tiger Woods, when he was the best golfer in the world, still
+extensively studied video tapes of himself and his opponents (even though
+he had probably played against them many times) to refine cognitive strate-
+gies on how to approach problems and situations during the match and
+meticulously studied the layout of golf courses around the world to refine
+his mental models, allowing him to figure out how he could best play them
+(even though he had probably played these courses numerous times). In
+Figure 7.2 
+Modeling examples and case studies as a bridge between learning
+tasks and supportive information.
+
+152  Step 4: Design Supportive Information
+other words, even expert task performers fine-tune their cognitive strategies
+and mental models through the extensive study of concrete examples.
+Modeling Examples
+Designing modeling examples and case studies has already been discussed
+as part of the design of learning tasks in Chapter 4, when they were dis-
+cussed as learning tasks with maximum task support. Modeling examples
+that illustrate SAPs may show a professional performing a nontrivial task
+and simultaneously explaining why (s)he has made particular decisions and
+why (s)he has taken particular actions (e.g., by thinking aloud and/or by
+showing the expert’s eye movements). Modeling examples bring the hidden
+mental processes that a professional carries out to solve a problem out into
+the open; they make explicit how thinking processes are consciously con-
+trolled in order to attain meaningful goals. Learners can thus see how profes-
+sionals reason through difficult, problematic situations to overcome impasses
+rather than simply observing a smooth progression towards a correct solu-
+tion, which is hardly ever the actual case. In a training program aimed at
+‘searching for relevant research literature,’ for example, learners may study
+how an experienced librarian constructs search queries—including situa-
+tions where things go wrong—making visible and explicit what the librarian
+was thinking and why (s)he made certain choices and/or changes during the
+search so that (s)he can develop more effective search strategies. Clinical psy-
+chology students, for example, may observe videotaped therapeutic sessions
+between therapists and their clients in order to study and learn how expe-
+rienced therapists use SAPs to guide their conversations with clients so that
+they can better learn to distinguish the phases in a bad news conversation
+(i.e., tell the client the bad news, deal with the client’s emotions, search for
+solutions) and use a wide range of rules of thumb to cope with their clients’
+emotional states (Holsbrink-Engels, 1997).
+Case Studies
+There are a number of different kinds of case studies that can be used,
+depending on the domain model they exemplify. Case studies that illustrate
+conceptual models will typically describe a concrete object, event, or activity
+exemplifying the model. Students learning to search for literature may study
+a thesaurus in order to develop a sense of relevant fields of study, noting the
+search terms themselves, the broader, narrower, and related terms, et cetera.
+Students of architecture may study successful (or particularly unsuccessful)
+building designs to develop mental models of concepts such as sight lines,
+ventilation obstacles, environmental friendliness, and so on.
+Case studies that illustrate structural models may be artifacts or descriptions
+of those artifacts designed to reach particular goals. Students learning to

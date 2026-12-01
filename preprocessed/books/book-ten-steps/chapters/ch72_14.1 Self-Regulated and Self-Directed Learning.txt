@@ -1,0 +1,297 @@
+Domain-General Skills  277
+14.1  Self-Regulated and Self-Directed Learning
+Two complementary subprocesses in Self-Regulated Learning (SRL) and
+Self-Directed Learning (SDL) are monitoring and control (Nelson  &
+­Narens, 1990). Monitoring is the term used to refer to the—metacognitive—
+thoughts learners have about their own learning. For example, learners who
+are reading a study text should monitor their level of comprehension of the
+text. Control refers to how learners respond to the environment or adapt
+their behavior based on their thoughts. Thus, if comprehension monitoring
+leads a learner to the thought that a text is not yet well understood, (s)he
+may decide to restudy one or more parts of this text. Monitoring and con-
+trol are closely linked to each other in one and the same learning cycle: One
+is of no use without the other. Examples of a learning cycle were already
+presented in Figures 2.3 and 6.6. When the cycle illustrated there is applied
+to self-regulated or self-directed learning, monitoring will take the form
+of self-assessments and control will refer to the self-directed learner who is
+using these self-assessments to select his or her future learning tasks (i.e., on-
+demand education; see Section 6.4).
+Because monitoring and control are closely linked to each other in the
+same learning cycle, it makes no sense asking learners to monitor their own
+learning (e.g., assess their own learning, reflect on their own learning pro-
+cesses) if they have no opportunity to control it. To illustrate this: Suppose you
+are in the passenger seat of a car and required to monitor the traffic in the
+rearview mirror. This would feel like a pointless exercise because it does not
+help the car be driven more safely, and you would probably ignore the request.
+Looking in the rearview mirror only makes sense when you are in the driver
+seat, that is, when you are in control and can use the information on the traffic
+behind you to drive more safely. The same is true in education: It only makes
+sense to ask learners to monitor or reflect on their own performance when
+they are in a position to use their thoughts to control or plan future actions.
+Monitoring and control can take place at different levels. First, at the task or
+topic level, learners monitor how well they carry out a particular learning task,
+which affects how and how long they continue practicing it, or they monitor
+how well they comprehend, for example, a piece of text, animation, or video,
+which then affects how and how long and how often they engage in study-
+ing it. Second, at the instructional-sequence level, learners monitor how well
+they performed on one or more learning tasks after completing them, which
+then affects their selection of the next suitable tasks and/or other learning
+resources. In the Ten Steps, we limit the term SRL to the level of tasks and
+topics and reserve the term SDL for the instructional-sequence level.
+Learning and Teaching SRL skills
+When students monitor their learning and estimate how well they learned
+something (often referred to as judgments of learning or JOLs), their
+
+278  Domain-General Skills
+metacognitive thoughts are typically based on cues that more or less pre-
+dict their future performance (Koriat, 1997). Unfortunately, learners are
+not really good at this, either overestimating their knowledge and skills or,
+especially for low-performing students, having an overly optimistic view
+of what they know, a phenomenon known as “unskilled and unaware” or
+the Dunning-Kruger effect (Kruger & Dunning, 1999). They often base their
+JOLs on invalid cues. One striking example of an invalid cue that is often
+used by learners but that is not predictive of future performance is the ease
+of recall of information immediately after study. The information is then eas-
+ily recallable because it is still active in working memory but not because it
+can be readily retrieved from long-term memory. Thus, a much better cue
+is whether the information is easily recallable a few hours after study (Van
+Loon et al., 2013). Unfortunately, there is an overall tendency for learners to
+use invalid and/or superficial cues, which may also explain their overconfi-
+dence when predicting future performance. When learners use invalid cues
+and are overconfident, this has negative consequences for their control deci-
+sions; for example, they use surface rather than deep study strategies, they
+terminate practice or study too soon, or they skip particular elements during
+practice or study—all of which have negative effects on learning outcomes
+(Bjork, Dunlosky, & Kornell, 2013).
+Accurate monitoring must thus be based on valid cues. In the Ten Steps,
+what valid cues are will be different for learning tasks, supportive informa-
+tion, procedural information, and part-task practice. When learners work on
+learning tasks and are involved in a process of schema construction through
+inductive learning, they should monitor whether their learning activi-
+ties help construct schemas in long-term memory that allow for transfer
+of learning. Valid cues are then whether they are able to carry out alter-
+native approaches to the task or explain how their own approach differs
+from other’s approaches. Unfortunately, learners often use invalid cues. For
+example, they may solely monitor the accuracy and fluency of their current
+performance. Yet the fact that a task is smoothly performed does not pre-
+dict future performance on transfer tasks (cf. the ‘transfer paradox,’ described
+in Section  2.4). Instruction that helps learners use more valid cues may
+take the form of metacognitive prompts that explicitly help them focus on
+more valid cues (i.e., improve monitoring) and undertake learning activities
+that promote schema construction (i.e., improve control; see first row of
+Table 14.1 for examples).
+In a similar way, metacognitive prompts may be given to learners that
+help them use better cues for monitoring and controlling their learning of
+supportive information, procedural information, and part-task routines. For
+supportive information, the ease of immediate recall or the ease of studying
+the information are not valid cues for the desired construction of sche-
+mas through elaboration (they yield an ‘illusion of understanding’; Paik &
+Schraw, 2013). Instead, learners should ask themselves whether they will be
+
+Domain-General Skills  279
+able to generate keywords, summaries, or diagrams of the studied informa-
+tion or to answer test questions about it (see second row in Table 14.1 for
+examples). For procedural information, the ability to perform the current task
+(i.e., learning task or part-task practice item) with procedural information
+and corrective feedback at hand is not a valid cue for the desired automation
+of schemas through rule formation. Instead, learners should ask themselves
+Table 14.1 
+Metacognitive prompts for monitoring and control in self-­regulated
+learning (Van Merriënboer, 2016).
+Metacognitive prompts
+Monitor
+Control
+Learning Tasks
+Would you be able to
+perform this task in an
+alternative fashion?
+Can you carry out
+alternative approaches
+to this task?
+How well do you expect
+to perform on future
+tasks that are different
+from the current one?
+Can analogies, worked-
+out examples, or task
+solutions of others help
+you perform this task?
+Supportive
+Information
+Can you self-explain the
+information you just
+studied?
+Can you paraphrase,
+summarize, or build
+a diagram for the
+information you just
+studied?
+Will you be able to
+answer test questions
+on the gist of the
+studied information?
+Which parts do you
+want to restudy in
+order to increase your
+understanding?
+Procedural
+Information
+Would you be able to
+perform this part-task
+without the just-in-time
+instructions?
+Can you perform the task
+again without consulting
+the procedural
+information?
+Is your performance
+still dependent on
+corrective feedback?
+If you make an error, are
+you able to recover
+from this error without
+asking for help?
+Part-task
+Practice
+Does it cost you any
+mental effort to
+perform this task?
+Should you continue
+practicing or better
+plan another practice
+session (i.e., distributing
+practice)?
+Would you be able
+to perform it
+simultaneously with
+other tasks?
+Can you now perform
+the task faster or under
+time-sharing conditions?
+
+280  Domain-General Skills
+whether they will be able to perform the same task without consulting the
+procedural information or without receiving immediate feedback on errors
+(see third row of Table 14.1 for examples). Finally, for part-task practice, the
+ability to perform the task accurately and without errors is not a valid cue
+for the desired automation of schemas through strengthening. Instead, learn-
+ers should ask themselves whether they will be able to perform the task
+faster and/or together with other tasks (see bottom row of Table 14.1 for
+examples).
+Obviously, learning is always self-regulated: It is simply impossible for a
+learner to work on learning tasks without monitoring his or her approach
+and adapting that approach accordingly, to study supportive information
+without monitoring comprehension and adapting reading or viewing strat-
+egies accordingly, and so forth. The Ten Steps fully acknowledges the impor-
+tance of—teaching—SRL skills on the task and content level, but a full
+discussion falls beyond the scope of this book (see De Bruin & van Merriën-
+boer, in press). Instead, we focus on SDL skills on the instructional-sequence
+level, because the Ten Steps provides unique opportunities for teaching
+domain-general skills at this level.
+Learning and Teaching SDL Skills
+One important SDL skill, the selection of new learning tasks, was already
+discussed in Step 3 because it sequences learning tasks into individualized
+learning trajectories. Moreover, we described how learners can be sup-
+ported in their development of task-selection skills (Section 6.3). As shown
+in Table 14.2, teaching task-selection skills takes place in the context of on-
+demand education, where learners can select their learning tasks from a
+set of available tasks (cf. Figure 6.6). There needs to be a form of shared
+control, where the teacher or other intelligent agent provides support and/
+or guidance to the learner for assessing progress, identifying learning needs,
+and selecting learning tasks that can fulfill these needs. Support and guid-
+ance decrease in a process of second-order scaffolding, meaning that there
+is a gradual transition from a situation where a teacher/system decides on
+which learning tasks the learner should work on to a situation where it is
+the learner who decides on the next task or tasks to work on. Thus, the
+learner is given increasing control over the selection of tasks as his or her
+task-selection skills develop. In Chapter 6, an electronic development port-
+folio was described as a useful tool to help learners develop both domain-
+specific skills and domain-general task-selection skills, because it keeps track
+of all tasks that have been performed, gathers assessment of the results for
+those tasks, and provides overviews that indicate points of improvement or
+learning needs. In coaching meetings, learners and teachers can then use the
+information from the portfolio to reflect on progress and points of improve-
+ment and plan future learning tasks.
+
+Domain-General Skills  281
+Table 14.2 describes two other types of SDL skills that are highly relevant
+for educational programs based on the Ten Steps. First, information literacy
+skills enable a learner to search, scan, process, and organize supportive infor-
+mation from various learning resources to fulfill information needs resulting
+from the work on learning tasks. Learners can develop such information
+literacy skills in the context of resource-based learning (Section 7.3). Sec-
+ond, deliberate practice skills enable a learner to identify recurrent aspects of
+a skill that can be successively refined and automated through part-task
+practice in order to improve whole-task performance and to use proce-
+dural information from various learning resources to support this part-task
+practice. Learners can develop such deliberate practice skills in the context
+Table 14.2  SDL skills relevant for the four components.
+Learning context
+SDL skills
+Second-order
+scaffolding
+Learning
+Tasks
+On-demand
+education
+Task-selection
+skills, including
+self-assessment
+of own
+performance and
+identification
+of points of
+improvement
+Learners receive
+increasingly less
+support and
+guidance for
+selecting suitable
+learning tasks
+as their task-
+selection skills
+develop
+Supportive
+Information
+Resource-based
+learning
+Information
+literacy or
+information
+problem solving
+(IPS) skills
+Learners receive
+increasingly less
+support and
+guidance for
+searching and
+studying learning
+resources as
+their information
+literacy skills
+develop
+Procedural
+Information
+Solicited
+information
+presentation
+Deliberate
+practice for
+routine aspects
+of behavior
+Learners receive
+increasingly
+less support
+for identifying
+opportunities
+for part-task
+practice and
+related procedural
+information as
+their deliberate
+practice skills
+develop
+Part-task
+Practice
+Independent part-
+task practice

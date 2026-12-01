@@ -1,0 +1,69 @@
+266  Step 10: Design Part-Task Practice
+2b. If the tracing process fails and the observed behavior cannot be
+explained by the rules or steps, a deviation from the model trace must
+have appeared, and the following feedback is given:
+•
+The learner is told that an error has occurred.
+•
+If possible, an explanation (why there is an error) is provided for
+the learner’s deviation from the model trace. This may be based
+on available malrules or misconceptions identified in an empirical
+analysis of the recurrent skill under consideration (see Sections 11.2
+and 12.2).
+•
+The learner is told how to recover from the results of the error and
+is given a hint for the next step or action to be taken.
+Suppose that a learner is writing a computer program in which the values of
+two variables need to be exchanged, and (s)he makes a typical error, namely,
+first stating A = B and then stating B = A to exchange the values. This typical
+error can be traced back to a malrule for switching the values of two vari-
+ables (refer back to Table 11.1). Consequently, corrective feedback may take
+the following form:
+13.4  Overlearning
+The instructional methods discussed in the previous sections are sufficient to
+teach a recurrent skill to a level where the learner can accurately perform it.
+However, part-task practice is typically not aimed at accurate performance
+but at a very high level of automaticity, for which accurate performance is
+only a very first step. Overlearning with extensive amounts of conventional
+
+Step 10: Design Part-Task Practice  267
+practice items that are divergent and representative for all situations that can
+be handled by the procedure or rules is necessary to fully automate a recur-
+rent skill. The very slow learning process underlying overlearning is strength-
+ening (refer back to Box 13.1). Three instructional strategies that explicitly
+aim at strengthening through overlearning are changing performance crite-
+ria, compressing simulated time, and distributing practice.
+Changing Performance Criteria
+Performance objectives for a recurrent constituent skill specify the standards
+for its acceptable performance (Chapter 5) and often include criteria related
+to accuracy, speed, and time-sharing (i.e., performing the skill simultaneously
+with other skills). For most to-be-automated recurrent skills, the ultimate goal
+is not to reach highest possible accuracy but to obtain satisfactory accuracy
+combined with high speed as well as the ability to perform the skill together
+with other skills and, ultimately, in the context of the whole task. Three phases
+of overtraining that involve changing performance criteria lead to this goal:
+1. In the first phase, which is typically completed before overtraining starts,
+the skill is trained to an acceptable level of accuracy.
+2. In the second phase, the skill is trained under—moderate—speed stress
+while maintaining the accuracy criterion. Speed stress makes it impos-
+sible for learners to follow the steps in a procedure consciously and thus
+forces them to automate the skill.
+3. In the third phase, the skill is trained together with an increasing num-
+ber of other skills while maintaining the accuracy and speed criteria.
+This continues until the skill can be performed at a very high level of
+automaticity in the context of the whole task.
+Compressing Simulated Time
+Thousands of practice items may be necessary to reach full automaticity
+of recurrent skills. For slow processes such as weather prediction and other
+natural processes or steering large sea vessels and other slowly responding
+systems, the time required for practicing the skill under normal conditions
+becomes enormous. Compressing simulated time by a factor of 10 to 100
+can drastically reduce the necessary training time and at the same time facili-
+tate automation due to increased speed stress and latency time of feedback.
+In an old study, Schneider (1985) provides an example in the field of air
+traffic control. Making judgments about where an aircraft should turn and
+seeing the results of this decision normally takes about five minutes, but
+the simulated time for this maneuver was compressed with a factor 100 so
+that a practice item could be completed in a few seconds. Consequently, it
+becomes possible to practice more items in one day than in months of nor-
+mal training, while the associated speed stress promotes overlearning.

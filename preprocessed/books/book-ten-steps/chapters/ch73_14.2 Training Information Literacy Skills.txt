@@ -1,0 +1,242 @@
+282  Domain-General Skills
+of independent part-task practice (Section 13.5) and solicited information
+presentation (Section 10.3). Information literacy skills and deliberate prac-
+tice skills will be further discussed in the next sections.
+14.2 Training Information Literacy Skills
+In resource-based learning (Section 7.3), it is not the teacher or the sys-
+tem but rather the self-directed learner who is responsible for searching for
+helpful supportive information from all available learning resources. Typi-
+cally, learners start searching for supportive information because learning
+needs arise from their work on learning tasks; while working on a task,
+learners become aware that they need to study domain models, case studies,
+SAPs, or modeling examples in order to successfully complete the task. This
+is similar to the self-study phase in problem-based learning (PBL; Loyens,
+Kirschner, & Paas, 2011). There, small groups of learners work on learning
+tasks called ‘problems.’ Their main aim is to come up with a solution, which
+often takes the form of a general explanation for the particular phenom-
+ena described in the problem. To do so, they cycle through three phases
+(Wood, 2003). In the first phase, the orientation phase, learners come together
+in a tutor-led small-group meeting to discuss the problem. They clarify
+unknown concepts, define the problem, offer tentative explanations, draw
+up an inventory of explanations, and formulate learning issues. In the second
+phase, the self-study phase, learners attempt to reach the learning objectives
+by finding relevant learning resources and collecting supportive information
+in the ‘study landscape,’ which includes the library (e.g., books, articles) and
+other learning resources (multimedia, Internet, human experts, etc.). In the
+third phase, the evaluation phase, the learners come together again in a second
+small-group meeting in which they report their findings, synthesize the col-
+lected information, and evaluate and test it against the original problem. In
+this way, PBL not only helps learners acquire knowledge about the learning
+domain but, if carried out in a well-structured manner, can also help them
+develop information literacy or information problem-solving skills related
+to systematically searching for relevant learning resources.
+The teaching of information literacy skills, and, actually, the teaching of all
+domain-general skills, should follow exactly the same design principles as the
+Ten Steps prescribes for domain-specific skills or professional competencies.
+Thus, for the design of information literacy learning tasks, critical principles
+to take into account are variability of practice, providing problem-solving
+guidance, providing task support, and scaffolding support and guidance as
+learners’ information literacy skills develop (cf. Step 1 in Chapter 4). The
+‘primary’ training blueprint for the complex skill or professional compe-
+tency (i.e., domain-specific skill) taught should enable the learners to prac-
+tice both the domain-specific and the domain-general skills: For example,
+if learners must develop task-selection skills, the primary training blueprint
+
+Domain-General Skills  283
+should enable them to practice selecting learning tasks (i.e., use on-demand
+education), and if learners must develop information literacy skills, the pri-
+mary training blueprint must enable them to practice searching for relevant
+learning resources (i.e., use resource-based learning). The designer can then
+develop a ‘secondary’ training blueprint for the domain-general skill in a
+recursive fashion, using the same design principles as (s)he used for the primary
+training blueprint, and finally intertwine the primary and secondary training
+blueprint so that the learners can simultaneously develop domain-specific
+and domain-general skills. This will be explained in the next subsections.
+Variability
+If learners develop information literacy skills, they do so by working on
+information literacy learning tasks. To facilitate a process of schema construc-
+tion by inductive learning, these tasks should show a high variability of prac-
+tice. Real-life information literacy tasks give an indication of the dimensions
+on which tasks differ from each other, such as types of learning resources
+(e.g., study books, journal articles, reports, websites, blogs, educational mul-
+timedia, e-learning applications, pod- and vodcasts, human experts, popular
+writings, etc.), reliability and credibility of learning resources (i.e., relatively
+high for peer-reviewed articles and study books published by renowned
+publishers, potentially low for websites, popular writings, etc.), presentation
+formats used (e.g., written text, spoken text, static visualizations, dynamic
+visualizations such as video and animation, etc.), and so forth. The whole
+set of information literacy learning tasks in the educational program should
+thus be representative for the information literacy problems the learners will
+be confronted with in their professional or daily life.
+Task Support
+For task support, Step 1 of the Ten Steps made a distinction between the given
+situation, the desired goal situation, and the solution transforming the given
+situation into the goal situation (refer back to Figure 4.4). For information
+literacy learning tasks, the given situation refers to an information problem
+that arises from working on one or more domain-specific learning tasks, the
+desired goal situation refers to the availability of learning resources that con-
+tain the supportive information necessary to carry out these domain-specific
+learning tasks, and the solution refers to an organized set of relevant learning
+resources. In traditional instruction with planned information provision, the
+teacher/system guarantees that the learning resources are available for the
+learners when needed and that their quality is high. But when information
+literacy skills are taught in the context of resource-based learning, learn-
+ers must learn to find relevant learning resources (or, if basic resources are
+already provided, additional or alternative resources).
+
+284  Domain-General Skills
+Second-order scaffolding should then be used to gradually decrease the
+support given. An example of second-order scaffolding of given task support
+can be found in PBL. In the course of an educational program, support can
+be decreased by:
+1. First giving the learners a limited list of relevant resources (e.g., books,
+articles, video lectures, websites, educational multimedia, etc.) that they
+should consult to be able to explain the phenomenon introduced in a
+particular problem, but asking them to analogously expand the list.
+2. Then giving the learners a long list with relevant resources, for example
+all resources relevant (and possibly not relevant) for the range of prob-
+lems presented in one particular course, so that the learners must actu-
+ally choose the resources relevant for the problem at hand.
+3. Finally giving the learners no list of resources at all. In this case, they
+must independently search for the resources in the ‘study landscape’
+and/or on the Internet.
+Guidance
+Built-in task support must typically be complemented by problem-solving
+guidance. Guidance for solving information literacy problems is often based
+on a SAP which specifies the phases to go through and the rules of thumb
+that may be helpful to complete each phase. A SAP containing five phases
+for solving information problems is described by Brand-Gruwel, Wopereis
+and Vermetten (2005): (1) defining the information problem that arises from
+the domain-specific learning task (cf. phase 1 in PBL), (2) searching infor-
+mation that is relevant to performing the domain-specific learning task, (3)
+scanning the information to determine its relevance and credibility, (4) pro-
+cessing the information by elaborating on its content, and (5) organizing
+the information so that it is readily available for later use (see Figure 14.1).
+Rules of thumb can be described for successfully completing each phase
+(e.g., a rule-of-thumb for phase 3, credibility, is that articles in peer-reviewed
+scientific journals or reports from government agencies are usually credible
+information sources). Together with modeling examples, this SAP may be
+presented to learners to demonstrate the information problem-solving pro-
+cess; it may be used as the basis for a process worksheet guiding the learners
+through the process; or it may be used to define performance constraints
+(e.g., after phase 3, the learning resources found by the learner could need
+approval by the teacher before the learner is allowed to process them).
+Teachers may also use the SAP to shape their tutoring actions helping
+students proceed through the information problem-solving process. Second-
+order scaffolding can be used to gradually decrease the guidance that they
+give to the learners. For example, the tutor in PBL meetings can provide
+guidance to the learners on how to follow the SAP shown in Figure 14.1.
+
+Domain-General Skills  285
+In the course of an educational program, guidance can then be gradually
+diminished in the following way:
+1. In a first phase, the tutor gives the learners explicit advice on how to
+define an information problem arising from the domain-specific learn-
+ing task (in each first group meeting), on how to search, scan, and pro-
+cess relevant learning resources (in the self-study phase), and on how to
+organize the information for others and for their own later use (in each
+second group meeting).
+2.
+In a second phase, the tutor might no longer give explicit advice but, at the
+end of each first group meeting, ask the learners how they plan to search
+for relevant resources and provide them with cognitive feedback on their
+intended search strategies, and, at the end of each second group meeting,
+give learners feedback on processing and organizing the information.
+3. In a third phase, the tutor may provide no guidance at all or even be
+absent, because the group should at that point be ready and able to func-
+tion as a self-managed group.
+Intertwining Training Blueprints
+Table 14.3 combines a primary training blueprint for the domain-specific
+skill of patent examination (identical to Table  6.1 in Chapter  6) and a
+Define
+information
+problem
+Search for
+information
+Scan
+information
+Process
+information
+Organize
+information
+Information
+literacy skills
+Figure 14.1  Systematic approach to problem solving for information literacy skills.
+
+Table 14.3 
+Intertwining training blueprints for domain-specific skills (patent examination) and domain-general information literacy
+skills.
+Primary blueprint (patent-examination skills)
+Secondary blueprint (information literacy skills)
+Task Class 1
+Learning tasks that confront learners with a clear application in
+which one single independent claim is made, there is one clear
+and complete reply of the applicant, and there is no need
+for interlocutory revision during the examination process.
+Learners have to prepare the search report and perform the
+substantive examination.
+Task Class 1
+Learning tasks that ask learners to search and use supportive
+information necessary for examining patent applications. All
+information is available in the library of the Patent Office,
+which makes all search tasks more or less equally complex;
+thus no further task classes are distinguished.
+Supportive Information
+• 
+SAP for systematically searching relevant supportive
+information in the library of the Patent Office (cf.
+Figure 14.1)
+• 
+Video-based modeling example in which a tutor shows
+how to systematically search for relevant supportive
+information in the Patent Office’s library
+Supportive Information -> -> -> -> -> -> -> -> -> -> ->
+Learning Task 1.1—imitation + process worksheet
+Learners must search for supportive information necessary
+to perform learning tasks 1.1–1.3 in the Patent Office’s
+library (What are independent claims, applicant replies, and
+interlocutory revisions? How does one prepare search reports
+and conduct substantive examinations?). They imitate the
+video-based modeling example given to them, are guided by
+the leading questions in a process worksheet, and receive
+cognitive feedback from their tutor.
+Learning Task 1.1—To be specified
+Learning Task 1.2—To be specified
+Learning Task 1.3—To be specified
+
+Primary blueprint (patent-examination skills)
+Secondary blueprint (information literacy skills)
+Task Class 2
+Learning tasks that confront learners with a clear application in
+which one single independent claim is made, there are many
+unclear and incomplete replies from the applicant, and there
+is a need for interlocutory revisions during the examination
+process. Learners have to prepare the search report and
+perform the substantive examination.
+Supportive Information -> -> -> -> -> -> -> -> -> -> ->
+Learning Task 1.2—conventional + process worksheet
+Learners must search for supportive information necessary
+to perform learning tasks 2.1–2.2 in the Patent Office’s
+library (How does one deal with unclear/incomplete applicant
+replies and how to conduct interlocutory revisions?). They may
+use the process worksheet and receive cognitive feedback
+from their tutor.
+Learning Task 2.1—To be specified
+Learning Task 2.2—To be specified
+Task Class 3
+Learning tasks that confront learners with an unclear
+application in which a number of claims are made with
+multiple dependencies and there are many unclear and
+incomplete replies from the applicant, but there is no need
+for interlocutory revisions during the examination process.
+Learners have to prepare the search report and perform the
+substantive examination.
+Supportive Information -> -> -> -> -> -> -> -> -> -> ->
+Learning Task 1.3—conventional
+Learners must independently search for supportive
+information necessary to perform learning tasks 3.1–3.x
+in the Patent Office’s library (How does one deal with
+claims with multiple dependencies?). They receive no help or
+feedback from their tutor.
+Learning Task 3.1—To be specified
+Additional learning tasks may be added

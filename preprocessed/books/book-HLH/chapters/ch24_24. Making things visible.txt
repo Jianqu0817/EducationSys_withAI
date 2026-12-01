@@ -1,0 +1,375 @@
+241
+24    MAKING THINGS VISIBLE
+MAKING THINGS VISIBLE
+MAKING THINGS VISIBLE
+24
+
+242
+V
+LEARNING IN CONTEXT
+QUOTE
+“Cognitive apprenticeship is not a relevant model for all aspects of
+teaching … [but rather] a useful instructional paradigm when a
+teacher needs to teach a fairly complex task to students”.
+Why you should read this article
+Beginning in the late Middle Ages and up through the beginning of
+the twentieth century, it was perfectly normal for children to get an
+education or be trained in a profession by being apprenticed to masters
+in their workplace. This was part of what is known as the guild system
+where experienced and confirmed experts in a field or craft (i.e. master
+craftsmen) hired new employees who began as apprentices and received
+their education or training in exchange for food, lodging, and, of course,
+work. The apprentice began by observing the master craftsman at work –
+for example a weaver, blacksmith, or printer – and learnt to look and
+practice under her or his (almost always his) tutelage. After a period
+of training under the eyes of the expert, the apprentice progressed to
+the level of journeyman who was considered to be competent and was
+authorised to work in that field. This journeyman could work for and
+with other master craftsmen within the guild. At a certain moment
+the journeyman would submit a master piece of work to the guild for
+evaluation which certified her or him as a master. The training was
+mostly about practical actions; the usefulness of what had to be learnt
+was clear, and there were clearly defined end products such as a cloth or
+tapestry, a knife, or a book. Also, the learning environment was social.
+Today, most children learn in schools, with the teacher replacing the
+master craftsman, though some schools and professions still make use
+THE GUILD
+SYSTEM
+Experts overseeing
+their trade or craft
+Apprentice,
+journeyman, master
+1
+
+COLLINS, A., BROWN, J. S., & HOLUM, A. (1991). COGNITIVE APPRENTICESHIP: MAKING
+THINKING VISIBLE. AMERICAN EDUCATOR, 15(3), 6–11, 38–46.
+PAPER
+“Cognitive apprenticeship: Making thinking visible”1
+MAKING THINGS VISIBLE
+24
+
+243
+24    MAKING THINGS VISIBLE
+of at least part of this approach. An example of this is the vocational
+high school or even medical colleges where students spend a part of the
+week in the workplace or longer periods as interns there. Also, learning
+materials and assignments are now more abstract and independent
+of the context in which they’ll ultimately be used. As a result, unless
+the teacher for example uses modelling as an educational approach,
+students may not have a good idea of how to carry out their assignments
+as they can no longer copy how an expert works and thinks. In their
+article, Allan Collins, John Seely Brown, and Ann Holum make a case for
+a form of instruction that resembles the former master–apprenticeship
+relationship. They call this method of instruction cognitive apprenticeship.
+Abstract of the article
+In ancient times, teaching and learning were accomplished through
+apprenticeship: We taught our children how to speak, grow crops, craft
+cabinets, or tailor clothes by showing them how and by helping them do it.
+Apprenticeship was the vehicle for transmitting the knowledge required
+for expert practice in fields from painting and sculpting to medicine and
+law. It was the natural way to learn. In modern times, apprenticeship has
+largely been replaced by formal schooling, except in children’s learning
+of language, in some aspects of graduate education, and in on-the-job
+training. We propose an alternative model of instruction that is accessible
+within the framework of the typical American classroom. It is a model of
+instruction that goes back to apprenticeship but incorporates elements of
+schooling. We call this model “cognitive apprenticeship”.
+While there are many differences between schooling and
+apprenticeship methods, we will focus on one. In apprenticeship,
+students can see the processes of work: They watch a parent sow, plant,
+and harvest crops and help as they are able; they assist a tradesman as he
+crafts a cabinet; they piece together garments under the supervision of
+a more experienced tailor. Apprenticeship involves learning a physical,
+tangible activity. But in schooling, the “practice” of problem solving,
+reading comprehension, and writing is not at all obvious – it is not
+necessarily observable for the student. In apprenticeship, the processes of
+the activity are visible. In schooling, the processes of thinking are often
+invisible to both the students and the teacher. Cognitive apprenticeship is
+a model of instruction that works to make thinking visible.
+The article
+For learners to learn something, it’s necessary for the teacher to make the
+reasoning and strategies needed to perform a task explicit. Otherwise,
+learners learn to solve these specific assignments, but they do this as a
+COGNITIVE
+APPRENTICESHIP
+A return to
+the master–
+apprenticeship
+relationship
+
+244
+V
+LEARNING IN CONTEXT
+trick which they learn by heart. As a result, they won't get a grip on the
+required thinking processes and they’ll have difficulty deploying what
+they have learnt, both with respect to content and strategies, in different
+contexts. The key to overcoming this is what Collins and his colleagues
+call making thinking visible.
+But how do you make thinking visible? First, Collins, Brown, and
+Holum say we need to know what learners need to do a task and how
+we can transfer it. Cognitive strategies are central to the integration of
+skills and knowledge and certainly to abstract knowledge areas such
+as reading, writing, and arithmetic. These strategies are in their view
+best communicated through contemporary apprenticeship education:
+learners should see from an expert (teacher or more advanced fellow
+student) and hear how they solve the task, which strategies the expert
+uses and why. The student can then practice under supervision.
+Learning as an apprentice
+Collins et al. write that in “traditional apprenticeship, the expert
+shows the apprentice how to do a task, watches as the apprentice
+practices portions of the task, and then turns over more and more
+responsibility until the apprentice is proficient enough to accomplish
+the task independently” (p. 8). The authors see four important aspects
+of traditional apprenticeship namely modelling, scaffolding, fading,
+and coaching, which are also applicable to cognitive apprenticeship. In
+modelling an expert demonstrates the different parts of the to-be-learnt
+behaviour. In cognitive apprenticeship, this is accompanied by the expert
+explicitly explaining what (s)he is thinking and why (s)he doing certain
+things while carrying out a task (i.e. thinking aloud). Scaffolding, as we
+saw in Chapter 12, is the support and guidance the teacher provides while
+the students are carrying out the behaviour. As the student proceeds, the
+support and guidance is slowly removed – faded – as the student becomes
+able to carry out the task her-/himself. This increases the independence
+and responsibility of the student. Finally, coaching is the thread running
+through the entire apprenticeship experience; the expert diagnoses
+encountered problems, provides feedback, and generally oversees the
+learning.
+The interplay of all four of these aspects aids the student in developing
+self-monitoring and correction skills as well as in integrating the skills
+and conceptual knowledge needed to look critically at their own progress
+and learn further. In all of this, observation is critical. By seeing experts
+carrying out authentic whole tasks, students build conceptual models
+of the task: they see the entire task before getting started and follow
+the progress of all of its constituent parts through to its completion. As
+a result, they don’t endlessly practice isolated skills without seeing the
+MAKING
+THINKING VISIBLE
+Explicit modelling
+MODELLING
+Explicit
+demonstration of a
+skill or task
+SCAFFOLDING
+Support and
+guidance that’s
+slowly removed
+
+245
+24    MAKING THINGS VISIBLE
+bigger picture. In this way, the four component instructional design
+model (4C/ID; Van Merriënboer, 1997; Van Merriënboer & Kirschner,
+2018) can be seen as leaning on the idea of cognitive apprenticeship.
+Since teaching and learning take place in schools and not in the real
+world with real tasks, the model of traditional apprenticeship needs
+to be translated to cognitive apprenticeship for three reasons. First, in
+traditional apprenticeship the process of carrying out a learning task
+is usually easily observable. In cognitive apprenticeship, however, we
+need to deliberately make the thinking involved in carrying out more
+abstract school tasks visible. “By bringing these tacit processes into
+the open, students can observe, enact, and practice them with help
+from the teacher and from other students” (p. 9). Second, in traditional
+apprenticeship, the tasks come up in the same way as they do in the
+real world while in the school, teachers are working with a curriculum
+which is “divorced from what students and most adults do in their lives.
+In cognitive apprenticeship, then, the challenge is to situate the abstract
+tasks of the school curriculum in contexts that make sense to students”
+(p. 9). Finally, in traditional apprenticeship, the skills to be learnt are
+specific to the tasks themselves. A carpenter learns to make a table leg,
+but doesn’t need to learn to make a button hole or a bookbinding. This
+isn’t the case in school where students need to be able to transfer what
+they learn to other tasks and areas. In cognitive apprenticeship, teachers
+need to “present a range of tasks, varying from systematic to diverse,
+and to encourage students to reflect on and articulate the elements that
+are common across tasks” (p. 9). To this end, Collins et al. note that for
+cognitive apprenticeship, teachers need to:
+■
+■identify the processes of the task and make them visible to students;
+■
+■situate abstract tasks in authentic contexts, so that students under-
+stand the relevance of the work; and
+■
+■vary the diversity of situations and articulate the common aspects so
+that students can transfer what they learn.
+Learning in school
+is often not domain
+specific
+IF EYES COULD TALK
+A PROMISING FIELD with respect to making thinking
+visible is the field of eye tracking (sometimes also called gaze
+tracking). Halszka Jarodzka (2013) did research that builds on
+the work of Collins, Brown, and Holum, specifically with respect
+to identifying the processes of the task and making them visible
+(see Figure 24.1). She recorded the eye movements of experts
+
+(Continued)
+
+246
+V
+LEARNING IN CONTEXT
+A social environment (i.e. the class) is an important aspect of cognitive
+apprenticeship. The class offers students continuous access to examples
+of others at varying degrees of expertise so that they can model their
+with an eye-tracker while they performed a task on a screen.
+Then she asked the experts to explain what they were doing,
+what they were looking at, and why. She then made instructional
+videos showing a model explaining and executing a task, while the
+attentional focus of the model is displayed in the form of her or
+his eye movements, which were presented to students as lessons.
+With these eye-movement modelling examples, students can gain
+insight into the actions and thinking of an expert, albeit through a
+slightly more modern approach than traditional apprenticeship.
+FIGURE 24.1
+EYE MOVEMENTS OF A NOVICE SOLVING A CODING PROBLEM (TOP)
+AND AN EXPERT DOING THE SAME (BOTTOM). CIRCLES ARE FIXATIONS;
+THE SIZE OF THE CIRCLE REPRESENTS THEIR DURATION. THE LINES
+BETWEEN THE CIRCLES ARE SACCADES (I.E. THE JUMPS MADE BY THE
+EYES) (EMHARDT ET AL., JUNE 2019)
+
+(Continued)
+
+247
+24    MAKING THINGS VISIBLE
+behaviour against those others and seek advice. This way they learn that
+more answers are often possible. After all, every expert will perform the
+task in his (or her) own way. Moreover, they see their peers at different
+levels of expertise, which “encourages them to view learning as an
+incrementally staged process, while providing them with concrete
+benchmarks for their own progress” (p. 9).
+Switching roles/peer teaching and learning
+The authors give expansive examples of cognitive apprenticeship in
+teaching reading, writing, and mathematics. For reading, they use
+Palincsar and Brown’s (1984) reciprocal teaching of reading. This means
+that students in a class alternate in taking on the role of teacher. The
+procedure is as follows: the teacher and the students silently read a
+paragraph. The person who plays the role of teacher then summarises the
+paragraph, clarifies the text where necessary, formulates a question about
+the text, and then predicts what the next paragraph will be about. They
+do this after their real teacher has presented these four strategies and
+then practised them with the students with much guidance. Ultimately,
+the role of the actual teacher will become less visible and the students
+increasingly assume this role themselves. They then continue presenting
+an example of learning to write based on Marlene Scardamelia, Carl
+Bereiter, and Rosanne Steinbach (1984) who used contrasting models
+of novice and expert writing strategies to provide explicit procedural
+supports, in the form of prompts, to help students adopt more
+sophisticated writing strategies. Finally, they present an example of
+learning to solve maths problems based on Alan Schoenfeld’s (1983, 1985)
+method for teaching mathematical problem solving.
+Conclusions/implications of the work for educational
+practice
+Collins, Brown, and Holum present a framework for designing cognitive
+apprenticeship learning environments. This framework (see Table 24.1)
+consists of four dimensions: content, method, sequence, and sociology.
+The content should give learners a solid grounding in facts, concepts,
+and procedures. Having this they can learn to apply heuristics (“rules-of-
+thumb”) making use of acquired control (i.e. metacognitive) strategies.
+Finally, students need to acquire learning strategies with which new
+concepts, facts, and procedures can be learnt. Cognitive apprenticeship
+teaching methods “should be designed to give students the opportunity to
+observe, engage in, and invent or discover expert strategies in context”
+(p. 43). The sequencing should structure learning but preserve the
+meaningfulness of what the learner is doing. Their ideas on sequencing
+are very similar to Reigeluth’s elaboration theory (see Chapter 16, Zooming
+APPRENTICESHIP
+FRAMEWORK
+Content, method,
+sequence, sociology
+
+248
+V
+LEARNING IN CONTEXT
+out to zooming in). Finally, cognitive apprenticeship takes place in a social
+environment, situated in meaningful tasks, working with others.
+These methods come into their own in a class in which students work
+together with a teacher and with each other. By repeatedly articulating
+what they see, their thinking processes become visible, not only for
+themselves, but also for the teacher. In this way the teacher knows what
+students can do and where they still need guidance.
+Finally, the authors also note that this model can be a useful tool at
+certain moments in the classroom, but it certainly does not suit all forms
+of instruction and learning. Reading a book or watching a documentary
+TABLE 24.1
+PRINCIPLES FOR
+DESIGNING
+COGNITIVE
+APPRENTICESHIP
+ENVIRONMENTS
+(COLLINS ET AL.,
+1991, P. 43)
+
+249
+24    MAKING THINGS VISIBLE
+can also be very useful ways of learning, especially when it comes to
+learning factual knowledge.
+How to use the work in your teaching
+With cognitive apprenticeship it’s important that you make your own
+thinking steps visible to your students and that you go from lots of
+guidance and support to minimal or even no guidance and support.
+Important rules of thumb for this are:
+■
+■List important thinking processes and procedures and make them
+transparent, for example by systematically thinking aloud when some-
+thing happens.
+■
+■Show that a task is useful by placing it in an authentic context, for
+example, by linking it to the everyday environment of the students and
+making them clear on when they should apply this task.
+■
+■Apply the task in different contexts so that students discover what the
+underlying core is, for example, by showing that a certain strategy can
+be used in multiple situations.
+First perform an entire task, supervise it, and then let the students do
+more and more themselves so that the students oversee the entire task
+and can safely try it themselves.
+References
+COLLINS, A., BROWN, J. S., & HOLUM, A. (1991). COGNITIVE APPRENTICESHIP MAKING
+THINKING VISIBLE. AMERICAN EDUCATOR, 15 (3), 6–11, 38–39.
+EMHARDT, S. N., JARODZKA, H., KOK, E. M., DRUMM, C., BRAND-GRUWEL, S., & VAN
+GOG, T. (JUNE 2019). KIJKGEDRAG VAN BEGINNERS EN ERVAREN PROGRAMMEURS EN HOE WIJ DIT
+VOOR INSTRUCTIE KUNNEN GEBRUIKEN [VIEWING BEHAVIOR OF BEGINNERS AND EXPERIENCED
+PROGRAMMERS AND HOW WE CAN USE THIS FOR INSTRUCTION]. SYMPOSIUM PRESENTATION
+AT THE ONDERWIJS RESEARCH DAGEN (ORD), HEERLEN, THE NETHERLANDS.
+JARODZKA, H., VAN GOG, T., DORR, M., SCHEITER, K., & GERJETS, P. (2013). LEARNING TO
+SEE: GUIDING STUDENTS’ ATTENTION VIA AN EXPERT’S EYE MOVEMENTS FOSTERS LEARNING.
+LEARNING AND INSTRUCTION, 25, 62–70.
+PALINCSAR, A. S., & BROWN, A. L. (1984). RECIPROCAL TEACHING OF COMPREHENSION-
+FOSTERING AND COMPREHENSION-MONITORING ACTIVITIES. COGNITION AND INSTRUCTION, 1,
+117–175. AVAILABLE FROM WWW.RESEARCHGATE.NET/PUBLICATION/200772570_RECIPROCAL_
+TEACHING_OF_COMPREHENSION-FOSTERING_AND_MONITORING_ACTIVITIES.
+SCARDAMALIA, M., BEREITER, C., & STEINBACH, R. (1984). TEACHABILITY OF REFLECTIVE
+PROCESS IN WRITTEN COMPOSITION. COGNITIVE SCIENCE, 8, 173–190. AVAILABLE FROM HTTPS://
+PDFS.SEMANTICSCHOLAR.ORG/A895/BBB467B1DF55B0B238BDDBFF04F125EE1971.PDF.
+SCHOENFELD, A. H. (1983). PROBLEM SOLVING IN THE MATHEMATICS CURRICULUM: A REPORT,
+RECOMMENDATIONS AND AN ANNOTATED BIBLIOGRAPHY. THE MATHEMATICAL ASSOCIATION OF
+AMERICA, MAA NOTES, NO. 1. WASHINGTON, DC: THE MATHEMATICAL ASSOCIATION OF AMERICA,
+COMMITTEE ON THE TEACHING OF UNDERGRADUATE MATHEMATICS.
+SCHOENFELD, A. H. (1985). MATHEMATICAL PROBLEM SOLVING. NEW YORK, NY: ACADEMIC PRESS.
+VAN MERRIËNBOER, J. J. G. (1997). TRAINING COMPLEX COGNITIVE SKILLS: A FOUR-COMPONENT
+INSTRUCTIONAL DESIGN MODEL FOR TECHNICAL TRAINING. ENGLEWOOD CLIFFS, NJ: EDUCATIONAL
+TECHNOLOGY PUBLICATIONS.
+VAN MERRIËNBOER, J. J. G., & KIRSCHNER, P. A. (2018). TEN STEPS TO COMPLEX LEARNING
+(THIRD EDITION). NEW YORK, NY: ROUTLEDGE.
+
+250
+V
+LEARNING IN CONTEXT
+Suggested readings and links
+JÄRVELÄ, S. (1995). THE COGNITIVE APPRENTICESHIP MODEL IN A
+TECHNOLOGICALLY RICH LEARNING ENVIRONMENT: INTERPRETING THE
+LEARNING INTERACTION. LEARNING AND INSTRUCTION, 5, 237–259.
+AVAILABLE FROM WWW.SCIENCEDIRECT.COM/SCIENCE/ARTICLE/
+PII/095947529500007P.
+A NICE WEB SITE WITH A VERY UNDERSTANDABLE DISCUSSION
+OF COGNITIVE APPRENTICESHIP WITH LOTS OF LINKS TO
+OTHER SOURCES.
+AVAILABLE FROM WWW.LEARNING-THEORIES.ORG/DOKU.
+PHP?ID=INSTRUCTIONAL_DESIGN:COGNITIVE_APPRENTICESHIP.
+COGNITIVE APPRENTICESHIP. A WIKI ON COGNITIVE
+APPRENTICESHIP WITH EXPLANATIONS AND REFERENCES.
+AVAILABLE FROM HTTP://EDUTECHWIKI.UNIGE.CH/EN/
+COGNITIVE_APPRENTICESHIP.
+A SHORT VIDEO LECTURE ON THE KEY POINTS IN SITUATED
+LEARNING THEORY AS PERTAINING TO COGNITIVE
+APPRENTICESHIP IS
+AVAILABLE FROM HTTPS://SITES.GOOGLE.COM/SITE/
+SOCIALAPPROACHESLEARNING/PROJECT-DEFINITION.

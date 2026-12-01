@@ -1,0 +1,94 @@
+Four Blueprint Components  37
+selection is a gradual process in which media choices are narrowed down
+as the design process continues (Clark, 2001). The final selection is influ-
+enced not only by the learning processes involved but also by factors such as
+constraints (e.g., available personnel, equipment, time, money), task require-
+ments (e.g., media attributes necessary for carrying out learning tasks and
+the required response options for learners), and target group characteristics
+(group size, computer literacy, handicaps). The reader should consult special-
+ized models for the final selection of media and their production.
+2.7  Summary
+•
+A high-variability sequence of whole, authentic learning tasks provides
+the backbone of a training program for complex learning.
+•
+Simple-to-complex sequencing of learning tasks in task classes and sup-
+porting learners’ performance through scaffolding are necessary to help
+them learn to coordinate all aspects of real-life task performance.
+•
+To facilitate the construction of cognitive schemas, supportive informa-
+tion explains how a domain is organized and how to approach problems
+in this domain so that learners can fruitfully work on the nonrecurrent
+aspects of learning tasks within the same task class.
+•
+To facilitate schema automation, (a) procedural information specifies
+exactly how to perform the recurrent aspects of learning tasks and (b) part-
+task practice provides additional repetition for to-be-automated recurrent
+aspects that need to be developed up to a very high level of automaticity.
+•
+Training blueprints built from the four components are fully consistent
+with cognitive load theory because they reduce unnecessary cognitive
+load and free up cognitive resources that can be devoted to schema con-
+struction and schema automation.
+•
+Individualized learning trajectories can be realized in a process of
+dynamic task selection, by either an external intelligent agent such as a
+teacher or e-learning application (system control) or the self-directed
+learner (learner control).
+Workplace or
+daily life
+Workplace or
+daily life
+Simulated environment
+Blend 2
+Blend 1
+Simulated environment
+Face-to-face learning tasks
+Online supportive information
+Face-to-face learning tasks
+Online supportive information
+Figure 2.5  Double-blended learning in the schematic training blueprint.
+
+38  Four Blueprint Components
+•
+Learner control can only be effective if the learners already possess well-
+developed self-directed learning skills. Second-order scaffolding, which
+gradually replaces system control with learner control, is necessary for
+teaching self-directed learning skills.
+•
+The four components can be supported by different media: Computer-
+simulated task environments for learning tasks; hyper- and multimedia
+for supportive information; online-help systems and mobile technolo-
+gies for procedural information; and drill-and-practice computer-based
+training for part-task practice.
+•
+The physical fidelity of the task environment in which learners work
+on learning tasks may gradually shift from low fidelity (e.g., paper-based
+cases, authentic problems presented in a Web-based course) to high
+fidelity (e.g., real task environment, full-fledged simulators).
+•
+In double-blended training programs, there is a blend of face-to-face
+learning (learning tasks) and online learning (supportive information)
+as well as a blend of learning tasks performed in a simulated setting and
+learning tasks performed in the real work setting or daily life.
+Glossary Terms
+4C/ID model; Adaptive learning; Atomistic design; Blended learning; Cog-
+nitive load theory; Compartmentalization; Complexity; Dependent part-task
+practice; Double-blended learning; Elaboration; Extraneous cognitive load;
+Flipped classroom; Fragmentation; Germane cognitive load; Holistic design;
+Independent part-task practice; Inductive learning; Intrinsic cognitive load;
+Learning task; On-demand learning; Part-task practice; Planned informa-
+tion provision; Procedural information; Resource-based learning; Rule for-
+mation; Schema automation; Schema construction; Solicited information
+presentation; Strengthening; Supportive information; Task class; Transfer of
+learning; Transfer paradox; Unsolicited information presentation
+
+Chapter 3
+Ten Steps
+When painting a room (a fairly simple task), a fixed procedure can be easily
+used. First, the room is emptied and all of the panel work, wall sockets and
+fixtures, floor coverings, hanging lamps, et cetera are removed and stored.
+After removing old wallpaper and/or flaking paint from the walls, the walls
+and ceilings can be repaired (e.g., plastered, sanded, spackled). After this, the
+room and the window and/or door frames are painted (often with different
+paints and paint colors) and the panel work, wall sockets, and fixtures are

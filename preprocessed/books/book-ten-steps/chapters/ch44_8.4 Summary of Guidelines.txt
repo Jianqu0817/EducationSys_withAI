@@ -1,0 +1,58 @@
+180  Step 5: Analyze Cognitive Strategies
+importance that learners carefully compare and contrast their own intuitive
+approaches and the resulting solutions with the SAPs, modeling examples,
+and expert solutions presented.
+8.4  Summary of Guidelines
+•
+If you analyze cognitive strategies, then observe and interview compe-
+tent task performers to identify both the phases and subphases in a sys-
+tematic problem-solving process and the rules of thumb that may help
+to complete each phase successfully.
+•
+If you identify phases and subphases in a systematic approach to problem
+solving, then specify an ordered set of (sub)goals that should be reached
+by the task performer and, if necessary, the decisions that must be made
+because particular goals are dependent upon the success or failure of
+reaching previous goals.
+•
+If you identify rules of thumb that may help to successfully complete
+one problem-solving phase, then list the conditions under which the
+rule-of-thumb may help to solve the problem and the action or actions
+that could be tried out by the learner.
+•
+If you analyze intuitive cognitive strategies, then focus on the discrepan-
+cies between the problem-solving phases and rules of thumb applied by
+competent task performers and those applied by a naïve learner.
+•
+If you use SAPs to design problem-solving guidance, then design process
+worksheets or performance constraints in such a way that the learner
+is guided through all relevant problem-solving phases and prompted to
+apply useful rules of thumb.
+•
+If you use a SAP to refine a sequence of task classes, then identify simple
+to increasingly more complex paths in the SAP-charts and define asso-
+ciated task classes.
+•
+If you use SAPs to design supportive information, then formulate the
+phases and rules of thumb in such a way that they are clearly under-
+standable for your target group and select or design modeling examples
+that can be used to illustrate them.
+•
+If you are teaching a cognitive strategy to learners who are inclined to
+use an ineffective intuitive strategy, then provide extra problem-solving
+guidance, let task complexity progress slowly, and let the learner criti-
+cally compare and contrast his or her intuitive problem-solving strategy
+with more effective strategies.
+Glossary Terms
+Cognitive strategy; Cued retrospective reporting; Empirical analysis; Intui-
+tive cognitive strategy; Process-oriented support; Rational analysis; Retro-
+spective reporting; Rule-of-thumb; Think aloud
+
+Chapter 9
+Step 6
+Analyze Mental Models
+Necessity
+The analysis of mental models into conceptual, structural, and causal models
+provides the basis for designing supportive information, in particular domain
+models. This step should only be performed if this information is not yet
+available in existing materials.

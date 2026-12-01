@@ -1,0 +1,308 @@
+94  Step 2: Design Performance Assessments
+5.3  Classifying Performance Objectives
+Classifying constituent skills and their related performance objectives is of
+greatest importance for designing the training blueprint. This classification
+takes place along three dimensions that are related to whether a constituent
+skill:
+1. Will or will not be taught. By default, constituent skills are classified as
+skills that will be taught.
+2. Is treated as nonrecurrent, recurrent, or both. By default, constituent skills
+are classified as nonrecurrent, involving schema-based problem solv-
+ing, reasoning, and decision making after the training and requiring the
+availability of supportive information during the training.
+3. Needs to be automated or not. By default, recurrent constituent skills are
+classified as skills that do not need be fully automated. Nonautomated
+recurrent skills involve the application of rules after the training and
+require the presentation of procedural information during the training.
+If recurrent constituent skills are classified as skills that need to be fully
+automated, they may also require additional part-task practice during
+the training program (see Step 10 in Chapter 13).
+Classification along the three dimensions eventually results in five classes of
+constituent skills with related performance objectives (see Table 5.2). The
+skills and objectives are discussed in the following sections in an order that
+gives priority to the default classifications, namely: (a) nonrecurrent constit-
+uent skills, (b) recurrent constituent skills that do not need to be automated,
+(c) recurrent constituent skills that need to be automated, (d) constituent
+skills that are classified as both nonrecurrent and recurrent, and (e) constitu-
+ent skills that will not be taught.
+Nonrecurrent Constituent Skills
+The terminal objective (i.e., the objective at the top of the skill hierarchy)
+is always classified as nonrecurrent, because a complex cognitive skill—by
+definition—involves schema-based problem solving, reasoning, and deci-
+sion making. Thus, when the Ten Steps is used, a top-level skill can never be
+recurrent. By default, its constituent skills are also classified as nonrecurrent
+(a constituent skill is classified as being recurrent only if it will be performed
+on the basis of specific cognitive rules after the training). Performance objec-
+tives for nonrecurrent constituent skills describe exit behaviors that vary
+from problem situation to problem situation but that are nevertheless effec-
+tive because they are guided by cognitive schemas that steer the problem-
+solving behavior (i.e., use cognitive strategies) and because they allow for
+reasoning about the domain (i.e., use mental models). After the training,
+
+Table 5.2 
+Classification of constituent skills and the main characteristics of related performance objectives.
+Constituent skills
+to be taught
+Constituent skills
+not to be taught
+Nonrecurrent
+constituent skills
+Recurrent constituent skills
+Double-classified
+constituent skills
+Not to be automated
+To be automated
+Performance
+objective relates
+to schema-based
+problem solving
+and reasoning.
+Performance objective
+relates to the application
+of rules or the use of a
+procedure.
+Performance objective
+relates to the
+availability of a fully
+automated routine.
+Performance objective
+relates to the ability to
+recognize when a routine
+does not work and to
+switch to a problem-solving
+and reasoning mode.
+Not applicable
+Learning tasks
+require supportive
+information.
+Learning tasks require
+procedural information.
+Additional part-task
+practice is necessary.
+Additional part-task practice
+is necessary in combination
+with learning tasks in
+which routines sometimes
+do not work.
+Not applicable
+
+96  Step 2: Design Performance Assessments
+learners should have the schemas necessary to find a solution whereby their
+behavior is effective, efficient, and flexibly adaptable to new and often unfa-
+miliar situations. In the context of searching for literature, for example, the
+constituent skill ‘determining relevant field of study’ (see Figure 2.2) is clas-
+sified as nonrecurrent because this process is different for each new search.
+The skills enabled by this particular nonrecurrent constituent skill (i.e., those
+constituent skills higher in the hierarchy such as ‘selecting appropriate data-
+bases’ and ‘searching for literature’) must—by definition—also be nonre-
+current constituent skills, because recurrent constituent skills can never be
+enabled by nonrecurrent constituent skills. In the training blueprint, nonre-
+current constituent skills require the availability of supportive information
+for their development (Step 4).
+Recurrent Constituent Skills
+Nonrecurrent constituent skills may contain particular aspects that can be
+performed by applying specific cognitive rules. These aspects, which typi-
+cally appear lower in the skill hierarchy, are classified as recurrent constituent
+skills. Performance objectives for recurrent constituent skills describe exit
+behavior that is highly similar from problem situation to problem situation
+and which is driven by the application of domain-specific rules or the use
+of step-by-step procedures for the linking of particular characteristics of the
+problem situation to particular actions that need to be carried out. After the
+training, learners should possess the cognitive rules that allow them to come
+to a solution relatively quickly and with very few or no errors. Consistent
+skills, for which the learner can make the same response to a particular situ-
+ation every time the situation occurs (as opposed to variable skills; Fisk &
+Gallini, 1989), are typically classified as being recurrent. In the context of
+searching for literature, the constituent skill ‘using Boolean operators’ (see
+Figure 2.2) is classified as recurrent because AND, OR, NOT, and AND
+NOT operators are always used in the same manner—irrespective of the
+search conducted. By definition, the prerequisite or enabling skills for a par-
+ticular recurrent constituent skill (i.e., the related constituent skills that are
+lower in the hierarchy) must also be recurrent: A recurrent constituent skill
+can never have nonrecurrent aspects! In the training blueprint, recurrent
+constituent skills require the availability of procedural information for their
+development (Step 7).
+Take note: Classifying a constituent skill as being nonrecurrent or recur-
+rent requires careful analysis of the desired exit behavior, including the
+conditions and standards of performance. The same constituent skill can
+be classified as nonrecurrent for one training program and recurrent for
+another! A trenchant example is military aircraft maintenance training. In
+peacetime, a standard might be to ‘reach a highly specific diagnosis so that
+repairs can take place in the most economical way.’ Time, here, is not critical,
+
+Step 2: Design Performance Assessments  97
+and possible errors in the diagnosis can be corrected via thorough testing
+procedures. Thus, maintaining aircraft in peacetime will probably be clas-
+sified as a nonrecurrent skill. In wartime, the standard is to ‘diagnose the
+component that is not functioning as quickly as possible so that the whole
+component can be replaced.’ Speed is of the utmost importance (the fighter
+jet needs to get airborne as quickly as possible) and economic considerations
+are much less important. Thus, maintaining aircraft in wartime will prob-
+ably be classified as a recurrent skill. Consequently, a training program for
+aircraft maintenance in peacetime will be different from a training program
+in wartime.
+To-Be-Automated Recurrent Constituent Skills
+By default, recurrent constituent skills need not be fully automated and are
+only practiced in learning tasks. A special subset of recurrent constituent
+skills is skills that need a very high level of automaticity after the training.
+These skills may be additionally trained through part-task practice (Step 10)
+so that after the training they can quickly and effortlessly be performed as
+a routine. For many training and learning programs, especially in academic
+fields, there are no or very few constituent skills that need to be automated.
+For other training programs, a very high level of automaticity may be desired,
+namely for constituent skills that:
+•
+Enable the performance of many other constituent skills higher in the
+hierarchy. Musicians, for example, continually practice the musical scales
+in order to automate those constituent skills that are most basic to per-
+forming. In the same way, children practice multiplication tables so as to
+automate constituent skills basic to many arithmetic tasks.
+•
+Have to be performed simultaneously with many other constituent
+skills. Process operators in the chemical industry, for example, may auto-
+mate reading display panels because this coincides with their diagnosis
+of the situation, and students may automate typing their notes into their
+laptop because this is performed simultaneously with active listening,
+though research has shown that it is deleterious to learning if typing is
+not fully automated (Mueller & Oppenheimer, 2014).
+•
+Are critical in terms of loss of capital, danger to life, or damage of equip-
+ment. Air traffic controllers, for example, automate the detection of
+dangerous in-flight situations from a radar screen, and naval navigation
+officers automate the performance of standard maneuvering procedures
+on large vessels.
+If a recurrent constituent skill needs to be automated because it meets one
+or more of the requirements just described, the question that then must be
+answered is: Is this automation practicably feasible? From a theoretical point of
+
+98  Step 2: Design Performance Assessments
+view, all recurrent skills can be automated because they are consistent; a given
+situation always and uniquely triggers the same response. But in instructional
+design, one often does not focus on the specific mappings between situations
+and responses but on higher-level or global consistencies that link enor-
+mous or even infinite amounts of situations to particular responses (Fisk &
+Gallini, 1989; van Merriënboer, 2013b). This may, from a practical point of
+view, make reaching full automaticity highly unlikely because reaching it
+could normally take the learner a whole lifetime to achieve. Suppose that
+the adding of number pairs less than 1,000 is practiced. Underlying this skill
+is a simple procedure that is taught in primary school, but with regard to
+its automation it is not the difficulty of the procedure that counts but the
+number of situation-response mappings. Here, the possible situations refer
+to all number pairs from 0 + 0 to 999 + 999, or one million different situa-
+tions (1,000 × 1,000). If 100 practice items, each with duration of 5 seconds,
+are needed to reach full automaticity for each situation-response pair, then
+100,000,000 items and thus 500,000,000 seconds are needed for a training
+program. This is approximately 139,000 hours, 17,360 eight-hour working
+days, or more than 70 years (excluding vacations) to reach full automatic-
+ity. This explains why most people compute the sum of 178 + 539 instead
+of automatically responding with the answer 717. It also explains why only
+the multiplication tables of 1–10 are taught in primary school and not the
+multiplication tables of 1–100.
+An example of a recurrent skill that is relatively easy to automate is steer-
+ing a car. Suppose that keeping the car on-track on a pretty straight highway
+is practiced. The situation that the learner is confronted with can be seen as
+the angle that the front of the car makes with the lines on the highway. With
+an accuracy of 1˚, and assuming that the maximum correction is 45˚ to the
+left or to the right (sharper curves are highly uncommon on a highway),
+there are 90 different situations. If 100 practice items of 1 second each are
+necessary to automate each situation-response pair, we need 9,000 items or
+9,000 seconds. This is only 2½ hours and explains why most people have
+little trouble keeping a car going in a straight line on the highway—even
+during a conversation with passengers.
+Double-Classified Constituent Skills
+The decision as to whether a recurrent skill needs to be automated bal-
+ances, thus, between the desirability of automation and the feasibility of
+automation. There are, however, rare situations in which lack of speed and/or
+making errors might cause great loss, danger, or damage, so that skills that
+would normally be classified as not to be automated or even as nonrecurrent
+are still classified as to-be-automated recurrent skills (i.e., it must be double
+classified). ‘Safely shutting down a nuclear power plant in case of calamities,’
+for example, will be performed in many various ways depending on the
+
+Step 2: Design Performance Assessments  99
+specific circumstances and would, essentially, involve strategic problem solv-
+ing, reasoning about the working of the system, and decision making on the
+basis of incomplete information. Nevertheless, it may be classified as a to-be-
+automated recurrent skill because lack of speed or making errors could and
+probably will be catastrophic. The instructional designer (and the trainees!)
+will pay a very high price for this classification. Performing an algorithmic
+analysis of the skill will be very expensive and will entail a tremendous
+amount of work, more often than not requiring a team of technical special-
+ists to work on this for months or even years. The time required for training
+will also increase exponentially, sometimes demanding thousands of hours
+of training (often with the help of a high-fidelity simulation environment).
+A common problem with this special category of to-be-automated con-
+stituent skills is that there may always be situations in which a developed
+routine does not work. Even after substantial analyses and extensive training,
+task performers can be confronted with situations that no one has antici-
+pated. It is often these unforeseen situations or faults, or unforeseen com-
+binations of situations or faults, that cause calamities (think of the tsunami
+that hit Fukushima in 2011, causing a massive failure in a nuclear reactor)
+or near-calamities. Because of this, this special class of skills is thus classified
+as both ‘nonrecurrent’ and ‘to-be-automated recurrent.’ In general, learners
+should be explicitly taught that this is the case and be trained to switch from
+an automated mode to a problem solving, reasoning, and decision-making
+mode if an impasse occurs while performing a learned routine. This abil-
+ity has been described as ‘reflective expertise’ (Van Merriënboer, Jelsma, &
+Paas, 1992), ‘switching cognitive gears’ (Louis & Sutton, 1991) and ‘cogni-
+tively slowing down’ (Moulton et al., 2010). The double classification and
+its resulting training design (intermixed training, see Section 13.7) are then
+expected to maximize the chance that both familiar and unfamiliar problem
+situations will effectively be dealt with.
+Constituent Skills Not To Be Taught
+Finally, there may also be reasons not to teach particular constituent skills.
+An instructional designer may, for example, decide only to deal with those
+performance objectives for which learners have shown performance defi-
+ciencies, thus excluding all other performance objectives from the training
+program. Alternatively, the designer may, due to training-time constraints,
+include only those objectives that are particularly important, difficult, or
+unfamiliar to the target learners. The designer, however, should be very
+careful when making the decision to exclude particular objectives from the
+training program because, explicitly taught or not, they are always part of a
+highly interrelated set of constituent skills. If learners have already mastered
+a particular constituent skill in an isolated manner, this is no guarantee that
+they can carry it out in the context of whole-task performance. Performing
+
+100  Step 2: Design Performance Assessments
+a particular constituent skill in isolation is different from performing it in
+the context of a whole task, and automaticity of a constituent skill that has
+been developed through extensive part-task practice is often not preserved
+in the context of whole-task performance (Schneider & Detweiler, 1988).
+Thus, if someone is taking driving lessons and is able to properly use the
+clutch and shift smoothly when driving on a straight and empty road, this
+does not guarantee that this same person will be able to use the clutch and
+shift smoothly when driving through an unfamiliar city in heavy traffic.
+Also, a particular skill might not be very important per se (e.g., adjusting
+the rearview mirror) but might enable the performance of other important
+constituent skills (e.g., monitoring those vehicles driving in the same direc-
+tion behind the vehicle so as to change lanes safely). Thus, the instructional
+designer should be aware that not training one or more constituent skills
+might have the same effect as removing one or more building blocks from
+a wobbly tower.
+Using Performance Objectives
+In many instructional design models, performance objectives (or, more gen-
+erally, learning goals) are the basis for training design. As already stated, this
+is not the case for the Ten Steps, where real-life tasks are the starting point
+for good design. Nevertheless, the complete and interrelated set of con-
+stituent skills and their associated performance objectives may fulfill several
+important functions in the design process. A complete and interrelated set
+of performance objectives for the ‘skills to-be-taught’ provides a concise
+description of the global contents of the training program, which is a good
+basis for discussing it with all relevant stakeholders. A skill hierarchy or com-
+petence map describes how different aspects of complex task performance
+are interrelated. Well-defined performance objectives give a clear picture of
+what learners will be able to do after completing the training program (i.e.,
+what their exit behavior will be). In addition, classifying objectives as recur-
+rent and nonrecurrent further specifies the exit behavior and also greatly
+affects the further design process because supportive information will be
+designed for nonrecurrent aspects, procedural information for recurrent
+aspects, and part-task practice for recurrent-to-be-automated aspects.
+Performance objectives also provide valuable input for further analysis
+and design activities. In-depth task and knowledge analyses may be neces-
+sary if instructional materials for supportive and/or procedural information
+need to be developed from scratch. In this situation, performance objectives
+for constituent skills classified as nonrecurrent provide important input for
+analyzing cognitive strategies (Step 5; Chapter 8) and mental models (Step 6;
+Chapter 9), and performance objectives classified as recurrent provide similar
+input for analyzing cognitive rules (Step 8; Chapter 11). These analysis activ-
+ities provide specific descriptions of supportive and procedural information

@@ -1,0 +1,244 @@
+Step 3: Sequence Learning Tasks  113
+6.1 Whole-Task Sequencing of Learning Tasks
+Whole-task sequencing ensures that learners work on whole tasks in each
+task class: Task classes only differ in complexity. This is in contrast to part-
+task sequencing, where learners sometimes work on parts of the whole task
+and task classes may differ in the parts practiced (see Section 6.3). The Ten
+Steps strongly advocates a whole-task approach to sequencing based on the
+premise that learners should quickly acquire a complete view of the whole
+skill that is gradually embellished during training. Ideally, even the first task
+classes consist of examples of the simplest version of whole tasks that pro-
+fessionals encounter in the real world. Each new task class contains learn-
+ing tasks in the learner’s zone of proximal development (Vygotsky, 1978): “the
+distance between the actual development level as determined by independ-
+ent problem solving and the level of potential development as determined
+through problem solving under adult guidance or in collaboration with
+more capable peers” (p. 86). This provides learners the best opportunities
+to pay attention to the integration of all skills, knowledge, and attitudes
+involved and to the necessary coordination of constituent skills. It is akin
+to the global-before-local skills principle in Cognitive Apprenticeship Learning
+(Gessler, 2009) and the zoom lens metaphor in Reigeluth’s Elaboration Theory
+(2007; see Figure 6.1). If you study a picture through the zoom lens of a
+camera, you will usually start with a wide-angle view which provides you
+with the whole picture with its main parts and the relationships between
+them, but without any detail. Zooming in on different parts of the picture
+allows you to see more detail of the subparts and the relationships between
+those subparts. In the Ten Steps, a continuing process of zooming in and out
+of the whole picture allows the learner to gradually progress to the levels
+of detail and breadth desired. This technique is often used in educational
+programs. For example, for learning the structural and functional elements
+of a car and the relationships between them one would present an overview
+of the major parts and/or systems (i.e., electrical system, cooling system, fuel
+system, brakes, drive train, steering, et cetera) at a first hierarchical level and
+then continually zoom in and out to teach about the specific parts (e.g.,
+ignition module/distributor, crank shaft and crank shaft sensor, gear box) as
+well as the relationships between the parts.
+Figure 6.1 The zoom lens metaphor in the author’s garden.
+
+114  Step 3: Sequence Learning Tasks
+The next subsections discuss three whole-task methods for sequencing sim-
+ple-to-complex task classes. The simplifying conditions method identifies condi-
+tions that simplify task performance and describes each task class in terms
+of whether those conditions are present or not. The emphasis manipulation
+method identifies sets of constituent skills that may be emphasized or de-
+emphasized during training and includes an increasing number of sets of
+emphasized skills for later task classes. Finally, knowledge progression methods
+base a sequence of task classes on the results of in-depth task and knowledge
+analyses.
+Simplifying Conditions
+In the simplifying conditions approach, the learner is trained in the execu-
+tion of all constituent skills at the same time, but the conditions under which
+the whole skill is trained change and gradually become more complex dur-
+ing the training (also called ‘simplifying assumptions’; for an example, see
+Haji et al., 2015). The first task class is representative of the simplest version
+of whole tasks that professionals might encounter in the real world (i.e., an
+epitome or “overview containing the simplest and most fundamental ideas,”
+Reigeluth, 1987, p. 248); the final task class represents all real-life tasks that
+the learners must be able to perform after the training. This approach was
+illustrated in Chapter 2 for ‘searching for literature’. Examples of simplifying
+conditions that can be identified for this skill are varying the:
+•
+clarity of concept definitions within or between research domains for the
+search (ranging from clear to unclear)
+•
+number of articles written about the topic of interest (ranging from few to
+many)
+•
+number of research domains in which relevant articles have been published
+and hence the number of databases that need to be searched (ranging
+from one familiar database to many, sometimes unfamiliar, databases)
+•
+type of search needed (ranging from a search on unrelated words that might
+be used to a search based on domain-specific phrases or combinations of
+words)
+•
+number of search terms and Boolean operators that need to be used (rang-
+ing from few search terms to many search terms interconnected with
+Boolean operators)
+These simplifying conditions indicate the lower and upper limits of the
+progression of simple-to-complex task classes. The most simple task class
+contains learning tasks that confront learners with situations where the
+search is performed in a neatly arranged and well-defined research domain
+with clearly defined concepts; results in only a few relevant articles; and
+uses one bibliographical database, simple keywords, and few search terms.
+The most complex task class includes learning tasks that confront learners
+
+Step 3: Sequence Learning Tasks  115
+with situations where the search is performed in multidisciplinary research
+domains with vaguely defined or ambiguous concepts, resulting in many and
+varied relevant and irrelevant articles; in several bibliographical databases; in
+domain-specific word combinations; and in many search terms that need to
+be combined with different Boolean operators. Within these limits, a limited
+number of task classes can be defined by varying one or more of the simpli-
+fying conditions. For an example of task classes, see the preliminary training
+blueprint in Table 6.2 later in this chapter.
+Another example can be given for the highly complex skill of patent
+examination. Patent examiners follow a two-year training program before
+they are able to deal with all common types of patent applications. For new
+patent applications, they first have to prepare a ‘search report.’ They care-
+fully analyze the application, perform searches in vast databases for already
+granted related patents, and enter the results of this examination in the search
+report. If the report indicates that similar patents have already been issued,
+the client is advised to end the application procedure. Otherwise, a ‘substan-
+tive examination’ is conducted. Necessary changes to the patent application
+are discussed with the client in a process that eventually leads to either the
+granting or rejecting the application. Among others, the following simplify-
+ing conditions influence the complexity of patent examination:
+•
+Clarity of the patent application (clear or unclear)
+•
+Conciseness of the claims made in the application (one single inde-
+pendent claim or a number of related and dependent claims)
+•
+Need to analyze replies from the applicant (absent or present)
+•
+Necessity for interlocutory revision during the examination process
+(absent or present)
+Given these simplifying conditions, the first task class might consist of learn-
+ing tasks that confront learners with a clear application in which a single
+claim is made; there is one clear and complete reply by the applicant; and
+there is no need for interlocutory revision during the examination process.
+The final task class would consist of learning tasks that confront learners
+with an unclear application where many claims are made with multiple
+dependencies; many unclear and incomplete replies from the applicant; and
+a need for interlocutory revisions during the examination process. As shown
+in Table 6.1, additional task classes with intermediate complexity levels may
+be added between these two extremes by varying one or more of the sim-
+plifying conditions (for constituent skills involved, see also Figure 6.4 later
+in this chapter).
+Emphasis Manipulation
+In emphasis manipulation, learners perform the whole task from the begin-
+ning to the end, but different sets of constituent skills are emphasized in
+
+116  Step 3: Sequence Learning Tasks
+different task classes (this is also referred to as ‘changing priorities’; for an
+example, see Frerejean et al., 2016). This approach allows learners to focus
+on the emphasized aspects of the task without losing sight of the whole
+task. Learners also experience and/or learn the costs of carrying out the
+de-emphasized aspects of the task. For example, when teaching medical stu-
+dents to carry out a patient examination, specific diagnostic skills may be
+emphasized in a particular phase of the training program. This not only helps
+medical students further develop their diagnostic skills but also allows them
+to experience the costs of developing other skills. Their interpersonal and
+communication skills, for example, may suffer from the chosen emphasis
+on diagnostic skills. Emphasizing and de-emphasizing different—sets of—­
+constituent skills during training thus requires learners to monitor their pri-
+orities and change the focus of their attention to comply with the changes
+of emphasis. In this way, the emphasis manipulation approach is expected to
+lead to the development of cognitive schemas that enable learners to better
+Table 6.1 
+Example of task classes for training the highly complex skill of
+­patent examination.
+Task Class 1
+Learning tasks that confront learners with a clear application in which one
+single independent claim is made, there is one clear and complete reply
+of the applicant, and there is no need for interlocutory revision during
+the examination process. Learners have to prepare the search report and
+perform the substantive examination.
+Task Class 2
+Learning tasks that confront learners with a clear application in which one
+single independent claim is made, there are many unclear and incomplete
+replies from the applicant, and there is a need for interlocutory revisions
+during the examination process. Learners have to prepare the search
+report and perform the substantive examination.
+Task Class 3
+Learning tasks that confront learners with an unclear application in which
+a number of claims are made with multiple dependencies, there are many
+unclear and incomplete replies from the applicant, but there is no need
+for interlocutory revisions during the examination process. Learners have
+to prepare the search report and perform the substantive examination.
+More task classes may be inserted as necessary
+Task Class n
+Learning tasks that confront learners with an unclear application where
+a number of claims are made with multiple dependencies, with many
+unclear and incomplete replies from the applicant, and with a need for
+interlocutory revisions during the examination process. Learners have to
+prepare the search report and perform the substantive examination.
+
+Step 3: Sequence Learning Tasks  117
+coordinate the constituent skills involved. In contrast to the simplifying con-
+ditions approach, with emphasis manipulation learners are exposed to the
+whole task in its full complexity throughout the training but attention is
+only paid to a subset of skills. This often makes emphasis manipulation less
+useful for defining early task classes for highly complex tasks.
+A well-chosen sequence of task classes in which different sets of constitu-
+ent skills are emphasized and de-emphasized is critical to the success of the
+emphasis manipulation approach. Gopher, Weil, and Siegel (1989) propose
+emphasizing—sets of—constituent skills that (a) are in themselves complex
+and demanding for learners; (b) when applied, lead to marked changes in
+the style of performance for the whole task; and (c) are sufficiently different
+from each other so as to cover all of the different aspects that need to be
+emphasized. An example can be found in teacher training programs where
+trainees learn to give lessons (i.e., the whole task). Relevant constituent skills
+relate to presenting subject matter, questioning learners, leading group dis-
+cussions, and so forth. Four possible task classes based upon the emphasis
+manipulation approach would be to:
+1. Prepare and present lessons, focusing on the presentation of subject
+matter
+2. Prepare and present lessons, focusing on questioning students
+3. Prepare and present lessons, focusing on initiating, maintaining, and
+leading group discussions
+4. Prepare and present lessons, focusing on all of the above
+Note that the emphasis manipulation approach typically assumes that the
+next task class is inclusive and thus that there is a logical order or progression
+of tasks. In other words, once the learner has learned to prepare and present
+a lesson with a subject matter focus, (s)he will continue to do this in the next
+task class where the focus is on questioning (i.e., it is impossible to prepare
+and present a lesson without content!).
+Another example, but this time without such a logical order, is the replace-
+ment of jet engines. This is a complex but straightforward process with few
+simplifying conditions. One can hardly ask a maintenance person to replace
+a jet engine but leave out some of its parts! In this case, emphasis manipula-
+tion may be a good alternative. The main phases in the process are removing
+the old engines, testing electrical, fuel, and mechanical connections to ensure
+that they can properly supply the new engines, installing the new engines,
+and running a test program. A training program for aircraft maintenance
+could use the following task classes:
+1. Replace engines, focusing on safety issues
+2. Replace engines, focusing on efficient tool use
+3. Replace engines, focusing on accuracy and speed
+4. Replace engines, focusing on all of the above
+
+118  Step 3: Sequence Learning Tasks
+Knowledge Progression
+Learning tasks within one task class are always equivalent to each other
+because they can be performed on the basis of the same body of knowl-
+edge. More complex task classes require more detailed or more embellished
+knowledge than simpler ones. Thus, each task class can be characterized by
+its underlying body of knowledge or, the other way round, a progression
+of ‘bodies of knowledge’ can be used to define or refine task classes. This,
+however, requires an in-depth process of task and knowledge analysis. A first
+approach is to analyze a progression of cognitive strategies. Such strategies specify
+how to effectively approach problems in the task domain. The progression
+starts with relatively simple, straightforward strategies and ends with com-
+plex, more elaborate strategies. Each cognitive strategy in the progression is
+then used to define a task class, containing learning tasks that can be per-
+formed by applying that cognitive strategy at the given level of specification.
+This will be further discussed and examples will be provided in Chapter 8.
+Another approach is to analyze a progression of mental models that specifies
+how the learning domain is organized. Again, the progression starts with
+relatively sketchy models and proceeds toward highly detailed ones. Each
+mental model is used to define a task class containing learning tasks that can
+be solved by reasoning on the basis of the associated mental model. This will
+be further discussed and examples will be provided in Chapter 9.
+Figure 6.2  Replacing jet engines.

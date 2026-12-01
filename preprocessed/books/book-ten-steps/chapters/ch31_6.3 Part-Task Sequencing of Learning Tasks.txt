@@ -1,0 +1,472 @@
+Step 3: Sequence Learning Tasks  121
+Task Class 3
+Learners are confronted with situations where the concepts in the to-be-
+searched domain are not clearly defined. Identical terms are used for
+different concepts, and identical concepts are described by different
+terms. A large number of articles have been written about the subject, and
+articles have been written in several fields of research. Therefore, along
+with searching titles of articles, the search also needs to be performed
+on abstracts and texts using specific phrases/word combinations. Also,
+databases from different fields of research have to be searched. Many
+search terms need to be interconnected with Boolean operators to make
+sure that all relevant articles (using different terminology) are found and
+that irrelevant articles (using the same terminology as relevant ones) are
+excluded.
+Learning Task 3.1: Completion + Reverse
+Learners receive a research question and an elaborate search query. They
+have to predict which databases should be used and then perform the
+query. They then have to refine the query and select relevant articles.
+Learning Task 3.2: Conventional
+Learners receive a research question. They have to perform a literature
+search for the ten most relevant articles.
+Figure 6.3 Training program with a typical saw-tooth pattern of support.
+and without support and guidance at the end. This basic structure is illus-
+trated for the searching-for-literature example in Table 6.2.
+6.3  Part-Task Sequencing of Learning Tasks
+For most training programs, whole-task sequencing works well and results
+in a preliminary training blueprint such as those presented in Tables 6.1 and
+6.2. In exceptional cases, however, it might not be possible to find a task
+class simple enough with which to start the training; that is, it would take
+quite a bit of preparation before learners can even start to work on the first
+learning task. Examples of such training situations are complete educational
+programs (i.e., curriculums) for doctors, pilots, or lawyers. Then and only
+then is part-task sequencing of learning tasks used to supplement whole-task
+sequencing (if you are not dealing with such an exceptional case, you may
+
+122  Step 3: Sequence Learning Tasks
+skip this section). Part-task sequencing concerns the determination of the
+order in which—clusters of—constituent skills (i.e., parts) will be treated in
+the instruction. Part-task sequencing is very effective in reducing task com-
+plexity but may hinder the integration of knowledge, skills, and attitudes and
+limits the opportunities to learn to coordinate the constituent skills (Wick-
+ens et al., 2013). Therefore, it should be used sparingly and with great care.
+Skill Clusters as Parts
+Suppose the subject matter experts in the field of patent examination indi-
+cate that it will take many weeks to prepare new trainees for even the first
+task class indicated in Table 6.1 (i.e., clear applications with a single claim,
+a clear and complete reply of the applicant, with no need for interlocutory
+revision). Under these circumstances, part-task sequencing may be necessary.
+A small number of skill clusters (usually between two and five) are identi-
+fied first. These skill clusters are sets of meaningfully interrelated constitu-
+ent skills. The smaller the number of skill clusters or ‘parts,’ the better it is,
+because this provides better opportunities to reach integration and coordi-
+nation of knowledge, skills, and attitudes. The chosen clusters must allow
+learners to start within a reasonable period of time with actual practice
+(e.g., in the order of hours or days) and each cluster must, in itself, reflect an
+authentic, real-life task. For example, three meaningfully interrelated parts
+of the whole-skill ‘examining patent applications’ (see Figure 6.4) are the
+branches ‘preparing search reports’ (called, for the purpose of generalization,
+part A instead of branch A), ‘issuing communications or votes’ (part B), and
+‘reexamining applications’ (part C).
+Forward and Backward Chaining With
+and Without Snowballing
+There are essentially two basic approaches to part-task sequencing: forward
+chaining and backward chaining. Forward chaining deals with parts in the
+same natural-process order in which they occur during normal task perfor-
+mance. It may take two different forms, namely, with and without snowball-
+ing. Simple forward chaining (A‑B-C) deals with the parts one by one. In
+our example, one would start with teaching ‘preparing search reports’ (part
+A), then continue with teaching ‘issuing communications or votes’ (part B),
+and end with teaching ‘reexamining applications’ (part C). Note that learners
+never practice the whole task. When they practice ‘issuing communications
+or votes,’ they will typically do so on the basis of the reports they prepared
+in the previous phase, and when they practice ‘reexamining applications,’
+they will typically do so on the basis of the reports and communications
+or votes that they prepared in the two previous phases. Forward chaining
+with snowballing (A-AB-ABC) includes the previous part(s) in each new
+
+Step 3: Sequence Learning Tasks  123
+part, like a snowball that grows as it rolls down the mountain because new
+snow continually sticks to it. In our example, one would start with teaching
+‘preparing search reports’ (part A), then continue with teaching ‘preparing
+search reports’ plus ‘issuing communications or votes’ (part AB), and would
+end with ‘preparing search reports’ plus ‘issuing communications or votes’
+plus ‘reexamining applications’ (ABC, which is the whole task). Snowballing
+generally increases the amount of time necessary for training, but this invest-
+ment is usually more than worthwhile because it provides better opportuni-
+ties for integration and learning to coordinate the different skill clusters that
+serve as parts.
+In contrast, backward chaining deals with parts of a whole task in the reverse
+order or one that is counter to performance. Like forward chaining, it may
+take two different forms. Simple backward chaining (CAB‑BA‑A) deals with
+the parts one-by-one. In our example, one would start with teaching ‘reex-
+amining applications’ (part CAB), then continue with teaching ‘issuing com-
+munications or votes’ (part BA), and end with teaching ‘preparing search
+reports’ (part A). As in simple forward chaining, learners never practice the
+Examining patent applications
+Preparing search
+reports
+Analyzing
+applications
+Determining
+mean features
+of invention
+Determining
+search
+strategies
+Evaluating
+search
+results
+Using
+search
+tools
+Finding lack of unity
+Comparing
+documents with
+invention
+Writing further communication(s)
+or refusal
+Discussing with applicant
+Examining amendments
+Selecting relevant
+documents
+Determining claimed invention
+Determining described invention
+Classifying
+applications
+Performing
+searches
+Determining
+claimed subject
+matter
+Determining
+novelty &
+inventive steps
+Identifying
+relevant EPC
+requirements
+Writing pre-
+examination results
+Issuing communications
+or votes (including pre-
+examination results)
+Re-examining
+applications
+Performing substantive
+examinations
+A
+B
+C
+Figure 6.4 
+Three skill clusters for the highly complex skill ‘examining pat-
+ent applications.’ Part A consists of ‘preparing search reports’ and
+lower-level skills; part B consists of ‘issuing communications or
+votes’; and part C consists of ‘reexamining applications’ and lower-
+level skills.
+
+124  Step 3: Sequence Learning Tasks
+whole task, but when they start with part C, they can only do so if they
+receive ready-made search reports and communications/votes, because
+they have not yet prepared them—that is to say carried out those parts—­
+themselves. This is indicated by the subscripts: CAB indicates that the learn-
+ers ‘reexamine applications’ based on search reports plus communications/
+votes given by the instructor or that are included in the training program,
+and BA indicates that they ‘issue communications/votes’ based upon search
+reports given by the instructor or that are included in the training program.
+Backward chaining with snowballing (CAB‑BCA‑ABC) includes the previ-
+ous part(s) in each new part. In our example, the training would start with
+‘reexamining applications’ on the basis of ready-made search reports plus
+communication/votes (part CAB); continue with ‘issuing communications/
+votes’ plus ‘reexamining applications’ on the basis of ready-made search
+reports (part BCA); and end with ‘preparing search reports’ plus ‘issuing
+­communications/votes’ plus ‘re-examining applications’ (ABC, which is the
+whole task). Table 6.3 summarizes the four part-task sequencing techniques
+and presents guidelines for their use.
+The guidelines in Table 6.3 are based on two principles. First, sequencing
+with snowballing is more effective than sequencing without snowballing
+because it gives learners the opportunity to practice the whole task (i.e.,
+Table 6.3  Part-task sequencing techniques with guidelines for usage.
+Simple forward
+chaining
+A-B-C
+Do not use this for sequencing
+learning tasks. Use it only for
+sequencing practice items in part-
+task practice and if instructional
+time is severely limited (see
+Chapter 13)
+Forward chaining
+with snowballing
+A-AB-ABC
+Do not use this for sequencing
+learning tasks. Use it only for
+sequencing practice items in part-
+task practice (see Chapter 13).
+Simple backward
+chaining
+CAB-BA-A
+Use this only for sequencing
+learning tasks if instructional time
+is limited and if it is impossible to
+find whole tasks that are simple
+enough to start the training with.
+Backward chaining
+with snowballing
+CAB-BCA-ABC
+Default strategy for sequencing
+learning tasks if it is impossible to
+find whole tasks that are simple
+enough to start the training with.
+Note: All these techniques should only be used in the exceptional situation that it
+proves to be impossible to find whole tasks that are simple enough to start the train-
+ing with.
+
+Step 3: Sequence Learning Tasks  125
+ABC) and thus helps them integrate and learn to coordinate the different
+task-parts. Consequently, snowballing should be used if available instruc-
+tional time allows. Second, backward chaining is more effective than forward
+chaining because it confronts learners with useful examples and models of
+the whole task right from the start of the training program. For instance,
+if learners first practice the reexamination of patent applications based on
+given search reports and communications/votes, they get to see and study
+many useful examples of search reports and communications/votes by the
+time they start to practice preparing those documents themselves. It should
+be noted that these principles do not apply for sequencing practice items in
+part-task practice (see Step 10 in Chapter 13).
+Several studies have shown that backward chaining with snowballing can
+be a very effective sequencing strategy. In an old study, Gropper (1973) used
+it to teach instructional systems design. Initially, learners learn to try out and
+revise instructional materials (i.e., traditionally the last part of the instruc-
+tional design process). They are given model outputs for design tasks rang-
+ing from task descriptions to materials development. In subsequent stages,
+students learn to design and develop instructional materials. The strategy
+proved to be very effective because learners had the opportunity to inspect
+several model-products before being required to perform tasks such as strat-
+egy formulation, sequencing, or task analysis themselves. Along the same
+lines, Van Merriënboer and Krammer (1987) described a backward chain-
+ing approach with snowballing for teaching computer programming. Ini-
+tially, learners evaluated existing software designs and computer programs
+through testing, reading, and hand tracing (i.e., traditionally the last part of
+the development process). In the second phase, they modified, completed,
+and scaled-up existing software designs and computer programs. Only in the
+third phase did they design and develop new software and computer pro-
+grams from scratch. The strategy was much more effective than traditional
+forward chaining, probably because learners were better able to base their
+performance on the many models and example programs they had encoun-
+tered in the earlier phases.
+Whole-Part Versus Part-Whole Sequencing
+Whole-task sequencing and part-task sequencing may be combined in
+two ways, namely whole-part sequencing and part-whole sequencing (see
+Figure 6.5).
+In whole-part sequencing, a sequence of simple-to-complex task classes
+with whole tasks is first developed, using simplifying conditions, empha-
+sis manipulation, and/or knowledge progression (for examples, see Mulder,
+Lazonder, & de Jong, 2011; Si & Kim, 2011). If it turns out that the first
+task class is still too complex to start the training, part-task sequencing tech-
+niques may be used to divide this first task class and, if desired, subsequent
+
+126  Step 3: Sequence Learning Tasks
+task classes in simple-to-complex skill clusters or parts. The basic idea is to
+start with a simple-to-complex sequence of whole tasks and only then to
+divide them into parts. Part-whole sequencing, in contrast, develops a sequence
+of simple-to-complex parts or skill clusters first. If the first part or skill clus-
+ter is too complex to start the training, whole-task sequencing techniques
+may be used to sequence the parts in simple-to-complex task classes further.
+Please note that the term whole-task sequencing is somewhat confusing
+here because it pertains to one part or skill cluster that is treated as if it was
+a whole task.
+Table 6.4 compares whole-part sequencing with part-whole sequencing.
+There are three simple-to-complex task classes (ABC: wholes); three simple-
+to-complex skill clusters with backward chaining with snowballing (CAB,
+BCA, ABC: parts), and three learning tasks with high, low, or no support for
+each task class–skill cluster combination. A clear advantage of whole-part
+sequencing (left column) over part-whole sequencing (right column) is that
+learners in a whole-part sequence get the opportunity to practice the whole
+task (indicated by the shaded cells) relatively quickly. This should facilitate
+integration and coordination. Furthermore, a whole-part sequence makes it
+possible to easily switch from a whole-part approach to a genuine whole-
+task approach later in the training program. For example, one might use a
+whole-part approach in the first task class but then switch to a whole-task
+approach by deleting the cells CAB
+ms and BCA
+mm from the second task class,
+and CAB
+cs and BCA
+cm from the third task class. Such a switch is not possible
+in a part-whole sequence.
+To recapitulate, whole-part sequencing techniques provide better oppor-
+tunities to teach coordination and reach integration than part-whole
+sequencing techniques and are thus the preferred approach to sequencing
+Figure 6.5 
+A  schematic representation of a regular whole-task sequence, a
+whole-part sequence, and a part-whole sequence. Smaller circles
+indicate ‘parts’ of the whole task.
+
+Table 6.4 
+A  comparison of whole-part sequencing, from task classes to skill
+clusters, and part-whole sequencing, from skill clusters to task classes.
+Skill clusters are based on backward chaining with snowballing.
+Whole-part sequencing
+Part-whole sequencing
+Task class
+(whole)
+Skill cluster
+(part)
+Learning task
+Skill cluster
+(part)
+Task class
+(“whole”)
+Learning task
+ABCs
+CAB
+ss
+High support
+CAB
+s
+CAB
+ss
+High support
+Low support
+Low support
+No support
+No support
+BCA
+sm
+High support
+CAB
+sm
+High support
+Low support
+Low support
+No support
+No support
+ABCsc
+High support
+CAB
+sc
+High support
+Low support
+Low support
+No support
+No support
+ABCm
+CAB
+ms
+High support
+BCA
+m
+BCA
+ms
+High support
+Low support
+Low support
+No support
+No support
+BCA
+mm
+High support
+BCA
+mm
+High support
+Low support
+Low support
+No support
+No support
+ABCmc
+High support
+BCA
+mc
+High support
+Low support
+Low support
+No support
+No support
+ABCc
+CAB
+cs
+High support
+ABCc
+ABCcs
+High support
+Low support
+Low support
+No support
+No support
+BCA
+cm
+High support
+ABCcm
+High support
+Low support
+Low support
+No support
+No support
+ABCcc
+High support
+ABCcc
+High support
+Low support
+Low support
+No support
+No support
+Notes:
+Superscripts refer to the complexity of task classes or learning tasks: ss = simple task
+class and simple skill cluster; sm = simple task class and medium skill cluster or vice
+versa, mc = medium task class and complex skill cluster or vice versa, and so forth.
+Subscripts refer to the output of previous skills that is given to the learner:
+CAB = ­perform C on the basis of given output from A and B, and BCA is perform B and
+C on the basis of given output from A.
+
+128  Step 3: Sequence Learning Tasks
+complex learning tasks. Part-whole sequencing techniques should only be
+considered if skills are difficult to learn but little coordination of constituent
+skills is required, which may be true for highly complicated recurrent con-
+stituent skills (see Step 10 in Chapter 13 for examples).
+Table 6.5 provides an example of a whole-part approach for teaching pat-
+ent examination. It starts with two task classes identical to the task classes
+presented in Table 6.1 (left column). In the first task class, learners deal with
+clear applications, single independent claims, clear and complete replies, and
+no need for interlocutory revisions. In the second task class, they still deal
+with clear applications and single independent claims, but now there are
+Table 6.5 
+Two task classes (wholes) with three skill clusters (parts) each for
+the examination of patents, based on a whole-part sequence and
+backward chaining with snowballing for the parts.
+Task Class 1
+Learning tasks that confront
+learners with a clear application
+in which one single independent
+claim is made; there is one
+clear and complete reply of
+the applicant, and there is no
+need for interlocutory revision
+during the examination process.
+Skill Cluster C AB—Task Class 1.1
+Learners have to reexamine
+applications on the basis of
+given search reports and
+communications or votes.
+Skill Cluster BC A—Task Class 1.2
+Learners have to issue
+communications or votes and
+reexamine applications on the
+basis of given search reports.
+Skill Cluster ABC—Task Class 1.3
+Learners have to prepare search
+reports, issue communications or
+votes, and reexamine applications.
+Task Class 2
+Learning tasks that confront
+learners with a clear application
+in which one single independent
+claim is made; there are many
+unclear and incomplete replies
+from the applicant and a need
+for interlocutory revisions
+during the examination process.
+Skill Cluster C AB—Task Class 2.1
+Learners have to reexamine
+applications on the basis of
+given search reports and
+communications or votes.
+Skill Cluster BC A —Task Class 2.2
+Learners have to issue
+communications or votes and
+reexamine applications on the
+basis of given search reports.
+Skill Cluster ABC—Task Class 2.3
+Learners have to prepare search
+reports, issue communications or
+votes, and reexamine applications.
+Add additional task classes/skill clusters

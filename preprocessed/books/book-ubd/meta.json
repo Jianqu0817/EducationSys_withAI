@@ -1,0 +1,929 @@
+{
+ "book_id": "book-ubd",
+ "title": "追求理解的教学设计 第二版 (Wiggins & McTighe)",
+ "source_file": "追求理解的教学设计(第二版) (格兰特·威金斯  杰伊·麦克泰格) (z-library.sk, 1lib.sk, z-lib.sk).epub",
+ "format": "epub",
+ "text_layer": true,
+ "chapters": [
+  {
+   "seq": 1,
+   "title": "doc-01",
+   "file": "chapters/ch01_doc-01.txt",
+   "chars": 723
+  },
+  {
+   "seq": 2,
+   "title": "doc-02",
+   "file": "chapters/ch02_doc-02.txt",
+   "chars": 408
+  },
+  {
+   "seq": 3,
+   "title": "序",
+   "file": "chapters/ch03_序.txt",
+   "chars": 1594
+  },
+  {
+   "seq": 4,
+   "title": "译者序",
+   "file": "chapters/ch04_译者序.txt",
+   "chars": 3047
+  },
+  {
+   "seq": 5,
+   "title": "前言",
+   "file": "chapters/ch05_前言.txt",
+   "chars": 3179
+  },
+  {
+   "seq": 6,
+   "title": "致谢",
+   "file": "chapters/ch06_致谢.txt",
+   "chars": 1002
+  },
+  {
+   "seq": 7,
+   "title": "doc-07",
+   "file": "chapters/ch07_doc-07.txt",
+   "chars": 1826
+  },
+  {
+   "seq": 8,
+   "title": "绪论",
+   "file": "chapters/ch08_绪论.txt",
+   "chars": 2275
+  },
+  {
+   "seq": 9,
+   "title": "本书内容",
+   "file": "chapters/ch09_本书内容.txt",
+   "chars": 1355
+  },
+  {
+   "seq": 10,
+   "title": "关键术语",
+   "file": "chapters/ch10_关键术语.txt",
+   "chars": 2062
+  },
+  {
+   "seq": 11,
+   "title": "关于本书可能误解的解释",
+   "file": "chapters/ch11_关于本书可能误解的解释.txt",
+   "chars": 1825
+  },
+  {
+   "seq": 12,
+   "title": "提醒与说明",
+   "file": "chapters/ch12_提醒与说明.txt",
+   "chars": 2166
+  },
+  {
+   "seq": 13,
+   "title": "第一章 逆向设计",
+   "file": "chapters/ch13_第一章 逆向设计.txt",
+   "chars": 1254
+  },
+  {
+   "seq": 14,
+   "title": "为什么“逆向”是最好的",
+   "file": "chapters/ch14_为什么“逆向”是最好的.txt",
+   "chars": 1802
+  },
+  {
+   "seq": 15,
+   "title": "传统设计的两个误区",
+   "file": "chapters/ch15_传统设计的两个误区.txt",
+   "chars": 1725
+  },
+  {
+   "seq": 16,
+   "title": "逆向设计的三个阶段",
+   "file": "chapters/ch16_逆向设计的三个阶段.txt",
+   "chars": 3043
+  },
+  {
+   "seq": 17,
+   "title": "逆向设计模板",
+   "file": "chapters/ch17_逆向设计模板.txt",
+   "chars": 1325
+  },
+  {
+   "seq": 18,
+   "title": "设计标准",
+   "file": "chapters/ch18_设计标准.txt",
+   "chars": 1120
+  },
+  {
+   "seq": 19,
+   "title": "设计工具",
+   "file": "chapters/ch19_设计工具.txt",
+   "chars": 926
+  },
+  {
+   "seq": 20,
+   "title": "鲍勃·詹姆斯的逆向设计实践",
+   "file": "chapters/ch20_鲍勃·詹姆斯的逆向设计实践.txt",
+   "chars": 2617
+  },
+  {
+   "seq": 21,
+   "title": "关于设计过程的几点说明",
+   "file": "chapters/ch21_关于设计过程的几点说明.txt",
+   "chars": 648
+  },
+  {
+   "seq": 22,
+   "title": "预览",
+   "file": "chapters/ch22_预览.txt",
+   "chars": 402
+  },
+  {
+   "seq": 23,
+   "title": "第二章 理解“理解”",
+   "file": "chapters/ch23_第二章 理解“理解”.txt",
+   "chars": 2321
+  },
+  {
+   "seq": 24,
+   "title": "理解作为有意义的推断",
+   "file": "chapters/ch24_理解作为有意义的推断.txt",
+   "chars": 1915
+  },
+  {
+   "seq": 25,
+   "title": "理解的可迁移性",
+   "file": "chapters/ch25_理解的可迁移性.txt",
+   "chars": 3456
+  },
+  {
+   "seq": 26,
+   "title": "理解作为名词",
+   "file": "chapters/ch26_理解作为名词.txt",
+   "chars": 1110
+  },
+  {
+   "seq": 27,
+   "title": "专家盲点",
+   "file": "chapters/ch27_专家盲点.txt",
+   "chars": 1665
+  },
+  {
+   "seq": 28,
+   "title": "理解的证据",
+   "file": "chapters/ch28_理解的证据.txt",
+   "chars": 3966
+  },
+  {
+   "seq": 29,
+   "title": "学生的误解以及我们的感悟",
+   "file": "chapters/ch29_学生的误解以及我们的感悟.txt",
+   "chars": 5316
+  },
+  {
+   "seq": 30,
+   "title": "第三章 明确目标",
+   "file": "chapters/ch30_第三章 明确目标.txt",
+   "chars": 3531
+  },
+  {
+   "seq": 31,
+   "title": "标准制定",
+   "file": "chapters/ch31_标准制定.txt",
+   "chars": 1718
+  },
+  {
+   "seq": 32,
+   "title": "解析标准",
+   "file": "chapters/ch32_解析标准.txt",
+   "chars": 2528
+  },
+  {
+   "seq": 33,
+   "title": "究竟什么是真正的大概念和核心任务？",
+   "file": "chapters/ch33_究竟什么是真正的大概念和核心任务.txt",
+   "chars": 4922
+  },
+  {
+   "seq": 34,
+   "title": "一个确定了优先次序的框架",
+   "file": "chapters/ch34_一个确定了优先次序的框架.txt",
+   "chars": 1291
+  },
+  {
+   "seq": 35,
+   "title": "发现大概念的更多建议",
+   "file": "chapters/ch35_发现大概念的更多建议.txt",
+   "chars": 1941
+  },
+  {
+   "seq": 36,
+   "title": "教师的“新装”",
+   "file": "chapters/ch36_教师的“新装”.txt",
+   "chars": 3114
+  },
+  {
+   "seq": 37,
+   "title": "根据迁移任务制定目标",
+   "file": "chapters/ch37_根据迁移任务制定目标.txt",
+   "chars": 3200
+  },
+  {
+   "seq": 38,
+   "title": "鲍勃·詹姆斯的逆向设计实践",
+   "file": "chapters/ch38_鲍勃·詹姆斯的逆向设计实践.txt",
+   "chars": 649
+  },
+  {
+   "seq": 39,
+   "title": "第四章 理解六侧面",
+   "file": "chapters/ch39_第四章 理解六侧面.txt",
+   "chars": 3147
+  },
+  {
+   "seq": 40,
+   "title": "侧面1：解释",
+   "file": "chapters/ch40_侧面1 解释.txt",
+   "chars": 2796
+  },
+  {
+   "seq": 41,
+   "title": "侧面2：阐明",
+   "file": "chapters/ch41_侧面2 阐明.txt",
+   "chars": 4273
+  },
+  {
+   "seq": 42,
+   "title": "侧面3：应用",
+   "file": "chapters/ch42_侧面3 应用.txt",
+   "chars": 2093
+  },
+  {
+   "seq": 43,
+   "title": "侧面4：洞察",
+   "file": "chapters/ch43_侧面4 洞察.txt",
+   "chars": 2821
+  },
+  {
+   "seq": 44,
+   "title": "侧面5：神入",
+   "file": "chapters/ch44_侧面5 神入.txt",
+   "chars": 2486
+  },
+  {
+   "seq": 45,
+   "title": "侧面6：自知",
+   "file": "chapters/ch45_侧面6 自知.txt",
+   "chars": 2762
+  },
+  {
+   "seq": 46,
+   "title": "理解六侧面对教与学的关键启示",
+   "file": "chapters/ch46_理解六侧面对教与学的关键启示.txt",
+   "chars": 1225
+  },
+  {
+   "seq": 47,
+   "title": "第五章 基本问题：通向理解之门",
+   "file": "chapters/ch47_第五章 基本问题 通向理解之门.txt",
+   "chars": 1359
+  },
+  {
+   "seq": 48,
+   "title": "问题：大概念航标",
+   "file": "chapters/ch48_问题 大概念航标.txt",
+   "chars": 789
+  },
+  {
+   "seq": 49,
+   "title": "是什么使一个问题成为基本问题？",
+   "file": "chapters/ch49_是什么使一个问题成为基本问题.txt",
+   "chars": 4844
+  },
+  {
+   "seq": 50,
+   "title": "技能领域的基本问题",
+   "file": "chapters/ch50_技能领域的基本问题.txt",
+   "chars": 1159
+  },
+  {
+   "seq": 51,
+   "title": "专题性与综合性的基本问题",
+   "file": "chapters/ch51_专题性与综合性的基本问题.txt",
+   "chars": 1270
+  },
+  {
+   "seq": 52,
+   "title": "对基本问题更细致的研究",
+   "file": "chapters/ch52_对基本问题更细致的研究.txt",
+   "chars": 1148
+  },
+  {
+   "seq": 53,
+   "title": "基本问题：强调多元",
+   "file": "chapters/ch53_基本问题 强调多元.txt",
+   "chars": 633
+  },
+  {
+   "seq": 54,
+   "title": "提出基本问题的技巧",
+   "file": "chapters/ch54_提出基本问题的技巧.txt",
+   "chars": 1918
+  },
+  {
+   "seq": 55,
+   "title": "使用基本问题的技巧",
+   "file": "chapters/ch55_使用基本问题的技巧.txt",
+   "chars": 632
+  },
+  {
+   "seq": 56,
+   "title": "围绕开放问题架构工作的重要性",
+   "file": "chapters/ch56_围绕开放问题架构工作的重要性.txt",
+   "chars": 2918
+  },
+  {
+   "seq": 57,
+   "title": "鲍勃·詹姆斯的逆向设计实践",
+   "file": "chapters/ch57_鲍勃·詹姆斯的逆向设计实践.txt",
+   "chars": 856
+  },
+  {
+   "seq": 58,
+   "title": "第六章 架构理解",
+   "file": "chapters/ch58_第六章 架构理解.txt",
+   "chars": 605
+  },
+  {
+   "seq": 59,
+   "title": "辨别理解的特征",
+   "file": "chapters/ch59_辨别理解的特征.txt",
+   "chars": 1112
+  },
+  {
+   "seq": 60,
+   "title": "界定理解",
+   "file": "chapters/ch60_界定理解.txt",
+   "chars": 1375
+  },
+  {
+   "seq": 61,
+   "title": "主题性理解和综合性理解",
+   "file": "chapters/ch61_主题性理解和综合性理解.txt",
+   "chars": 826
+  },
+  {
+   "seq": 62,
+   "title": "理解与事实性知识",
+   "file": "chapters/ch62_理解与事实性知识.txt",
+   "chars": 810
+  },
+  {
+   "seq": 63,
+   "title": "对技能的理解",
+   "file": "chapters/ch63_对技能的理解.txt",
+   "chars": 781
+  },
+  {
+   "seq": 64,
+   "title": "内容标准和理解",
+   "file": "chapters/ch64_内容标准和理解.txt",
+   "chars": 1281
+  },
+  {
+   "seq": 65,
+   "title": "确定和架构理解的技巧",
+   "file": "chapters/ch65_确定和架构理解的技巧.txt",
+   "chars": 1126
+  },
+  {
+   "seq": 66,
+   "title": "理解和发展的问题",
+   "file": "chapters/ch66_理解和发展的问题.txt",
+   "chars": 2450
+  },
+  {
+   "seq": 67,
+   "title": "回顾勾股定理",
+   "file": "chapters/ch67_回顾勾股定理.txt",
+   "chars": 1037
+  },
+  {
+   "seq": 68,
+   "title": "理解作为目标",
+   "file": "chapters/ch68_理解作为目标.txt",
+   "chars": 966
+  },
+  {
+   "seq": 69,
+   "title": "对可预料误解的认知",
+   "file": "chapters/ch69_对可预料误解的认知.txt",
+   "chars": 632
+  },
+  {
+   "seq": 70,
+   "title": "要认识到可能不只有一种理解",
+   "file": "chapters/ch70_要认识到可能不只有一种理解.txt",
+   "chars": 414
+  },
+  {
+   "seq": 71,
+   "title": "理解的不可靠性和多元化",
+   "file": "chapters/ch71_理解的不可靠性和多元化.txt",
+   "chars": 1222
+  },
+  {
+   "seq": 72,
+   "title": "鲍勃·詹姆斯的逆向设计实践",
+   "file": "chapters/ch72_鲍勃·詹姆斯的逆向设计实践.txt",
+   "chars": 655
+  },
+  {
+   "seq": 73,
+   "title": "总结",
+   "file": "chapters/ch73_总结.txt",
+   "chars": 400
+  },
+  {
+   "seq": 74,
+   "title": "第七章 像评估员一样思考",
+   "file": "chapters/ch74_第七章 像评估员一样思考.txt",
+   "chars": 1810
+  },
+  {
+   "seq": 75,
+   "title": "三个基础性问题",
+   "file": "chapters/ch75_三个基础性问题.txt",
+   "chars": 483
+  },
+  {
+   "seq": 76,
+   "title": "一个非自然的过程",
+   "file": "chapters/ch76_一个非自然的过程.txt",
+   "chars": 631
+  },
+  {
+   "seq": 77,
+   "title": "从“快照”到“剪贴簿”",
+   "file": "chapters/ch77_从“快照”到“剪贴簿”.txt",
+   "chars": 523
+  },
+  {
+   "seq": 78,
+   "title": "真实表现——必要而非虚饰",
+   "file": "chapters/ch78_真实表现——必要而非虚饰.txt",
+   "chars": 1464
+  },
+  {
+   "seq": 79,
+   "title": "围绕问题而不只是围绕练习进行设计",
+   "file": "chapters/ch79_围绕问题而不只是围绕练习进行设计.txt",
+   "chars": 1682
+  },
+  {
+   "seq": 80,
+   "title": "使用GRASPS架构表现性任务",
+   "file": "chapters/ch80_使用GRASPS架构表现性任务.txt",
+   "chars": 979
+  },
+  {
+   "seq": 81,
+   "title": "表现性任务的教学片断",
+   "file": "chapters/ch81_表现性任务的教学片断.txt",
+   "chars": 1218
+  },
+  {
+   "seq": 82,
+   "title": "使用理解六侧面作为评估蓝图",
+   "file": "chapters/ch82_使用理解六侧面作为评估蓝图.txt",
+   "chars": 3498
+  },
+  {
+   "seq": 83,
+   "title": "为评估使用基本问题",
+   "file": "chapters/ch83_为评估使用基本问题.txt",
+   "chars": 381
+  },
+  {
+   "seq": 84,
+   "title": "围绕证据进行",
+   "file": "chapters/ch84_围绕证据进行.txt",
+   "chars": 1186
+  },
+  {
+   "seq": 85,
+   "title": "鲍勃·詹姆斯的逆向设计实践",
+   "file": "chapters/ch85_鲍勃·詹姆斯的逆向设计实践.txt",
+   "chars": 713
+  },
+  {
+   "seq": 86,
+   "title": "第八章 指标和效度",
+   "file": "chapters/ch86_第八章 指标和效度.txt",
+   "chars": 576
+  },
+  {
+   "seq": 87,
+   "title": "对指标的需求",
+   "file": "chapters/ch87_对指标的需求.txt",
+   "chars": 755
+  },
+  {
+   "seq": 88,
+   "title": "从指标到量规",
+   "file": "chapters/ch88_从指标到量规.txt",
+   "chars": 947
+  },
+  {
+   "seq": 89,
+   "title": "用量规评估理解",
+   "file": "chapters/ch89_用量规评估理解.txt",
+   "chars": 1183
+  },
+  {
+   "seq": 90,
+   "title": "基于指标和量规进行逆向设计",
+   "file": "chapters/ch90_基于指标和量规进行逆向设计.txt",
+   "chars": 584
+  },
+  {
+   "seq": 91,
+   "title": "侧面和指标",
+   "file": "chapters/ch91_侧面和指标.txt",
+   "chars": 1835
+  },
+  {
+   "seq": 92,
+   "title": "根据学生工作来设计和完善量规",
+   "file": "chapters/ch92_根据学生工作来设计和完善量规.txt",
+   "chars": 1055
+  },
+  {
+   "seq": 93,
+   "title": "效度的挑战",
+   "file": "chapters/ch93_效度的挑战.txt",
+   "chars": 3150
+  },
+  {
+   "seq": 94,
+   "title": "逆向设计中的效度自评",
+   "file": "chapters/ch94_逆向设计中的效度自评.txt",
+   "chars": 1018
+  },
+  {
+   "seq": 95,
+   "title": "信度：对评估模式的信心",
+   "file": "chapters/ch95_信度 对评估模式的信心.txt",
+   "chars": 694
+  },
+  {
+   "seq": 96,
+   "title": "通用指导原则",
+   "file": "chapters/ch96_通用指导原则.txt",
+   "chars": 1089
+  },
+  {
+   "seq": 97,
+   "title": "第九章 设计学习",
+   "file": "chapters/ch97_第九章 设计学习.txt",
+   "chars": 1643
+  },
+  {
+   "seq": 98,
+   "title": "最佳设计兼具吸引力与有效性",
+   "file": "chapters/ch98_最佳设计兼具吸引力与有效性.txt",
+   "chars": 1557
+  },
+  {
+   "seq": 99,
+   "title": "最佳设计的特点",
+   "file": "chapters/ch99_最佳设计的特点.txt",
+   "chars": 819
+  },
+  {
+   "seq": 100,
+   "title": "教学计划中的WHERETO要素",
+   "file": "chapters/ch100_教学计划中的WHERETO要素.txt",
+   "chars": 336
+  },
+  {
+   "seq": 101,
+   "title": "W——学习方向（Where）和原因（Why）",
+   "file": "chapters/ch101_W——学习方向(Where)和原因(Why).txt",
+   "chars": 3473
+  },
+  {
+   "seq": 102,
+   "title": "H——吸引（Hook）和保持（Hold）",
+   "file": "chapters/ch102_H——吸引(Hook)和保持(Hold).txt",
+   "chars": 6421
+  },
+  {
+   "seq": 103,
+   "title": "E——探索（Explore）和体验（Experience），准备（Equip）和使能（Enable）",
+   "file": "chapters/ch103_E——探索(Explore)和体验(Experience),准备(Equip)和使能(Enabl.txt",
+   "chars": 3639
+  },
+  {
+   "seq": 104,
+   "title": "R——反思（Reflect），重新考虑（Rethink）与修改（Revise）",
+   "file": "chapters/ch104_R——反思(Reflect),重新考虑(Rethink)与修改(Revise).txt",
+   "chars": 2245
+  },
+  {
+   "seq": 105,
+   "title": "E——评价（Evaluate）工作及进展",
+   "file": "chapters/ch105_E——评价(Evaluate)工作及进展.txt",
+   "chars": 2278
+  },
+  {
+   "seq": 106,
+   "title": "T——量身定制（Tailor）",
+   "file": "chapters/ch106_T——量身定制(Tailor).txt",
+   "chars": 1842
+  },
+  {
+   "seq": 107,
+   "title": "O——为最佳效果而组织（Organize）",
+   "file": "chapters/ch107_O——为最佳效果而组织(Organize).txt",
+   "chars": 2024
+  },
+  {
+   "seq": 108,
+   "title": "将设计元素有效整合的技巧",
+   "file": "chapters/ch108_将设计元素有效整合的技巧.txt",
+   "chars": 1678
+  },
+  {
+   "seq": 109,
+   "title": "鲍勃·詹姆斯的逆向设计实践",
+   "file": "chapters/ch109_鲍勃·詹姆斯的逆向设计实践.txt",
+   "chars": 1777
+  },
+  {
+   "seq": 110,
+   "title": "第十章 为理解而教",
+   "file": "chapters/ch110_第十章 为理解而教.txt",
+   "chars": 882
+  },
+  {
+   "seq": 111,
+   "title": "灌输与揭示",
+   "file": "chapters/ch111_灌输与揭示.txt",
+   "chars": 2456
+  },
+  {
+   "seq": 112,
+   "title": "教材和为理解而教",
+   "file": "chapters/ch112_教材和为理解而教.txt",
+   "chars": 2091
+  },
+  {
+   "seq": 113,
+   "title": "教师的主要作用：设计正确的体验",
+   "file": "chapters/ch113_教师的主要作用 设计正确的体验.txt",
+   "chars": 2630
+  },
+  {
+   "seq": 114,
+   "title": "揭示：深入主题的过程和论证",
+   "file": "chapters/ch114_揭示 深入主题的过程和论证.txt",
+   "chars": 4359
+  },
+  {
+   "seq": 115,
+   "title": "突破过度简化：质疑过去和现在的理解",
+   "file": "chapters/ch115_突破过度简化 质疑过去和现在的理解.txt",
+   "chars": 755
+  },
+  {
+   "seq": 116,
+   "title": "对教学时间和方式进行更多有目的的思考",
+   "file": "chapters/ch116_对教学时间和方式进行更多有目的的思考.txt",
+   "chars": 991
+  },
+  {
+   "seq": 117,
+   "title": "回到营养单元",
+   "file": "chapters/ch117_回到营养单元.txt",
+   "chars": 680
+  },
+  {
+   "seq": 118,
+   "title": "谨防习惯和舒适引发的自我欺骗",
+   "file": "chapters/ch118_谨防习惯和舒适引发的自我欺骗.txt",
+   "chars": 1545
+  },
+  {
+   "seq": 119,
+   "title": "将教学类型与内容类型相关联",
+   "file": "chapters/ch119_将教学类型与内容类型相关联.txt",
+   "chars": 927
+  },
+  {
+   "seq": 120,
+   "title": "时机就是一切",
+   "file": "chapters/ch120_时机就是一切.txt",
+   "chars": 1529
+  },
+  {
+   "seq": 121,
+   "title": "需要更多的形成性评估",
+   "file": "chapters/ch121_需要更多的形成性评估.txt",
+   "chars": 1325
+  },
+  {
+   "seq": 122,
+   "title": "理解以及知识与技能的应用",
+   "file": "chapters/ch122_理解以及知识与技能的应用.txt",
+   "chars": 2835
+  },
+  {
+   "seq": 123,
+   "title": "鲍勃·詹姆斯的逆向设计实践",
+   "file": "chapters/ch123_鲍勃·詹姆斯的逆向设计实践.txt",
+   "chars": 581
+  },
+  {
+   "seq": 124,
+   "title": "第十一章 设计过程",
+   "file": "chapters/ch124_第十一章 设计过程.txt",
+   "chars": 2192
+  },
+  {
+   "seq": 125,
+   "title": "设计入门",
+   "file": "chapters/ch125_设计入门.txt",
+   "chars": 1443
+  },
+  {
+   "seq": 126,
+   "title": "修订已有设计",
+   "file": "chapters/ch126_修订已有设计.txt",
+   "chars": 2018
+  },
+  {
+   "seq": 127,
+   "title": "标准，而非“菜谱”",
+   "file": "chapters/ch127_标准,而非“菜谱”.txt",
+   "chars": 984
+  },
+  {
+   "seq": 128,
+   "title": "设计中不可避免的困境",
+   "file": "chapters/ch128_设计中不可避免的困境.txt",
+   "chars": 2698
+  },
+  {
+   "seq": 129,
+   "title": "解决困境的拙见",
+   "file": "chapters/ch129_解决困境的拙见.txt",
+   "chars": 1726
+  },
+  {
+   "seq": 130,
+   "title": "调整",
+   "file": "chapters/ch130_调整.txt",
+   "chars": 606
+  },
+  {
+   "seq": 131,
+   "title": "第十二章 宏观设计：将UbD作为课程框架",
+   "file": "chapters/ch131_第十二章 宏观设计 将UbD作为课程框架.txt",
+   "chars": 749
+  },
+  {
+   "seq": 132,
+   "title": "多大算大？",
+   "file": "chapters/ch132_多大算大.txt",
+   "chars": 383
+  },
+  {
+   "seq": 133,
+   "title": "将基本问题作为课程和学科的基础",
+   "file": "chapters/ch133_将基本问题作为课程和学科的基础.txt",
+   "chars": 2128
+  },
+  {
+   "seq": 134,
+   "title": "跨学科的问题",
+   "file": "chapters/ch134_跨学科的问题.txt",
+   "chars": 1021
+  },
+  {
+   "seq": 135,
+   "title": "围绕表现性任务制定课程框架",
+   "file": "chapters/ch135_围绕表现性任务制定课程框架.txt",
+   "chars": 2103
+  },
+  {
+   "seq": 136,
+   "title": "从任务到量规",
+   "file": "chapters/ch136_从任务到量规.txt",
+   "chars": 4361
+  },
+  {
+   "seq": 137,
+   "title": "为了理解将“范围和序列”用于课程",
+   "file": "chapters/ch137_为了理解将“范围和序列”用于课程.txt",
+   "chars": 1954
+  },
+  {
+   "seq": 138,
+   "title": "内容的逻辑VS理解内容的逻辑",
+   "file": "chapters/ch138_内容的逻辑VS理解内容的逻辑.txt",
+   "chars": 2051
+  },
+  {
+   "seq": 139,
+   "title": "重新思考范围及序列",
+   "file": "chapters/ch139_重新思考范围及序列.txt",
+   "chars": 1018
+  },
+  {
+   "seq": 140,
+   "title": "激发兴趣与反思、再反思",
+   "file": "chapters/ch140_激发兴趣与反思、再反思.txt",
+   "chars": 1146
+  },
+  {
+   "seq": 141,
+   "title": "螺旋式课程",
+   "file": "chapters/ch141_螺旋式课程.txt",
+   "chars": 3695
+  },
+  {
+   "seq": 142,
+   "title": "更好的课程大纲",
+   "file": "chapters/ch142_更好的课程大纲.txt",
+   "chars": 1229
+  },
+  {
+   "seq": 143,
+   "title": "第十三章 “虽然如此，但是……”",
+   "file": "chapters/ch143_第十三章 “虽然如此,但是......”.txt",
+   "chars": 892
+  },
+  {
+   "seq": 144,
+   "title": "错误观念1：“虽然如此，但是……我们不得不为了应试而教。”",
+   "file": "chapters/ch144_错误观念1 “虽然如此,但是......我们不得不为了应试而教。”.txt",
+   "chars": 6008
+  },
+  {
+   "seq": 145,
+   "title": "错误观念2：“虽然如此，但是……我们有太多内容要讲。”",
+   "file": "chapters/ch145_错误观念2 “虽然如此,但是......我们有太多内容要讲。”.txt",
+   "chars": 6287
+  },
+  {
+   "seq": 146,
+   "title": "错误观念3：“虽然如此，但是……这项工作太难，而且我也没时间。”",
+   "file": "chapters/ch146_错误观念3 “虽然如此,但是......这项工作太难,而且我也没时间。”.txt",
+   "chars": 5329
+  },
+  {
+   "seq": 147,
+   "title": "结论",
+   "file": "chapters/ch147_结论.txt",
+   "chars": 823
+  },
+  {
+   "seq": 148,
+   "title": "后记：开始行动吧",
+   "file": "chapters/ch148_后记 开始行动吧.txt",
+   "chars": 1207
+  },
+  {
+   "seq": 149,
+   "title": "通过合作提高成效",
+   "file": "chapters/ch149_通过合作提高成效.txt",
+   "chars": 1083
+  },
+  {
+   "seq": 150,
+   "title": "附录：6页模板范例",
+   "file": "chapters/ch150_附录 6页模板范例.txt",
+   "chars": 1726
+  },
+  {
+   "seq": 151,
+   "title": "术语表",
+   "file": "chapters/ch151_术语表.txt",
+   "chars": 20541
+  },
+  {
+   "seq": 152,
+   "title": "参考资料",
+   "file": "chapters/ch152_参考资料.txt",
+   "chars": 37802
+  },
+  {
+   "seq": 153,
+   "title": "作者简介",
+   "file": "chapters/ch153_作者简介.txt",
+   "chars": 2312
+  }
+ ],
+ "total_chars": 332075,
+ "status": "OK"
+}

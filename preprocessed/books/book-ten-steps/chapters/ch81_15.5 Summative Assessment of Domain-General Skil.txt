@@ -1,0 +1,116 @@
+Programs of Assessment  309
+curriculum, the situation might be that students do well in communication
+skills courses and assessments in school but are not able to properly com-
+municate with patients or clients when they have to combine it with other
+tasks during internships.
+Third, with regard to variability, a disconcerting finding is that a learner’s
+performance on only one assessment task is a very poor predictor of his or
+her performance on another similar assessment task. This is called the ‘content
+specificity’ problem, which has been shown to be the dominant source of
+unreliability of OSCEs (Petrusa, 2002). The original motivation of imple-
+menting OSCEs, namely to increase reliability of the assessment by objec-
+tifying and standardizing (the O and the S in the acronym) the assessment,
+thus did not pan out. To increase the reliability of the assessments, one should
+increase variability, thus assessing a range of tasks differing from each other on
+all dimensions on which real-life tasks also differ from each other. Think of
+examining the abdomen and, if applicable, simultaneously explaining what
+you are doing (stations 1 and 2) to a newborn, a baby, a toddler, an adolescent,
+an elderly person, a pregnant woman, someone with an edema, and so forth.
+Like variability of practice in a set of learning tasks is needed to develop com-
+petence, variability in a set of assessment tasks is needed to reliably measure
+this competence. In more simplistic terms, ‘one measure is no measure,’ and
+we should always be extremely careful with single-point assessments—not
+only because they are unreliable but also because learners will quickly learn
+about the assessments and start to memorize checklists, making the assess-
+ments trivial (Van Luijk, van der Vleuten, & van Schelven, 1990). Needless to
+say, the three problems connected with assessing nonrecurrent part-tasks (as
+opposed to to-be-automated recurrent ones) are solved in a whole-task cur-
+riculum in which the unsupported/unguided learning tasks in a development
+portfolio as described in Step 2 can be used for summative assessment.
+15.5 
+Summative Assessment of
+Domain-General Skills
+Finally, a program of assessment should also assess any domain-general skills
+that are purposefully taught in the educational program. In the Ten Steps,
+this may relate to task-selection skills, information literacy skills, deliberate
+practice skills, or other 21st-century skills (see the previous chapter). Let
+us assume that an educational program based on the Ten Steps implements
+individualized learning trajectories for learners and applies second-order
+scaffolding to teach learners how to select their own learning tasks. Two
+critical domain-general constituent skills to be taught and assessed are then
+‘self-assessing performance’ and ‘determining desired complexity and avail-
+able support/guidance of next tasks’ (Kostons, van Gog, & Paas, 2012). In
+coaching meetings, a development portfolio (like STEPP for student hair-
+stylists in Figure  5.6) can then be used to help learners reflect on their
+
+310  Programs of Assessment
+performance and their progress, to formulate points of improvement, and to
+plan future learning tasks. The same development portfolio can also be used
+for summative assessment of both domain-specific skills and task-selection
+skills when it contains:
+•
+Assessments of domain-specific hairstyling tasks. For summative assess-
+ment, these should be unsupported/unguided hairstyling tasks, assessed
+by a teacher or workplace supervisor on standards related to ‘washing &
+shampooing,’ ‘haircutting,’ ‘communicating with the client,’ and so forth.
+•
+Assessments of domain-general task-selection tasks. For summative assess-
+ment, these should be unsupported/unguided tasks to select hairstyling
+tasks for improving overall hairstyling performance. The quality of the
+learner’s self-assessments (‘self-assessing performance’) can be assessed
+as the discrepancy between self-assessments and assessments made by
+teachers or workplace supervisors. The quality of the learner’s task selec-
+tions (‘determining desired complexity and available support/guid-
+ance of next tasks’) can be assessed as the discrepancy between actually
+selected tasks and ‘ideal’ selections, as can be computed with, for exam-
+ple, the protocol portfolio scoring.
+In the previous chapter, we explained that the development of a training
+blueprint for domain-general skills follows exactly the same steps as the
+development of a training blueprint for domain-specific skills. The primary
+blueprint for training the domain-specific skill and the secondary blueprint(s)
+for training the domain-general skill(s) can then be intertwined in one com-
+bined blueprint (refer back to Table 14.3), which is the basis for an educa-
+tional program in which the learner develops both the domain-specific and
+the domain-general skills. As illustrated in the hairstyling example, the same
+‘intertwined approach’ can be followed for the development of assessment
+instruments. However, recursivity is a requirement to both teaching and assess-
+ing domain-general skills—meaning that designing an educational program
+for teaching/assessing domain-general skills is only possible on the basis of
+an educational program for teaching/assessing domain-specific skills that is
+designed in such a way that it enables performance of the domain-general
+skills (i.e. one is ‘nested’ in the other). Simply said: We can only teach/assess
+task-selection skills in a program offering learners the opportunity to select
+their own learning tasks; we can only teach/assess information literacy skills
+in a program asking learners to search for their own learning resources; we
+can only teach/assess creativity skills in a program requiring learners to be
+creative when performing learning tasks; and so forth.
+If the criterion of recursivity is met, the development of full-fledged
+assessment instruments for domain-general skills should be conducted in
+the same way as it is for domain-specific skills (i.e., according to Step 2).
+Thus, it starts with drawing up a skill hierarchy, then performance objectives
+including standards are formulated for all constituent skills in this hierarchy,
+
+Programs of Assessment  311
+and finally scoring rubrics are developed for assessing performance on all
+its relevant aspects. Figure 15.5 depicts a skill hierarchy for the information
+literacy skills in resource-based learning, as discussed in the previous chap-
+ter. When this skill hierarchy is used for the development of an assessment
+instrument for information literacy skills, standards and scoring rubrics will
+thus relate to all the different constituent skills in this hierarchy. Finally, a
+development portfolio can be constructed to monitor the development of
+information literacy skills across learning tasks, and this portfolio can be
+intertwined with the portfolio assessing performance and progress on the
+domain-specific learning tasks.
+Due to the recursivity involved, this chapter must end where it began:
+The Ten Steps assumes that when learners demonstrate that they are able to
+carry out domain-general tasks (task selection, information literacy, deliber-
+ate practice, teamwork, etc.) in a way that meets all of the standards, they
+must also have mastered the underlying—supportive and procedural—­
+knowledge and routine skills. Thus, for both domain-specific and domain-
+general skills, performance-based whole-task assessment is the only type of
+assessment that is an integral and required part of the Ten Steps. There might,
+however, for the domain-general skills, also be reasons for assessing learners
+Figure 15.5 
+Skill hierarchy for information literacy skills in resource-based learn-
+ing, which can serve as the basis for the development of an assess-
+ment instrument (Brand-Gruwel, Wopereis, & Vermetten, 2005).

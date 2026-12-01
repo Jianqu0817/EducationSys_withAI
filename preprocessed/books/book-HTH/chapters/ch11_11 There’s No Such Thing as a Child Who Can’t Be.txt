@@ -1,0 +1,604 @@
+11   There’s No Such Thing as Can’t Be Taught
+117
+DOI: 10.4324/9781003228165-14
+SIEGFRIED ENGELMANN ON DIRECT INSTRUCTION
+THERE’S NO SUCH THING
+AS A CHILD WHO CAN’T BE
+TAUGHT
+11
+1
+2
+3
+4
+
+118
+3
+Teaching Techniques
+11
+THERE’S NO SUCH THING
+AS A CHILD WHO CAN’T
+BE TAUGHT
+BOOK:
+Direct Instruction
+1
+QUOTE
+“The students [would] increase their self-esteem and self-
+confidence through their academic achievement, providing
+motivation for subsequent tasks.” 
+2
+Why You Should Read This Book
+We perhaps can conjure an idea of what we think a scientist at NASA
+does to get a rocket into space, or the things an archaeologist does when
+excavating an ancient settlement – but do we really know? Could we
+speak to the details? I think we would all agree that the answer to that is
+“No” – so why is it the case that people think that they have an intuitive
+sense of what “goes into” teaching? Even within the teaching profession,
+there exists another misconception from afar: that people think they
+know what goes into something like Direct Instruction. In the absence
+of the facts, people fill in the blanks about a drill and kill, chalk and talk
+approach where the teacher is there to talk and students are there to
+listen etc.
+Siegfried Engelmann’s Direct Instruction (DI) is both a theory of and
+a design model for instruction based on two premises or assumptions,
+namely “that learners perceive qualities, and that they generalize upon
+the basis of sameness of qualities” (Engelmann & Carnine, 1991, preface).
+The point of examining his work here is (1) to set the record straight
+about what DI is (and isn’t) and (2) to learn from the wisdom of his work.
+1
+ENGELMANN, S. (1980). DIRECT INSTRUCTION. EDUCATIONAL TECHNOLOGY PUBLICATIONS.
+REPUBLISHED WITH PERMISSION OF EDUCATIONAL TECHNOLOGY PUBLICATIONS, INC.
+2
+MAGLIARO, S. G., LOCKEE, B. B., & BURTON, J. K. (2005) DIRECT INSTRUCTION REVISITED: A KEY MODEL
+FOR INSTRUCTIONAL TECHNOLOGY. EDUCATIONAL TECHNOLOGY RESEARCH & DEVELOPMENT, 53(4),
+41–55.
+
+119
+11   There’s No Such Thing as Can’t Be Taught
+Abstract of the Book
+The Direct Instruction approach begins with the question, “What is the
+most efficient way to teach each skill?” not with the question, “How do
+children typically learn each skill?”
+The learner is assumed to act in a perfectly reasonable way, which
+means that the learner will always derive an interpretation that is
+consistent with the presentation the learner receives. If the presentation
+of examples is consistent with more than one interpretation, the learner
+will derive one of these interpretations – not necessarily the one the
+teacher wishes. Conversely, the presentation that is consistent with
+only one interpretation will work with virtually all learners who have
+necessary preskills.
+Complex routines for solving problems are constructed so the same
+routine works for all problems of a given type. The steps that lead to
+the outcome are made functional and overt. The teacher now has the
+opportunity to provide precise feedback.
+The Book
+One thing we need to realise here is that DI isn’t a theory of learning,
+but rather a theory of instruction. A theory of learning deals with
+how people learn, regardless of the instruction used
+3 (e.g., Sweller’s
+Cognitive Load Theory, Reigeluth’s Elaboration Theory, Paivio’s Dual
+Coding Theory . . . all discussed in HLH). A theory of instruction, on the
+other hand, deals with the form of the instruction itself, implying or
+even advocating there’s a “best way” to provide effective and efficient
+instruction (e.g., Biggs’ Constructive Alignment Theory (Chapter 7)
+or Merrill’s First Principles of Instruction/Van Merriënboer’s Four
+Component Instructional Design Theory (Chapter 8 of this book).
+3
+THIS DOESN’T MEAN THAT THERE ISN’T AN INTERPLAY BETWEEN THEM OR THAT A LEARNING
+THEORY DOESN’T SUGGEST A CERTAIN INSTRUCTIONAL DESIGN, BUT RATHER THAT A THEORY
+OF LEARNING IS JUST ABOUT HOW WE LEARN.
+Theory of learning
+Theory of
+instruction
+Direct Instruction (DI), referred to as “capital or uppercase
+DI”, is an explicit, carefully sequenced, and scripted model of
+instruction as prescribed by Engelmann. It’s a collection of
+formal, highly scripted, and formatted curricula in the form of
+lessons, textbooks, and sequencing.
+(Continued)
+
+120
+3
+Teaching Techniques
+Siegfried Engelmann is the scientist and educator known for
+“inventing” (DI), a technique and a theory he described as an efficient
+and effective way to teach any skill. It’s important to note here that when
+speaking of Engelmann’s theory or model, we use capital letters.
+While the first DI programs were about teaching basic reading,
+writing, and mathematics skills, “Direct Instruction applies to nearly all
+instructional problems, from the teaching of very unfamiliar behaviors
+to a [child with a learning disability]
+4 to turning on older students
+who are not easy to motivate. It applies to the teaching of college
+level skills and to the teaching of subjects not taught well through
+traditional approaches – reading, spelling, arithmetic, and the sciences”
+(Engelmann, 1980, p. 3).
+The philosophy underlying DI is a very positive one. He believed that:
+
+Q There’s no such thing as a child who can’t be taught.
+
+Q Taught properly, every child can learn well and attain a positive
+self-image.
+
+Q With suitable training and instructional materials, all teachers can
+succeed.
+
+Q Low performers/disadvantaged learners need to be taught at a faster
+pace than what’s normally the case as only then can they catch up to
+their peers.
+
+Q Instruction must be carefully planned and controlled to avoid
+learners misinterpreting what’s being taught and to benefit from the
+“reinforcing effect of instruction”.
+Central to DI is unambiguous communication with students and
+that the basis for a theory of instruction is “making the communication
+faultless and then observing the performance of the learner”.
+4
+ENGELMAAN, IN 1980, ACTUALLY USED THE TERM “HANDICAPPED YOUNGSTER”.
+DI versus di
+Philosophy
+underlying DI
+For mastery, new
+instruction reinforces
+what has already
+been learnt
+Unambiguous
+communication
+direct instruction (di), also referred to as “small or lowercase
+di”, is a term that Barak Rosenshine, based upon his own
+teacher effectiveness studies (see Chapters 4 and 5 about
+teacher effectiveness) gave to a set of variables found to be
+significantly related to student achievement. It is an instruction
+strategy, not a curriculum. In his original work, he referred to
+it as “explicit instruction” (see Chapter 12).
+(Continued)
+
+121
+11   There’s No Such Thing as Can’t Be Taught
+(Engelmann & Carnine, 1991, p. 3). To this end, he arrived at seven
+communication conventions for instruction, namely:
+1. Instructional presentations must be clearly and concisely scripted
+to assure that the same wording is used for similar tasks. This is
+required, as he and we already stated, for “learners [to] perceive quali­
+ties, and . . . generalize upon the basis of sameness of qualities”.
+2. The pace of instruction should be rapid for better student attention
+and higher student performance.
+3. The teacher should present many tasks to the group, with the chil­
+dren responding together at the same time (in unison).
+4. The teacher should use clear and unequivocal signals to let the group
+know exactly when they should respond to make sure that it’s not only
+a few students who initiate the response and others who simply copy it.
+5. After group tasks, the teacher should give individual turns so as to
+gather information about each individual student.
+6. Learning isn’t errorless. Each instructional programme should antic­
+ipate and specify the precise steps that need to be made in correcting
+the more common errors.
+7. Learners will enjoy the material and work on it better and more dili­
+gently if they’re reinforced for good performance and hard work via
+“praise and challenges, exhortations, and expressed amazement over
+the performance of the student” (p. 13).
+Engelmann’s first DI model came in collaboration with Carl Bereiter
+(Bereiter & Engelmann, 1966) which in itself is rather strange. Carl
+Bereiter had made his mark as strong proponent of knowledge building,
+a constructivist approach to learning, which he developed with Marlene
+Scardamalia (Computer Supported Intentional Learning Environment
+[CSILE] which begat Knowledge Forum®). Engelmann’s approach to
+instruction, in contrast, is firmly rooted in behaviourism. Their 1966
+model involves a 3‑stage process with continuous assessment playing a
+role in each stage. Stage 1 introduces the new, to be learnt, content based
+on previously mastered knowledge and skills: that is, refreshing what
+has previously been learnt. Stage 2 is the presentation of the lesson;
+that is what is to be learnt. This is a fast-paced, scripted explanation or
+demonstration designed to elicit only one interpretation of the concept
+which is “reinforced with appropriate examples and nonexamples”
+(Magliaro et al., 2005, p. 46). Stage 3 is lots of practice with immediate
+feedback. The practice begins as a completely teacher-directed activity
+requiring the whole class to respond in unison to rapid-fire scripted
+questioning by the teacher. These group-based interactions allow the
+teacher to determine how well the students are grasping the targeted
+content and to correct any misconceptions that may arise. When the
+7 communication
+conventions
+3‑stage process
+with continuous
+assessment
+
+122
+3
+Teaching Techniques
+teacher is confident that the newly learnt facts, concepts, and skills have
+been mastered, the teacher-controlled practice is replaced by independent
+practice with the teacher closely monitoring so as to determine that the
+acquired facts, concepts, and skills are properly applied. This has remained
+the basis of all of Engelmann’s iterations of DI that have followed.
+For Engelmann (1980), DI requires “a careful analysis of the skill to be
+taught, a careful analysis of the learner, and very careful execution of the
+presentation that is designed to ‘teach’ or to establish the new behavior”
+(p. 4) and as such requires a lot of work. In that book he notes that, in the
+DI model, the lessons and tasks were (almost) completely scripted for two
+reasons. The first was to control “every controllable variable that, affects
+the learner’s performance” (p. 4). The second was, as Magliaro et al.
+(2005) write, to free the teacher to focus on the following:
+
+Q Presenting information and communicating with students.
+
+Q Determining the prerequisite skills and capabilities students need to
+carry out the targeted task.
+
+Q Identifying potential problems students might have (via task analysis).
+
+Q Understanding how students learn by identifying examples of learner
+success and the strategies they use when successful.
+
+Q Learning how to construct well-designed tasks.
+Noteworthy here is that key to Engelmann’s DI was his conviction that
+students “would increase their self-esteem and self-confidence through
+their academic achievement, providing motivation for subsequent tasks”
+(Magliaro et al., 2005, p. 45).
+Oliver Caviglioli summarises nine key features of DI in Figure 11.1.
+Does DI Work?
+We could go on and on about DI, but the question is actually “does it
+work?”. For this we refer the reader to Project Follow Through, initiated in
+the U.S. in 1967 and which lasted ten years. It was set up to determine the
+best way of teaching at-risk children from kindergarten through grade 3
+(i.e., children at or around the 20th percentile), often in the poorest areas.
+Originally intended to reach 200,000 children in 178 communities,
+comparing 22 different models of instruction clustered in three types of
+approaches. The first cluster – Basic-Skills Models – included, amongst
+others, Engelmann’s DI. The approaches focused on the acquisition of
+basic knowledge and skills in language and numeracy and assumed that
+higher-order thinking, problem-solving skills, and self-esteem would
+arise from mastery of component skills. It was basically a bottom-up
+approach to learning. The second cluster – Cognitive-Conceptual Models –
+emphasised developing higher-order cognitive skills. This was more a
+Task analysis
+Project Follow
+Through
+Basic-skills models
+Cognitive-conceptual
+models
+
+123
+11   There’s No Such Thing as Can’t Be Taught
+FIGURE 11.1 
+KEY FEATURES OF
+ENGELMANN’S
+DIRECT
+INSTRUCTION
+MODEL.
+(SOURCE: OLIVER
+CAVIGLIOLI,
+WWW.OLICAV.
+COM/S/4-DIRECT-
+INSTRUCTION-V2.
+PDF).
+
+N
+o
+w
+,
+ I
+’
+m
+
+g
+o
+i
+n
+g
+ t
+o
+ s
+h
+o
+w
+y
+o
+u
+
+h
+o
+w
+
+t
+o
+
+c
+o
+n
+n
+e
+c
+t
+…
+ADDITION/SUBTRACTION
+NUMBER FAMILIES
+FRACTIONS
+RATIOS/PERCENTS
+BEN
+GORDON
+One of the forms of direct instruction that Barak Rosenshine identiﬁed in his
+research behind effective teachers was Siegfried Engelmann’s Direct Instruction.
+Have you ever wondered what are its k ey features?
+ASSISTANT PRINCIPAL
+(MATHS TEACHING &
+LEARNING),
+MATHS SLE,
+BLACKPOOL
+4: ENGELMANN’S
+DIRECT INSTRUCTION
+THE EVIDENCE-BASED CLASSROOM SERIES
+Oliver Caviglioli | @olicav |
+| teachwire.net
+MINIMAL NEW CONTENT
+EACH LESSON
+2
+Only 15% of content in each
+lesson is new. 85% is prior
+content through review, practice,
+application, and testing, often
+the opposite of most traditional
+lessons.
+BELIEFS AND VALUES
+1
+Engelmann believed that all
+children can learn and develop a
+positive self-image. He saw
+failure to learn as faulty
+curriculum and instructional
+design, not faulty children.
+STRAND CURRICULUM
+3
+Each lesson is organized
+around multiple skills or topics
+rather than around a single skill
+or topic. Skills are then
+intelligently distributed into
+future lessons through review,
+practice, application, and
+testing.
+MASTERY STAIRWAY
+4
+Students begin with basic
+concepts that develop in
+complexity of application over
+time. Students do not move up
+the stairs if they are not ready
+to do so and are re-grouped if
+necessary.
+SEQUENCING
+5
+A great deal of thought goes
+into the sequencing of
+examples, task chaining, and
+series of lessons. Principles
+include separating confusing
+concepts in time and teaching
+consistent instances of a
+strategy before exceptions.
+HOMOGENOUS GROUPINGS
+6
+Ensuring that students are placed
+in the correct grouping
+depending on their level of
+mastery, not pre-conceived ability,
+in the unit is vital.
+FAULTLESS COMMUNICATION
+7
+Engelmann has extremely
+speciﬁc requirements for what
+constitutes faultless communica-
+tion so that students do not
+form “misrules”. The use of
+scripts is prevalent to integrate
+consistency.
+HIGHLY INTERACTIVE
+8
+Teaching new content may occur
+for 6–12 minutes of a lesson. The
+rest of the lesson is application
+with high frequency questioning
+and feedback, often using choral
+response.
+GENERALISATION
+9
+The goal of a DI programme is
+to teach the concepts and
+strategies that can be applied
+to the greatest possible range
+of contexts. First, speciﬁc
+instances of a concept are
+taught followed by a sequence
+of generalizable instances.
+NEW
+OLD
+top-down approach targeting thinking and problem-solving skills,
+assuming that lower-order basic skills and self-esteem would be
+acquired automatically while mastering complex problems. This
+is comparable to many present day 21st-century-skills approaches
+
+124
+3
+Teaching Techniques
+to learning. The third cluster – Affective Models – focused on promoting
+positive self-esteem to improve learning and development and assumed
+that experiences that raised the children’s self-esteem would provide a
+motivational catalyst to learning and achievement. This is similar to what
+we see today in the Growth Mindset and Grit approaches to learning. For
+a description of all of the individual approaches, see Watkins (1997).
+The measures used to determine the efficacy of the different
+programmes included widely used and validated tests of problem-solving
+ability, self-esteem, responsibility for success or failure, along with a
+small battery of standardised language and mathematics achievement
+tests. When all of the results were in, it was clear that children who
+received lessons falling into the Basic Skills models cluster, and especially
+DI, not only had significantly higher academic achievement scores than
+those in any of the other programmes but also higher self-esteem and
+self-confidence scores. Specifically, in a study by Watkins (1997) which
+looked at the original national evaluation of Follow Through, as well as
+three major reanalyses of the Follow Through data showed that:
+
+Q Models emphasising basic skills succeeded better than other models in
+helping children gain these skills.
+
+Q Where models put their primary emphasis elsewhere than on basic
+skills, the children scored lower on tests of these skills than they
+would have done without Follow Through. That is, those models had a
+negative effect.
+
+Q No type of model was notably more successful than the others in
+raising scores on cognitive conceptual skills.
+
+Q Models that emphasised basic skills produced better results on tests
+of self-concept than the other models. In other words, the basic-skills
+programmes also had better affective outcomes than the programmes
+specifically designed to do this!
+To end on an unhappy note, although all evaluations of Project Follow
+Through clearly showed that DI works, the results of the original evaluation
+were suppressed by the U.S. Office of Education and the results of follow-up
+evaluations showing the same have been either ignored or demonised. In a
+letter,
+5 the then Commissioner of Education, Ernest Boyer (Watkins, 1997),
+wrote that “Since only one of the sponsors (Direct Instruction) was found to
+produce positive results more consistently than any of the others, it would
+be inappropriate and irresponsible to disseminate information on all of the
+models”. Yes, you read that right. As only one approach proved to work,
+it would be “inappropriate or irresponsible” to let the public know what
+didn’t work! And why is this? The theory and methods of Direct Instruction
+5
+THE LETTER CAN BE FOUND HERE: WWW.NIFDI.ORG/WHAT-IS-DI/PROJECT-FOLLOW-THROUGH
+Affective models
+Widely used and
+validated tests
+
+125
+11   There’s No Such Thing as Can’t Be Taught
+were inconsistent with the dominant constructivist thinking of American
+educators at that time and are still. They were not prepared for the findings
+that only one program would excel in basic skills and cognitive skills,
+in reading, spelling, and math and would also have children develop
+the strongest self-image. Boyer admitted that the results didn’t match
+how experts predicted and thus he suppressed the results. This type
+of instruction is still painted into a corner by many policymakers and
+so-called educational innovators as being child-unfriendly and if any good
+at all, only good for cognitive results while the results prove the opposite.
+Opinion, philosophy, and dogma triumphed over data.
+Conclusions
+Direct Instruction works. On the one hand it’s a highly scripted and teacher-
+led form of education while on the other hand it’s a dynamic and proven
+effective way to teach. It requires much forethought and planning. It requires
+investing a lot of time on planning and preparation but yields results not
+only on cognitive but also on affective learning and development.
+And why, then is DI so maligned? The answer is both simple and
+sad. The theory underlying DI and its methods conflict with more
+progressive and romantic philosophies of teaching and learning which
+are developmental, constructivist, and child-driven and which assume
+that education should allow children to determine what and how they
+learn, that how a child learns depends on their developmental stage, that
+children can and should be let free to construct or derive understanding,
+and/or that we all learn best when our own unique learning style or
+preference is respected and used.
+There is also the fact that for many teachers, autonomy about what is
+taught in their classroom and how it is taught is a central part of their
+identity.
+Chapter 12 will continue in this vein, discussing Barak Rosenshine’s
+direct instruction (di), or as he called it: explicit instruction.
+Takeaways
+
+Q DI is a stimulating and varied approach to instruction based on
+prior knowledge, scripted lessons, and much practice with extensive
+feedback in all three.
+
+Q DI involves:
+1. Communicating learning goals
+2. Examining whether students have prerequisite knowledge and
+skills to understand the new lesson
+3. Presenting key principles of the new lesson through clear
+instruction
+
+126
+3
+Teaching Techniques
+4. Checking student mastery and understanding by posing questions,
+providing examples, and correcting misconceptions
+5. Providing opportunities for guided practice
+6.	Assessing performance and providing feedback on the guided
+practice
+7. Providing opportunities for independent practice through group or
+individual work in class or as homework
+
+Q DI is mastery-based and systematic.
+
+Q DI not only leads to better academic achievement in children, but also
+to higher self-esteem and a better self-concept.
+
+Q Dismissing teaching strategies that work in favour of fashionable fads
+or unproven methods and/or methods that been shown not to work
+hurts the very students who are most at risk.
+References
+BEREITER, C., & ENGELMANN, S. (1966). TEACHING DISADVANTAGED CHILDREN IN THE
+PRESCHOOL. PRENTICE HALL.
+COOMBS, M. K. (1998, MARCH 24). HONEST FOLLOW-THROUGH NEEDED ON THIS PROJECT. THE
+WASHINGTON TIMES. AVAILABLE VIA WWW.MATHEMATICALLYCORRECT.COM/HONESTFT.HTM
+ENGELMANN, S. (1980). DIRECT INSTRUCTION. EDUCATIONAL TECHNOLOGY PUBLICATIONS.
+ENGELMANN, S., & CARNINE, D. (1991). THEORY OF INSTRUCTION: PRINCIPLES AND APPLICATIONS.
+ADI PRESS.
+MAGLIARO, S. G., LOCKEE, B. B., & BURTON, J. K. (2005). DIRECT INSTRUCTION REVISITED:
+A KEY MODEL FOR INSTRUCTIONAL TECHNOLOGY. EDUCATIONAL TECHNOLOGY RESEARCH &
+DEVELOPMENT, 53(4), 41–55.
+WATKINS, C. L. (1997). PROJECT FOLLOW THROUGH: A CASE STUDY OF THE CONTINGENCIES
+INFLUENCING INSTRUCTIONAL PRACTICES OF THE EDUCATIONAL ESTABLISHMENT. (MONOGRAPH).
+CAMBRIDGE CENTER FOR BEHAVIORAL STUDIES. AVAILABLE VIA WWW.BEHAVIOR.ORG/
+RESOURCES/901.PDF
+Suggested Readings and Links
+CARNINE, D. (2000). WHY EDUCATION EXPERTS RESIST EFFECTIVE PRACTICES
+(AND WHAT IT WOULD TAKE TO MAKE EDUCATION MORE LIKE MEDICINE). THOMAS
+FORDHAM FOUNDATION.
+AVAILABLE VIA WWW.WRIGHTSLAW.COM/INFO/TEACH.PROFESSION.
+CARNINE.PDF
+STOCKARD, J., WOOD, T. W., COUGHLIN, C., & KHOURY, C. R. (2018).
+THE EFFECTIVENESS OF DIRECT INSTRUCTION CURRICULA: A META-ANALYSIS
+OF A HALF CENTURY OF RESEARCH. REVIEW OF EDUCATIONAL RESEARCH, 88,
+479–507.
+AVAILABLE VIA HTTPS://TINYURL.COM/2MKHXXNM
+VIDEOS
+PRESCHOOL STUDENTS DEMONSTRATE EXCEPTIONAL MATH
+SKILLS
+AVAILABLE VIA HTTPS://YOUTU.BE/GKYVMBJJIGC
+
+127
+11   There’s No Such Thing as Can’t Be Taught
+NIFDI VIDEO LIBRARY
+AVAILABLE VIA WWW.NIFDI.ORG/VIDEOS.HTML
+INTRO TO DI VIDEO SERIES
+THIS NINE-PART INTRODUCTION IS FREE AND COVERS A RANGE
+OF TOPICS ADDRESSING THE FUNDAMENTALS OF DIRECT
+INSTRUCTION. DESIGNED TO PROVIDE INFORMATION RELEVANT
+TO INDIVIDUALS NEW TO DI.
+AVAILABLE VIA WWW.NIFDI.ORG/VIDEOS/INTRO-TO-DI
+WEBSITES/BLOGS
+PSYCHOLOGY LEARNING RESOURCES:
+SIEGFRIED ENGELMANN AND
+DIRECT INSTRUCTION
+This interactive tutorial is for use by Psychology students at Athabasca University.
+It was written by Dr. Joseph A. Parsons and Dr. David Polson of the University of
+Victoria.
+AVAILABLE VIA HTTPS://PSYCH.ATHABASCAU.CA/OPEN/ENGELMANN/
+INDEX.PHP
+NATIONAL INSTITUTE FOR DIRECT INSTRUCTION
+THE NATIONAL INSTITUTE FOR DIRECT INSTRUCTION
+IS THE
+WORLD’S FOREMOST DIRECT INSTRUCTION (DI) SUPPORT PROVIDER. IT
+PROVIDES INFORMATION AND RESOURCES FOR ADMINISTRATORS, TEACHERS,
+AND PARENTS TO HELP THEM MAXIMISE STUDENT ACHIEVEMENT THROUGH
+DI. IT ALSO CONTAINS INFORMATION ON DI’S EXTENSIVE AND BROAD
+RESEARCH BASE, INCLUDING A SEARCHABLE DATABASE OF MORE THAN
+TWO HUNDRED ARTICLE SUMMARIES.
+AVAILABLE VIA WWW.NIFDI.ORG/
+DIRECT INSTRUCTION GETS NO RESPECT (BUT IT WORKS)
+AVAILABLE VIA HTTPS://3STARLEARNINGEXPERIENCES.WORDPRESS.
+COM/2018/05/01/DIRECT-INSTRUCTION-GETS-NO-RESPECT-BUT-IT-WORKS/
+DIRECT INSTRUCTION: THE RODNEY DANGERFIELD OF
+CURRICULUM
+AVAILABLE VIA HTTPS://TINYURL.COM/2W8UTKYJ
+OLIVER CAVIGLIOLI’S DIRECT INSTRUCTION SUMMARY
+AVAILABLE VIA WWW.OLICAV.COM/BLOG/2018/5/15/DIRECT-INSTRUCTION

@@ -1,0 +1,209 @@
+Step 4: Design Supportive Information  161
+7.5  Media for Supportive Information
+Supportive information helps learners construct cognitive schemas in a
+process of elaboration; connecting new information to prior knowledge
+available in long-term memory. Traditional media for presenting supportive
+information are textbooks, teachers, and realia (i.e., ‘real’ things). Textbooks
+contain a description of the ‘theory’; the domain models that characterize a
+field of study and, alas, often in a lesser degree the SAPs that can help learn-
+ers solve problems and perform nontrivial tasks in the domain. Teachers
+typically discuss the highlights in the theory in their lectures, demonstrate or
+provide expert models of SAPs, and provide cognitive feedback on learner
+performance. Realia or descriptions of real entities are used to illustrate the
+theory.
+As briefly discussed in Chapter 2, new technologies may take over some or
+even all of those functions. They can present theoretical models and concrete
+cases in a highly interactive way and explain problem-solving approaches
+and illustrate these approaches by showing, for example, expert models on
+video or with animated lifelike avatars. They also allow for discussion of the
+presented information between learners and exchange of ideas. The next
+subsections briefly discuss multimedia, hypermedia, micro worlds, epistemic
+games, and social media.
+Multimedia
+Multimedia can be simply defined as presentations containing words (such as
+printed text or spoken text) and pictures (such as illustrations, photos, ani-
+mations, or videos). Mayer (2014) presents a large number of principles for
+instructional message design with multimedia. Principles that are important
+for the design of supportive information are, for example, the multimedia,
+self-pacing, segmentation, and redundancy principles (Van Merriënboer &
+Kester, 2014; see Table 7.3 for examples). The multimedia principle is the most
+basic and indicates that a proper combination of texts and pictures is more
+conducive to learning than just text or pictures alone. This is the case because
+multimedia presentations make use of both the visual and auditory channel
+of working memory. As a result, the information is easier to process by the
+learner and there will be more cognitive spare capacity for elaborating on it.
+The self-pacing principle indicates that giving learners control over the pace
+of the presentation may facilitate elaboration. Especially ‘streaming’ or ‘tran-
+sient’ information (e.g., video, dynamic animation) may not allow learners
+sufficient time for the necessary deep processing. Allowing learners to pause
+the stream and replay the stream allows them to reflect on the new informa-
+tion in order to couple it to already existing knowledge. The segmentation
+principle is also relevant for transient information such as, for example, an ani-
+mation illustrating a dynamic domain model or a video of an expert mod-
+eling a particular problem-solving process. Here, it is important to divide
+
+162  Step 4: Design Supportive Information
+the stream in meaningful segments, because this helps learners in perceiving
+the structure underlying the process or procedure shown (i.e., the possible
+consecutive steps) and because the pauses between the segments may give
+learners extra time to elaborate on the segments (Spanjers, van Gog, & van
+Merriënboer, 2010). Finally, the redundancy principle holds that the presenta-
+tion of redundant information (i.e., speaking the text while the exact same
+text is simultaneously available to be read) negatively impacts learning. It is a
+counter-intuitive principle because most people think that the presentation
+of the same information in a somewhat different way will have a neutral
+or even positive effect on learning. However, learners must first process the
+information to determine that the information from the different sources is
+actually redundant. They must also semantically decode both of the sources
+of information (even though they are in different modalities), thus increasing
+the load on working memory. Both of these may hamper elaboration and
+meaningful learning.
+Hypermedia
+Nowadays, multimedia are often embedded in hypermedia environments,
+allowing learners to explore information by traversing from one information
+Table 7.3  Multimedia principles for the design of supportive information.
+Principle
+Example
+Multimedia principle
+For students who learn how lightning develops,
+present pictures or an animation on how
+lightning develops together with an explanatory
+text or narration.
+Self-pacing principle
+For students in psychotherapy who learn to
+conduct intake conversations with clients
+suffering from depression, show video-examples
+of real-life intake conversations and give them
+the opportunity to stop/replay the recording
+after each segment in order to reflect on this
+particular segment.
+Segmentation principle
+For cooks in training who need to specialize in
+molecular cooking, present the instruction
+video on how to make, for example, a ‘golden
+Christmas tiramisu’ in meaningful cuts.
+Redundancy principle
+For students in econometrics who learn to
+explain periods of economic growth, first
+present a qualitative model (allows them to
+predict if there will be any growth) and only
+then present a more encompassing quantitative
+model (laws that may help them to compute
+the amount of growth)—but without repeating
+the qualitative information as such.
+
+Step 4: Design Supportive Information  163
+element to another (Gerjets & Kirschner, 2009). They thus provide an inter-
+connected network of media ‘nodes’ (e.g., texts, pictures, videos, sounds, etc.)
+and make it possible to navigate from one node in the network to another
+by following a ‘hyperlink.’ By far the most extensive hypermedia system is
+the World Wide Web. Some authors argue that hypermedia may help learn-
+ers elaborate and deeply process presented information because their struc-
+ture, to a certain extent, reflects the way human knowledge is organized in
+elements and nonarbitrary, meaningful relationships between those elements.
+But the opposite is also true. Salomon (1998) describes the butterfly defect:
+learners flutter across the information on the computer screen, click or do
+not click on nodes or pieces of information, to quickly flutter to the next
+piece of information, never knowing the value of it and without a plan.
+Learners often click on links, forgetting what they are actually looking for.
+This fluttering leads—at best—to a very fragile network of knowledge and
+at worst to a quagmire of charming but irrelevant pieces of information (and
+not knowledge). A second problem, also signaled by Salomon, is that learners
+see hypermedia as being ‘easy,’ and they are inclined to hop from one infor-
+mation element to another information element without putting effort into
+deep processing and elaboration of the information. Hypermedia may thus
+act as or be perceived as an opportunity to relax (cf. watching television).
+One approach to designing hypermedia in such a way that elaboration of
+the given information is stimulated can be found in cognitive flexibility theory
+(Jonassen, 1992; Lowrey & Kim, 2009). This theory starts from the assump-
+tion that ideas are linked to other ideas with many different relationships,
+enabling one to take multiple viewpoints on a particular idea. For instance,
+if a case study describes a particular piece of machinery, the description may
+be given from the viewpoint of its designer, a user, the worker who has to
+maintain it, the salesperson that has to sell it, and so on. Comparing and
+contrasting the different viewpoints then helps the learner better process and
+understand the supportive information.
+Micro Worlds
+Micro worlds are a special category of multimedia in that they offer a highly
+interactive approach to the presentation of case studies where learners can
+change the settings of particular variables and study the effects of those
+changes on other variables (Gerjets & Kirschner, 2009). They help learners
+construct conceptual models, structural models, causal models, or combina-
+tions of the three. To support the learning of conceptual models, for example,
+a micro world of the animal kingdom might present a taxonomy of different
+classes (e.g., mammals, birds, reptiles, fish, insects, etc.) to the learner, offer-
+ing definitions along with the opportunity for studying examples of mem-
+bers of the different classes (e.g., by looking at pictures or watching videos).
+To support the learning of structural models, artificially designed objects
+
+164  Step 4: Design Supportive Information
+might be represented as a set of building blocks or plans enabling learners to
+experiment with designing and composing solutions from different building
+blocks and observe the effects of changing a particular design. For example,
+such a simulation might present a set of building blocks to the learner for
+designing integrated circuits, factories, plants, or even roller coasters (as in
+RollerCoaster Tycoon®). Finally, to support the learning of causal models,
+processes might be represented in such a way that they enable learners to
+change the settings of particular variables and observe the effects of these
+changes on other variables. Such process simulations might be relatively
+simple, such as for exploring relations between wind speed, the number of
+turbines, and current output in a wind park (see the simulation in Figure 7.4
+which was developed in Go-Lab; De Jong, Sotiriou, & Gillet, 2014), but also
+extremely complex, such as a simulation of an advanced production process
+in the chemical industry or a delta ecosystem.
+Epistemic Games
+Somewhat related to micro worlds are epistemic games (Collins & Ferguson,
+1994). Epistemic games are knowledge-generating activities that ask learn-
+ers to structure and/or restructure information and provide them with new
+ways of looking at supportive information. They are played to make sense
+of complex phenomena and processes in the world. They do not only use
+leading questions or other inquiry strategies that promote the activation of
+prior knowledge and the elaboration of new information but also involve a
+Figure 7.4 
+Wind energy simulator for exploring relations between wind speed,
+the number of turbines, and current output (for this and other
+examples, see www.golabz.eu).
+
+Step 4: Design Supportive Information  165
+complex of rules, strategies, and moves associated with particular representa-
+tions (i.e., epistemic forms such as conceptual, structural, and causal models).
+For example, in an epistemic game called Urban Science students play the role
+of urban planning interns tasked with redeveloping a pedestrian mall. To
+accomplish this task, students receive a city budget plan, letters from com-
+munity groups that want a say in the redevelopment process, a geographic
+information system model of the region to explore the effects of changes
+on various indicators, and so forth. Students must make compromises and
+justify their decisions before making a final proposal to the city council (see
+Bagley & Shaffer, 2009, 2011).
+A common aspect of micro worlds and epistemic games is that they pro-
+vide a kind of ‘situated practice’ to the learners, which is aimed at attaining
+a better or deeper understanding of the supportive information that may
+eventually be helpful to perform the learning tasks. It may be called vicari-
+ous experience, as opposed to the direct experience that is provided by the
+learning tasks. That is, the main goal of micro worlds and epistemic games is
+not to help learners develop a complex skill or professional competency (as
+for simulated task environments and serious games; see Step 1 in Chapter 4)
+but to help them construct, through active exploration and experimentation,
+mental models of how the world is organized.
+Social Media
+Communication with peers or collaborative learning helps learners to
+effectively elaborate supportive information (Beers, Boshuizen, & Kirsch-
+ner, 2007). In problem-based learning, for example, students typically work
+in small groups, and brainstorming about a presented problem helps them
+activate their prior knowledge, which makes it easier to connect newly pre-
+sented information to the things they already know (Loyens, Kirschner, &
+Paas, 2011). Group discussions confront learners with alternative ideas and
+viewpoints they would not have come up with themselves, helping them
+establish extra meaningful relationships between presented information
+elements. They also force learners to process information in such a way
+that they are able to put it into their own words. Group feedback sessions
+confront learners with problem-solving processes and solutions of other
+learners, making it possible to compare and contrast those with their own
+problem-solving processes and solutions.
+Social media may support processes such as brainstorming, group dis-
+cussion, feedback gathering, and so forth. They are Web 2.0 applications
+that offer learners the opportunity to freely share ideas, experiences, and
+products such as stories, photos, and video clips (i.e., user-generated con-
+tent) and to discuss these with each other and, if applicable, with teachers
+and other stakeholders. Examples are wikis, weblogs, social networks (e.g.,
+Facebook®, LinkedIn®, Google+®) and services like Twitter® (when all

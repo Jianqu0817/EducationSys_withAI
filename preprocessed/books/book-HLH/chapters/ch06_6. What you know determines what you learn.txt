@@ -1,0 +1,484 @@
+53
+6   WHAT YOU KNOW DETERMINES WHAT YOU LEARN
+WHAT YOU KNOW
+DETERMINES WHAT
+YOU LEARN
+6
+ADVANCE ORGANISERS
+
+54
+II
+PREREQUISITES FOR LEARNING
+QUOTE
+“The most important single factor influencing learning is what the
+learner already knows. Ascertain this and teach him accordingly”.3
+Why you should read this article
+Imagine the following. You’re walking around a school or a company and
+you see a setup with lots of glassware, plastic and glass tubes, bubbling
+liquids, and so forth. If you’ve never taken a chemistry course, then
+you probably have no idea what’s going on. If you took chemistry in
+high school, chances are that you remember that this has something
+to do with distillation. Maybe you even remember that when you distil
+something (like gin, whisky, or gasoline) you separate two different
+things that are present together in a liquid. If, however, you studied
+chemistry at college, then you see that the distillation setup is being put
+to a specific use, as you see on the water bath instead of a Bunsen burner
+that the temperature has to be carefully limited to a temperature under
+100° Celsius (212 Fahrenheit) and the temperature gauge gives a reading
+of 78.33° Celsius (173 Fahrenheit), which tells you that ethanol is being
+distilled. In other words, what you know determines what you see and
+not the other way around (Kirschner, 2009).
+Johan Cruijff (for Brits and Americans Johan Cruyff), who is for one
+of the authors the greatest football player (soccer for Americans) that
+ever graced the pitch, was famous for his maxims such as “If I wanted
+PAPER
+
+“The use of advance organizers in the learning and reten-
+tion of meaningful verbal material”2
+WHAT YOU KNOW
+DETERMINES WHAT
+YOU LEARN
+6
+2
+
+AUSUBEL, D. P. (1960). THE USE OF ADVANCE ORGANIZERS IN THE LEARNING AND RETENTION
+OF MEANINGFUL VERBAL MATERIAL. JOURNAL OF EDUCATIONAL PSYCHOLOGY, 51, 267–272. HTTP://
+DX.DOI.ORG/10.1037/H0046669.
+3
+
+AUSUBEL, D. P. (1968). EDUCATIONAL PSYCHOLOGY. A COGNITIVE VIEW. NEW YORK, NY: HOLT,
+RINEHART AND WINSTON, INC.
+
+6   WHAT YOU KNOW DETERMINES WHAT YOU LEARN
+55
+you to understand it I would have explained it better”, “If you can’t win,
+make sure you don’t lose”, or “Playing football is very simple, but playing
+simple football is the hardest thing there is”, but also said “You will only
+see it when you get it”. And that’s basically what David P. Ausubel was all
+about. In his mind, and as reflected in his research and writings, prior
+knowledge is the most important influence on what is learnt. To ensure
+that learners have the necessary basis for what they’re supposed to learn,
+even when studying something new, he introduced the concept of the
+advance organiser; a text or presentation at a higher level of generality,
+inclusiveness and abstraction, which is presented before the learning
+event and which forms a conceptual framework for learning the new
+information (see Figure 6.1).
+ADVANCE
+ORGANISER
+General, inclusive,
+and abstract
+framework
+presented prior to
+learning
+FIGURE 6.1
+SIMPLE
+REPRESENTATION
+OF ADVANCE
+ORGANISERS
+WITH RESPECT TO
+LEARNING
+Abstract of the article
+The purpose of this study is to test the hypothesis that the learning and
+retention of unfamiliar but meaningful verbal material can be facilitated
+by the advance introduction of relevant subsuming concepts (organisers).
+This hypothesis is based on the assumption that cognitive structure is
+hierarchically organised in terms of highly inclusive concepts under
+which are subsumed less inclusive subconcepts and informational
+data. If this organisational principle of progressive differentiation of an
+internalised sphere of knowledge does in fact prevail, it is reasonable
+to suppose that new meaningful material becomes incorporated into
+cognitive structure in so far as it is subsumable under relevant existing
+concepts. It follows, therefore, that the availability in cognitive structure
+of appropriate and stable subsumers should enhance the incorporability
+of such material. If it is also true that “meaningful forgetting” reflects
+a process of memorial reduction, in which the identity of new learning
+material is assimilated by the more inclusive meaning of its subsumers,
+the same availability should also enhance retention by decelerating the
+rate of obliterative subsumption. In the present study, appropriate and
+relevant subsuming concepts (organisers) are deliberately introduced
+prior to the learning of unfamiliar academic material, in order to
+ascertain whether learning and retention are enhanced thereby in
+accordance with the theoretical premises advanced above.
+
+II
+PREREQUISITES FOR LEARNING
+56
+The article
+The experiment that Ausubel carried out was designed to determine
+if and how well learners would learn from a 2500-word article about
+something the learners knew little or nothing about. The article dealt
+with the metallurgical properties of carbon steel and the participants
+were students of educational psychology. Before reading the article,
+the participants were presented with an introductory passage (500
+words) which was either an advance organiser (i.e. the experimental
+intervention condition) or historically relevant background information
+(i.e. the control condition). The former contained background
+information at a higher level of abstraction, generality, and inclusiveness;
+information that could be used as an ideational framework for organising
+the more detailed ideas, facts, and relationships in the to-be-learnt text.
+The latter contained background information on the evolution of iron
+and steel processing methods; interesting but not relevant for learning
+what was in the article. The results show clearly that the group that
+received an advance organiser scored significantly better on a 36-item
+examination – taken three days after reading – covering facts, principles,
+and application of what they had read. Ausubel concluded that the
+advance organiser (1) facilitated the uptake and retention of meaningful
+verbal material by drawing upon and mobilising any relevant subsuming
+(higher-order) concepts already in memory so as to incorporate the
+new material and (2) provided optimal anchorage for the new material
+promoting both initial incorporation and later resistance to obliterative
+subsumption (where meaningfully learnt information can’t be recalled
+in the precise form in which it was learnt due to its subsumption/
+incorporation into a larger concept). He concluded:
+Even though this principle seems rather self-evident it is rarely
+followed in actual teaching procedures or in the organization of
+most textbooks … in most instances, students are required to learn
+the details of new and unfamiliar disciplines before they have
+acquired an adequate body of relevant subsumers at an appropriate
+level of inclusiveness.
+What does all this mean? To understand this we must look at Ausubel’s
+ground-breaking book The psychology of meaningful verbal learning (1963).
+The reason why we consider the book ground-breaking is that it broke
+with the prevalent behaviourist thinking about learning that assumed
+that learners are essentially passive, and that learning is a response to
+environmental stimuli. As such, behaviourist learning theory didn’t
+take internal mental states or consciousness into account. In the book,
+Ausubel speaks of “reception learning”, but this term, today, might be
+IDEATIONAL
+FRAMEWORK
+Conceptual scaffold
+that incorporates
+more detailed
+knowledge
+OBLITERATIVE
+SUBSUMPTION
+When a more
+specific idea
+becomes
+indistinguishable
+from its subsumer
+until it’s forgotten
+BEHAVIOURISM
+Theory that all
+behaviours are
+acquired through
+conditioning; as
+a response to a
+stimulus
+
+57
+6   WHAT YOU KNOW DETERMINES WHAT YOU LEARN
+a bit misleading. A better term, and one that characterises his theory, is
+subsumptive learning. In plain English, subsumption theory holds that
+learning is a process in which new, to-be-learnt information is related by
+learners to what is already present in their existing cognitive structures
+(i.e. the schemata in their long-term memory). This is similar to another
+pioneer in cognition, Jean Piaget (1952; see also Wadsworth, 1996), who
+spoke of learning as a process of assimilation and accommodation.
+Ausubel’s major hypothesis was that learning and retention are
+facilitated when the learner has acquired a meaningful cognitive
+framework that allows new information to be organised, assimilated, and
+subsumed in what is already known.
+SUBSUMPTION
+THEORY
+Another name for
+Ausubel’s theory of
+advance organisers
+IF WE LOOK AT FIGURE 6.2 we can see that there are
+actually four types of subsumption, namely derivative, correlative,
+superordinate, and combinatorial subsumption. Each of these
+processes plays a role in the working of an advance organiser.
+Derivative subsumption is when you add new things to existing
+cognitive structures, linking them to concepts already known.
+For example, if you already have the concept of “mammal”
+you can add the characteristics of “bat”, “whale”, and “cow”
+to it without making any change in the concept “mammal”.
+Correlative subsumption is when you add new details to what
+TYPES OF
+SUBSUMPTION:
+• Derivative: Linking
+new things to old
+• Correlative:
+Adding details
+• Superordinate:
+Introducing
+a higher-level
+concept
+• Combinatorial:
+Linking higher-
+level concepts
+FIGURE 6.2
+SUBSUMPTION
+THEORY
+(Continued)
+
+II
+PREREQUISITES FOR LEARNING
+58
+you already know, usually a higher-order concept. This occurs,
+for example, when you add to the concept of “mammal” that
+they can fly (bat) or swim (whale). Superordinate subsumption
+introduces a new higher-level concept into which already existing
+categories can be integrated. This occurs, for example, when
+the concept of “vertebrate” is added to include “mammals”,
+“reptiles”, and “birds”. Finally, combinatorial subsumption is when
+ideas are linked (combined) between higher-level concepts such
+as when one knows form physics, for example, the fact that
+stationary air-spaces insulate helps to better understand the
+function of hair or feathers in keeping certain animals warm.
+Even though this principle [subsumption] seems rather self-
+evident it is rarely followed in actual teaching procedures or
+in the organization of most textbooks ... in most instances,
+students are required to learn the details of new and
+unfamiliar disciplines before they have acquired an adequate
+body of relevant subsumers at an appropriate level of
+inclusiveness.
+Also, there are four types of advance organisers that can be used prior
+to instruction, namely expository, narrative, skimming, and graphic
+organisers. An expository organiser provides a description of new
+knowledge that learners will need to understand what follows and is
+often used when the new learning material is relatively unknown to
+the learner. It usually relates the new information to what is already
+known. A narrative organiser presents new information in a story
+format to the learners. It uses stories to activate background knowledge
+so that learners can make connections to what they know, often
+creating a personal connection to inspire learning. For example, at the
+beginning of a lesson you might tell a story that relates to important
+concepts in the lesson. A skimming organiser is an organiser that gives
+a helicopter overview of the new learning material. It involves focusing
+on and noting what stands out in the new material such as headings,
+subheadings, and highlighted information. This acquaints them with
+the material before they read it more carefully. Graphic organisers include
+different types of visuals such as concept maps, pictographs, Venn
+diagrams, and so forth. These organisers capitalise on both linguistic
+and non-linguistic information storage, as discussed in Chapter 5 on the
+dual coding theory.
+TYPES OF
+ORGANISERS:
+• Expository:
+Describes
+• Narrative:
+Tells a story
+• Skimming:
+Presents an
+overview
+• Graphic: Visual
+representation
+(Continued)
+
+59
+6   WHAT YOU KNOW DETERMINES WHAT YOU LEARN
+TROUBLE IN ADVANCE ORGANISER PARADISE?
+BARNES AND CLAWSON published an article in the Review
+of Educational Research (RER; 1975) with the title “Do advance
+organizers facilitate learning?” They concluded that “[T]he efficacy
+of advance organizers has not been established” (p. 651) for
+a number of reasons. Their major criticism was that “Ausubel
+has not operationally defined the advance organizer” and that
+he “made logical but not operational distinctions between
+organizers and overviews” (p. 653). This article was followed up
+by Lawton and Wanska in the RER (1977) in which they criticised
+Barnes and Clawson. In that article, they support the basic
+premises of Ausubel, but conclude that more study is needed on
+how to construct (again the operationalisation question) and use
+organisers. These two reviews were met with a scathing rebuke
+by Ausubel himself (1978) again in the RER of all criticism, and
+primarily with respect to his lack of operationalisation.
+If these critics had read my books on meaningful verbal
+learning and on educational psychology (1963, 1968) [as
+well] as my research articles, they would have found precise
+operational criteria for an advance organizer and a discussion
+of how to construct one
+(p. 251).
+Finally, Richard Mayer wrote in the RER (1979) that there
+is clear evidence for “an assimilation encoding theory” and
+that there is “consistent evidence that advance organizers
+can influence the outcome of learning if used in appropriate
+situations and measured properly” (p. 371).
+Whatever the school of thought is with respect to advance
+organisers, no one refutes that the availability and presentation
+of prior knowledge, especially incorporating references to super-
+and subordinate concepts and their critical relationships, facilitate
+meaningful learning.
+Conclusions/implications of the work for educational
+practice
+Research on prior knowledge and its effects on learning give us
+directions for how best to organise education. In order to create rich
+and coherent knowledge schemes, students must actively insert new
+New knowledge
+must be
+incorporated into
+existing structures
+
+II
+PREREQUISITES FOR LEARNING
+60
+information into existing knowledge structures. Making students’
+prior knowledge explicit is a first step in learning and can help you to
+recognise weaker learners, determine the level of your lesson, or group
+students into different level groups. Barak Rosenshine (2010, 2012)
+suggests, for example, that the teacher should begin each lesson with a
+short recapitulation – 3 to 5 minutes – of what was previously learnt and
+relevant to what is to come. This can be in expository form, but can also
+take the form of a quiz or a discussion.
+In order to get a grip on this prior knowledge, or lack of it, you can
+have students take a small test or quiz before introducing new material.
+This can be a multiple-choice test, matching, an open question test
+or even a test where the students have to indicate which things they
+recognise and what they entail. Based upon this you can present an
+advance organiser and/or tailor the instruction to student knowledge.
+Give students feedback on the results of the prior knowledge test, so
+that they get insight into what they know and how the new material fits.
+Taking such a prior knowledge test also helps students see that learning
+new material requires effort, since they must link the new knowledge to
+their own personal knowledge structures.
+How to use the work in your teaching
+Retrieval of prior knowledge or framing new knowledge is something
+that most teachers are familiar with. This is logical in some subject areas
+because procedures, for example, become progressively more complex.
+For example, calculating with dozens is difficult if learners have not yet
+mastered arithmetic with units as well as the concept of a dozen as a unit
+of 12. You will therefore need to know whether students have already
+mastered previous steps and/or concepts and help them where this isn’t
+the case.
+But also in more thematic subjects such as language, history, or
+geography, it’s important to determine the learners’ prior knowledge and/
+or frame new knowledge. In these subject areas, learners also acquire a lot
+of their knowledge outside of the school. Complicating this is that this also
+often differs with the socioeconomic status (SES) of the children. Children
+from families with a higher SES often have more “world knowledge” and
+a better vocabulary than children from families with a lower SES (Hart &
+Risley, 1995). If a child already knows a lot about the subject you want
+to deal with, you can enrich the content through expository organisers.
+If, however, there’s little prior knowledge, it’s a good idea to first pay
+attention to presenting necessary anchor concepts and their mutual
+relationships (e.g. through correlative subsumption) and, in that way, offer
+ideational scaffolding where they can frame the new knowledge.
+Rosenshine’s
+principles of
+instruction
+RETRIEVAL
+PRACTICE
+A learning strategy
+which brings already
+learnt things to mind
+to boost learning
+
+61
+6   WHAT YOU KNOW DETERMINES WHAT YOU LEARN
+Takeaways
+■
+■Learning involves building on what you already know, so pay attention
+to the prior knowledge of your pupils.
+■
+■The role of the teacher is to bridge the gap between what’s already
+known and what’s about to be learnt.
+■
+■Activate prior knowledge regularly, for example, by starting the lesson
+with a short quiz or test.
+■
+■If students know very little about a subject, “create” prior knowledge
+by providing them with a framework (ideational scaffolding) in which
+they can place new knowledge.
+■
+■Present learners first with the most general concepts (more general,
+abstract, inclusive) and then become more specific (see also Chapter 16
+on Reigeluth’s elaboration theory).
+■
+■Instructional materials should include both new and previously
+acquired information whereby comparisons between old and new
+concepts are essential.
+References
+AUSUBEL, D. P. (1960). THE USE OF ADVANCE ORGANIZERS IN THE LEARNING AND RETENTION
+OF MEANINGFUL VERBAL MATERIAL. JOURNAL OF EDUCATIONAL PSYCHOLOGY, 51, 267–272. AVAILABLE
+FROM: WWW.COLORADO.EDU/FTEP/NODE/504/ATTACHMENT.
+AUSUBEL, D. P. (1963). THE PSYCHOLOGY OF MEANINGFUL VERBAL LEARNING. OXFORD: GRUNE &
+STRATTON.
+A well-known example of this can be found in research
+by Ausubel with Donald Fitzgerald (1961). Students who
+were supposed to learn about Buddhism were first given
+a short text on Christianity comparing these two religions.
+This comparative organizer in Ausubel and Fitzgerald’s
+own words “pointed out explicitly the principal similarities
+and differences between Buddhist and Christian doctrines.
+This comparison was presented at a much higher level of
+abstraction, generality, and inclusiveness than the Buddhism
+passage itself, and was deliberately designed to increase
+discriminability between the two sets of concepts” (p. 268).
+The frame of Christianity led to better learning and retention
+of the text than a historical text prior to reading, and
+also than an expository organiser that “explained principal
+Buddhist doctrines at a high level of abstraction, generality,
+and inclusiveness, without making any reference whatsoever
+to Christianity”.
+(p. 268)
+EXAMPLE
+Comparative
+organiser
+
+II
+PREREQUISITES FOR LEARNING
+62
+AUSUBEL, D. P. (1978). IN DEFENSE OF ADVANCE ORGANIZERS: A REPLY TO THE CRITICS. REVIEW
+OF EDUCATIONAL RESEARCH, 48, 251–257.
+AUSUBEL, D. P., & FITZGERALD, D. (1961). THE ROLE OF DISCRIMINABILITY IN MEANINGFUL
+VERBAL LEARNING AND RETENTION. JOURNAL OF EDUCATIONAL PSYCHOLOGY, 55, 266–274.
+BARNES, B. R., & CLAWSON, E. U. (1975). DO ADVANCE ORGANIZERS FACILITATE LEARNING?
+RECOMMENDATIONS FOR FURTHER RESEARCH BASED ON AN ANALYSIS OF 32 STUDIES.
+REVIEW OF EDUCATIONAL RESEARCH, 45, 637–659. READ ONLINE HERE: WWW.JSTOR.ORG/
+STABLE/1170068?SEQ=1#PAGE_SCAN_TAB_CONTENTS.
+HART, B., & RISLEY, T. R. (1995). MEANINGFUL DIFFERENCES IN THE EVERYDAY EXPERIENCE OF YOUNG
+AMERICAN CHILDREN. BALTIMORE, MD: PAUL H. BROOKES PUBLISHING COMPANY.
+KIRSCHNER, P. A. (2009). EPISTEMOLOGY OR PEDAGOGY, THAT IS THE QUESTION. IN S. TOBIAS
+AND T. M. DUFFY (EDS.). CONSTRUCTIVIST INSTRUCTION: SUCCESS OR FAILURE? (PP. 144–157). NEW YORK,
+NY: ROUTLEDGE.
+LAWTON, J. T., & WANSKA, S. K. (1977). ADVANCE ORGANIZERS AS A TEACHING STRATEGY: A
+REPLY TO BARNES & CLAWSON. REVIEW OF EDUCATIONAL RESEARCH, 47, 233–244.
+MAYER, R. E. (1979). CAN ADVANCE ORGANIZERS INFLUENCE MEANINGFUL LEARNING? REVIEW
+OF EDUCATIONAL RESEARCH, 49, 371–383.
+PIAGET, J. (1952). THE ORIGINS OF INTELLIGENCE IN CHILDREN. NEW YORK, NY: INTERNATIONAL
+UNIVERSITY PRESS. AVAILABLE FROM WWW.PITT.EDU/~STRAUSS/ORIGINS_R.PDF.
+ROSENSHINE, B. (2010). PRINCIPLES OF INSTRUCTION. GENEVA, SWITZERLAND: INTERNATIONAL
+BUREAU OF EDUCATION. AVAILABLE FROM WWW.IBE.UNESCO.ORG/FILEADMIN/USER_UPLOAD/
+PUBLICATIONS/EDUCATIONAL_PRACTICE S/EDPRACTICES_21.PDF
+ROSENSHINE, B. (2012, SPRING). PRINCIPLES OF INSTRUCTION: RESEARCH BASED PRINCIPLES
+THAT ALL TEACHERS SHOULD KNOW. AMERICAN EDUCATOR, 12–19, 39. AVAILABLE FROM WWW.
+AFT.ORG/PDFS/AMERICANEDUCATOR/SPRING2012/ROSENSHINE.PDF.
+WADSWORTH, B. J. (199619961). PIAGET’S THEORY OF COGNITIVE AND AFFECTIVE DEVELOPMENT:
+FOUNDATIONS OF CONSTRUCTIVISM. WHITE PLAINS, NY: LONGMAN PUBLISHING.
+Suggested readings and links
+HAILIKARI, T., KATAJAVUORI, N., & LINDBLOM-YLANNE, S. (2008).
+THE RELEVANCE OF PRIOR KNOWLEDGE IN LEARNING
+AND INSTRUCTIONAL DESIGN. AMERICAN JOURNAL OF
+PHARMACEUTICAL EDUCATION, 72(5), ARTICLE 113.
+AVAILABLE FROM HTTPS://WWW.NCBI.NLM.NIH.GOV/PMC/ARTICLES/
+PMC2630138/PDF/AJPE113.PDF.
+HEWSON, M. G., & HEWSON, P. W. (1983). EFFECT OF INSTRUCTION
+USING STUDENTS’ PRIOR KNOWLEDGE AND CONCEPTUAL
+CHANGE STRATEGIES ON SCIENCE LEARNING. JOURNAL OF
+RESEARCH IN SCIENCE TEACHING, 20, 731–743.
+AVAILABLE FROM HTTPS://ONLINELIBRARY.WILEY.COM/DOI/PDF/10.1002/
+TEA.3660200804.
+THIS VIDEO (MCREL – CLASSROOM INSTRUCTION THAT WORKS)
+HIGHLIGHTS THREE DIFFERENT TYPES OF ADVANCE ORGANISERS.
+AVAILABLE FROM HTTPS://YOUTU.BE/ARFKDV8AUIK.
+DIFFERENT TYPES OF GRAPHIC ORGANISERS AND THEIR
+PURPOSES.
+AVAILABLE FROM HTTPS://YOUTU.BE/_LTLQVKV3YI.
+
+63
+6   WHAT YOU KNOW DETERMINES WHAT YOU LEARN
+THIS PRESENTATION BY SUSIE GRONSETH FOCUSES ON
+MEANINGFUL RECEPTION LEARNING AND SCHEMA THEORIES TO
+UNDERSTAND HOW LEARNERS ACQUIRE, REMEMBER, AND APPLY
+LEARNT INFORMATION. A TRANSCRIPT IS
+AVAILABLE FROM HTTPS://GOO.GL/VQBIMW.
+COLLEGE STAR (SUPPORTING TRANSITION ACCESS AND
+RETENTION) PROVIDES RESOURCES TO HELP ALL DIFFERENT
+TYPES OF STUDENTS LEARN BETTER.
+AVAILABLE FROM WWW.COLLEGESTAR.ORG/MODULES/
+ADVANCE-ORGANIZERS.
+COMMON ADVANCE ORGANIZERS AND WHY THEY WORK.
+AVAILABLE FROM WWW.UNDERSTOOD.ORG/EN/SCHOOL-LEARNING/
+PARTNERING-WITH-CHILDS-SCHOOL/INSTRUCTIONAL-STRATEGIES/
+COMMON-ADVANCE-ORGANIZERS-AND-WHY-THEY-WORK.

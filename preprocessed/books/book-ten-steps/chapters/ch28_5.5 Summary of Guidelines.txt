@@ -1,0 +1,117 @@
+Step 2: Design Performance Assessments  109
+development portfolio for individualizing the sequence of learning tasks will
+be discussed in the next chapter. In that case, several assessors may update the
+portfolio: the teacher, the learner herself (self-assessments), peers (peer assess-
+ments), but also the employer, clients, and other stakeholders.
+5.5  Summary of Guidelines
+•
+If you set performance objectives for an educational program, then you
+need to start from an overall learning goal and first describe all relevant
+constituent skills and their relationships in a skill hierarchy.
+•
+If you construct a skill hierarchy, then you need to make a distinction
+between a vertical relationship where skills lower in the hierarchy ena-
+ble or are prerequisite for skills higher in the hierarchy and a horizontal
+relationship where skills adjacent to each other are ordered in time.
+•
+If you specify a performance objective for a constituent skill, then you
+need to clearly state what the learners are able to do after the training
+(action verb), under which conditions they are able to do it, which tools
+and objects they must use, and which standards apply for acceptable
+performance.
+•
+If you specify the standards for acceptable performance, then you need
+to make a distinction between criteria that must be met (e.g., minimum
+requirements for speed and accuracy), values that must be taken into
+account (e.g., satisfying particular rules, conventions, and regulations),
+and attitudes that must be exhibited by the task performer.
+•
+If you classify performance objectives, then you need to make a distinc-
+tion between nonrecurrent constituent skills (involving problem solving,
+reasoning, and decision making), recurrent constituent skills (involving
+application of rules or use of procedures), and skills that are both nonre-
+current and recurrent (recognizing when rules/procedures do not work
+so as to switch to a problem-solving, reasoning, and decision-making
+mode).
+•
+If you classify performance objectives as recurrent, then you need to
+make a further distinction between not to be automated constituent
+skills (requiring presentation of procedural information) and to be auto-
+mated constituent skills (also requiring part-task practice). Feasibility
+is an important consideration because reaching full automaticity is an
+extremely time-consuming process.
+•
+If you develop performance assessments, then you need to construct
+scoring rubrics for all aspects of performance, including descriptions of
+the standards and the scales that enable the assessor to give a judgment
+for all standards. Adding narrative information to the ratings will be very
+helpful for the learners.
+•
+If you use performance assessments to monitor learner progress, then
+you should apply a constant set of standards, make a distinction between
+
+110  Step 2: Design Performance Assessments
+vertical and horizontal assessments, and distinguish levels of assessment
+from highly specific to global. Electronic development portfolios are
+useful tools for this.
+Glossary Terms
+Competence map; Constituent skill; Development portfolio; Double-­
+classified constituent skill; Formative assessment; Horizontal assessment;
+Nonrecurrent constituent skill; Performance assessment; Performance objec-
+tive; Recurrent constituent skill; Scoring rubric; Skill decomposition; Skill
+hierarchy; Standards; Terminal objective; To-be-automated recurrent con-
+stituent skills; Vertical Assessment
+
+Chapter 6
+Step 3
+Sequence Learning Tasks
+Necessity
+Learning tasks are organized in simple-to-complex categories or task classes.
+In exceptional cases, such as when designing short, inflexible training pro-
+grams, you might choose to skip this step and treat all learning tasks as
+belonging to a single task class.
+
+112  Step 3: Sequence Learning Tasks
+Although the Ten Steps makes use of authentic whole tasks, it is definitely
+not the case that the learner is “thrown into the deep end of the swimming
+pool to either swim or drown.” When learning to swim—in the Netherlands
+in any event—children begin in very shallow water with very simple tech-
+niques and with the aid of different types of flotation device. They progress
+through a series of eight stages until they are capable of doing all of the
+things necessary for getting their first swimming diploma, such as treading
+water for 15 seconds fully clothed, swimming two different strokes (crawl
+and backstroke) for 25 meters each, and swimming under water for 3 meters.
+After getting this diploma they can go on to their next diplomas in the same
+way. The techniques they have to learn and the steps that they have to carry
+out are, for the most part, organized from simple to complex through the
+stages.
+This chapter discusses methods for the sequencing of task classes that
+define simple-to-complex categories of learning tasks. For each task class,
+the characteristics or features of the learning tasks belonging to it need to
+be specified. This allows both already developed learning tasks to be assigned
+to their appropriate task classes as well as additional tasks to be selected
+and developed. The progression of task classes—filled with learning tasks—­
+provides a global outline of the training program.
+The structure of this chapter is as follows. Section 1 discusses whole-
+task sequencing for defining task classes, including simplifying conditions,
+emphasis manipulation, and knowledge progression methods. All of these
+methods start the training program with a task class containing whole tasks
+representative for the simplest tasks encountered in the real world. Sec-
+tion 2 discusses the issue of learner support for tasks within the same task
+class. Whereas learning tasks within the same task class are equally complex,
+a high level of support is typically available for the first learning task. This
+support is gradually and systematically decreased in the course of the fol-
+lowing tasks until no support is available for the final learning task or tasks
+within the task class. Section 3 discusses part-task sequencing. There are
+exceptional cases where it may be impossible to find a task class simple
+enough to start the training. In those cases, it may be necessary to break the
+complex skill down into meaningfully interrelated clusters of constituent
+skills (i.e., the ‘parts’) that are subsequently dealt with in the training pro-
+gram. Section 4 discusses the realization of individualized learning trajec-
+tories. A structure of task classes with learning tasks with different levels of
+support and guidance can be used as a task database. Based on performance
+assessments, tasks that best fit the learning needs of individual learners are
+then selected from this database. It is also possible and may be desirable to
+teach learners the self-directed learning skills necessary for selecting suitable
+learning tasks (through ‘second-order scaffolding’). The chapter concludes
+with a brief summary.

@@ -1,0 +1,43 @@
+12  Four Blueprint Components
+of a training blueprint built from the four components in section 1, sections 2
+through 6 explain how well-designed blueprints deal with the three prob-
+lems discussed in the previous chapter. Section 2 describes how the blue-
+print prevents compartmentalization by its focus on the integration of skills,
+knowledge, and attitudes into one interconnected knowledge base. Sec-
+tion 3 describes how the blueprint avoids fragmentation by its focus on learn-
+ing to coordinate constituent skills in real-life task performance. Section 4
+describes how the blueprint deals with the transfer paradox by acknowledging
+that complex learning involves qualitatively different learning processes with
+different requirements for instructional methods. Section 5 explains how the
+dynamic selection of learning tasks, either by the teacher/system or by the
+‘self-directed’ learner, makes individualized instruction possible. Section 6
+discusses the use of traditional and new media for each of the four compo-
+nents. The chapter concludes with a brief summary.
+It should be noted that most of what is discussed in this chapter is fur-
+ther elaborated on in Chapters 4–13; in particular, Chapter 4 deals with
+designing learning tasks, Chapter 7 with designing supportive information,
+Chapter 10 with designing procedural information, and Chapter 13 with
+designing part-task practice. The current chapter provides the basic knowl-
+edge about the four components and serves as an advance organizer to help
+better understand and integrate what follows.
+2.1 Training Blueprints
+The central message of this chapter and, indeed, of this whole book is that
+environments for complex learning can always be described by four inter-
+related blueprint components (see Figure 2.1), namely:
+1. Learning tasks: authentic whole-task experiences based on real-life tasks
+and situations that aim at integrating knowledge, skills, and attitudes.
+The whole set of learning tasks exhibits high variability, is organized in
+simple-to-complex task classes, and exhibits diminishing learner sup-
+port and guidance within each task class.
+2. Supportive information: information helpful for learning and performing
+the problem-solving, reasoning, and decision-making aspects of learning
+tasks, explaining how a domain is organized and how problems in that
+domain are (or should be) approached. Supportive information is speci-
+fied per task class and is always available to learners. This information
+provides a bridge between what learners already know and what they
+need to know to successfully carry out the learning tasks.
+3. Procedural information: information prerequisite for learning and per-
+forming routine aspects of learning tasks. Procedural information speci-
+fies exactly how to perform the routine aspects of the task (i.e., how-to
+instructions) and is best presented just in time, precisely when learners
+need it. It is quickly faded as learners gain more expertise.

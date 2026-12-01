@@ -1,0 +1,131 @@
+158  Step 4: Design Supportive Information
+commonalities that are central in the general information. Thus, in terms
+of instructional time, the ‘in-between’ strategies will be roughly similar. By
+default, the inductive-expository strategy may be used in the beginning of
+an educational program when learners are still novices, and the deductive-
+inquisitory strategy may be used later in the educational program when
+learners have already acquired some knowledge of the domain.
+Resource-Based Learning
+The previous subsections assumed that the teacher or another intelligent
+agent is responsible for providing supportive information, which is then pre-
+sented to the learners in either a ready-made form or by asking leading
+questions. In Chapter  2, this approach was called planned information pro-
+vision and contrasted with resource-based learning (Hill & Hannafin, 2001).
+The distinction between planned information provision and resource-based
+learning is similar to the distinction made before between adaptive learning
+and on-demand education. In adaptive learning, it is the teacher or another
+intelligent agent selecting the learning tasks; in on-demand education, it is
+the self-directed learner selecting the learning tasks. Likewise, in planned
+information provision, it is an intelligent agent being responsible for pro-
+viding the supportive information; in resource-based learning, it is the self-
+directed learner who must search and find this information in books and
+articles, the Internet, multimedia sources, and so forth (or, if it begins with
+presenting basic resources which themselves are not sufficient, learners must
+search for additional resources).
+Thus, if we want self-directed learners to search and find the supportive
+information they need to perform the learning tasks, resource-based learn-
+ing is the preferred strategy. But what if learners do not yet possess the
+information literacy skills necessary for searching and finding information?
+Then, we use an approach similar to the one discussed in Step 3, dealing
+with the sequencing of learning tasks. If learners are explicitly taught how
+to select their own learning tasks, a process of second-order scaffolding is
+needed with a gradual shift from adaptive learning to on-demand education.
+Likewise, if learners are explicitly taught how to search and find useful sup-
+portive information, a process of second-order scaffolding is needed with a
+gradual shift from planned information provision to resource-based learning
+(Brand-Gruwel, Wopereis, & Vermetten, 2005; Wopereis & van Merriënboer,
+2011). The development of such information literacy skills will be further
+discussed in Chapter 14.
+7.4  Cognitive Feedback
+In the Ten Steps, performance assessments yield information on the quality of
+all aspects of performance or constituent skills and thus provide informative
+
+Step 4: Design Supportive Information  159
+feedback to the learner (as described in Step 2). In contrast to recurrent
+constituent skills, nonrecurrent constituent skills make an appeal to knowl-
+edge in the form of cognitive strategies and mental models (cf. Figure 2.2,
+showing how knowledge is connected to nonrecurrent constituent skills,
+and Chapters 8 and 9, describing the analysis of, in order, cognitive strategies
+and mental models). Thus, if performance assessments indicate that particu-
+lar nonrecurrent constituent skills are not yet performed by the learner up
+to the standards and that points-of-improvement exist, it will be helpful to
+provide feedback related to the knowledge underlying these aspects of the
+complex skill. This is called cognitive feedback (Butler & Winne, 1995). In the
+Ten Steps, it is seen as one type of supportive information because it consists
+of information (including prompts, cues, and questions) that helps learners
+construct or reconstruct their cognitive schemas in a process of elaboration,
+with the aim of improving future performance. Thus, cognitive feedback
+shares its focus on schema construction through elaboration with the other
+instructional methods for the presentation of supportive information. The
+following subsections describe how learners can be stimulated to reflect
+on the quality of their cognitive strategies and mental models, and why the
+diagnosis of intuitive strategies and/or naïve mental models may be neces-
+sary when learners fail to improve on particular nonrecurrent constituent
+skills for a prolonged period of time.
+Promoting Reflection
+Cognitive feedback stimulates learners to critically reflect on the quality of
+both their personal problem-solving processes and the solutions they have
+found so that they can develop more effective cognitive strategies and men-
+tal models. In contrast to corrective feedback (described in Chapter 10), the
+main function of cognitive feedback is not the detection and correction of
+errors, but rather the fostering of reflection by the receiver. Guasch et al.
+(2013) and Popova, Kirschner, and Joiner (2014) also refer to this as ­epistemic
+feedback. A basic method for promoting reflection is to ask learners to criti-
+cally compare and contrast their own problem-solving processes and—
+intermediate—solutions with those of others (cf. method 6 in Table 7.2).
+For example, learners can be asked to compare their own:
+•
+Problem-solving processes with SAPs presented in the instructional
+materials, modeling examples of experts illustrating those SAPs, or
+problem-solving processes reported by other learners. This will often
+require learners to document their own problem-solving process in a
+process report or video recording.
+•
+Solutions, or intermediate solutions, with solutions presented in case
+studies, expert solutions, the solutions of previous encountered prob-
+lems, or solutions reported by other learners.
+
+160  Step 4: Design Supportive Information
+Comparing one’s own models and solutions with the models and solutions
+of experts may be especially useful in early phases of the learning process
+because it helps to construct a basic understanding of the task domain and
+of how to approach problems in this domain. Comparisons with models and
+solutions provided by peer learners may be especially useful in later phases
+of the learning process. Group presentations and group discussions typically
+confront learners with a wide range of alternative approaches and solutions,
+offering a degree of variability that can help them to fine-tune their own
+understanding of the task domain.
+Collins and Ferguson (1994) proposed many additional methods that pro-
+mote reflection through ‘feedback by discovery,’ such as selecting counter-
+examples, generating hypothetical cases, and entrapping learners (cf. the
+inquisitory methods presented in Table 7.2). An example of this is if a stu-
+dent in the field of patent examination has applied a particular method to
+classify patent applications, (s)he could be made aware of a counter-example
+of a situation in which this method will not work well or could be presented
+with a task in which the strategy used leads to a wrong decision. In another
+example, if a medical student decides that a patient has a particular disease
+because (s)he has particular symptoms, the instructor might present a hypo-
+thetical patient with the same symptoms that have arisen as a side effect of
+medication and not because of the diagnosed disease.
+Diagnosis of Intuitive Strategies and
+Naïve Mental Models
+It might happen that a learner is regularly informed that standards for a
+particular nonrecurrent aspect of performance have not been reached and
+that cognitive feedback on relevant cognitive strategies and mental models
+has been repeatedly provided but has not led to the desired improvements.
+Thus, the learner is showing persistent problems with one or more aspects
+of performance over a prolonged period of time. In such a case, an in-depth
+diagnostic process is needed to reveal possible intuitive cognitive strategies
+(see Section 8.2 for their analysis) or naïve mental models (see Section 9.2
+for their analysis) that might explain the lack of progress. In such situations,
+it is of utmost importance that the learner is invited to critically compare his
+or her own problem-solving process and mental models with those intuitive
+strategies and naïve models—and to work towards more effective strate-
+gies and models in an effortful process of conceptual change. More sugges-
+tions for how to deal with intuitive strategies and naïve models are given in
+Chapters 8 and 9. Outside of the artificial intelligence laboratory, computer-
+based systems are not yet able to perform an in-depth analysis of subopti-
+mal ­problem-solving, reasoning, and decision-making processes to provide
+cognitive feedback. Thus, the teacher or instructor will typically need to be
+deeply engaged with the learner and his or her learning process in order to
+provide this type of diagnostic feedback.

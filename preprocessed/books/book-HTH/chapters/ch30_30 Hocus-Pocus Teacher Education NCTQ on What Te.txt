@@ -1,0 +1,1352 @@
+329
+30    Hocus-Pocus Teacher Education
+DOI: 10.4324/9781003228165-36
+NCTQ ON WHAT TEACHERS DON’T LEARN IN SCHOOL
+HOCUS-POCUS TEACHER
+EDUCATION
+30
+
+330
+6
+Assessment
+HOCUS-POCUS TEACHER
+EDUCATION
+REPORT
+Learning about Learning: What every new teacher needs
+to know1
+QUOTE
+“The transfer of knowledge – from researchers to publishers to
+teacher educators to aspiring teachers – is not happening while
+the need to impart it has never been more urgent.”2
+Why You Should Read This Report
+Imagine, if you will, a world where doctors go to school for a number of
+years, taught by academics and other doctors, to learn their craft. In those
+years at school they learn and receive training in the laying of hands,
+homeopathy, the hidden medicinal qualities of semi-precious stones, and
+astrological healing. In the course of their study, they don’t however receive
+any information or training about anatomy, physiology, pathology, surgery,
+and/or antibiotics and antivirals. At the end of their schooling, they receive
+a diploma and can start their own practice or work in a hospital, taking
+“care” of patients, diagnosing illnesses, prescribing medications, and even
+operating on them. Sounds farfetched or even ludicrous doesn’t it? Yes it
+does, but luckily, in most countries, this isn’t the case.
+But what if we were to tell you that studies have shown that many
+teachers complete their education and training taking courses that teach
+them about the learning pyramid, learning styles, multiple intelligences,
+21st-century skills, and digital natives (all of which we discussed in the
+final chapter of HLH, The ten deadly sins). In the course of their study, they
+don’t however, receive any information or training in human cognitive
+architecture, cognitive psychology, spaced practice, retrieval practice,
+interleaving, elaboration, or other evidence-informed study or teaching
+1
+
+POMERANCE, L., GREENBERG, J., & WALSH, K. (2016, JANUARY). LEARNING ABOUT LEARNING: WHAT EVERY
+NEW TEACHER NEEDS TO KNOW. NATIONAL COUNCIL ON TEACHER QUALITY. AVAILABLE VIA WWW.
+NCTQ.ORG/DMSVIEW/LEARNING_ABOUT_LEARNING_REPORT.
+2
+IBID., P. V.
+30
+
+331
+30    Hocus-Pocus Teacher Education
+strategies. Sounds farfetched or even ludicrous doesn’t it? Yes it does, but
+unfortunately this is actually the case in many countries.
+Laura Pomerance et al. (2016) carried out a study for the National Council
+on Teacher Quality (NCTQ) entitled Learning About Learning: What Every New
+Teacher Needs to Know. In that report they showed the sorry state of teacher
+training in the United States with respect to the teaching future teachers
+about evidence-informed teaching and learning strategies and practices.
+Abstract of the Report
+Every year about 190,000 teacher candidates graduate from traditional
+teacher preparation programs believing they are ready to begin the
+relentlessly demanding career of teaching. Each of these aspiring
+teachers will have taken at least one education psychology course or
+instructional methods course (usually both) designed to teach them how
+children learn and how to create lessons whose content their students
+will remember. These topics then will be revisited in much of their other
+coursework. No other subjects will receive as much attention during
+teacher training as those that purportedly focus on how students learn.
+This report contends that textbooks used in this coursework neglect
+to teach what we know about how students learn despite its central
+importance in training. Compelling cognitive research that meets
+scientific standards about how to teach for understanding and retention
+barely gets a mention in many texts, while anecdotal information is
+dressed up as science. Theories du jour and debunked notions are being
+passed on to new teachers as knowledge and best practice.
+To write this report, we combed through thousands of pages of teacher
+education textbooks for discussion of research-based strategies that every
+teacher candidate should learn in order to promote student learning
+and retention. What few references we found were buried among pages
+discussing teaching strategies with much less – often no – scientific merit.
+This report asserts that textbook publishers and authors are failing the
+teaching profession, students, and the public by neglecting to provide our
+next generation of teachers with the fundamental knowledge they need
+to make learning “stick”. The transfer of knowledge – from researchers to
+publishers to teacher educators to aspiring teachers – is not happening
+while the need to impart it has never been more urgent.
+The Report
+Learning About Learning: What Every New Teacher Needs to Know,
+published in January 2016 by the National Council on Teacher Quality
+(NCTQ), is an incredibly important document for both the teaching
+profession in general and for teacher training specifically. To show
+
+332
+6
+Assessment
+both the quality and the gravity of the study, it begins with a prominent
+“Letter of support” from seven of the world’s most renowned educational/
+cognitive psychologists, such as Richard Mayer (Cognitive Theory of
+Multimedia Learning. HLH Chapter 5), John Dunlosky (Improving
+Students’ Learning With Effective Learning Techniques, HLH Chapter 21),
+Katherine Rawson (same), Daniel Robinson (one of the founders of
+Deans for Impact), and Hal Pashler (Organizing Instruction and Study to
+Improve Student Learning), most of whom are discussed in HLH.
+Pomerance, Greenberg, and Walsh analysed 48 textbooks
+3 – thousands
+of pages – used in a representative group of 219 American teaching
+preparation programs. They looked for information and explanations on
+evidence-based (or better, evidence-informed if you ask us) strategies that
+every new teacher should know and be able to apply. The reason for doing
+the study was because, in their opinion, it’s an imperative that future
+teachers are taught how children learn and how to create lessons whose
+content their students will learn and remember.
+What Are These Evidence-Based Strategies?
+Using the report Organizing Instruction and Study to Improve Student
+Learning: A Practice Guide (Pashler et al., 2007) from the Institute of
+Education Sciences, the research institute from the U.S. Department
+of Education, the researchers identified a series of proven general
+approaches to improve student learning, regardless of age/year or
+lesson content. Even better, these strategies work exceptionally well for
+“struggling students’ as well. Six learning strategies stood way out above
+the pack because they’re underpinned by an extremely large amount of
+high-quality research.
+Two of the six strategies are focused on taking in information; that is
+(1) pairing graphics with words and (2) linking abstract concepts with
+concrete representations. Two others guarantee that learners connect
+information to deepen their understanding (or pre-existing knowledge);
+that is (3) posing probing questions (or epistemic questions) on the how,
+why, what if, and how do you know? as well as (4) repeatedly alternating
+problems with their solutions provided and problems that students must
+solve. Finally, there were two strategies on helping students remember what
+they learned through (5) distributing practice, meaning that learners should
+practice material several times after initial learning instead of practicing
+hours and hours on end, and (6) formative and summative assessment of
+what has been learned versus what should have been learned.
+3
+HERE IS A LINK TO THOSE TEXTBOOKS: WWW.NCTQ.ORG/DMSVIEW/APPENDIX_A_557078
+Taking in information
+Connecting
+information
+Remembering
+information
+
+333
+30    Hocus-Pocus Teacher Education
+The premise behind their study was that textbooks drive instruction.
+They write, “Examination of course materials from teacher
+preparation programs in the sample testifies to the importance
+of textbooks in disseminating knowledge and training teachers.
+Textbooks are the backbone of coursework and a critical resource
+for the teaching profession” (p. 3). Though not all of the 219 courses
+in general methods, educational psychology, and subject-specific
+methods courses used a textbook, they found that more than 85%
+required a textbook to support instruction. They didn’t stop there
+and also examined lecture and discussion topics, assignments, and
+assigned readings (i.e., course syllabi) of the courses that didn’t use
+a textbook and found that those courses “typically address the same
+topics as courses with textbooks” (p. 3). In other words, you could say
+that while what was in the textbooks isn’t exactly what was taught
+in the courses and that it’s possible that things were taught outside
+of the materials the researchers studied, it seems fair to say that if
+the textbooks and syllabi didn’t discuss something, then it probably
+wasn’t taught. Their analysis confirms “common sense [that]:
+Textbooks both capture and reinforce the consensus of the field as
+to what future teachers need to know about instructional strategies.
+What these textbooks fail to cover is by no means inconsequential”
+(p. 3).
+Were These Strategies Part of the Textbooks
+and if So, to What Extent?
+According to the authors, looking for the six strategies was like
+looking “for six needles in a haystack. Even a sentence dedicated to
+one of the research-based strategies is infrequent” (p. 6), and they
+conclude that it’s highly unlikely that any of the strategies would make
+an impression on the students, let alone be remembered. Even if the
+bar was incredibly low and the criterion was simply mentioning the six
+strategies, you would expect in the 48 textbooks that there would be
+288 references (6 strategies x 48 textbooks). In reality there were just
+118 mentions total.
+They also found that none of the textbooks outlined all six strategies
+specifically. At best, they discussed two out of six. Of the textbooks,
+10% that discuss the proven effective learning strategies only spent 1–2
+sentences on them (see Figure 30.1 for a distribution of the amount of
+space dedicated to the six strategies). Not unimportant is to realise that
+each book has over 100 pages and in total there were more than 14,000
+pages.
+Textbooks drive
+instruction
+Needles in a
+haystack
+
+334
+6
+Assessment
+To try to get a handle on whether the students would learn the
+strategies, they looked at how often textbooks “adequately” covered, and
+not just mentioned, a strategy. They defined adequately as follows:
+1. The key concepts necessary to understand the strategy are present.
+For example if the textbook talks about combining text and images,
+concepts such as cognitive architecture, dual coding, memory stores,
+and so forth had to be used.
+2. The message was consistent. A textbook couldn’t, for example, say on
+one page that distributing practice is most productive immediately
+following instruction and somewhere else say that practice should be
+spaced at greater intervals.
+3. Each strategy was presented such that it conveys universality. “In
+referring to any of the six strategies, texts had to make it clear that the
+strategy could be applied no matter what the approach to instruction
+(i.e., teacher-directed instruction or cooperative learning)” (p. 7).
+The conclusion: no single textbook covered more than two strategies,
+while almost half didn’t even cover a single strategy! Looking at what
+was covered and what wasn’t, two of the strategies, namely repeatedly
+alternating solved and unsolved problems (interleaving) and assessing to
+boost retention (retrieval practice) weren’t covered in any textbook. In
+total, of 14,000 pages of textbook, less than 1% of the content was related
+to discussing the six strategies.
+But if those six strategies weren’t covered, what was? The study
+revealed that, in general, most textbooks focused on the following (p. 12):
+
+Q How teachers and students should organise themselves.
+
+Q The importance of student engagement.
+
+Q The benefits of cooperative learning.
+
+Q The merits and/or pitfalls of homework.
+
+Q How to activate prior knowledge (e.g., KWL or know/want to know/
+learned charts).
+Pomerance and her colleagues also looked at the hundreds of studies
+cited in the textbooks to determine the scientific rigour of the cited
+Key concepts
+discussed
+Consistency
+Universality
+Criteria for rigour
+1 page or more
+15%
+8%
+8%
+10%
+59%
+7–12 sentences
+3–6 sentences
+1–2 sentences
+No mention
+FIGURE 30.1 
+FREQUENCY
+AND LENGTH OF
+MENTIONS OF
+ANY OF THE SIX
+FUNDAMENTAL
+INSTRUCTIONAL
+STRATEGIES
+(POMERANCE
+ET AL., 2016).
+
+335
+30    Hocus-Pocus Teacher Education
+studies. The criteria that they used were based on standards of the
+Institute of Education Sciences (IES; the “research arm” of the U.S.
+Department of Education). These standards include, among other
+things, adequate sample size, internal and external validity, use of a
+treatment and a control group either randomly selected or equivalent in
+composition, whether learning/achievement was actually measured, and
+whether or not an impact on actual learning was found. Here we see the
+same sorrowful results. Only 7% of the sampled citations satisfied these
+standards (see Figure 30.2).
+NO
+Primary sources
+7% Lack of internal validity
+3% Lack of external validity
+9% No learning/achievement outcome
+5% Focal strategy has no/limited impact on learning
+3% Other weaknesses
+7% Have strongest potential to meet IES standards
+NO
+Secondary
+sources
+YES
+Primary sources
+27%
+7%
+66%
+FIGURE 30.2 
+SCIENTIFIC
+RIGOUR BEHIND
+TEXTBOOK
+REFERENCES
+(POMERANCE
+ET AL., 2016).
+NO = DOESN’T
+MEET THE IES
+STANDARDS;
+YES = MEETS THE
+IES STANDARDS
+TO A CERTAIN
+EXTENT.
+The researchers also looked at 48 elementary and secondary teacher
+preparation programmes that use the reviewed textbooks. However, also
+within these programmes, the six strategies were virtually non-existent
+during lessons. And if they were discussed, they were hardly practiced,
+except for posing probing questions (see Figure 30.3) though this was
+primarily a strategy their teachers used.
+Program prep (n=48)
+Distributing practice
+Assessing to boost retention
+Pairing graphics with words
+Instructional Strategy
+Linking abstract concepts with
+concerte representations
+Repeatedly alternating
+problems with their solutions
+provided and problems that
+students must solve
+Posing probing questions
+Percent of texts or programs
+0
+10
+0%
+22%
+41%
+60%
+25%
+13%
+4%
+6%
+17%
+0%
+0%
+0%
+20
+30
+40
+50
+60
+70
+80
+90
+100
+Textbook coverage (n=48)
+FIGURE 30.3 
+COMPARISON OF
+THE COVERAGE
+OF STRATEGIES IN
+TEXTBOOKS AND
+PREPARATION IN
+COURSEWORK
+(POMERANCE
+ET AL., 2016).
+
+336
+6
+Assessment
+We’d like to close this section with two disheartening results:
+
+Q The average textbook or syllabus is more likely to encourage future
+teachers to adapt their instruction to students’ learning styles – which
+is a myth with no empirical support whatsoever – than to explain the
+information processing model, which explains our learning processes.
+
+Q Even if one or more of the six strategies are mentioned, they almost
+never include details needed for effective classroom use (e.g., the delay
+between sessions of distributing practice should be weeks and months
+and not a day or two). This means that a future teacher might have
+heard of a strategy but has no idea how to use it in the class.
+Recommendations of the Report
+Pomerance and colleagues close their report with a few
+recommendations for authors and publishers. Their first
+recommendation is that textbooks should be a “how to” guide for
+teachers, presenting them with what they need to know about effectively
+implementing fundamental instructional strategies in the classroom.
+Also, at a minimum, textbooks “should present the six fundamental
+instructional strategies as the cognitive bedrock of effective instructional
+design. The strategies should be presented in depth, and their universal
+applicability should be clear” (p. 27).
+In addition, they recommend that publishers should insist/require
+that most if not all references be primary sources that satisfy the criteria
+for well-designed studies according to IES standards. Finally, if there is
+a valid reason to include discussions of instructional topics that have
+little to no support, these must be clearly set apart from well-designed
+studies.
+Conclusions
+There are staggeringly few references to evidence-based strategies in the
+textbooks and syllabi being used to teach and train future teachers. And
+this while
+[t]extbooks are a critical and indispensable means for applying
+the best work by education researchers to teacher training, and for
+preparing those on whom we depend to educate our children. It is
+beyond disheartening that there is not a closer examination of text­
+book content along with higher standards around the science and
+knowledge textbooks are pushing into the field. In fact, we might go
+so far as to suggest that pushing weak, even junk science on aspiring
+teachers is educational malpractice. (p. 27)
+
+337
+30    Hocus-Pocus Teacher Education
+And the fault doesn’t lie only in the teacher training institutions.
+Textbook publishers and authors also fail terribly because they ignore
+the fundamental knowledge necessary for good teaching and learning
+and this is by no means inconsequential. After all, the next generation
+teachers are being disadvantaged and even worse, their students
+will be suffering because of it. And it’s not just the textbook authors
+who are responsible; the teacher prep programmes aren’t any better.
+Cognitive research that meets scientific standards about how to teach for
+understanding and retention is sorely lacking in textbooks, syllabi, and
+programmes. This stands in stark contrast with the enormous amount of
+anecdotal evidence on teaching strategies and classroom management
+there, all dressed up as solid science.
+Addressing These Challenges
+Rather than providing a representative example of how the lessons of
+the report might play out in a classroom, we end this final chapter with
+two real-world examples of how the field is beginning to address these
+challenges – both of which we think provide reasons to be hopeful.
+The first is Deans for Impact (DfI), founded in large part as a response
+to the damning conclusions of such reports on the state of Educator
+Preparation. As such, DfI works with Educator Preparation programmes
+across the U.S. to improve the ways teacher candidates are readied for the
+profession.
+Central to their work is the belief that understanding evidence-
+informed approaches (what DfI refers to as “learning science”) and being
+able to apply this understanding in instructional contexts should be a
+foundational component of any effective teacher training experience.
+To underpin this commitment, DfI collaborated with leading cognitive
+scientist Dan Willingham to create The Science of Learning (Deans
+for Impact, 2016) a cornerstone paper naming those high-leverage,
+evidence-informed practices a teacher could employ – along with specific
+illustrations of what that might look like in the form of teacher actions
+(see Figure 30.4).
+They then created learning experiences and assessments that mapped
+onto the cornerstone principles and associated teacher actions, such that
+trainee teachers’ knowledge and application of learning science could be
+captured and their growth over time could be determined.
+The reason for hope in DfI’s model is that it shows how evidence-
+informed approaches to instruction can be infused into the
+programmatic and practical experiences trainee teachers receive
+in systematic ways. Through their time working with Schools of
+Education and the candidates who pass through them, DfI has come to
+Deans for Impact
+Collaboration with
+cognitive scientists
+and educational
+psychologists
+Learning by Scientific
+Design
+
+338
+6
+Assessment
+1 | How do Students Understand new ideas?
+Cognitive Principles
+Practical Implications for the
+Classroom
+Students learn new ideas by
+Q a well-sequenced curriculum is
+reference to ideas they already know.
+important to ensure that students
+have the prior knowledge they need to
+master new ideas.
+Q teachers use analogies because
+they map a new idea onto one that
+students already know. But analogies
+are effective only if teachers elaborate
+on them, and direct student attention
+to the crucial similarities between
+existing knowledge and what is to be
+learned.
+FIGURE 30.4 
+ONE EXAMPLE
+COGNITIVE
+PRINCIPLE AND
+ITS APPLICATION
+TO THE
+CLASSROOM IN
+THE FORM OF
+SUGGESTED
+TEACHER
+ACTIONS.
+learn where and how evidence-informed approaches have traditionally
+shown up in the teacher trainees’ experience. In their report,
+Learning by Scientific Design (LbSD; Deans for Impact, 2020), they
+describe conversations with teacher-candidates “who have described
+taking a single course on learning science (often labeled “education
+psychology”), usually at the beginning of their teacher preparation,
+that is otherwise disconnected to the rest of their coursework and
+clinical experiences” (p. 17). Rather than seeing learning science as
+an add-on to the candidate experience, DfI instead envisioned a fully
+integrated approach, including the following (p. 20):
+
+Q Developing and administering the LbSD [Learning Science] Assessment.
+
+Q Identifying strengths and growth areas within their programs.
+
+Q Building faculty knowledge of learning science.
+
+Q Observing teacher-candidates to explore how knowledge of learning
+science can impact pedagogical practice.
+
+Q Examining coursework structure and field placements to determine
+how they might align with learning science as a focus.
+Efforts such as these address the very concerns outlined in the NCQT
+report by placing the applied science of learning at the heart of an
+emerging teacher’s experience rather than tangential to it. Indeed,
+in their follow-up report, Deepening Meaning and Learning (Deans
+for Impact, 2021) DfI was able to demonstrate through subsequent
+administration of the same learning science assessment, “sizable
+differences between the scores of teacher-candidates who had access to
+learning-science-focused learning opportunities, and those who did not”
+(p. 4) after just one year of implementing the above practices. In other
+words, providing focused attention to the role learning science plays
+
+339
+30    Hocus-Pocus Teacher Education
+in classroom practice and using that to redesign the teacher training
+experiences actually works.
+The second example comes from the world of education policy at the
+national level: England’s Department for Education (DfE) and their Early
+Career Framework (ECF; Department for Education, 2021). This framework,
+developed with the Chartered College for Teaching and the Educational
+Endowment Foundation (amongst others), is meant to support the
+professional development of novice teachers.
+The ECF connects to the arc of a teacher’s career (the DfE refers to this
+as the Golden Thread) with evidence-informed practice underpinning
+expectations for early career teachers, middle/senior leaders, headship,
+and executive headship. Significantly, the ECF emphasises what
+beginning teachers are entitled to and provides a fully sponsored two-year
+package of structured training and support, which has been built on the
+best available evidence from learning and teaching research. The support
+includes funding and guaranteeing 5% off-timetable in the second year of
+teaching for all early career teachers; early career teachers will continue
+to have a 10% timetable reduction in their first year of induction; creating
+high quality, freely available ECF curricula and training materials;
+establishing full, high quality ECF training programmes; funding time
+for mentors to support early career teachers; and fully funded mentor
+training.
+The DfE also designed a Core Content Framework as a basis for teacher
+education and training. This framework defines the standards that each
+teacher minimally needs to meet in their teacher education drawing on
+the best available evidence. It consists of eight standards:
+1. Set high expectations.
+2. Promote good progress.
+3. Demonstrate good subject and curriculum knowledge.
+4. Plan and teach well-structured lessons.
+5. Adapt teaching.
+6. Make accurate and productive use of assessment.
+7. Manage behaviour effectively.
+8. Fulfil wider professional responsibilities.
+Each of these standards begins (see left-hand column in Figure 30.5)
+with what the teacher-in-training should know at the completion
+of the curriculum (Learn that . . .) based on the best available
+educational research. The right-hand column contains a list of things
+that the teacher-in-training should be able to do upon completion
+of the curriculum (Learn how to . . .), explaining how the teacher can
+accomplish the given goal and what it looks like in practice, again
+based on research-based knowledge, as well as conversations with
+ Early Career
+Framework
+Golden Thread
+Core Content
+Framework
+
+340
+6
+Assessment
+How Pupils Learn (Standard 2 | Promote good progress)
+Learn that . . .
+Learn how to . . .
+1 | learning involves a lasting
+avoid overloading working memory, by:
+change in pupils’ capabilities
+Q Receiving clear, consistent, and effective
+or understanding.
+mentoring in how to take into account
+2 | Prior knowledge plays an
+pupils’ prior knowledge when planning how
+important role in how pupils
+much new information to introduce.
+learn; committing some
+Q discussing and analysing with expert
+key facts to their long-term
+colleagues how to reduce distractions that
+memory is likely to help
+take attention away from what is being
+pupils learn more complex
+taught (e.g., keeping the complexity of a task
+ideas.
+to the minimum, so that attention is focused
+3 | an important factor in
+on the content).
+learning is memory, which can
+and – following expert input – by taking
+be thought of as comprising
+opportunities to practise, receive feedback and
+two elements: working
+improve at:
+memory and long-term
+Q Breaking complex material into smaller steps
+memory.
+(e.g., using partially completed examples to
+4 | working memory is where
+focus pupils on the specific steps).
+information that is being
+Build on pupils’ prior knowledge, by:
+actively processed is held, but
+Q discussing and analysing with expert
+its capacity is limited and can
+colleagues how to sequence lessons to
+be overloaded.
+that pupils’ secure foundational knowledge
+5 | long-term memory can
+before encountering more complex content
+
+be considered as a store of
+Q discussing and analysing with expert
+
+knowledge that changes as
+colleagues how to identify possible
+
+pupils learn by integrating
+misconceptions and plan how to prevent
+
+new ideas with existing
+these forming.
+
+knowledge.
+and – following expert input – by taking
+
+6 | where prior knowledge is
+opportunities to practise, receive feedback and
+
+weak, pupils are more likely
+improve at:
+
+to develop misconceptions,
+Q encouraging pupils to share emerging
+
+particularly if new ideas are
+understanding and points of confusion so
+
+introduced too quickly.
+that misconceptions can be addressed.
+FIGURE 30.5
+ANOTHER
+EXAMPLE OF
+LEVERAGING
+COGNITIVE
+SCIENCE FOR
+TEACHER
+PRACTICE FROM
+THE ITT CORE
+CONTENT
+FRAMEWORK
+(DFE).
+professionals, such as scholars, pedagogical centres, and of course
+teachers (DfE, 2019).
+In a separate initiative, the Education Endowment Foundation created
+toolkits discussing more than 40 different approaches to improve
+teaching and learning, and which demonstrate efficacy according to
+the average impact on learning, cost of implementing the approach and
+strength of supporting evidence. In the EEF’s own words: “The Toolkits do
+not make definitive claims as to what will work to improve outcomes in a
+given school. Rather they provide high quality information about what is
+likely to be beneficial based on existing evidence”.
+
+341
+30    Hocus-Pocus Teacher Education
+All of which feels like a fitting place to draw our exploration of
+effective teaching to an end. If there’s a theme to this book, perhaps it’s, as
+Dylan Wiliam has said, “everything works somewhere and nothing works
+everywhere”. However, just because the contextually dependent nature of
+teaching demands that we remain cognisant of our setting, that doesn’t
+mean we cannot make best bets around what is more or less likely to be
+beneficial for the students in our charge.
+That was our hope in writing this book: not to offer a panacea for
+teaching, but rather to articulate and exemplify a series of best bets
+around what works and why that teachers can pick up, internalise, adapt,
+and apply to their own contexts and approaches.
+The field of education and the evidence that underpins it will continue
+to evolve and there will no doubt be the odd mutation along the way.
+For now at least, we hope you have enjoyed exploring with us some of
+the seminal works and telling moments in its evolution to date, and that
+you gained something useful from our snapshot of this unimaginably
+complex and wonderful practice we call teaching.
+Takeaways
+
+Q What works as a teaching or study strategy is often/usually not
+included in textbooks for future teachers.
+
+Q Textbooks used in training future teachers neglect to teach what we
+know about how students learn despite its central importance in
+training.
+
+Q When a textbook cites research, the research of often secondary
+(someone writing about someone else’s study) and not primary (the
+actual study) and in 93% of the cases fails to meet the minimal criteria
+for scientific rigour.
+
+Q Many textbooks focused on more nebulous areas such as engagement
+and co-operative learning.
+
+Q Many misconceptions which are learned in initial teacher training can
+endure for years without being challenged.
+References
+DEANS FOR IMPACT. (2016). THE SCIENCE OF LEARNING. AVAILABLE VIA HTTPS://
+DEANSFORIMPACT.ORG/WP-CONTENT/UPLOADS/2016/12/THE_SCIENCE_OF_LEARNING.PDF
+DEANS FOR IMPACT. (2020). LEARNING BY SCIENTIFIC DESIGN: EARLY INSIGHTS FROM A NETWORK
+TRANSFORMING TEACHER PREPARATION. AVAILABLE VIA HTTPS://DEANSFORIMPACT.ORG/
+WP-CONTENT/UPLOADS/2020/03/DEANS_FOR_IMPACT_LBSD_REPORT_FINAL-1.PDF
+DEANS FOR IMPACT. (2021). DEEPENING MEANING AND LEARNING: HOW FUTURE TEACHERS
+ARE PUTTING LEARNING SCIENCE INTO ACTION TO SUPPORT ALL STUDENTS. AVAILABLE VIA HTTPS://
+DEANSFORIMPACT.ORG/WP-CONTENT/UPLOADS/2021/06/DFI_DEEPENING-MEANING-AND-
+LEARNING.PDF
+DEPARTMENT FOR EDUCATION. (2019). ITT CORE CONTENT FRAMEWORK. AVAILABLE VIA
+HTTPS://ASSETS.PUBLISHING.SERVICE.GOV.UK/GOVERNMENT/UPLOADS/SYSTEM/UPLOADS/
+
+342
+6
+Assessment
+ATTACHMENT_DATA/FILE/843676/INITIAL_TEACHER_TRAINING_CORE_CONTENT_FRAMEWORK.
+PDF
+DEPARTMENT FOR EDUCATION. (2021). EARLY CAREER FRAMEWORK. AVAILABLE VIA WWW.
+GOV.UK/GOVERNMENT/PUBLICATIONS/EARLY-CAREER-FRAMEWORK-REFORMS-OVERVIEW/
+EARLY-CAREER-FRAMEWORK-REFORMS-OVERVIEW
+Education Endowment Foundation. Teaching and Learning Toolkit: An accessible summary of
+education evidence. Available via https://educationendowmentfoundation.org.uk/education-evidence/
+teaching-learning-toolkit
+PASHLER, H., BAIN, P., BOTTGE, B., GRAESSER, A., KOEDINGER, K., MCDANIEL, M.,
+ET AL. (2007). ORGANIZING INSTRUCTION AND STUDY TO IMPROVE STUDENT LEARNING (NCER 2007–
+2004). NATIONAL CENTER FOR EDUCATION RESEARCH, INSTITUTE OF EDUCATION SCIENCES, U.S.
+DEPARTMENT OF EDUCATION. AVAILABLE VIA HTTPS://FILES.ERIC.ED.GOV/FULLTEXT/ED498555.PDF
+POMERANCE, L., GREENBERG, J., & WALSH, K. (2016, JANUARY). LEARNING ABOUT LEARNING:
+WHAT EVERY NEW TEACHER NEEDS TO KNOW. NATIONAL COUNCIL ON TEACHER QUALITY.
+AVAILABLE VIA WWW.NCTQ.ORG/DMSVIEW/LEARNING_ABOUT_LEARNING_REPORT.
+Suggested Readings and Links
+APPENDICES TO POMERANCE, L., GREENBERG, J., & WALSH, K. (2016,
+JANUARY). LEARNING ABOUT LEARNING: WHAT EVERY NEW TEACHER NEEDS TO
+KNOW. NATIONAL COUNCIL ON TEACHER QUALITY.
+AVAILABLE VIA WWW.NCTQ.ORG/DMSVIEW/ALL_APPENDICES
+IES STANDARDS FOR EXCELLENCE IN EDUCATIONAL RESEARCH
+AVAILABLE VIA HTTPS://IES.ED.GOV/SEER/INDEX.ASP
+SURMA, T., VANHOYWEGHEN, K, CAMP, G., & KIRSCHNER, P. A. (2018).
+DISTRIBUTED PRACTICE AND RETRIEVAL PRACTICE: THE COVERAGE OF
+LEARNING STRATEGIES IN FLEMISH AND DUTCH TEACHER EDUCATION
+TEXTBOOKS. TEACHING AND TEACHER EDUCATION, 74, 229–237.
+AVAILABLE VIA WWW.SCIENCEDIRECT.COM/SCIENCE/ARTICLE/PII/S07420
+51X17320656
+
+Glossary
+343
+Glossary
+Aptitude  Usually seen as a component of a competence to do a certain
+kind of work at a certain level. For Bloom it’s the amount of time
+required by the learner to attain mastery of a learning task.
+Assessment for learning  The use of low-stakes or no-stakes
+assessment as a learning or study strategy.
+Assessment of learning  The use of assessment to determine what has
+been learnt.
+Authenticity  An authentic teacher has subject matter expertise,
+passion and enthusiasm for their subject, is unique and maintains the
+necessary distance or proximity to their students.
+Backwash  When testing drives what is on the curriculum and how it is
+taught.
+Behavioural objective  A desired learning outcome that is stated in
+measurable terms (e.g., apply in a specific situation vs. understand),
+which gives direction to the learner’s study and forms the basis for
+assessment.
+Cognitive dissonance  We seek consistency in our attitudes and
+perceptions. If the two conflict, this leads to feelings of unease or
+discomfort. When these things aren’t cognitively consistent, we do all
+we can to change them until they become consistent.
+Cognitive load  The amount of information that working memory can
+hold at one time.
+Cognitive schema  A pattern of thought or behaviour that organises
+different categories of information and the relationships between
+them. And which guides our cognitive processes and behaviours.
+Communicative systems approach  A “systems approach” to
+communication that assumes that one cannot not communicate when
+in the presence of someone else. Whatever a person’s intentions are,
+others will infer meaning from this behaviour.
+Constructive alignment  A systems-based approach to teaching
+and learning where (1) the intended or desired learning outcomes
+are defined before teaching takes place, (2) the chosen instructional
+
+Glossary
+344
+approaches are well-suited for achieving the intended or desired
+outcomes, and (3) the assessment methods used are designed to
+reliably assess whether the intended or desired learning outcomes
+have been achieved.
+Contextual interference  Similar to interleaving, but here you make
+the task environment – not the task – more variable or unpredictable
+in a way that creates, at least temporarily, interference for the learner.
+Curricular knowledge  Knowledge of the full range of how to teach
+the content at a certain level, the instructional materials available,
+and when, why, and how to use or not use certain things in certain
+circumstances.
+Curse of knowledge/Curse of expertise  A cognitive bias that arises
+when a person who’s communicating with others, incorrectly assumes
+that everyone knows as much about a subject as they do. This not only
+makes it hard to imagine what it’s like not knowing what they know,
+but it also makes it difficult to share their knowledge, because they
+can’t understand the other’s state of mind.
+Desirable difficulties  The counterintuitive concept that there are
+ways of learning that may feel less effective and lead to more errors
+during the learning process, but that lead to better performance in
+the long term. Examples are retrieval practice, spaced practice, and
+interleaving.
+Direct Instruction (DI)  An explicit, carefully sequenced, and scripted
+model of instruction as prescribed by Engelmann. It’s a collection of
+formal, highly scripted, and formatted curricula in the form of lessons,
+textbooks, and sequencing.
+direct instruction (di)  A term that Barak Rosenshine gave to a set of
+variables found to be significantly related to student achievement. It
+is an instruction strategy, not a curriculum. In his original work, he
+referred to it as “explicit instruction”.
+Distributed practice  A study or learning strategy, where practice
+is split into a number of short sessions over a longer period of time
+instead of fewer, longer training sessions. Often called spaced practice.
+Eduquack  An Eduquack (neologism made up by Paul years ago;
+portmanteau word combining education + quackery) is the
+educational variant of what is commonly known as a quackademic:
+an academic with little or no real knowledge of what they’re talking
+about but who has no problem venting that ignorance. The Urban
+Dictionary calls them fraudulent or ignorant pretenders; a quackish or
+pseudoscientific academic.
+Enactive representation  A representation showing the actions
+appropriate for achieving a set result.
+
+Glossary
+345
+Encoding  Transforming the information coming from sensory input
+into a form so it can be stored in the brain; changing internal thoughts
+and external events into short term and long-term memory.
+Episodic memory  A type long-term memory that involves the
+recollection of specific events, situations, and experiences that we
+have encountered (i.e., episodes in our lives).
+External validity  How well the outcome of a study can be expected to
+also be expected in other settings. In other words, how generalisable
+the findings are across grade levels or subject areas. We see this in
+research that focuses on a highly specific student group such as
+middle school students struggling with basic arithmetic.
+Extraneous cognitive load  The mental effort needed to carry out a
+task caused by the instructional approach used to teach/carry out the
+learning task.
+Formative assessment/evaluation  A broad range of assessment
+procedures which allows teachers to frequently assess both their
+learners’ progress and the effectiveness of their own practice. Teachers
+can and should use this during the learning process to modify their
+teaching and student learning activities to improve student learning.
+Generative learning activities  Learning strategies or activities
+intended to improve students’ learning by prompting them to actively
+make sense of the material to be learned.
+Gestalt Psychology  A school of psychology founded in the 20th
+century looking at the human mind and behaviour as a whole.
+Grading on a curve  Adjusting student grades to ensure that the
+student scores are “properly” distributed (e.g., 20% receive As, 30%
+Bs, etc.), as well as a desired total average (e.g., a C grade average for a
+given test).
+Iconic representation  A representation showing the summary images
+or graphics that stand for a concept without defining it fully.
+Interleaving  A study or teaching strategy where variation and/or
+unpredictability in the training environment is introduced by mixing
+multiple subjects or topics during study and practice. The opposite
+is blocked practice where one topic is studied or practiced to mastery
+before moving on.
+Internal validity  The extent to which observed results represent
+the truth in the population being studied and, thus, are not due to
+methodological errors. Lack of internal validity makes it difficult
+if not impossible to infer causal relationships. Examples are these:
+all teachers at each participating school are assigned to the same
+condition, making it unclear whether treatment or school variables
+are responsible for the outcomes, or that there is no evidence of pre-
+test equivalence for groups in a quasi-experiment.
+
+Glossary
+346
+Intrinsic cognitive load  The mental effort needed to carry out a task
+caused by the task’s inherent complexity which is determined by the
+amount of information that needs to be processed (i.e., the number of
+new information elements in the task) and the task’s complexity which
+is determined by the interactivity of the elements.
+Learning  Relatively long-lasting/permanent changes in our long-term
+memory or behaviour.
+Learning task (in 4C/ID)  Authentic, whole-task experiences based on
+real tasks that integrate the necessary skills, knowledge, and attitudes
+organised in stages, with each stage having diminished learner
+support.
+Likert scale  A psychometric (psychological measurement) scale often
+used in questionnaires to measure perceptions, feeling, attitudes,
+etc. It assumes that the strength or intensity of an attitude is linear
+(e.g., a continuum from strongly agree to strongly disagree or very
+dull to very interesting), and also assumes that such attitudes can
+be measured. The scale usually has an odd number of choices (most
+typically 5, 7, or 9) with the centre-point being neutral.
+Mastery learning  A set of group-based, individualised, teaching and
+learning strategies based on the premise that students will achieve a high
+level of understanding in a given domain if they are given enough time.
+Mastery-based learning  An approach to learning and instruction
+where students must demonstrate their understanding of a topic or
+subject area before going on to another topic or subject area.
+Matthew effect  A social phenomenon where those with the most
+skills and/or resources are able to increase their position in society
+whereas those with the least are left behind.
+Metacognition  Called metamemory by Robert Bjork, the extent to
+which learners can validly and reliably judge their own learning or
+competence.
+Missing paradigm  Introduced by Lee Shulman, the missing paradigm
+relating to research on and requirements for teaching is the absence of
+content area knowledge in relation to teaching.
+Modality principle  Replacing information presented in one modality
+(e.g., a written explanation) coupled on another (e.g., a diagram) with
+information in two modalities such as a spoken explanatory text
+and a visual source of information (e.g., using visual and auditory
+modalities) has a positive effect on learning and transfer.
+Oracy  Similar to numeracy in mathematics or literacy in reading and
+writing, oracy is the fluent, confident, and correct use of the standard
+spoken form of one’s native language. It’s a person’s ability to express
+themself well; having the vocabulary to say what they want to say and
+the ability to structure their thoughts to make sense to others.
+
+Glossary
+347
+Orthographic encoding  Understanding the rules by which something
+is written such as spelling, punctuation, or syntax.
+Part-task practice  Here students perform/practice routine activities to
+develop a high level of automaticity. Part-task practice requires huge
+amounts of repetition and should only start after the routine has been
+introduced within a whole, meaningful learning task.
+Pedagogical Content Knowledge  Knowing and understanding the
+subject matter for teaching. This includes understanding what makes
+certain things easy or difficult to learn, knowing the conceptions,
+preconceptions and even misconceptions that different learners bring
+with them to the lessons.
+Performance  Temporary changes or variations in our knowledge
+or behaviour that is usually determined during or directly after
+the learning experience. This is usually what we see at the time
+of testing.
+Phenomenography  A qualitative research methodology that
+investigates the qualitatively different ways in which people
+experience something or think about something.
+Phonics  Reading instruction strategy where the focus is on the
+matching of sounds of spoken English with individual letters or
+groups of letters.
+Phonological encoding  Where the written word is rendered into
+speech, either implicitly (in your head) or explicitly (out loud).
+Procedural information  Tells learners how to perform routine aspects
+of learning tasks (how-to instructions). It’s best presented to them
+just-in-time, precisely when they need it during their work on learning
+tasks.
+Reflection-in-action  Unlike traditional perceptions of reflection
+which assume its taking place “after the fact” this is reflection that
+takes place in the midst of action and informs that action.
+Reliability  The overall consistency of a measure. A measure has high
+reliability if it produces similar results under consistent conditions.
+A reliable bathroom scale should give approximately the same weight
+every time you stand on it.
+Retrieval  The process of remembering information stored in long-
+term memory. This can be via recall or recognition. In recall, the
+information must be retrieved from memory. In recognition, a
+familiar outside stimulus provides a cue that the information was
+seen earlier.
+Retrieval practice  A learning or study strategy where the learner
+must retrieve information stored in long term memory. This recalling
+of information forces the learner to pull stored knowledge “out” and
+examine what they know.
+
+Glossary
+348
+Seductive detail  A text, animation, photo, illustration, sound or music
+used in instruction which are interesting but not directed toward the
+learning objectives of a lesson and which distract the learner leading
+to poorer learning.
+Self-concept  How you perceive your own behaviour, abilities, and
+unique characteristics. Deals with questions like these: “Who am I?”,
+“What can and can’t I do?”, “What do I want to be able to do?”.
+Select–Organise–Integrate (SOI) Framework  Learning is knowledge
+construction through the cognitive process of (a) selecting relevant
+information, (b) organising incoming information, and (c) integrating
+incoming information with exist knowledge.
+Self-esteem  The individual’s subjective evaluation of their own value
+or worth, encompassing beliefs about themself (e.g., “I’m smart”, “I’m
+important”) as well as their emotional states (e.g., feelings of despair,
+pride, shame).
+Self-explanation effect  Self-explanation improves acquiring
+problem-solving skills when studying worked-out examples as
+students become aware of the actual level of their understanding
+and may receive key information about areas of confusion and/or
+understanding.
+Semantic encoding  Processing and understanding the underlying
+meaning of something.
+Semantic memory  The knowledge that we have accumulated in
+our long-term memories about what we know of the world around
+us. It consists of facts, ideas, and concepts and is entwined in our
+experiences and is dependent on our culture.
+Sigma (σ)  Sigma (σ) is the symbol for the standard deviation in
+statistics; 2σ means two standard deviations away from the mean
+in a normal distribution or “statistically significantly better” with a
+confidence of 95%.
+SOLO Taxonomy  A systematic way of describing how a learner’s
+performance grows in complexity when mastering many tasks,
+particularly the sort of tasks undertaken in school.
+Spaced practice  A study or learning strategy, where practice is
+split into a number of short sessions over a longer period of time
+instead of fewer, longer training sessions. Often called distributed
+practice.
+Spatial Split-Attention Principle  Replacing multiple sources of
+information (e.g., frequently visual representations and accompanying
+prose text) with a single, integrated source of information (e.g., text
+in the visual representation). Eliminating spatial split-attention has a
+positive effect on rule formation and transfer.
+
+Glossary
+349
+Split-Attention Effect  The phenomenon that learning is hampered
+when learners must integrate information sources split either in time
+(temporal split-attention) or space (spatial split-attention) to fully
+understand something.
+Subject matter content knowledge  The amount and organisation of
+knowledge in the mind of the teacher in their domain of teaching.
+Summative assessment/evaluation  A form of assessment where the
+focus is on the outcome of a programme. Its goal is the evaluation of
+student learning at the end of a lesson, series of lessons, or a course
+or curriculum by comparing the students’ results to a standard or
+benchmark.
+Supportive information  Helps learners perform non-routine aspects
+(problem solving, reasoning, decision making) of learning tasks. It is
+presented to them before they start working on learning tasks and/or
+made available to them while they are working on these tasks.
+Symbolic representation  A representation showing the symbolic or
+logical propositions drawn from a symbolic system governed by rules
+for forming and transforming propositions
+Synform  Pairs or groups of words that are similar in form.
+Systematic  Something – an action or set of actions – that’s done
+according to some plan, system, or organised method.
+Systemic  Something that happens inside a system and that, when it
+happens, affects all other parts of a system.
+Task analysis  A process of learning about what people do by observing
+them in action to understand in detail how they perform their tasks
+and achieve their intended goals, including the mistakes that they
+make.
+  A specific type of task analysis is cognitive task analysis where we
+attempt to gain information about the knowledge, thought processes
+and goal structures that underlie observable task performance.
+Taxonomy of educational objectives  A framework to classify
+statements of what we expect or intend students to learn through
+our instruction, providing us with a common language with which to
+discuss educational goals.
+Teaching effectiveness studies  A way of studying classroom
+instruction, looking at the relationship between forms of teaching
+practice/instruction and student learning/academic achievement.
+Temporal split-attention effect  Presenting multiple sources of
+information (e.g., mutually referring pictures and text) at the same
+time, instead of one by one. Eliminating temporal split attention has a
+positive effect on rule formation and transfer.
+
+Glossary
+350
+TPACK  Technology, pedagogy, and content knowledge or
+Technological Pedagogical Content Knowledge.
+Unicity  The fact of being or consisting of one, or of being united as a
+whole.
+Validity  The degree to which something measures what it is supposed
+to measure. A bathroom scale should measure your weight and a
+yardstick your height.
+Worked example  An instructional approach that consists of the givens
+of a problem, the solution steps for the problem, and the final solution
+itself.
+
+Index
+351
+4C/ID (Four Component Instructural
+Design) 82 – 83, 119
+achievement: measure of (testing) 302,
+310 – 311, 321, 323, 335; as teacher
+expertise 8, 10, 28, 293
+ACT-R model (Adaptive Control of
+Thought-Rational model) 167 – 168
+affective models 122, 124
+aptitude 9, 182, 246, 294
+aptitude test (teacher) 15 – 16, 181, 292
+assessment: of learning 79, 158, 332; for
+learning 147
+authentic: knowledge 304; meaning of
+243; teacher 7, 239, 242, 244, 246 – 247
+authenticity 244 – 247 see also teacher
+backwash 75, 301, 304
+basic-skills models 122, 124
+Beatles 288 – 289
+behaviour management 291, 311
+biologically primary 124, 290, 295
+biologically secondary 27, 341
+case knowledge 20
+chalk and talk 115, 118
+classroom: behaviours 270, 281;
+differences 280; disorderly 254;
+dominance (appropriate level of)
+268 – 269; dynamics 66, 258 – 262;
+management 29, 37, 190, 233,
+266 – 269, 276 – 278, 280, 282; routines
+280; teaching 17, 182
+cognitive: architecture (human) 144,
+208, 330; dissonance 260; load
+theory 97, 132, 168, 170, 247; schema
+153
+Cognitive-Conceptual Models 122, 124
+common content knowledge
+190 – 191, 193
+communication conventions 120 – 121
+communicative systems approach 253
+compartmentalisation 84
+competence 17 – 18, 84 – 85, 157, 294
+constructive alignment: assessment/
+learning objectives 73 – 74, 325;
+benefits of 75, 306
+content aspect of communication
+253 – 254
+content knowledge (CK) 232, 233
+context 38 – 39, 41, 50
+Core Content Framework 339, 340
+covert performance 108 – 109
+culture 6, 10, 38, 154, 182
+curricular knowledge 19, 179, 191
+curriculum development 21, 69, 73,
+75, 89
+curse of expertise 172
+curse of knowledge 211 – 212
+Deans for Impact (DfI) 337
+desirable difficulties: learning skills
+152 – 153; ­unpredictability training
+155 – 156, 159 – 160
+direct instruction (di): instruction
+strategy 120, 132
+Direct Instruction (DI): key features
+123; theory
+(of instruction) 118 – 120, 124
+distributed practice 27, 155 – 156
+domain knowledge 202, 231, 234, 236,
+322, 325, 327
+drawing: as generative learning
+143, 145, 147 – 148; as symbolic
+representation 96 – 97, 108
+Dynamic Model of Educational
+Effectiveness 50
+Early Career Framework (ECF) 339
+education policy 25 – 26, 30, 339
+Educational Endowment Foundation
+339 – 340
+Index
+
+352
+Index
+Eduquacks 164
+effect-heavy practices 38
+elaboration theory 90, 119, 133, 135, 330
+enacting 62, 70, 143, 145, 147, 149
+enactive representation 96 – 97, 101
+encoding 154, 311 – 312
+episodic memory 154
+experienced teachers 6, 201 – 202,
+262
+experiments 66, 199, 203, 221,
+230, 321
+expert teachers 5 – 6, 8 – 10, 202, 280
+expertise: person/environment
+6, 9 – 10; prototypic features 8;
+subject specific 181; in teaching 5, 9,
+28, 172, 180
+explicit instruction: differs from chalk
+and talk 115, 120, 130 – 132, 138; requires
+active participation 135, 218, 281
+extraneous cognitive load 132
+formative evaluation (assessment) 289,
+291 – 292, 294
+Four Component Instructural Design
+(4C/ID) 82 – 83, 119
+fragmentation 84 – 85
+generative learning activities 133, 143
+Gestalt psychology 303
+grading on the curve 293
+iconic representation 96 – 97
+imagining 143, 145, 147 – 148
+influence 257, 261
+instructional objectives: criterion 105,
+110; preparing 104; quality 111; speed
+and accuracy 110 – 111
+interleaving 155, 169, 231, 330, 334
+intrinsic cognitive load 132
+knowledge: in action 64; building
+foundations of 99; common content
+190 – 191, 193; constructing 303; in
+action 64; of content and curriculum
+181, 192, 193, 194; of content and
+students (KCS) 189 – 192, 193, 194; of
+content and teaching 190, 192, 193,
+194; curse of 211 – 212; explicit versus
+tacit 107, 178, 184, 211 – 212, 215; flow
+of 62; mathematical 191–192, 193,
+194; at the mathematical horizon
+192; pedagogical 19, 180, 201 – 202,
+212, 232, 233, 278; propositional 20;
+sharing 99; subject matter 26, 175,
+193, 200, 204
+learning: environment 51, 132, 252, 261;
+from examples 164; independent
+261 – 262; and performance 156, 159;
+to read/write 218 – 221, 226; strategies
+136, 143, 144, 294, 331 – 333; student
+(improving) 36 – 38, 41, 49, 52, 194,
+291, 331 – 332
+literacy 97, 209, 220, 224
+literature: appreciation versus teaching
+213; English 183, 209, 211, 224, 326;
+for teaching 53, 73, 164 – 165, 183
+mapping 143, 145, 148, 254
+mastery: approaches to (teaching)
+292 – 295; student (of curricula) 37,
+43, 123, 126, 134
+mathematical knowledge for teaching
+(MKT) 188 – 191, 194
+Matthew effect 224
+McNamara Fallacy 300 – 301, 303, 305
+mental model 39 – 40, 53 – 55, 65,
+212 – 213
+metacognition 157, 160
+missing paradigm 18, 20, 176, 190
+Model for Interpersonal Teacher
+Behavior (MITB) 254, 256
+novice teachers 180, 262, 278, 339
+orthographic encoding 311
+orthographic learning 223
+overt performance 108
+pedagogical content knowledge (PCK):
+lack of 176; research on 199; teacher
+readiness 190 – 191; traditional
+knowledge 192 – 194, 200 – 202
+performance: academic 320; covert
+108 – 109; Lake Wobegon Effect
+320 – 321; learner/student 17, 25, 73,
+121, 159, 190, 258; versus learning 157;
+overt 108; post training 153, 155 – 156;
+short-term 156 – 157; teacher 26
+phonics 217, 219 – 220, 222 – 223, 226 – 227
+phonological encoding 312
+Project Follow Through 122, 124
+propositional knowledge 20, 21
+proximity: effects of 257 – 258, 262; to
+matched problems 165, 172, 173; 
+teacher/student perceptions 254, 258
+qualitative and qualitative assessment
+25, 303 – 304
+Questionnaire on Teacher Interaction
+(QTI) 253, 255 – 256, 258
+
+353
+Index
+reading: learning to read 221; linguistic
+comprehension 225; morphological
+instruction 223 – 224; phonics-based
+instruction 219, 222; simple view
+of 224; tier two words 226; what it is
+220 – 221; writing systems 226
+reading wars 218
+reflection in action 64, 66 – 67
+reliability 203
+retrieval 154
+retrieval (practice) 27, 132, 134, 147,
+ 156, 317, 330, 334 
+rote learning 77, 79, 313
+schema/schemata: cognitive 153;
+sophisticated knowledge 2, 143, 233
+science of learning 143, 199, 204, 219, 338
+seductive details 134
+select-organise-integrate (SOI)
+framework 143 – 144, 144
+self-explaining 143, 145, 147 – 148
+self-explanation 171, 172, 173
+self-perception 258 – 259, 260
+self-testing 143, 145, 147 – 148
+semantic encoding 212
+sematic memory 154
+SOLO taxonomy (Structure of the
+Observed Learning Outcome) 76, 304
+split attention effect 168
+strategic knowledge 20
+subject matter content knowledge
+18 – 20, 21, 26, 31, 175, 191, 214
+summarising 143, 145, 148
+summative evaluation (assessment)
+291 – 292, 294 – 295
+symbolic representation talent 96,
+98 – 99
+tacit knowledge 107, 178, 184, 212
+task analysis 122, 292
+Taxonomy of Educational Objectives
+(Bloom) 289, 311
+teacher behaviour: appropriate levels
+of 267 – 268; defining 17, 35, 37, 44;
+­interpersonal model of 254 – 255;
+physical ques 269; positive and
+equitable 270; practice 243
+teacher expertise: automaticity (ease of
+sharing old knowledge in new ways)
+214, 221; content knowledge 18 – 19,
+184, 211; effectiveness 26 – 29, 49 – 50;
+good versus successful 5 – 9; requires
+flexibility 83, 106, 154, 180 – 181, 214,
+231; subject specific 8, 14, 26, 181,
+213 – 214, 233, 333
+teacher preparation: characteristics 5,
+27 – 28; effectiveness 24 – 29, 37, 48, 52,
+120; policy and procedures 30 – 31;
+standards 29 – 30, 180 – 181; student
+learning outcomes 31 – 32
+teacher-student relationship profiles
+256 – 257
+teaching: culture 6 – 7; effectiveness
+studies 49, 120, 133; standards 8, 15,
+26, 29, 180
+teaching context: education policy
+6, 25 – 26, 30 – 31; policymakers 54,
+125, 321; working conditions 5, 54,
+267 – 269
+technical rationality: the illusion of
+order 61 – 63, 66; problem solving 63,
+66 – 67
+Technological Pedagogical Content
+Knowledge (TPACK) 176;
+components of knowledge 232 – 233;
+emergent form of knowledge 235;
+technology knowledge 231
+Technological Pedagogical Knowledge
+(TPK) 232, 234
+Technology and Content Knowledge (TCK)
+232, 234
+Ten Steps to Complex Learning 86
+testing: experiments 66; placement
+testing 292; practice testing 148;
+student testing 31
+testing, criterion-referenced 302
+textbooks 333 – 337
+textbooks drive instruction 333 – 334
+TPACK: technical, pedagogy and
+content knowledge 176, 231 – 232,
+235 – 236
+transfer of knowledge 330 – 331
+transfer paradox 84 – 85
+unicity 7, 245 – 246, 248
+unified model of professional
+development 52 – 53
+validity (external/internal) 335
+validity (of tests) 302, 322 – 323, 327
+wait time 37, 270, 278 – 279
+worked example 166, 168 – 169, 171
+worked-out example 165

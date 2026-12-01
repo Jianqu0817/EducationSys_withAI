@@ -1,0 +1,1054 @@
+changes in this outcome measure adequately reflect changes in the status of
+the patient. Remember that what is important in the eyes of the doctor may
+not be valued so highly by the patient, and vice versa. One of the most excit-
+ing developments in evidence-­based medicine (EBM) in recent years is the
+emerging science of patient-­reported outcomes measures (see section
+‘Patient-­reported outcome measures’ in Chapter 16’).
+Was bias avoided or minimised?
+Bias is defined by epidemiologists as anything that systematically influences
+the conclusions about groups and distorts comparisons  [4]. Whether the
+design of a study is an RCT, a non-­randomised comparative trial, a cohort
+study or a case–­control study, the aim should be for the groups being compared
+to be as like one another as possible except for the particular difference being
+examined. They should, as far as possible, receive the same explanations, have
+the same contacts with health professionals, and be assessed the same number
+of times by the same assessors, using the same outcome measures  [5–­7].
+Different study designs call for different steps to reduce systematic bias.
+What the authors said
+What they should have
+said (or done)
+An example of
+‘To assess the value of an
+educational leaflet, we
+gave the intervention
+group a leaflet and a
+telephone helpline
+number. Controls
+received neither’
+If the study is purely to
+assess the value of the
+leaflet, both groups
+should have had the
+helpline number
+Failure to treat groups
+equally apart from
+the specific
+intervention
+‘We measured the use of
+vitamin C in the
+prevention of the
+common cold’
+A systematic literature
+search would have found
+numerous previous
+studies on this subject
+Unoriginal study
+Table 4.1  (Continued)
+
+50  How to read a paper
+Chapter 4
+Sources of bias in randomised controlled trials
+In an RCT, systematic bias is (in theory) avoided by selecting a sample of
+participants from a particular population and allocating them randomly to
+the different groups. The section ‘What are randomised controlled trials
+and why do they matter?’ in Chapter 3 describes some ways in which bias
+can creep into even this gold standard of clinical trial design, and Figure 4.1
+summarises particular sources to check for.
+Sources of bias in non-­randomised controlled clinical trials
+Trisha once chaired a seminar in which a multidisciplinary group of students
+from the medical, nursing, pharmacy and allied professions were presenting
+the results of several in-­house research studies. All but one of the studies
+presented were of comparative, but non-­randomised, design –­ that is, one
+group of patients (say, hospital outpatients with asthma) had received one
+intervention (say, an educational leaflet), while another group (say, patients
+attending general practitioner surgeries with asthma) had received another
+Target population (baseline state)
+Allocation
+Intervention group
+Follow-up
+Outcomes
+Outcomes
+Follow-up
+Exposed to
+intervention
+Not exposed to
+intervention
+Control group
+Selection bias (systematic differences in
+the comparison groups attributable to
+incomplete randomisation)
+Performance bias (systematic differences
+in the care provided apart from the
+intervention being evaluated)
+Attrition bias (systematic differences in
+withdrawals from the trial)
+Detection bias (systematic differences in
+outcome assessment)
+Figure 4.1  Sources of bias to check for in a randomised controlled trial.
+
+Assessing methodological quality  51
+Chapter 4
+intervention (say, group educational sessions). It was surprising how many of
+the presenters believed that their study was, or was equivalent to, an RCT.
+In  other words, these commendably enthusiastic and committed young
+researchers were blind to the most obvious bias of all: they were comparing
+two groups that had inherent, self-­selected differences even before the
+­intervention was applied (as well as having all the additional potential
+sources of bias listed in Figure 4.1 for RCTs).
+As a general rule, if the paper you are looking at is a non-­randomised
+­controlled clinical trial, you must decide if the baseline differences between
+the intervention and control groups are likely to have been so great as to
+invalidate any differences ascribed to the effects of the intervention. This is,
+in fact, almost always the case. Sometimes, the authors of such a paper will
+list the important features of each group (such as mean age, sex ratio and
+markers of disease severity) in a table to allow you to compare these
+­differences yourself. For a formal checklist on assessing the quality of non-­
+randomised comparative studies, see Deeks et al. [8].
+Sources of bias in cohort studies
+In the previous chapter, we mentioned the ‘quiet revolution’ in cohort studies
+that has occurred in recent times. It remains the case that the RCT is ideally
+the best way to assess whether treatment A is better than treatment B. But for
+various reasons (cost being one, computer power being another), observa-
+tional studies in which nobody is randomised have become more popular. In
+the expanding field of comparative effectiveness studies (assessing which of
+two or more treatments is best in a particular condition) for example, obser-
+vational studies comparing one naturally occurring cohort to another are
+now commonplace. For a discussion on the benefits and trade-­offs of such
+studies, see Nallamothu et al.[9] and Berger et al. [10].
+The selection of a comparable control group is one of the most difficult
+decisions facing the authors of an observational (cohort or case–­control)
+study. Ideally, the single difference between groups should be their exposure
+to the agent being studied. Few cohort studies, however, succeed in identify-
+ing two groups of subjects who are equal in age, gender mix, socioeconomic
+status, presence of coexisting illness and so on. In practice, much of the ‘con-
+trolling’ in cohort studies occurs at the analysis stage, where complex statisti-
+cal adjustment is made for baseline differences in key variables. Unless this is
+performed adequately, statistical tests of probability and confidence intervals
+(see Chapter 5) will be dangerously misleading.
+This problem is illustrated by the various cohort studies on the risks and
+benefits of alcohol, which have consistently demonstrated a J-­shaped rela-
+tionship between alcohol intake and mortality. The best outcome (in terms of
+premature death) lies with the cohort group who are moderate drinkers [11].
+
+52  How to read a paper
+Chapter 4
+Self-­confessed teetotallers, it seems, are significantly more likely to die young
+than the average person who drinks three or four drinks a day.
+But can we assume that teetotallers are, on average, identical to moder-
+ate drinkers except for the amount they drink? We certainly can’t. As we
+all know, the teetotal population includes those who have been ordered
+to  give up alcohol on health grounds (‘sick quitters’), those who, for
+health or other reasons, have cut out a host of additional items from their
+diet and lifestyle, those from certain religious or ethnic groups which
+would be under-­represented in the other cohorts (notably Muslims and
+Seventh Day Adventists) and those who drink like fish but choose to lie
+about it.
+The details of how these different features of teetotalism were controlled
+for by the epidemiologists are discussed elsewhere [10,11]. Interestingly,
+when Trisha was writing the third edition of this book in 2005, the
+­conclusion at that time was that even when due allowance was made in
+the analysis for potential confounding variables in people who described
+themselves as non-­drinkers, these individuals’ increased risk of premature
+mortality remained (i.e. the ‘J curve’ was a genuine phenomenon) [11].
+By the time that Trisha wrote the fourth edition in 2010, though, a more
+sophisticated analysis of the various cohort studies (i.e. which controlled
+more carefully for ‘sick quitters’) had been published [12]. It showed that, all
+other things being equal, teetotallers are no more likely to contract heart dis-
+ease than moderate drinkers (hence, the famous ‘J curve’ may have been an
+artefact all along). Subsequently, a new meta-­analysis purported to show that
+the J curve was a genuine phenomenon and alcohol was indeed protective in
+small quantities [13], but a year later a new analysis of the same primary
+studies came to the opposite conclusion, having placed more weight on so-­
+called methodological flaws [14]. And a further meta-­analysis a few years
+later by the same authors suggests that this conclusion still holds [15]. But for
+this (seventh) edition of How to Read a Paper the evidence has changed
+again! An updated systematic review and meta-­analysis published in March
+2023 by the same authors suggests that daily low or moderate alcohol intake
+is not significantly associated with all-­cause mortality risk [16]. Interestingly,
+increased risk was evident at higher consumption levels and started at lower
+levels for women compared with men. The protective effect of moderate
+alcohol intake is one of the best examples of the challenges of correcting for
+bias in non-­randomised studies; you might like to discuss it with your EBM
+colleagues over a beer.
+Guides for authors of protocols for observational epidemiological
+­studies  vary highly in format and content  [17]. If you’re looking for a
+­definitive checklist for reporting observational studies (both cohort and
+case-­control), we recommend the STROBE (Strengthening the Reporting
+
+Assessing methodological quality  53
+Chapter 4
+of Observational Studies in Epidemiology) statement  [18], and several
+STROBE extensions that might be relevant to you. For example, the
+International Olympic Committee consensus statement: methods for
+recording and reporting of epidemiological data on injury and illness in
+sport 2020 (including STROBE Extension for Sport Injury and Illness
+Surveillance, STROBE-­SIIS) [19].
+Large prospective cohort studies are extremely useful for prediction algo-
+rithms. To estimate the 10-­year risk of cardiovascular disease in women and
+men using QRISK®3 (www.qrisk.org), 981 general practices in England
+(7.89 million patients aged 25–­84 years) were used to develop scores and a
+separate set of 328 practices (2.67 million patients) were used to validate the
+scores [20].
+Sources of bias in case–­control studies
+In case–­control studies (in which the experiences of individuals with and
+without a particular disease are analysed retrospectively to identify exposure
+to possible causes of that disease), the process most open to bias is not the
+assessment of outcome, but the diagnosis of ‘caseness’ and the decision as to
+when the individual became a case.
+A good example of this occurred a few years ago when legal action was
+brought against the manufacturers of the whooping cough (pertussis) vac-
+cine, which was alleged to have caused neurological damage in a number of
+infants [21]. To answer the question, ‘Did the vaccine cause brain damage?’ a
+case–­control study had been undertaken in which a ‘case’ was defined as an
+infant who, previously well, had exhibited fits or other signs suggestive of
+brain damage within 1 week of receiving the vaccine. A control was an infant
+of the same age and sex taken from the same immunisation register, who had
+received immunisation and who may or may not have developed symptoms
+at some stage.
+New onset of features of brain damage in apparently normal babies is
+extremely rare, but it does happen, and the link with recent immunisation
+could conceivably be coincidental. Furthermore, heightened public anxiety
+about the issue could have biased the recall of parents and health profes-
+sionals so that infants whose neurological symptoms predated, or occurred
+some time after, the administration of pertussis vaccine, might be wrongly
+classified as cases. The judge in the court case ruled that misclassifica-
+tion of three such infants as ‘cases’ rather than controls led to the overesti-
+mation of the harm attributable to whooping cough vaccine by a factor
+of  three.  Although this ruling has subsequently been challenged, the
+­principle stands: that assignment of ‘caseness’ in a case–­control study
+must  be performed rigorously and objectively if systematic bias is to be
+avoided.
+
+54  How to read a paper
+Chapter 4
+Was assessment ‘blind’?
+Even the most rigorous attempt to achieve a comparable control group will
+be wasted effort if the people who assess outcome (e.g. those who judge
+whether someone is still clinically in heart failure, or who say whether an
+x-­ray is ‘improved’ from last time) know to which group the patient they are
+assessing was allocated. If you believe that the evaluation of clinical signs and
+the interpretation of diagnostic tests such as ECGs and x-­rays is 100% objec-
+tive, you haven’t been in the game very long [22].
+The chapter ‘The clinical examination’ in Sackett and colleagues’ book
+Clinical Epidemiology: A basic science for clinical medicine [23] provides sub-
+stantial evidence that, when examining patients, doctors find what they
+expect and hope to find. It is rare for two competent clinicians to reach com-
+plete agreement for any given aspect of the physical examination or interpre-
+tation of any diagnostic test. The level of agreement beyond chance between
+two observers can be expressed mathematically as the kappa score, with a
+score of 1.0 indicating perfect agreement. Kappa scores for specialists in the
+field assessing the height of a patient’s jugular venous pressure, classifying
+diabetic retinopathy from retinal photographs and interpreting a mammo-
+gram x-­ray were, respectively, 0.42, 0.55 and 0.67 [23].
+This digression into clinical disagreement should have persuaded you that
+efforts to keep assessors ‘blind’ (or to avoid offence to the visually impaired,
+masked), to the group allocation of their patients are far from superfluous. If,
+for example, you knew that a patient had been randomised to an active drug
+to lower blood pressure rather than to a placebo, you might be more likely to
+recheck a reading that was surprisingly high. This is an example of perfor-
+mance bias, which, along with other pitfalls for the unblinded assessor, are
+listed in Figure 4.1.
+An excellent example of controlling for bias by adequate ‘blinding’ was
+published in the Lancet in 1996 [24]. Majeed and colleagues performed an
+RCT that demonstrated, in contrast with the findings of several previous
+studies, that the recovery time (days in hospital, days off work and time
+to resume full activity) after laparoscopic removal of the gallbladder (the
+‘keyhole surgery’ approach) was no quicker than that associated with the
+traditional open operation. The discrepancy between this trial and its
+­predecessors may have been because of the authors’ meticulous attempt to
+reduce bias (Figure  4.1). The patients were not randomised until after
+induction of general anaesthesia. Neither the patients nor their carers were
+aware of which operation had been performed, as all patients left the
+­operating theatre with identical dressings (complete with blood stains!).
+These findings challenge previous authors to ask themselves whether it was
+expectation bias, rather than swifter recovery, which spurred doctors to
+discharge the laparoscopic surgery group earlier. The ethical issues
+
+Assessing methodological quality  55
+Chapter 4
+­surrounding sham operations are complex; see Savulescu et  al.  [25] for
+more detail on that topic.
+Were preliminary statistical questions addressed?
+As non-­statisticians, we tend only to look for three numbers in the methods
+section of a paper. While, strictly speaking, many other things are also
+important, these three will get you started:
+•• the size of the sample
+•• the duration of follow-­up; and
+•• the completeness of follow-­up.
+Sample size
+One crucial prerequisite before embarking on a clinical trial is to perform
+a sample size (‘power’) calculation. A trial should be big enough to have
+a high chance of detecting, as statistically significant, a worthwhile effect if
+it  exists, and thus to be reasonably sure that no benefit exists if it is not
+found in the trial.
+To calculate sample size, the researcher must ascertain two things.
+1. The level of difference between the two groups that would constitute a
+clinically significant effect. Note that this may not be the same as a statisti-
+cally significant effect. To cite an example from a famous clinical trial of
+hypertension therapy, you could administer a new drug that lowered
+blood pressure by around 10 mmHg and the effect would be a statistically
+significant lowering of the chances of developing stroke (i.e. the odds are
+less than 1 in 20 that the reduced incidence occurred by chance) [26].
+However, if the people being asked to take this drug had only mildly
+raised blood pressure and no other major risk factors for stroke (i.e. they
+were relatively young, not diabetic, had normal cholesterol levels, etc.),
+this level of difference would only prevent around one stroke in every 850
+patients treated –­ a clinical difference in risk that many patients would
+classify as not worth the hassle of taking the tablets. This was shown over
+20 years ago and has been confirmed by numerous studies since (see the
+Cochrane review by Wright et al. [27]). Yet far too many doctors still treat
+their patients according to the statistical significance of the findings of
+mega trials rather than the clinical significance for their patient.
+2. The mean and the standard deviation (abbreviated SD) of the principal
+outcome variable.
+If the outcome in question is an event (such as hysterectomy) rather than a
+quantity (such as blood pressure), the items of data required are the proportion
+
+56  How to read a paper
+Chapter 4
+of people experiencing the event in the population and an estimate of what
+might constitute a clinically significant change in that proportion.
+Once these items of data have been ascertained, the minimum sample size
+can be easily computed using standard formulae, nomograms or tables,
+which may be obtained from published papers  [28], textbooks  [29], free
+access websites (try http://www.macorr.com/ss_calculator.htm) or commer-
+cial statistical software packages (see, e.g. www.ncss.com/pass). Hence, the
+researchers can, before the trial begins, work out how large a sample they will
+need to have a moderate, high or very high chance of detecting a true differ-
+ence between the groups. The likelihood of detecting a true difference is
+known as the power of the study. It is common for studies to stipulate a power
+of between 80% and 90%. Hence, when reading a paper about an RCT, you
+should look for a sentence that reads something like this (which is taken
+from Majeed and colleagues’ cholecystectomy paper described earlier) [24]:
+For a 90% chance of detecting a difference of one night’s stay in hospital
+using the Mann–­Whitney U-­test [see Chapter 5, Table 5.1], 100 patients
+were needed in each group (assuming a SD of two nights). This gives a
+power greater than 90% for detecting a difference in operating times of
+15 minutes, assuming a SD of 20 minutes.
+If the paper you are reading does not give a sample size calculation and it
+appears to show that there is no difference between the intervention and con-
+trol arms of the trial, you should extract from the paper (or directly from the
+authors) the information in 1 and 2 above and do the calculation yourself.
+Underpowered studies are ubiquitous in the medical literature, usually
+because the authors found it harder than they anticipated to recruit their
+participants. Such studies typically lead to a type II or β error –­ that is, the
+erroneous conclusion that an intervention has no effect. (In contrast, the
+rarer type I or α error is the conclusion that a difference is significant when,
+in fact, it is because of sampling error.)
+Duration of follow-­up
+Even if the sample size itself was adequate, a study must be continued for
+long enough for the effect of the intervention to be reflected in the primary
+outcome variable. If the authors were looking at the effect of a new painkiller
+on the degree of postoperative pain, their study may only have needed a
+­follow-­up period of 48 hours. On the other hand, if they were looking at the
+effect of nutritional supplementation in the preschool years on final adult
+height, follow-­up should have been measured in decades.
+Even if the intervention has demonstrated a significant difference between
+the groups after, say, 6 months, that difference may not be sustained. As many
+
+Assessing methodological quality  57
+Chapter 4
+dieters know from bitter experience, strategies to reduce obesity often show
+dramatic results after 2 or 3 weeks, but if follow-­up is continued for a year or
+more, the unfortunate participants have (more often than not) put most of
+the weight back on.
+Completeness of follow-­up
+It has been shown repeatedly that participants who withdraw from research
+studies are less likely to have taken their tablets as directed, more likely to
+have missed their interim check-­ups and more likely to have experienced
+adverse effects on any medication than those who do not withdraw (inciden-
+tally, don’t use the term drop out as this is pejorative). People who fail to
+complete questionnaires may feel differently about the issue (and probably
+less strongly) than those who email them back. People on a weight-­reducing
+programme are more likely to continue coming back if they are actually los-
+ing weight. If you want to read more, this paper by Skea and colleagues [30]
+explored participant-­reported factors influencing non-­retention within a
+clinical trial context.
+The following are among the reasons patients withdraw (or are withdrawn
+by the researchers) from clinical trials.
+1. Incorrect entry of patient into trial (i.e. researcher discovers during the
+trial that the patient should not have been randomised in the first place
+because they did not fulfil the entry criteria).
+2. Suspected adverse reaction to the trial drug. Note that you should never
+look at the ‘adverse reaction’ rate in the intervention group without com-
+paring it with that on placebo. Inert tablets bring people out in a rash
+surprisingly frequently.
+3. Loss of participant motivation (‘I don’t want to take these tablets any
+more’ –­ but more often ‘I don’t want to keep coming back to clinic and
+filling out long questionnaires’).
+4. Clinical reasons (e.g. concurrent illness, pregnancy).
+5. Loss to follow-­up (e.g. participant moves away).
+6. Death. Clearly, people who die will not attend for their outpatient appoint-
+ments, so unless specifically accounted for they might be misclassified as
+withdrawals. This is one reason why studies with a low follow-­up rate (say,
+below 70%) are generally considered untrustworthy.
+Ignoring everyone who has failed to complete a clinical trial will bias the
+results, usually in favour of the intervention. It is, therefore, standard practice
+to analyse the results of comparative studies on an intention-­to-­treat basis.
+This means that all data on participants originally allocated to the interven-
+tion arm of the study, including those who withdrew before the trial finished,
+
+58  How to read a paper
+Chapter 4
+those who did not take their tablets and even those who subsequently
+received the control intervention for whatever reason, should be analysed,
+along with data on the patients who followed the protocol throughout.
+Conversely, withdrawals from the placebo arm of the study should be ana-
+lysed with those who faithfully took their placebo. If you look hard enough in
+a paper, you will usually find the sentence, ‘results were analysed on an
+intention-­to-­treat basis’, but you should not be reassured until you have
+checked and confirmed the figures yourself.
+There are, in fact, a few situations when intention-­to-­treat analysis is,
+rightly, not used. The most common is the efficacy (or per-­protocol) analysis,
+which is to explain the effects of the intervention itself and is therefore of the
+treatment actually received. But even if the participants in an efficacy analy-
+sis are part of an RCT, for the purposes of the analysis they effectively con-
+stitute a cohort study (see section ‘What are cohort studies?’ in Chapter 3).
+A note on ethical considerations
+In earlier editions of this book, Trisha wrote about her experience as a junior
+doctor of possible research misconduct by colleagues:
+I got a job in a world-­renowned teaching hospital. One of my humble
+tasks was seeing the geriatric (elderly) patients in casualty. I was soon
+invited out to lunch by two charming mid-­career doctors, who (I later
+realised) were seeking my help with their research. In return for getting
+my name on the paper, I was to take a rectal biopsy (i.e. cut out a small
+piece of tissue from the rectum) on any patient over the age of 90 who
+had constipation. I asked for a copy of the consent form that patients
+would be asked to sign. When they assured me that the average
+90-­year-­old would hardly notice the procedure, I smelt a rat and refused
+to cooperate with their project. At the time, I was naïvely unaware of the
+seriousness of the offence being planned by these doctors.
+Doing any research, particularly that which involves invasive procedures,
+on vulnerable and sick patients without full consideration of ethical issues is
+both a criminal offence and potential grounds for a doctor to be ‘struck off’
+the medical register. Getting formal ethical approval for one’s research study
+(for UK readers, the Health Research Authority, www.hra.nhs.uk) and ensur-
+ing that the research is properly run and adequately monitored (a set of tasks
+and responsibilities known as research governance) can be an enormous
+bureaucratic hurdle. Ethical issues were, sadly, sometimes ignored in the past
+in research in babies, the elderly, those with learning difficulties and those
+unable to protest (e.g. prisoners and the military), leading to some infamous
+research scandals.
+
+Assessing methodological quality  59
+Chapter 4
+These days, most editors routinely refuse to publish research that has not
+been approved by a research ethics committee. Note, however, that heavy-­
+handed approaches to research governance by official bodies may be ethi-
+cally questionable. Neurologist and researcher Professor Charles Warlow
+argued some years ago that the overemphasis on ‘informed consent’ by well-­
+intentioned research ethics committees has been the kiss of death to research
+into head injuries, strokes and other acute brain problems (in which, clearly,
+the person is in no position to consider the personal pros and cons of taking
+part in a research study) [31]. In 2012, exasperated researchers published a
+salutary tale entitled ‘Bureaucracy stifles medical research in Britain’ [32].
+Ten years later, and bureaucracy seems to be even worse [33]. The bottom-­
+line message for this book is: make sure that the study you are reading about
+has had ethical approval, while also sympathising with researchers who have
+had to ‘jump through hoops’ to get it.
+Summing up
+Having worked through the methods section of a paper, you should be able
+to tell yourself in a short paragraph what sort of study was performed, on
+how many participants, where the participants came from, what treatment or
+other intervention was offered, how long the follow-­up period was (or, if a
+survey, what the response rate was) and what outcome measure(s) were used.
+You should also, at this stage, identify what statistical tests, if any, were used
+to analyse the data (see Chapter 5 for more on statistics). If you are clear
+about these things before reading the rest of the paper, you will find the
+results easier to understand, interpret and, if appropriate, reject. You should
+be able to come up with descriptions such as those given here:
+This paper describes an unblinded randomised trial, concerned with
+therapy, in 267 hospital outpatients aged between 58 and 93 years, in
+which four-­layer compression bandaging was compared with standard
+single-­layer dressings in the management of uncomplicated venous leg
+ulcers. Follow-­up was six months. Percentage healing of the ulcer was
+measured from baseline in terms of the surface area of a tracing of the
+wound taken by the district nurse and calculated by a computer scanning
+device. Results were analysed using the Wilcoxon matched-­pairs test.
+This is a questionnaire survey of 963 general practitioners randomly
+selected from throughout the UK, in which they were asked their year
+of graduation from medical school and the level at which they would
+begin treatment for essential hypertension. Response options on the
+structured questionnaire were ‘below 89 mm Hg’, ‘90–­99 mm Hg’ and
+‘100 mm Hg or greater’.
+
+60  How to read a paper
+Chapter 4
+Results were analysed using a Chi-­squared test on a 3 × 2 table to see
+whether the threshold for treating hypertension was related to whether
+the doctor graduated from medical school before or after 2005. This is a
+case report of a single patient with a suspected fatal adverse drug reac-
+tion to the newly released hypnotic drug Sleepol.
+When you have had a little practice in looking at the methods section of
+research papers along the lines suggested in this chapter, you will find that
+it is only a short step to start using the checklists in Appendix 1, or the more
+comprehensive guides you will find in more advanced texts. We will return
+to many of the issues discussed here in Chapter 6, in relation to evaluating
+papers on trials of drug therapy and other simple interventions.
+Exercises based on this chapter
+1. Find a recent paper describing an RCT. Make careful notes on the paper,
+extracting data on the following:
+a. What was the research question and what hypothesis were the authors
+attempting to test?
+b. Who was included in the trial and who was excluded?
+c. What was the primary outcome measure?
+d. In your opinion, was the trial large enough, complete enough and con-
+tinued for long enough to make you confident in the result?
+e. Do you think the trial needs to be repeated? If so, why?
+2. Look back at the story in this chapter about the J-­curve linking alcohol
+intake with mortality. Do you believe that the J-­curve relationships has now
+been disproved? To answer this, you will need to get hold of the full text of
+the referenced papers and read the detailed arguments. If you don’t believe
+the authors of the latest meta-­analysis, can you craft a counter-­argument?
+3. Find the paper on development and validation of QRISK3 risk prediction
+algorithms to estimate future risk of cardiovascular disease. Why is it
+important to use two different populations to develop and validate a pre-
+diction model? You might be interested in three recent papers published
+on clinical prediction models [34–­36].
+References
+1. Mitchell JR. ‘But will it help my patients with myocardial infarction?’ The
+­implications of recent trials for everyday country folk. BMJ 1982; 285: 1140–­8.
+2. Hamaker ME, Stauder R, van Munster BC. Exclusion of older patients from
+­ongoing clinical trials for hematological malignancies: an evaluation of the
+National Institutes of Health Clinical Trial Registry. Oncologist 2014; 19: 1069–­75.
+
+Assessing methodological quality  61
+Chapter 4
+3. Steuernagel CR, Lam CSP, Greenhalgh T. Countering sex and gender bias in
+­cardiovascular research requires more than equal recruitment and sex
+­disaggregated analyses. BMJ 2023; 382: e075031.
+4. Coggon D, Rose G, Barker D. Epidemiology for the Uninitiated. Chichester:
+Wiley; 2009.
+5. Cuff A. Sources of bias in clinical trials [blog post]. Applying Criticality 19 June
+2013. https://applyingcriticality.wordpress.com/2013/06/19/sources-­of-­bias-­in-­
+clinical-­trials (accessed 3 September 2023).
+6. Delgado-­Rodriguez M, Llorca J. Bias. Journal of Epidemiology and Community
+Health 2004; 58: 635–­41.
+7. University of Oxford Centre for Evidence-­Based Medicine. Catalog of Bias.
+https://catalogofbias.org (accessed 2 September 2023).
+8. Deeks JJ, Dinnes J, D’Amico R, et al. Evaluating non-­randomised intervention
+studies. Health Technoogyl Assessment 2003; 7: iii–­x, 1–­173.
+9. Nallamothu BK, Hayward RA, Bates ER. Beyond the randomized clinical trial.
+Circulation 2008; 118: 1294–­303.
+10. Berger ML, Dreyer N, Anderson F, et  al. Prospective observational studies to
+assess comparative effectiveness: The ISPOR good research practices task force
+report. Value in Health 2012; 15: 217–­30.
+11. Rimm EB, Williams P, Fosher K, et al. Moderate alcohol intake and lower risk of
+coronary heart disease: meta-­analysis of effects on lipids and haemostatic factors.
+BMJ 1999; 319: 1523–­8.
+12. Fillmore KM, Stockwell T, Chikritzhs T, et al. Moderate alcohol use and reduced
+mortality risk: systematic error in prospective studies and new hypotheses. Annals
+of Epidemiology 2007; 17: S16–­23.
+13. Ronksley PE, Brien SE, Turner BJ, et al. Association of alcohol consumption with
+selected cardiovascular disease outcomes: a systematic review and meta-­analysis.
+BMJ 2011; 342: d671.
+14. Stockwell T, Greer A, Fillmore K, et al. How good is the science? BMJ 2012; 344:
+e2276.
+15. Stockwell T, Zhao J, Panwar S, et al. Do ‘moderate’ drinkers have reduced mortality
+risk? A systematic review and meta-­analysis of alcohol consumption and all-­cause
+mortality. Journal of Studies on Alcohol and Drugs 2016; 77: 185–­98.
+16. Zhao J, Stockwell T, Naimi T, et al. Association between daily alcohol intake and
+risk of all-­cause mortality: a systematic review and meta-­analyses. JAMA Network
+Open 2023; 6: e236185.
+17. Malmsiø D, Frost A, Hróbjartsson A. A scoping review finds that guides to
+authors of protocols for observational epidemiological studies varied highly in
+format and content. Journal of Clinical Epidemiology 2023; 154: 156–­66.
+18. von Elm E, Altman DG, Egger M, et  al. The Strengthening the Reporting of
+Observational Studies in Epidemiology (STROBE) Statement: Guidelines for
+Reporting Observational Studies. PLoS Med. 2007;4. doi: 10.1371/journal.
+pmed.0040296
+19. Bahr R, Clarsen B, Derman W, et al. International Olympic Committee consensus
+statement: methods for recording and reporting of epidemiological data on injury
+
+62  How to read a paper
+Chapter 4
+and illness in sport 2020 (including STROBE Extension for Sport Injury and
+Illness Surveillance (STROBE-­SIIS)). British Journal of Sports Medicine 2020; 54:
+372–­89.
+20. Hippisley-­Cox J, Coupland C, Brindle P. Development and validation of QRISK3
+risk prediction algorithms to estimate future risk of cardiovascular disease:
+­prospective cohort study. BMJ 2017; 357: j2099.
+21. Bowie C. Lessons from the pertussis vaccine court trial. Lancet 1990; 335: 397–­9.
+22. Gawande A. Complications: A surgeon’s notes on an imperfect science. London:
+Profile Books; 2010.
+23. Sackett DL, Haynes RB, Tugwell P. Clinical Epidemiology: A basic science for
+­clinical medicine. Boston, MA: Little, Brown; 1985.
+24. Majeed AW, Troy G, Smythe A, et al. Randomised, prospective, single-­blind com-
+parison of laparoscopic versus small-­incision cholecystectomy. Lancet 1996; 347:
+989–­94.
+25. Savulescu J, Wartolowska K, Carr A. Randomised placebo-­controlled trials of sur-
+gery: ethical analysis and guidelines. Journal of Medical Ethics 2016; 42: 776–­83.
+26. Medical Research Council Working Party. Medical Research Council trial of
+treatment of hypertension in older adults: principal results. BMJ 1992; 304:
+405–­12.
+27. Wright JM, Musini VM, Gill R. First-­line drugs for hypertension. Cochrane
+Database of Systematic Reviews 2018;4(4):CD001841.
+28. Charles P, Giraudeau B, Dechartres A, et al. Reporting of sample size calculation
+in randomised controlled trials: review. BMJ 2009; 338: b1732.
+29. Machin D, ed. Sample Size Tables for Clinical Studies. 3rd edn. Oxford: Wiley-­
+Blackwell; 2008.
+30. Skea ZC, Newlands R, Gillies K. Exploring non-­retention in clinical trials: a
+meta-­ethnographic synthesis of studies reporting participant reasons for drop
+out. BMJ Open 2019; 9: e021959.
+31. Warlow C. Over-­regulation of clinical research: a threat to public health. Clinical
+Medicine (London) 2005; 5: 33–­8.
+32. Snooks H, Hutchings H, Seagrove A, et al. Bureaucracy stifles medical research in
+Britain: a tale of three trials. BMC Medical Research Methodology 2012; 12: 122.
+33. Snooks H, Khanom A, Ballo R, et al. Is bureaucracy being busted in research
+­ethics and governance for health services research in the UK? Experiences and
+perspectives reported by stakeholders through an online survey. BMC Public
+Health 2023; 23: 1119.
+34. Collins GS, Dhiman P, Ma J, et al. Evaluation of clinical prediction models (part 1):
+from development to external validation. BMJ 2024; 384: e074819.
+35. Riley RD, Archer L, Snell KIE, et  al. Evaluation of clinical prediction models
+(part 2): how to undertake an external validation study. BMJ 2024; 384: e074820.
+36. Riley RD, Snell KIE, Archer L, et  al. Evaluation of clinical prediction models
+(part 3): calculating the sample size required for an external validation study. BMJ
+2024; 384: e074821.
+
+How to Read a Paper: The Basics of Evidence-Based Healthcare, Seventh Edition.
+Trisha Greenhalgh and Paul Dijkstra.
+© 2025 John Wiley & Sons Ltd. Published 2025 by John Wiley & Sons Ltd.
+Statistics for the
+non-­statistician
+Chapter 5
+How can non-­statisticians evaluate statistical tests?
+In this age where healthcare leans increasingly on mathematics, no clinician
+can afford to leave the statistical aspects of a paper entirely to the ‘experts’. If,
+like us, you believe yourself to be somewhat innumerate, remember that you
+do not need to be able to build a car to drive one. What you do need to know
+(at a basic level, to get you started) is which is the best test to use for common
+types of statistical questions. You need to be able to describe in words what
+the test does and in what circumstances it becomes invalid or inappropriate.
+And you need to know enough vocabulary to be able to converse with a stat-
+istician. Box 5.1 shows some frequently used ‘tricks of the trade’, of which all
+of us need to be aware (in our own as well as other people’s practice).
+The summary checklist in Appendix 1, explained in detail in the subse-
+quent sections, constitutes our own method for assessing the adequacy of a
+statistical analysis, which some readers might find too simplistic. If you do,
+please skip this section and turn either to a more comprehensive presenta-
+tion for the non-­statistician: the ‘Basic Statistics for Clinicians’ series in the
+Canadian Medical Association Journal [1–­4] or to a more mainstream statisti-
+cal textbook. Popular statistics textbooks (including those preferred when
+Trisha asked her X (formerly Twitter) followers for a previous edition of
+this book) include Altman [5], Bland [6] and Kirkwood et al. [7]. If you find
+statistics impossibly difficult, take the sections below one at a time and return
+to read the next section only when you feel comfortable with the previous
+ones. None of the sections presupposes a detailed knowledge of the actual
+calculations involved.
+The first question to ask, by the way, is, ‘Have the authors used any
+­statistical tests at all?’ If they are presenting numbers and claiming that these
+numbers mean something, without using statistical methods to prove it, they
+are almost certainly skating on thin ice.
+
+64  How to read a paper
+Chapter 5
+Box 5.1  Ten ways you could cheat on statistical tests when
+writing up results
+1  Throw all your data into a computer (statistical software) and report as
+significant any relationship where ‘p  <  0.05’ (see section ‘Have p-­values
+been calculated and interpreted appropriately?’).
+2  If baseline differences between the groups favour the intervention group,
+remember not to adjust for them (see section ‘Have they determined
+whether their groups are comparable, and, if necessary, adjusted for
+­baseline differences?’).
+3  Do not test your data to see if they are normally distributed. If you do, you
+might be stuck with non-­parametric tests, which aren’t as much fun (see
+section ‘What sort of data have they got, and have they used appropriate
+statistical tests?’).
+4  Ignore all withdrawals (‘drop-­outs’) and non-­responders, so the analysis
+only concerns subjects who fully complied with treatment (see section
+‘Were preliminary statistical questions addressed?’).
+5  Always assume that you can plot one set of data against another and
+­calculate an r-­value (Pearson correlation coefficient; see section ‘Has
+­correlation been distinguished from regression, and has the correlation
+coefficient (r-­value) been calculated and interpreted correctly?’) and that a
+‘significant’ r-­value proves causation (see section ‘Have assumptions been
+made about the nature and direction of causality?’).
+6  If outliers (points that lie a long way from the others on your graph) are
+messing up your calculations, just rub them out. But if outliers are helping
+your case, even if they appear to be spurious results, leave them in (see
+­section ‘Were “outliers” analysed with both common sense and ­appropriate
+statistical adjustments?’).
+7  If the confidence intervals of the difference between the groups in your
+results overlap zero, leave them out of your report. Better still, mention
+them briefly in the text but don’t draw them in on the graph and ignore
+them when drawing your conclusions (see section ‘Have confidence inter-
+vals been calculated, and do the authors’ conclusions reflect them?’).
+8  If the difference between two groups becomes significant 4.5 months into
+a 6-­month trial, stop the trial and start writing up. Alternatively, if at
+6 months the results are ‘nearly significant’, extend the trial for another
+3 weeks (see section ‘Have the data been analysed according to the original
+study protocol?’).
+9  If your results prove uninteresting, ask the computer to go back and see if
+any particular subgroups behaved differently. You might find that your
+intervention worked after all in Chinese women aged 52–­61 (see section
+‘Have the data been analysed according to the original study protocol?’).
+
+Statistics for the non-­statistician  65
+Chapter 5
+Have the authors set the scene correctly?
+Have they determined whether their groups are comparable
+and, if necessary, adjusted for baseline differences?
+Most comparative clinical trials include either a table or a paragraph in the
+text showing the baseline characteristics of the groups being studied (i.e.
+their characteristics after random allocation, for trials, to a specific group but
+before the trial or observational study was begun). Such a table should dem-
+onstrate that both the intervention and control groups are similar in terms of
+age and sex distribution and key prognostic variables (such as the average
+size of a cancerous lump). If there are important differences in these baseline
+characteristics, even though they may be due to chance, it can pose a chal-
+lenge to your data analysis and interpretation of results. In this situation, you
+can carry out certain statistical adjustments to allow for these differences and
+hence strengthen your argument. To find out how to make such adjustments,
+see the relevant section in any of the mainstream biostatistics textbooks –­ but
+don’t try to memorise the formulae!
+What sort of data do they have and have they used
+appropriate statistical tests?
+Numbers are often used to label the properties of things. We can assign a
+number to represent our height, weight and so on. For properties like these,
+the measurements can be treated as actual numbers. We can, for example,
+calculate the average weight and height of a group of people by averaging the
+measurements. But consider a different example, in which we use numbers to
+label the property ‘city of origin’, where 1 means London, 2 means Manchester,
+3 means Birmingham and so on. We could still calculate the average of these
+numbers for a particular sample of cases but the result would be meaningless.
+The same would apply if we labelled the property ‘liking for x’, with 1, not at
+all, 2, a bit and 3, a lot. Again, we could calculate the ‘average liking’ but the
+numerical result would be uninterpretable unless we knew that the difference
+between ‘not at all’ and ‘a bit’ was exactly the same as the difference between
+‘a bit’ and ‘a lot’.
+The statistical tests used in medical papers are generally classified as either
+parametric (i.e. they assume that the data were sampled from a particular
+form of distribution, such as a normal distribution) or non-­parametric
+10  If analysing your data the way you planned to does not give the result you
+wanted, rerun the analysis through a selection of other tests (see section
+‘If the statistical tests in the paper are obscure, why have the authors
+­chosen to use them and have they included a reference?’).
+
+66  How to read a paper
+Chapter 5
+(i.e. they do not assume that the data were sampled from a particular type of
+distribution).
+The non-­parametric tests focus on the rank order of the values and ignore
+the absolute differences between them (if we arrange the data in ascending
+order and then rank them as a 1, 2, 3 . . ., non-­parametric tests will use ranks
+to analyse data instead of the actual data). As you might imagine, statistical
+significance is more difficult to demonstrate with rank order tests (indeed,
+some statisticians are cynical about the value of the latter) and this tempts
+researchers to use statistics such as the r-­value (explained below) inappropri-
+ately. Not only is the r-­value (parametric) easier to calculate than an equiva-
+lent rank order statistic such as Spearman’s ρ (pronounced ‘rho’) but it is also
+much more likely to give (apparently) significant results. Unfortunately, it
+will also give an entirely spurious and misleading estimate of the significance
+of the result, unless the data are appropriate to the test being used. More
+examples of parametric tests and their rank order equivalents (if present) are
+given in Table 5.1.
+Another consideration is the shape of the distribution from which the
+data were sampled. When Trisha was at school, her class plotted the amount
+of pocket money received against the number of children receiving that
+amount. The results formed a histogram approximately the same shape as in
+Figure 5.1 –­ a ‘normal’ distribution. (The term normal refers to the shape of
+the graph and is used because many biological phenomena show this pattern
+of distribution.) Some biological variables, such as body weight show, skew
+distribution, as shown in Figure 5.2. (Figure 5.2, in fact, shows a negative
+skew, whereas body weight would be positively skewed. The average
+adult male body weight is around 80 kg and people exist who are 160 kg
+but  nobody weighs less than nothing, so the graph cannot possibly be
+symmetrical.)
+Non-­normal (skewed) data can sometimes be transformed to give a
+normal-­shape graph by plotting the logarithm of the skewed variable or per-
+forming some other mathematical transformation (such as square root or
+reciprocal). Some data, however, cannot be transformed into a smooth pat-
+tern, and the significance of this is discussed below. Deciding whether data
+are normally distributed is important, because it will determine what type of
+statistical tests to use. For example, linear regression (see below) will give
+misleading results unless the points on the scatter graph form a particular
+distribution about the regression line; that is, the residuals (the perpendicu-
+lar distance from each point to the line) should themselves be normally dis-
+tributed. Transforming data to achieve a normal distribution (if this is indeed
+achievable) is not ‘cheating’. It simply ensures that data values are given
+appropriate emphasis in assessing the overall effect. Using tests based on
+the  normal distribution to analyse non-­normally distributed data is very
+
+Table 5.1  Some commonly used statistical tests
+Parametric test
+DV and IV types
+Example of
+equivalent
+non-­parametric
+(rank order) test
+Purpose of test
+Example
+Two sample
+(unpaired) t-­test
+DV: scale/continuous
+Mann–­Whitney
+U-­test
+Compares 2 independent samples
+drawn from the same population
+To compare girls’ heights with boys’
+heights
+IV: categorical (only
+2 groups)
+One-­sample
+(paired) t-­test
+DV: scale/continuous
+Wilcoxon
+matched-­pairs
+test
+Compares 2 sets of observations on a
+single sample (tests the hypothesis
+that the mean difference between
+2 measurements is 0)
+To compare weight of obese adults
+before and after an intervention
+IV: condition (only
+2 levels, e.g. pre
+and post)
+One way ANOVA
+DV: scale/continuous
+Analysis of variance
+by ranks (e.g.
+Kruskall–­Wallis
+test)
+Compares the means of 3 or more
+groups to determine if there are
+significant differences among them
+To compare the average blood
+pressure in three ethnic groups
+(Asian, African, white)
+IV: categorical (3 or
+more groups)
+Repeated measures
+one-­way ANOVA
+DV: scale/continuous
+Friedman test
+Designed to handle situations where
+data is collected across multiple
+time points or conditions on the
+same subjects
+To determine how plasma glucose
+level changes 1, 2 or 3 hours after
+a meal
+IV: condition (3 or
+more levels)
+Two-­way ANOVA
+DV: scale/continuous
+No direct
+equivalent
+Useful when you need to
+simultaneously analyse the influence
+of 2 factors on a single outcome,
+examining their main effects and
+potential interaction
+To determine if diet type (low carb
+vs standard diet) and exercise level
+(moderate vs. high) have a
+significant impact on blood
+glucose levels in patients with type
+2 diabetes
+IV1: categorical (2 or
+more groups)
+IV1: categorical (2 or
+more groups)
+Repeated measure
+two-­way ANOVA
+DV: scale/continuous
+No direct
+equivalent
+Suitable when you want to assess the
+combined effects of interventions
+and time on outcomes investigating
+both main effects and potential
+interaction
+Does the new drug compared with
+standard have a significant effect
+on patients’ blood pressure over
+3 measurement points (1, 2 and
+3 months)?
+IV1: condition (2 or
+more levels)
+IV1: condition (2 or
+more levels)
+(Continued)
+0005843981.indd 67
+10/15/2024 7:11:28 AM
+ Downloaded from https://onlinelibrary.wiley.com/doi/ by ibrahim ragab - Oregon Health & Science Univer , Wiley Online Library on [27/11/2024]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+Parametric test
+DV and IV types
+Example of
+equivalent
+non-­parametric
+(rank order) test
+Purpose of test
+Example
+No direct
+equivalent
+DV: categorical
+χ2 test
+Tests the null hypothesis that the
+proportions of variables estimated
+from two (or more) independent
+samples are the same
+To assess whether acceptance into
+medical school is more likely if the
+applicant was born in the UK
+IV: categorical
+No direct
+equivalent
+DV: categorical
+McNemar’s test
+Tests the null hypothesis that the
+proportions estimated from a paired
+sample are the same
+To determine whether a new drug
+significantly reduced symptoms
+compared with a standard
+treatment in same group of
+patients
+IV: categorical
+Product moment
+correlation
+coefficient
+(Pearson’s r)
+DV: scale/continuous
+Spearman’s rank
+correlation
+coefficient (ρ)
+Assesses the strength of association
+between two continuous variables
+To assess whether and to what
+extent plasma HbA1c level is
+correlated to plasma triglyceride
+level in patients with diabetes
+IV: scale/continuous
+Linear Regression
+DV: scale/continuous
+No direct
+equivalent
+Describes the numerical relation
+between two quantitative variables,
+allowing one value to be predicted
+from the other
+To see how peak expiratory flow rate
+varies with height
+IV: scale/continuous
+Multiple regression
+DV: scale/continuous
+No direct
+equivalent
+Describes the numerical relation
+between a dependent variable after
+adjusting for one or more predictor
+variables (covariates)
+To determine whether and to what
+extent a person’s age, determines
+their blood pressure after adjusting
+for body fat and sodium intake
+IV1: scale/continuous
+IV2 or more: scale/
+continuous/binary
+ANOVA, analysis of variance; DV, dependent variable; HbA1c, glycated haemoglobin; IV, independent variable.
+Table 5.1  (Continued)
+0005843981.indd 68
+10/15/2024 7:11:28 AM
+ Downloaded from https://onlinelibrary.wiley.com/doi/ by ibrahim ragab - Oregon Health & Science Univer , Wiley Online Library on [27/11/2024]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+Statistics for the non-­statistician  69
+Chapter 5
+0
+0.1
+0.2
+0.3
+0.4
+0.5
+0.6
+0.7
+0.8
+0.9
+1
+1
+6
+11
+16
+21
+26
+31
+36
+41
+46
+51
+56
+61
+66
+71
+76
+81
+86
+Figure 5.1  Example of a normal curve.
+0
+0.1
+0.2
+0.3
+0.4
+0.5
+0.6
+0.7
+0.8
+0.9
+1
+1
+6
+11
+16
+21
+26
+31
+36
+41
+46
+51
+56
+61
+66
+71
+76
+81
+86
+91
+96
+Figure 5.2  Example of a skew curve.
+
+70  How to read a paper
+Chapter 5
+definitely cheating. Cheating is, of course, a strong word. Sometimes ‘cheat-
+ing’ is not deliberate but is done out of ignorance or a lack of (statistical)
+­knowledge. Biostatisticians are therefore key members of the research
+team, as this paper argues [8].
+If the statistical tests in the paper are obscure, why have
+the authors chosen to use them, and have they included
+a reference?
+There sometimes seems to be an infinite number of possible statistical tests.
+In fact, most basic clinical studies can be analysed using a formulary of about a
+dozen. The rest are small print and should be reserved for special indications.
+If the paper you are reading appears to describe a standard set of data that
+have been collected in a standard way but the test used is ­unpronounceable
+and not listed in a basic statistics textbook, you should smell a rat. The authors
+should, in such circumstances, state why they have used this test, and give a
+reference (with page numbers) for a definitive description of it.
+Have the data been analysed according to the original
+study protocol?
+Even if you are not interested in the statistical justification, common sense
+should tell you why points 8 and 9 in Box 5.1 amount to serious cheating. If
+you trawl for long enough, you will inevitably find some category of partici-
+pants who appear to have done particularly well or badly. However, each time
+you look to see if a particular subgroup is different from the rest, you greatly
+increase the likelihood that you will eventually find one that appears to be so,
+even though the difference is entirely due to chance.
+Similarly, if you play coin toss with someone, no matter how far you fall
+behind, there will come a time when you are one ahead. Most people would
+agree that to stop the game then would not be a fair way to play. So it is with
+research. If you make it inevitable that you will (eventually) obtain an appar-
+ently positive result, you will also make it inevitable that you will be mislead-

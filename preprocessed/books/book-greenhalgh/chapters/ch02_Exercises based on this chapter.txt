@@ -1,0 +1,1218 @@
+Papers that report questionnaire research  205
+Chapter 13
+­preliminary findings)? Finally, are any recommendations fully justified by the
+findings? For example, if they have performed a small, parochial study, they
+should not be suggesting changes in national policy as a result! If you are new
+to critical appraisal, you may find such judgements difficult to make, and the
+best way to get better is to join in journal club discussions (either face to face or
+online) where a group of you share your commonsense reactions to a
+chosen paper.
+In conclusion, anyone can write down a list of questions and photocopy
+it –­ but this doesn’t mean that a set of responses to these questions constitutes
+research! The development, administration, analysis and reporting of
+questionnaire studies is at least as challenging as the other research
+approaches described in other chapters in this book. Questionnaire
+researchers are a disparate bunch and have not yet agreed on a structured
+reporting format comparable to CONSORT (RCTs), QUORUM or PRISMA
+(systematic reviews) and AGREE (guidelines). While a number of suggested
+structured tools, each designed for slightly different purposes, are now
+available  [4–­8], a review of such tools found little consensus and many
+unanswered questions  [6]. We suspect that as such guides come to be
+standardised and more widely used, papers describing questionnaire research
+will be more consistent and easier to appraise.
+Exercises based on this chapter
+1. Collect the next five questionnaires you are asked to fill out. These can be
+anything from an evaluation form in a restaurant to a student or staff sat-
+isfaction questionnaire  –­ or even something that pops up on email.
+Answer these questions for each. What do you think the purpose of the
+questionnaire was? What do you think of the sampling frame? Did the
+questionnaire items cover everything you felt was relevant? Did closed-­
+item questions offer appropriate response options? Was the instrument
+visually appealing and easily navigable? In what way might flaws in the
+design have led to biased findings? How would you redesign it?
+2. Take a look at the survey of medical and law students’ consumption of
+alcohol and recreational drugs by Bogowicz et al. [22]. Using the list of
+questions in the previous exercise (or, if you prefer, the more extensive list
+in the Appendix), critically appraise the paper. How far do you trust the
+conclusions?
+3. Read the paper by Kojima et al., which describes a large survey of rheuma-
+toid arthritis in Japan [23]. What was the research question? What do you
+think about how the data were collected? What did the study reveal (and
+what did it fail to reveal) about this disease? To what extent would the
+findings be transferable to a non-­Japanese population?
+
+206  How to read a paper
+Chapter 13
+References
+1. Boynton PM, Wood GW, Greenhalgh T. A hands on guide to questionnaire
+research part three: reaching beyond the white middle classes. BMJ 2004; 328:
+1433–­6.
+2. Boynton PM, Greenhalgh T. A hands on guide to questionnaire research part one:
+selecting, designing, and developing your questionnaire. BMJ 2004; 328: 1312–­15.
+3. Boynton PM. A hands on guide to questionnaire research part two: administer-
+ing, analysing, and reporting your questionnaire. BMJ 2004; 328: 1372–­5.
+4. Kelley K, Clark B, Brown V, Sitzia J. Good practice in the conduct and reporting of
+survey research. International Journal for Quality in Health Care 2003; 15: 261–­6.
+5. Draugalis JR, Coons SJ, Plaza CM. Best practices for survey research reports: a
+synopsis for authors and reviewers. American Journal of Pharmaceutical Education
+2008; 72: 11.
+6. Bennett C, Khangura S, Brehaut JC, et al. Reporting guidelines for survey research:
+an analysis of published guidance and reporting practices. PLoS Medicine 2011;
+8(8): e1001069.
+7. Eysenbach G. Improving the quality of web surveys: the Checklist for Reporting
+Results of Internet E-­Surveys (CHERRIES). Journal of Medical Internet Research
+2004; 6: e34.
+8. Burns KE, Duffett M, Kho ME, et al., ACCADEMY Group. A guide for the design
+and conduct of self-­administered surveys of clinicians. CMAJ 2008; 179: 245–­52.
+9. Robson C. Real World Research: A resource for users of social research methods in
+applied settings. 5th edn. Hoboken, NJ: Wiley; 2023.
+10. Clark T, Foster L, Sloan L, et  al. Bryman’s Social Research Methods. 6th edn.
+Oxford: Oxford University Press; 2021.
+11. Mallah N, Rodriguez-­Cano R, Figueiras A, Takkouche B. Design, reliability and
+construct validity of a knowledge, attitude and practice questionnaire on personal
+use of antibiotics in Spain. Scientific Reports 2020; 10: 20668.
+12. Cascella M, Coluccia S, Grizzuti M, et al. Satisfaction with telemedicine for cancer
+pain management: a model of care and cross-­sectional patient satisfaction study.
+Current Oncology 2022; 29: 5566–­78.
+13. Phillips D. Quality of Life: Concept, policy and practice. London: Routledge; 2012.
+14. El-­Rabbany M, Blanas N, Sutherland S, et al. Development and evaluation of the
+clinimetric properties of the Medication-­Related Osteonecrosis of the Jaw Quality
+of Life Questionnaire (MRONJ-­QoL). International Journal of Oral and
+Maxillofacial Surgery 2022; 51: 768–­75.
+15. Archer E, Marler ML, Lavie CJ. Controversy and debate: memory based methods
+paper 1: the fatal flaws of food frequency questionnaires and other memory-­based
+dietary assessment methods. Journal of Clinical Epidemiology 2018; 104: P113–­24.
+16. Flett JA, Fletcher BD, Riordan BC, et al. The peril of self-­reported adherence in
+digital interventions: a brief example. Internet Interventions 2019; 18: 100267.
+17. Adams AS, Soumerai SB, Lomas J, et al. Evidence of self-­report bias in assessing
+adherence to guidelines. International Journal for Quality in Health Care 1999; 11:
+187–­92.
+18. Toepoel V. Doing Surveys Online. London: Sage; 2015.
+
+Papers that report questionnaire research  207
+Chapter 13
+19. Houtkoop-­Steenstra H. Interaction and the Standardized Survey Interview: The
+living questionnaire. Cambridge: Cambridge University Press; 2000.
+20. Wu MJ, Zhao K, Fils-­Aime F. Response rates of online surveys in published
+research: A meta-­analysis. Computers in Human Behavior Reports 2022; 7: 100206.
+21. Pit SW, Vo T, Pyakurel S. The effectiveness of recruitment strategies on general
+practitioners’ survey response rates: a systematic review. BMC Medical Research
+Methodology 2014; 14(1): 76.
+22. Bogowicz P, Ferguson J, Gilvarry E, et al. Alcohol and other substance use among
+medical and law students at a UK university: a cross-­sectional questionnaire
+­survey. Postgraduate Medical Journal 2018; 94: 131–­6.
+23. Kojima M, Nakayama T, Tsutani K, et  al. Epidemiological characteristics of
+rheumatoid arthritis in Japan: prevalence estimates using a nationwide
+population-­based questionnaire survey. Modern Rheumatology 2020; 30: 941–­7.
+
+How to Read a Paper: The Basics of Evidence-Based Healthcare, Seventh Edition.
+Trisha Greenhalgh and Paul Dijkstra.
+© 2025 John Wiley & Sons Ltd. Published 2025 by John Wiley & Sons Ltd.
+Papers that report quality
+improvement case studies
+Chapter 14
+What are quality improvement studies and how should
+we research them?
+The BMJ (www.bmj.com) mainly publishes research articles. Another lead-
+ing journal, BMJ Quality and Safety (http://qualitysafety.bmj.com), mainly
+publishes descriptions of initiatives to improve the quality and safety of
+healthcare, often in real-­world settings such as hospital wards or general
+practices [1]. If you are studying for an undergraduate exam, you should ask
+your tutors whether quality improvement studies are going to feature in your
+exams, because the material covered here is more often contained in post-
+graduate courses and you may find that it’s not on your syllabus. If that is the
+case, put this chapter aside for after you’ve passed –­ you will certainly need it
+when you are working full time in the real world!
+One key way of improving quality is to implement the findings of research
+and make care more evidence-­based. This is discussed in Trisha’s book How
+to Implement Evidence-­Based Healthcare  [2]. But achieving a high-­quality
+and safe health service requires more than evidence-­based practice. Think of
+the last time you or one of your relatives attended a general practitioner (GP)
+or was admitted to hospital. No doubt, you wanted to have the most accurate
+diagnostic tests (Chapter 8), the most efficacious drugs (Chapter 6) or non-­
+drug interventions (Chapter 7), and you also wanted the clinicians to follow
+evidence-­based care plans and guidelines (Chapter 10) based on systematic
+reviews (Chapter 9). Furthermore, if the providers asked you to help evaluate
+their service, you would have wanted them to use a valid and reliable
+questionnaire (Chapter 13).
+But did you also care about things like how long you had to wait for an
+outpatient appointment and/or your operation, the attitudes of staff, the clar-
+ity and completeness of the information you were given, the risk of catching
+an infection (e.g. when staff didn’t wash their hands consistently or wear
+
+Papers that report quality improvement case studies  209
+Chapter 14
+masks) and the general efficiency of the place? If a member of staff made an
+error, was this openly disclosed to you and an unreserved apology offered?
+And if this happened, did the organisation have systems in place to learn
+from what went wrong and ensure that it didn’t happen again to someone
+else? A ‘quality’ healthcare experience includes all these things and more.
+The science of quality improvement draws its evidence from many different
+disciplines including research on manufacturing and air traffic control as
+well as evidence-­based medicine [3–­5].
+Improving quality and safety in a particular area of healthcare typically
+involves a complex project lasting at least a few months, with input from dif-
+ferent staff members and also from patients and their representatives [6]. The
+leaders of the project help everyone involved set a goal and work towards it.
+The fortunes of the project are typically mixed –­ some things go well, other
+things not so well, and the initiative is typically written up (if at all) as a story.
+For several years now, BMJ and BMJ Quality and Safety have distinguished
+research papers (presented as IMRAD: introduction, methods, results and
+discussion) from quality improvement reports (presented as COMPASEN:
+context, outline of problem, measures, process, analysis, strategy for change,
+effects of change, and next steps). In making this distinction, research might
+be defined as systematic and focused enquiry seeking truths that are transfer-
+able beyond the setting in which they were generated, while quality improve-
+ment might be defined as real-­time, real-­world work undertaken by teams
+who deliver services.
+You might have spotted that there is a large grey zone between these two
+activities. Some of this grey zone is quality improvement research; that is,
+applied research aimed at building the evidence base on how we should go
+about quality improvement studies. Quality improvement research embraces a
+broad range of methods including most of the ones described in the other
+chapters; see the review by Portela et al. [7] for the many different study types
+used in improvement research. In particular, the mixed-­method case study
+incorporates both quantitative data (e.g. measures of the incidence and
+prevalence of a particular condition or problem) and qualitative data (e.g. a
+careful analysis of the themes raised in complaint letters or participant
+observation of staff going about their duties), all written up in an overarching
+story about what was done, why, when, by whom and what the consequences
+were. If the paper is true quality improvement research, it should include a
+conclusion that offers transferable lessons for other teams in other settings [8,9].
+Incidentally, while the story (‘anecdote’) is rightly seen as a weak study
+design when, say, evaluating the efficacy of a drug, the story format (‘organi-
+sational case study’) has unique advantages when the task is to pull together
+a great deal of complex data and make sense of it, as is the case when an
+organisation sets out to improve its performance [10].
+
+210  How to read a paper
+Chapter 14
+As you can probably imagine, critical appraisal of quality improvement
+research is a particularly challenging area. Unlike in randomised trials, there
+are no hard and fast rules on what the ‘best’ approach to a quality improve-
+ment initiative should be, and subjective judgements may be needed about
+the methods used and the significance of the findings. But as with all critical
+appraisal, the more papers you read and appraise, the better you will get.
+In preparing the list of questions in the next section, we have drawn heavily
+on the SQUIRE 2 (Standards for QUality Improvement Reporting Excellence)
+guidelines, which are the equivalent of Consolidated Standards of Reporting
+Trials (CONSORT), Preferred Reporting Items for Systematic Reviews and
+Meta-­Analyses (PRISMA) and so on for quality improvement studies [11].
+Trisha was peripherally involved in the development of the original version
+of these guidelines and can confirm that they went through multiple iterations
+and struggles before appearing in print. This is because of the inherent
+challenges of producing structured checklists for appraising complex,
+multifaceted studies. To quote from the original paper by the SQUIRE
+development group ([12], p. 670):
+Unlike conceptually neat and procedurally unambiguous interventions,
+such as drugs, tests, and procedures, that directly affect the biology of
+disease and are the objects of study in most clinical research, improve-
+ment is essentially a social process. Improvement is an applied science
+rather than an academic discipline; its immediate purpose is to change
+human performance rather than generate new, generalizable knowledge,
+and it is driven primarily by experiential learning. Like other social
+­processes, improvement is inherently context-­dependent . . . . Although
+traditional experimental and quasiexperimental methods are important
+for learning whether improvement interventions change behavior, they
+do not provide appropriate and effective methods for addressing the cru-
+cial pragmatic . . . questions [such as] What is it about the mechanism of
+a particular intervention that works, for whom does it work, and under
+what circumstances?
+With these caveats in mind, let’s see how far we can get with a checklist of
+questions to help make sense of quality improvement studies.
+Ten questions to ask about a paper describing a quality
+improvement initiative
+After we developed the following questions, we applied them to two published
+quality improvement studies, both of which had some positive features but
+which might have scored even higher if the SQUIRE 2 guidelines had been
+
+Papers that report quality improvement case studies  211
+Chapter 14
+published when they were being written up. You might like to track down the
+papers and follow the examples. One is a study by Verdú et al. [13] from Spain,
+who wanted to improve the management of deep venous thrombosis (DVT)
+in hospital patients; and the other is a study by May et al. [14] from the United
+States, who sought to use academic detailing (which Wikipedia defines as ‘non
+commercially based educational outreach’) to improve evidence-­based man-
+agement of chronic illness in a primary care setting.
+Question one: What was the context?
+‘Context’ is the local detail of the real-­world setting in which the work hap-
+pened. Most obviously, one of our example studies happened in Spain, the
+other in the United States. One was in secondary care and the other in pri-
+mary care. We will not be able to understand how these different initiatives
+unfolded without some background on the country, the healthcare system
+and (at a more local level) the particular historical, cultural, economic and
+micropolitical aspects of our ‘case’.
+It is helpful, for example, not only to know that May et al.’s academic detail-
+ing study was targeted at private general practitioners (GPs) in the United
+States but also to read their brief description of the particular part of Kentucky
+where the doctors practised: ‘This area has a regional metropolitan demogra-
+phy reflecting a considerable proportion of middle America (population
+260,512, median household income US$39,813, 19% non-­white, 13% below
+the poverty line, one city, five rural communities and five historically black
+rural hamlets)’ [14]. So this was an area –­ ‘middle America’ –­ which, overall,
+was neither especially affluent nor especially deprived, which included both
+urban and rural areas, and which was ethnically mixed but not dramatically so.
+Question two: What was the aim of the study?
+It goes without saying that the aim of a quality improvement study is to
+improve quality! Perhaps the best way of framing this question is ‘What was
+the problem for which the quality improvement initiative was seen as a
+solution?’
+In Verdú et al.’s [13] DVT example, the authors are quite upfront that the
+aim of their quality improvement initiative was to save money! More specifi-
+cally, they sought to reduce the time patients spent in hospital (‘length of
+stay’). In the academic detailing example, a ‘rep’ [UK terminology] or
+‘detailer’ [US terminology] visited doctors to provide unbiased education
+and, in particular, to provide evidence-­based guidelines for the management
+of diabetes (first visit) and chronic pain (second visit). The aim was to see
+whether the academic detailing model, which had been shown as long ago as
+1983 to improve practice in research trials [14], could be made to work in the
+messier and less predictable environment of real-­world middle America.
+
+212  How to read a paper
+Chapter 14
+Question three: What was  the mechanism by which the  authors hoped
+to improve quality?
+This HOW question is all-­important. Look back to Chapter 7 on complex
+interventions, when we asked (question four) ‘What was the theoretical
+mechanism of action of the intervention?’. This is effectively the same ques-
+tion, although quality improvement initiatives typically have fuzzy bounda-
+ries and you should not necessarily expect to identify a clear ‘core’ to the
+intervention.
+In the DVT care pathway example, the logic behind the initiative was that
+if they developed an integrated care pathway incorporating all the relevant
+evidence-­based tests and treatments in the right order, stipulating who was
+responsible for each step and excluding anything for which there was evi-
+dence of no benefit, staff would follow it. In consequence, the patient would
+spend less time in hospital and have fewer unnecessary procedures.
+Furthermore, sharpening up the pathway would, they hoped, also reduce
+adverse events (such as haemorrhage).
+In the academic detailing example, the ‘mechanism’ for changing doctors’
+prescribing behaviour was the principles of interpersonal influence and per-
+suasion on which the pharmaceutical industry has built its marketing strat-
+egy (and which we spent much of Chapter 6 warning you about). Personally
+supplying the guidelines and talking the doctors through them would, it was
+hoped, increase the chance that they would be followed.
+Question four: Was  the intended quality improvement initiative evidence-
+­based?
+Some measures aimed at improving quality seem like a good idea in theory
+but actually don’t work in practice. One example of this is mergers –­ that is,
+joining two small health care organisations (e.g. hospitals) with the aim of
+achieving efficiency savings, economies of scale, and so on. Fulop’s team [15]
+demonstrated that not only do such savings rarely materialise but merged
+organisations often encounter new, unanticipated problems. In this example,
+there is not merely absence of evidence of benefit, there is evidence that the
+initiative might cause harm!
+In the DVT example, there is a systematic review demonstrating that
+overall, in the research setting, developing and implementing integrated
+care pathways (also known as critical care pathways) can reduce costs and
+length of stay [16]. Similarly, systematic reviews have confirmed the effi-
+cacy of academic detailing in research trials [17]. In both of our examples,
+then, the ‘can it work?’ question had been answered and the authors were
+asking a more specific and contextualised question: ‘does it work
+here,  with  these people and this particular set of constraints and
+contingencies?’ [18].
+
+Papers that report quality improvement case studies  213
+Chapter 14
+Question five: How did the  authors measure success, and  was this method
+reasonable?
+Once, at a conference, Trisha wandered around a poster exhibition in which
+groups of evidence-­based medicine enthusiasts were presenting their
+attempts to improve the quality of a service. She was impressed by some, but
+very disheartened to find that, not uncommonly, the authors had not for-
+mally measured the success of their initiative at all –­ or even defined what
+‘success’ would look like!
+Our two case examples did better. Verdú et al. [13] evaluated their DVT
+study in terms of six outcomes: length of hospital stay, cost of the hospital care
+and what they called care indicators (the proportion of patients whose care
+actually followed the pathway; the proportion whose length of stay was actually
+reduced in line with the pathway’s recommendations; the rate of adverse events;
+and the level of patient satisfaction). Taken together, these gave a fair indication
+of whether the quality improvement initiative was a success. However, it was
+not perfect; for example, the satisfaction questionnaire would not have shaped
+up well against the criteria for a good questionnaire study in Chapter 13.
+In the academic detailing example, a good measure of the success of the
+initiative would surely have been the extent to which the doctors followed the
+guidelines or (even better) some measure of how it impacted on patients’ health
+and wellbeing. But these downstream, patient-­relevant outcome measures
+were not used. Instead, the authors’ definition of ‘success’ was much more
+modest: they simply wanted their evidence-­based detailers to get a regular foot
+in the door of the private GPs. To that end, their outcome measures included
+the proportion of doctors in the area who agreed to be visited at all; the dura-
+tion of the visit (being shown the door after 45 seconds would be a ‘failed’ visit);
+whether the doctor agreed to be seen on a second or subsequent occasion; and
+if so, whether they could readily locate the guidelines supplied at the first visit.
+It could be argued that these measures are the equivalent of the ‘surrogate
+endpoints’ we discussed in Chapter 6. But given the real-­world context (a
+target group of geographically and professionally isolated private practitioners
+steeped in pharmaceutical industry advertising, for whom evidence-­based
+practice was not traditionally part of their core business), a ‘foot in the door’
+is a lot better than nothing. Nevertheless, when appraising the paper, we
+should be clear about the authors’ modest definition of success and interpret
+the conclusions accordingly.
+Question six: How much detail was given about the change process, and what
+insights can be gleaned from this?
+The devil of a change effort is often in the nitty-­gritty detail. In the DVT care
+pathway example, the methods section was fairly short. Although many
+aspects of the paper were commendable, one concern was this briefest of
+
+214  How to read a paper
+Chapter 14
+descriptions of what was actually done to develop the pathway: ‘After the
+design of the clinical pathway, we started the study . . .’ But who designed the
+pathway and how? Experts in evidence-­based practice –­ or people working at
+the front line of care? Ideally, it would have been both, but we don’t know.
+Were just the doctors involved, or were nurses, pharmacists, patients and
+others (such as or the hospital’s director of finance) included in the process?
+Were there arguments about the evidence or did everyone agree on what was
+needed? The more information about process we can find in the paper, the
+more we can interpret both positive and negative findings.
+In the academic detailing example, the methods section is very long and
+includes details on how the programme of ‘detailing’ was developed, how the
+detailers were selected and trained, how the sample of doctors was chosen,
+how the detailers approached the doctors, what supporting materials were
+used and how the detailing visits were structured and adapted to the needs
+and learning styles of different doctors. Whether we agree with their meas-
+ures of the project’s success or not, we can certainly interpret the findings in
+the light of this detailed information on how they went about it.
+The relatively short methods section in the DVT care pathway example
+may have been a victim of the word length requirements of the journal.
+Authors summarise their methods to appear succinct, and thereby leave out
+all the qualitative detail that would allow you to evaluate the process of
+quality improvement; that is, to build up a ‘rich picture’ of what the authors
+actually did. In recognition of this perverse incentive, the authors of the
+original SQUIRE guidelines issued a plea to editors for ‘longer papers’ [12].
+A well-­written quality improvement study might run into a dozen or more
+pages, and it will generally take you a lot longer to read than, say, a tightly
+written report on a randomised trial. The increasing tendency for journals to
+include ‘eXtra’ (with the ‘e’ meaning ‘online’) material in an Internet-­accessible
+format is encouraging, and you should hunt such material down whenever it
+is available.
+Question seven: What were the main findings?
+For this question, you need to return to your answer to question five and find
+the numbers (for quantitative outcomes) or the key themes (for qualitative
+data), and ask whether and how they were significant. Just as in other study
+designs, ‘significance’ in quality improvement case studies is a multifaceted
+concept. A change in a numerical value may be clinically significant without
+being statistically significant or vice versa (see Chapter 5) and may also be vul-
+nerable to various biases. For example, in a before-­and-­after study, time will
+have moved on between the ‘baseline’ and ‘post-­intervention’ measures, and a
+host of confounding variables including the economic climate, public attitudes,
+availability of particular drugs or procedures, relevant case law and the identity
+
+Papers that report quality improvement case studies  215
+Chapter 14
+of the chief executive may have changed. Qualitative outcomes may be
+­particularly vulnerable to the Hawthorne effect (staff tend to feel valued and
+work harder when any change in working conditions aimed at improving per-
+formance is introduced, whether it has any intrinsic merits or not) [19].
+In the DVT care pathway example, mean length of stay was reduced by
+2 days (a difference that was statistically significant), and financial savings
+were achieved of several hundred euros per patient. Furthermore, 40 of 42
+eligible patients were actually cared for using the new care pathway (a further
+18 patients with DVT did not meet the inclusion criteria) and 62% of all
+patients achieved the target reduction in length of stay. Overall, 7 of 60 people
+experienced adverse events, and in only one of these had the care pathway
+been followed. These figures, taken together, not only tell us that the initiative
+achieved the goal of saving money but they also give us a clear indication of
+the extent to which the intended changes in the process of care were achieved
+and remind us that many patients with DVT are what are known as excep-
+tions; that is, management by a standardised pathway doesn’t suit their needs.
+In the academic detailing example, the findings show that of the 130
+doctors in the target group, 78% received at least one visit and these people
+did not differ in demographic characteristics (e.g. age, sex, whether quali-
+fied abroad or not) from those who refused a visit. Only one person refused
+point blank to receive further visits, but getting another visit scheduled
+often proved challenging, and barriers were ‘primarily associated with per-
+suading office staff of the physician’s stated intentions for further visits’. In
+other words, even though the doctor was (allegedly) keen, the detailers had
+trouble getting past the receptionists; surely a significant qualitative find-
+ing about the process of academic detailing, which had not been uncovered
+in the randomised trial design! Half the doctors could lay their hands on
+the guidelines at the second visit (and by implication, half couldn’t). But the
+paper also presented some questionable quantitative outcome data such as
+‘around 90% of practitioners appeared interested in the topics discussed’ –­
+an observation which, apart from being entirely subjective, is a Hawthorne
+effect until proved otherwise. Rather than using the dubious technique of
+trying to quantify their subjective impressions, perhaps the authors should
+have either stuck to their primary outcome measure (whether the doctors
+let them in the door or not) or gone the whole hog and measured compli-
+ance with the guidelines.
+Question eight: What was  the explanation for  the success, failure or mixed
+fortunes of the initiative and was this reasonable?
+Once again, conventions on the length of papers in journals may make this
+section frustratingly short. Ideally, the authors will have considered their
+findings, revisited the contextual factors you identified in question one, and
+
+216  How to read a paper
+Chapter 14
+will have offered a plausible and reasoned explanation for the former in
+terms of the latter, including a consideration of alternative explanations.
+More commonly, explanations are brief and speculative.
+Why, for example, was it difficult for academic detailers to gain access to
+doctors for second appointments? According to the authors, the difficulty
+was because of ‘customarily short open-­diary times for future appointments
+and operational factors related to the lack of permanent funding for this
+service’. But an alternative explanation might have been that the doctor was
+disinterested but did not wish to be confrontational, so told the receptionists
+to stall if approached again!
+As in this example, evaluating the explanations given in a paper for disap-
+pointing outcomes in a quality improvement project is always a judgement
+call. Nobody is going to be able to give you a checklist that will allow you to
+say with 100% accuracy, ‘this explanation was definitely plausible, whereas
+that aspect definitely wasn’t’. In a quality improvement case study, the authors
+of the paper will have told a story about what happened and you will have to
+interpret their story using your knowledge of evidence-­based medicine, your
+knowledge of people and organisations, and your common sense.
+The DVT care pathway paper, while offering very positive findings, offers
+a realistic explanation of them: ‘The real impact of clinical pathways on
+length of stay is difficult to ascertain because these non-­randomised, partly
+retrospective, studies might show significant reductions in hospital stay but
+cannot prove that the only cause of the reduction is the clinical pathway’.
+Absolutely!
+Question nine: In the light of the findings, what do the authors feel are the next
+steps in the quality improvement cycle locally?
+Quality is not a station you arrive at but a manner of travelling. (If you want
+a reference for that statement, the best we can offer is Pirsig’s Zen and the Art
+of Motorcycle Maintenance [20]). To put it another way, quality improvement
+is a neverending cycle: when you reach one goal, you set yourself another.
+The DVT care pathway team were pleased that they had significantly
+reduced length of stay, and felt that the way to improve further was to ensure
+that the care pathway was modified promptly as new evidence and new tech-
+nologies became available. Another approach, which they did not mention
+but which would not need to wait for an innovation, might be to apply the
+care pathway approach to a different medical or surgical condition.
+The academic detailing team decided that their next step would be to
+change the curriculum slightly so that rather than covering two unrelated
+topics on different topic areas, they would use ‘judicious selection of
+sequential topics allowing subtle reflection of key message elements from
+previous encounters (e.g. management of diabetes followed by a programme
+
+Papers that report quality improvement case studies  217
+Chapter 14
+on management of hypertension)’. It is interesting that they did not consider
+addressing the problem of attrition (42% of doctors did not make themselves
+available for the second visit).
+Question ten: What did the  authors claim to  be the  generalisable lessons
+for other teams and was this assessment reasonable?
+At the beginning of this chapter, we argued that the hallmark of research was
+generalisable lessons for others. There is nothing wrong with improving
+quality locally without seeking to generate wider lessons, but if the authors
+have published their work, they are often claiming that others should follow
+their approach or, at least, selected aspects of it.
+In the DVT care pathway example, the authors make no claims about the
+transferability of their findings. Their sample size was small, and care path-
+ways have already been shown to shorten hospital stay in other comparable
+conditions. Their reason for publishing appears to convey the message, ‘If we
+could do it, so can you’!
+In the academic detailing example, the potentially transferable finding was
+said to be that a whole population approach to academic detailing (i.e. seek-
+ing access to every GP in a particular geographical area) as opposed to only
+targeting volunteers, can ‘work’. This claim could be true, but because the
+outcome measures were subjective and not directly relevant to patients, this
+study fell short of demonstrating it.
+Conclusion
+In this chapter, we have tried to guide you through how to make judgements
+about papers on quality improvement studies. As the quote at the end of sec-
+tion ‘What are quality improvement studies and how should we research
+them?’ illustrates, such judgements are inherently difficult to make and
+require you to integrate evidence and information from multiple sources.
+Hence, while quality improvement studies are often small, local and even
+somewhat parochial, critically appraising such studies is often more of a
+headache than appraising a large meta-­analysis!
+Exercises based on this chapter
+1. When people are admitted to mental health inpatient units, their physi-
+cal health needs may be neglected. Take a look at Green et al’s study [21],
+which describes a quality improvement initiative to implement
+evidence-­based guidelines for physical health in an acute psychiatric
+unit. Using the ten questions in this chapter, write a critical appraisal of
+the paper.
+
+218  How to read a paper
+Chapter 14
+2. Critically appraise the paper by Mangla et al. describing the success of an
+initiative to introduce patient decision aids in orthopaedic care [22]. What
+do you think the success was due to? To what extent do you think these
+findings are groundbreaking –­ and if not, where do your concerns lie?
+3. Before you look at this paper, consider what you think the quality improve-
+ment challenges are in the management of sickle cell disease, in both high-­
+income and low-­income settings. Now, critically appraise the quality
+improvement study by Alvarez et al. [23] on one aspect of this complex
+topic. You may also be interested in an excellent linked editorial which
+takes you through the paper [24].
+References
+1. Batalden PB, Davidoff F. What is ‘quality improvement’ and how can it transform
+healthcare? Quality and Safety in Health Care 2007; 16: 2–­3.
+2. Greenhalgh T. How to Implement Evidence-­Based Healthcare. Oxford: Wiley;
+2018.
+3. Marshall M. Applying quality improvement approaches to health care. BMJ 2009;
+339: b3411.
+4. Miltner RS, Newsom JH, Mittman BS. The future of quality improvement research.
+Implementation Science 2013; 8(Suppl 1): S9.
+5. Vincent C, Batalden P, Davidoff F. Multidisciplinary centres for safety and quality
+improvement: learning from climate change science. BMJ Quality and Safety
+2011; 20(Suppl 1): i73–­8.
+6. Alexander JA, Hearld LR. The science of quality improvement implementation:
+developing capacity to make a difference. Medical Care 2011; 49: S6–­20.
+7. Portela MC, Pronovost PJ, Woodcock T, et al. How to study improvement inter-
+ventions: a brief overview of possible study types. BMJ Quality and Safety 2015;
+24: 325–­36.
+8. Casarett D, Karlawish JH, Sugarman J. Determining when quality improvement
+initiatives should be considered research. JAMA 2000; 283: 2275–­80.
+9. Lynn J. When does quality improvement count as research? Human subject protec-
+tion and theories of knowledge. Quality and Safety in Health Care 2004; 13: 67–­70.
+10. Greenhalgh T, Russell J, Swinglehurst D. Narrative methods in quality improve-
+ment research. Quality and Safety in Health Care 2005; 14: 443–­9.
+11. Ogrinc G, Davies L, Goodman D, et  al. SQUIRE 2.0 (Standards for QUality
+Improvement Reporting Excellence): revised publication guidelines from a
+detailed consensus process. BMJ Quality and Safety 2016; 25: 986–­92.
+12. Davidoff F, Batalden P, Stevens D, et al. Publication guidelines for improvement
+studies in health care: evolution of the SQUIRE Project. Annals of Internal
+Medicine 2008;149: 670–­6.
+13. Verdú A, Maestre A, López P, et al. Clinical pathways as a healthcare tool: design,
+implementation and assessment of a clinical pathway for lower-­extremity deep
+venous thrombosis. Quality and Safety in Health Care 2009;18: 314–­20.
+
+Papers that report quality improvement case studies  219
+Chapter 14
+14. May F, Simpson D, Hart L, et al. Experience with academic detailing services for
+quality improvement in primary care practice. Quality and Safety in Health Care
+2009;18: 225–­31.
+15. Fulop N, Protopsaltis G, King A, et al. Changing organisations: a study of the con-
+text and processes of mergers of health care providers in England. Social Science
+and Medicine 2005; 60: 119–­30.
+16. Rotter T, Kinsman L, James E, et al. Clinical pathways: effects on professional prac-
+tice, patient outcomes, length of stay and hospital costs. Cochrane Database of
+Systematic Reviews 2010; (3): CD006632.
+17. O’Brien M, Rogers S, Jamtvedt G, et al. Educational outreach visits: effects on pro-
+fessional practice and health care outcomes. Cochrane Database of Systematic
+Reviews 2007; (4): CD000409.
+18. Haynes B. Can it work? Does it work? Is it worth it? The testing of healthcare
+interventions is evolving. BMJ 1999; 319: 652–­63.
+19. Franke RH, Kaul JD. The Hawthorne experiments: first statistical interpretation.
+American Sociological Review 1978; 43: 623–­43.
+20. Pirsig R. Zen and the Art of Motorcycle Maintenance: An enquiry into values.
+New York, NY: Bantam Books; 1984.
+21. Green S, Beveridge E, Evans L, et al. Implementing guidelines on physical health
+in the acute mental health setting: a quality improvement approach. International
+Journal of Mental Health Systems 2018; 12: 1.
+22. Mangla M, Cha TD, Dorrwachter JM, et al. Increasing the use of patient decision
+aids in orthopaedic care: results of a quality improvement project. BMJ Quality
+and Safety 2018; 27: 347–­54.
+23. Alvarez OA, Rodriguez-­Cortes H, Clay EL, et al. Successful quality improvement
+project to increase hydroxyurea prescriptions for children with sickle cell anae-
+mia. BMJ Quality and Safety 2023; 32: 608–­16.
+24. Jacob SA, Yui JC. Moving the needle: using quality improvement to address gaps
+in sickle cell care. BMJ Quality and Safety 2023; 570–­2.
+
+How to Read a Paper: The Basics of Evidence-Based Healthcare, Seventh Edition.
+Trisha Greenhalgh and Paul Dijkstra.
+© 2025 John Wiley & Sons Ltd. Published 2025 by John Wiley & Sons Ltd.
+Papers that describe genetic
+association studies
+Chapter 15
+The three eras of human genetic studies (so far)
+Beginning even before the discovery of DNA as the genetic code in 1953 –­
+and acknowledging that this chapter is a huge oversimplification of a com-
+plex and rapidly developing field –­ there have been three main eras of genetic
+studies into human disease.
+The first era might be called ‘genetics without the genes’ –­ most famously,
+family tree studies of Mendelian (single mutated gene) disorders. This
+research consisted of mapping the family trees of people with a particular
+condition and working out by default whether the condition was dominant
+or recessive and sex-­linked or not. Trisha is a carrier of colour blindness
+(and the granddaughter, sister and mother of men with this X-­linked reces-
+sive condition), so became interested in such studies at a young age. But they
+are of largely historical interest these days, since the inheritance of most
+single-­gene diseases has long been worked out [1]. These early studies did
+not study the actual genes; they merely inferred the genetic problem from
+the phenotypes of the humans involved. Examples of single-­gene diseases
+include sickle-­cell anaemia (autosomal recessive), polycystic kidney disease
+(autosomal dominant), Rett syndrome (X-­lined dominant), colour blind-
+ness (X-­linked recessive) and a rare form of azoospermia (Y-­linked
+dominant).
+The second era in human genetic research, beginning in the 1980s, was
+what might be called ‘labour-­intensive gene mapping’. At that time, mapping
+actual genes to their chromosomes was a laborious, expensive and painfully
+slow process involving the use of DNA ‘probes’ whose biochemical detail,
+based on the Southern blot technique, is now largely a piece of science history.
+The first disease to be mapped to a particular place on a particular
+chromosome was Huntington’s disease  [2], an autosomal dominant
+neurodegenerative condition first described in 1872. It was not until 1983
+
+Papers that describe genetic association studies  221
+Chapter 15
+that the gene for Huntington’s was mapped to a section of chromosome 4
+(part of a wider initiative to map the entire human genome [3]) –­ and it took
+ten more years of manual DNA probe work to identify the exact mutation in
+the Huntington’s gene.
+The labour-­intensive era of genetic research often included genetic linkage
+studies, in which two or more traits carried on the same chromosome were
+explored in all consenting members of a family, usually with a view to iden-
+tifying (indirectly) whether someone was likely to be carrying a genetic dis-
+ease before they showed signs of it [4]. Techniques for single-­gene mapping
+have become much faster and now tend to use the automated polymerase
+chain reaction (see a genetics textbook for more detail).
+The third era in human genetics research, and the one that required us to
+add this chapter in later editions of the book, began around 2005. It has
+been characterised by dramatic improvements in the efficiency of gene
+mapping (the identification of genetic changes), also known as genotyping.
+Technological advances allowed researchers to study hundreds of genes at
+once in a cost-­effective way. A major focus of such research is the study of
+genetic polymorphisms; that is, the variations in genes that can account for
+person-­to-­person differences in a characteristic, such as eye colour, height,
+susceptibility to disease, severity of disease, or even sensitivity to a
+­particular drug.
+With some diseases, a single mutated gene is sufficient to cause disease, as
+in the examples of Huntington’s disease and colour blindness mentioned
+above. These are conditions you either do or don’t have, defined by the pres-
+ence of one (or a small number of) well-­defined mutated genes. However, the
+inheritance of most conditions is not that simple: it involves multiple genes.
+There is a wide range of different levels of serum cholesterol in the popula-
+tion, for example, and every smoker would react a little differently if they
+applied a nicotine patch in an attempt to stop smoking. These are both exam-
+ples of variations in the human phenotype which stem at least partly from
+variations (as opposed to mutations) in our genetic makeup.
+If, as is usually the case, these variations are limited to a single genetic
+locus or allele, they are known as single nucleotide polymorphisms
+(abbreviated to SNPs and pronounced ‘snips’). For example, a particular SNP
+might replace the nucleotide thymine (T) with the nucleotide cytosine (C) in
+a certain stretch of DNA. (Remember those bases from your biochemistry
+class? If not, don’t feel the need to memorise them. The point to note is that
+genes vary in effect because of tiny variations in their molecular structure
+and/or variations in how much of a protein they make). We all have thousands
+of SNPs, most of which do us no harm and are not linked to disease. SNPs
+can occur on the genes themselves, on the linking DNA between genes, and
+on the bits of DNA that regulate genes.
+
+222  How to read a paper
+Chapter 15
+Researchers in this field want to understand what causes disease and then,
+additionally, potentially predict disease. One way of doing this is to use SNPs
+as biological markers, (‘biomarkers’ for short), helping researchers locate
+genes that are associated with disease.
+Which brings us to the type of study we want to spend most of this chapter
+talking about: the genome-­wide association study (GWAS).
+What is a genome-­wide association study?
+A GWAS is a very large cohort or case–­control study which seeks to identify
+small genomic variations (usually SNPs) that occur more frequently in peo-
+ple with a particular disease or risk state than in those without it [5].
+By examining SNPs across the entirety of the genome, GWAS help improve
+our understanding of why some people develop diseases when others don’t.
+(Remember the advertisement for the heart disease charity in which the thin
+guy had heart disease while the fat guy escaped it? The former may have had
+a genetic change that predisposed them to it and had differences in SNPs).
+GWAS, for example, have identified SNPs related to numerous conditions
+including Alzheimer’s disease, type 2 diabetes, various heart abnormalities,
+Parkinson’s disease and Crohn’s disease.
+To carry out a GWAS, researchers obtain DNA from each participant (both
+cases and controls), usually by taking a blood sample or swabbing the inside
+of the mouth to harvest cells. Each person’s complete genome is then purified
+from the blood or cells, placed on tiny chips (‘microarrays’) and scanned on
+automated laboratory machines, allowing it to be quickly assessed for strate-
+gically selected SNPs. Typically, a GWAS study involves thousands of partici-
+pants and hundreds of SNPs measured on each of them, so substantial
+computer power is needed (not to mention fancy statistics). For this reason,
+GWAS research tends to be interdisciplinary, involving geneticists, epidemi-
+ologists, computer scientists and statisticians as well as clinical specialists.
+GWAS are examples of observational studies (see Chapter 3). They take a
+large sample of people and measure things in them, either comparing people
+with a disease to controls without the disease (if it’s something you either
+have or don’t have, such as sickle-­cell disease) or comparing a continuous
+variable across a population (e.g. cholesterol level, which isn’t something you
+either have or don’t have). In both kinds of study, researchers look at the
+strength of associations between SNPs and the target disease(s) or risk
+state(s). As Kevin Mitchell points out in his excellent ‘Wiring the Brain’ blog,
+‘GWAS are premised on the simple idea that if any of those common variants
+at any of those millions of SNPs across the genome is associated with an
+increased risk of disease, then that variant should be more frequent in cases
+than in controls’ [6].
+
+Papers that describe genetic association studies  223
+Chapter 15
+GWAS demonstrate the strength of association between gene variants,
+which can be either common or rare (‘allele frequency’, the x-­axis in
+Figure 15.1), and diseases, which can be either monogenic (single-­gene or
+Mendelian, e.g. cystic fibrosis) or polygenic (many genes e.g. heart disease).
+These associations can be strong, weak or in between (‘effect size’, the y-­axis
+in Figure 15.1). Mendelian diseases involve mutations (very rare variants)
+and the associated SNPs have a very high effect size. Alzheimer’s disease is
+associated with a common SNP with a large effect size. Most genetic associa-
+tions discovered to date with implications for human health lie in the zone
+between the dashed diagonals in Figure 15.1: fairly common SNP variants
+with small to moderate effect sizes.
+If certain SNPs are found to be significantly more frequent in people with
+the disease compared with people without disease (or people with high levels
+of a risk factor compared with those with low levels), this does not necessarily
+mean that these SNPs cause the disease (or even contribute to its cause), since
+association does not prove causation (see Chapter 3). The associated SNPs
+may just be tagging along on the same chromosome with the actual causal
+variants. Because they sit close together on the string of DNA, they get passed
+on together to the next generation; something geneticists call ‘linkage dise-
+quilibrium’. An analogy is that a string is always tied to a kite but it’s not the
+string that enables the flight, it’s the kite itself. Figure 15.2 illustrates how
+APOE4 (Alzheimer’s)
+NOD2 (Crohn’s disease)
+TNFRSF1A (multiple sclerosis)
+TCF7L2
+(type 2 diabetes)
+CFH (AMD)
+LMTK2 (prostate cancer)
+Allele frequency
+Effect size (odds ratio)
+‘Mutations’
+Low frequency
+Common
+Rare
+Large
+Moderate
+Small
+0.001
+1.0
+1.2
+1.5
+5.0
+∞
+0.005
+0.05
+0.5
+Common variants
+with small effects
+identified by
+GWAS
+Less common
+variants with
+moderate effects
+Highly penetrant
+Mendelian
+mutations
+Common variants
+with large effects
+Rare variants with
+small effects
+CFRT ∆F508 (cystic fibrosis)
+Figure 15.1  Spectrum of disease allele effects revealed by GWAS studies.
+Source: reproduced from Bush et al., 2012, [5] / Public Library of Science/CC-­BY-­4.0.
+
+224  How to read a paper
+Chapter 15
+a SNP that is the focus of a GWAS (and is statistically associated with the
+disease) may not actually be the cause of that disease.
+Much work therefore needs to be done to demonstrate the biological plau-
+sibility of associations turned up by GWAS. In some but not all cases, such
+plausibility has indeed been demonstrated. For example, GWAS have impli-
+cated skeletal genes in height, immune genes in immune disorders and neu-
+rodevelopmental genes in schizophrenia [6].
+GWAS studies have their own databases (a bit like the Cochrane Library),
+which you can search for associations (either proven or disproven); see, for
+example, dbGaP: the database of genotypes and phenotypes, part of the US
+National Library of Medicine (https://www.ncbi.nlm.nih.gov/gap). To
+strengthen the findings of GWAS studies, find more SNPs, since size gener-
+ates power. And GWAS, like all primary research studies, can be synthesised
+in systematic reviews and meta-­analyses (now there’s a new challenge for the
+methodologists).
+One unanswered question widely discussed in genetics circles concerns
+‘missing heritability’; the fact that despite powerful techniques for demonstrat-
+ing associations between SNPs and disease, in most diseases genetic variability
+appears to account for a relatively small percentage of the interindividual phe-
+notypic variation. For example, even if you do carry numerous ‘genes for heart
+disease’ (or, more accurately, SNPs that have been associated with heart dis-
+ease), you may never develop it, and people who lack the incriminating SNPs
+may nevertheless develop heart disease [7]. As genetics gets more sophisti-
+cated, the level of missing heritability for some diseases seems to be falling
+(although not for all diseases and not as quickly as some researchers hoped).
+For a more detailed account of the place of GWAS studies in medicine, see
+the excellent introduction by Bush and Moore [5] and more recent reviews
+by Gibson [8] and Bomba et al. [9] explain in more detail why and how thou-
+sands of small-­effect SNP variants contribute to chronic disease.
+Disease risk
+SNP
+Genotyped
+SNP
+Region of high linkage disequilibrium
+Chromosome
+Indirect association
+Figure 15.2  Indirect association of a genetic biomarker with a disease.
+Source: reproduced from Bush et al., 2012, [5] / Public Library of Science/CC-­BY-­4.0.
+
+Papers that describe genetic association studies  225
+Chapter 15
+Clinical applications of genome-­wide association studies
+If you have read the previous section with a critical eye, you will be aware that
+even after a GWAS has shown that a particular SNP makes a person more
+likely to develop a particular condition than someone without that SNP, it
+does not mean that they will develop that condition. Indeed, you will have
+noted that most associations between particular SNPs and disease are weak.
+It follows that GWAS might be high-­tech but this kind of study will always
+remain an inexact science when applied to the individual. As a hypothetical
+example, if GWAS studies were to show that left-­handed people are, on aver-
+age, more creative than right-­handed people, this does not mean that a par-
+ticular left-­handed individual will be brimming with creative talent.
+While we should be circumspect about the potential of genetics to
+transform all aspects of clinical practice, the genetic revolution is by no
+means science fiction. One example, you might like to explore is the discovery,
+through a GWAS, of a rare ‘missense’ SNP (a substituted piece of DNA that
+made a piece of the genetic code read as gobbledygook and hence fail to
+produce a particular protein, PSCK9), which was associated with a reduced
+risk of heart attack in people who carried it  [10]. Lucky for those rare
+individuals. But here’s the bigger story: this GWAS informed a programme of
+research to try to achieve the same pathway of risk reduction in people
+without the lucky missense SNP, which led to the development of a new class
+of highly effective low-­density lipoprotein (LDL) lowering therapies [11,12].
+These drugs were developed primarily for people with familial
+hypercholesterolaemia whose underlying problem is that they overproduce
+PCSK9, although they also work for anyone with a high LDL level. Drugs
+such as alirocumab and evolocumab are monoclonal antibodies against
+PCSK9; a protein whose malign function would never have been discovered
+if it hadn’t been for the GWAS that trawled thousands of SNPs. Ain’t
+science grand?
+Another clinical application of GWAS studies is in improving risk scores
+for diseases so as to target screening and/or preventive measures to those at
+increased risk. You are probably familiar with risk scores (typically presented
+as a smartphone application) that ask you to input certain features of your
+family history and symptoms to predict whether you are at high, medium or
+low risk of developing a particular disease. ‘Under the bonnet’ of such appli-
+cations is a computer algorithm which attaches particular weight to different
+risk factors. A few years ago, Trisha’s PhD student Dougy Noble and Trisha
+(with some colleagues) looked at risk scores for type 2 diabetes [13]. They
+found that almost 100 different research teams had played with different
+weightings on the standard risk factors of age, family history, ethnicity, body
+mass index, fasting glucose level, cholesterol level and so on, and that quite a
+
+226  How to read a paper
+Chapter 15
+few had produced algorithms that weren’t bad (although they weren’t ­perfect)
+at predicting who was going to go on to develop diabetes.
+At the time (2011), that team found only a handful of diabetes risk score
+studies that had included any genetic data. Findings from those studies were
+consistent and led them to conclude that ‘genetic markers added nothing to
+models over clinical and sociodemographic factors’, although they recognised
+that future research might identify additional genetic variants might improve
+the predictive power. They were not steeped in the language of genetics, so at
+the time they did not describe this as a problem of ‘missing heritability’. But
+to genetic epidemiologists, that’s exactly what it was, and much research since
+has focused on hunting out the dozens of SNPs, each of which has a minus-
+cule influence on the overall risk of developing type 2 diabetes.
+Depending on your enthusiasm for genetics, this glass is currently either
+half empty or half full [14]. A 2017 empirical study from Sweden found that
+adding genetics data only improved the predictability of the risk score for
+type 2 diabetes by 1% [15], which is considerably less additional data than
+you would get by factoring in their postcode (a proxy for poverty, which is
+linked to lifestyle risk factors). On the other hand, Khera and colleagues used
+the very latest genetic data to identify a subset of 3.5% of the population who
+have a more than three-­fold increase in the risk of type 2 diabetes [16]. These
+authors suggest that genetic data from GWAS has now reached a stage of
+maturity that ‘polygenic risk scores’ for a number of common diseases, type
+2 diabetes included, can be used in clinical practice. The same paper identi-
+fied 8% and 6% of the population at three-­fold higher risk of coronary heart
+disease and atrial fibrillation, respectively.
+The glass half empty argument for clinical applicability of genetic associa-
+tion studies says that measuring patients’ SNPs rarely gives you more infor-
+mation than examining the patient and taking a good family and social
+history (e.g. finding that a person has a body mass index of 35, a parent with
+type 2 diabetes and a personal history of gestational diabetes should give you
+enough information to recommend a diabetes prevention programme). This
+argument probably still holds for many common polygenic diseases where
+the offending SNPs have a weak effect (the bottom right area in Figure 15.1)
+but there is growing evidence that for rare diseases (e.g. Crohn’s), SNPs are
+better predictors of the condition than a family history [17].
+Direct-­to-­consumer genetic testing
+In Chapter 6, we warned of the dangers of direct-­to-­consumer advertising of
+drugs. Marketing is based on the science of psychological influence; when it
+is done well, it works. Because it is now cheap to sequence a genome, private
+companies are offering whole-­genome sequencing to the general public, and
+
+Papers that describe genetic association studies  227
+Chapter 15
+thousands of people are paying out (currently a few hundred pounds) and
+sending off a saliva swab to get a report on their risk of developing various
+diseases (along with various non-­disease data such as the proportion of
+Jewish, or indeed Neanderthal, ancestry in the person’s genome).
+In many cases, the disease predictions (and reassurances) offered by these
+packages have been missold, for four reasons. First and foremost, because as we
+explained above, SNPs typically provide very weak associations, not firm pre-
+dictions. Second, because many of the predictions provided by such companies
+about what might happen based on genetic associations are less useful that the
+person’s actual knowledge of what has happened. Figure 15.3 (reproduced with
+permission from a colleague Trisha met on social media) shows part of a genetic
+profile. As Timothy commented, he gets his full share of mosquito bites!
+Third, because a focus on genes may distract people away from lifestyle risk
+factors that are far more powerful predictors of their likelihood of developing
+disease (smoking, alcohol and lack of exercise spring to mind). And finally,
+because like any output of a ‘big data’ study (in this case, a vast amount of data
+on a single individual), the findings are not self-­interpreting. The lay person
+who (in good faith) sends of their specimen and a few weeks later receives a
+multipage printout of risk ratios will generally need help to work out what
+these findings mean. If the data are misinterpreted, that individual may
+become confused, anxious, fatalistic, angry or any combination of the above.
+For all these reasons, private ‘sequence your genome’ services are often
+viewed as a particularly sinister genre in the wider problem of direct-­to-­
+consumer-­advertising, and regulatory bodies are (rightly in our view) trying to
+keep a check on their activities. See the articles by Annas et al. [18] and Zettler
+et al. [19] for the story of how the US Food and Drug Administration took on
+the private provider 23andMe, and how that provider’s database was recently
+hacked, with the personal genetic data of 6.9 million people stolen [20].
+Mendelian randomisation studies
+As Chapter  3 argued, randomised controlled trials are a good design for
+reducing (and in some senses eliminating) bias. But they are expensive, time-­
+consuming and laborious. Another kind of randomisation happens during
+Timothy, based on your genetics and other factors,
+you are likely to get fewer mosquito bites than others.
+TC
+Figure 15.3  Example of meaningless finding provided by private direct-­to-­consumer
+genetics provider.
+
+228  How to read a paper
+Chapter 15
+cell division in the reproductive cycle: the random allocation of genes, since
+each egg cell and sperm cell contain half the genetic material of the parent cell.
+Here’s an example. Trisha’s two adult sons both have the same parents and
+were fed similar diets as children, but are very different heights. By chance,
+one son probably inherited several gene variants for tallness while the other
+inherited gene variants for average height. They weren’t randomised by a
+researcher to receive more or fewer tallness genes, but Mother Nature allo-
+cated those genes unevenly between them. Both sons are healthy, but if the
+taller son develops a disease (say, prostate cancer) in the future, might this be
+because of his height (or the SNPs he inherited that are linked to tall stature)?
+(Genes for) height causing disease? We agree, it’s not terribly intuitive, but stay
+with this argument. Epidemiological studies have shown that tall men are slightly
+but significantly more likely to develop prostate cancer and that there is a ‘dose–­
+response’ effect (the taller you are, the worse your chances) [21]. But is this
+because the genes for tallness also cause prostate cancer or because some envi-
+ronmental variable (say, something in the diet) causes both tallness and cancer?
+Here’s where Mendelian randomisation comes in. Neil Davies and col-
+leagues took a sample of more than 20,000 men with prostate cancer and
+20,000 without prostate cancer, and (using GWAS) looked at how genes for
+height were distributed between them  [22]. As expected, taller men had
+more genes for tallness (though it is worth noting that genes explained only
+6.5% of the variance in height). But genes for tallness (as opposed to tallness
+itself) were not more common in the men with prostate cancer. This finding
+suggests that the link between height and prostate cancer (which is pretty
+weak anyway, so tall men please don’t fret) is due to an unmeasured environ-
+mental variable and not to a genetically linked mechanism.
+The detail of Mendelian randomisation studies is beyond the scope of this
+book, but they hold the potential to make some conventional RCTs unneces-
+sary [23]. If you read only one paper on Mendelian randomisation studies,
+we recommend Neil Davies and colleagues’ paper ‘Reading Mendelian ran-
+domisation studies: a guide, glossary, and checklist for clinicians’ [24]. As
+they point out, the chief contribution of Mendelian randomisation is to use
+genetic variation as a natural experiment to investigate whether the relations
+between risk factors and health outcomes in observational data are causal or
+caused by an unmeasured confounding variable. These authors warn, how-
+ever, that Mendelian randomisation depends on a number of assumptions,
+whose plausibility must be carefully assessed.
+Epigenetics: a space to watch
+While much is written about epigenetics, its clinical relevance is currently
+speculative, so this section is intentionally short.
+
+Papers that describe genetic association studies  229
+Chapter 15
+If genetics is the study of genes, epigenetics is the study of how genes
+interact with the environment. Your genome, as you will remember from
+your Crick and Watson, is made of DNA (and, derivatively, RNA). Your
+epigenome is made up of chemical compounds and proteins that can attach to
+DNA and produce actions such as turning genes on or off, thereby controlling
+the production of proteins in particular cells.
+The only epigenetic change to DNA that has been reliably documented to
+date is methylation. Methylated DNA (mDNA) is said to mediate the influ-
+ence of environmental risk factors on the development of disease. Potentially,
+we could study environmental influences in terms of how effectively they
+lead to DNA methylation, and perhaps we can produce interventions to
+block such methylation even in the presence of environmental pressure.
+Hopeful review articles predict another revolution in the role of (epi)genetics
+in clinical care along these lines [25, 26], and a critical appraisal checklist for
+epigenetic studies has been published [27].
+One area where methylation potentially holds promise for the future is
+oncology. When a cell flips from being a peaceful neighbour, turns into a
+cancer and grows out of country, spreading across the body, it is possible to
+detect differences in methylation. A cancer’s DNA is methylated in very dif-
+ferent areas to a normal cell’s DNA. This observation is now used in the very
+core of a new blood test to diagnose cancer. The Galleri test is the world’s first
+test to potentially pick up 50 types of cancer through the identification of
+abnormally mDNA in a single blood draw. The manufacturers even believe
+that the methylation pattern can tell you what type of cancer it is (breast or
+pancreatic, for example). At the time of writing, the UK is running the world’s
+biggest study of 140,000 people to assess sensitivity and specificity of this test,
+with the results expected by 2025. A blog by cancer geneticist Dr Lennard
+Lee gives more details [28].
+Despite this and other potentially revolutionary tests on the horizon, epi-
+genetics also has its sceptics, who point out that the mismatch between the
+claims about what epigenetics could achieve and what it actually has achieved
+to date is wide [29,30]. Perhaps most troubling is the assumption that the
+study of societal and environmental influences on disease can and should be
+reduced to (or even primarily centred on) the study of molecular changes to
+DNA. Even if this is what mediates the complex influences of environment on
+human illness, that does not necessarily mean that interventions should be
+targeted at the molecular level.
+In 2017, Trisha reviewed a book by David Wastell (a sceptical neuroscien-
+tist) and Sue White (a social scientist) on the epigenetics of childhood disad-
+vantage [31]. The book is worth reading as it tells two stories: the epigenetics
+of neurodevelopmental problems in disadvantaged children and the ‘social
+science of science’ (how studies of the social determinants of health have
+
+230  How to read a paper
+Chapter 15
+been overlooked as research funding is instead poured into the study of DNA
+methylation). Should we develop better ways of interfering with the methyla-
+tion of DNA in the brains of children raised in extreme poverty or should we
+channel resources into reducing poverty and its impact on young children?
+Read the book and decide for yourself.
+Ten questions to ask about a genetic association study
+Because this is an introductory textbook (and because we are not geneticists),
+we have not included a fully comprehensive checklist for exhaustively evalu-
+ating a GWAS or Mendelian randomisation study. For more definitive check-
+lists, see three articles in the Users’ Guides to the Medical Literature [32–­34],
+Sohani et al.’s Q-­Genie tool for genetic association ­studies [35], Iglesias et al.’s
+checklist for appraising genetic risk prediction studies  [36], Little et  al.’s
+guidelines for reporting genetic association ­studies [37] and Davies et al.’s
+review paper on Mendelian randomisation [24]. For some elementary ques-
+tions based on those papers to get you started, try the ones below.
+Question one: What was  the research question (and to  what extent was  it
+hypothesis driven)?
+Genetics studies these days rely on ‘big data’ –­ many observations on large
+numbers of participants (see Chapter 17). When the volume of data is large
+and computers make it relatively easy to test large numbers of statistical asso-
+ciations, researchers may be tempted to ‘data dredge’ (i.e. to look for any sig-
+nificant associations before considering specific hypotheses or biological
+mechanisms). This is poor science, since the more associations you test, the
+more likely some will come out statistically significant by chance.
+For these reasons, before you dive straight into the dataset of a large
+genetic study, read the introductory section to assess the background to the
+study and the scientific plausibility of the associations that were being
+explored.
+Question two: What was the population studied and was that appropriate?
+The vast majority of GWAS research to date has focused on white European
+and North American populations. Populations whose ancestors are traced to
+Africa, the Middle East or South Asia, for example, have different genetic
+makeup (and, more specifically, they will differ in the frequency of risk
+alleles), so associations established to date may not apply to those popula-
+tions. Questioning the ethnic representativeness of a population or sample is
+particularly important when considering diseases (e.g. type 2 diabetes) which
+are highly patterned by ethnicity.
+
+Papers that describe genetic association studies  231
+Chapter 15
+Question three: Did the genome-­wide association study meet the established
+methodological quality criteria for a cohort or case–­control study?
+Putting the high-­tech genetics component aside, much of what we wrote in
+Chapter  4 about methodological quality and Chapter  5 about statistics
+applies to GWAS and similar studies.
+In a case–­control study, for example, cases should have the same charac-
+teristics as the controls except for the condition being studied. Comparing
+‘cases’ recruited from hospital clinics with ‘controls’ recruited from a com-
+munity database, for example, will tend to inflate the association. Ethnicity
+differences between cases and controls can also produce significant biases
+(see question four).
+The study also needs to be adequately powered, of course. Because most
+SNP associations for common diseases are weak, GWAS usually need to be
+very large to establish statistically significant associations. In general, the big-
+ger the study, the more likely the GWAS is to identify true SNPs, rather than
+SNPs that could have arisen through random chance. A decent size for a
+GWAS study is 10,000 people or more. You should find a power calculation
+(or at least, a justification of the sample size) somewhere in the methods
+section.
+Because genetic association studies are characterised by multiple
+comparisons, there is a substantial risk of finding significant associations by
+chance (type 1 error). It is important to note how the authors have tried to
+deal with this, both statistically (e.g. using an arbitrary p cut-­off value, say
+p < 0.001 rather than p < 0.05 or using a formal correction factor for multiple
+comparisons) and interpretively (e.g. for every association found, try to
+produce a plausible explanation and mechanism [see Chapter  18]; if one
+cannot be produced, be circumspect about its significance).
+Question four: Were the  alleles of  interest distributed as  expected in  the
+population?
+This is really a question about sampling bias (where what is being ‘sampled’
+is the genes). You may or may not remember from your biology lessons
+something called the Hardy–­Weinberg equilibrium (sometimes abbrevi-
+ated HWE). This means that if a condition has two alleles (classically
+depicted A and a), and if everyone in the population selects their mates at
+random, there will be a particular distribution of phenotypes in that popu-
+lation. Of course, people don’t mate at random, which introduces a poten-
+tial bias in the findings of a genetic association study. Distortions to
+Hardy–­Weinberg equilibrium occur, for example, through inbreeding,
+migration, new mutations and selection (e.g. if one allele leads to reduced
+fertility).
+
+232  How to read a paper
+Chapter 15
+Question five: Were phenotypes defined precisely and using standardised criteria?
+A particular problem in genetic association studies is unclear definitions of the
+phenotypic characteristics that are being explored. Whereas the phenotypic
+manifestations of Mendelian diseases like sickle-­cell anaemia or cystic fibrosis
+are usually readily distinguished, those of polygenic conditions are continuous
+with ‘normal’ (and may also be distorted by treatment effects). A clear and
+consistent definition of what counts as a phenotypic variant is essential.
+Question six: How technically robust was the genetic analysis?
+As you might imagine, laboratory testing of genetic microarrays is a sophisti-
+cated science, and not every laboratory is good at it. This is not the place to go
+into detail of the precise quality standards, but it is worth noting that poor labo-
+ratory standards can lead to two kinds of error. If genotypes are systematically
+misclassified in one direction or other, this will positively or negatively affect
+associations depending on the direction of misclassification. If the misclassifi-
+cations occur non-­systematically, this will bias association toward the null.
+Question seven: Are the findings consistent with other studies?
+It is still fairly early days in building the evidence base in genetic association
+­studies. Some published studies are methodologically poor, and some apparently
+robust studies have yet to be replicated. If the study you are appraising seems to
+contradict other evidence in the literature, treat the study cautiously (as you
+would for any other study design). An interesting trend here is the tendency to
+insularity by geographical region (European, North American and Asian GWAS
+scientists tend to collaborate with other scientists from the same region, but not
+those from different regions). Different findings across these cohorts may be due
+to scientific flaws in some GWAS studies, but the possibility that some SNPs are
+seen only in certain ethnic and racial groups should be borne in mind.
+Question eight: How large and how precise are the associations?
+If you have read the earlier chapters in this book, you already know that a
+‘statistically significant’ finding is not necessarily clinically significant. This
+maxim is particularly relevant to a genetic study with a sample size of several
+thousand. Do I care if my risk of developing colon cancer is 1.05 times the
+population average, even if that is statistically significant? But I might care if
+my risk is ten times the average.
+Question nine: Are the conclusions justified by the findings?
+Some genetic epidemiologists are circumspect by nature; others are wont to
+overegg the significance of their findings. More importantly perhaps, press
+releases and articles in the lay press based on genetic studies may vastly
+
+Papers that describe genetic association studies  233
+Chapter 15
+­overinterpret the clinical significance of the findings. As John Attia and
+colleagues set out in their users’ guides to the medical literature on genetic
+association studies, even genuinely positive results will initially tend to
+overestimate the significance of a genetic association (as they put it, ‘The
+phenomenon, sometimes referred to as the winner’s curse, arises because
+overestimates are more likely to cross threshold P values for declaring an
+association’ (page 305) [34].
+When you study the conclusions of a genetic association study, consider
+whether the authors have considered this ‘winner’s curse’ explanation for
+their findings.
+Question ten: What (if any) are the implications for patient care in my practice?
+This is the commonsense, so-­what question, and in our view it is relatively
+under-­explored for a lot of conditions that are now said to be ‘genetic’ in
+origin. As the example of risk scores for type 2 diabetes above illustrates, the
+findings from genetic association studies, even when statistically significant,
+sometimes add little or nothing to the predictive power of standard clinical
+variables such as fasting blood glucose, body mass index and a simple family
+history.
+When considering whether to offer the patient genetic testing for a par-
+ticular allele, the clinician also needs to take account of the effect the news
+might have on the patient if the test is positive (or indeed, if the results come
+back equivocal).
+There is also the question of whether and how the genetic information
+would change the patient’s management. If we are treating a 55-­year-­old per-
+son who is overweight, a smoker and has a strong family history of type 2
+diabetes, are we going to change our clinical advice based on the results of
+genetic profiling? In a few clinical situations, we might do genetic testing to
+identify a rare variant with strong effect where the management would be
+influenced (e.g. referral to specialist clinic or selection of a particular drug),
+but for common variants with small effects, clinical management is rarely
+influenced.
+An additional question, which takes us to the subject of Chapter 18, is: Did
+the authors then try to find mechanistic evidence to support their GWAS
+findings in laboratory studies such as cell culture or animal models? If SNPs
+identified GWAS studies are then confirmed in another model, then you can
+feel a lot more confident in their findings.
+In conclusion, genetic association studies remain a contested area which
+some describe as a rapidly advancing field and others dismiss as overhyped. At
+the time of writing, clinical practice for most conditions has not changed dra-
+matically as a result of these studies (although, apparently, the question banks

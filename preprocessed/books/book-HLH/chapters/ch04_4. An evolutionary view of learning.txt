@@ -1,0 +1,334 @@
+33
+4    AN EVOLUTIONARY VIEW OF LEARNING
+4
+AN EVOLUTIONARY VIEW
+OF LEARNING
+EVOLUTIONARY PSYCHOLOGY
+
+34
+1
+HOW DOES OUR BRAIN WORK?
+1
+
+GEARY, D. C. (2008). AN EVOLUTIONARILY INFORMED EDUCATION SCIENCE. EDUCATIONAL
+PSYCHOLOGIST, 43(4), 179–195. HTTP://DOI.ORG/10.1080/00461520802392133S.
+QUOTE
+Evolutionary educational psychology is the study of the relation
+between folk knowledge and abilities and accompanying inferential
+and attributional biases as these influence academic learning in
+evolutionarily novel cultural contexts, especially schools.
+Why you should read this article
+A baby is born. Almost immediately they communicate with the parents.
+They let them know when they are happy, hungry, and uncomfortable.
+They smile at mum and dad within six to eight weeks, who smile back,
+and they begin to make sounds that are echoed back and forth with the
+parents. A little later they begin speaking their first words and learn to live
+and play with others. How is it that babies and toddlers learn and can do
+these things? How is it that they learn to speak seemingly effortlessly, but a
+few years later learn to read and write that same language with great pain
+and difficulty? And why do children in a class have more attention for each
+other than for school work? In his article David Geary answers these and
+other questions by looking at children’s learning through an evolutionary
+lens. Viewing and studying learning from such an evolutionary point of
+view leads to refreshing insights. It can offer us an explanation for why
+children are endlessly motivated for some things and for others much less
+or not at all, and why certain ways of learning are so popular.
+Abstract of the article
+Schools are a central interface between evolution and culture. They are
+the contexts in which children learn the evolutionarily novel abilities
+and knowledge needed to function as adults in modern societies.
+PAPER
+“An evolutionarily informed education science”1
+AN EVOLUTIONARY VIEW
+OF LEARNING
+4
+
+35
+4    AN EVOLUTIONARY VIEW OF LEARNING
+Evolutionary educational psychology is the study of how an evolved bias
+in children’s learning and motivational systems influences their ability
+and motivation to learn evolutionarily novel academic abilities and
+information in school. I provide an overview of evolved domains of mind,
+corresponding learning and motivational biases, and the evolved systems
+that allow humans to learn about and cope with variation and change
+within lifetimes. The latter enable the creation of cultural and academic
+innovations and support the learning of evolutionarily novel information
+in school. These mechanisms and the premises and principles of
+evolutionary educational psychology are described. Their utility is
+illustrated by discussion of the relation between evolved motivational
+dispositions and children’s academic motivation and by the relation
+between evolved social-cognitive systems and mechanisms that support
+children’s learning to read.
+The article
+We learn many things “automatically” without having to make any
+noticeable effort. The reason for this is simple, namely that learning
+certain things are genetically programmed into us as a result of natural
+selection; certain types of learning are, so to speak, hardwired into us by
+way of our evolution. This way we learn to recognise faces by looking and
+comparing, we learn to talk by listening and we learn to walk through
+trial and error. They are all forms of learning that, we, as a species,
+have specifically evolved to acquire over many generations. We also
+call it biological or evolutionary primary learning. Primary skills, such
+as learning general problem-solving strategies, imitation, recognising
+faces, communicating through listening and speaking a native language,
+and social relations including our ability to communicate with each
+other, have evolved via evolution. Geary speaks of “[H]umans’ brain
+and cognitive systems that have evolved to attend to, process, and guide
+behavioural response to evolutionarily significant information compose
+‘biologically primary’ or core domains of human cognition, and coalesce
+around folk psychology, folk biology, and folk physics” (p. 180). Folk
+psychology (i.e. common sense psychology) deals with awareness of
+the self, other individuals, and group dynamics; our innate capacity to
+explain and predict the behaviour and mental state of others so as to
+deal and form relationships with them (e.g. (s)he’s nice or I can depend
+on her/him). Folk biology deals with how we classify and reason about
+the organic world around and develop taxonomies about their behaviour
+and their “essence” (e.g. heuristics we use to make sense of the natural
+world around us). Folk physics is the untrained human perception of
+basic physical phenomena that support navigation, forming mental
+BIOLOGICALLY
+PRIMARY
+KNOWLEDGE
+Evolutionary skills/
+knowledge we
+acquire naturally like
+speaking
+
+1
+HOW DOES OUR BRAIN WORK?
+36
+representations of phenomena (e.g. what goes up must come down),
+and tool construction. Evolutionarily speaking, Geary states that
+we also have biological biases towards social play and exploration
+of our surroundings. We acquire such primary knowledge easily,
+unconsciously, and without explicit instruction merely by membership
+in a group and as such, do not need to be taught. We also store biological
+primary knowledge directly in our long-term memory without conscious
+processing in working memory.
+THOUGH ATTRIBUTED TO CHARLES DARWIN, the
+phrase survival of the fittest was actually coined by Herbert
+Spencer, an all-around scientist in Victorian England. In everyday
+language, people understand the term to mean that a stronger
+animal will defeat a weaker one and, thus, survive. But this is
+true only in a very specific sense. Survival of the fittest is about
+evolution to describe the mechanism of natural selection, the
+term that Darwin used. Natural selection is a biological concept
+and only relates to reproductive strength (i.e. success). In other
+words it is actually the survival of any form of life that will have
+the greatest chance of living long enough to both reproduce and,
+if necessary, care for as many of their offspring long enough so
+that they too are eventually able to reproduce. In other words
+the fittest plant or animal is one that is fitter than others, and
+fit to leave as many copies of itself as possible in successive
+generations. If we look at primary knowledge like communicating
+(both orally and physically), recognising others, and forming
+social bonds with parents and others necessary for survival, then
+it’s clear that without these skills a baby will not survive very
+long, not reproducing and not perpetuating this non-ability.
+NATURAL
+SELECTION
+Traits which lead to
+survival of a species
+As societies became more complicated, more than just this primary
+knowledge was needed. In addition to staying physically afloat, people
+need to acquire a different kind of knowledge in order to be able to
+participate in society. This involves acquiring cultural knowledge – in
+the broadest sense of the word; knowledge that we consciously and
+not evolutionarily acquire and transfer to following generations such
+as reading, writing, doing mathematics, working with a computer,
+or searching the internet. We are no longer solely dependent on
+information that is immediately available in the here and now, but can
+make accessible information for many people through information
+carriers such as teachers and then books. This cultural or secondary
+
+4    AN EVOLUTIONARY VIEW OF LEARNING
+37
+knowledge is often separate from the three aforementioned domains
+and is often taught in schools. We call this type of learning “biologically
+secondary” and such knowledge and skills are acquired consciously,
+often requiring considerable effort. Also, unlike the biologically primary
+generic-cognitive skills, biologically secondary skills tend to be domain-
+specific (Sweller, 2015; Tricot & Sweller, 2014). In other words, they are
+the skills we learn in school.
+BIOLOGICALLY
+SECONDARY
+KNOWLEDGE
+Cultural knowledge
+we don’t acquire
+naturally like reading/
+writing
+PROBLEM-SOLVING 101
+AT A CERTAIN POINT in our development as homo sapiens,
+the automatic processes involved in primary learning fell short.
+To survive in rapidly changing social and ecological conditions,
+people developed a systematic problem-solving capacity. With
+this they were able to suppress the innate tendencies to
+naively explore and to learn in a more systematic way and to
+solve problems. For example, the tendency to run away from
+a wolf could be suppressed when the wolf was an affectionate
+specimen. This possibility for systematic problem-solving is
+one of the most important characteristics of the human brain.
+Together with the automatic cognitive processes, this forms
+the core of the human brain. This enables both primary and
+secondary learning. Our ability for secondary learning is,
+however, from an evolutionary point of view, much younger and
+not as well developed as our predisposition to primary learning.
+According to Geary, this cognitive architecture has consequences
+for learning in school and how that should take shape.
+SYSTEMATIC
+PROBLEM
+SOLVING
+Using both primary
+and secondary
+biological knowledge
+How we learn in school
+Evolution plays a role not only in what we want to learn, but also in how
+we prefer to learn. In everyday situations we can lean on heuristics,
+handy rules of thumb and mnemonics in our brain. In this way we can
+give meaning to the world around us quickly and automatically. If you
+meet someone, your brain usually knows immediately whether it is a
+friend or a stranger and you can tell by the state of the mouth and eyes
+if s(he) is happy, angry, or sad. These automatic cognitive processes
+help us to successfully interact with others. We have mastered these
+processes by observing, discovering, and playing; a kind of unconscious
+learning. It would be nice if we could acquire secondary knowledge with
+the same ease, but that is not the case. We learn to speak and listen on
+autopilot, but need explicit instruction to learn to spell and write (see also
+
+1
+HOW DOES OUR BRAIN WORK?
+38
+Chapter 21, Learning techniques that really work and Chapter 17, Why
+discovery learning is a bad way to discover things/Why inquiry learning
+isn’t). In contrast to the primary knowledge, the acquisition of knowledge
+at school does not happen automatically. It takes effort, is conscious, and
+takes place in the working memory.
+Conclusions/implications of the work for educational
+practice
+Evolutionary psychology helps us understand why students learn certain
+things easily and with a lot of motivation (primary learning) and why other
+assignments cost them more effort (secondary learning). As Geary says,
+[I]f our goal is universal education that encompasses a variety of evo-
+lutionarily novel academic domains (e.g. mathematics) and abilities
+(e.g. phonetic decoding as related to reading), then we cannot assume
+that an inherent curiosity or motivation to learn will be sufficient for
+most children and adolescents.
+(p. 187).
+Children’s natural interest in novelty and their motivation to learn
+their culture will get them started but is not predicted to maintain
+long-term academic learning, contra Rousseau (1979) and other
+“romantic” approaches to education
+(see Hirsch, 1996, p. 190).
+To properly learn in school, you have to take students by the hand and
+motivate them to learn in a different way because:
+■
+■children will have to suppress their natural tendencies, which itself
+takes effort;
+■
+■children will have to learn in a different way than they do in primary
+learning; and
+■
+■direct instruction by someone with expertise is preferable for second-
+ary learning
+To stimulate motivation for evolutionarily secondary learning in schools,
+Geary states that teachers can best seek out the grey area between primary
+and secondary learning. An example that he gives is a parent (or it could
+be a teacher) who “reads” a picture book to a child. The child is interested,
+because (s)he likes to focus on the parent (or teacher) and wants to learn
+the language (primary focus). At the same time, the pictures in the book
+are abstract versions of the things in the world around them and the
+communication is not direct in colloquial language, but via a written story
+PHONETIC
+DECODING
+The identification of
+word sounds
+ROMANTICISM
+Cultural movement
+celebrating the
+natural state of man
+
+4    AN EVOLUTIONARY VIEW OF LEARNING
+39
+(both secondary knowledge). If pupils experience such learning situations
+often enough and find that they learn something from them, they’ll also
+become motivated to learn other, increasingly abstract, schoolwork.
+Success leads to motivation and not the other way around.
+How to use the work in your teaching
+Learning at school takes effort; sometimes a lot of effort. That is not only
+good to realise, but it also contributes to how students function. Make
+them aware that you are learning some things by themselves and that
+you only learn other things if you make an effort. Direct instruction by
+someone who already controls the substance – you – is a good way to
+guide students in secondary learning.
+As explained above, you can motivate students by connecting school
+secondary learning to natural, primary learning. This can be done by
+linking teaching material to issues that pupils are already focused on. For
+example, the direct environment or the social processes. Nowadays we
+already pay a lot of attention here in schools, such as authentic learning
+or meaningful learning (see also Chapter 23 on The culture of learning).
+Here too, the connection between the material to be learned and the
+pupils’ world of life is sought.
+Takeaways
+■
+■People have a natural focus on things that are important for our sur-
+vival, learning about this is effortless.
+■
+■Learning at school requires effort and active use of the working memory.
+■
+■Everyone learns to talk and listen without school, learning to read and
+write is only possible with explicit instruction.
+■
+■Students need to be helped to balance or “manage” their own interests
+alongside the interests of the classroom.
+■
+■Students are “naturally” able to develop social skills (biologically
+primary (folk) knowledge) but must learn appropriate domain-specific
+application of these skills (biologically secondary knowledge).
+■
+■You can motivate pupils by connecting with their natural way of
+learning.
+References
+GEARY, D. C. (2008). AN EVOLUTIONARILY INFORMED EDUCATION SCIENCE. EDUCATIONAL
+PSYCHOLOGIST, 43(4), 179–195.
+HIRSCH, E. D., JR. (1996). THE SCHOOLS WE NEED AND WHY WE DON’T HAVE THEM. NEW YORK, NY:
+DOUBLEDAY.
+ROUSSEAU, -J.-J. (1979). EMILE: OR, ON EDUCATION (A. BLOOM, TRANS.). NEW YORK, NY: BASIC
+BOOKS. (ORIGINAL WORK PUBLISHED 1762).
+
+1
+HOW DOES OUR BRAIN WORK?
+40
+SWELLER, J. (2015). IN ACADEME, WHAT IS LEARNED AND HOW IS IT LEARNED? CURRENT
+DIRECTIONS IN PSYCHOLOGICAL SCIENCE, 24, 190–194. DOI: 10.1177/0963721415569570.
+TRICOT, A., & SWELLER, J. (2014). DOMAIN-SPECIFIC KNOWLEDGE AND WHY TEACHING
+GENERIC SKILLS DOES NOT WORK. EDUCATIONAL PSYCHOLOGY REVIEW, 26, 265–283.
+Suggested readings and links
+GEARY, D. (2002). PRINCIPLES OF EVOLUTIONARY EDUCATIONAL
+PSYCHOLOGY. LEARNING AND INDIVIDUAL DIFFERENCES, 12, 317–345.
+KAHNEMAN, D. (2011). THINKING FAST AND SLOW. NEW YORK, NY: FARRAR,
+STRAUS AND GIROUX.
+Why do we assess the same situation before and after
+lunch? Why do we think that handsome people are more
+competent than others? Daniel Kahneman shows in this
+book that we are much more irrational than we think. He
+explains that we have two systems of thought: a quick,
+intuitive way and a slow, well-considered way. Both are
+extremely practical, but we are often wrong because we use
+the wrong way of thinking – without our being aware of it.
+SWELLER, J. (2016). WORKING MEMORY, LONG-TERM MEMORY, AND
+INSTRUCTIONAL DESIGN. JOURNAL OF APPLIED RESEARCH IN MEMORY AND
+COGNITION, 5, 360–367.
+AVAILABLE FROM HTTPS://READER.ELSEVIER.COM/READER/SD/PII/
+S2211368115000935?TOKEN=EF48F65D8FD2D1EDE0353F210
+1862506EB5EB11D757A203BE1EC1AC1BAA800E31BE29C17B7505807000
+F52FE27FC2B03.
+EVOLUTIONARY EDUCATIONAL PSYCHOLOGY AS A BASE FOR
+INSTRUCTIONAL DESIGN.
+AVAILABLE FROM WWW.YOUTUBE.COM/WATCH?V=ZD33ZREJ0D4.
+A “video”, actually more a podcast with John Sweller,
+explaining how evolutionary educational psychology
+relates to teaching and learning.
+EVOLUTIONARY EDUCATIONAL PSYCHOLOGY – A POWERPOINT
+ON THE THEORY.
+AVAILABLE FROM HTTPS://ACHEMICALORTHODOXY.FILES.WORDPRESS.
+COM/2017/06/EVOLUTIONARY-EDUCATIONAL-PSYCHOLOGY.PPTX

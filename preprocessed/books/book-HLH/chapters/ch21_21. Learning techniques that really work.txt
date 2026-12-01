@@ -1,0 +1,602 @@
+207
+21    LEARNING TECHNIQUES THAT REALLY WORK
+21
+LEARNING TECHNIQUES
+THAT REALLY WORK
+LEARNING TECHNIQUES
+
+208
+IV
+THE TEACHER
+1
+
+DUNLOSKY, J., RAWSON, K. A., MARSH, E. J., NATHAN, M. J., & WILLINGHAM, D. T.
+(2013). IMPROVING STUDENTS’ LEARNING WITH EFFECTIVE LEARNING TECHNIQUES: PROMISING
+DIRECTIONS FROM COGNITIVE AND EDUCATIONAL PSYCHOLOGY. PSYCHOLOGICAL SCIENCE IN THE
+PUBLIC INTEREST, 14, 4–58.
+PAPER
+
+“Improving students’ learning with effective learning tech-
+niques: Promising directions from cognitive and educa-
+tional psychology”1
+LEARNING TECHNIQUES
+THAT REALLY WORK
+21
+QUOTE
+“If simple techniques were available that teachers and students
+could use to improve student learning and achievement, would you
+be surprised if teachers were not being told about these techniques
+and if many students were not using them?”
+Why you should read this article
+You have to read and learn from some text. What’s the best way to do
+this? Do you highlight the text with different colour markers? Do you
+underline in the text? Do you re-read the text? These are all “normal”
+study approaches, but it does not stop here. Learners often have very
+astonishing ideas about how they can best learn. Thinking back to our
+own school careers, we did things like putting a book under our pillow
+or playing a poem on an endless loop on the tape recorder so that the
+content could enter our brains during sleep. We’ve also heard of learners
+who thought that taking notes with a certain pen would ensure that the
+content would also appear during the examinations. Think of this as your
+own magical remember pen. Now these last three are very exceptional
+ideas and of course we know that they really don’t work (especially the
+first and last ones), but the reason that students do these things is, in
+essence, good. At the very least they want to get a good grade on an
+exam and at best they really want to learn and master the substance (see
+Chapter 8 on how beliefs can influence learning and Chapter 11, Where
+are we going and how do we get there?).
+
+209
+21    LEARNING TECHNIQUES THAT REALLY WORK
+As a “calculating student” (nothing pejorative meant here), if there
+are certain study strategies or approaches that are more effective or
+efficient than others, then of course it’s smart to use the most effective
+or efficient approach. The only problem here was that most students,
+and also many or even most teachers, don’t have an accurate picture of
+the effectiveness of their study approach. We’d even venture to state that
+many don’t even know the different effective strategies. After more than
+a hundred years of research into learning and memory, there are a few
+things that we know about good and less good approaches. Since the turn
+of this century, people have been trying to figure out how to remember
+as much as possible, how to ensure that we forget as little as possible,
+and how to do this in as little time as possible. The reason that we have
+our doubts with respect to teachers is because the findings that have
+emerged from this research aren’t yet included in textbooks for teachers
+(both in research in the US, as well as in the Netherlands and Flanders,
+Pomerance, Greenberg, & Walsh, 2016; Surma, Vanhoywegen, Camp, &
+Kirschner, 2018). This is one of the reasons why John Dunlosky and
+colleagues conducted an overview study of what is known about effective
+and efficient study approaches. With this knowledge, teachers can
+better choose between different approaches and apply the best in their
+education and also teach their pupils to do it themselves.
+Abstract of the article
+Many students are being left behind by an educational system that some
+people believe is in crisis. Improving educational outcomes will require
+efforts on many fronts, but a central premise of this monograph is that
+one part of a solution involves helping students to better regulate their
+learning through the use of effective learning techniques. Fortunately,
+cognitive and educational psychologists have been developing and
+evaluating easy-to-use learning techniques that could help students
+achieve their learning goals. In this monograph, we discuss 10 learning
+techniques in detail and offer recommendations about their relative
+utility. We selected techniques that were expected to be relatively easy to
+use and hence could be adopted by many students. Also, some techniques
+(e.g. highlighting and rereading) were selected because students report
+relying heavily on them, which makes it especially important to examine
+how well they work. The techniques include elaborative interrogation,
+self-explanation, summarization, highlighting (or underlining), the
+keyword mnemonic, imagery use for text learning, rereading, practice
+testing, distributed practice, and interleaved practice.
+To offer recommendations about the relative utility of these
+techniques, we evaluated whether their benefits generalize across four
+Students lack
+knowledge of most
+effective study
+methods
+Easy-to-use study
+techniques
+
+210
+IV
+THE TEACHER
+categories of variables: learning conditions, student characteristics,
+materials, and criterion tasks. Learning conditions include aspects of the
+learning environment in which the technique is implemented, such as
+whether a student studies alone or with a group. Student characteristics
+include variables such as age, ability, and level of prior knowledge.
+Materials vary from simple concepts to mathematical problems to
+complicated science texts. Criterion tasks include different outcome
+measures that are relevant to student achievement, such as those tapping
+memory, problem solving, and comprehension.
+Five techniques received a low utility assessment: summarization,
+highlighting, the keyword mnemonic, imagery use for text learning,
+and rereading. These techniques were rated as low utility for numerous
+reasons. Summarization and imagery use for text learning have been
+shown to help some students on some criterion tasks, yet the conditions
+under which these techniques produce benefits are limited, and much
+research is still needed to fully explore their overall effectiveness.
+The keyword mnemonic is difficult to implement in some contexts,
+and it appears to benefit students for a limited number of materials
+and for short retention intervals. Most students report rereading and
+highlighting, yet these techniques do not consistently boost students’
+performance, so other techniques should be used in their place (e.g.
+practice testing instead of rereading).
+The article
+John Dunlosky and his colleagues Katherine Rawson, Elizabeth Marsh,
+Mitch Nathan, and Dan Willingham wrote this article to help students
+and teachers by looking at what was known from research in cognitive
+psychology and educational sciences on the effectiveness of different
+study approaches (they called them learning techniques). They knew
+from the literature that much was known about effective learning
+techniques, but that this information often wasn’t found in teacher
+textbooks; both per-service and in-service.
+Dunlosky et al. document and discuss ten study techniques,
+namely: elaborative interrogation, self-explanation, summarisation,
+highlighting/underlining, keyword mnemonics, imagery for text,
+rereading, practice testing, distributed practice, and interleaved practice
+(see Table 21.1). They chose these ten because they’re all relatively easy
+to use independently and would, therefore, be usable by many students.
+They also noted that a number of techniques (e.g. highlighting and
+rereading) are often used by students and so it was important to know if
+they actually worked. To this end, they searched the scientific literature
+for studies on the effectiveness of the different techniques. In addition
+Highlighting and
+rereading don’t
+work
+
+211
+21    LEARNING TECHNIQUES THAT REALLY WORK
+Technique
+Description
+1
+Elaborative interrogation
+Generating an explanation for why an explicitly stated fact
+or concept is true
+ 2
+Self-explanation
+Explaining how new information is related to known
+information, or explaining steps taken during problem
+solving
+ 3
+Summarization
+Writing summaries (of various lengths) of to-be-learned
+texts
+ 4
+Highlighting/underlining
+Marking potentially important portions of to-be-learned
+materials while reading
+ 5
+Keyword mnemonic
+Using keywords and mental imagery to associate verbal
+materials
+ 6
+Imagery for text
+Attempting to form mental images of text materials while
+reading or listening
+ 7
+Rereading
+Restudying text material again after an initial reading
+ 8
+Practice testing
+Self-testing or taking practice tests over to-be-learned
+material
+ 9
+Distributed practice
+Implementing a schedule of practice that spreads out study
+activities over time
+10
+Interleaved practice
+Implementing a schedule of practice that mixes different
+kinds of problems, or a schedule of study that mixes
+different kinds of material, within a single study session
+to looking at whether the learning techniques actually led to better
+information retention, they also took into account whether the strategies
+could be used by different students (e.g. different ages, prior knowledge,
+verbal ability, self-efficacy), with different types of learning material
+(e.g. vocabulary, lecture content, narrative and expository texts, maps,
+diagrams), under different learning conditions (e.g. amount of practice,
+reading vs. listening, intentional vs. incidental learning, individual vs.
+group learning, listening vs. reading) and for different criterion tasks
+(e.g. cued recall, free recall, recognition, problem solving, essay writing).
+The researchers were looking for techniques that could be used by as
+many students as possible (i.e. that were generalisable). Below are the ten
+with a short description. In the next part, we look at which ones came out
+the best.
+TABLE 21.1
+THE TEN LEARNING
+TECHNIQUES
+STUDIED BY
+DUNLOSKY ET AL.
+(2013)
+
+212
+IV
+THE TEACHER
+Dunlosky and his colleagues produced a kind of report card
+for the different techniques including the generalisability
+requirements. Table 21.2 lists the assessments. As is apparent, the
+top two are practice testing and distributed practice. These learning
+techniques are, therefore, assessed as good (i.e. have high utility).
+Practice testing and distributed practice work regardless of learner,
+material, criterion task, learning context, and issues (problems) for
+implementation.
+Technique
+Utility
+Learner
+Material
+Criterion
+tasks
+Context
+Imple­ment­
+ation issues
+Elaborative interrogation
+Moderate
+P–I
+P
+I
+I
+P
+Self-explanation
+Moderate
+P–I
+P
+P–I
+I
+Q
+Summa­rization
+Low
+Q
+P–I
+Q
+I
+Q
+Highlighting
+Low
+Q
+Q
+N
+N
+P
+Keyword mnemonic
+Low
+Q
+Q
+Q-I
+Q–I
+Q
+Imagery use
+Low
+Q
+Q
+Q-I
+I
+P
+Rereading
+Low
+I
+P
+Q-I
+I
+P
+Practice testing
+High
+P–I
+P
+P
+P
+P
+Distributed practice
+High
+P–I
+P
+P–I
+P–I
+P
+Interleaved practice
+Moderate
+I
+Q
+P–I
+P–I
+P
+Note: A positive (P) rating indicates that available evidence demonstrates efficacy of a learning technique with
+respect to a given variable or issue. A negative (N) rating indicates that a technique is largely ineffective for a given
+variable. A qualified (Q) rating indicates that the technique yielded positive effects under some conditions (or in
+some groups) but not others. An insufficient (I) rating indicates that there is insufficient evidence to support a
+definitive assessment for one or more factors for a given variable or issue.
+TABLE 21.2
+THE UTILITY
+ASSESSMENT AND
+GENERALISABILITY
+RATINGS OF
+THE LEARNING
+TECHNIQUES
+(DUNLOSKY ET
+AL., 2013)
+Elaborative interrogation, self-explanation, and interleaved practice
+were judged to be of moderate, but sufficient, utility. There was less
+good news for summarisation, highlighting/underlining, keyword
+mnemonics, imagery use, and rereading; techniques which are very
+often recommended to and used by students. These all had low utility;
+that is they don’t really help students learn. One of these may sound a
+bit weird, namely summarisation because it’s actually a form of self-
+testing. The reason for this is simple: in order for summarisation to
+work, you have to be able to make a good summary. However, most
+students can’t! The same might be true for underlining/highlighting.
+ELABORATIVE
+INTERROGATION
+Learner offers
+explanations for key
+facts asking ‘how?’
+and ‘why?’
+
+213
+21    LEARNING TECHNIQUES THAT REALLY WORK
+If you can’t separate the wheat from the chaff, you’ll highlight/underline
+too much or the wrong things.
+The researchers conclude that, how can it be any different, more
+research is needed. First, research should fully explore the degree to
+which the benefits of some techniques generalise to the variables studied
+(learner, material, etc.) including interactions among the variables
+that might limit or magnify the benefits of a given technique. Second,
+research on the benefit of most of the techniques needs to be carried out
+in representative educational settings.
+Conclusions/implications of the work for educational
+practice
+It’s probably best to confine ourselves to a discussion of the two best
+techniques: practice testing and distributed practice.
+Distributed practice (spaced practice) is a technique whereby you
+spread out the study and/or practice time instead of bundling it in one
+period in so-called blocked- or massed-practice sessions. Studying
+something in a few short sessions (e.g. four times 30 minutes) with a day
+or two between sessions works better than cramming on the night before
+a test for two hours. This is called the spacing effect (Cepeda et al., 2008).
+There is a caveat here: for immediate retention, cramming sometimes
+leads to equivalent or even slightly better learning, but for long-term
+retention spacing is significantly superior.
+■
+■For teachers: give small (homework) assignments that include both
+new and previously treated material frequently, give cumulative tests,
+plan short review sessions at the start of each lesson, implement a spiral
+curriculum, etc.
+■
+■For students: make exam schedules in which the study sessions are
+spread in time, practice basic skills repeatedly but in short intervals, etc.
+Practice testing (retrieval practice) means that you are required to
+retrieve the information that was studied/learnt from long-term memory.
+This active recall/retrieval of information ensures that you remember
+this information better and for longer. This effect is called the testing
+effect (Roediger & Butler, 2011; Roediger & Karpicke, 2006).
+■
+■For teachers: use any instructional technique where your students are
+obliged to remember information such as quizzes, practice tests, and
+review questions.
+■
+■For students: use different forms of self-tests, such as flashcards, diag-
+nostic exercises, quizzes. A great approach is what’s known as Cornell
+notes (Pauk, 2001).
+DISTRIBUTED AND
+SPACED PRACTICE
+Highly effective
+methods of learning
+CRAMMING
+Good in the short-
+term, bad in the
+long-term
+The testing effect
+
+214
+IV
+THE TEACHER
+How to use the work in your teaching
+When making use of the learning techniques that have been shown
+to have a high utility, you need to remember a few things. First, it’s
+important that you lead by example. It’s not enough to teach your
+students the techniques and then to tell them to use them. You need
+to use them yourself. You need to give them assignments in such a
+way that they are spacing their practice. You need to plan your exams
+in such a way that there’s enough time for the kids to space their
+practice. And here’s a sticky point: you need to coordinate this with
+your fellow teachers (at least if you’re a secondary school teacher) since
+THE SPACING EFFECT
+THE SPACING EFFECT is based upon what’s known as the
+forgetting curve (see Figure 21.1), first discussed by Hermann
+Ebbinghaus in 1885! In essence, this means that we forget what
+we’ve read or learnt quickly and at a high rate (i.e. the curve is
+steep). By building retrieval moments into the learning process,
+we refresh what we know to 100% and also make the curve
+less steep.
+FIGURE 21.1
+A TYPICAL
+FORGETTING
+CURVE (AFTER
+EBBINGHAUS,
+1885)
+Effective learning
+techniques are not
+just for students
+
+215
+21    LEARNING TECHNIQUES THAT REALLY WORK
+students can’t spread their learning moments if there are a series of
+exams in different subjects planned close to each other. No child will
+study Monday evening for a test on Friday if there’s a test Tuesday in a
+different subject.
+Further, you need to make use of retrieval practice in your teaching.
+You can begin each lesson with a review in the form of a question, quiz,
+or whatever about what was studied or discussed the day before. In this
+way your students are required to retrieve what they have learnt. Barak
+Rosenshine (2010) moved this a step further saying that at the end of
+each week – or on the Monday of the new week – you should review in the
+form of a quiz the most important things that were handled the previous
+week and the same goes for each month. No big tests, just short quizzes
+to allow for retrieval. Finally, this also goes for starting a new unit: What
+was important in the previous unit for the new one?
+And all of this means that you need to teach how to use the techniques
+properly. As stated, certain techniques such as highlighting/underlining
+and summarising have potential, but don’t fulfil that potential because
+most students have never really learnt how to write a good summary or
+learnt how to discern what the main points of a paragraph of text are.
+If they think that everything is of equal importance, then nothing is
+actually important. And don’t think that this is only the job of the English
+teacher. The learning and use of these techniques needs to be integrated
+into all subjects!
+Takeaways
+■
+■Most students don’t really know the best way to study. As a teacher you
+need to teach them this!
+■
+■Most teachers also don’t know what the best learning techniques are
+and often use ones that don’t work or don’t work well.
+■
+■Teach your students those techniques that have been proven to be
+effective and explain why they work well; discourage techniques that
+don’t work well and explain why they don’t.
+■
+■Teach your students how to summarise, highlight, etc. so that these
+techniques have a chance at working.
+■
+■Repeat/review the material from the day(s) before and check what
+your students still know and what they do and don’t understand.
+■
+■Use different types of practice tests such as quizzes, flashcards, and
+open ended questions, epistemic tasks, review questions, and so
+forth.
+■
+■It’s better to give your students a number of small (homework) assign-
+ments distributed over time than one large assignment.
+More frequent
+practice tests are
+more effective than
+one big one
+
+216
+IV
+THE TEACHER
+References
+CEPEDA, N. J., VUL, E., ROHRER, D., WIXTED, J. T., & PASHLER, H. (2008). SPACING EFFECTS
+IN LEARNING: A TEMPORAL RIDGELINE OF OPTIMAL RETENTION. PSYCHOLOGICAL SCIENCE, 19,
+1095–1102. AVAILABLE FROM HTTP://LAPLAB.UCSD.EDU/ARTICLES/CEPEDA%20ET%20AL%202008_
+PSYCHSCI.PDF.
+DUNLOSKY, J., RAWSON, K. A., MARSH, E. J., NATHAN, M. J., & WILLINGHAM, D. T. (2013).
+IMPROVING STUDENTS’ LEARNING WITH EFFECTIVE LEARNING TECHNIQUES: PROMISING
+DIRECTIONS FROM COGNITIVE AND EDUCATIONAL PSYCHOLOGY. PSYCHOLOGICAL SCIENCE IN
+THE PUBLIC INTEREST, 14, 4–58. AVAILABLE FROM WWW.INDIANA.EDU/~PCL/RGOLDSTO/COURSES/
+DUNLOSKYIMPROVINGLEARNING.PDF.
+EBBINGHAUS, H. (1885). ÜBER DAS GEDÄCHTNIS [ABOUT MEMORY]. LEIPZIG: DUNKER.
+PAUK, W. (2001). HOW TO STUDY IN COLLEGE. BOSTON, MA: HOUGHTON MIFFLIN COMPANY.
+POMERANCE, L., GREENBERG, J., & WALSH, K. (2016). LEARNING ABOUT LEARNING: WHAT
+EVERY TEACHER NEEDS TO KNOW. AVAILABLE FROM HTTP://WWW.NCTQ.ORG/DMSVIEW/
+LEARNING_ABOUT_LEARNING_REPORT.
+ROEDIGER, H. L. I. I. I., & BUTLER, A. C. (2011). THE CRITICAL ROLE OF RETRIEVAL PRACTICE IN
+LONG-TERM RETENTION. TRENDS IN COGNITIVE SCIENCES, 15(1), 20–27. AVAILABLE FROM HTTPS://
+READER.ELSEVIER.COM/READER/SD/PII/S1364661310002081?TOKEN=D5B516D6524C0607DCC7B71584
+FB21F927594D51DA984EC93543EC68A7D8C4AD60E12EDF1927B1EDE8B786BDD677378B.
+ROEDIGER, H. L. I. I. I., & KARPICKE, J. D. (2006). THE POWER OF TESTING MEMORY: BASIC
+RESEARCH AND IMPLICATIONS FOR EDUCATIONAL PRACTICE. PERSPECTIVES ON PSYCHOLOGICAL
+SCIENCE, 1, 181–210.
+ROSENSHINE, B. (2010). PRINCIPLES OF INSTRUCTION. INTERNATIONAL ACADEMY OF EDUCATION,
+UNESCO. GENEVA AND SWITZERLAND: INTERNATIONAL BUREAU OF EDUCATION. AVAILABLE
+FROM WWW.IBE.UNESCO.ORG/FILEADMIN/USER_UPLOAD/PUBLICATIONS/EDUCATIONAL_
+PRACTICES/EDPRACTICES_21.PDF.
+SURMA, T., VANHOYWEGHEN, K, CAMP, G., & KIRSCHNER, P. A. (2018). DISTRIBUTED
+PRACTICE AND RETRIEVAL PRACTICE: THE COVERAGE OF LEARNING STRATEGIES IN FLEMISH
+AND DUTCH TEACHER EDUCATION TEXTBOOKS. TEACHING AND TEACHER EDUCATION, 74, 229-237.
+DOI:10.1016/J.TATE.2018.05.007
+Suggested readings and links
+PAUK, W. (2001). THE CORNELL NOTE-TAKING SYSTEM.
+AVAILABLE FROM HTTP://LSC.CORNELL.EDU/NOTES.HTML.
+POMERANCE, L., GREENBERG, J., & WALSH, K. (JANUARY 2016).
+LEARNING ABOUT LEARNING: WHAT EVERY NEW TEACHER NEEDS TO
+KNOW. WASHINGTON, DC: NATIONAL COUNCIL ON TEACHER
+QUALITY.
+AVAILABLE FROM WWW.NCTQ.ORG/DMSVIEW/
+LEARNING_ABOUT_LEARNING_REPORT.
+ROEDIGER, H. L. III, & PYC, M. A. (2012). INEXPENSIVE TECHNIQUES
+TO IMPROVE EDUCATION: APPLYING COGNITIVE PSYCHOLOGY
+TO ENHANCE EDUCATIONAL PRACTICE. JOURNAL OF APPLIED
+RESEARCH IN MEMORY AND COGNITION, 1, 242–248.
+AVAILABLE FROM HTTPS://READER.ELSEVIER.COM/READER/SD/PII/
+S2211368112000915?
+TOKEN=4A00865C24695E0A291290C9AC347A64FC3655410FE8B6A68E1
+3394031C1DE63A234D74F80637E591F926EA730E0F1EC.
+
+217
+21    LEARNING TECHNIQUES THAT REALLY WORK
+SURMA, T., VANHOYWEGHEN, K, CAMP, G., & KIRSCHNER, P. A.
+(2018). DISTRIBUTED PRACTICE AND RETRIEVAL PRACTICE: THE
+COVERAGE OF LEARNING STRATEGIES IN FLEMISH AND DUTCH
+TEACHER EDUCATION TEXTBOOKS. TEACHING AND TEACHER
+EDUCATION, 74, 229–237.
+AVAILABLE FROM HTTPS://READER.ELSEVIER.
+COM/READER/SD/PII/S0742051X17320656?TOKEN=637A04F8CBDFC8102B99
+BA725A81FB31835A70E20DE3FAE14818E9CDF18E06E8912D8524BA9A12EF88F
+65758F8E2DC93.
+DOWNLOADABLE MATERIALS (E.G. POSTERS AND
+INSTRUCTIONAL MATERIALS) BY THE LEARNING SCIENTISTS.
+AVAILABLE FROM 
+WWW.LEARNINGSCIENTISTS.ORG/
+DOWNLOADABLE-MATERIALS/.
+BLOG BY PAUL KIRSCHNER AND MIRJAM NEELEN ABOUT THE
+TESTING EFFECT.
+AVAILABLE FROM 
+HTTPS://3STARLEARNINGEXPERIENCES.WORDPRESS.
+COM/2018/06/19/AND-THE-WINNER-IS-TESTING/.
+BLOG BY PAUL KIRSCHNER AND MIRJAM NEELEN ABOUT TOP AND
+FLOP LEARNING STRATEGIES.
+AVAILABLE FROM 
+HTTPS://3STARLEARNINGEXPERIENCES.WORDPRESS.
+COM/2015/07/14/LEARNING-THE-SMART-WAY-2/.
+BLOG BY PAUL KIRSCHNER AND MIRJAM NEELEN ABOUT SPACED
+PRACTICE.
+AVAILABLE FROM 
+HTTPS://3STARLEARNINGEXPERIENCES.WORDPRESS.
+COM/2017/10/31/TIPS-AND-TRICKS-FOR-SPACED-LEARNING/.
+BLOG BY PAUL KIRSCHNER AND MIRJAM NEELEN ABOUT
+HIGHLIGHTING.
+AVAILABLE FROM 
+HTTPS://3STARLEARNINGEXPERIENCES.WORDPRESS.
+COM/2019/01/08/LESS-IS-MORE-HIGHLIGHTING-AS-LEARNING-STRATEGY/.
+POOJA AGARWAL’S GUIDES FOR RETRIEVAL PRACTICE AND
+SPACED RETRIEVAL PRACTICE ON TRANSFORM TEACHING WITH THE
+SCIENCE OF LEARNING.
+AVAILABLE FROM 
+WWW.RETRIEVALPRACTICE.ORG/LIBRARY/.
+
+218
+IV
+THE TEACHER
+A VIDEO BY THE LEARNING SCIENTISTS ABOUT SPACED
+PRACTICE IS
+AVAILABLE FROM 
+WWW.YOUTUBE.COM/WATCH?V=
+3WJYP98EYS8.
+A VIDEO BY THE LEARNING SCIENTISTS ABOUT RETRIEVAL
+PRACTICE IS
+AVAILABLE FROM 
+WWW.YOUTUBE.COM/WATCH?V=PJRQC6UMDKM.
+A VIDEO BY POOJA AGARWAL ABOUT MAKING THE MOST OF
+RETRIEVAL PRACTICE: SPACED PRACTICE IS
+AVAILABLE FROM 
+WWW.YOUTUBE.COM/WATCH?V=_V2Y0PLZVVO.
+
+219
+V    LEARNING IN CONTEXT
+LEARNING IN CONTEXT
+Learning is often seen as something cognitive, and that is definitely
+true. What we learn depends on how we process the information that
+we encounter and these processes take place in our brains. To learn,
+our brains must process new information and incorporate it into our
+existing knowledge or create new knowledge schemes. But this is not the
+whole story.
+Learning is also a social event and thus the social environment – as with
+almost all our activities – also has a lot of influence on our learning. And
+that environment can greatly stimulate or stifle learning. Fellow students
+who do not participate in a group project can stand in the way of learning,
+while an expert teacher or classmates who cooperate constructively
+promote their own learning.
+In this fifth part we deal with some aspects of that social learning
+environment. This section focuses on different social influences on
+learning such as situated cognition, cognitive apprenticeship, and
+communities of learners.
+PART V

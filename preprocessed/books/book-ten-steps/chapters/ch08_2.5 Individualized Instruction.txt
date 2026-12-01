@@ -1,0 +1,332 @@
+Four Blueprint Components  25
+learners during practice, acting as an ‘assistant looking over the
+learners’ shoulders.’
+4. Finally, part-task practice automates particular recurrent aspects of
+a complex skill. In general, an overreliance on part-task practice
+is not helpful for complex learning. But the automated recurrent
+constituent skills may decrease the cognitive load associated with
+performing the whole learning tasks, making performance of the
+whole skill more fluid and decreasing the chance of making errors
+due to cognitive overload.
+Limitations of CLT
+CLT is fully consistent with the four components, but this is not to
+say that CLT alone is sufficient to develop a useful instructional design
+model for complex learning at the level of whole educational pro-
+grams. Application of CLT prevents cognitive overload and (equally
+important) frees up processing resources that can be devoted to learn-
+ing. To ensure that the freed-up resources are actually devoted to
+learning, the Ten Steps relies on several specific learning theories to
+prescribe instructional methods for each of its four components: mod-
+els of inductive learning for learning tasks (see Box 4.1); models of
+elaboration for supportive information (see Box 7.1); models of rule
+formation for procedural information (see Box 10.1); and models of
+strengthening for part-task practice (see Box 13.1).
+Further Reading
+Sweller, J., Ayres, P., & Kalyuga, S. (2011). Cognitive load theory. New
+York: Springer.
+Van Merriënboer, J. J. G., & Sweller, J. (2005). Cognitive load theory
+and complex learning: Recent developments and future directions.
+Educational Psychology Review, 17, 147–177.
+2.5  Individualized Instruction
+The training blueprint just described might suggest that the same sequence
+of learning tasks needs to be presented to all learners. Indeed, this is often
+an acceptable option in those training situations dealing with homogene-
+ous groups of learners. However, this is not and need not necessarily be the
+case. The Ten Steps also allows for highly individualized and flexible types of
+learning by using the training blueprint as an organizing framework which
+
+26  Four Blueprint Components
+allows for the dynamic selection of learning tasks from a database with tasks,
+in such a way that the learning needs of the individual learner are taken
+into account. Thus, rather than offering a one-and-the-same educational
+program to all learners, a unique educational program can be offered, with
+each learner receiving a unique sequence of learning tasks adapted to her
+or his individual needs, progress, and preferences (Schellekens et al., 2010a,
+2010b). This section first discusses dynamic task selection as an approach to
+individualized instruction. Then, the question is answered as to who should
+be responsible for the selection of learning tasks and other blueprint compo-
+nents: An external intelligent agent or the self-directed learner?
+Dynamic Task Selection
+Dynamic task selection makes it possible to offer individual learners a
+sequence of learning tasks that is optimally adjusted to their individual and
+specific learning needs. Such individualized programs typically yield higher
+learning outcomes and better transfer performance than their one-size-fits-
+all counterparts (Corbalan, Kester, & van Merriënboer, 2008, 2009a; Sal-
+den et al., 2006; Salden, Paas, & van Merriënboer, 2006a). Furthermore, in
+an individualized program, high-ability learners may quickly proceed from
+simple learning tasks to complex ones and work mainly on tasks with little
+support, while lower-ability learners can make use of many learning tasks,
+progress more slowly from simple tasks to complex ones, and work more
+on tasks with a great deal of support before the support is faded. Therefore,
+high-ability learners will be more challenged and low-ability learners will be
+less frustrated, which makes the training program more enjoyable and more
+efficient (Camp et al., 2001; Salden, Paas, & van Merriënboer, 2006b).
+The Ten Steps provides a good starting point for the design of individual-
+ized educational programs. For each individual learner, it is possible at any
+given point in time to select the best task class to work on (i.e., tasks with
+optimal complexity), and to select a learning task from within this task class
+with an optimal level of support and guidance. Three rules of thumb which
+correspond with the principles of task classes, support and guidance, and
+variability of practice can be applied here:
+1. Task classes.
+•
+If performance on unsupported learning tasks meets all standards for
+acceptable performance (e.g., criteria related to accuracy and speed,
+attitudes, values), then the learner proceeds to the next task class and
+works on a more complex learning task with a high level of support
+and/or guidance.
+•
+If performance on unsupported learning tasks does not yet meet all
+standards for acceptable performance, then the learner proceeds—at
+the current complexity level—to either another unsupported learn-
+ing task or a learning task with specific support and/or guidance.
+
+Four Blueprint Components  27
+2. Support and guidance.
+•
+If performance on supported learning tasks meets all standards for
+acceptable performance, then the learner proceeds to a next learn-
+ing task with less support and/or guidance.
+•
+If performance on supported learning tasks does not yet meet all stand-
+ards for acceptable performance, then the learner proceeds to either a
+learning task with the same level of support and/or guidance or a
+learning task with a higher level of specific support and/or guidance.
+3. Variability.
+•
+New learning tasks are always selected in such a way that the whole
+set of learning tasks eventually varies on all dimensions that also
+vary in the real world.
+Dynamic selection of learning tasks requires continuous assessment of the
+performance of individual learners (see Figure  2.3). Such performance
+assessments take place on the basis of standards that are defined for all con-
+stituent skills relevant for the learning tasks under consideration. In general,
+Figure 2.3 
+The cycle for dynamic task selection based on continuous assess-
+ment of individual performance on learning tasks.
+
+28  Four Blueprint Components
+scoring rubrics will be used to assess the learners’ different aspects of perfor-
+mance on all relevant standards (see Step 2, Design performance assessments,
+in Chapter 5).
+As indicated earlier, learning tasks without support will typically be used
+to make decisions on progressing to more complex tasks (i.e., a next task
+class). If the learner meets the standards for all constituent skills involved,
+(s)he may proceed to the next task class. If desired, performance assessments
+of unsupported learning tasks may not only be used to make progress deci-
+sions (i.e., used in a formative way) but can also be used as a form of sum-
+mative assessment. In such a case, the tasks can better be seen as test tasks,
+meaning that they provide a basis for grading, pass/fail decisions, and certi-
+fication (this will be further explained in Chapter 15). If the learner has not
+yet reached the standards for all constituent skills involved, additional learn-
+ing tasks at the same level of complexity can be provided. If only additional
+practice is necessary, these will again be learning tasks without support. If,
+however, learners have difficulties with particular aspects of performance,
+these will be learning tasks with specific additional support and/or guidance
+to help them improve their performance on precisely those aspects that they
+are having trouble with.
+Assessment of performance on learning tasks with support and/or guid-
+ance will typically be used to make decisions about adjusting the level of
+support and/or guidance for subsequent tasks. Performance assessment of
+supported learning tasks is only used for formative assessment, meaning that
+its sole goal is to improve the quality of the learning process. If a learner
+meets the standards for all constituent skills involved, (s)he will receive a
+subsequent learning task with less support and/or less guidance and, eventu-
+ally, a learning task with no support at all. If the learner has not yet reached
+the standards for all constituent skills involved, additional learning tasks with
+support will be provided. If only additional practice is necessary, these will
+again be learning tasks with roughly the same level of support. If, however,
+learners have difficulties with particular aspects of performance, these will
+be learning tasks with specific additional support and/or guidance directed
+at improving performance on precisely those aspects.
+Who Is in Control?
+Dynamic task selection is a cyclical process which enables the creation
+of individualized learning trajectories. But who exactly is responsible for
+selecting the proper learning tasks? Simply said, this can be the responsibility
+of an intelligent agent such as a teacher or e-learning application or of the
+learner her/himself, who then acts in a self-directed fashion. With system
+control, the teacher or the e-learning application assesses if the standards
+for acceptable performance have been met and, based upon this appraisal,
+selects the next learning task or task class for a learner. With learner control,
+the self-directed learner assesses whether the standards have been met and
+
+Four Blueprint Components  29
+selects the next learning task or task class from all available tasks (Corbalan,
+Kester, & van Merriënboer, 2011). As shown in Table 2.1, the distinction
+between system control and learner control is relevant to all four compo-
+nents of the Ten Steps.
+Table 2.1 
+Examples of system control and learner control for each of the four
+blueprint components.
+Who is in control in individualized instruction? Some
+examples.
+Teacher or system (system
+control)
+Self-directed learner
+(learner control)
+1. 
+Learning
+Tasks
+Adaptive learning:
+The teacher/system selects
+and presents suitable
+learning tasks for each
+individual learner.
+On-demand education:
+The self-directed
+learner searches and
+selects his or her own
+learning tasks.
+2. 
+Supportive
+Information
+Planned information provision:
+The teacher/system
+presents relevant
+supportive information
+before learners start
+working on a new task
+class (i.e., more complex
+tasks) and ensures this
+information remains
+available.
+Resource-based learning:
+The self-directed
+learner searches
+and studies useful
+supportive information
+from all available
+resources (e.g., the
+Internet, library, ‘study
+landscape’).
+3. 
+Procedural
+Information
+Unsolicited information
+presentation:
+The teacher/system acts
+as an assistant looking
+over the learner’s shoulder
+and presents procedural
+information precisely when
+a learner needs it.
+Solicited information
+presentation:
+The self-directed
+learner searches and
+consults manuals,
+quick reference guides
+or mobile technologies
+when needed during
+task performance.
+4. 
+Part-task
+Practice
+Dependent part-task practice:
+The teacher/system
+provides part-task practice
+for a selected to-be-
+automated recurrent aspect
+after this aspect has been
+introduced in a whole
+learning task.
+Independent part-task
+practice:
+The self-directed
+learner searches and
+practices part-tasks
+in order to improve
+his or her whole-task
+performance.
+For learning tasks, adaptive learning can be contrasted with on-demand educa-
+tion. In adaptive learning, the teacher or some intelligent agent selects and
+
+30  Four Blueprint Components
+presents suitable learning tasks for each individual learner (intelligent tutor-
+ing systems often contain an agent for selecting learning tasks; they will
+not be further discussed in this book. The interested reader should see, for
+example, Long, Aman, & Aleven, 2015; Nkambou, Bordeau, & Mizoguchi,
+2010). In on-demand education, it is the learner who searches and selects
+suitable tasks from all available tasks. As explained previously, learners should
+preferably select learning tasks in such a way that the tasks are at an appropri-
+ate level of complexity, provide an optimal level of support and/or guidance,
+and exhibit a sufficient level of variability (cf. Figure 2.3).
+For supportive information, planned information provision can be contrasted
+with resource-based learning. In planned information provision, an intelligent
+agent explicitly presents relevant supportive information before learners start
+to work on tasks at a higher level of complexity. In resource-based learn-
+ing, the learner searches and consults resources (i.e., books, films, videos,
+internet sources, software programs, experts, etc.) that may help improve
+performance on problem-solving, reasoning, and decision-making aspects of
+the learning tasks. For example, architecture students working on a task that
+requires them to design an office building may feel the need to interview
+experts (i.e., working architects) on their preferred approaches and rules
+of thumb. Or student teachers trying to improve their motivational skills
+may watch different children’s television shows to study the techniques that
+the show’s producers used there. Learners should preferably select learn-
+ing resources that contain neither too much nor too little information and
+learning resources that are accurate and reliable.
+For procedural information, unsolicited information presentation can be con-
+trasted with solicited information presentation. Unsolicited information pres-
+entation is when an intelligent agent acts as an 'assistant looking over your
+shoulder' (the teacher’s name is ALOYS), explicitly presenting procedural
+information on how to perform routine aspects of the task precisely when
+they are needed. With solicited information presentation, it is the learner
+who searches and consults procedural information in, for example, manuals,
+quick reference guides or a mobile phone to find out how particular routine
+aspects of a task need to be performed. For example, aircraft maintenance
+students troubleshooting an electrical system might decide to consult the
+technical manual for a specific type of aircraft. Or secretarial training stu-
+dents writing business letters may consult a computer’s online help function
+to find out how particular word-processing functions work. Learners should,
+thus, be able to locate necessary and accurate information and divide their
+attention between consulting the procedural information and working on
+the learning task.
+Finally, dependent part-task practice can be contrasted with independent
+part-task practice. Dependent part-task practice is when an intelligent agent
+explicitly provides part-task practice for a selected to-be-automated recur-
+rent aspect after this aspect has been introduced in the context of whole,
+
+Four Blueprint Components  31
+meaningful learning tasks. For independent part-task practice, the learner
+decides which routine aspects of the learning tasks will receive additional
+practice and when they will be practiced. In general, a learner’s initiative to
+carry out additional part-task practice is triggered by a desire to improve
+performance on whole learning tasks. Economics students, for example,
+working on learning tasks dealing with financial analysis may feel the need
+to become more proficient in working with spreadsheet programs and thus
+decide to take an online do-it-yourself course on how to use a specific
+spreadsheet application. Medical students working in a hospital may feel the
+need to improve their life­saving skills (e.g., cardiopulmonary resuscitation,
+intubation, external cardiac massage) and therefore enroll in a nonrequired
+workshop on this. Learners should thus be able to identify routines that may
+help improve their whole-task performance and must also be able to find
+opportunities for part-task practice.
+Second-order Scaffolding for Self-directed Learning
+Nowadays, the importance of teaching self-directed learning skills is stressed
+in many educational sectors, which makes it tempting to use on-demand
+education, resource-based learning, solicited information presentation, and
+independent part-task practice in an educational program (right column in
+Table 2.1). Then, the argument for doing this is that the learners ‘must be
+self-directed.’ However, giving full control to learners will only be effective if
+they already have well-developed self-directed learning skills, meaning that
+they are able to plan their own task execution, monitor or assess their own
+performance, control or regulate their own learning, and orient themselves
+to learning opportunities that best help them improve their performance
+(Van Merriënboer, 2016). Yet, as indicated by Kirschner and van Merriën-
+boer (2013), in many cases learners do not possess these self-directed learn-
+ing skills! Then, giving them full control over their own learning will have
+disastrous effects.
+In the situation where the learner lacks these skills, one might decide to
+teach not only the complex cognitive skills or professional competencies
+that the training program is aiming at but also to help the learners acquire
+the self-directed learning skills that will help them become competent
+professionals who are able to continue learning in their future profes-
+sions (i.e., lifelong learning). This requires the design of an educational
+program in which the teaching of (first-order) domain-specific com-
+plex skills and (second-order) self-directed learning skills is intertwined
+(Noroozi et al., 2017). In such a program, exactly the same instructional
+principles apply for both first-order and second-order skills, namely vari-
+ability of practice, increasing complexity of tasks and, above all, decreas-
+ing support and guidance in a process of scaffolding (Van Merriënboer &
+Sluijsmans, 2009).

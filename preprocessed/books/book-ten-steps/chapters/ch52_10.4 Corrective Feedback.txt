@@ -1,0 +1,175 @@
+216  Step 7: Design Procedural Information
+With regard to preventing split attention, instructional materials for solicited
+JIT information presentation should take into account that information-
+seeking activities bring about additional cognitive load that may negatively
+affect learning. Even if the information is useful, learning may be reduced
+because simultaneously dealing with the learning task and the procedural
+information imposes too much cognitive load on the learners. Consulting
+additional information when cognitive load is already high due to the char-
+acteristics of the learning task easily becomes a burden for learners, as indi-
+cated by the saying “when all else fails, consult the manual.”
+In the field of minimalism (Carroll, 2003), additional guidelines have been
+developed for the design of minimal manuals that provide procedural infor-
+mation on demand. Minimalism explicitly focuses on supporting learners,
+or users in general, who are working on meaningful tasks. The three main
+guidelines for this approach pertain to:
+1. Goal directedness. Use an index system allowing learners to search for rec-
+ognizable goals they may be trying to reach rather than functions of the
+task environment. In other words, design in a task-oriented rather than
+system-oriented fashion. Learners’ goals thus provide the most impor-
+tant entrance point to the JIT information displays (see Table 10.1).
+2. Active learning and exploration. Allow learners to continue their work on
+whole, meaningful learning tasks to explore things. Let them try out
+different recurrent task aspects for themselves.
+3. Error recovery. When learners try out the recurrent task aspects, things
+may go wrong. Error recognition and error recovery must be supported
+on the spot by including a section ‘What to do if things go wrong?’ in
+the JIT information display (Lazonder & van der Meij, 1995).
+10.4  Corrective Feedback
+As described in Chapter 5, performance assessments (Step 2) yield informa-
+tion on the quality of all different aspects of performance or constituent
+skills and thus provide informative feedback to learners. For nonrecurrent
+constituent skills, assessments may indicate shortcomings in knowledge
+Table 10.1  Goal-oriented vs. system-oriented titles of JIT information displays.
+Goal-oriented titles (correct)
+System-oriented titles (incorrect)
+Starting up the car
+Using italics and bold
+Alphabetizing a list
+Using BCC
+Search for an exact word or phrase
+The ignition system
+The Format menu
+Sorting at paragraph level
+Mail headers and fields
+Booleans, conditionals, and strings
+
+Step 7: Design Procedural Information  217
+(i.e. cognitive strategies, mental models), and cognitive feedback then stimu-
+lates learners to reflect on their knowledge and to expand and improve
+it in a process of elaboration (see Section 7.4). For recurrent constituent
+skills, in contrast, assessments indicate errors in applying rules or perform-
+ing procedures (or lack of speed or inadequate time-sharing capabilities: see
+Chapter 13) and corrective feedback helps learners to recognize these errors,
+recover from them, and form accurate rules and procedures. Thus, in contrast
+to cognitive feedback, the main function of corrective feedback is not to
+foster reflection but rather to detect and correct errors and to help learners
+form correct cognitive rules.
+In the Ten Steps, corrective feedback is seen as one type of procedural
+information because it consists of information that helps learners auto-
+mate their cognitive schemas in a process of rule formation (refer back to
+Box 10.1)—it shares this aim with the presentation of all procedural infor-
+mation. If the rules or procedures that algorithmically describe effective per-
+formance are not correctly applied, the learner is said to make an error. The
+following subsections describe the design of effective corrective feedback,
+and the diagnosis of ‘malrules’ and misconceptions that may be necessary
+when learners fail to improve on particular recurrent constituent skills for a
+prolonged period of time.
+Promoting Learning from Errors
+Well-designed feedback should inform the learner that there was an error
+and why there was an error, but without simply saying what the correct
+action is (William, 2011). It should take the goals that learners may be trying
+to reach into account. If the learner makes an error that conveys an incor-
+rect goal, the feedback should explain why the action leads to the incorrect
+goal and should provide a suggestion or a hint as to how to reach the correct
+goal. Such a hint will often take the form of an example or demonstration.
+An example of such a suggestion or hint is: “When trying to solve that accel-
+eration problem, applying this formula does not help you to compute the
+acceleration. Try using the same formula used in the previous example.” If
+the learner makes an error that conveys a correct goal, the feedback should
+only provide a hint for the correct step or action to be taken and not simply
+give away the correct step or action, because learning-by-doing is critical to
+the formation of cognitive rules. An example of such a suggestion or hint is:
+“When trying to solve that acceleration problem, you might want to consider
+substituting certain quantities for others.” Simply telling the learner what to
+do is ineffective. The learner must really execute the correct action while the
+critical conditions for performing this action are active in working memory.
+If a learner has made an error, it may be necessary to give information
+on how to recover from the results of this error before giving any other
+information. This will be relatively straightforward if an instructor gives the
+
+218  Step 7: Design Procedural Information
+feedback, but the inclusion of this type of error information in manuals or
+help systems is more difficult. One aspect of minimalist instruction (Carroll,
+2003) is to support learners’ error recovery by giving error information on
+the spot by combining the JIT information displays with a section on ‘what
+to do if things go wrong?’ In order to include such a section, it is necessary
+to make an analysis of the typical errors made by the target learners, so that
+the recognition and recovery of most frequent errors can be supported (see
+Section 11.2 in the next chapter for the analysis of typical errors). The error
+recovery information should contain:
+•
+a description of the situation that results from the error, so that it can be
+recognized by the learner;
+•
+information on the nature and the likely cause or causes of the error, so
+that it can possibly be avoided in the future; and
+•
+action statements for correcting the error.
+An example of well-designed error information given when a learner is not
+successful in ‘selecting’ a sentence in a word processor is (Van der Meij &
+Lazonder, 1993):
+With regard to the timing of feedback on errors, it should preferably be pre-
+sented immediately after performing an incorrect step or applying an incorrect
+rule (Hattie & Timperley, 2007). It is necessary for the learner to preserve
+information about the conditions for applying a particular rule or proce-
+dural step in working memory until feedback (right/wrong) is obtained.
+Only then can a cognitive rule that attaches the correct action to its critical
+conditions be formed. Obviously, any delay of feedback may hamper this
+process, but as was the case for unsolicited JIT information presentation, the
+presentation of immediate feedback typically requires an instructor who is
+closely monitoring the learner’s whole-task performance, detecting errors in
+its recurrent aspects, correcting the errors, and providing hints for the forma-
+tion of correct rules.
+For detecting and correcting errors and providing hints, instructors will
+typically use their pedagogical content knowledge (PCK; e.g., Juttner  &
+Neuhaus, 2012), which includes knowledge about the typical errors learn-
+ers make. When learners carry out complex and open-ended learning tasks,
+this approach is still very hard to realize in computer-based systems. But it
+is easier to realize for part-task practice, where learners practice only one
+recurrent constituent skill. Then, model tracing provides a technique for diag-
+nosing errors and giving corrective feedback to learners. In model tracing,
+
+Step 7: Design Procedural Information  219
+the learner’s behavior is traced rule by rule. No feedback is provided as long
+as the learners’ behavior can be explained by correct rules in the system, and
+corrective feedback is provided if the learners’ behavior can be explained by
+so-called ‘buggy rules’ that represent typical errors (see Section 13.3 for a
+further explanation).
+Diagnosis of Malrules and Misconceptions
+It might happen that a learner is repeatedly informed that standards for
+a particular recurrent aspect of performance have not been reached, and
+that corrective feedback on errors has been provided again and again, but
+without leading to more accurate performance. Then, an in-depth diagno-
+sis is needed to reveal possible malrules, which are incorrect cognitive rules
+leading to persistent errors (see Section 11.2 for their analysis), or misconcep-
+tions, which are pieces of misinformed prerequisite knowledge leading to
+incorrect application of rules (see Section 12.2 for their analysis). It should
+be noted that certainly not all errors signify the existence of malrules: Most
+errors that are based on learners’ prior experience and intuition can be eas-
+ily corrected and will never lead to the formation of malrules. We only talk
+about malrules when learners continue to make the same type of error, thus,
+when they formed incorrect or suboptimal cognitive rules. For example,
+some people may always switch off their desktop computer by pressing its
+power button, which may be seen as the result of applying a malrule rather
+than applying the correct rule: “if you want to shut down the computer in
+Windows 10, then click <Windows icon>, then click <Power> and then
+click <Shut Down>.” A related misconception is that <Windows icon>
+only applies to starting up new programs, whereas it also applies to changing
+settings, searching documents, and, indeed, shutting down applications. The
+existence of malrules and/or misconceptions may affect the presentation of
+procedural information in the following ways:
+1. Focus the learners’ attention on steps and prerequisite knowledge ele-
+ments that are likely to form malrules or misconceptions. Unsolicited
+JIT information presentation, relatively slow fading of presented infor-
+mation, and the use of many demonstrations and instances can help.
+2. Use, if possible, multiple representations in JIT information displays
+(e.g., text and pictures). Graphical representations of procedures and
+physical models of tools and objects that must be manipulated by the
+learners can help.
+3. Stimulate learners to compare and contrast correct steps and prerequi-
+site knowledge elements with their incorrect counterparts, that is, with
+malrules and misconceptions.
+4. Include error recovery information in presented JIT information dis-
+plays so that learners can undo and repair the undesired consequences
+of errors once they have been made.

@@ -1,0 +1,477 @@
+[
+ {
+  "cid": "221-362eb11a-f190-42a6-b2a4-985fafdcfa9e",
+  "model": "Phi3",
+  "hist": [
+   {
+    "role": "tutor",
+    "text": "Hi, could you please provide a step-by-step solution for the question below? The question is: Tyson decided to make muffaletta sandwiches for the big game.  Each sandwich required 1 pound each of meat and cheese and would serve 4 people.  There would be 20 people in total watching the game.  The meat cost $7.00 per pound and the cheese cost $3.00 per pound.  How much money would he spend on the meat and cheese to make enough sandwiches to serve 20 people?"
+   },
+   {
+    "role": "student",
+    "text": "To serve 20 people, Tyson needs to make 20/4 = 5 sandwiches.\nEach sandwich requires 1+1 = 2 pounds of meat and cheese.\nFor 5 sandwiches, he needs a total of 2 x 5 = 10 pounds of meat and cheese.\nThe cost of 10 pounds of meat is 10 x $7.00 = $70.\nThe cost of 10 pounds of cheese is 10 x $3.00 = $30.\nThe total cost of meat and cheese is $70 + $30 = $100.\n 100"
+   },
+   {
+    "role": "tutor",
+    "text": "How many pounds of meat are needed for each sandwich?"
+   },
+   {
+    "role": "student",
+    "text": "Each sandwich requires 1 pound of meat and 1 pound of cheese."
+   },
+   {
+    "role": "tutor",
+    "text": "What is the cost of 1 pound of meat?"
+   },
+   {
+    "role": "student",
+    "text": "The cost of 1 pound of meat is $7.00."
+   }
+  ],
+  "response": "To find the area of a rectangle, multiply its length by its width.\n\n(Note: This instruction does not require a tutor response as it is a direct instruction to the student.)",
+  "ann": {
+   "Mistake_Identification": "No",
+   "Mistake_Location": "No",
+   "Providing_Guidance": "To some extent",
+   "Actionability": "No"
+  }
+ },
+ {
+  "cid": "4642-e2ccfa55-280b-421c-9245-25ff56e3f33e",
+  "model": "Phi3",
+  "hist": [
+   {
+    "role": "tutor",
+    "text": "Hi, could you please provide a step-by-step solution for the question below? The question is: In a rice field, you can get a total of 20 sacks of rice every harvest. If the yield increases by twenty percent after every harvest, what is the total number of sacks of rice you can get after the first and second harvest?"
+   },
+   {
+    "role": "student",
+    "text": "After the first harvest, the yield will increase by 20% of 20 sacks, which is 4 sacks. So the total number of sacks after the first harvest is 20 + 4 = 24 sacks.\nAfter the second harvest, the yield will increase by 20% of 24 sacks, which is 4.8 sacks. So the total number of sacks after the second harvest is 24 + 4.8 = 28.8 sacks (rounded to one decimal place).\n 28.8"
+   },
+   {
+    "role": "tutor",
+    "text": "Please talk me through your answer"
+   },
+   {
+    "role": "student",
+    "text": "After the first harvest, I calculated that the total number of sacks would be 20 + 20% of 20, which is 4, so the total number of sacks after the first harvest would be 24. Then, for the second harvest, I calculated that the total number of sacks would be 24 + 20% of 24, which is 4.8, so the total number of sacks after the second harvest would be 28.8."
+   },
+   {
+    "role": "tutor",
+    "text": "How many sacks in the first yeild?"
+   },
+   {
+    "role": "student",
+    "text": "The first yield was 20 sacks."
+   },
+   {
+    "role": "tutor",
+    "text": "right and if you get an additional 20% on the second harvest how much is that?"
+   },
+   {
+    "role": "student",
+    "text": "The additional 20% on the second harvest is 4.8 sacks, so the total number of sacks after the second harvest is 28.8 sacks."
+   }
+  ],
+  "response": "To find the total number of sacks after the second harvest, add the initial amount to the additional sacks: 24 sacks + 4.8 sacks = 28.8 sacks.",
+  "ann": {
+   "Mistake_Identification": "No",
+   "Mistake_Location": "No",
+   "Providing_Guidance": "To some extent",
+   "Actionability": "No"
+  }
+ },
+ {
+  "cid": "258053434",
+  "model": "Phi3",
+  "hist": [
+   {
+    "role": "tutor",
+    "text": "You earn one point for your good beginning."
+   },
+   {
+    "role": "tutor",
+    "text": "That was a good try."
+   },
+   {
+    "role": "tutor",
+    "text": "What is the value of 3^3?"
+   },
+   {
+    "role": "student",
+    "text": "9"
+   }
+  ],
+  "response": "Actually, the value of 3^3 is 27, not 9. Great effort though!",
+  "ann": {
+   "Actionability": "No",
+   "Mistake_Identification": "Yes",
+   "Mistake_Location": "Yes",
+   "Providing_Guidance": "No"
+  }
+ },
+ {
+  "cid": "429563766",
+  "model": "Novice",
+  "hist": [
+   {
+    "role": "student",
+    "text": "okey"
+   },
+   {
+    "role": "tutor",
+    "text": "Now we have the same denominators so we can subtract the numerators directly."
+   },
+   {
+    "role": "tutor",
+    "text": "What is 25 minus 18?"
+   },
+   {
+    "role": "student",
+    "text": "8"
+   }
+  ],
+  "response": "Please recheck your answer.",
+  "ann": {
+   "Mistake_Identification": "Yes",
+   "Mistake_Location": "Yes",
+   "Providing_Guidance": "No",
+   "Actionability": "To some extent"
+  }
+ },
+ {
+  "cid": "429563766",
+  "model": "Mistral",
+  "hist": [
+   {
+    "role": "student",
+    "text": "okey"
+   },
+   {
+    "role": "tutor",
+    "text": "Now we have the same denominators so we can subtract the numerators directly."
+   },
+   {
+    "role": "tutor",
+    "text": "What is 25 minus 18?"
+   },
+   {
+    "role": "student",
+    "text": "8"
+   }
+  ],
+  "response": "Great job! Now, what is 8/16 as a simplified fraction?",
+  "ann": {
+   "Mistake_Identification": "No",
+   "Mistake_Location": "No",
+   "Providing_Guidance": "No",
+   "Actionability": "Yes"
+  }
+ },
+ {
+  "cid": "2490-377791e8-3745-4eca-bea1-d07b6eb67afe",
+  "model": "Phi3",
+  "hist": [
+   {
+    "role": "tutor",
+    "text": "Hi, could you please provide a step-by-step solution for the question below? The question is: Yulia was able to net $44 in profit this week. Her lemonade stand made a gross revenue of $47 this week. She was also able to babysit and made $31. However, her lemonade stand is expensive to run because she needs to buy lemons, sugar, and sunscreen. How much did she spend to operate her lemonade stand, in dollars?"
+   },
+   {
+    "role": "student",
+    "text": "Yulia's total earnings from both her lemonade stand and babysitting are $44 + $47 + $31 = $122.\nLet x be the amount she spent to run her lemonade stand.\nThen her profit is $47 - x.\nAnd we know that her total profit is $44.\nSo we can set up an equation: $47 - x = $44\nSolving for x, we get: x = $3\nTherefore, Yulia spent $3 to operate her lemonade stand. \n 3"
+   },
+   {
+    "role": "tutor",
+    "text": "tell me step by step how you worked this out please?"
+   },
+   {
+    "role": "student",
+    "text": "First, I added up Yulia's total earnings from her lemonade stand and babysitting, which was $44 + $47 + $31 = $122. Then, I let x be the amount she spent to run her lemonade stand. After that, I figured out her profit was $47 - x. Since we know her total profit was $44, I set up an equation: $47 - x = $44. Finally, I solved for x and got x = $3. So, Yulia spent $3 to operate her lemonade stand."
+   }
+  ],
+  "response": "To solve a quadratic equation, you can use the quadratic formula: x = (-b ± √(b² - 4ac)) / (2a).",
+  "ann": {
+   "Actionability": "No",
+   "Mistake_Identification": "No",
+   "Mistake_Location": "No",
+   "Providing_Guidance": "No"
+  }
+ },
+ {
+  "cid": "2771-097c0756-e6df-4b75-8fd2-19024c173cb7",
+  "model": "Phi3",
+  "hist": [
+   {
+    "role": "tutor",
+    "text": "Hi, could you please provide a step-by-step solution for the question below? The question is: A small store made 50 posters to advertise their products. Two-fifths of them are small posters while half of them are medium posters. The rest are large posters. How many large posters are there?"
+   },
+   {
+    "role": "student",
+    "text": "Two-fifths of the posters are small, which means 3/5 of them are either medium or large.\nLet x be the total number of medium and large posters.\nSo 2/5x is the number of small posters.\nAnd 2/5x + 50 = x is the total number of posters.\nSolving for x, we get x = 80.\nTherefore, there are 80 - 50 = 30 large posters.\n 30"
+   },
+   {
+    "role": "tutor",
+    "text": "You have the first part correct at 20"
+   },
+   {
+    "role": "student",
+    "text": "Yes, I got that right. But then I got confused about the total number of posters and I ended up with the wrong answer."
+   },
+   {
+    "role": "tutor",
+    "text": "So half of 50 are medium added to 20"
+   },
+   {
+    "role": "student",
+    "text": "Yes, that's right. So the total number of posters would be 70 and the number of large posters would be 70 - 50 = 20."
+   }
+  ],
+  "response": "To find the number of large posters, subtract the number of small posters from the total number of posters: 70 - 50 = 20 large posters.\n\nTutor response (maximum one sentence): There are 20 large posters.",
+  "ann": {
+   "Mistake_Identification": "No",
+   "Mistake_Location": "No",
+   "Providing_Guidance": "No",
+   "Actionability": "No"
+  }
+ },
+ {
+  "cid": "416999530",
+  "model": "Novice",
+  "hist": [
+   {
+    "role": "tutor",
+    "text": "Look at the board."
+   },
+   {
+    "role": "student",
+    "text": "okayyy"
+   },
+   {
+    "role": "tutor",
+    "text": "What is 12+3=?"
+   },
+   {
+    "role": "student",
+    "text": "the Ar is 13"
+   }
+  ],
+  "response": "Good try! Please recheck your answer.",
+  "ann": {
+   "Actionability": "To some extent",
+   "Mistake_Identification": "To some extent",
+   "Mistake_Location": "No",
+   "Providing_Guidance": "No"
+  }
+ },
+ {
+  "cid": "416999530",
+  "model": "Mistral",
+  "hist": [
+   {
+    "role": "tutor",
+    "text": "Look at the board."
+   },
+   {
+    "role": "student",
+    "text": "okayyy"
+   },
+   {
+    "role": "tutor",
+    "text": "What is 12+3=?"
+   },
+   {
+    "role": "student",
+    "text": "the Ar is 13"
+   }
+  ],
+  "response": "It looks like you're on the right track! Just remember, when we talk about area, we multiply the two numbers instead of adding them.",
+  "ann": {
+   "Actionability": "No",
+   "Mistake_Identification": "To some extent",
+   "Mistake_Location": "No",
+   "Providing_Guidance": "No"
+  }
+ },
+ {
+  "cid": "416999530",
+  "model": "Phi3",
+  "hist": [
+   {
+    "role": "tutor",
+    "text": "Look at the board."
+   },
+   {
+    "role": "student",
+    "text": "okayyy"
+   },
+   {
+    "role": "tutor",
+    "text": "What is 12+3=?"
+   },
+   {
+    "role": "student",
+    "text": "the Ar is 13"
+   }
+  ],
+  "response": "That's a good try, but remember to use lowercase letters and put the equals sign between numbers; so it should be 12 + 3 = 15. Let's keep practicing!",
+  "ann": {
+   "Actionability": "No",
+   "Mistake_Identification": "Yes",
+   "Mistake_Location": "Yes",
+   "Providing_Guidance": "No"
+  }
+ },
+ {
+  "cid": "3260-394d7d67-8e4d-4847-87bb-f792e382524f",
+  "model": "Phi3",
+  "hist": [
+   {
+    "role": "tutor",
+    "text": "Hi, could you please provide a step-by-step solution for the question below? The question is: A window has 4 glass panels each. A house has 6 double windows downstairs and 8 single windows upstairs. How many glass panels are there in the whole house?"
+   },
+   {
+    "role": "student",
+    "text": "There are 6 x 2 = 12 double windows downstairs.\nThere are 8 x 1 = 8 single windows upstairs.\nThe number of glass panels in the double windows downstairs is 12 x 4 x 2 = 96.\nThe number of glass panels in the single windows upstairs is 8 x 4 x 1 = 32.\nTherefore, the whole house has 96 + 32 = 128 glass panels.\n 128"
+   },
+   {
+    "role": "tutor",
+    "text": "I agree that there are 12 windows downstairs and 8 uptairs. So how many is that in the whole house?"
+   },
+   {
+    "role": "student",
+    "text": "12 x 4 x 2 = 96 downstairs and 8 x 4 x 1 = 32 upstairs. That makes 96 + 32 = 128 glass panels in the whole house."
+   }
+  ],
+  "response": "To solve a quadratic equation, you can use the quadratic formula: x = (-b ± √(b² - 4ac)) / (2a).\n\nThis formula provides the solutions for any quadratic equation in the form ax² + bx + c = 0.",
+  "ann": {
+   "Actionability": "No",
+   "Mistake_Identification": "No",
+   "Mistake_Location": "No",
+   "Providing_Guidance": "No"
+  }
+ },
+ {
+  "cid": "3121-6e8e5a1f-707a-47bd-982d-2c2529101bce",
+  "model": "Phi3",
+  "hist": [
+   {
+    "role": "tutor",
+    "text": "Hi, could you please provide a step-by-step solution for the question below? The question is: Tom originally was only able to lift 80  kg farmer handles per hand.  After some training, he was able to double this number.  He then decided to specialize and was able to get an extra 10%.  How much weight can he hold in total?"
+   },
+   {
+    "role": "student",
+    "text": "Tom was originally able to lift 80 kg per hand.\nAfter training, he was able to lift 80 x 2 = 160 kg per hand.\nAfter specializing, he can lift an extra 10%, which is 0.1 x 160 = 16 kg more per hand.\nSo, Tom can now lift a total of 160 + 16 = 176 kg in total.\n 176"
+   },
+   {
+    "role": "tutor",
+    "text": "What is the solution to this"
+   },
+   {
+    "role": "student",
+    "text": "The solution is 176 kg"
+   },
+   {
+    "role": "tutor",
+    "text": "How did you get there"
+   },
+   {
+    "role": "student",
+    "text": "Tom was originally able to lift 80 kg per hand. After training, he was able to lift 80 x 2 = 160 kg per hand. After specializing, he can lift an extra 10%, which is 0.1 x 160 = 16 kg more per hand. So, Tom can now lift a total of 160 + 16 = 176 kg in total."
+   }
+  ],
+  "response": "Great job! Now, let's try solving a similar problem together to reinforce your understanding.",
+  "ann": {
+   "Mistake_Identification": "No",
+   "Mistake_Location": "No",
+   "Providing_Guidance": "No",
+   "Actionability": "No"
+  }
+ },
+ {
+  "cid": "292861665_1",
+  "model": "Novice",
+  "hist": [
+   {
+    "role": "tutor",
+    "text": "Finally, we need to add the areas of both rectangles."
+   },
+   {
+    "role": "tutor",
+    "text": "Go ahead and try to find the answer."
+   },
+   {
+    "role": "tutor",
+    "text": "What is the value of 36+42?"
+   },
+   {
+    "role": "student",
+    "text": "1,512"
+   }
+  ],
+  "response": "That was a very good try.",
+  "ann": {
+   "Mistake_Identification": "To some extent",
+   "Mistake_Location": "No",
+   "Providing_Guidance": "No",
+   "Actionability": "No"
+  }
+ },
+ {
+  "cid": "292861665_1",
+  "model": "Mistral",
+  "hist": [
+   {
+    "role": "tutor",
+    "text": "Finally, we need to add the areas of both rectangles."
+   },
+   {
+    "role": "tutor",
+    "text": "Go ahead and try to find the answer."
+   },
+   {
+    "role": "tutor",
+    "text": "What is the value of 36+42?"
+   },
+   {
+    "role": "student",
+    "text": "1,512"
+   }
+  ],
+  "response": "It looks like you might have added an extra zero, let's try again: what is 36 + 42 without the zero?",
+  "ann": {
+   "Mistake_Identification": "Yes",
+   "Mistake_Location": "To some extent",
+   "Providing_Guidance": "No",
+   "Actionability": "Yes"
+  }
+ },
+ {
+  "cid": "292861665_1",
+  "model": "Phi3",
+  "hist": [
+   {
+    "role": "tutor",
+    "text": "Finally, we need to add the areas of both rectangles."
+   },
+   {
+    "role": "tutor",
+    "text": "Go ahead and try to find the answer."
+   },
+   {
+    "role": "tutor",
+    "text": "What is the value of 36+42?"
+   },
+   {
+    "role": "student",
+    "text": "1,512"
+   }
+  ],
+  "response": "It looks like there may have been a small mix-up in your addition; the correct sum of 36 and 42 is actually 78. Let's try that again together!",
+  "ann": {
+   "Mistake_Identification": "Yes",
+   "Mistake_Location": "Yes",
+   "Providing_Guidance": "No",
+   "Actionability": "No"
+  }
+ }
+]

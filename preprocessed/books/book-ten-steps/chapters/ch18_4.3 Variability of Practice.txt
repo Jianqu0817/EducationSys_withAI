@@ -1,0 +1,120 @@
+64  Step 1: Design Learning Tasks
+environment (e.g., satellite image processing, robotic surgery). For such tasks,
+high-fidelity simulation using virtual reality with advanced input-output
+facilities (e.g., VR helmets, data gloves) and complex software models run-
+ning in the background may help limit the gap between the real world and
+simulations of it.
+4.3 Variability of Practice
+As stated, learning tasks are based on real-life tasks and may be performed
+in a simulated or real task environment. Whatever and wherever tasks are
+carried out, they should always facilitate a process known as inductive learn-
+ing, where learners construct general cognitive schemas of how to approach
+problems in the domain and of how the domain is organized based on their
+concrete experiences offered by the tasks (see Box 4.1). This process may
+be further stimulated by the use of a varied set of learning tasks differing
+from each other on all dimensions on which tasks in the real world also
+differ from each other. In other words, the learning tasks in an educational
+program must be representative for all possible real-life tasks a learner may
+encounter in the real world after completing the program. The use of a var-
+ied set of tasks is probably the most commonly recommended method for
+enhancing transfer of learning (Corbalan, Kester, & van Merriënboer, 2011).
+Box 4.1  Induction and Learning Tasks
+Well-designed learning tasks offer learners concrete experiences for
+constructing new cognitive schemas and modifying existing ones in
+memory. Inductive learning or ‘learning by doing’ is at the heart of
+complex learning and refers both to generalization and discrimination:
+Generalization
+When learners generalize or abstract away from concrete experiences,
+they construct schemas that leave out the details so that they apply to
+a wider range of events or to less tangible events. A more general or
+abstract schema may be constructed if a set of successful solutions has
+been created for a class of related learning tasks or problems. Then,
+the schema describes the common features of successful solutions. For
+instance, a child may find out that 2 + 3 and 3 + 2 both add up to 5. One
+simple schema or principle that might be induced here is ‘if you add two
+digits, the sequence in which you add them is of no consequence for the
+outcome’; the law of commutativity. Another, even more general schema
+that might be induced is ‘if you add a list of digits, the sequence in which
+you add the digits is of no consequence for the outcome.’
+
+Step 1: Design Learning Tasks  65
+Discrimination
+In a sense, discrimination is the opposite of generalization. Suppose the
+child makes the overgeneralization ‘if you perform a computational
+operation on two digits, the performance sequence is of no conse-
+quence for the outcome’. In this case, discrimination is necessary to
+arrive at a more effective schema. Such a schema may be constructed
+if a set of failed solutions is created for a class of related problems.
+Then, particular conditions may be added to the schema and restrict
+its range of use. For instance, if the child finds out that 9 − 4 = 5 but
+4 − 9 = −5 (minus 5), the more specific schema or principle induced
+is ‘if you perform a computational operation on two digits, and this
+operation is not subtraction (added condition), the sequence in which
+you perform it is of no consequence for the outcomes.’ While this
+schema is still an overgeneralization (i.e., it is true for multiplication
+but not for division), discrimination has made it more effective than
+the original schema.
+Mindful Abstraction
+Inductive learning is typically a strategic and controlled cognitive
+process, requiring conscious processing from the learner to generate
+plausible alternative conceptualizations and/or solution paths when
+faced with novel or unfamiliar tasks or task situations. While mind-
+ful abstraction may be based on one single learning task, it is greatly
+facilitated by the use of a number of learning tasks differing from each
+other on those dimensions that also differ in the real world. Such vari-
+ability of practice is expected to encourage inductive processing because
+it increases the chances that similar features can be identified and that
+relevant features can be distinguished from irrelevant ones. Mindful
+abstraction can be learned and includes processes such as comparing
+and contrasting information, searching for analogical knowledge, ana-
+lyzing new information in its parts or kinds, and so on. These domain-
+general skills are the key for effective schema construction, and for
+some target groups it may be necessary to explicitly teach self-study
+skills and learning strategies.
+Implicit Learning
+Some tasks lacking clear decision algorithms involve integrating large
+amounts of information. In this case, implicit learning is sometimes
+more effective than mindful abstraction to induce the construction of
+cognitive schemas. Implicit learning is more or less unconscious and
+
+66  Step 1: Design Learning Tasks
+One may ensure that learning tasks differ from each other on dimensions
+such as the conditions under which the task is performed (e.g., a literature-
+search task that is time constrained, as is the case when a research proposal
+is nearing its deadline, or not, as is the case when there is no deadline), the
+way of presenting the task (e.g., a literature-search task based upon a written
+request or a personal visit by the client), the saliency of defining character-
+istics (e.g., a literature-search task that must deliver specific outcomes or an
+open task), and the familiarity of the task (e.g., a literature-search task in a
+familiar domain or a domain foreign to the learner). Furthermore, one must
+ensure that learning tasks differ from each other on both surface features and
+structural features:
+•
+Tasks that differ from each other on surface features may look different
+from each other but can nevertheless be performed in the same way. For
+example, a medical student who must learn to diagnose disease X will
+best practice diagnosing this particular disease with different patients—
+for example, patients with different socio-economic and cultural back-
+grounds, male and female patients, and so forth.
+•
+Tasks that differ from each other on structural features may look similar
+to each other but need nevertheless be performed in different ways.
+For example, a medical student who must learn to distinguish disease
+X from disease Y would best practice diagnosing these diseases by com-
+paring and contrasting different patients that have either disease X or
+disease Y (Kok et al., 2013, 2015).
+occurs when learners work on learning tasks that confront them with
+a wide range of positive and negative examples. For example, if air traf-
+fic controllers must learn to recognize dangerous air traffic situations
+on a radar screen, one may confront them with thousands of exam-
+ples of dangerous and safe situations and ask them to categorize those
+­situations as ‘dangerous’ or ‘safe’ as quickly as possible. They are—in
+this way—trained to distinguish between these situations in a split
+second without the need to articulate the schema that allows them to
+make the distinction.
+Further Reading
+Holland, J. H., Holyoak, K. J., Nisbett, R. E., & Thagard, P. R. (Eds.).
+(1989). Induction: Processes of inference, learning, and discovery. Cam-
+bridge, MA: MIT Press.
+Reber, A. S. (1996). Implicit learning and tacit knowledge: An essay on the
+cognitive unconscious. Oxford, UK: Oxford University Press.

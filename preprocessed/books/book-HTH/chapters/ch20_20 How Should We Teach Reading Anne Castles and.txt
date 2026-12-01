@@ -1,0 +1,564 @@
+20    How Should we Teach Reading?
+217
+DOI: 10.4324/9781003228165-24
+HOW SHOULD WE
+TEACH READING?
+ANNE CASTLES AND COLLEAGUES ON THE SCIENCE OF READING
+P
+H
+O
+N
+I
+C
+S
+CONTENT
+VOCAB
+ORAL
+VOCAB
+20
+
+218
+4
+Pedagogical Content Knowledge
+20
+HOW SHOULD WE
+TEACH READING?
+ARTICLE
+Ending the Reading Wars: Reading Acquisition From Nov­
+ice to Expert1
+QUOTE “Learning to read transforms lives.”2
+Why You Should Read This Article
+Imagine you are learning to drive a car. You meet your instructor who
+shows your all the pedals, the gearstick, the safety features and all the
+buttons and dials on the dashboard. He then shows your how to turn the
+key in the ignition to switch the engine on and then turns to you with
+a knowing smile and says “ok, away you go”. Not only is this a bad way
+to learn how to drive but it would also be very dangerous. Yet similar
+approaches are often used with young children when they’re faced with
+learning possibly the most important thing they’ll ever learn in their
+lives: how to read. This also illustrates a dominant theme in this book,
+namely that the relationship between teaching and learning is often a
+confusing one where you often have to do the opposite of what seems
+necessary in the early stages and where the biggest error is to confuse the
+outcome with the method: a pedagogical philosophy or desired outcome
+is not always a good basis for designing instruction for that outcome.
+In other words, the aim of learning to drive a car is to be able to drive on
+your own with no support but as a means of teaching someone to drive,
+that approach would be disastrous. In the early stages of learning to drive
+a car you need clear and explicit instruction, careful scaffolding and
+close monitoring of progress. Sadly, similar approaches have been used
+to teach young children to read despite strong evidence to the contrary
+resulting in decades of fierce debate on how to teach reading.
+1
+
+CASTLES, A., RASTLE, K., & NATION, K. (2018). ENDING THE READING WARS: READING ACQUISITION
+FROM NOVICE TO EXPERT. PSYCHOLOGICAL SCIENCE IN THE PUBLIC INTEREST, 19(1), 5–51. REPRINTED
+BY PERMISSION OF SAGE PUBLICATIONS.
+2
+IBID., P. 5.
+A philosophy is not
+a pedagogy
+
+219
+20    How Should we Teach Reading?
+Broadly speaking the “reading wars” are a long running series of
+skirmishes between two schools of thought: those who favour a “whole-
+language” approach in the teaching of early reading where children
+discover meaning through an immersion in reading and being read
+to with a focus on whole words as opposed to the more mechanistic
+approach of phonics-based instruction where children are explicitly
+taught the relationships between letters and sounds. This article by Anne
+Castles et al. seeks to end those wars by presenting the overwhelming
+body of evidence which favours the latter.
+Abstract of the Article
+There is intense public interest in questions surrounding how
+children learn to read and how they can best be taught. Research in
+psychological science has provided answers to many of these questions
+but, somewhat surprisingly, this research has been slow to make inroads
+into educational policy and practice. Instead, the field has been plagued
+by decades of “reading wars”. Even now, there remains a wide gap
+between the state of research knowledge about learning to read and the
+state of public understanding. The aim of this article is to fill this gap.
+We present a comprehensive tutorial review of the science of learning to
+read, spanning from children’s earliest alphabetic skills through to the
+fluent word recognition and skilled text comprehension characteristic
+of expert readers. We explain why phonics instruction is so central to
+learning in a writing system such as English. But we also move beyond
+phonics, reviewing research on what else children need to learn to
+become expert readers and considering how this might be translated
+into effective classroom practice. We call for an end to the reading wars
+and recommend an agenda for instruction and research in reading
+acquisition that is balanced, developmentally informed, and based on a
+deep understanding of how language and writing systems work.
+The Article
+The reading wars have a long and chequered history. They go back more
+than 200 years when Horace Mann (Secretary of the Massachusetts
+Board of Education) took great issue with the teaching of letter-sound
+correspondences referring to letters as “skeleton-shaped, bloodless,
+ghostly apparitions” and claiming “It is no wonder that the children look
+and feel so death-like, when compelled to face them” (Adams, 1990, p. 22).
+Not much has changed since then but this article seeks to synthesise the
+most reliable research available in the hope of providing clarity.
+Despite the years of confusion, over many years the tide has slowly
+turned towards approaches favouring a phonics approach, in which the
+Whole language vs
+phonics
+
+220
+4
+Pedagogical Content Knowledge
+sounds that letters make are taught explicitly, over a whole-language
+approach, which “emphasizes the child’s discovery of meaning through
+experiences in a literacy-rich environment” (p. 5). Despite this, there still
+exist many misconceptions in early reading instruction due to gaps in
+teacher knowledge and patchy teacher training.
+As we illustrated in our first book in Chapter 2 (evolutionary
+psychology), most children learn to understand spoken language and
+speak it themselves with relative ease. Indeed, as Pinker (2009) puts it,
+“there is almost no way to prevent it from happening, short of raising a
+child in a barrel” (p. 29). However, learning to read and write is a different
+story. Most children have a relatively complex understanding of the
+meanings of many words at a relatively early age but the challenge of
+reading is to “learn to associate arbitrary visual symbols – patterns of
+lines, curves, and dots – with those meanings” (p. 8).
+Although there have been many reviews showing the strength of
+phonics instruction, there have been little in showing why it works. To
+that end the authors claim that once we understand how and why the
+reading and writing system works, it becomes obvious that phonics
+should be used in the early stages of instruction. Secondly, there has not
+been a discussion in the public domain which examines the fact that even
+if children can decode letters and words, their domain specific knowledge
+can limit their understanding and internal construction of meaning
+which is the ultimate point of literacy. Literacy isn’t simply the recognition
+of letter/sound relationships. In order to be confident successful readers,
+“children need to learn to recognize words and compute their meanings
+rapidly without having to engage in translation back to sounds” (p. 6).
+The aforementioned “wars” are often characterised by discussions
+around pedagogical philosophy, over how children can best learn to
+link the written word to oral language. However, a crucial point is that
+“the most appropriate way to learn this mapping is governed not by
+pedagogical philosophy but by the nature of the writing system the
+child needs to learn” (p. 9). In other words, when we learn what reading
+actually is through the alphabetic systems that are used, we are in a better
+place to consider what approaches work best.
+Literacy is more than
+decoding letters and
+words
+WHAT IS READING?
+The authors define the goal of reading quite simply as “to
+understand what has been read” (p. 7). To illustrate this, consider
+the following two sentences:
+“Denise was stuck in a jam. She was worried what her boss would say ”.
+(Continued)
+
+221
+20    How Should we Teach Reading?
+Learning to Read
+Alphabetic systems function primarily through the phonemes of the
+language (sounds) being represented by letters or groups of letters
+(graphemes; e.g., b → /b/, ph → /f/). The decoding of this relationship
+determines the child’s ability to make meaning of what they’re reading.
+In the English alphabetic system this is complicated by the relative
+orthographic depth of the system, in other words the extent to which the
+letters are consistent in their meaning. For example, the letter-pairing gh
+in the word ghost makes one sound whereas gh in the word rough makes a
+completely different sound. Another example is the fact that vowel sound
+in wash appears unusual compared with cash, stash, and dash.
+Why is it so important to crack the alphabetic code? Wouldn’t it be
+better for children to learn whole words instead? Castle et al. cite several
+studies on preliterate children with exactly this aim. The results were
+clear:
+Children who knew no letter names were taught to read aloud pairs
+of written words, such as fat and bat. Subsequently, they were chal­
+lenged with a transfer task in which they were shown, for instance,
+the written word fun and then asked whether the word was “fun” or
+“bun”. The results were clear: Across more than 80 preschool chil­
+dren who participated in the various experiments, virtually none
+(Continued)
+Firstly, the student needs to comprehend the individual
+words. This means they need to distinguish the word jam from
+similar words such as ham or jar. Then they need to find a way
+of understanding unfamiliar words such as Denise or words in
+an unusual form such as worried. But comprehension does not
+mean merely decoding words. They need to understand the
+underlying meaning of these words. So the word jam here needs
+to be understood in the context of traffic as opposed to the
+context of a fruit preserve and that she and her need to be
+understood as relating to Denise in the first sentence.
+Furthermore, these two sentences demonstrate the
+fundamental requirement of background knowledge. Integrating
+this new information with existing knowledge places a strain on
+working memory especially if there’s no existing knowledge with
+which to integrate it. Knowing what to focus on and what to
+ignore is a largely automatic process for the expert reader but
+for the novice reader it can quickly result in a feeling of being
+overwhelmed.
+The importance
+of background
+knowledge
+
+222
+4
+Pedagogical Content Knowledge
+succeeded on the transfer task. When left to their own devices, the
+children showed no evidence of inducing the alphabetic principle.
+(p. 10)
+A follow up study was done and which showed that reliable success
+on the transfer task was achieved “only when children were trained
+such that they could (a) segment phonemes in spoken words and
+identify their initial phonemes and (b) recognize the graphic symbols
+that corresponded to the key sounds in the transfer task” (p. 10). The
+authors show that these findings are corroborated with a wide body
+of research. What this clearly shows is that learning the relationship
+between letters and sounds and thus being able to make meaning of the
+written word is a skill which doesn’t come naturally to children and must
+be taught explicitly. As the authors demonstrate, the evidence for the
+effectiveness of phonics instruction is “extensive and has been surveyed
+comprehensively elsewhere” (p. 12) but despite this there’s a widespread
+misunderstanding in the wider public domain. Some of these myths can
+be seen in Table 20.1.
+Box 2. Some Myths About Phonics Instruction
+Myth
+Evidence
+References
+1. Phonics
+the aim of phonics instruction is to
+castles et al.
+teaches
+equip children with the skills to sound
+(2009)
+children to read
+out words independently. nonwords
+nonwords
+are primarily used not for teaching
+but for assessment, to index children’s
+phonic skills independently of their
+word knowledge. an analogy would
+be measuring heart rate to assess
+cardiovascular fitness: we don’t train the
+heart to beat more slowly, but we assess
+this function to measure how effective a
+fitness training programme has been.
+2. Phonics
+at a basic level, phonics supports
+Perfetti & Hart
+interferes
+comprehension by allowing the child to
+(2002)
+with reading
+align an unfamiliar printed word with a
+ehri et al. (2001)
+comprehension
+familiar word in oral vocabulary. Phonics
+also supports the development of fluent
+word reading ability, which in turn frees
+up the child’s mental resources to focus
+on the meaning of a text. ehri et al.’s
+(2001) meta-analysis found that children
+taught by a systematic phonics method
+made gains in text comprehension as
+well as in word reading and spelling.
+TABLE 20.1
+SOME MYTHS
+ABOUT PHONICS
+INSTRUCTION
+(CASTLES ET AL.
+P. 15, REPRINTED
+BY PERMISSION
+OF SAGE
+PUBLICATIONS)
+
+223
+20    How Should we Teach Reading?
+2. Phonics
+it is true that the english writing
+Share (1995)
+interferes
+system is complex, and many words
+with reading
+violate typical letter-sound mappings.
+comprehension
+However, learning phonics will still take
+a child a long way. More than 80% of
+monosyllabic words are completely
+regular and, for those that are not, a
+“partial decoding” will often bring a
+child close to the correct pronunciation,
+which can then be refined using oral
+vocabulary knowledge.
+4. Phonics is
+Phonics instruction is often portrayed
+Kirsch et al.
+boring for
+as robotic and mechanical, but this is
+(2002)
+children and
+at odds with the array of engaging and
+anderson et al.
+turns them off
+enjoyable structured phonics programs
+(1988)
+reading
+currently available. and, through its
+Mcarthur &
+positive effects on reading attainment,
+castles (2017)
+phonics instruction is associated with
+greater motivation to read, more
+extensive reading for pleasure, and
+higher academic self-esteem.
+Once children can crack the alphabetic code, they gain expertise and
+become fluent in word reading skills where they’re able to decipher
+a wide range of words by sight alone, a process the authors term
+orthographic learning. From here, they’re able to leverage their knowledge
+to not only become independent readers but to even self-teach.
+Essentially, they improve and refine their knowledge of spelling through
+every encounter with words. For example, we all have words that we’re
+unsure about or frequently get wrong, but repeated exposure to that word
+can affect a kind of self-correcting mechanism where the expert reader
+sees the word in its correct form as distinct from their incorrect version
+of it.
+Developing readers will also use a combination of reading words
+on sight blended with slowing down and using alphabetic decoding
+with new or unfamiliar words. This is experienced even by adults
+when encountering novel printed words for example, biotope, macabre,
+or unapologetic. An important part of becoming a skilled reader is
+lexical quality where the reader has store of mental representation of
+words which is flexible and accurate which in turn, frees up precious
+cognitive bandwidth for comprehension. This means the reader can
+focus on the deeper meaning and underlying structure of what they’re
+reading.
+The authors also claim that there’s a need for explicit morphological
+instruction (the shape and form of words including prefixes and suffixes)
+The importance
+of cracking the
+alphabetic code
+
+224
+4
+Pedagogical Content Knowledge
+because of the importance of relating word forms to their meanings
+however there’s a gap in teachers’ knowledge in this area. One reason
+which may account for this is that a significant number of English
+teachers have a degree in English literature not language.
+THE MATTHEW EFFECT AND MOTIVATION
+ANDERSON ET AL. (1988) studying out of school reading
+found that “those at the 10th percentile of time spent reading were
+estimated to be exposed to approximately 60,000 words per year;
+those at the 50th percentile, 900,000 words; and those at the 90th
+percentile, more than 4 million words” (p. 27). This is an example
+of the Matthew Effect; rich get richer and the poor get poorer. This
+comes from the parable of the talents in the bible:
+“For to everyone who has, more will be given, and he will have abun­
+dance; but from him who does not have, even what he has will be
+taken away”.3
+This is particularly evident in education and very prominently in
+levels of literacy where a large gap can appear between children in
+a relatively short space of time.
+On top of this problem is motivation. This is a multifaceted
+problem, but possibly most important and easiest to solve is the
+intrinsic link between the desire to read and reading ability itself. If
+you’re good at something then you’re more likely to engage in that
+activity than if the activity is a slog with little reward. In that sense,
+the authors stress that the question of how to motivate children to
+read should be closely aligned with how to teach them to read.
+Citing Gough and his colleagues (Gough & Tunmer, 1986), Castles
+et al. note that the “Simple View of Reading” claims that reading
+comprehension is the product of two sets of interlinked skills: decoding
+and linguistic comprehension. In other words, being able to understand
+letters and words is useless if you don’t know what they mean. For
+example, give any well-read adult the front page of a newspaper and
+they’ll be able to read it in the sense that they can decode the printed
+words and assimilate what they read into their own general knowledge
+about a range of topics. But give them a textbook on quantum physics
+and they might be able to read it but probably not understand it.
+Decoding is a key limitation of the novice reader who is learning words
+3
+NEW KING JAMES BIBLE, MATTHEW 25:29.
+Matthew effect
+The simple view of
+reading
+
+225
+20    How Should we Teach Reading?
+like cat and hat but as children become expert readers their ability to
+comprehend texts becomes constrained by their broader background
+knowledge of the topic they are reading about: “Even if a word is known
+by a child, it might be known less well or in a way that is less connected
+to other words, relative to the connections that other children might
+form” (p. 30).
+Linguistic
+Comprehension
+Linguistic
+Comprehension
+Decoding
+Decoding
+Good
+Poor
+Good
+Poor
+FIGURE 20.2
+THE SIMPLE VIEW
+OF READING
+(CASTLES ET AL.
+P. 27, REPRINTED
+BY PERMISSION
+OF SAGE
+PUBLICATIONS).
+When people construct meaning from reading a text, they don’t store
+what they have read verbatim but rather form a situation model which
+grows dynamically as they read and make mental connections to things
+not explicitly stated in what has been written. Where there are holes in
+knowledge of a particular topic, misunderstanding and misconception
+can occur. As Perfetti (1994) states, “there is room for lots of things to go
+wrong when comprehension fails” (p. 885).
+Furthermore, rich vocabulary knowledge is not enough to understand
+a text. For example, the meanings of many idioms such as “kick the
+bucket” or “break the ice” are not understood merely by knowledge of
+the individual words but depend on relevant background knowledge: “As
+with vocabulary, the availability of background knowledge in long-term
+memory allows relevant knowledge to be activated as the situation model
+builds during reading” (p. 30). Here, while the authors stress that written
+language differs from spoken language with individual complexities and
+subtleties in both forms, the importance of oral language is highlighted
+as “in skilled readers, the correlation between listening comprehension
+and reading comprehension is almost perfect” (p. 34).
+Relevant background
+knowledge
+
+226
+4
+Pedagogical Content Knowledge
+The core claim made in this article is that the writing system matters
+(p. 7). Once that’s understood it then becomes clear what the more
+effective way is to help children become independent readers and thus be
+introduced to the wondrous worlds that the printed word can offer them.
+The focus on a whole language approach is not supported by the wider
+body of evidence surveyed here. As the authors illustrate:
+If instruction instead focused on teaching children to associate
+printed words with their meanings directly, then learning to read
+would require memorization of tens of thousands of individual
+printed words. Thus, systematic phonics instruction should be
+viewed as a natural and logical consequence of the manner in which
+alphabetic writing systems represent spoken language. (p. 12)
+Conclusions
+A central point made in this article is that on the balance of evidence,
+the reading wars should be over by now. Those who don’t accept the
+importance of phonics instruction don’t understand why phonics works
+for alphabetic systems. Secondly there are many myths about phonics
+such as the notion that it’s the only game in town which of course it’s not.
+The authors further note that while explicit vocabulary instruction
+works when children are tested on passages containing the taught words
+but appears not to transfer to standardised assessments of reading
+comprehension. This points to the importance of teaching “content-
+relevant vocabulary before children are expected to use that vocabulary
+to learn from text” (p. 36). This is illustrated by the number of words
+that are highly context dependent. Take the word mean which can well,
+mean several different things depending on the situation. For example
+the word set can be used in over 400 different senses! Also teaching a
+particular kind vocabulary is important such as Tier 2 words, described by
+Beck et al. (2013) which crop up more often than others such as important,
+fascinate, or explore.
+So helping children to establish flexible and durable situation
+models in their long term memory through explicit instruction and oral
+discussion appears to have a strong evidence base but what about the
+training of working memory? The answer is no. As the authors point out:
+“Simons et al. (2016) provided an extensive review of cognitive training
+programs in this journal and found little evidence that such training
+affects everyday cognitive performance, including reading” (p. 37).
+Additionally, the importance of oral language cannot be overstated.
+A rich dialogic environment where children are exposed to new and
+novel talk and given opportunity to voice their own ideas is crucial: “Even
+Tier 2 words are less
+complex but more
+common
+
+227
+20    How Should we Teach Reading?
+before children can read, interventions that target oral language lead to
+improvements in reading comprehension” (p. 38).
+Castles, Rastle, and Nation stress in their article that there have
+been many misconceptions about phonics which miscast it as merely
+the teaching of sounds (and often nonsense sounds) but the authors
+show that a more holistic approach is the key to success stressing the
+importance of oral language skills alongside the explicit instruction
+of letter-sound relationships. Lastly the importance of background
+knowledge is stressed, after all there is little point in learning to decode
+letters and words if you don’t know what they mean.
+Takeaways
+
+Q Just because we learn to talk naturally, doesn’t mean we learn to read
+naturally.
+
+Q The writing system matters.
+
+Q The explicit teaching of letter-sound correspondences is a powerful
+way of creating readers.
+
+Q Whole word approaches are not supported by the wider body of
+evidence.
+
+Q Explicit vocabulary instruction does not always lead to comprehension
+
+Q Oral language instruction is an important part of comprehension.
+References
+ADAMS, M. J. (1990). BEGINNING TO READ: THINKING AND LEARNING ABOUT PRINT. MIT PRESS.
+ANDERSON, R. C., WILSON, P. T., & FIELDING, L. G. (1988). GROWTH IN READING AND HOW
+CHILDREN SPEND THEIR TIME OUTSIDE OF SCHOOL. READING RESEARCH QUARTERLY, 23, 285–303.
+BECK, I. L., MCKEOWN, M. G., & KUCAN, L. (2013). BRINGING WORDS TO LIFE: ROBUST
+VOCABULARY INSTRUCTION. NEW YORK, NY: THE GUILFORD PRESS.
+CASTLES, A., COLTHEART, M., WILSON, K., VALPIED, J., & WEDGWOOD, J. (2009).
+THE GENESIS OF READING ABILITY: WHAT HELPS CHILDREN LEARN LETTER–SOUND
+CORRESPONDENCES? JOURNAL OF EXPERIMENTAL CHILD PSYCHOLOGY, 104, 68–88
+CASTLES, A., RASTLE, K., & NATION, K. (2018). ENDING THE READING WARS: READING
+ACQUISITION FROM NOVICE TO EXPERT. PSYCHOLOGICAL SCIENCE IN THE PUBLIC INTEREST, 19(1), 551.
+AVAILABLE VIA HTTPS://DOI.ORG/10.1177/1529100618772271
+EHRI, L. C., NUNES, S. R., WILLOWS, D. M., SCHUSTER, B. V., YAGHOUB-ZADEH, Z., &
+SHANAHAN, T. (2001). SYSTEMATIC PHONICS INSTRUCTION HELPS STUDENTS LEARN TO READ:
+EVIDENCE FROM THE NATIONAL READING PANEL’S META-ANALYSIS. READING, 36, 250–287.
+GOUGH, P., & TUNMER, W. (1986). DECODING, READING, AND READING DISABILITY. REMEDIAL
+AND SPECIAL EDUCATION, 7, 6–10.
+KIRSCH, I., DE JONG, J., LAFONTAINE, D., MCQUEEN, J., MENDELOVITS, J., &
+MONSEUR, C. (2002). READING FOR CHANGE PERFORMANCE AND ENGAGEMENT ACROSS
+COUNTRIES. RESULTS FROM PISA 2000. ORGANISATION FOR ECONOMIC CO-OPERATION
+AND DEVELOPMENT. AVAILABLE VIA HTTPS://WWW.OECD.ORG/EDU/SCHOOL/
+PROGRAMMEFORINTERNATIONALSTUDENTASSESSMENTPISA/33690904.PDF.
+MCARTHUR, G., & CASTLES, A. (2017). HELPING CHILDREN WITH READING DIFFICULTIES:
+SOME THINGS WE HAVE LEARNED SO FAR. NPJ SCIENCE OF LEARNING, 2(1), ARTICLE 7.
+PERFETTI, C. A. (1994). PSYCHOLINGUISTICS AND READING ABILITY. IN M. A. GERNSBACHER (ED.),
+HANDBOOK OF PSYCHOLINGUISTICS (PP. 849–894). ACADEMIC PRESS.
+
+228
+4
+Pedagogical Content Knowledge
+PERFETTI, C. A., & HART, L. (2002). THE LEXICAL QUALITY HYPOTHESIS. IN L. VERHOEVEN, C.
+ELBR, & P. REITSMA (EDS.), PRECURSORS OF FUNCTIONAL LITERACY (PP. 189–212). JOHN BENJAMINS.
+PINKER, S. (2009). LANGUAGE LEARNABILITY AND LANGUAGE DEVELOPMENT. HARVARD UNIVERSITY
+PRESS.
+SHARE, D. L. (1995). PHONOLOGICAL RECODING AND SELF-TEACHING: SINE QUA NON OF
+READING ACQUISITION. COGNITION, 55, 151–218.
+SIMONS, D. J., BOOT, W. R., CHARNESS, N., GATHERCOLE, S. E., CHABRIS, C. F.,
+HAMBRICK, D. Z., STINE-MORROW, E. A. L. (2016). DO “BRAIN TRAINING” PROGRAMS WORK?
+PSYCHOLOGICAL SCIENCE IN THE PUBLIC INTEREST, 17, 103–186.
+Suggested Readings and Links
+CLARKE, P. J., TRUELOVE, E., HULME, C., & SNOWLING, M. J. (2013).
+DEVELOPING READING COMPREHENSION. WEST SUSSEX, ENGLAND: WILEY.
+DEHAENE, S. (2009). READING IN THE BRAIN. NEW YORK, NY: PENGUIN
+VIKING.
+MOATS, L. C. (2010). SPEECH TO PRINT: LANGUAGE ESSENTIALS FOR
+TEACHERS. BALTIMORE, MD:
+SEIDENBERG, M. (2017). LANGUAGE AT THE SPEED OF SIGHT: HOW WE
+READ, WHY SO MANY CAN’T, AND WHAT CAN BE DONE ABOUT IT. NEW
+YORK, NY: BASIC BOOKS.
+STUART, M., & STAINTHORP, R. (2015). READING DEVELOPMENT AND
+TEACHING. THOUSAND OAKS, CA: SAGE.
+WILLINGHAM, D. (2017). THE READING MIND: A COGNITIVE APPROACH TO
+UNDERSTANDING HOW THE MIND READS. SAN FRANCISCO, CA: JOSSEY-BASS.
+INTERVIEW WITH THE AUTHORS:
+WWW.SEEHEARSPEAKPODCAST.COM/EPISODE-1/
+EPISODE-1-THE-READING-WARS-WITH-ANNE-CASTLES-AND-KATE-NATION
+BLOG BY PAUL KIRSCHNER AND MIRJAM NEELEN: ARE
+COMPREHENSIVE READING ASSESSMENTS UNFAIR?
+ NO
+COMPREHENSION WITHOUT PRIOR KNOWLEDGE
+AVAILABLE VIA HTTPS://TINYURL.COM/X22AY9HW

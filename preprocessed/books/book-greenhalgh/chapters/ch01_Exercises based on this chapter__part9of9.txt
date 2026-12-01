@@ -1,0 +1,372 @@
+when they think their practice is being
+judged by others
+Direct observation or video recording of
+consultations; use of simulated patients;
+systematic analysis of medical records
+Health-­related
+lifestyle
+What proportion of people
+in smoking cessation
+studies quit successfully?
+The proportion of true quitters is less than
+the proportion who say they have quit.
+A similar pattern is seen in studies of
+dietary choices, exercise and other
+lifestyle factors
+‘Gold standard’ diagnostic test (in this example,
+urinary or salivary cotinine)
+Needs
+assessment in
+‘special
+needs’ groups
+What are the unmet needs
+of refugees and asylum
+seekers for health and
+social care services?
+A questionnaire is likely to reflect the
+preconceptions of researchers (e.g. it
+may take existing services and/or the
+needs of more ‘visible’ groups as its
+starting point) and fail to tap into
+important areas of need
+Range of exploratory qualitative methods designed
+to build up a ‘rich picture’ of the problem (e.g.
+semi-­structured interviews of users, health
+professionals and the voluntary sector); focus
+groups; in-­depth studies of critical events
+0005843989.indd 197
+10/15/2024 8:52:21 AM
+ Downloaded from https://onlinelibrary.wiley.com/doi/ by ibrahim ragab - Oregon Health & Science Univer , Wiley Online Library on [27/11/2024]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+198  How to read a paper
+Chapter 13
+There are many advantages to researchers of using a previously validated
+and published questionnaire. The research team will save time and resources;
+they will be able to compare their own findings with those from other stud-
+ies; they need only give outline details of the instrument when they write up
+their work; and they will not need to have gone through a thorough valida-
+tion process for the instrument. Sadly, inexperienced researchers (most typi-
+cally, students doing a dissertation) tend to forget to look thoroughly in the
+literature for a suitable ‘off the peg’ instrument, and such individuals often do
+not know about formal validation techniques (see below). Even though most
+such studies will be rejected by journal editors, a worrying proportion find
+their way into the literature.
+Increasingly, health services research uses standard ‘off the peg’ question-
+naires designed explicitly for producing data that can be compared across
+studies. For example, clinical trials routinely include standard instruments to
+measure patients’ knowledge about a disease  [11], satisfaction with ser-
+vices [12] or health-­related quality of life [13,14]. The validity of this approach
+depends crucially on whether the type and range of closed responses (i.e. the
+list of possible answers that people are asked to select from) reflects the full
+range of perceptions and feelings that people in all the different potential
+sampling frames might actually hold.
+Question two: Was the questionnaire used in the study valid and reliable?
+A valid questionnaire measures what it claims to measure. In reality, many
+fail to do this. For example, a self-­completion questionnaire that seeks to
+measure people’s food intake may be invalid, because in reality it measures
+what they say they have eaten, not what they have actually eaten  [15].
+Similarly, questionnaires asking patients how well they adhere to application-­
+based digital interventions have been shown to differ significantly from their
+actual level of adherence  [16]. An old study showed that doctors’ self-­
+reported adherence to guidelines is similarly inflated compared with their
+actual adherence [17]. Note that an instrument developed in a different time,
+country or cultural context may not be a valid measure in the group you are
+studying. Here’s a quirky example. The item ‘I often attend gay parties’ was a
+valid measure of a person’s self-­assessed propensity to attend fun parties in
+the UK in the 1950s but the wording has a very different connotation
+today [1]!
+Reliable questionnaires yield consistent results from repeated samples
+and different researchers over time [9,10]. Differences in the results obtained
+from a reliable questionnaire come from differences between participants
+and not from inconsistencies in how the items are understood or how
+different observers interpret the responses. A standardised questionnaire is
+one that is written and administered in a strictly set manner, so all
+
+Papers that report questionnaire research  199
+Chapter 13
+participants are asked precisely the same questions in an identical format
+and responses recorded in a uniform manner. Standardising a measure
+increases its reliability. If you participated in the UK Census (General
+Household Survey) in 2021, you may remember being asked a rather
+mechanical set of questions. This is because the interviewer had been trained
+to administer the instrument in a highly standardised way, so as to increase
+reliability. It’s often difficult to ascertain from a published paper how hard
+the researchers tried to achieve standardisation, but they may have quoted
+inter-­rater reliability figures.
+Question three: What did the questionnaire look like and was this appropriate
+for the target population?
+When we say ‘what did it look like?’ we’re talking about two things –­ form
+and content. Form concerns issues such as how many pages was it, was it
+visually appealing (or off-­putting), how long did it take to fill in, the termi-
+nology used, and so on. These are not minor issues! A questionnaire that
+goes on for 30 pages, includes reams of scientific jargon and contains ques-
+tions that a respondent might find offensive, will not be properly filled in –­
+and hence the results of a survey will be meaningless  [2]. Many
+questionnaires these days are online, so there are additional design issues to
+consider (such as whether and how to indicate how far towards completion
+the respondent has got). Vera Toepoel has written a great book on online
+survey design [18].
+Content is about the actual items. Did the questions make sense and could
+the participants in the sample understand them? Were any questions ambig-
+uous or overly complicated? Were ambiguous weasel words such as ‘fre-
+quently’, ‘regularly’, ‘commonly’, ‘usually’, ‘many’, ‘some’ and ‘hardly ever’
+avoided? Were the items ‘open’ (respondents can write anything they like) or
+‘closed’ (respondents must pick from a list of options) and, if the latter, were
+all potential responses represented? Closed-­ended designs enable researchers
+to produce aggregated data quickly but the range of possible answers is set by
+the researchers, not the respondents, and the richness of responses is there-
+fore much lower [19]. Some respondents (known as yea-­sayers) tend to agree
+with statements rather than disagree. For this reason, researchers should not
+present their items so that ‘strongly agree’ always links to the same broad
+attitude. For example, on a patient satisfaction scale, if one question is ‘my
+GP generally tries to help me out’, another question should be phrased in the
+negative (e.g. ‘the receptionists are usually impolite’).
+Question four: Were the instructions clear?
+If you have ever been asked to fill out a questionnaire and ‘got lost’ halfway
+through (or discovered you don’t know where to send it once you’ve filled it
+
+200  How to read a paper
+Chapter 13
+in), you will know that instructions contribute crucially to the validity of the
+instrument. These include:
+•• an explanation of what the study is about and what the overall purpose of
+the research is
+•• an assurance of anonymity and confidentiality, as well as confirmation
+that the person can stop completing the questionnaire at any time without
+having to give a reason
+•• clear and accurate contact details of whom to approach for further
+information
+•• instructions on what they need to send back and a stamped addressed
+envelope if it is a postal questionnaire
+•• adequate instructions on how to complete each item, with examples where
+necessary
+•• any insert (e.g. leaflet), gift (e.g. book token) or honorarium, if these are
+part of the protocol.
+These aspects of the study are unlikely to be listed in the published paper,
+but they may be in an appendix, and, if not, you should be able to get the
+information from the authors.
+Question five: Was the questionnaire adequately piloted?
+Questionnaires often fail because participants don’t understand them,
+can’t complete them, get bored or offended by them or dislike how they
+look  [1–­3]. Although friends and colleagues can help check spelling,
+grammar and layout, they cannot reliably predict the emotional reactions
+or comprehension difficulties of other groups. For this reason, all ques-
+tionnaires (whether newly developed or ‘off the peg’) should be piloted on
+participants who are representative of the definitive study sample to see,
+for example, how long people take to complete the instrument, whether
+any items are misunderstood, or whether people get bored or confused
+halfway through. Three specific questions to ask are: (i) What were the
+characteristics of the participants on whom the instrument was piloted?
+(ii) How was the piloting exercise undertaken –­ what details are given? and
+(iii) In what ways was the definitive instrument changed as a result of
+piloting?
+Question six: What was the sample?
+If you have read the previous chapters, you will know that a skewed or non-­
+representative sample will lead to misleading results and unsafe conclusions.
+When you appraise a questionnaire study, it is important to ask what was the
+sampling frame for the definitive study (purposive, random and snowball)
+
+Papers that report questionnaire research  201
+Chapter 13
+and also whether it was sufficiently large and representative. Given here are
+the main types of sample for a questionnaire study (Table 13.2):
+•• Random sample: a target group is identified and a random selection of peo-
+ple from that group is invited to participate. For example, a computer might
+be used to select a random one in four sample from a diabetes register.
+•• Stratified random sample: as for a random sample but the target group is
+first stratified according to a particular characteristic(s), for example, dia-
+betic people on insulin, tablets and diet. Random sampling is carried out
+separately for these different subgroups.
+•• Snowball sample: a small group of participants is identified and then asked
+to ‘invite a friend’ to complete the questionnaire. This group is in turn
+invited to nominate someone else, and so on.
+Table 13.2  Types of sampling frame for questionnaire research
+Sample type
+How it works
+When to use
+Opportunity/
+convenience
+Participants are selected from a
+group who are available at time
+of study (e.g. patients attending
+a GP surgery on a particular
+morning)
+Should be avoided if
+possible
+Random
+A target group is identified, and a
+random selection of people from
+that group is invited to
+participate; for example, a
+computer might be used to select
+a random one in four sample
+from a diabetes register
+Use in studies where
+you wish to reflect
+the average
+viewpoint of a
+population
+Stratified random
+As random sample but the target
+group is first stratified according
+to a particular characteristic(s);
+for example, diabetic people on
+insulin, tablets and diet. Random
+sampling is carried out separately
+for these different subgroups
+Use when the target
+group is likely to have
+systematic differences
+by subgroup
+Quota
+Participants who match the wider
+population are identified (e.g.
+into groups such as social class,
+gender age). Researchers are
+given a set number within each
+group to interview (e.g. so many
+young middle-­class women)
+For studies where you
+want to reflect
+outcomes as closely
+representative of the
+wider population as
+possible. Frequently
+used in political
+opinion polls, and
+so on
+Snowball
+Participants are recruited, and asked
+to identify other similar people to
+take part in the research
+Helpful when working with
+hard-­to-­reach groups
+(e.g. lesbian mothers)
+
+202  How to read a paper
+Chapter 13
+•• Opportunity sample: usually for pragmatic reasons, the first people to
+appear who meet the criteria are asked to complete the questionnaire.
+This might happen, for example, in a busy general practice surgery when
+all patients attending on a particular day are asked to fill out a survey
+about the convenience of opening hours. But such a sample is clearly
+biased, as those who find the opening hours inconvenient won’t be there
+in the first place! This example should remind you that opportunity
+(sometimes known as convenience) samples are rarely if ever scientifically
+justified.
+•• Systematically skewed sample: let’s say that you want to assess how satisfied
+patients are with their general practitioner (GP), and you already know
+from your pilot study that 80% of people from affluent postcodes will
+complete the questionnaire but only 60% of those from deprived post-
+codes will. You could oversample from the latter group to ensure that your
+dataset reflects the socioeconomic makeup of your practice population.
+(Ideally, if you did this, you would also have to show that people who
+refused to fill out the questionnaire did not differ in key characteristics
+from those who completed it).
+It is also important to consider whether the instrument was suitable for all
+participants and potential participants. In particular, did it take account of
+the likely range in the sample of physical and intellectual abilities, language
+and literacy, understanding of numbers or scaling and perceived threat of
+questions or questioner?
+Question seven: How was the questionnaire administered and was the response
+rate adequate?
+The methods section of a paper describing a questionnaire study should
+include details of three aspects of administration: (i) How was the question-
+naire distributed (e.g. by post, face to face or electronically)? (ii) How was the
+questionnaire completed (e.g. self-­completion or researcher-­assisted)? (iii)
+Were the response rates reported fully, including details of participants who
+were unsuitable for the research or refused to take part? Have any potential
+response biases been discussed?
+The BMJ will not usually publish a paper describing a questionnaire sur-
+vey if fewer than 70% of people approached completed the questionnaire
+properly. Response rates to surveys sent out online tend to have much lower
+response rates than those distributed on paper (the average is 44% [20]),
+since many people delete the email as ‘junk mail’. It is not unusual in a mass
+email distribution to get response rates of 10% or less. The 10% who respond
+usually differ systematically from the 90% who do not; for example, they are
+likely to be more interested in the topic and have more spare time!
+
+Papers that report questionnaire research  203
+Chapter 13
+There have been a number of research studies on how to increase the
+response rate to a questionnaire study. In summary, the following have all
+been shown to increase response rates [3, 20, 21]:
+•• The questionnaire is clearly designed and has a simple layout.
+•• It offers participants incentives or prizes in return for completion.
+•• It has been thoroughly piloted and tested.
+•• Participants are notified about the study in advance, with a personalised
+invitation.
+•• The aim of the study and means of completing the questionnaire are
+clearly explained.
+•• A researcher is on hand to answer questions and collect the completed
+questionnaire.
+•• If using a postal questionnaire, a stamped addressed envelope is included.
+•• The participants feel they are stakeholders in the study.
+•• Questions are phrased in a way that holds the participants’ attention.
+•• The questionnaire has clear focus and purpose, and is kept concise.
+•• The questionnaire is appealing to look at.
+•• A prize or payment is offered.
+•• Potential respondents are recruited via peers who have already done the
+questionnaire.
+Another thing to look for in relation to response rates is a table in the
+paper comparing the characteristics of people who responded with people
+who were approached but refused to fill out the questionnaire. If there were
+systematic (as opposed to chance) differences between these groups, the
+results of the survey will not be generalisable to the population from which
+the responders were drawn. Responders to surveys conducted in the street,
+for example, are often older than average (perhaps because they are in less of
+a hurry!) and less likely to be from an ethnic minority (perhaps because some
+of the latter are unable to speak the language of the researcher fluently). On
+the other hand, if the authors of the study have shown that non-­responders
+are pretty similar to responders, you should worry less about generalisability,
+even if response rates were lower than you would have liked.
+Question eight: How were the data analysed?
+Analysis of questionnaire data is a sophisticated science. There are some
+excellent textbooks on social research methods if you are interested in learn-
+ing the formal techniques [9,10]. If you are just interested in completing a
+checklist about a published questionnaire study, try considering these aspects
+of the study. First, broadly what sort of analysis was carried out and was this
+appropriate? In particular, were the correct statistical tests used for
+
+204  How to read a paper
+Chapter 13
+­quantitative responses, and/or was a recognisable method of qualitative
+­analysis (see section ‘Measuring costs and benefits of health interventions’)
+used for open-­ended questions? It is reassuring (but by no means a flawless
+test) to learn that one of the paper’s authors is a statistician. And as we said in
+Chapter 5, if the statistical tests used are ones you have never heard of, you
+should probably smell a rat. The vast majority of questionnaire data can be
+analysed using commonly used statistical tests such as chi square, Spearman’s,
+Pearson correlation and so on. The most common mistake of all in question-
+naire research is to use no statistical tests at all, and you don’t need a PhD in
+statistics to spot that dodge!
+You should also check to ensure that there is no evidence of ‘data dredging’.
+In other words, have the authors simply thrown their data into a computer
+and run hundreds of tests and then dreamt up a plausible hypothesis to go
+with something that comes out as ‘significant’? In the jargon, all analyses
+should be hypothesis driven; that is, the hypothesis should be thought up
+first and then the analysis should be performed, not vice versa.
+Question nine: What were the main results?
+Consider first what the overall findings were, and whether all relevant data
+were reported. Are quantitative results definitive (statistically significant),
+and are relevant non-­significant results also reported? It may be just as impor-
+tant to have discovered, for example, that GPs’ self-­reported confidence in
+managing diabetes is not correlated to their knowledge about the condition
+as it would have been to discover that there was a correlation! For this reason,
+the questionnaire study that only comments on the ‘positive’ statistical asso-
+ciations is internally biased.
+Another important question is have qualitative results been adequately
+interpreted (e.g. using an explicit theoretical framework) and have any quotes
+been properly justified and contextualised (rather than ‘cherry picked’ to
+spice up the paper)? Look back at Chapter 6 (‘Papers that report drug trials
+and other simple interventions’) and remind yourself of the tricks used by
+unscrupulous marketing people to oversell findings. Check carefully the
+graphs (especially the zero-­intercept on axes) and the data tables.
+Question ten: What are the key conclusions?
+This is a commonsense question. What do the results actually mean and have
+the researchers drawn an appropriate link between the data and their conclu-
+sions? Have the findings been placed within the wider body of knowledge in
+the field (especially any similar or contrasting surveys using the same instru-
+ment)? Have the authors acknowledged the limitations of their study and
+couched their discussion in the light of these (e.g. if the sample was small or the
+response rate low, did they recommend further studies to confirm the

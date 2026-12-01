@@ -1,0 +1,2251 @@
+of learners who are ready for your instructional materials because learners will be
+“spread out” in the materials they are studying.
+CriteriaandData
+The field trial is much like the final dress rehearsal in theater since
+the instruction is polished and delivered in a manner that is as close as possible to
+the final format. Also, similar to dress rehearsals, the main purpose of the field trial
+is to locate and eliminate any remaining problems in the instruction. There are many
+similarities between the small-group trial and the field trial. The decisions to be made
+during both types of trials are whether learner performance is adequate and delivery
+of instruction is feasible. Another similarity to the small-group trial is that informa-
+tion is gathered on learner achievement and attitudes; instructor procedures and at-
+titudes; and resources such as time, cost, space, and equipment. The main differences
+between the two trials are in the actual sophistication of the materials, learners, pro-
+cedures, instructors, and setting.
+Selecting Learners
+You should identify a group of about thirty individuals to par-
+ticipate in your field trial. Again, the group should be selected to ensure that it is rep-
+resentative of the target population for which the materials are intended. Because a
+“typical” group is sometimes hard to locate, designers often select several different
+groups to participate in the field trial. This ensures that data will be collected under
+all intended conditions such as an open classroom, traditional instruction, Internet-
+based instruction, and/or some combination of methods.
+The use of multiple tryout sites may be necessary if such sites will vary a great
+deal. The designer may not be able to be present while the instruction is used; there-
+fore, it is important that the designer inform the instructor about the procedures to
+be followed and the data to be collected.
+Procedure for ConductingaFieldTrial
+The procedure for conducting the field trial is
+similar to that for the small group, with only a few exceptions. The primary change
+is in the role of the designer, who should do no more than observe the process. The
+instruction should be administered or delivered by a typical instructor, for whom
+the designer may have to design and deliver special training so that he or she will know
+exactly how to use the instruction.
+The only other change might be a reduction in testing. Based on experience in
+the small group, the pretest and posttest might be modified or reduced to only assess
+the most important entry behaviors and skills to be taught. The reasoning is that by
+this point in the development process the main concern in the formative evaluation
+is feasibility in the learning context.
+The questionnaire may be modified to focus on the environmental factors that
+the designer thinks will be critical to the success of the instruction. Essentially, the
+questions should focus on anything that might interfere with the success of the
+instruction. Observation of the instruction in use and interviews with learners and
+the instructor will be very valuable.
+DataSummary and Interpretation
+Datasummary and analysis procedures are the
+same for the small-group and field trials. Achievement data should be organized by
+instructional objective, and attitudinal information from both learners and instruc-
+tors should also be anchored to specific objectives whenever possible. Summarizing
+the data in these formats will aid locating particular areas where the instruction was
+and was not effective. This information from the field trial is used to plan and make
+final revisions in the instruction.
+Outcomes
+The goal of the field trial and final revisions is effective instruction that
+yields desired levels of learner achievement and attitudes and that functions as in-
+tended in the learning setting. Using data about problem areas gathered during the
+Concepts
+269
+
+270
+Chapter10 Designing and Conducting Formative Evaluations
+field trial, appropriate revisions are made in the instruction. With the revisions
+complete, we can begin the formative evaluation in the performance context.
+Formative Evaluation in the Performance Context
+We have discussed three phases of formative evaluation that focus on gathering in-
+formation and data about learner performance and attitudes toward the instruction.
+The context of the instruction changes in each phase from an informal setting in the
+one-to-one trials to the actual learning context in the field trial. But the question re-
+mains about whether the learner can use the new skills in what we have called the
+performance context—the site where the skills are ultimately required.
+Almost no newly learned skills are intended for use only during the learning
+process; the goal is their use at some other time, in some other location. The designer
+cannot ignore this, but rather should, when appropriate and feasible, include it in the
+formative evaluation plan. The designer should determine whether the skills that have
+been taught are retained and used in the performance context and whether the use
+of
+the skills has the desired effect on the organization. If negative results are obtained,
+the designer must determine what the implications are for revising the training. The
+process described next for doing formative evaluation in the performance context
+could be used after any of the three phases of learning context formative evaluation.
+The purpose of the performance context formative evaluation is to make three
+fundamental determinations. First, do the learners find that it is appropriate to use
+their new skills in the workplace and have they been doing so? Second, if they have
+been used, what has been the impact on the organization? Third, what suggestions
+do the learners and others that they work with have for improving the instruction?
+Instruction that works fine in terms of learner performance on a posttest may not re-
+sult in learner success on the job.
+Criteriaand Data
+Criteria and data in the performance site will vary greatly from
+one context to another, and appropriate methods for the evaluation must be tailored
+to the site. In selecting the most appropriate procedures for collecting evidence of
+training impact, you should consider performance data from both direct observation
+and company records. Also include perceptual information such as views and atti-
+tudes from learners, from those who work with them, and perhaps from customers.
+Basic questions, possible data sources, and data-gathering methods are compiled in
+Table 10.3. In framing your own questions, be more specific about which skills are
+of interest in your evaluation.
+table
+Questions, Data Sources, and Data-Gathering Methods for Performance
+Context Formative Evaluation
+Questions
+Data Sources
+Methods
+1. Did the skills transfer?
+¢ Learners
+¢ Interviews
+2. How are the skills used
+* Colleagues/peers of learners
+* Questionnaires
+(frequency, context)?
+¢ Subordinates of learners
+¢ Observations
+3. What physical, social, man-
+© Supervisors
+¢ Records analysis
+agerial factors enhanced
+¢ Customers
+transfer and use of the skills?
+¢ Company records
+4. What physical, social, man-
+agerial factors inhibited
+transfer and use of the skills?
+5. Does using the skills help
+resolve the original need?
+How? What is the evidence?
+6. How might training be
+refined or improved?
+
+Sometimes it is important to allow time to pass before asking prior learners to com-
+ment on their transfer of knowledge and skills to the performance context. Time can
+enable the learner to arrange the work environment to accommodate the skills, try the
+skills initially, and refine them. A template that can be used to create a questionnaire
+to assess learners’ perceptions of training outcomes is included in Figure 10.1. The left
+side of the form lists statements of the main skills covered during instruction. The right
+side includes five overall training impact responses that learners in the work envi-
+ronment are asked about each of the skills. Four of these responses are based on Rogers’s
+(1995) theory of change diffusion, which was translated for the health community by
+Prochaska and DiClemente (1986) and for the education community by Hall and Hord
+(1987). Generally, change is proposed to have at least five stages:
+1. Precontemplation. Learners do not see a problem with themselves or the organi-
+zation; thus, they are not using the new skills on the job.
+2. Contemplation. Learners are thinking about using the skills, but they do not have
+a plan for doing so.
+3. Preparation. Learners have or are developing a plan to use the new skills, including
+such ideas as getting new equipment, seeking more training, or working with oth-
+ers who use the skills.
+4. Action. Learners are beginning to use the new skills and are refining the skills,
+their equipment, or the work environment.
+5. Maintenance. Learners are routinely using the skills smoothly.
+The five responses on the survey in Figure 10.1 include “not using,” which is intended
+to reflect both the precontemplation and contemplation stages; “planning to use,”
+which corresponds to the preparation stage; “starting to use,” which corresponds to
+the action stage; and “using routinely,” which corresponds to the maintenance stage.
+The fifth response, “was using before,” is not a part of the stages of change, but is in-
+cluded in the set by us to identify those who may not have needed the training at all.
+You may assume that performance context formative evaluation only applies to
+workshops and skills training. This is not necessarily the case, although it is easier
+to conceptualize in those situations. The greatest barrier to the use of this procedure
+may be timing. For some instruction, learners will begin using the skills immediately
+because the skills are part of a hierarchical flow (such as the use of sentence writing
+skills to write essays), and the designer can do a follow-up within weeks. But what
+about the public school student who might not be using the skills for years or a train-
+ing manager who rarely gets to use newly learned skills? For some instruction, this
+delay can be tolerated because of the length of the overall project and the importance
+of the information.
+Selecting Respondents
+Who should participate in this phase of the formative eval-
+uation? Certainly all of the one-to-one learners should participate if the evaluation is
+done following that phase. Perhaps only a sample of the learners from the small group
+and field trial would be included. They could be specifically selected based on their
+performance on the posttest and attitude questionnaire. It would be appropriate to
+select several high achievers and several low achievers, along with any other learn-
+ers who presented special circumstances of interest to the designer. These same eval-
+uation questions should be presented to the manager or supervisor of the learner.
+Their reactions might be identical to the learners or quite different. Peers and sub-
+ordinates may also offer insights into the effectiveness of the instruction. Did they
+notice the learners using the skills? Were the learners effective? How could they have
+performed better?
+Procedure
+Atthe completion of the formative evaluation, regardless of the phase, the
+learners should be told that they will be contacted sometime in the future to discuss
+Concepts
+271
+
+272
+Chapter10 Designing and Conducting Formative Evaluations
+Template for Assessing Learners’ Perceptions of the Impact of Instruction in the
+Performance Context
+ORL
+Reflections on Residuals from (name instruction/workshop here)
+During (date) you were selected to participate in (name of workshop, training, course) that had the
+defined expected outcomes of: (insert your goals and objectives here)
+1. Name first goal/objective
+2. Name second goal/objective
+3. Name third goal/objective
+4. Ete.
+(name time) has passed since the conclusion of the (instruction), which has provided time for you to
+transfer the new knowledge and skill to your job and to reflect on how you and your work have
+been influenced by the (workshop) experience. We would like for you to share your reflections on
+how you and your work have been influenced by the experience. Your comments are anonymous,
+and all information gathered will be used to assess and improve the (workshop). Thank you in ad-
+vance for your time.
+A. To what degree are you using these skills in your work?
+Not
+Planning
+Starting
+Using
+Was using
+Outcomes
+using
+to use
+to use
+routinely
+before
+1. Insert outcome 1 here
+O
+©
+O
+O
+@
+2. Insert outcome 2 here
+O
+O
+O
+O
+O
+lojra
+©
+O
+O
+O
+()
+B. If you responded “not using” to any of the intended outcomes, please indicate your
+reason. For any outcome, choose as many reasons as apply. Designer note: Add your own
+reasons below that are relevant to the organization & skill.
+Not
+Need
+relevant
+Need
+more
+Need
+Need
+for my
+more
+supervisor
+more
+more
+Outcomes
+work
+training
+support
+resources
+assistance
+1. Insert outcome 1 here
+O
+©)
+O
+©
+O
+2. Insert outcome 2 here
+O
+O
+©
+O
+O
+5, OMe.
+O
+©
+O
+O
+O
+Please comment here on other reasons why you are not currently using the skills learned in the
+instruction.
+C. As a direct result of the workshop, have you noticed positive changes related to these
+outcomes in your knowledge, skills, and attitudes/perspectives?
+1 = No, 2 = Some, 3 = A
+lot
+Attitudes/
+Outcomes
+Knowledge
+Skills
+perspectives
+1. Insert outcome 1 here
+®
+@
+©
+®
+®
+®
+®
+@
+®
+2. Insert outcome 2 here
+DM
+@
+©
+rere)
+©
+®
+®
+oy Loe
+®
+®@
+®
+®
+@
+®@
+®D.
+@
+©
+D. For each outcome, please comment on the (instruction/workshop) strengths and your
+suggestions for improvements.
+Outcomes
+Strengths
+Suggestions for Improvement
+1. Insert outcome 1 here
+2. Insert outcome 2 here
+5. Ete.
+
+Concepts
+273
+the instruction they have just completed and its usefulness. When sufficient time has
+passed to permit the skills to be used—and this will vary according to the nature of
+the goal—the learners should be contacted. Ideally, the designer would go to the loca-
+tion where the skills are being used, but the contact could be done via telephone.
+Outcomes
+Data gathered during the performance site formative evaluation are used
+to document the strengths and weaknesses in the instruction, the transfer of skills to
+the performance site, the use of skills, and the degree to which the original need was
+reduced or eliminated through the instruction. These data should be summarized and
+shared with learners, their supervisors, and those requesting the instruction as a way
+to reduce or eliminate the original need. In addition, problems detected in the work-
+place that block transfer and implementation of the new skills should be described
+and shared with the organization. The performance site formative evaluation docu-
+ments (1) the strengths and weaknesses in the instruction, (2) areas in which trans-
+fer and use of skills can better be supported, and (3) suggestions for revising
+instruction to remove any instructional barriers to implementing the new skills in
+the work setting. In the next chapter we will indicate how this documentation will
+be used to refine instruction by eliminating observed weaknesses.
+Formative Evaluation of Selected Materials
+The three phases of formative evaluation previously described are not totally applic-
+able when the instructor has selected existing materials to try with a group of learn-
+ers. The kinds of editorial and content changes that are made as a result of one-to-one
+and small-group evaluations are typically not used with existing materials. These pro-
+cedures are avoided not because they would be unproductive in improving the in-
+struction, but because in reality the instructor who selects existing materials seldom
+has the time or resources to conduct these phases. In this circumstance the instruc-
+tor should proceed directly to a field trial with a group of learners, both to determine
+whether they are effective with a particular population and in a specific setting and
+to identify ways that additions to or deletions from the materials or changes in in-
+structional procedures might be made to improve effectiveness.
+Preparations for the field trial of existing materials should be made as they would
+be for a field trial of original materials. An analysis should be made of existing doc-
+umentation on the development of the materials, the effectiveness of the materials
+with defined groups, and particularly any description of procedures used during field
+evaluations. Descriptions of how materials are to be used should be studied, any test
+instruments that accompany the materials should be examined for their relationship
+to the performance objectives, and the need for any additional evaluations or attitude
+questionnaires should be determined.
+In the field trial study, the regular instructor should administer the pretest un-
+less he or she knows the learners already have the entry skills and lack knowledge of
+what is to be taught. A posttest and an attitude questionnaire should certainly be avail-
+able to evaluate learners’ performance and their opinions of the materials.
+The instructor who conducts a field trial is able to observe the progress and atti-
+tudes of learners using a set of adopted or adapted materials. It is even possible to ex-
+amine the performance of different groups of learners using modified or unmodified
+materials to determine whether the changes increased the effectiveness of the mate-
+rials. The instructor should certainly take the time following the field evaluation to
+thoroughly debrief the learners on their reactions to the instruction because additional
+insights about the materials or procedures can be gained during such debriefing ses-
+sions. After completing a field trial of selected materials, the instructor should have
+collected approximately the same types of data that would have been collected if orig-
+inal materials were being formatively evaluated.
+
+274
+Chapter10 Designing and Conducting Formative Evaluations
+Formative Evaluation of Instructor-Led Instruction
+If the instructor plans to deliver the instruction to a group of students using an in-
+structor’s guide, then the purposes of formative evaluations are much the same as they
+are for the formative evaluation of independent instructional materials: to determine
+whether the instruction is effective and decide how to improve it. Once again, the for-
+mative evaluation of an instructional plan most nearly approximates that of the field
+trial phase for instructional materials. In all likelihood, there will be little time for
+one-to-one or even small-group evaluation.
+In preparing for a field trial of instructor-led instruction, the instructor should
+be concerned with the entry skills and prior knowledge, the posttest knowledge, and
+the attitudes of learners. In addition, the instructor is in a unique position to provide
+interactive practice and feedback, which should be included in the instructional strat-
+egy to provide learners with the opportunity to demonstrate specific skills they have
+acquired. These sessions also serve to identify those skills not yet acquired. This form
+of in-progress practice and assessment may be administered in one of two formats,
+either orally to a variety of learners while keeping notes on their performance or by
+periodically distributing various printed practice and feedback exercises during the
+lesson. This latter approach provides concrete evidence of learners’ progress.
+The instructor can also use the field trial as an opportunity to evaluate instructional
+procedures. Observation of the instructional process should indicate the suitability of
+grouping patterns, time allocations, and learner interest in various class activities.
+Many instructors already use these types of formative evaluation in their in-
+struction. Our point is to stress the thorough and systematic use of these techniques
+to collect and analyze data in order to revise the lesson plan. To identify weak points
+in the lesson plan and to provide clues to their correction, in-progress data can be com-
+pared to results obtained with the posttest, attitude questionnaire, and students’ com-
+ments during debriefing sessions.
+Very often, the field testing of selected materials and the field testing of instructor-
+led instruction are interwoven. Frequently the use of selected materials will require an
+interactive role for the instructor and, likewise, the use of an instructor’s guide may well
+involve the use of some prepared instructional materials. Under either circumstance,
+approximately the same types of field evaluation procedures should be employed and
+similar types of revisions carried out.
+Data Collection for Selected Materials and Instructor-Led Instruction
+Much of the information dealing with the collection of data in a field trial of original in-
+structional materials applies equally well to the data collection procedures used in the
+evaluation of selected materials and instructional procedures. For example, it is critically
+important that any equipment to be used during instruction is in good running order
+and that the environment in which the field trial is conducted be conducive to learning.
+When an instructor evaluates self-instructional materials, selected materials, or
+an instructor’s guide, existing rapport with learners can be a great advantage. It is im-
+portant during the evaluation of materials and guides that students understand the
+critical nature of their participation in and contributions to the study. The instruc-
+tor, in working with familiar learners, also has knowledge of the learners’ entry skills
+and, quite possibly, is able to predict accurately the pretest performance of students.
+The instructor should, however, avoid relying entirely on such predictions. If there
+is any doubt at all concerning the learners’ performances, they should be tested to
+verify the need for instruction in specified skills.
+When the instructor selects materials to implement an instructional strategy, a
+number of unique concerns arise. Information can be gathered about these concerns
+by observation and the use of questionnaires. The major question will be “Did the
+instruction have unity?” To answer this question, the instructor should determine
+the adequacy of the learner guide in directing students to various resources.
+
+Concepts
+275
+Redundancy and gaps in the instructional materials should be noted. Was sufficient
+repetition and review built into the strategy? If the instructor is presenting the in-
+struction, then events that reflect the same types of problems should be noted as the
+presentation progresses. The types of questions raised by learners will provide a key
+to the strategy’s inadequacies.
+Concerns Influencing Formative Evaluation
+The formative evaluation component distinguishes the instructional design process
+from a philosophical or theoretical approach. Rather than speculating about the in-
+structional effectiveness of your materials, you will be testing them with learners. You
+will therefore want to do the best possible job of collecting data that truly reflect the
+effectiveness of your materials. There are several concerns about the formative eval-
+uation context and the learners who participate in the evaluation that the designer
+should keep in mind when planning and implementing data-collection procedures.
+Context Concerns
+For proper evaluation of materials, ensure that any technical
+equipment is operating effectively. More than one instructor has been discouraged
+because a new set of instructional materials was tried with a particular piece of equip-
+ment and the equipment failed to operate correctly. Data from learners were invalid,
+and the instructor learned little more than that the equipment must operate effectively
+to try out materials.
+It is also important in the early stages of formative evaluation, especially in the
+one-to-one trials, that you work with learners in a quiet setting in which you can com-
+mand their full attention. At this point you are concerned about how the materials will
+work under the best possible conditions. As you move to the small-group sessions and
+field trial you are increasingly concerned with how the materials will work in more
+typical contexts. If the typical setting is an individualized classroom that has a rela-
+tively high noise level, then you will want to know whether the materials work in that
+situation. But you should not begin the formative evaluation under these conditions.
+Concerns about Learners
+[nthe selection of learners for participation in any phase
+of formative evaluation, avoid depending entirely on the instructor to assess entry
+knowledge of the learners. Whenever possible, administer entry-skills tests to learn-
+ers to verify that they are actually members of the target population for whom the
+materials are intended. Experience has shown that instructors, for whatever reason,
+sometimes make poor estimates of the readiness of learners who are recommended
+for participation in formative evaluation studies. Do what you can to verify the en-
+try knowledge of the learners.
+When you get the information on entry knowledge and skills of learners, you some-
+times encounter the problem of what to do with those learners who have already mas-
+tered some or all of the skills to be taught or learners who do not have the required entry
+skills. Do you drop them from the formative evaluation? It is preferable to include some
+learners who do not exactly match the skill profile of the real target population. Those
+who already know some of the content can serve as “subject-matter sophisticates” who
+can be indicators of how other students who do not know the content will respond. You
+can also determine whether your instruction can bring these learners up to approxi-
+mately 100 percent performance. If it does not work for these learners, then it is un-
+likely to be effective with learners who have less entering knowledge.
+Learners who do not have the entry skills should also be included in a formative
+evaluation. The entry skills have been theoretically derived and therefore are in need
+of validation. If the learners who cannot demonstrate the entry skills do, in fact, strug-
+gle through the instruction with little success, whereas those with the entry skills are
+successful, it suggests that you have identified skills that learners must have to begin
+the instruction. If, on the other hand, learners without the entry skills are successful
+
+276
+Chapter 10 Designing and Conducting Formative Evaluations
+with the instruction, then you must seriously reconsider the validity of the entry skills
+you have identified.
+We have suggested that in the one-to-one formative evaluation, the designer
+should use at least three learners—one high, one average, and one low in ability. This
+is a vague recommendation that can be made more specific by identifying a high-ability
+learner as one who already knows some of the content to be taught. The average
+learner can be identified as one who has the entry skills but no knowledge of the skills
+to be taught, and the low-ability learner as one who does not have some or all of the
+entry skills. By using these definitions the designer can be much more sure of getting
+the desired range of abilities. Research indicates that these three types of learners will
+provide different but useful information to the designer, and thus all three should be
+included in the formative evaluation.
+Concerns about Formative Evaluation Outcomes _ A final word of caution: Be pre-
+pared to obtain information that indicates your materials are not as effective as you
+thought they would be after going through such an extensive instructional design
+process. It is common to become tremendously involved when putting a great deal of
+time and effort into any kind of project. It is just as common to be sharply disappointed
+when you find that your efforts have not been entirely satisfactory.
+You should note, however, that in the formative evaluation process, positive feed-
+back from students provides you with little information about how you might pro-
+ceed to change anything. Positive feedback only indicates that what you have is
+effective with the students who used the materials. You can then only make the lim-
+ited inference that the materials would be effective with learners who are of similar
+ability and motivation.
+As you move through the formative evaluation process, it might be helpful to pre-
+tend that another instructor has developed the materials and that you are merely car-
+rying out the formative evaluation for that person. We do not suggest that you mislead
+the learners about it, but rather that you adopt this noninvolved psychological set in
+order to listen to what learners, instructors, and subject-matter experts might say.
+These kinds of feedback must be integrated into an objective assessment of the ex-
+tent to which your materials are meeting the objectives you have set for them and
+how they can be improved.
+Concerns with Implementing Formative Evaluation
+Although the ideal instruc-
+tional design process is to conduct three phases of formative evaluation prior to dis-
+tributing instruction for general use, it is sometimes simply not possible to follow this
+procedure. In many cases, there is not enough time to conduct the formative evalua-
+tion or no funds have been budgeted to do so. What responsibility does the designer
+have in this situation?
+The first consideration should be to determine whether any kind of formative
+evaluation can be conducted before the formal usage of the instruction. Are there ways
+to combine some of the one-to-one techniques with the field trial? Can we get some-
+one to read through the materials and see whether they make sense? Can we walk
+through a role play to make sure it works? Most designers would acknowledge that
+using newly designed instruction without some type of tryout is extremely risky, but
+sometimes it is unavoidable.
+If instruction is being used with the target population without the benefit of any
+formative evaluation, it is still possible to use that opportunity to gather information
+useful for revising the instruction. In these situations, the procedures typically ap-
+plied are those of the field trial. Questionnaire data and assessment information can
+be combined with observations of learners and direct discussions of the instruction
+to determine what kinds of changes should be made.
+The general principle for the designer is that formative evaluations are always
+conducted; it is just a question of when, where, and how. Sometimes there is enough
+time and resources to conduct the three phases of formative evaluation that have been
+
+Examples
+277
+described in this chapter. When it is not possible to do so, it is the designer’s respon-
+sibility to improvise ways to gather as much information as possible about the
+instruction so that it can be appropriately revised.
+Problem Solving during Instructional Design
+In the instructional design process the designer is often faced with questions that can
+best be answered with data from learners. It is interesting to find how often it is pos-
+sible to settle a design argument by saying, “Let’s have the learners tell us the answer
+to that.” The whole formative evaluation process is one of gathering data from learn-
+ers to answer questions you may (or may not) have had about your instruction.
+Assume that following a series of one-to-one evaluations, it becomes clear that
+there is a question about the use of illustrations in your instruction. Several students
+liked and used them, whereas several others said they were of no use. Since it may be
+expensive to use illustrations in instruction, a significant question must be answered:
+“Should illustrations be used in your instruction?”
+In order to answer this question, the designer might develop two versions of the
+instruction for use in the small-group evaluation. Ten randomly selected learners
+might receive the instruction with illustrations, whereas ten receive it with no illus-
+trations. Then the performance and attitudes of both groups could be compared. How
+did they do on the posttest? How did they do on those items directly related to the
+illustrations? What did they say on the attitude questions about their use of (or the
+absence of) the illustrations? How did the learning times of the two groups compare?
+Is this research? Not really. The purpose is to make a decision about what to do
+with a particular unit of instruction, not to determine the benefits of using illustra-
+tions in instruction. The designer could collect enough data in the formative evalua-
+tion about the illustrations to make at least a tentative decision about their continued
+use in the instruction. This same methodology can be used to answer a wide array of
+questions that will inevitably arise during the design process.
+Examples
+he following list includes information that you can use for planning a one-to-one,
+a small-group, and a field trial evaluation. While looking through these suggested
+procedures, assume that you know your intended target population but are unsure
+whether they possess the required entry skills. The examples that follow are not
+offered as the only activities you should pursue in formative evaluation but as a list
+of suggestions you can use to begin thinking about your own project. You may be able
+to identify other activities for your project.
+Formative Evaluation Activities
+One-to-One Evaluation
+I. Participation by subject-matter experts
+A. You should provide the expert with the following:
+1. Instructional analysis
+2. Performance objectives
+3. Instruction
+4. Tests and other assessment instruments
+These materials should be in rough form because major revisions could well
+be the outcome of this one-to-one testing. You may want to present your ma-
+terials in the order described above.
+B. You should be looking for verification of the following:
+1. Objective statements
+2. Instructional analysis
+
+278
+Chapter10 Designing and Conducting Formative Evaluations
+C.
+3. Accuracy and currency of the content
+4. Appropriateness of the instructional materials in vocabulary, interest
+value, sequence, chunk size, and learner participation activities
+5. Clarity and appropriateness of test items and assessment situations
+6. Placement of this piece of instruction relative to prior and subsequent
+instruction
+The number of subject-matter experts you should approach for assistance will
+vary with the complexity of the information and skills covered in your ma-
+terials. For some instruction one expert will be sufficient, whereas for others
+four may still seem inadequate. The nature of the learning task will dictate
+the number and type of expert consultants you will need.
+II. Participation by learners from the target population
+vaNe Identify learners who are typical of those you believe will be found in the tar-
+get population. (Include each major type of learner that can be found in the
+target population.)
+Arrange for the learner(s) to participate.
+Discuss the process of a one-to-one evaluation of the materials with each
+learner separately.
+Evaluate the pretest you have constructed to measure entry skills.
+1. Can the learner read the directions?
+2. Does the learner understand the problems?
+3. Does the learner have the required prerequisite skills?
+Sit with the learner while he or she studies the materials.
+1. Instruct the learner to write on the materials to indicate where difficulty
+is encountered or to discuss ideas and problems.
+2. If the learner fails to understand an example, then try another verbal ex-
+ample. Does this clarify the issue? Note in writing the changes and sug-
+gestions you make as you go through the materials.
+3. Ifthe learner fails to understand an explanation, then elaborate by adding
+information or changing the order of presentation. Does this clarify the
+issue? Note the changes you make in writing.
+4. Ifthe learner appears to be bored or confused while going through the ma-
+terials, you may want to change the presentation to include larger or
+smaller bits of information before practice and feedback. Record your ideas
+concerning the regrouping of materials as you go along.
+5. Keep notes on examples, illustrations, information you add, and changes
+in sequence during the formative evaluation process. Otherwise, you may
+forget an important decision or idea. Note taking should be quick and in
+rough form so the learner is not distracted from the materials.
+You may choose to test another learner from the target population before you
+make any changes or revisions in your materials in order to verify that the
+changes are necessary. If errors pointed out by your first learner “consultant”
+are obvious, then you may want to make revisions before testing the next
+learner. This will save testing time and enable the next learner to concentrate
+on other problems that may exist in the materials.
+III. Outcomes of one-to-one formative evaluation
+fis Consider again the types of information you are looking for in the one-to-one
+testing:
+1. Faulty instructional analysis
+2. Errors in judgment about entry skills of learners in the target population
+3. Unclear or inappropriate objectives and expected outcomes
+4. Inadequate information presentation and examples
+a. Examples, graphs, or illustrations that are too abstract
+b. Too much or too little information at one time
+
+a
+6.
+c. Wrong sequence of information presented
+d. Unclear examples
+Unclear test questions, test situations, or test directions
+Faulty wording or unclear passages
+IV. Performance context formative evaluation
+Determine whether it is appropriate and feasible to contact learners after they
+complete the one-to-one evaluation.
+By phone, Internet, or in person, determine when and how learners use skills
+taught in the training.
+Determine the organizational level of support from managers for using the skills.
+A.
+moo
+1
+. Observe learners as they use skills, interview peers and subordinates, or both.
+Determine whether using skills resolved the problems identified through the
+needs assessment.
+Ask for suggestions for revision of the instruction.
+Small-Group Evaluation
+I. Participation by learners from the target population
+A. Identify a group of learners that typifies your target population.
+B. Arrange for a group to participate.
+Li
+2.
+oe
+Adequate time should be arranged for required testing as well as instruc-
+tional activities.
+Learners should be motivated to participate.
+Learners should be selected to represent the types of people expected in
+the target population. You may want to include several learners from each
+expected major category in your target population.
+C. During the pretest, instruction, and posttest, you may want to make notes
+about suggestions for instructors who will use the materials. You may also
+note changes you want to make in the instruction or procedures as a result
+of your observation of learners interacting with the materials.
+Administer the pretest of required entry skills if one is appropriate.
+1.
+2.
+ F
+4.
+Check the directions, response patterns, and questions to ensure that the
+wording is clear.
+Instruct learners to circle words they do not understand and place a check
+beside questions or directions that are unclear.
+Do not stop to discuss unclear items with learners during the test unless
+they become bogged down or stop.
+Record the time required for learners to complete the entry test.
+Administer the pretest of skills to be taught during instruction. This test and
+the test of required entry skills could be combined into one pretest if desirable.
+if
+2.
+x
+4.
+Have learners circle any vocabulary that is unclear to them.
+Have learners place a check beside any directions, questions, or response
+requirements that are unclear to them.
+Have learners write additional comments in the test if they desire.
+Do not discuss problems with learners during the test.
+Administer the instructional materials. Have the instructional setting close
+to reality with all required equipment and materials present. Any instructional
+assistance required should also be available during the trial.
+ly
+4
+33
+Instruct learners that you will need their help in evaluating the materials.
+Have learners sign their work so you can compare their performance on
+the lesson with their performance based on their entry behaviors.
+Instruct learners to circle any unclear words and place a check beside any
+illustrations, examples, or explanations that are unclear in the instruction.
+Learners should keep working through the materials to the end without
+stopping for discussion.
+Examples
+279
+
+280
+cChapter10 Designing and Conducting Formative Evaluations
+4. Record the time required for learners to complete the instructional mate-
+rials. Time required may be more than anticipated if learners need in-
+struction on unfamiliar equipment or procedures.
+Administer the posttest.
+1. Have learners sign their posttest to enable comparisons with the pretest
+and questionnaires.
+2. Have learners circle any unclear vocabulary and place a check beside any
+unclear directions, questions, or response requirements.
+3. Have learners respond to as many items as they can, regardless of whether
+they are sure of the answer or just guessing. Often incorrect guesses can
+provide clues to inadequate instruction. You may want them to indicate
+which answers reflect guessing.
+4. Record the time required for learners to complete the posttest.
+. Administer an attitude questionnaire to learners.
+1. You may want to ask questions such as these:
+Did the instruction hold your attention?
+Was the instruction too long or too short?
+Was the instruction too difficult or too easy?
+Did you have problems with any parts of the instruction?
+Were the cartoons or illustrations appropriate or distracting?
+Was the use of color appealing or distracting?
+What did you like most?
+What did you like least?
+How would you change the instruction if you could?
+Did the tests measure the material that was presented?
+Would you prefer another instructional medium?
+Arrange for learners to discuss the pretest, instruction, and/or posttest with
+you or their instructor after they have completed all the work.
+1. You may want to structure the discussion with planned questions.
+2. You may want to ask questions such as “Would you change the exercises
+in section X?” or “Did you like the example in section X?”
+See Section IV under one-to-one evaluation for ideas on the performance con-
+text formative evaluation. You may want to continue to evaluate only a sam-
+ple of the learners in the small-group evaluation.
+Field Trial
+I. Select an appropriate sample from the target population.
+Ac
+Mito
+Arrange for the selected group to try the materials.
+1. Ensure that there is an adequate number of learners in the group. Thirty
+is often suggested as the number of learners to participate in a field trial.
+2. Ensure that selected learners reflect the range of abilities and skills of learn-
+ers in the target population.
+3. Ensure that there are adequate personnel, facilities, and equipment avail-
+able for the trial.
+Distribute the instructional materials as well as the instructor’s guide, if it is
+available, to the instructor conducting the field test.
+Discuss any instructions or special considerations that may be needed if the
+instruction is out of context.
+. Personally play a minimal role in the field trials.
+Conduct performance context formative evaluation as previously described.
+Summarize the data you have collected. Summarized data may include a report
+of the following:
+1. Scores on the entry skill part of the pretest
+2. Pretest and posttest scores on skills taught
+3. The time required for students to complete each test used
+
+Case Study: Group Leadership Training
+4. The time required for students to complete the instruction
+5. The attitudes of learners as well as participating instructors
+Formative Evaluation of Selected Materials
+and Instructor-Led Instruction
+I. Selected materials
+In addition to the formative suggestions for self-instructional materials, you
+should determine whether the following are true:
+A.
+Ob
+mbt
+mo
+All parts of the instructional strategy are accounted for in the selected mate-
+rials or provided by the instructor.
+The transitions between sources are smooth.
+The flow of content in the various instructional resources is consistent and
+logical.
+. The learners’ manual or instructor adequately presents objectives.
+Directions for locating instruction within each source are adequate.
+Sections of the instructional strategy that must be supplied by the instructor
+are adequate.
+The vocabulary used in all the sources is appropriate.
+. The illustrations and examples used are appropriate for the target group.
+Il. Instructor-Led Instruction
+A major factor in evaluating instruction that is delivered by instructors is that
+they are an interactive part of the instruction. In addition to all the considera-
+tions we have mentioned previously, several important evaluation considerations
+are unique to this type of instruction.
+A.
+WB
+LG
+DB
+rt
+be
+Is the instructor convincing, enthusiastic, helpful, and knowledgeable?
+Is the instructor able to avoid digressions to keep instruction and discussions
+on relevant topics and on schedule?
+Does the instructor make presentations in an interesting, clear manner?
+Does the instructor use the chalkboard and other visual aids to help with
+examples and illustrations?
+Does the instructor provide good feedback to learners’ questions?
+Does the instructor provide adequate practice exercises with appropriate
+feedback?
+You should record events that occur during instruction so that you can study them
+for what they imply about the effectiveness of the instruction.
+Case Study: Group Leadership Training
+he following illustrations are based on the instructional analysis and strategy of
+main step 6, “Manage cooperative group interaction” presented in Chapter 8.
+Again, the target population is Neighborhood Crime Watch leaders of varying levels
+of knowledge and skills. Conduct of the one-to-one and small-group formative eval-
+uations is described in this section. Examples of the field trial and performance con-
+text evaluation are included in the Practice and Feedback sections of this chapter. In
+reading each of these types of evaluations, you should remember the purposes for the
+evaluations, the nature of the leadership instruction, and the characteristics of the
+NCW leaders.
+One-to-One Formative Evaluation Procedures
+Materials for the One-to-One Trials
+The materials consisted of loose typed pages
+containing directions, instruction, and assessments. The videos were presented as
+281
+
+282
+Chapter 10 Designing and Conducting Formative Evaluations
+paper storyboards at this point. Illustrations consisted of rough hand drawings and
+clip art. Materials for each objective and any required leader responses were placed
+on one page, with feedback on the following page. This facilitated evaluating the se-
+quence and clustering of the objectives and ensured that both could be readily changed
+if needed. The pages were divided into two columns leaving ample room for tryout
+students as well as the designer to comment and write suggestions directly in the ma-
+terials. Six copies of the rough materials were produced: one for each learner, one for
+the designer, and one for tallying results and making revisions.
+Participants and Instructions
+Four NCW leaders were selected for the one-to-one
+evaluation.
+The sample consisted of new NCW leaders with differing educational lev-
+els: one owned his own company but had not completed high school, one was a high
+school graduate and postal worker, one was a graduate student at a local university,
+and another had a graduate degree and several years of experience leading group meet-
+ings at work. All participants were from the same town.
+Participants were thanked for attending, and coffee, soft drinks, and bagels were
+offered to help ensure a social rather than judgmental environment. The purpose for
+the session was explained and participants were told there were no incorrect answers,
+only areas in which the developers may not have been as clear or complete as needed.
+Before beginning, they were told that the developers wished them to check vocabu-
+lary, reading level, and pacing, as well as the clarity of examples, exercises, and feed-
+back. They were also asked to comment on their experiences in leading group
+discussions, whether they believe some of the sections could have been skipped, and
+whether they believe more information and examples should be added.
+Preinstructional Materials
+As participants worked through each section of the ma-
+terials, in order to help them begin critiquing, the designers asked them to comment
+on whether: (1) the initial motivation material was clear and interesting, (2) the
+objectives were clear and relevant to them, and (3) they already possessed any of the
+skills in the objectives. They were asked to write their comments directly on the pages
+in the large margin provided. The designer paraphrased their verbal comments in the
+margin as well.
+Content Presentation
+Leaders identified and marked unclear or confusing direc-
+tions or management information, and they circled unfamiliar vocabulary in the writ-
+ten materials, including the video scripts. The designer asked them to orally comment
+on the clarity of descriptions and examples used and to orally suggest other examples
+from their experiences. These experiences were paraphrased in the margin by the
+designer. They were also prompted to comment on the adequacy of sequence of con-
+tent and chunk size. It was not possible to judge pace due to the interactive nature of
+the evaluation.
+Learner Participation
+Leaders were asked to complete all practice items and activ-
+ities and to comment on whether they were interesting and assisted them in learn-
+ing and remembering the skills. The designer asked the participants to comment on
+items they missed (without telling the learner that the items were missed) in order
+to gather more information on their misconceptions and incomplete learning.
+Through these conversations, the designer identified areas for which more informa-
+tion and examples were needed. Learners were also asked to evaluate the clarity and
+helpfulness of the feedback provided and to write in the margin questions that
+remained after studying the feedback.
+Assessments
+For both the pretest and the posttest, learners were asked to provide
+information about the clarity of the test instructions, vocabulary used, and questions
+or tasks required. They marked unclear or confusing words, questions, or directions.
+
+Case Study: Group Leadership Training
+283
+As participants responded, the designer asked probing questions when an item was
+missed on the posttest to identify the source of errors or misconceptions. Learners’ com-
+ments were paraphrased by the designer in the margins beside the missed questions.
+Following the one-to-one evaluation, learners were asked to reflect back over the
+instruction and comment on its clarity and utility overall. This interview provided
+insights into the relevance of the instruction for their tasks as leaders and for its util-
+ity in helping them better perform their jobs. They were also asked to comment on
+any materials they believe should be improved or eliminated.
+Following each one-to-one evaluation, the comments of the learner were reviewed
+and synthesized, and the materials were revised to eliminate obvious mistakes. The
+revised set of materials was then produced for the next evaluation session. With the
+one-to-one evaluations completed and the materials revised as needed, the instruc-
+tion should undergo a small-group evaluation to identify any problems with the ma-
+terials or their administration in the intended format.
+Small-Group Formative Evaluation Procedures
+Materials for the Small-Group Trial
+The instructional materials were completely
+developed to the intended level of sophistication, including the web-based instruction,
+simulations, instructor-led sessions, videos, and assessments, so that either manage-
+ment or learning problems could be identified during the evaluation. The instructor’s
+guide was also complete and tested to help ensure that various instructors in learn-
+ing centers throughout the state could use the materials effectively. To facilitate learn-
+ers’ evaluation of the instructor-led, web-based, and video instruction, an evaluation
+form naming each objective and its related activities was given to learners to com-
+plete immediately after they completed each part of the instruction. The form also
+included a rating scale for judging the interest, clarity, and utility of each activity as
+well as a column for their suggested improvements. It used the general format shown
+in Figure 10.2.
+Participants and Instructions
+Twenty new NCW leaders were selected for the
+small-group formative evaluation. There were six learners with high school educa-
+tions, six with bachelor’s degrees, and eight with at least some graduate school course
+figure
+1, Oi 2
+Form Learners Can Use during the Formative Evaluation of Nonprint
+Materials
+Group Leadership Training Materials Evaluation Form for Nonprint Media
+Rating responses
+1 = Notatall
+Use this column to write your ideas and
+2 = Somewhat
+suggestions for how to improve this piece
+3 = Mostly
+of the instruction.
+4 = Very
+INSTRUCTIONAL
+j
+PIECE
+PLEASE CIRCLE THE QUALITY LEVEL:
+WHAT WOULD MAKE IT BETTER?
+6.1.1 Pretest
+Interesting:
+Ride
+eye
+Video on Web Site
+Clear:
+Ds
+Video # 6
+Useful:
+i
+ae ee
+6.2.2 Web Site
+Interesting:
+ive
+a
+&
+Video of NCW
+Clear:
+rie
+3»
+%
+Discussion Group
+Useful:
+i
+a
+ae
+(And so forth for the remaining nonprint objectives and activities.)
+
+284
+cChapter10 Designing and Conducting Formative Evaluations
+work completed. Some of the participants at each education level had prior experi-
+ence with group leadership either at work, in their places of worship, or in the com-
+munity. Two of the participants with bachelor’s degrees had formal course work in
+communication and group discussion management.
+One small-group evaluation was conducted at this point, although another may
+need to be scheduled after the results are evaluated and the materials and instructor’s
+guide revised. Some of the revisions may result in learning or management improve-
+ments; others may not.
+Preinstructional Materials
+Learners followed directions and participated as in-
+structed. For the web-based pretest, a free response form was inserted following the
+pretest and learners were invited to enter comments on any unclear information in
+the directions. Learners were directed to answer all the questions to the best of their
+ability. Following the questions, learners received another essay-style response form,
+and they were invited to identify and comment on any questions that were unclear
+or confusing. Questions were organized within objectives and objectives were orga-
+nized within instructional goals. Data were summarized by identifying the percent-
+age of students in the group answering each question correctly and the percentage of
+items answered correctly by each learner. In addition, the designer tallied items and
+directions marked as unclear and vocabulary words marked as unfamiliar. Learners
+were not stopped to ask questions about the interest value or clarity of the motiva-
+tional materials or objectives.
+Content Presentation and Practice
+Learners were not stopped or interviewed dur-
+ing instruction. Prior to beginning, however, they were invited to mark directly on
+print materials any explanations, examples, illustrations, vocabulary, practices, and
+feedback that they considered unclear. For video and web-based materials, the eval-
+uation form was again provided for learners to mark as they worked through the in-
+struction. Learners were instructed to complete all participation items and activities
+within the materials.
+Assessments
+‘The posttests were marked in the same manner as the pretests.
+Similarly, questions were organized within objectives and objectives were organized
+within instructional goals. Data were summarized by identifying the percentage of
+learners in the group answering each question correctly as well as the percentage of
+items and objectives answered correctly by each participant. Again, a tally of ques-
+tions marked as unclear and vocabulary words marked as unfamiliar was made.
+Finally, the time required for learners to complete the pretest, instruction, and posttest
+was recorded including the shortest time, longest time, and average time taken by the
+group. With these data gathered and organized by objective and goal, the process of
+identifying problems and solutions began.
+Instruments for Assessing Learners’ Attitudes about Instruction
+Instruments for assessing learners’ achievement of group leadership skills were il-
+lustrated and discussed in the preceding chapter. No attitude questionnaires, how-
+ever, were presented, and good formative evaluation includes assessing both
+achievement and attitudes.
+Figure 10.3 contains an attitude questionnaire for the instructional goal, “Lead
+group discussions aimed at solving problems.” The questionnaire is designed to be
+administered following session 10: “Engender cooperative member behaviors” (ob-
+jectives 6.1.1 through 6.5.1 in Table 6.7, p. 125). It contains six sections. Four of the
+sections relate to facets of Keller’s ARCS model including attention, relevance, con-
+fidence, and satisfaction. Another section enables learners to rate the clarity of in-
+
+figure
+Us.
+Case Study: Group Leadership Training
+285
+Attitude Questionnaire for Main Step 6: Manage Cooperative Group Interaction,
+Session 10, Objectives 6.1.1 through 6.5.1
+Session 10: Engendering Cooperative Member Behaviors
+Date
+Instructions: Use the following questionnaire to judge the effectiveness of today’s session on en-
+gendering cooperative member behaviors. Please rate the quality of the instruction in each of the
+five main categories included on the form. For each of the instructional areas listed on the left, circle
+the response on the right that best reflects your perception of the quality level. At the bottom of the
+form, please comment on aspects of tonight’s session that you consider to be particular strengths or
+problems. Thank you.
+I. Attention: To what degree did the following instructional activities hold your interest or
+attention?
+INSTRUCTIONAL AREAS
+ATTENTION LEVEL (CIRCLE ONE LEVEL FOR EACH AREA)
+A. Reading, analyzing annotated dialogues
+of NCW meetings illustrating:
+1. Member actions that aid cooperative
+Little
+1
+“2
++3
+4°05
+Very attentive
+interaction
+2. Strategies leaders use to encourage
+Little
+1
+2
+3
+4
+5
+Very attentive
+group cooperation
+B. Watching, analyzing videotapes of NCW
+meetings depicting:
+3. Positive member actions that aid
+Little
+1
+2
+3
+4
+5
+Very attentive
+cooperative interaction
+4. NCW leaders engendering cooperative
+Little
+I
+2
+3.
+4..5
+/Vety attentive
+member behaviors
+C. Performing myself as group leader to:
+5. Engender cooperative member
+Little
+1
+2
+3
+4
+5
+Very attentive
+behaviors in my group
+II. Relevance: To what degree do you believe the following skills are relevant for helping you pro-
+vide effective leadership in NCW problem-solving meetings?
+RELEVANCE LEVEL
+6. Recognizing cooperative member
+Lite
+1
+2
+3
+4
+5
+Very relevant
+behaviors during meetings
+7. Engendering cooperative member
+Little
+1
+2
+3
+4
+5
+Very relevant
+behaviors during meetings
+III. Confidence: What level of confidence do you have that you can effectively use these group inter-
+action management skills in NCW problem-solving discussions?
+CONFIDENCE LEVEL
+8. Recognizing cooperative member
+Little
+1
+2
+3
+4
+5
+Very confident
+behaviors during meetings
+9. Engendering cooperative member
+Lite
+1
+2
+3
+4
+5
+Very confident
+behaviors during meetings
+IV. Clarity: What level of clarity do you believe the following instructional materials and activities
+have?
+CLARITY LEVEL
+10. Session introduction
+Little
+1
+2
+3
+4
+5
+Veryclear
+11. Objectives for session
+Litle
+1
+2
+3
+4
+5
+Veryclear
+12. Annotated written dialogues of NCW
+Little
+12
+3
+4
+5
+Veryclear
+meetings
+13. Videos of NCW meetings
+Lite
+1
+2 3
+4
+5
+Veryclear
+14. Performing ourselves as group leaders
+Litle
+1
+2
+3
+4
+5
+Veryclear
+15. Instructions for our group leadership
+Litle
+1
+2
+3
+4
+5
+Veryclear
+activity
+(continued)
+
+286
+Chapter 10 Designing and Conducting Formative Evaluations
+figure
+10.3
+Continued
+eS
+16. Checklists we used to find positive
+Little
+ls
+gaa
+very clear
+leader actions
+17. Feedback on exercises for positive
+Littles
+dy
+2
+See4ders-
+-“Veryclear
+member and leader actions
+V. Satisfaction: Overall, how satisfied were you with:
+SATISFACTION LEVEL
+18. The facilities
+lattle:
+1
+20.5
+eds 2 ea Very caielion
+19. The instructor(s)
+litle
+1
+2
+3
+4
+5
+Verysatisfied
+20. The pace
+Inte
+12927
+"3
+4
+So
+*Very satistied
+21. The instruction
+lattleé
+1
+2
+3°
+4°95
+Very satisfied
+22. Yourself, relative to the new skills you
+Litto”
+1% aca 5 os
+aevery catishen
+have developed/refined
+VI. Comments: Please comment on aspects of this session that were strengths or problems for you
+personally.
+Strengths
+Problems
+Introduction:
+Objectives:
+Annotated
+dialogues:
+Videos:
+Interactive
+leadership
+session:
+Assessments:
+Other:
+Other:
+a
+a
+TTT
+struction. The last section asks learners to provide their comments on the strengths
+and weaknesses of instruction from their perspective. To aid their work, different as-
+pects of instruction are named in the far-left column. The last two rows, marked
+“Other,” are included to invite learners to comment on aspects of the instruction that
+were not specifically named on the form.
+It may also be important to assess learners’ attitudes after they return to the per-
+formance context. One year following the instruction for Neighborhood Crime Watch
+leaders, a survey will be sent to them requesting information about how well they were
+able to transfer the information and skills they learned during instruction to their
+work within the community. Figure 10.4 contains the survey that participants will
+receive through an e-mail invitation to participate and a link to an online survey pro-
+gram such as Survey Monkey (www.surveymonkey.com). Only the first two of the
+seven skills included in the training are included in the sample survey to illustrate
+the procedure.
+
+Case Study: Group Leadership Training
+287
+Survey for Assessing Learners’ Perceptions of the Impact of Instruction in the Performance
+Context
+10.4
+Reflections on Residuals from the
+Neighborhood Crime Watch Group Leadership Training
+Last April you participated in the county’s group leadership training for community leaders. The
+training program had the defined expected outcomes that you would use effective group leadership
+skills in conducting meetings for solving community problems including
+Preparing for meetings and discussions
+Setting meeting agendas
+Convening the group
+Introducing the task
+Managing the thought line
+Managing cooperative group interaction
+Summarizing and concluding the discussion
+a
+ee
+Le
+One year has passed since you successfully completed the workshop at the county learning center.
+Hopefully, this has provided the time necessary for you to transfer your leadership skills to your
+work with groups in the community. We would like for you to share your reflections on how you
+and your work have been influenced by the leadership workshops. The survey will take only a few
+minutes, and your comments are anonymous. All information gathered will be used to assess the
+effectiveness of the workshops for our community leaders. Thank you in advance for your time.
+A. To what degree are you using these skills in your work as an NCW leader?
+Planning
+Starting
+Using
+Was using
+Outcomes
+Not using
+to use
+to use
+routinely
+before
+1. Preparing for meetings
+O
+O
+O
+©.
+O
+and discussions
+2. Setting meeting agendas
+O
+O
+O
+O
+O
+ate:
+O
+O
+©)
+O
+O
+B. If you responded “not using” to any of the skills, please indicate your reason. For any
+outcome, choose as many reasons as apply
+Designer note: Add your own reasons below that are relevant to the organization & skill.
+Not
+Need
+relevant
+Need
+more
+Need
+Need
+for my
+more
+supervisor
+more
+more
+Outcomes
+work
+training
+support
+resources
+assistance
+1. Preparing for meetings
+O
+O
+O
+O
+O
+and discussions
+2. Setting meeting agendas
+O
+O
+O
+O
+O
+1. Bite.
+O
+O
+O
+ie)
+O
+Please comment here on other reasons you are currently using the skills learned in the instruction.
+C. As a direct result of the workshop, have you noticed positive changes related to these
+outcomes in your knowledge, skills, and attitudes/perspectives?
+1 = No, 2 = Some, 3 = A lot
+Attitudes/
+1. Preparing for meetings
+®
+®@
+®@
+®
+@
+@
+®
+®@
+@
+and discussions
+2. Setting meeting agendas
+®
+®@
+@
+®
+@
+@
+® @
+@
+7. Ete.
+® ® @
+®
+® @
+®
+®@
+@
+Please comment on how your work in the community has been influenced.
+(continued)
+
+288
+Chapter10 Designing and Conducting Formative Evaluations
+fi gu re
+Continued
+10.4
+D. For each outcome, please comment on the workshop’s strengths and your suggestions
+for improvements.
+Strengths
+Suggestions for Improvement
+Outcomes
+1. Preparing for meetings
+and discussions
+2. Setting meeting agendas
+7. Ete.
+In addition to evaluating the instruction, instruments used to gather informa-
+tion are also assessed for their clarity and utility during the formative evaluation.
+For example, if several learners ask questions about instructions or particular items
+on the attitude questionnaire or tend to leave items or sections blank, then the re-
+lated areas should be examined for clarity and modified. In addition, if any section
+of the instrument does not yield data useful for pinpointing strengths and weaknesses
+and for revising instruction, then it should also be revised or eliminated.
+For additional learning support and the school curriculum examples of formative
+evaluation, be sure to go to Appendix L, sections 1 through 7.
+SUMMARY
+Formative evaluation of instructional materials is con-
+ducted to determine the effectiveness of the materials
+and to revise them in areas where they are ineffective.
+Formative evaluations should be conducted on newly
+developed materials as well as existing materials that
+are selected based on the instructional strategy.
+Evaluations are necessary for both mediated and in-
+structor presented materials. The evaluations should
+be designed to produce data to pinpoint specific areas
+where the instruction is faulty and to suggest how it
+should be revised.
+An iterative process of formative evaluation con-
+taining at least three cycles of data collection, analy-
+sis, and revision is recommended. Each cycle focuses
+on different aspects of quality. The first cycle, one-to-
+one evaluation, is conducted to pinpoint gross errors
+in the materials. These errors typically relate to both
+the clarity of vocabulary, concepts, and examples
+used, and the motivational value of all five compo-
+nents of the instructional materials. Evaluations can
+also be conducted with content experts and individ-
+uals familiar with the characteristics of target learn-
+ers. One-to-one evaluations must be conducted with
+representatives of the target population. An interac-
+tive interview process is used so the evaluator can
+learn what was wrong with the materials and why it
+was wrong.
+The second cycle, the small-group evaluation, fol-
+lows the correction of major errors identified in the
+instruction. The group typically consists of from eight
+to twenty representative members of the target pop-
+ulation. The purpose of the small-group evaluation is
+to locate additional errors in the instructional mate-
+rials and management procedures. The elements of
+the instructional strategy are again the anchor for the
+evaluation instruments and procedures. During this
+cycle the evaluator plays a less interactive role, per-
+formance and attitude data are collected, and in-depth
+debriefings are conducted to obtain both quantitative
+and qualitative data.
+The final cycle, a field trial, is conducted follow-
+ing refinement of the materials based on the small-
+group evaluation. The purpose of this evaluation is to
+pinpoint errors in the materials when they are used
+as prescribed in the intended setting. Similar to the
+first two cycles, evaluation instrumentation and pro-
+cedures should be anchored in the five components
+of the instructional strategy. Instruments to gather
+data on learner performance and attitudes are im-
+portant. The gathering of management data such as
+the time required to use the materials and the feasi-
+bility of the management plan is also important.
+During the trial, the evaluator does not interfere as
+data are gathered from the learners or instructor, al-
+though observation while materials are used can pro-
+vide insights for interpreting data.
+Following any phase of formative evaluation, the
+designer should determine the feasibility of collecting
+
+<
+D
+Rubric for Evaluating Formative Evaluation Procedures
+289
+additional data from the learners as they return to
+the skills are being used and with what effect. The
+the context in which they will use the skills learned
+resulting information is used in the revision of the
+in the instruction. The intent is to find out whether
+instruction.
+RUBRIC FOR EVALUATING FORMATIVE EVALUATION PROCEDURES
+The summary rubric located below is appropriate for evaluating the processes used during formative evaluation.
+The rubrics for evaluating the actual materials during a formative evaluation are included in Chapters 8 and 9.
+Designer note: If an element is not relevant for your project, mark NA in the No column.
+No
+Some
+Yes_
+A. Overall Formative Evaluation Design
+Is/does the design:
+1. Based on an instructional strategy (e.g., preinstruction, presentation, participation,
+assessment, and transfer)?
+2. Use multiple data-gathering strategies?
+3. Include summaries of reviewers’ comments to locate strengths and problems?
+4. Provide for adjusting/refining materials and procedures prior to subsequent evaluation
+phases?
+B. Experts
+Did the evaluation include expert review for:
+1. Type of learning by learning specialists?
+2. Content accuracy and currency by content specialists?
+3. Appropriate complexity by learner specialists?
+4. Feasibility and transfer by content specialists?
+5. Clarity and effectiveness by target learners?
+C. Target Learners
+Did learners:
+. Represent target group?
+. Receive an orientation to provide instruction and put them at ease?
+. Receive all necessary materials (preinstruction through transfer)?
+. Complete and comment on pretest (including entry skills)?
+. Mark unclear passages and underline unfamiliar vocabulary?
+. Question unfamiliar examples and suggest alternatives?
+. Question perspectives and focus?
+. Participate in practice and rehearsal activities and comment on the helpfulness of
+feedback?
+9. Complete the posttest and comment on unclear items?
+10. Complete the attitude questionnaire and comment on the clarity of questions as well as
+their opinions?
+11. Appear comfortable with media and delivery system?
+OnNamnk
+WH
+eR
+D. Evaluators
+Did evaluators:
+1. Interact with learners during evaluation to question, clarify, elaborate, etc.?
+2. Summarize learners’ comments and responses?
+3. Identify strengths and pinpoint problems?
+4. Revise materials for obvious errors between one-to-one trials?
+E. Performance Context
+Were the following types of information collected and summarized:
+1. Learners’ ability to transfer the new knowledge and skills?
+2. Frequency of skill application (actual/ideal)?
+3. Context for skill application?
+4. Factors inhibiting use of the skills on the job?
+5. Evidence that original problems within organization were resolved?
+6. Positive changes in learners’ skills, work, or attitudes related to instruction?
+Rledatet-
+1 ues
+_ This chapter has focused on the design of the formative evaluation and the data-gathering procedures.
+‘11 describes data analysis and materials revision based on the data.
+: ~%s
+SS” ee
+
+290
+Chapter 10 Designing and Conducting Formative Evaluations
+PRACTICE
+The following exercises are based on the instructional
+analysis and strategy of main step 5, “Prescribe best
+sentence type(s) to introduce and develop each main
+point” presented in Appendices C, F, and G. The tar-
+get population is sixth-grade students who are aver-
+age and above average in writing skills. For a field trial
+formative evaluation, consider the questions and
+identify decisions you would make based on the pur-
+poses of the evaluation, the nature of the instruction,
+and the target population.
+1. Why would the designer be interested in a field
+trial of the materials on writing composition?
+2. What information would the designer collect dur-
+ing the field trial for this instruction that would
+not have been collected during the small-group
+evaluation session?
+3. Describe an appropriate sample group and in-
+structional setting that could be used to evaluate
+the instructional materials.
+. What materials would the designer include in the
+field trial?
+. Would the designer do a performance context for-
+mative evaluation for any of the phases?
+6. If so, which one(s), and why?
+. How would the designer’s procedures differ if he
+or she were conducting a field trial of adapted or
+adopted materials rather than a set of original
+materials?
+. Describe the major procedural differences be-
+tween the field trial of selected materials and the
+field trial of instructor-led instruction.
+. Develop an attitude questionnaire to use with
+learners when conducting the small-group eval-
+uations and field trials. Make your questionnaire
+appropriate for sixth-grade students who are par-
+ticipating in the formative evaluation of the writ-
+ing composition materials.
+|
+es
+FEEDBACK
+:
+1. Materials are field-tested to determine their ef-
+fectiveness with the target population when used
+under specified conditions. Field trials answer
+the question “Do these materials work for given
+learners when used in the planned learning con-
+text, and are there any improvements that can be
+made?” It helps to determine the instructional ef-
+fectiveness of the materials in the absence of
+coaching by an instructor. It also aids in deter-
+mining whether the materials are actually ready
+for use. The materials, tests, and instructions for
+both learners and instructors should be examined
+during the field trial. Have the materials had
+enough revision, or is more revision required?
+Revision at this point can be either in the mate-
+rials themselves or in suggestions for using the
+materials.
+2. The designer would probably want to collect the
+same types of information that were obtained
+during the small-group evaluation. Other infor-
+mation might include learners’ attitudes about
+the following:
+e Was instruction interesting?
+e Was instruction too easy, too difficult, or just
+right?
+e Was instruction too fast, too slow, or just right?
+e Were the materials easy to use or were they
+complicated?
+The designer might also want to include instruc-
+tors’ attitudinal information: whether the mate-
+rials are easy to use, complicated, or just right,
+and why the instructors hold these opinions.
+. An appropriate population for a field trial for the
+writing composition instruction would be one or
+more sixth-grade classes in the district that are
+heterogeneous in writing achievement (e.g., con-
+tains both average and above-average students).
+The class or classes should have teachers who are
+interested in the project and who are experienced
+in using Internet-based instruction with the class.
+They should also be experienced in working with
+students who are receiving their instruction us-
+ing personal computers, because this introduces
+
+new challenges for group management (e.¢g., stu-
+dents working on lessons rather than communi-
+cating with friends or surfing the Internet).
+4. All materials developed should be included and
+evaluated in the field trial. This should include all
+print materials, web-based materials, equipment,
+assessments, and the instructor’s guide.
+Se INO:
+6. The learning context and the performance con-
+text are the same in this case study. The designer
+might, however, wish to see how well learners are
+participating in the students’ newsletter (follow-
+through activity for motivation and transfer) and
+how well the newsletter is received by other stu-
+dents, teachers, and perhaps parents.
+7. The major difference between field evaluation of
+selected materials and original materials is that
+the instructor is present during the evaluation of
+selected existing materials. This provides the in-
+structor with the opportunity to observe the use
+of the materials and to determine the adequacy
+of the various components of the instructional
+strategy.
+References and Recommended Readings
+291
+8. With instructor-led instruction, the instructor in-
+teracts with the learners while delivering the in-
+struction. The instructor controls the practice
+and feedback components of the instruction. The
+instructor is more passive when evaluating se-
+lected materials.
+9. The attitude questionnaire (see Appendix L, sec-
+tion 7) can be given to learners to complete dur-
+ing the small-group and field trials. During the
+one-to-one trials, however, you should use the
+questionnaire as an interview form. You can
+write responses learners make on the form. The
+one-to-one trials will help you formatively evalu-
+ate the attitudinal questionnaire to determine
+whether the questions you have asked are clear.
+If you get several “I don’t know” responses, then
+rephrase the questions until the learner under-
+stands the question and expresses an opinion.
+Note on the questionnaire changes you need to
+make to clarify what you are asking. The attitu-
+dinal questionnaire can be used as an interview
+guide during the debriefing session as well. It will
+help you focus the evaluation on important com-
+ponents in the materials.
+|
+REFERENCES AND RECOMMENDED READINGS
+Bernhardt, V. (2007). Translating data into information to
+improve teaching and learning. Larchmont, NY: Eye on
+Education Press. This book does not focus on lesson-
+level evaluation, but does have good procedures for
+summarizing data for decision making at the school
+level.
+Bodzin, A. M., Price, B., & Heyden, R. (2004). A forma-
+tive evaluation approach to guide the development of
+a webtext biology curriculum. Paper presented at the
+National Association of Biology Teachers Annual
+meeting, November 7-12, 2004, Montreal, Quebec,
+Canada. Retrieved December 12, 2007, from www
+-usingexploringlife.com/downloads/nabt2001.pdf. This
+presentation reports methods for a formative eval-
+uation of a large-scale field trial of online biology
+curriculum.
+Broad, M. L. (2005). Beyond transfer of training: Engaging
+systems to improve performance. San Francisco: Pfeiffer.
+Links results of training to original performance im-
+provement needs.
+Brown, S. M., & Seidner, C. J. (Eds.). (1998). Evaluating
+corporate training: Models and issues. Boston: Kluwer
+Academic Publishers. With contributions from authors,
+this text describes evaluation models and standards
+from business and education.
+Cambre, M. (1981). Historical overview of formative eval-
+uation of instructional media products. Educational
+Communications and Technology Journal 29(1), 1-25.
+Good historical perspective on formative evaluation
+in ID.
+Carey, L. M. (2001). Measuring and evaluating school learn-
+ing. Boston: Allyn & Bacon. Chapter 10, Evaluating
+group performance; Chapter 11, Analyzing items,
+tasks, and tests; and Chapter 12, Evaluating individual
+performance and instruction will all be very helpful for
+the designer interested in more detail in synthesiz-
+ing and interpreting data to evaluate learning and
+instruction.
+Cronbach, L. J. (1975). Course improvement through eval-
+uation. Reprinted in D. A. Payne & R. F. McMorris
+(Eds.), Education and psychological measurement.
+Morristown, NJ: General Learning Press, 243-256.
+This is one of the original articles on the need for for-
+mative evaluation of instructional materials.
+Dessinger, J. C., & Moseley, J. L. (2003). Confirmative
+evaluation: Practical strategies for valuing continuous
+
+292
+Chapter1i0 Designing and Conducting Formative Evaluations
+improvement. San Francisco: Pfeiffer. Describes tech-
+niques for evaluation of the impact of training several
+months after the implementation of instruction.
+Dick, W. (2002). Evaluation in instructional design: The
+impact of Kirkpatrick’s four-level model. In R. A.
+Reiser & J. V. Dempsey (Eds.), Trends and issues in in-
+structional design and technology. Upper Saddle River:
+Merrill/Prentice Hall.
+Dick, W., & Carey, L. M. (1991). Formative evaluation.
+In L. J. Briggs, K. L. Gustafson, & M. H. Tillman
+(Eds.), Instructional design: Principles and applica-
+tions. Englewood Cliffs, NJ: Educational Technology
+Publications.
+Dick, W., & King, D. (1994). Formative evaluation in the
+performance context. Performance and Instruction,
+33(9), 3-10. Discussion of follow-up evaluation in the
+workplace.
+Druin, A. (1999). The design of children’s technology. San
+Francisco: Morgan Kaufmann Publishers. This book
+includes methodology for formative evaluation and re-
+vision of computer-based instruction and support.
+Hale, J. (2002). Performance-based evaluation: Tools and
+techniques to measure the impact of training. San
+Francisco: Pfeiffer. Contains good descriptions of col-
+lecting and using data for judging effectiveness in train-
+ing and development.
+Hall, G. E., & Hord, S. M. (1987). Change in schools.
+Albany, NY: SUNY Press. Describes stages of change
+that are useful for evaluating the impact of training in
+a performance context.
+Kirkpatrick,
+D.
+L., & Kirkpatrick, J. D.
+(2005).
+Transferring learning to behavior: Using the four levels to
+improve performance. San Francisco: Berrett-Koehler
+Publishers. The authors focus on learning transfer for
+results, the fourth level of evaluation in Kirkpatrick’s
+training evaluation model.
+Martin, F., & Dunsworth, Q. (2008). A methodical forma-
+tive evaluation of computer literacy course: What and
+how to teach. Journal of Information Technology Edu-
+cation, 6, 123-134. Retrieved January 21, 2008, from
+http://jite.org/documents/Vol6/JITEv6p123-134
+Martin217
+.pdf. A case study of formative evaluation in
+a university setting.
+Morrison, G. R., Ross, S. M., & Kemp, J. E. (2007).
+Designing effective instruction (5th ed.). Hoboken, NJ:
+Wiley. This text includes designs for formative evalu-
+ation, data displays, and interpretations.
+Nathenson, M. B., & Henderson, E. S. (1980). Using stu-
+dent feedback to improve learning materials. London:
+Croom Helm. A detailed description of the use of the
+formative evaluation process with Open University
+courses in England.
+Performance and Instruction Journal, 22(5). 1983. Special
+issue on formative evaluation. This issue carries a
+number of articles of interest to the designer. See es-
+pecially:
+Wager,
+One-to-One
+and
+Small
+Group
+Formative Evaluation; Komoski, Formative Evaluation;
+Lowe, Clinical Approach to Formative Evaluation; and
+Golas, Formative Evaluation Effectiveness and Cost.
+Prochaska, J. O., & DiClemente, C. C. (1986). Towards a
+comprehensive model of change. In W. R. Miller & N.
+Heather (Eds.), Treating addictive behaviors: Processes
+of change. New York: Plenum Press.
+Reeves, T. C., & Hedberg, J. G. (2003). Interactive learn-
+ing systems
+evaluation.
+Englewood
+Cliffs,
+NJ:
+Educational Technology Publications. The book pre-
+sents six levels of evaluation and includes formative
+techniques for e-learning processes and materials.
+Rogers, E. M. (1995). Diffusion of innovations (4th ed.).
+New York: The Free Press.
+Royse, D. D. (2001). Program evaluation: An introduction.
+Belmont, CA: Brooks/Cole-Wadsworth Thompson
+Learning. This text contains a chapter on formative
+and process evaluation readers will find informative.
+Russell, J. D., & Blake, B. L. (1988). Formative and sum-
+mative evaluation of instructional products and learn-
+ers. Educational Technology, 28(9), 22-28. This article
+distinguishes between the formative evaluation of in-
+struction and the formative evaluation of learners.
+Scott, R. O., & Yelon, S. R. (1969). The student as a co-
+author—The
+first step in formative
+evaluation.
+Educational Technology, October, 76-78. This is one of
+the few articles that describes procedures to be used in
+one-to-one formative evaluation with students.
+Scriven, M., Tyler, R., & Gagné, R. (1967). Perspectives
+of curriculum evaluation. AERA Monograph Series
+on Curriculum Evaluation. Chicago: Rand McNally.
+In this monograph, the authors made the first func-
+tional distinction between formative and summative
+evaluation.
+Shambaugh, R. N., & Magliaro, S. G. (1997). Mastering
+the possibilities. Boston: Allyn & Bacon.
+Smith, P. L., & Ragan, T. J. (2005). Instructional design
+(3rd ed:). New York: Wiley. Contains chapters on for-
+mative and summative evaluation with data displays
+and interpretations for revision.
+Tessmer, M. (1993). Planning and conducting formative
+evaluations. London: Kogan Page. A complete descrip-
+tion of the major phases of formative evaluation.
+Tessmer, M. (1994). Formative evaluation alternatives.
+Performance Improvement Quarterly, 7(1), 3-18.
+Tessmer, M. (1996). Formative evaluation. In P. Kommers,
+S. Grabinger, & J. C. Dunlap (Eds.), Hypermedia learn-
+ing environments: Instructional design and integration.
+Mahwah, NJ: Lawrence Erlbaum Associates. This
+chapter addresses formative evaluation procedures for
+electronic teaching/learning context.
+Thiagarajan, S. (1991). Formative evaluation in Per-
+formance
+Technology.
+Performance Improvement
+Quarterly, 4(2), 22-34. Discusses follow-up evaluation
+six months after implementation. Excellent references.
+Weston, C. B., LeMaistre, C., McAlpine, L., & Bordonaro,
+T. (1997). The influence of participants in formative
+evaluation on the improvement of learning from writ-
+
+References and Recommended Readings
+293
+ten instructional materials. Instructional Science, 25(5),
+instructional design. Educational Technology Research
+369-386. This empirical study using print materials
+and Development 43(3), 29-49. The article presents a
+concluded that formative revisions that incorporate
+model that depicts the feedback relationships among
+learner feedback have the most impact on improving
+various ID processes.
+student learning.
+Weston, C. B., McAlpine, L., & Bordonaro, T. (1995). A
+Many of the references at the end of Chapter 7 are useful
+model for understanding formative evaluation
+in
+sources for data synthesis, analysis, and interpretation.
+
+Identify
+Instructional
+Goal(s)
+obje
+>
+Conduct
+Revise
+Instructiona
+peiction
+Analysis
+y
+Y
+Write
+Develop
+Performance
+—————_
+Assessment
+Objectives
+Instruments
+Analyze
+Learners and
+Contexts
+ctives
+Describe various methods for summarizing data obtained from formative evaluation
+studies.
+Summarize data obtained from formative evaluation studies.
+Given summarized formative evaluation data, identify weaknesses in instructional
+materials and instructor-led instruction.
+Given formative evaluation data for a set of instructional materials, identify problems in
+the materials, and suggest revisions for the materials.
+
+| Revising Instructional
+Materials
+a
+’
+’
+Design and
+Develop
+Develop
+i
+Conduct
+:
+and Select
+:
+Instructional
+;
+-————_ _ Formative
+Instructional
+“
+Strategy
+Evaluation
+Materials
+'
+of Instruction
+|
+|
+Design and
+Conduct
+'
+Summative
+Evaluation
+Background
+f you examine almost any instructional design model, you will find major empha-
+sis on the concept of formative evaluation, that is, on collecting data to identify prob-
+lems and to revise instructional materials. During the revision process, designers must
+keep a systems perspective on their work and remain open to possibilities that revi-
+sions may be warranted in any stage of the design process. Notice the broken feed-
+back line in the model shown. From formative evaluation, the feedback line traces
+back through all stages of the design. Models often indicate that after data have been
+collected and summarized, you should revise the materials “appropriately.” Although
+a number of studies have indicated the benefit of revising instructional materials, few
+have proposed any theories around which to gather the data. In our approach to for-
+mative evaluation, we interpret the data in light of our instructional strategy and then
+make changes that seem to be indicated by the data and our understanding of the learn-
+ing process.
+Two basic types of revisions you should consider with your materials are changes
+made to the content or substance of the materials to make them more accurate or more
+effective as a learning tool and changes related to the procedures employed in using
+your materials. In this chapter, we will point out how data from various formative
+evaluation sources can be summarized and used to identify portions of your materi-
+als that should be revised. Note that you need not be concerned about the use of
+295
+
+296
+Chapteri11 Revising Instructional Materials
+complex statistics in this step of the instructional design process because simple de-
+scriptive summaries of the data are sufficient. Elaborate statistical tests are almost
+never employed in the formative evaluation and revision process.
+Concepts
+here are many different ways in which the data collected in a formative evalua-
+tion may be summarized to point to areas of learner difficulties and possible re-
+visions. The methods we describe here are merely suggestions. As you begin to work
+with your own data, you may find other techniques that will help you derive more
+insight from them. We first look at what you can do with the data and information
+from a one-to-one formative evaluation and then consider the small-group and field-
+trial phases.
+Data Analysis for One-to-One Trials
+Following the one-to-one formative evaluation the designer has very little data because
+information typically is available for only three to five learners. Since these learners
+were selected based on their diversity, the information they provide will, in all like-
+lihood, be very distinct, rather than blending into some type of group average. In other
+words, the designer must look at the similarities and differences among the responses
+of the learners and determine the best changes to make in the instruction.
+The designer has five kinds of basic information available: learner characteris-
+tics and entry skills, direct responses to the instruction, learning time, posttest per-
+formance, and responses to an attitude questionnaire, if used.
+The first step is to describe the learners who participated in the one-to-one eval-
+uation and to indicate their performance on any entry-skill measures. Next, the de-
+signer should bring together all the comments and suggestions about the instruction
+that resulted from going through it with each learner, which can be done by integrating
+everything on a master copy of the instruction using a color code to link each learner
+to his or her particular problems. It is also possible to include comments from a subject-
+matter expert and any alternative instructional approaches that were used with
+learners during the one-to-one sessions.
+Next posttest data are summarized by obtaining individual item performance and
+then combining item scores for each objective and for a total score. It is often of in-
+terest to develop a table that indicates each student’s pretest score, posttest score, and
+total learning time. In addition, student performance on the posttest should be sum-
+marized, along with any comments, for each objective. The same type of summary
+can be used for examining the data on the attitude questionnaire, if one is used at this
+point in the instruction.
+With all this information in hand, the designer is ready to revise the instruction.
+Of course, certain obvious revisions may have been made before completing the one-
+to-one sessions. Now the more difficult revisions must be made. Certainly the place
+to begin is within those sections that resulted in the poorest performance by learners
+and those that resulted in the most comments.
+First, try to determine, based on learner performance, whether your rubric or test
+items are faulty. If flawed, then changes should be made to make them clearer or con-
+sistent with the objectives and the intent of the instruction. If the items are satisfac-
+tory, and the learners performed poorly, then the instruction must be changed. You
+have three sources of suggestions for change: learner suggestions, learner performance,
+and your own reactions to the instruction. Learners often can suggest sensible
+changes. In addition, the designer should carefully examine the mistakes made by
+learners in order to identify the kinds of misinterpretations they are making and,
+therefore, the kinds of changes that might be made. You should not ignore your own
+
+Concepts
+297
+insights about what changes will make the instruction more effective. You have used
+systematic design procedures, so you have made careful descriptions of what is to be
+learned and have provided examples; you have offered students the opportunity to
+practice each skill and they have received feedback. The basic components are there!
+The usual revisions at this stage are ones of clarification of ideas and the addition or
+deletion of practice activities. Hopefully, the three sources of data will suggest the most
+appropriate steps to take.
+There will be times when it is not obvious what to do to improve your instruc-
+tion. It is sometimes wise simply to leave that part of the instruction as is and see how
+it works in the small-group formative evaluation. Alternatively, the designer can de-
+velop several approaches to solving the problem and try these out during the small-
+group evaluation.
+Data Analysis for Small-Group and Field Trials
+The small-group formative evaluation provides the designer with a somewhat differ-
+ent data summary situation. The data from eight to twenty learners are of greater col-
+lective interest than individual interest; that is, these data can show what problems
+and reactions this representative group of learners had. The available data typically
+include the following: item performance on the pretest, posttest, and responses to an
+attitude questionnaire; learning and testing time; and comments made directly in the
+materials.
+The fundamental unit of analysis for all the assessments is the individual as-
+sessment item. Performance on each item must be scored as correct or incorrect. If
+'
+an item has multiple parts, then each part should be scored and reported separately
+so that the information is not lost. This individual item information is required for
+three reasons:
+1. Item information can be useful in deciding whether there are particular problems
+with the item or whether it is effectively measuring the performance described
+in its corresponding objective. The method for doing this will be described in a
+later section.
+2. Individual item information can be used to identify the nature of the difficulties
+learners are having with the instruction. Not only is it important to know that,
+for example, half the learners missed a particular item, but it is also as important
+to know that most of those who missed it picked the same distractor in a
+multiple-choice item or made the same type of reasoning error on a problem-
+solving item.
+3. Individual item data can be combined to indicate learner performance on an ob-
+jective, and eventually, on the entire test. Sometimes, the criterion level for an
+objective is expressed in terms of getting a certain percentage of items correct on
+a set of items. The individual item data can be combined not only to show the
+percentage of items correct for an objective but also the number and percent of
+learners who achieved mastery.
+After the item data have been collected and organized into a basic item-by-
+objective table, it is then possible to construct more comprehensive data tables.
+Group’s Item-by-Objective Performance
+‘The first data summary table that should
+be constructed is an item-by-objective table, as illustrated in Table 11.1. Assume that
+we have a ten-item test that measures four objectives. Twenty learners were in the
+small-group formative evaluation.
+Although any number of computer-based programs for data analysis can be used
+to create students’ performance summaries, we recommend spreadsheet programs
+such as EXCEL because they are readily available and easy to use. Simply set up the
+analysis table in the program to reflect the structure of your test. Notice in Table 11.1
+
+298
+Chapter 11 Revising Instructional Materials
+d bd bee b
+ltem-by-Objective Analysis Table
+Objectives
+1
+2
+3
+4
+Items
+Objectives
+ITEMS
+it
+z
+3
+4
+5
+6
+7
+8
+O20"
+%
+#
+%
+Students
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+1
+8
+100
+4
+100
+2
+1
+1
+1
+1
+1
+1
+1
+1
+1
+eo
+LOO
+4
+100
+é}
+i
+il
+1
+1
+1
+1
+1
+1
+Lae
+88
+3
+tS
+4
+1
+il
+1
+1
+1
+nN
+ae:
+50
+0
+0
+Wh
+20
+it
+1
+]
+1
+1
+i
+4
+50
+2
+50
+# students
+nea
+wasan
+ella
+lls
+(Gy
+acy
+itege | AK)
+9
+correct
+% students
+9079S)
+War
+soe
+So)
+e30e
+COR
+SO mea O
+a5
+correct
+% mastering
+objectives
+(Summaries represent totals after items 6 and 8 were removed from the analysis.)
+Note: Although there were twenty students in the analysis group, data for only five students are illustrated.
+that the objectives are listed across the top of the table, and items are inserted in the
+second row within the objectives they measure. Learners are listed down the left side
+of the table, and their data are recorded in the rows beneath the items and objectives.
+A number 1 in the column beneath an item indicates a correct response, and a blank
+indicates an incorrect response for each learner. Using the number 1 to indicate cor-
+rect answers makes it very easy to sum correct answers and calculate all the other
+summary data that you will need.
+With the raw data displayed in this manner, we can use the table to create two
+summaries for analysis: item quality and learner performance. You should analyze
+item quality first, because faulty items should not be considered when analyzing
+learner performance. The bottom rows contain the data summaries needed for
+the item analysis. The first row contains the number of the twenty students who an-
+swered each item correctly. The next row contains the percentage of learners who
+answered each item correctly. These figures are obtained by dividing the total num-
+ber of students in the evaluation into the number of students who answered cor-
+rectly—that is, for item 1, 18/20 = .90 or 90 percent. The last row contains the
+percentage of the group that mastered each objective. This value is calculated by di-
+viding the number of students who mastered each objective by the total number of
+students in the analysis. In this example, learners must correctly answer all the ques-
+tions for an objective in order to master the objective.
+The purpose for the item-by-objective analysis is threefold: to determine the dif-
+ficulty of each item for the group, to determine the difficulty of each objective for the
+group, and to determine the consistency with which the set of items within an ob-
+jective measures learners’ performance on the objective. An item difficulty value is
+the percentages of learners who answer an item correctly. Item difficulty values above
+80 percent reflect relatively easy items for the group, whereas lower values reflect more
+difficult ones. Similarly, consistently high or low values for items within an objective
+reflect the difficulty of the objective for the group. For example, the difficulty values
+for items 1 and 2 in Table 11.1 (90 and 95) indicate that nearly all the learners mas-
+tered the items associated with objective 1. If these data were from a posttest, we could
+infer that the instruction related to objective 1 is effective. Conversely, if they are low,
+they point to instruction that should be considered for revision.
+The consistency of item difficulty indices within an objective typically reflects
+the quality of the items. If items are measuring the same skill, and if there is no

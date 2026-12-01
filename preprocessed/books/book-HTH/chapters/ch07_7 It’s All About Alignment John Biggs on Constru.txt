@@ -1,0 +1,410 @@
+7    It’s All About Alignment
+71
+DOI: 10.4324/9781003228165-9
+JOHN BIGGS ON CONSTRUCTIVE ALIGNMENT
+IT’S ALL ABOUT
+ALIGNMENT
+7
+
+72
+7
+2
+Curriculum Development/Instructional Design
+IT’S ALL ABOUT
+ALIGNMENT
+ARTICLE	Enhancing teaching through constructive alignment
+2
+QUOTE
+“When curriculum and assessment methods are aligned, the results
+of instruction are massively improved.” 
+3
+Why You Should Read This Article
+Paul once held a learning and research chair as professor of computer-
+supported collaborative learning (learning together with other in
+teams supported by various forms of information and communication
+technologies; computers linked together via the Internet), and this
+was a very frustrating chair to hold. Collaborative learning and its
+sister approach cooperative learning didn’t suffer from lack of interest.
+Everyone jumped on the bandwagon to use this approach to learning
+and instruction, dividing their classes into groups/teams and giving
+them tasks to carry out and/or problems to solve. But while the approach
+had many users and advocates, both with and without computers,
+a major problem was that it didn’t really work well. One reason was
+that most teachers didn’t know or hadn’t learnt how to design tasks or
+problems that were complex enough to warrant collaboration, and thus
+the students didn’t collaborate. An expensive way to say this is that the
+transactive costs
+4 of working together on the task (i.e., communication
+about and coordination of group activities) were greater than the benefits
+of collaborating on the task (i.e., being able to do something you couldn’t
+do alone or to do it better/faster than doing it alone). But this wasn’t the
+only problem. A second problem was that while the goals of collaborative
+learning and the method used to achieve those goals were well-suited to
+2
+BIGGS, J. (1996). ENHANCING TEACHING THROUGH CONSTRUCTIVE ALIGNMENT. HIGHER
+EDUCATION, 32, 347–364.
+3
+IBID., P. 350.
+4
+KIRSCHNER, P. A., SWELLER, J., KIRSCHNER, F., & ZAMBRANO, J. (2018). FROM COGNITIVE LOAD THEORY
+TO COLLABORATIVE COGNITIVE LOAD THEORY. INTERNATIONAL JOURNAL OF COMPUTER-SUPPORTED
+COLLABORATIVE LEARNING, 13, 213–233.
+Transactive costs:
+Cost-benefit analysis
+made by students
+
+73
+7    It’s All About Alignment
+each other – they were well-aligned – most if not all teachers ultimately
+assessed learners individually. There were many reasons for this: it’s
+unfair to give everyone the same grade if some worked harder than
+others, we need to know if everyone learnt what they were supposed to
+learn, we have to hinder social loafing and free-riding by some of the
+students, the school’s examination rules don’t allow for giving individual
+grades on a group project, and so forth. In other words, though the goals
+and pedagogy were aimed at working together, the assessment was
+individual and competitive; the assessment wasn’t properly aligned with
+the learning objectives and the instructional method. In 1996, John Biggs
+introduced the term “constructive alignment” to describe the situation
+where objectives, methods, and assessment are properly aligned.
+Abstract of the Article
+Two lines of thinking are becoming increasingly important in higher
+educational practice. The first derives from constructivist learning
+theory, and the second from the instructional design literature.
+Constructivism comprises a family of theories but all have in common
+the centrality of the learner’s activities in creating meaning. These and
+related ideas have important implications for teaching and assessment.
+Instructional designers for their part have emphasised alignment
+between the objectives of a course or unit and the targets for assessing
+student performance. “Constructive alignment” represents a marriage
+of the two thrusts, constructivism being used as a framework to guide
+decision-making at all stages in instructional design: in deriving
+curriculum objectives in terms of performances that represent a suitably
+high cognitive level, in deciding teaching/learning activities judged to
+elicit those performances, and to assess and summatively report student
+performance. The “performances of understanding” nominated in the
+objectives are thus used to systematically align the teaching methods and
+the assessment. The process is illustrated with reference to a professional
+development unit in educational psychology for teachers, but the model
+may be generalised to most units or programs in higher education.
+The Article
+Constructive alignment is basically a three-step, systems-based approach
+to teaching and learning where (1) the intended or desired learning
+outcomes that students are meant to achieve are defined before teaching
+takes place, (2) the chosen instructional approaches are well-suited for
+achieving the intended or desired outcomes, and (3) the assessment
+methods used are designed to reliably assess whether the intended or
+desired learning outcomes have been achieved. Figure 7.1 illustrates the
+Systems-based
+approach to teaching
+
+74
+2
+Curriculum Development/Instructional Design
+concept of constructive alignment. This isn’t about “teaching to the test”,
+it’s about ensuring that student learning goals, teaching, and learning
+activities, and assessments are aligned in relation to what students are
+expected to know and be able to do.
+FIGURE 7.1 
+CONSTRUCTIVE
+ALIGNMENT
+BETWEEN GOALS,
+INSTRUCTION,
+AND ASSESSMENT.
+1 | GOALS
+What should
+learners know or
+be able to do?
+2 | INSTRUCTION
+What are the best
+teaching/learning
+activities?
+3 | ASSESSMENT
+How can the
+achievement be
+measured?
+Biggs situated his article as an attempt to translate what he considered
+to be important features of constructivism on teaching and assessment.
+This is important because, as we discussed in How Learning Happens,
+constructivism is a theory of knowledge and knowing and not a theory
+of instruction. He distinguishes between what he calls the objectivist
+tradition based on a dualism between knower and known where teachers
+transmit knowledge and constructivism and phenomenography where
+learners construct meaning. He notes that teachers have a real problem
+in moving from focussing on the learner and their world and organising
+instructional experiences to do this. He calls this “the familiar hiatus
+between espoused theory and theory-in-use” (p. 349). In other words, how
+do you actualise the principles of constructivism in a nonprescriptive
+instructional way?
+Instruction as an Internally Aligned System
+Biggs saw teaching as a complex system. In the classroom it involves
+teachers, students, teaching contexts, student learning activities, and
+outcomes. Characteristic of systems is that its components interact with
+each other with the goal of achieving what Von Bertalanffy (1968) calls
+a stable equilibrium. Stepping away from the goals and the instruction,
+Phenomenography
+Constructive
+alignment
+
+75
+7    It’s All About Alignment
+he illustrated this as what can be called the tail wagging the dog. He
+wrote “if the set assessment tasks address lower cognitive level activities
+than those nominated in the curriculum objectives, equilibrium will be
+achieved at a lower level; the system will be driven by backwash from
+testing, not by the curriculum. Attempts to enhance teaching need to
+address the system as a whole, not simply add “good” components, such
+as a new curriculum or methods” (p. 350). Put simply, if you test for
+factual knowledge, kids will learn facts no matter what the goals were
+and/or how hard you try to teach them to apply the facts or principles etc.
+He then borrowed from (one could also say stole) Cohen’s idea of
+Instructional alignment. Cohen (1987) wrote, “Instructional alignment
+describes the extent to which stimulus conditions match among three
+instructional components: intended outcomes, instructional processes,
+and instructional assessment” (p. 19) and that when “critical features of
+instructional stimuli match those of assessment, effect sizes routinely
+reach 1.2 to 3 sigma” (Bloom’s 2-sigma effect is discussed in HLH,
+Chapter 13). The problem here is that Cohen discussed this in a mastery
+learning framework which Biggs, as a constructivist, considered to be
+too objectivist and narrow. He wrote: “While mastery learning produces
+positive results when dealing with narrow, quantitatively defined
+performances, there is no evidence that mastery learning is of value to
+those interested in achieving broader outcomes” (p. 350). Crucial here,
+and possibly the reason why he changed instructional alignment to
+constructive alignment, is that the benefits of alignment can also be
+found when the system is aligned to achieving high cognitive level goals
+where learners need to construct their own meaning.
+From Aims to Objectives
+As can be seen in Figure 7.1 there’s a strong relationship between the
+goals, the instruction, and the assessment. You can do all you want with
+the first two, but if the student knows the way they will be assessed and
+on what, then the only thing that they’re interested in is the assessment.
+In this way, the assessment which follows the goals and instruction in
+time (i.e., is the tail end of the alignment) drives the learning and thus,
+the wags the dog. Based on this backwash-/tail-wagging-the-dog-effect,
+Biggs saw learning objectives in terms of five levels of task performance,
+namely:
+1. Prestructural: The task is carried out wrong; the student hasn’t under­
+stood the point.
+2. Unistructural: One or a few aspects of the task are picked up (nominal
+understanding).
+Tail wagging the dog
+Instructional
+alignment
+Five levels of task
+performance
+
+76
+2
+Curriculum Development/Instructional Design
+3. Multistructural: Some task aspects are learned but aren’t integrated
+(knowing about).
+4. Relational: All aspects are integrated into a coherent whole (applica­
+tion, appreciating relationships).
+5. Extended abstract: Reconceptualised at a higher abstraction level
+(reflect, generalise, and far transfer involving metacognition).
+He, along with Kevin Collis, originally proposed this in 1982 and called
+it the SOLO taxonomy (Structure of the Observed Learning Outcome;
+discussed further in Chapter 27). At that time, he saw it as way to classify
+learning outcomes in terms of their complexity. This taxonomy allowed
+teachers to assess students’ work in terms of its quality not in terms of
+how many pieces of information they got right. Having a performative
+notion of understanding would, in his view, enable teachers to specify
+those things that students need to do to demonstrate particular levels of
+understanding.
+Teaching/Learning Activities
+The next step is to choose the proper teaching/learning activities. The
+methods chosen must engage students in activities that are most likely
+to necessitate their performing in the way designated in the objectives.
+Another way of approaching this is determining what activities which
+teaching methods are most likely to produce; that is, selecting teaching/
+learning activities (TLAs) that specifically address one or more desired
+levels of performance. Take, for example, a teacher who wants their
+students to be able to apply a principle in different specific situations.
+They shouldn’t have the students simply recite the principle on a test or
+ask them to apply it in the situation in which it was taught. Better would
+be to ask them which principles would work in what situations (and why)
+and then present them with different situations in which they needed to
+apply it.
+Biggs emphasises that the teacher doesn’t have sole responsibility for
+setting up the TLAs as individual and social activities also, in his words,
+lead to “construction of knowledge”. In the first place, the teacher has
+primary control over formal teaching activities such as lectures, tutorials,
+labs as well as setting up formal cooperative activities involving peers,
+such as discussion groups and brainstorming. In addition there are peer-
+controlled activities which can range from formal activities initiated by the
+teacher (e.g., groupwork) to informal and/or spontaneous collaboration
+inside and outside the classroom. Finally, there are self-controlled activities
+which include “anything that goes under the heading of independent
+SOLO: Structure
+of the Observed
+Learning Outcome
+Teaching/learning
+activity (TLA)
+Teacher control
+Peer control
+Self control
+
+77
+7    It’s All About Alignment
+learning and study, including specific strategies for extracting meaning
+from text such as summarizing and note-taking, general study skills, and
+metacognitive strategy use” (p. 354–355).
+Assessment and Grading
+Assessment is about judging the whole performance of the student
+against predetermined and public criteria. In deciding the assessment
+tasks, it is necessary to judge the extent to which they embody the target
+performances of understanding, and how well they lend themselves
+to evaluating individual student performances. Again, another way of
+approaching this is asking what levels of understanding assessment tasks
+are likely to elicit.
+Biggs then walks the reader through what he calls “typical” assessment
+tasks (remember, he is looking at all of this through a constructivist lens)
+and comments on each. Here he conflates what students study during
+assessment and what the assessment meant to measure. He begins
+with a discussion of research by Tang (1991) in which he asked students
+how they prepared for an essay exam. The answers were rote learning,
+question spotting, going through past papers, underlining, organising
+study time and materials, memorising . . . He concludes that few of
+the activities employed address high level curriculum objectives and
+[remarkably] that
+The practice of marking examinations “analytically” (by aggre­
+gating marks as points are made), which is common in large
+classes with multiple markers, means that higher level under­
+standing performances tend not to be in focus . . . One student . . .
+answered a “compare-and-contrast” [history] question . . . simply
+by listing the life histories of each. She didn’t answer the ques­
+tion, but made many points, thereby obtaining the highest mark
+in the class. (p. 356)
+Biggs judges the assessment based upon the answers!
+He continues this for “objective/multiple choice-tests” (p. 357) on
+the one hand stating that they can assess high-level thinking and then
+excoriating them because teachers implement them improperly. He
+calls this the “insurmountable problem with quantitative approaches to
+assessment” concluding that “All the above modes of assessment, then,
+are inadequate for much tertiary teaching”.
+Assessment
+
+78
+2
+Curriculum Development/Instructional Design
+BIGGS’ NON SEQUITUR: AN ANALOGY
+WHEN PAUL gives a presentation, he often asks the audience
+if they feel that people should follow a healthy diet and they
+almost unanimously answer yes. Then he asks them to list the
+foods that they prefer to eat. [BTW: He does this to show them
+that what they prefer is not always what’s best for them: learning
+styles]. The results are always the same, namely the foods are
+either fatty, salty, or sweet or a combination thereof. Does this
+mean that the people in the audience don’t want to eat in a
+healthy way? Does he conclude that their own health isn’t in
+focus? And should he conclude that everything that people eat
+is inadequate for good nutrition? No! The only conclusion is
+that while the goal is to live healthily (by analogy taking an essay
+exam) what the audience does doesn’t always achieve this (by
+analogy deep understanding).
+Guidelines for
+choosing the
+proper assessment
+technique
+Biggs gives three general guidelines for choosing the proper
+assessment technique which, in our opinion, are valid for all
+assessments, from memorisation to far transfer namely, determine (1) the
+qualities you’re looking for, (2) if the assessment should be taken out
+of its practical context or should be presented in a practical or subject-
+rich situation, and (3) who should set the criteria, provide evidence, and
+assess the evidence.
+He concludes with a model of instruction that he considers to be
+simple and intuitive where:
+
+Q Teachers are clear about what they want students to learn, and how
+they should show this.
+
+Q Performance objectives are arranged in a hierarchy from most to least
+acceptable (a propos his levels), which become the grading system (A,
+B, C, D, and F).
+
+Q Students are being put in situations which are likely to provoke
+required learnings.
+
+Q Students provide evidence that their learning matched the objectives.
+Conclusions
+Effective learning is a matter of alignment. The goals, methods, and
+assessment need to be aligned. It’s extremely important to note here that
+while Biggs based part of his constructive alignment in constructivism
+
+79
+7    It’s All About Alignment
+(renaming it constructive as opposed to instructional), the concept of
+alignment is universal. If your goal is to learn something by rote, then
+you need to choose an approach to teaching that’s aimed at effective,
+efficient, and enjoyable rote learning (yes, all three are possible even for
+rote learning), and you need to assess the rote learning with a proper
+assessment of rote learning. The same is true for applying, evaluating, or
+any other goal that you can choose for your teaching.
+What this means is that you as the teacher need to step back from the
+one-size-fits-all mentality presented by modern-day educational gurus,
+that one specific pedagogy works and should be applied. Yes, learning
+in teams has its place in the teachers’ toolkit, but not for everything. The
+same is true for drill-and-practice, story-telling, working on problems
+or projects, or whatever. This doesn’t mean that all approaches are
+good (i.e., are effective, efficient, enjoyable/successful). Some just don’t
+like learning to solve problems by solving problems or doing things by
+discovery learning because discovery is so motivating and engaging.
+What it does mean is that after acquiring the knowledge needed to solve
+a problem, the next step is to have students practice solving problems if
+your goal is to have them be able to do this.
+Takeaways
+
+Q Alignment means that there’s a match among the intended outcomes,
+the instructional/teaching processes, and the assessment.
+
+Q Teachers must be clear about what they want students to learn, and
+how they would show this.
+
+Q A performative notion of understanding enables you to specify what
+students need to do to demonstrate particular levels of understanding.
+
+Q Students need to be put in situations where they are likely they can
+exhibit the required learning/performance.
+
+Q Good teaching/instruction means good alignment.
+References
+BIGGS, J. B. (1996). ENHANCING TEACHING THROUGH CONSTRUCTIVE ALIGNMENT. HIGHER
+EDUCATION, 32, 1–18.
+AVAILABLE VIA HTTPS://TINYURL.COM/4U57PZS6
+BIGGS, J. B., & COLLIS, K. F. (1982). EVALUATING THE QUALITY OF LEARNING: THE SOLO TAXONOMY
+(STRUCTURE OF THE OBSERVED LEARNING OUTCOME). ACADEMIC PRESS.
+COHEN, S. A. (1987). INSTRUCTIONAL ALIGNMENT: SEARCHING FOR A MAGIC BULLET.
+EDUCATIONAL RESEARCHER, 16(8), 16–20.
+TANG, K. C. C. (1991). EFFECTS OF DIFFERENT ASSESSMENT METHODS ON TERTIARY STUDENTS”
+APPROACHES TO STUDYING. UNPUBLISHED PHD DISSERTATION, UNIVERSITY OF HONG KONG.
+VON BERTALANFFY, L. (1968). GENERAL SYSTEMS THEORY. BRAZILLER.
+
+80
+2
+Curriculum Development/Instructional Design
+Suggested Readings and Links
+BIGGS, J. B. (2014). CONSTRUCTIVE ALIGNMENT IN UNIVERSITY TEACHING.
+HERDSA REVIEW OF HIGHER. EDUCATION, 1(5), 5–22.
+AVAILABLE VIA WWW.HERDSA.ORG.AU/SYSTEM/FILES/
+HERDSARHE2014V01P05_0.PDF
+BIGGS. J. B. (2003). ALIGNING TEACHING FOR CONSTRUCTING LEARNING.
+THE HIGHER EDUCATION ACADEMY, 1(4).
+AVAILABLE VIA HTTPS://TINYURL.COM/7H3DZPA8
+VIDEOS
+WHY SHOULD ASSESSMENTS, LEARNING OBJECTIVES, AND
+INSTRUCTIONAL STRATEGIES BE ALIGNED?
+Assessments should reveal how well students have learned what we want them
+to learn while instruction ensures that they learn it. For this to occur, assessments,
+learning objectives, and instructional strategies need to be closely aligned so that
+they reinforce one another.
+AVAILABLE VIA WWW.CMU.EDU/TEACHING/ASSESSMENT/BASICS/
+ALIGNMENT.HTML
+JOHN BIGGS,
+CONSTRUCTIVE ALIGNMENT AND S.O.L.O. – COURSERA.
+AVAILABLE VIA HTTPS://TINYURL.COM/BA5833S5
+WEBSITES
+WEBSITE OF JOHN BIGGS
+AVAILABLE VIA WWW.JOHNBIGGS.COM.AU/ACADEMIC/
+CONSTRUCTIVE-ALIGNMENT/

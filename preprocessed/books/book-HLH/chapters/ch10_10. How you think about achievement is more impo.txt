@@ -1,0 +1,335 @@
+10    PERCEPTION OF ACHIEVEMENT IS IMPORTANT
+10
+HOW YOU THINK ABOUT
+ACHIEVEMENT IS MORE
+IMPORTANT THAN THE
+ACHIEVEMENT ITSELF
+ATTRIBUTION THEORY
+97
+
+98
+II
+PREREQUISITES FOR LEARNING
+HOW YOU THINK ABOUT
+ACHIEVEMENT IS MORE
+IMPORTANT THAN THE
+ACHIEVEMENT ITSELF
+10
+PAPER
+
+“An attributional theory of achievement motivation and
+emotion”1
+QUOTE
+“A virtually infinite number of causal ascriptions are available in
+memory. However, within the achievement domain, a relatively small
+number from the vast array tend to be salient. The most dominant
+of these causes are ability and effort. That is, success is ascribed to
+high ability and hard work, and failure is attributed to low ability
+and the absence of trying”.
+Why you should read this article
+When a football team loses a game, the coach is usually interviewed
+afterwards and you tend to get two types of response. The first coach will
+blame the referee, the opponents’ unambitious tactics (they parked the
+bus in front of the goal), or just plain bad luck. In some cases, they will
+even blame the pitch. The second type of coach will not blame external
+factors and instead look inwards and blame the team themselves,
+claiming, “we just didn’t work hard enough today” or “the strikers didn’t
+get the passes they should have gotten”. Both of these responses are an
+attempt to not only make sense of a particular performance, but also
+to ensure any future performance will still be under their control. The
+coach who blames the referee allows his team to retain a degree of agency
+in the future, as they will not always have the same referee. (However,
+the coach is also missing a vital opportunity for the team to learn from
+1
+
+WEINER, B. (1985). AN ATTRIBUTIONAL THEORY OF ACHIEVEMENT MOTIVATION AND EMOTION.
+PSYCHOLOGICAL REVIEW, 92(4), 548–573.
+
+99
+10    PERCEPTION OF ACHIEVEMENT IS IMPORTANT
+their mistakes in the match.) Similarly, the coach who assigns blame on
+internal factors like effort is not saying his team are perpetually not good
+enough. After all, many teams with “inferior” players can beat “superior”
+teams with the right tactics and application. (S)he is saying that they can
+increase their effort in the future and perform better. One thing you’ll
+almost never hear a coach say is “they have better players than we do
+and so are a much better team” despite the fact that often this is the most
+obvious factor to anyone watching the game.
+Attribution theory is essentially the causes that individuals attribute
+to their own successes or failures. Weiner’s work looks more closely at
+how those perceptions affect their emotional state and crucially, how that
+process affects their subsequent motivation for future tasks. A hugely
+important factor is that the perceived cause is more significant that the
+actual cause. For example, a student’s emotional response to a bad test
+score is more important than the score itself because it can establish a
+pattern of future behaviour that can prove to be self-defeating. As Hamlet
+said to Rosencrantz, “there is nothing either good or bad, but thinking
+makes it so”. If a student feels that their poor score in a mathematics test
+is down to a fundamental lack of ability that they have no control over,
+then their negative emotional response is likely to result in a lack of
+effort in the future despite the fact that this might not be true. However,
+if a student blames poor performance on a lack of effort, they may feel
+an initial degree of shame but there is still the possibility that they can
+change this behaviour in the future to achieve success.
+This article by Bernard Weiner (1985) seeks to systematise how
+students in achievement-related contexts attribute causes to academic
+outcomes, and how those attributions affect future motivation and
+performance. As Heider noted in 1958, we are all “naïve psychologists”
+seeking to make sense of an uncertain world and understanding
+how students respond to academic performance and how this affects
+their future motivation is an important string to any teacher’s bow
+(Heider, 1958).
+Abstract of the article
+A theory of motivation and emotion is proposed in which causal
+ascriptions play a key role. It is first documented that in achievement-
+related contexts there are a few dominant causal perceptions. The
+perceived causes of success and failure share three common properties:
+locus, stability, and controllability, with intentionality and globality
+as other possible causal structures. The perceived stability of causes
+influences changes in expectancy of success; all three dimensions of
+causality affect a variety of common emotional experiences, including
+ATTRIBUTION
+THEORY
+What we think
+causes our successes
+or failures
+EXAMPLE
+Perceived vs.
+actual cause
+
+100
+II
+PREREQUISITES FOR LEARNING
+However, it was realised that this did not quite capture the problem
+as to the “naïve attributor”, effort might be perceived as a stable
+characteristic and tasks can be changed to become easy or difficult.
+Although effort is an unstable cause in the sense that we can expend
+more or less effort in a given situation, there is also the belief that
+a person can be just simply lazy, which is seen as a far more stable
+construct. As Rosenbaum (1972) notes, mood, fatigue, and effort are all
+internal and unstable causes but effort is different in the sense that it can
+anger, gratitude, guilt, hopelessness, pity, pride, and shame. Expectancy
+and affect, in turn, are presumed to guide motivated behavior. The theory
+therefore relates the structure of thinking to the dynamics of feeling and
+action. Analysis of a created motivational episode involving achievement
+strivings is offered, and numerous empirical observations are examined
+from this theoretical position. The strength of the empirical evidence, the
+capability of this theory to address prevalent human emotions, and the
+potential generality of the conception are stressed.
+The article
+Building on the pioneering work of Fritz Heider in the 1950s, Bernard
+Weiner establishes the fact that causes within achievement contexts are
+broadly ascribed to a set of internal and external factors. For example,
+a student might ascribe poor performance on a test to an internal cause
+such as lack of effort or ability or they might ascribe it to an external one
+such as test difficulty or teacher bias. Weiner developed this idea in the
+1970s when he noted that within both of these domains, some causes
+are stable whereas some are prone to fluctuation. Furthermore, students
+tend to attribute academic outcomes to one of the following four causes:
+ability, effort, task difficulty, or luck. Of these four, ability and effort were
+cited as the most common.
+In addition to the locus dimension, Weiner added another to this
+dynamic: stability, which describes how stable these specific causes
+are over time – something which becomes crucial when considering
+how much control one has and as a result, how motivated one is in the
+future. In this dimension, elements such as ability or aptitude are seen
+as relatively stable causes whereas mood and effort are seen as more
+variable.
+CAUSES OF
+ACADEMIC
+OUTCOMES:
+• Ability
+• Effort
+• Difficulty
+• Luck
+TABLE 10.1
+LOCUS OF
+CONTROL
+DIMENSION 1
+(ADAPTED FROM
+WEINER, 1985)
+Internal
+External
+Stable
+Ability
+Task Difficulty
+Unstable
+Effort
+Luck
+
+10    PERCEPTION OF ACHIEVEMENT IS IMPORTANT
+101
+be manipulated in a way that mood or fatigue cannot. Therefore, a third
+dimension of “controllability” (Weiner, 1979) was added to account for
+this. So for example, a cause of success or failure might be internal yet
+uncontrollable, such as mathematics aptitude. It’s not uncommon to hear
+students, or indeed many adults, say “I’m just not good with numbers”.
+Link between
+experience and
+expectation
+TABLE 10.2
+LOCUS
+DIMENSION 2.
+(ADAPTED FROM
+WEINER, 1985)
+Internal
+External
+Controllable Uncontrollable
+Controllable Uncontrollable
+Stable
+Effort
+Ability
+Teacher bias
+Difficulty of test
+Unstable Domain
+Mood
+Lack of help
+Luck knowledge
+Crucially, when students experience success or failure and ascribe
+causes to those outcomes, those attributions affect their expectations
+of future failure or success. There is also the question of incentive – a
+student may feel confidence and expect success but their motivation
+to work for a test may depend on whether that test counts towards their
+final grade or whether it is just a one-off test. Weiner then details the
+emotional response to attributing different causes to performance.
+Following the outcome of an event, individuals will experience an
+initial positive or negative reaction or what is described as a “primitive”
+emotion. The next thing to happen is to ascribe a cause to that outcome
+and this is where emotions such as anger, shame and guilt can have a
+devastating impact on future performance.
+So students who experience failure and attribute that to internal,
+stable causes such as personality or ability are likely to experience a lack
+of self-esteem and will often shut down and give up, saying “I’m just
+no good at this”. Conversely, students who attribute failure to external,
+unstable causes are likely to blame it on other people or outside factors
+and so miss an opportunity for growth and reflection that might lead to
+future improvement.
+Conclusions/implications of the work for educational
+practice
+When students experience academic success, the behaviour that led to
+that success is positively reinforced and they are likely to engage in that
+behaviour again. Conversely, when a student experiences failure, their
+evaluation of that failure is critical in determining future behaviours.
+By attributing their failure to an internal and stable cause such as
+ability, their emotional response can be shame, guilt, and frustration
+and can lead to a negative cycle of underachievement. However, in
+Causes of success
+or failure are not
+often clear
+
+102
+II
+PREREQUISITES FOR LEARNING
+PRIZES FOR ALL
+Not good for long-
+term motivation
+many cases, the factors determining success or failure are not so set in
+stone. The combination of unstable causes such as effort, persistence,
+and specific subject knowledge go a very long way in most academic
+environments and are malleable, that is to say, students can do
+something about it.
+The other important factor is to remember to always be honest with
+students in terms of their effort and level of attainment. It is one thing
+to inspire students but another to give them a false picture of where they
+are that can have potentially damaging effects. For example as Weiner
+(1980) notes:
+Causal attributions determine affective reactions to success and
+failure. For example, one is not likely to experience pride in success,
+or feelings of competence, when receiving an “A” from a teacher who
+gives only that grade, or when defeating a tennis player who always
+loses.
+(p. 362)
+The teacher who only says positive things to their students is a little
+bit like the boy who cried wolf. Praise is a potent tool to use in motivating
+students, but if it becomes the default, then students develop a resistance
+to it and disregard it. However, the teacher who can cultivate a culture
+where success is linked to effort and not latent ability is likely to
+contribute to student success.
+How to use the work in your teaching
+Attribution theory is probably most useful when working with
+students who have experienced repeated academic failure and have
+low motivation. Those types of students can often become trapped
+in a negative cycle where learned helplessness takes over and their
+behaviour becomes a self-fulfilling prophecy. With students like this,
+it is crucial to address fundamental beliefs about their performance
+in order to improve future performance, and so a coaching approach
+where they’re asked a series of questions with a period of reflection
+can yield positive results. The kinds of questions teachers might
+ask are:
+1. What happened in that test?
+2. How did you feel about it? (primitive emotion)
+3. Is this something to do with you or something else? (internal/external)
+4. Is this reason fixed or does it change over time? (stable/unstable)
+5. Can you change this and if so, how? (controllability)
+Five key questions
+for demotivated
+students
+
+10    PERCEPTION OF ACHIEVEMENT IS IMPORTANT
+103
+It may be the case that there are genuine external/uncontrollable
+factors which have affected student performance such as the difficulty of
+a particular test or just plain bad luck, but the crucial point is that their
+perception of the cause is more significant than the actual cause. The
+more a student feels that they have no control over a situation, the less
+they are likely to respond positively to that situation. The vast majority of
+students are doing tasks that are within their capability given a relatively
+constructive set of personal conditions, proper instruction, and the
+requisite amount of effort.
+A vital aspect of attribution theory is the extent to which individuals
+feel they have ownership over a situation. If a student has a misconception
+about their academic performance, citing internal causes such as
+a lack of ability or external ones like teacher bias as a reason for
+underachievement, it can be transformative to shift their thinking
+towards variables that they can do something about such as increased
+effort, skills, and knowledge; all of which they can change with the right
+approach.
+Takeaways
+■
+■When attributing academic success or failure to particular causes,
+there are three common properties: locus, stability, and controllability.
+■
+■The perceived cause of academic performance is as significant as the
+actual cause.
+■
+■The relative stability of a cause affects how students will “expect” suc-
+cess in the future.
+■
+■Student’s emotional response to performance can profoundly affect
+future motivation.
+■
+■It is important to shift student thinking away from uncontrollable
+factors to controllable ones.
+■
+■Constant positive praise can dilute the effect of that praise over time.
+References
+HEIDER, F. (1958). THE PSYCHOLOGY OF INTERPERSONAL RELATIONS. NEW YORK, NY: JOHN WILEY &
+SONS.
+ROSENBAUM, R. M. (1972). A DIMENSIONAL ANALYSIS OF THE PERCEIVED CAUSES OF SUCCESS
+AND FAILURE. UNPUBLISHED DOCTORAL DISSERTATION, UNIVERSITY OF CALIFORNIA, LOS
+ANGELES, 1972.
+WEINER, B. (1979). A THEORY OF MOTIVATION FOR SOME CLASSROOM EXPERIENCES. JOURNAL
+OF EDUCATIONAL PSYCHOLOGY, 71, 3–25.
+WEINER, B. (1980). HUMAN MOTIVATION. NEW YORK, NY: HOLT, RINEHART & WINSTON.
+WEINER, B. (1985). AN ATTRIBUTIONAL THEORY OF ACHIEVEMENT MOTIVATION AND EMOTION.
+PSYCHOLOGICAL REVIEW, 92(4), 548–573. AVAILABLE FROM HTTPS://PDFS.SEMANTICSCHOLAR.
+ORG/23DB/126E3C39983E1F72964544636103C6C313C2.PDF.
+OWNERSHIP
+Students need
+to feel they have
+control
+
+104
+II
+PREREQUISITES FOR LEARNING
+Suggested readings and links
+USEFUL PRIMER OF ATTRIBUTION THEORY WITH POSSIBLE
+APPLICATIONS: WWW.INSTRUCTIONALDESIGN.ORG/THEORIES/
+ATTRIBUTION-THEORY/
+MCLEOD, S. A. (2012). ATTRIBUTION THEORY.
+AVAILABLE FROM WWW.SIMPLYPSYCHOLOGY.ORG/ATTRIBUTION-
+THEORY.HTML.
+ATTRIBUTION THEORY – BASIC COVARIATION (VIDEO FROM
+KHAN ACADEMY): WWW.KHANACADEMY.ORG/TEST-PREP/MCAT/
+INDIVIDUALS-AND-SOCIETY/PERCEPTION-PREJUDICE-AND-BIAS/V/
+ATTRIBUTION-THEORY-BASIC-COVARIATION

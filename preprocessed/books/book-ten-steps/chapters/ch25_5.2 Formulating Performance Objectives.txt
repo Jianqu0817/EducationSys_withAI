@@ -1,0 +1,206 @@
+Step 2: Design Performance Assessments  89
+problems are observed on the work floor or when such problems are used as
+the justification for developing a training program. Performance deficiencies
+indicate discrepancies between the expected or desired performance and
+the actual task performance. The most common method used to assess such
+deficiencies is interviewing the trainers (i.e., asking trainers what the typical
+problems are that their learners encounter), the target learners (i.e., asking
+employees what problems they encounter), and their managers or supervi-
+sors (i.e., asking the target learners’ superiors which undesired effects of the
+observed problems are most important for them or are most deleterious
+to the organization). The to-be-developed training program will obviously
+focus on constituent skills where performance deficiencies are exhibited.
+5.2  Formulating Performance Objectives
+Many instructional design models use performance objectives—the desired
+results of learning experiences—as the main input for the design decisions
+to be made. In such models, instructional methods are selected for each
+performance objective and each objective has its corresponding test item
+or items that follow the training program. This is absolutely not the case
+for the Ten Steps! According to the Ten Steps, in complex learning it is
+precisely the integration and coordination of constituent skills described
+Figure 5.2 
+Observing the use of objects and tools by proficient task perform-
+ers may be helpful to identify relevant constituent skills.
+
+90  Step 2: Design Performance Assessments
+by the performance objectives that must be supported by the training pro-
+gram (i.e., integrative goals; Gagné & Merrill, 1990). Thus, instructional meth-
+ods cannot be linked to one specific objective but must always be linked
+to interrelated sets of objectives that can be hierarchical, heterarchical, or
+retiary and can have a temporal, simultaneous, or transposable relationship.
+This means that design decisions in the Ten Steps are based directly on the
+characteristics of learning tasks (Step 1) and task analysis results (Steps 5–6
+and 8–9), not on the separate objectives. Nevertheless, a performance objec-
+tive is specified for each constituent skill identified in the skill hierarchy
+because in performance of the whole skill, these aspects will also become
+visible—often in the form of points of improvement—and will give the
+designer or trainer a foothold for solving the learning problems, filling the
+deficiencies, or designing task support and feedback. The integrated set of
+objectives thus describes the different aspects of effective whole-task perfor-
+mance. Well-formulated performance objectives (Mager, 1997) contain an
+action verb that clearly reflects the desired performance after the training,
+the conditions under which the skill is performed, the tools and objects
+required (most discussions of performance objectives do not include this
+aspect), and—last but not least—the standards for acceptable performance,
+including criteria, values, and attitudes (see Figure 5.3).
+Figure 5.3  Four main elements of a performance objective.
+
+Step 2: Design Performance Assessments  91
+Action Verbs
+An action verb clearly states what learners will be able to do after having
+completed the training or learning experience. It should indicate observ-
+able, attainable, and measurable behaviors. The most common mistake is to
+use verbs like ‘comprehend,’ ‘understand,’ ‘be aware of,’ ‘be familiar with,’ or
+‘know.’ These verbs should be avoided in performance objectives because
+they do not describe what learners will be able to do after the training but
+what they need to know in order to do this. This is another type of analysis
+that is only performed in Steps 6 and 9. See Table 5.1 for an example of the
+types of action verbs that you can use for the two highest levels of Bloom’s
+Revised Taxonomy (Anderson & Krathwohl, 2001).
+Performance Conditions
+The performance conditions specify the circumstances under which the
+constituent skill must be performed (in the swimming diploma example this
+was ‘fully clothed’ as the condition for ‘treading water’). They may include
+safety risks (e.g., if the skill has to be carried out in a critical working sys-
+tem), time stress (e.g., delay or slow work could cause major problems),
+Table 5.1  Action verbs in the cognitive domain.
+Evaluation—Assessing the value of ideas and things. Involves acts of
+decision making, judging, or selecting based on criteria and rationale.
+Requires synthesis in order to evaluate.
+Appraise
+Assess
+Check
+Choose
+Compare
+Critique
+Decide on/to
+Determine value of
+Discriminate
+Estimate
+Evaluate
+Grade
+Inspect
+Judge
+Measure
+Monitor
+Rank
+Rate
+Research
+Review
+Revise
+Score
+Select
+Value
+Synthesis—Assembling a whole into parts. Combines elements to form
+new entity from original one, the creative process. Requires analysis in
+order to synthesize.
+Arrange
+Assemble
+Collect
+Combine
+Compose
+Conclude
+Construct
+Create
+Design
+Determine
+Relationship of parts
+Diagnose
+Differentiate
+Dissect
+Examine
+Formulate
+Manage
+Organize
+Plan
+Prepare
+Propose
+Refute
+Set up
+
+92  Step 2: Design Performance Assessments
+workload (e.g., in addition to tasks already being carried out which cannot
+be transferred to others), environmental factors (e.g., amount of noise, light,
+weather conditions), time-sharing requirements (e.g., if the skill has to be
+performed simultaneously with other skills), social factors (e.g., in a hos-
+tile group/environment or a friendly team), and so forth. The conditions
+should be specified in such a way that the transfer-of-training problem is
+minimized.
+Consider the surgeon who is usually trained under optimal conditions
+(i.e., sterile operating room, good lighting, modern tools, and a full staff
+of well-trained assistants). If (s)he is a military surgeon who might be sent
+to a combat zone, s(he) will also have to perform that same surgery under
+less than optimal conditions (e.g., battlefield hospital, poor lighting, limited
+tools, and minimal and possibly poorly trained local staff). Often, relevant
+conditions have already resulted from the design of the learning tasks, where
+dimensions are determined on which tasks differ from each other in the real
+world (see Section 4.3 on variability of practice). One dimension pertains to
+the conditions under which the task is performed; these conditions are also
+relevant to the formulation of performance objectives.
+Tools and Objects
+The tools and objects necessary to perform a particular constituent skill are
+specified in the performance objective for that skill. On one hand, the neces-
+sary objects and tools must be documented so that a learning environment
+can be developed that is suitable for practicing and, thus, learning to carry
+out the tasks. All objects and tools, or—low or high fidelity—simulations
+or imitations of them, must be available in this task environment. On the
+other hand, because some tools and objects may quickly change from year to
+year (e.g., computer hardware, input devices, and software programs; medical
+diagnostic and treatment equipment; tax laws, codes, and regulations, etc.)
+it is also important to document which performance objectives and which
+related constituent skills are affected by the introduction of new objects and
+tools. This will greatly simplify updating existing training programs as well as
+designing programs for retraining.
+Standards: Criteria, Values, and Attitudes
+Performance objectives should contain standards for acceptable perfor-
+mance, including the relevant criteria, values, and attitudes. Criteria refer to
+minimum requirements that must be met in terms of accuracy, speed, pro-
+ductivity, percentage of errors, tolerances and wastes, time requirements, and
+so forth (in the swimming example: How many seconds the child has to
+tread water). This will answer any question such as: How many? How fast?
+How well? Examples of criteria are: ‘at least five will be produced,’ ‘within
+10 minutes,’ or ‘without error.’
+
+Step 2: Design Performance Assessments  93
+Values typically do not specify a—quantifiable—minimum requirement
+but indicate that the constituent skill should be performed according to
+appropriate rules, regulations, or conventions (in the swimming example
+there are conventions of how to turn along one’s body axis when going from
+the crawl to the backstroke). Examples of such values are: ‘taking the ICAO
+safety regulations into account,’ ‘without violating the traffic rules,’ or ‘in
+accordance with European laws.’
+Attitudes are also treated as standards. Like knowledge structures, attitudes
+are handled as subordinate to, but fully integrated with, constituent skills.
+For example, you neither specify that a librarian must have a ‘client-centered
+attitude’ nor that the complex skill ‘searching for research literature’ requires
+such an attitude. Librarians do not need to be client-centered outside work-
+ing hours or when they perform constituent skills that do not involve clients.
+But assignable constituent skills such as ‘translating the research question into
+relevant search terms’ may require a client-centered attitude if it is to be per-
+formed in an acceptable fashion. It is only necessary to specify the attitude in
+the performance objective for these relevant constituent skills. If possible, all
+observable behaviors that indicate or demonstrate the attitude should be for-
+mulated or specified in a way that they are observable! The standard ‘with a
+smile on your face’ is more concrete, and thus more observable, than ‘friendly,’
+‘performing hourly checks’ is more concrete, and thus more observable, than
+‘punctual,’ and ‘frequently giving relevant arguments on the topic’ is more
+concrete, and thus more observable, than ‘being persuasive.’
+After the relevant actions, conditions, tools/objects, and standards for
+a constituent skill have all been specified, the performance objective for
+this skill can finally be formulated. The performance objective at the top
+of the skill hierarchy is a specification of the overall learning goal. It is also
+called the terminal objective. Lower-level objectives formulate the desired exit
+behavior in more and more detailed terms. An example of a terminal objec-
+tive for ‘searching for research literature’ is (please refer back to Figure 2.2):
+After following the training program, learners are able to search for relevant research
+literature by selecting appropriate bibliographical databases such as Psycinfo® and
+ERIC© [objects]; formulating the search query in close cooperation with [condi-
+tion] and by in-depth questioning of the client [value], performing the search with
+PICA© and FreeSearch© [tools], and selecting the results from the output of the
+searches [object] on the basis of their relevance [value] to the research question.
+Another example of a lower-level performance objective is related to the
+constituent skill ‘operating the search program’:
+After following the training program, learners are able to fully operate PICA©
+and FreeSearch© [tools] quickly, faultlessly, and effortlessly [criteria], simultane-
+ous with performing the search itself [criteria], and using key shortcuts rather
+than mouse-driven menu choices to prevent RSI [value].

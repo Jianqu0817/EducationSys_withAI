@@ -1,0 +1,468 @@
+4   The Death of the Teacher?
+35
+DOI: 10.4324/9781003228165-5
+JERE BROPHY AND THOMAS GOOD ON TEACHER BEHAVIOUR
+THE DEATH OF THE
+TEACHER?
+4
+
+36
+4
+1
+Teacher Effectiveness, Development, Growth
+THE DEATH OF THE
+TEACHER?
+CHAPTER	Teacher behavior and student achievement
+1
+QUOTE
+“Students achieve more in classes where they spend most of their
+time being taught or supervised by their teachers rather than
+working on their own.” 
+2
+Why You Should Read This Chapter
+In 1967, Roland Barthes shook the world of literary and artistic criticism
+when he published The Death of the Author. The central argument of
+his essay was that our experience of art is determined not by the artist
+but by the viewer (or reader) who brings art’s meaning into being. For
+Barthes, the creator and their creation are unrelated, for it is the observer
+who truly creates: hence the erasure of “the author” found in the essay’s
+famous title.
+For a generation now, it could be argued that teachers have
+increasingly been designated a role within the classroom similar to
+that which Barthes assigned to his idea of the author. That is to say, the
+advent of an over-literal interpretation of student-centred learning has
+threatened to render the teacher into a peripheral figure: there to “create
+the space” in which learning happens at the hands of students, rather
+than having a direct effect on student learning.
+In their exhaustive review of research into teacher behaviour and
+its effect on student achievement, Jere Brophy and Thomas L. Good
+articulate the influence a teacher can have in the classroom, how that
+influence occurs, and the difference all that makes for students. The
+authors achieve this by establishing a connection between teacher
+actions and student outcomes, and then by integrating their findings
+into a series of “research-based conclusions about teacher behaviors
+1
+BROPHY, J. E.,  & GOOD, T. L. (1986). TEACHER BEHAVIOR AND STUDENT ACHIEVEMENT. IN M. C.
+WITTROCK (ED.), HANDBOOK OF RESEARCH ON TEACHING (3RD ED., PP. 328–375). MACMILLAN.
+2
+IBID., P. 361
+
+37
+4   The Death of the Teacher?
+that maximise student achievement”. In so doing, the authors reposition
+the teacher’s significance in the classroom and define for us a version of
+teaching practice determined first and foremost by its effect on student
+learning.
+Abstract of the Chapter
+This paper, prepared as a chapter for the “Handbook of Research on
+Teaching” (third edition), reviews correlational and experimental
+research linking teacher behaviour to student achievement. It focuses
+on research done in K-12 classrooms during 1973–83, highlighting
+several large-scale, programmatic efforts. Attention is drawn to design,
+sampling, measurement, and context (grade level, subject matter, student
+socioeconomic status) factors that must be considered in interpreting
+this research and comparing the findings of different studies. Topics
+covered include these: (1) opportunity to learn/content covered,
+(2) teacher expectations/role definitions/time allocations, (3) classroom
+management/student engaged time, (4) success level/academic learning
+time, (5) active instruction by the teacher, (6) group size, (7) presentation
+of information (structuring, sequencing, clarity, enthusiasm), (8) asking
+questions (difficulty level, cognitive level, wait-time, selecting
+respondents, providing feedback), and (9) handling seatwork and
+homework assignments.
+The Chapter
+Defining “Teacher Behaviour” and “Student Achievement”
+Brophy and Good (1986) begin by laying out their terms of engagement
+so that everyone is on the same page. They make clear that this will be
+a review of “teacher effects” as opposed to “teacher effectiveness”. In
+particular, they distinguish “effects” as more specific than broad-based
+“effectiveness”, referring instead to teacher-effect inputs (focusing on
+teacher behaviour rather than other variables such as “student interactions
+with peers” or “curriculum materials”) and teacher-effect outputs (focusing
+on “student achievement gain” rather than other variables such as
+“personal, social, or moral development”) as the basis of the study.
+Even though their emphasis on those teacher actions that affect
+students” “mastery of formal curricula” (p. 328), this is not to say that the
+role of a teacher shouldn’t incorporate broader “effectiveness” traits, such
+as “socializing students and promoting [students’] affective and personal
+development” (p. 328). Rather, Brophy and Good are more concerned in
+this case with how teachers help students acquire to-be-remembered
+content.
+Teacher effects vs.
+teacher effectiveness
+
+38
+1
+Teacher Effectiveness, Development, Growth
+CONTEXT MATTERS
+BROPHY AND GOOD offer an important caveat we
+should bear in mind when reading this (or any) study: “Many
+findings must be qualified by reference to grade level, student
+characteristics, or teaching objectives”. Instead of offering a
+list of generic approaches to teaching that can be “copied
+and pasted” into any setting, they remind us that “effective
+instruction involves selecting (from a larger repertoire) and
+orchestrating those teaching behaviors that are appropriate to
+the context and to the teacher’s goals” (p. 360).
+Just as this is true for the purposes of Brophy and Good’s
+paper, so should it be true of any evidence-informed approach
+to teaching: there is no such thing as a hard and fast rule for
+“what always works”, but there are teacher behaviours that
+tend towards more positive outcomes for student learning. To
+paraphrase our colleague Pedro de Bruyckere: everything works
+somewhere and nothing works everywhere.
+The challenge for any teacher should be about how to
+integrate effective behaviours into an ever-evolving model of
+what it means to be good at teaching. It is this integration of
+effect-heavy practices that Brophy and Good hope to facilitate
+with their review.
+Integrating effective
+behaviours
+The Teacher as Conveyor-of-Information
+Having examined a broad swathe of the research, Brophy and Good’s
+synthesise what all this means into a model of teacher effects on student
+achievement. Their conclusions cover a number of wide-ranging teacher
+behaviours – but for the purposes of this chapter we’re going to focus on
+a trait that often hides in plain sight but which we consider to be hugely
+significant: teachers as conveyors of information to students.
+Perhaps the archetypal image we have of a teacher, as depicted in
+popular culture, is that of a figure standing at the front of the classroom
+communicating items of knowledge to their students. Yet, when it comes
+to the way teaching has become regarded within the profession, such
+conceptions of practice have come to been seen by some as antiquated –
+especially when compared to approaches that promise to “place students
+at the centre of their own learning”.
+Don’t get us wrong, we believe that students should be at the centre
+of learning – as the primary beneficiaries of it – but this doesn’t mean
+students should be primarily responsible for all the learning that needs
+Conveyor of
+Information
+
+39
+4   The Death of the Teacher?
+to happen. In keeping with this, Brophy and Good’s work serves as a
+powerful acknowledgement that a big part of a teacher’s job is to convey
+information to students.
+Structuring and Sequencing Information
+We know that information is more likely to remain in our long-
+term memories and will be more easily retrieved if it’s situated in
+an organising structure along with associated, relevant knowledge
+items. Take, for instance, expert chess players who can memorise
+the configuration of every piece on a board, and across many boards
+simultaneously, such that they can play multiple games at once. If you
+were to take those same expert players and ask them to remember the
+layout of a board that betrayed the rules of chess and had the pieces
+randomly placed, those chess masters would be just as mediocre at
+remembering the boards as the rest of us.
+This is because learning is highly contextually dependent but also
+because we learn things not in isolated units but as part of interconnected
+knowledge networks that psychologists refer to as schemata. In this
+example, the schema (or mental model) might accurately be labelled
+“Possible Positions of Chess Pieces”. Within that mental model there
+are a whole host of interconnected items of knowledge, including how
+the pieces move and where they are supposed to show up on the board,
+all of which makes an expert chess player outstanding at one type of
+remembering and at best average at the other.
+For teachers, this idea of how we process, retain, and retrieve
+information in networks of ideas is really important since effective
+structuring makes clear the relationship within and between chunks of
+knowledge, as well as how those chunks hang together.
+Brophy and Good remind us that the teacher can play a significant role
+in determining how information is absorbed by paying attention to how
+they structure and sequence the presentation of that information. To
+do this, they reference studies into sequential structuring by Smith and
+Sanders (1981); explore the work of Gage and colleagues from the 1960s –
+which was reviewed by Rosenshine in 1968 and came to be known as the
+Stanford Studies.
+From this, Brophy and Good highlight three effective approaches to
+structuring knowledge that can be integrated into practice:
+
+Q Overviews and outlines of to-be-remembered content. Any organising
+structure for information that situates a specific knowledge item
+within its broader context helps students to integrate parts of
+knowledge into an overarching, coherent structure.
+Structuring and
+sequencing
+information
+Learning as
+contextually
+dependent
+Overviews and
+outlines
+
+40
+1
+Teacher Effectiveness, Development, Growth
+• In a biology lesson, a teacher might share a diagram that names
+the parts of a plant and then situate each part according to the role
+it plays in a given process, like photosynthesis or pollination. In
+this case, a specific knowledge item (one part of the plant) is being
+considered in relation to the broader network of knowledge items
+surrounding it (the other parts and processes of the plant).
+
+Q Rule-example-rule patterns which invite students to link specific pieces
+of information to the broader concepts or rules within which they
+reside.
+• In a history lesson, a teacher might first introduce broad ideological
+concepts like communism or fascism, then invite students to
+explore specific leaders and nations in history, before determining
+the extent to which they might reasonably be defined as communist
+or fascist. In this case, a rule is established (the ideology), an
+example is introduced (the leader/nation), and a pattern is then
+interrogated (the extent to which the leader or nation could be seen
+as typical of that ideology).
+
+Q Summaries and sequences of learning that revisit and review key concepts
+and associated rules which, in Brophy and Good’s words, “integrate and
+reinforce the learning of major points” (p. 362).
+• In a series of elementary Maths lessons, a teacher might move from
+“Place Value” onto “Addition and Subtraction” but still hold regular
+low-stakes tests and quizzes on the first of these concepts. In this
+case, since it’s important for students to understand how addition
+and subtraction fit into the mental model established by their
+study of place values, the follow-up testing prevents the trace of the
+original content from fading, and invites students to make sense of
+new knowledge through reference to prior learning.
+Conveying Information by Questioning Students
+An under-appreciated way of conveying information is the careful
+articulation of questions that elicit effortful thinking by the learner. The
+assumption we sometimes make is that the questions we ask students
+are only there to determine what knowledge has already “stuck” rather
+than as a means of making it stick. Brophy and Good address this by
+showing how teachers can convey, situate, and solidify new information
+through thoughtful questioning (for more on this idea, see Chapter 14
+which explores Robert Bjork’s work on desirable difficulties).
+They begin by exploring studies into effective questioning, including
+Winne (1979), noting an important distinction about how we tend to
+interpret the substance of a question: “The cognitive level of a question
+is conceptually separate from its difficulty level” (p. 363). In other
+Rule-example-rule
+patterns
+Summaries and
+sequences
+Questioning
+
+41
+4   The Death of the Teacher?
+words, just because the subject or content referenced by a question is
+straightforward, that doesn’t mean the cognitive demand required to
+answer the question is also straightforward, and vice versa. Conflating
+the complexity of the content found in a question with the cognitive
+demands of the question can lead to problems. Consider, for instance,
+questions like, “Why is the sky blue?” or “How does an airplane fly?” The
+terms of the question might be straightforward and “knowable”, even
+to a child, but the cognitive implications associated with answering the
+question are much more complex.
+Crafting thoughtful questions that build and deepen understanding is
+therefore trickier than it seems – a truth made all-the-more confounding
+by the fact that the research remains inconsistent when it comes to when
+and how to use certain question approaches. Brophy and Good suggest
+the reason for this inconsistency is, once again, the degree of contextual
+dependency associated with asking the right question at the right time.
+They note that the efficacy of a question will always need to “take into
+account the teacher’s goals . . . the quality of the questions (clarity,
+relevance, etc.) and their timing and appropriateness given the flow of
+the activity” (p. 363).
+At the same time, the authors acknowledge that useful roadmaps
+for questioning do exist, drawing on previous frameworks such as
+those developed by Anderson et al. (1982) to articulate those teacher-
+questioning behaviours that most positively affect student learning.
+Specifically, they offer two scenarios in which the context of learning
+would determine the choice of questioning approach:
+
+Q Asking students to suggest a possible application of an idea, and
+then probing for details about how the suggested application
+could work requires more demanding questions followed by less
+demanding questions.
+
+Q Trying to call students’ attention to relevant facts and then
+stimulate them to integrate the facts and draw an important
+conclusion requires less demanding questions followed by more
+demanding questions (p. 363).
+In addition to moderating the complexity of questions to suit the
+moment, Brophy and Good remind us that teachers can also determine
+when to ask questions that the students will likely know the answer
+to, versus when to ask questions that will likely stretch students in
+productive ways. The authors point out again that the research has
+yielded mixed results but that there is sufficient agreement on certain
+approaches that have been shown to correlate with positive student
+outcomes.
+Crafting thoughtful
+questions
+Managing question
+complexity
+
+42
+1
+Teacher Effectiveness, Development, Growth
+They note how “it seems clear that most (perhaps three fourths) of
+teachers’ questions should elicit correct answers, and that most of the
+rest should elicit overt substantive responses (incorrect or incomplete
+answers) rather than failures to respond at all” (p. 362). This is in keeping
+with what has come to be known as “productive struggle”, namely that
+teachers shouldn’t only serve up questions that they know students
+know. Even if that might make the teacher look or feel better, asking
+questions that are always easily answerable won’t lead to deeper, wider
+learning.
+Instead, the challenge is to strike a balance between difficult-to-answer
+and less-difficult-to-answer questions that will determine when and how
+students are being stretched. As before, Brophy and Good offer good
+thinking on when one approach might work over the other, depending
+on the context:
+
+Q Basic skills instruction requires a great deal of drill and practice, and
+thus frequent fast-paced drill-review lessons during which most
+questions are answered rapidly and correctly is more contextually
+appropriate.
+
+Q When teaching complex cognitive content, or when trying to stimulate
+students to generalise from, evaluate, or apply their learning, teachers
+will need to raise questions that few students can answer
+correctly as well as questions that have no single correct answers at all
+(p. 363).
+Regardless of the qualitative nature of students’ responses, the message
+here seems to be one way or another, get students to respond. This calls to
+mind the old sporting adage in which any in-game decision can be split
+into three categories: (1) making the right decision, (2) making the wrong
+decision, and (3) allowing uncertainty to reign and making no decision
+at all. Most coaches would tell you that they prefer (1), they don’t always
+mind (2), but that (3) is inexcusable. In the same way, Brophy and Good
+make their point abundantly clear: whether students get a question right
+or wrong, it’s more important that they are made to confront questions
+and to offer something over nothing.
+Conclusions
+One of the standout conclusions made by Brophy and Good is the
+importance of what they call “active teaching”. In defining the concept
+and articulating its significance, they speak in the plainest possible
+terms: “Students achieve more in classes where they spend most of their
+time being taught or supervised by their teachers rather than working on
+their own” (p. 361).
+Drill and practice
+Unsupervised versus
+supervised learning
+
+43
+4   The Death of the Teacher?
+It would be a little hypocritical, seeing as we have pointed to the
+dangers of over-interpreting student-centred learning, to invite a
+similarly absolutist interpretation of active teaching. Therefore, just
+in case Brophy and Good’s headline might lead to the belief that all
+teaching should take the form of instructor-led lecture, we want to
+make clear that they regard active teaching as “frequent lessons . . .
+in which the teacher presents information and develops concepts
+through lecture and demonstration, elaborates this information in
+the feedback given following responses to recitation or discussion
+questions” but that they also acknowledge active teaching can look
+like a teacher who “monitors progress in assignments after releasing
+the students to work independently, and follows up with appropriate
+feedback and reteaching where necessary” (see Chapters 11 and 12 about
+direct Instruction and explicit instruction). Moreover, they note that
+“the teacher carries the content to the students personally rather than
+depending on the curriculum to do so, but conveys information mostly in
+brief presentations followed by recitation or application opportunities”
+(p. 361).
+As you can see, committing to active teaching and positioning
+teachers as conveyors-of-information is not synonymous with wall-
+to-wall lecturing, or a student-stifling, top-down classroom dynamic.
+What Brophy and Good make clear is that there’s an important place for
+student-led learning but that it is more effective in light of teacher-led
+building of shared understanding. This makes it not so much a question
+of relative importance or prioritisation but one of operational order. For
+students to learn for themselves, there must be something around which
+they can huddle and about which they can think. The alternative is
+tantamount to students pushing around pockets of thin air in what might
+appear to be industrious activity (i.e., are engaged or busy) but which is
+materially insubstantial.
+In other words, despite recent trends, it’s still worth remembering that
+a teacher’s job is first and foremost to teach. This is not to rob students
+of their agency as learners but rather to acknowledge that students’ best
+chances at learning come when relevant information has been conveyed,
+after which comes the work of what to do with that knowledge. Whether
+learning happens this way or not is ultimately down to the teacher –
+a truth Brophy and Good’s paper so thoughtfully and convincingly
+conveys.
+Takeaways
+
+Q It’s possible to articulate teacher behaviours and actions that have the
+most positive impact on students’ mastery of formal curricula.
+
+44
+1
+Teacher Effectiveness, Development, Growth
+
+Q One teacher behaviour shown to have positive effects is when
+the teacher engages in “active teaching” in the guise of a
+conveyor-of-information.
+
+Q Teachers can perform this action through the way they structure
+and sequence information (paying attention to how knowledge is
+constructed, retained, and retrieved) as well as in the way they ask
+questions of students (paying attention to how questions have certain
+cognitive demands and invite students to think at varying degrees of
+depth).
+
+Q All teaching practice is highly contextually dependent, so rather than
+adopting and applying these approaches in their entirety, it’s useful to
+integrate them into your evolving model of what good teaching looks
+like.
+
+Q Student-centred learning should not be entirely student-centred,
+and nor should active teaching be considered as entirely teacher-led.
+More effective is an approach to teaching in which teachers convey
+information and then help students wield, manipulate, adapt, and
+transfer that knowledge.
+References
+ANDERSON, L., EVERTSON, C., & BROPHY, J. (1982). PRINCIPLES OF SMALL-GROUP INSTRUCTION
+IN ELEMENTARY READING (OCCASIONAL PAPER NO. 58). INSTITUTE FOR RESEARCH ON TEACHING,
+MICHIGAN STATE UNIVERSITY. AVAILABLE VIA HTTP://FILES.ERIC.ED.GOV/FULLTEXT/ED223981.PDF
+BROPHY, J. E., & GOOD, T. L. (1986). TEACHER BEHAVIOR AND STUDENT ACHIEVEMENT. IN M. C.
+WITTROCK (ED.), HANDBOOK OF RESEARCH ON TEACHING (3RD ED., PP. 328–375). MACMILLAN.
+ROSENSHINE, B. (1968). TO EXPLAIN: A REVIEW OF RESEARCH. EDUCATIONAL LEADERSHIP, 26,
+275–280.
+SMITH, L., & SANDERS, K. (1981). THE EFFECTS ON STUDENT ACHIEVEMENT AND STUDENT
+PERCEPTION OF VARYING STRUCTURE IN SOCIAL STUDIES CONTENT. JOURNAL OF EDUCATIONAL
+RESEARCH, 74, 333–336.
+WINNE, P. (1979). EXPERIMENTS RELATING TEACHERS’ USE OF HIGHER COGNITIVE QUESTIONS
+TO STUDENT ACHIEVEMENT. REVIEW OF EDUCATIONAL RESEARCH, 49,13–50.
+Suggested Readings and Links
+BERLINER, D. (1979). TEMPUS EDUCARE. IN P. PETERSON & H. WALBERG
+(EDS.), RESEARCH ON TEACHING: CONCEPTS, FINDINGS, AND IMPLICATIONS.
+MCCUTCHAN.
+BROPHY, J. (1979). TEACHER BEHAVIOR AND ITS EFFECTS. JOURNAL OF
+EDUCATIONAL PSYCHOLOGY, 71, 733–750.
+BRADBURY, S., & BERLIN, R. (2021, JUNE 28). BETTER QUESTIONS IN THE
+CLASSROOM LEAD STUDENTS TO THINK HARDER AND LEARN DEEPER.
+EDSURGE. AVAILABLE VIA WWW.EDSURGE.COM/NEWS/2021-06-28-BETTER-
+QUESTIONS-IN-THE-CLASSROOM-LEAD-STUDENTS-TO-THINK-HARDER-AND-
+LEARN-DEEPER
+CRUICKSHANK, D. (1976). SYNTHESIS OF SELECTED RECENT RESEARCH ON
+TEACHER EFFECTS. JOURNAL OF TEACHER EDUCATION, 27(1), 57–60.
+
+45
+4   The Death of the Teacher?
+VIDEOS
+COLUMBIALEARN:
+THIS VIDEO FROM THE TEACHERS COLLEGE AT
+COLUMBIA UNIVERSITY EXPLORES THE CONCEPT OF COGNITIVE LOAD: A
+KEY REASON WHY TEACHERS SHOULD SEQUENCE INFORMATION WITH
+STUDENT LEARNING IN MIND.
+ACCESSIBLE VIA: WWW.YOUTUBE.COM/WATCH?V=O6WTKEQRJMY
+MICHIGAN VIRTUAL:
+THIS VIDEO EXPLORES DIFFERENT TYPES OF TEACHER
+QUESTIONING, INCLUDING THE WAYS IN WHICH IT CAN DEEPEN STUDENTS”
+PROCESSING OF INFORMATION.
+AVAILABLE VIA: WWW.YOUTUBE.COM/WATCH?V=BGBLMDXNTMO
+WEBSITES
+TEACHING WORKS:
+A RESOURCE BANK ON THE DESIGNING OF LESSONS
+AN SEQUENCES OF LESSONS, WITH A FOCUS ON SCIENCE AND SOCIAL
+STUDIES.
+AVAILABLE VIA HTTPS://LIBRARY.TEACHINGWORKS.ORG/
+CURRICULUM-RESOURCES/TEACHING-PRACTICES/DESIGNING-LESSONS/
+UNIVERSITY OF MICHIGAN:
+A RESOURCE GUIDE FOR THE QUESTION
+FORMULATION TECHNIQUE (QFT) WHICH EXTENDS THE IDEA OF EFFECTIVE
+QUESTION FORMULATION AS A SKILL THAT STUDENTS CAN ALSO
+UNDERSTAND AND HONE.
+AVAILABLE VIA HTTPS://SITES.LSA.UMICH.EDU/INCLUSIVE-TEACHING/
+QUESTION-FORMULATION-TECHNIQUE/

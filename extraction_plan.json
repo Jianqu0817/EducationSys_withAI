@@ -1,0 +1,277 @@
+{
+  "version": "1.0",
+  "created": "2026-11-29",
+  "task_doc": "D:/Hackson/全量知识库蒸馏_Agent执行任务书.md",
+  "workspace": "D:/Hackson",
+  "global_rules": {
+    "actionability_gate": {
+      "pass": "能写出具体 IF 触发条件 + 可执行 THEN 分步操作 + DON'T 禁区，可直接改变 designer/teacher/assessor/harness 行为 -> 精读笔记 + 原子卡片",
+      "note_only": "宏观背景、统计细节、抽象口号 -> 仅精读笔记，严禁建卡",
+      "drop": "物理教室纪律（排座位/收作业/考勤）、纸质教案行政审批、纯医学临床细节、冗余文献综述 -> 直接跳过"
+    },
+    "source_type": "original=严格出自原文 | hybrid=原文规则+AI补全操作细节/对话样例 | synthesized=跨书综合衍生",
+    "card_contract": "契约A: YAML frontmatter(card_id/title/target_role/category/scenarios/mastery_level/source/source_type/tags/index_summary) + 4正文模块(IF触发与边界 / THEN完整操作指南 / DON'T反模式 / Good vs Bad对话示范)，单卡300-500字",
+    "summary_contract": "契约B: 6段式(元信息与架构定位 / 核心模型与量化阈值 / 边界条件与反直觉结论 / 可执行规则与反模式总览 / 上下游接口 / 拆出卡片ID清单)",
+    "card_id_rule": "TEMP_<源前缀>_<两位序号>，Stage 3 合入时重编为全局正式ID",
+    "card_filename": "TEMP_<源前缀>_<序号>_<短slug>.md",
+    "language": "中文为主，关键术语首现附英文",
+    "output_rules": "全部产出到 staging/，严禁改动 knowledge-base/；每完成一份资料即写盘一次，不要攒到最后",
+    "five_assets": ["决策与冲突优先级规则", "多粒度流程模板与变体", "正反话术对照样例", "学习者障碍与伪理解急救", "元认知说服话术"],
+    "good_vs_bad_rule": "target_role=teacher 的卡片 ≥80% 必须有具体 Good vs Bad 对话示范（引用真实话术，不要空泛）"
+  },
+  "role_category_map": {
+    "01_goal_and_decomposition": "designer 主责：目标定义、前置依赖拆解、课程蓝图",
+    "02_learner_diagnostics": "assessor/designer：学习者画像、障碍信号、边界条件",
+    "03_pedagogical_patterns": "designer：宏观范式与变体状态机",
+    "04_tutor_micro_skills": "teacher：课中微技能、对话循环、卡壳急救",
+    "05_fewshot_dialogues": "teacher：高价值正反对话示范集",
+    "06_assessment_rubrics": "assessor：SOLO/ICAP 分级标尺、证据门控",
+    "07_meta_coaching": "harness/teacher：底层立约、元认知说服、自学策略",
+    "08_domain_packs": "harness/designer：领域专项（论文深读/学科考试/技能实操/通识）"
+  },
+  "sources": [
+    {
+      "id": "book-HLH", "prefix": "HLH", "type": "book", "format": "pdf-text",
+      "title": "How Learning Happens (Kirschner & Hendrick) 29项经典学习科学研究",
+      "content": "preprocessed/books/book-HLH/chapters/ (29章，每章含 Theoretical framework / How the research was conducted / Main findings / Implications / Takeaways)",
+      "reading_strategy": "每章先 rg 'Implications|Takeaways|What does this mean|for practice' 定位金句区精读；Main findings 全读；方法论段跳过。逐章处理，每读完2-3章写一次盘。",
+      "whitelist": "全部29章",
+      "focus": ["各章 Implications for Practice 全量抽取", "认知负荷与工作记忆限制(章2)", "加工深度/提取练习/分散练习(章3,21)", "先验知识与图式(章6)", "脚手架的实现与撤除边界(章12,27)", "直接教学法证据(章18)", "形成性评估与反馈三步(章19,20)", "学习风格神经神话辟谣(章26)", "元认知与动机说服话术(章8,9,10)", "一对一教学证据(章13)"],
+      "summary_file": "staging/summaries/book-HLH.md",
+      "card_quota": "12-16张", "default_categories": ["03_pedagogical_patterns", "04_tutor_micro_skills", "06_assessment_rubrics", "07_meta_coaching"]
+    },
+    {
+      "id": "book-HTH", "prefix": "HTH", "type": "book", "format": "pdf-text",
+      "title": "How Teaching Happens (Kirschner, Hendrick & Heal) 30项教师效能研究",
+      "content": "preprocessed/books/book-HTH/chapters/ (30章)",
+      "reading_strategy": "同HLH：rg 'Implications|Takeaways|for practice' 先行；逐章批处理，每2-3章写一次盘。",
+      "whitelist": "全部30章（章30 NCTQ 可略读）",
+      "focus": ["专家教师vs新手的差异信号(章1,2,25)", "PCK学科教学知识(章2,16,17,18)", "建构性对齐SOLO(章7,27)", "Merrill首要原则+RiverPebble(章8)", "目标与评估对齐(章10,28)", "刻意练习与掌握学习(章14,15)", "显性教学Rosenshine章节(章12)", "师生关系与课堂氛围(章23,24)", "评估种类与教测一致(章26,29)", "提问技术(章28)"],
+      "summary_file": "staging/summaries/book-HTH.md",
+      "card_quota": "12-16张", "default_categories": ["03_pedagogical_patterns", "04_tutor_micro_skills", "06_assessment_rubrics", "02_learner_diagnostics"]
+    },
+    {
+      "id": "book-ten-steps", "prefix": "TS", "type": "book", "format": "pdf-text",
+      "title": "Ten Steps to Complex Learning (van Merriënboer & Kirschner) 4C/ID 十步骤",
+      "content": "preprocessed/books/book-ten-steps/chapters/ (85个小节文件)",
+      "reading_strategy": "按白名单小节阅读；每小节文件独立，直接读；跳过 16.3 A Final Word (part1-4)。",
+      "whitelist": "ch01-ch84 中的核心小节：01,02,03(四组件框架),07,08,09(迁移悖论/个体化/媒体),16,17,18,19,20,21,22(任务类/变异性/支架),24,25,26,27(技能分解/绩效目标/评估),29,30,31,32(排序),34,35,36,37(支持性信息),41,43(SAP),45,47,48(领域模型),49,50,51,52(JIT信息/程序性信息/纠正反馈),56,58(认知规则),60,62(前需知识),64,65,66,67,68(专项操练/过度学习),72,73,74(自我调节/信息素养/刻意练习),77,78,79,80,81(总结性评估)",
+      "focus": ["四组件(学习任务/支持性信息/即时信息/专项操练)分工与冲突优先级", "任务类 Task Classes 难度分级与支持撤除梯度(内建任务支持→专家支持→无支持)", "任务变异性 Variability 与情境干扰", "学习任务排序:简化条件法vs完整任务法", "SAPs认知策略与领域模型如何显性化", "JIT信息展示的时机与撤除", "纠正反馈四步法", "专项操练与过度学习标准", "绩效目标四要素与分类", "自我调节学习与21世纪技能边界"],
+      "summary_file": "staging/summaries/book-ten-steps.md",
+      "card_quota": "12-16张", "default_categories": ["01_goal_and_decomposition", "03_pedagogical_patterns", "04_tutor_micro_skills", "06_assessment_rubrics"]
+    },
+    {
+      "id": "book-dick-carey-en", "prefix": "DC", "type": "book", "format": "pdf-text",
+      "title": "The Systematic Design of Instruction (Dick & Carey EN, 主源；中文版扫描仅作术语对照)",
+      "content": "preprocessed/books/book-dick-carey-en/chapters/ (part01-15, 每30页一块, part08拆为3段)",
+      "reading_strategy": "中文版 book-dick-carey-cn 为扫描版已OCR(仅用于中文术语对照，不单独建卡)；本英文版为主源。用 rg 'Instructional Analysis|Subordinate Skills|Entry Behaviors|Objective|Criterion-Referenced|Formative Evaluation' 定位核心章节。",
+      "whitelist": "part02-part15 核心：教学设计十大组件、需求分析、目标分析(Instructional Analysis)、从属技能层级、入门行为与学习者分析、绩效目标四要素、标准参照测验题项映射、教学策略开发、教学材料、形成性评价三阶段(一对一/小组/现场)、总结性评价",
+      "focus": ["十大系统组件及执行顺序", "Instructional Analysis 从属技能层级拆解步骤", "Entry Behaviors 入门技能分析", "绩效目标(ABCD四要素)写法与条件/行为/标准", "标准参照测验与目标逐项映射规则", "学习者与情境分析维度", "教学策略选择与材料判据", "形成性评价三阶段的执行与修订规则", "一对一试用访谈要点"],
+      "summary_file": "staging/summaries/book-dick-carey.md",
+      "card_quota": "10-14张", "default_categories": ["01_goal_and_decomposition", "06_assessment_rubrics", "03_pedagogical_patterns"]
+    },
+    {
+      "id": "book-ubd", "prefix": "UBD", "type": "book", "format": "epub",
+      "title": "追求理解的教学设计 第二版 (Wiggins & McTighe)",
+      "content": "preprocessed/books/book-ubd/chapters/ (153个小节，文件名即标题)",
+      "reading_strategy": "按白名单标题读对应文件；附录151术语表用于GLOSSARY参考；152参考资料跳过。",
+      "whitelist": "13-21(逆向设计), 23-29(理解与误解), 30-38(大概念与目标), 39-46(理解六侧面), 47-57(基本问题), 58-73(架构理解), 74-85(像评估员一样思考/GRASPS), 86-96(指标与量规效度), 97-109(WHERETO), 110-123(为理解而教), 143-147(三大错误观念), 151(术语表)",
+      "focus": ["逆向设计三阶段与两大误区(活动导向/灌输导向)", "理解六侧面(解释/阐明/应用/洞察/神入/自知)与证据设计", "基本问题的判定标准与写法技巧", "伪理解与误解的诊断清单", "GRASPS表现性任务架构", "量规设计与效度自评", "WHERETO各要素的操作含义", "三大'虽然如此但是'反驳话术(面向成人说服)"],
+      "summary_file": "staging/summaries/book-ubd.md",
+      "card_quota": "8-11张", "default_categories": ["01_goal_and_decomposition", "06_assessment_rubrics", "07_meta_coaching"]
+    },
+    {
+      "id": "book-hlw-cn", "prefix": "HLW", "type": "book", "format": "pdf-ocr",
+      "title": "聪明教学7原理：基于学习科学的教学策略 (Ambrose et al. 中文版, 扫描版OCR)",
+      "content": "preprocessed/books/book-hlw-cn/pages/p0001.txt 起（OCR页文本）+ ocr_fulltext.txt（带 ===PAGE n=== 标记）",
+      "reading_strategy": "用 rg 在 ocr_fulltext.txt 中按'第X章|原理|策略'定位，再读对应 pages/pNNNN.txt 区间。OCR可能有少量错字，术语以英文原文为准。",
+      "whitelist": "全书8章：原理1先验知识, 原理2知识组织, 原理3动机(期望×价值), 原理4技能 mastery+练习+整合, 原理5练习与反馈, 原理6学生发展, 原理7元认知；每章末'教学策略'清单全量抽取",
+      "focus": ["先验不足/先验错误(误区)的两类诊断与纠正策略", "知识组织方式对迁移的影响", "期望×价值动机模型及三档干预", "技能整合阶段的目标导向练习设计", "有效练习的要素(针对性/反馈/自动化)", "元认知监控三循环(计划-监控-评估)及话术", "各章末教学策略清单转成1对1变体"],
+      "summary_file": "staging/summaries/book-hlw-cn.md",
+      "card_quota": "10-12张", "default_categories": ["02_learner_diagnostics", "04_tutor_micro_skills", "07_meta_coaching", "03_pedagogical_patterns"]
+    },
+    {
+      "id": "book-pi-liansheng", "prefix": "PLS", "type": "book", "format": "pdf-ocr",
+      "title": "教学设计 (皮连生主编, 扫描版OCR)",
+      "content": "preprocessed/books/book-pi-liansheng/pages/ + ocr_fulltext.txt",
+      "reading_strategy": "rg '陈述性知识|程序性知识|策略性知识|习得条件|教学步骤|六步三段' 定位核心章节区间再精读。全书643页，只读相关章节。",
+      "whitelist": "核心章节：知识分类与教学目标分类、陈述性知识的学与教、程序性(智慧技能/动作技能)知识的学与教、策略性知识(认知策略)的学与教、教学过程模型(六步三段两分支)、教学目标陈述与测验",
+      "focus": ["陈述性/程序性/策略性三类知识的习得条件对照表", "三类知识的教学步骤模型差异", "六步三段两分支教学过程模型的步骤与分支条件", "促进保持与迁移的策略差异", "教学目标陈述(行为动词/可测性)规则"],
+      "summary_file": "staging/summaries/book-pi-liansheng.md",
+      "card_quota": "7-9张", "default_categories": ["01_goal_and_decomposition", "03_pedagogical_patterns", "04_tutor_micro_skills"]
+    },
+    {
+      "id": "book-hekekang", "prefix": "HKK", "type": "book", "format": "pdf-ocr",
+      "title": "教学系统设计 (何克抗等, 扫描版OCR)",
+      "content": "preprocessed/books/book-hekekang/pages/ + ocr_fulltext.txt",
+      "reading_strategy": "rg '以教为主|以学为主|学教并重|双主|抛锚式|支架式|随机进入|学习者特征' 定位章节。",
+      "whitelist": "核心章节：教学系统设计概述、以教为主教学策略、以学为主教学策略(建构主义)、学教并重、学习者特征分析、教学目标分析、建构主义环境设计(抛锚式/支架式/随机进入式)",
+      "focus": ["以教为主/以学为主/学教并重三种结构的适用条件与切换规则", "学习者特征分析维度(起点能力/认知特点/动机风格)", "抛锚式教学七步骤", "支架式教学五环节与支架撤除", "随机进入式教学适用边界", "中文教学策略库可转1对1的部分"],
+      "summary_file": "staging/summaries/book-hekekang.md",
+      "card_quota": "8-10张", "default_categories": ["03_pedagogical_patterns", "02_learner_diagnostics", "01_goal_and_decomposition"]
+    },
+    {
+      "id": "book-solo", "prefix": "SOLO", "type": "book", "format": "pdf-ocr",
+      "title": "学习质量评价：SOLO分类理论 (Biggs & Collis, 扫描版OCR)",
+      "content": "preprocessed/books/book-solo/pages/ + ocr_fulltext.txt",
+      "reading_strategy": "只读前几章(5级结构定义、判定信号、样例)；中后段中小学学科案例(数学/历史/外语)跳过或极简抽样。",
+      "whitelist": "前5章：SOLO结构层次理论、前结构/单点/多点/关联/抽象拓展五级定义与判定信号、学习质量与结构、反应的周期性(如涉及)",
+      "focus": ["五级结构精确定义与各级行为信号词表", "判定规则：多点位≠关联，数量vs质量分界", "从多点到关联的追问引导话术", "SOLO用于1对1评估的证据门控规则", "五级对应的反馈策略差异"],
+      "summary_file": "staging/summaries/book-solo.md",
+      "card_quota": "6-8张", "default_categories": ["06_assessment_rubrics", "04_tutor_micro_skills", "02_learner_diagnostics"]
+    },
+    {
+      "id": "book-tlac", "prefix": "TLC", "type": "book", "format": "mobi",
+      "title": "像冠军一样教学 (Doug Lemov) 62技巧",
+      "content": "preprocessed/books/book-tlac/chapters/ch01_...__part1of5.txt ~ part5of5.txt + fulltext.txt",
+      "reading_strategy": "在 fulltext.txt 用 rg -n 'TECHNOLOGY|TECHNIQUE [0-9]+|^Technique [0-9]+' 定位每条技巧行号，然后读对应 part 文件中该技巧段落（每条约2-4页）。逐条筛查62条。",
+      "whitelist": "全部62条技巧；跳过纯物理教室纪律章节(排座位/收作业/考勤/游走教室类)",
+      "focus": ["逐条转译为1对1对话可用的招式(预计30-35条全量建卡)：No Opt Out(不容忍放弃), Right is Right(坚持正确才收), Stretch It(答对后加码追问), Break It Down(卡壳拆解), Wait Time, Format Matters, At Bats(重复练习次数), Exit Ticket, Cold Call(1对1变体), Positive Framing, Strong Voice, 100%, Check for Understanding, Control the Game,Normalize Error, Praise Precisely 等", "每条配 Good vs Bad 对话样例(教师话术+学习者回应)", "纯纪律类(Do Now 物理组织/SLANT 姿势管理/阈值门槛/入场程序)仅留笔记不建卡"],
+      "summary_file": "staging/summaries/book-tlac.md",
+      "card_quota": "28-34张", "default_categories": ["04_tutor_micro_skills", "05_fewshot_dialogues"]
+    },
+    {
+      "id": "book-greenhalgh", "prefix": "GRN", "type": "book", "format": "pdf-text",
+      "title": "How to Read a Paper (Greenhalgh & Dijkstra) 实证论文批判性阅读",
+      "content": "preprocessed/books/book-greenhalgh/chapters/ (12个part文件)",
+      "reading_strategy": "rg -n 'CHAPTER|Chapter [0-9]' 定位各章；重点读：getting your bearings、statistics for the non-statistician、drug trials、surveys、qualitative research、papers that go beyond numbers(综述/ guideline)、cost analysis；纯临床医学细节跳过。",
+      "whitelist": "全部12个part中与批判性评估相关章节",
+      "focus": ["通用实证论文批判性评估清单(抽样偏倚/混杂变量/盲法/随访率)", "效应量 vs 统计显著性辨析话术", "因果推断漏洞类型与识别", "图表误导手法清单", "定性研究RATS评估", "综述/meta分析质量判据", "论文深读的螺旋式流程(先方法后结果)"],
+      "summary_file": "staging/summaries/book-greenhalgh.md",
+      "card_quota": "6-9张", "default_categories": ["08_domain_packs", "06_assessment_rubrics"]
+    },
+    {
+      "id": "book-how-we-learn", "prefix": "HWL", "type": "book", "format": "epub",
+      "title": "如何学习 (Benedict Carey, 中文版)",
+      "content": "preprocessed/books/book-how-we-learn/chapters/ (23个文件)",
+      "reading_strategy": "读 ch06-ch20 内容章；引言(04)与尾声(19)、彩蛋(20)可用于元认知说服话术。",
+      "whitelist": "04,06,07,09,10,11,13,14,15,17,18,19,20",
+      "focus": ["先考后学(pretesting)的操作流程与话术", "间隔效应与'分摊学习'的成人自学排程规则", "环境变换对提取的多情境编码", "孵化效应:难题搁置的时机与替代活动", "渗滤:中断-内心工作-回摘的方法", "交替练习(混科学习)与块状练习的取舍", "睡眠与打盹对巩固的作用时点", "感知学习模块(感知练习)", "向成人解释'底层立约'的通俗话术素材"],
+      "summary_file": "staging/summaries/book-how-we-learn.md",
+      "card_quota": "7-9张", "default_categories": ["07_meta_coaching", "04_tutor_micro_skills"]
+    },
+    {
+      "id": "paper-merrill-2002", "prefix": "MER", "type": "paper", "format": "pdf-text",
+      "title": "Merrill 2002 First Principles of Instruction (已有精读, 需补原子卡片)",
+      "content": "preprocessed/papers/paper-merrill-2002.txt; 已有精读 edu-papers/summaries/01-Merrill-2002-First-Principles.md",
+      "reading_strategy": "复制已有精读到 staging/summaries/03-Merrill-2002-First-Principles.md 并在文末补齐'拆出卡片清单'；对照原文补齐问题中心循环、四原则、每原则的实施细节后建卡。",
+      "focus": ["问题中心(whole task/problem-centered)循环四阶段", "激活旧知/展示新知/尝试应用/整合迁移四原则各自的具体实施规则与判断标准", "原则间冲突时的优先级", "与4C/ID、TenSteps的接口"],
+      "summary_file": "staging/summaries/03-Merrill-2002-First-Principles.md",
+      "card_quota": "5-6张", "default_categories": ["03_pedagogical_patterns", "01_goal_and_decomposition"]
+    },
+    {
+      "id": "paper-collins-1987", "prefix": "COL", "type": "paper", "format": "pdf-text",
+      "title": "Collins 1987 Cognitive Apprenticeship (已有精读, 需补原子卡片)",
+      "content": "preprocessed/papers/paper-collins-1987.txt; 已有精读 edu-papers/summaries/02-Collins-1987-Cognitive-Apprenticeship.md",
+      "reading_strategy": "复制已有精读到 staging/summaries/04-Collins-1987-Cognitive-Apprenticeship.md 并补卡片清单；对照原文抽取建模/ coaching/ scaffolding/ fading/ articulation/ reflection/ exploration 七要素与教学顺序(复杂度递增/多样性递增/全局先于局部)。",
+      "focus": ["示范(modeling)时思维过程显性化话术", "教练(coaching)观察-提示-脚手架循环", "脚手架撤除(fading)判据", "表达/反思/探究三环节引导方法", "教学顺序三原则", "传统教学失败的原因清单"],
+      "summary_file": "staging/summaries/04-Collins-1987-Cognitive-Apprenticeship.md",
+      "card_quota": "5-7张", "default_categories": ["03_pedagogical_patterns", "04_tutor_micro_skills"]
+    },
+    {
+      "id": "paper-rosenshine-2012", "prefix": "ROS", "type": "paper", "format": "pdf-text",
+      "title": "Rosenshine 2012 Principles of Instruction 17条原理",
+      "content": "preprocessed/papers/paper-rosenshine-2012.txt",
+      "reading_strategy": "全文精读(仅9页)；17条原理每条抽取操作含义与1对1变体。",
+      "focus": ["17条原理全量", "小步子+自述步骤(students self-explain)话术", "高成功率(80%)标准", "提问设计(少想多说/全员应答的1对1变体)", "引导练习中脚手架渐撤", "每周每月复习调度规则"],
+      "summary_file": "staging/summaries/05-Rosenshine-2012-Principles.md",
+      "card_quota": "6-8张", "default_categories": ["04_tutor_micro_skills", "03_pedagogical_patterns"]
+    },
+    {
+      "id": "paper-sweller-2019", "prefix": "SWE", "type": "paper", "format": "pdf-text",
+      "title": "Sweller 2019 Cognitive Architecture & Instructional Design 20 Years",
+      "content": "preprocessed/papers/paper-sweller-2019.txt",
+      "reading_strategy": "精读认知架构五原则、CLT三负荷与主要效应清单、专长逆转效应；实证细节略。",
+      "focus": ["工作记忆/长时记忆/图式五原则", "内在/外在/相关负荷的操作判据", "样例效应/完成问题/目标自由问题", "专长逆转效应(高基础撤支架)的判定与执行", "分割效应/冗余效应/双重通道", "元素交互性与序列化策略"],
+      "summary_file": "staging/summaries/06-Sweller-2019-Cognitive-Architecture.md",
+      "card_quota": "5-7张", "default_categories": ["03_pedagogical_patterns", "04_tutor_micro_skills", "02_learner_diagnostics"]
+    },
+    {
+      "id": "paper-icap-2014", "prefix": "ICAP", "type": "paper", "format": "pdf-text",
+      "title": "Chi & Wylie 2014 ICAP Framework",
+      "content": "preprocessed/papers/paper-icap-2014.txt",
+      "reading_strategy": "精读 I/P/C/A 定义、行为信号表、交互>共建>主动>被动假设与边界条件。",
+      "focus": ["四种参与模式的可观察行为信号清单(判别教学当前档位)", "Interactive>Constructive>Active>Passive 的效果排序与适用条件", "何时共建不优于主动(边界)", "把被动任务升级为主动/共建的具体改造动作", "对话中识别与推动档位升级的1对1话术"],
+      "summary_file": "staging/summaries/07-Chi-Wylie-2014-ICAP.md",
+      "card_quota": "4-6张", "default_categories": ["02_learner_diagnostics", "04_tutor_micro_skills", "06_assessment_rubrics"]
+    },
+    {
+      "id": "paper-autotutor-2014", "prefix": "AUT", "type": "paper", "format": "pdf-text",
+      "title": "Nye, Graesser & Hu 2014 AutoTutor and Family",
+      "content": "preprocessed/papers/paper-autotutor-2014.txt",
+      "reading_strategy": "精读 AutoTutor 对话循环、期望-失配恢复(expectation-misconception tailored)机制、情感学习伴侣(ACSE)循环；系统实现细节略。",
+      "focus": ["5步对话循环(提问→学习者表达→诊断→提示/ pumps→反馈)完整流程", "期望失配表(expectation & misconception, EMI)诊断方式", "pumps(中性追问)与hints(定向提示)分级话术", " Assertive vs Neutral 反馈与正负情绪事件循环", "教学目标的knowing what/why/how/where/when五类", "对1对1教师AI可直接移植的对话策略清单"],
+      "summary_file": "staging/summaries/08-AutoTutor-2014.md",
+      "card_quota": "5-7张", "default_categories": ["04_tutor_micro_skills", "05_fewshot_dialogues", "02_learner_diagnostics"]
+    },
+    {
+      "id": "paper-tutor-copilot-2024", "prefix": "COP", "type": "paper", "format": "pdf-text",
+      "title": "Wang 2024 Tutor CoPilot (arXiv)",
+      "content": "preprocessed/papers/paper-tutor-copilot-2024.txt",
+      "reading_strategy": "精读系统架构(实时AI给导师的建议)、实验设计与效应、策略分类；统计分析细节略。",
+      "focus": ["CoPilot给导师的实时建议类型分类(策略建议/理解学生/提示话术)", "低经验导师受益更大的证据与含义", "建议采纳率与效果的关系", "导师采纳建议的行为模式(改写vs照搬)", "AI辅助教师(而非替代)的边界规则"],
+      "summary_file": "staging/summaries/09-Tutor-CoPilot-2024.md",
+      "card_quota": "3-5张", "default_categories": ["04_tutor_micro_skills", "08_domain_packs"]
+    },
+    {
+      "id": "paper-vanlehn-2011", "prefix": "VLH", "type": "paper", "format": "pdf-text",
+      "title": "VanLehn 2011 The Relative Effectiveness of Human Tutoring, Intelligent Tutoring Systems, and Other Tutoring Systems",
+      "content": "preprocessed/papers/paper-vanlehn-2011.txt (EffectivenessOfTutoring_Vanlehn.pdf 与本篇重复已去重)",
+      "reading_strategy": "精读效应量对比结论、多步(步骤级)vs单步(答案级)反馈假说、解释深度的作用；RCT统计细节略。",
+      "focus": ["人类家教≈智能导学系统≈多步反馈系统的证据排序", "多步反馈(步骤级对话)优于单步(答案级)的核心规则", "解释/深层推理在辅导中的位置", "系统设计含义：何时给提示、何时给答案、何时追问步骤"],
+      "summary_file": "staging/summaries/10-VanLehn-2011-Effectiveness.md",
+      "card_quota": "3-5张", "default_categories": ["03_pedagogical_patterns", "04_tutor_micro_skills"]
+    },
+    {
+      "id": "paper-4cid-2012", "prefix": "CID", "type": "paper", "format": "pdf-text",
+      "title": "van Merriënboer 2012 Ten Steps / 4C-ID (中文)",
+      "content": "preprocessed/papers/paper-4cid-2012.txt",
+      "reading_strategy": "全文精读(仅9页中文)，与 book-ten-steps 互补：论文侧重框架综述与四组件定义。",
+      "focus": ["四组件与十步骤映射", "整体任务优先于部分任务的论证", "学习任务/支持性信息/程序性信息/专项操练的接口定义", "与 Merrill 首要原则的一致点"],
+      "summary_file": "staging/summaries/11-TenSteps-4CID-2012.md",
+      "card_quota": "4-6张", "default_categories": ["01_goal_and_decomposition", "03_pedagogical_patterns"]
+    },
+    {
+      "id": "paper-tla-cn", "prefix": "TLA", "type": "paper", "format": "pdf-text",
+      "title": "教学评一致性 研究述评 (中文)",
+      "content": "preprocessed/papers/paper-tla-cn.txt",
+      "reading_strategy": "全文精读(13页)，抽取教学评一致性三要素关系与评价嵌入规则；综述性争论略。",
+      "focus": ["教学评一致性定义与三要素(目标-教学-评价)对齐规则", "一致性缺失的典型信号", "评价前置(以评定教)的操作规则", "与UbD逆向设计的接口"],
+      "summary_file": "staging/summaries/12-Teaching-Learning-Assessment-CN.md",
+      "card_quota": "2-4张", "default_categories": ["01_goal_and_decomposition", "06_assessment_rubrics"]
+    },
+    {
+      "id": "paper-bloom-1984", "prefix": "BLM", "type": "paper", "format": "pdf-ocr",
+      "title": "Bloom 1984 The 2 Sigma Problem (扫描版OCR)",
+      "content": "preprocessed/papers/paper-bloom-1984.txt (OCR后)",
+      "reading_strategy": "精读2-Sigma结论、群组掌握学习流程、一对一辅导变量；统计细节仅留笔记。",
+      "focus": ["2-Sigma效应量结论与含义", "掌握学习流程(形成性测验-反馈-纠正循环)的操作规则", "一对一辅导相对群组教学的优势变量", "A-等级阈值(2个标准差)作为达标基准的用法"],
+      "summary_file": "staging/summaries/13-Bloom-1984-2-Sigma.md",
+      "card_quota": "2-4张", "default_categories": ["03_pedagogical_patterns", "06_assessment_rubrics"]
+    },
+    {
+      "id": "paper-nickow-2020", "prefix": "NCK", "type": "paper", "format": "pdf-text",
+      "title": "Nickow 2020 The Impressive Effects of Tutoring (NBER w27476)",
+      "content": "preprocessed/papers/paper-nickow-2020.txt",
+      "reading_strategy": "精读效应量主结论、剂量-强度分层、教师/家长/志愿者/ paraprofessional 分层结论；回归表略。",
+      "focus": ["高强度辅导(每次>3天/周)优势证据", "教师主导 vs paraprofessional vs 志愿者的效应差异", "阅读vs数学的效应差异", "可迁移到1对1 AI教学的剂量与频率规则"],
+      "summary_file": "staging/summaries/14-Nickow-2020-Tutoring-MetaAnalysis.md",
+      "card_quota": "2-4张", "default_categories": ["03_pedagogical_patterns", "08_domain_packs"]
+    },
+    {
+      "id": "paper-moe-2022", "prefix": "MOE", "type": "paper", "format": "pdf-ocr",
+      "title": "义务教育课程方案 2022 (仅轻抽, 非核心规则)",
+      "content": "preprocessed/papers/paper-moe-2022.txt (OCR后)",
+      "reading_strategy": "只抽'素养导向''学业质量分层描述'相关表述，不建核心规则卡。",
+      "focus": ["核心素养导向的表述规范", "学业质量分层描述的写法参考", "课程目标-学段目标的层级表述结构"],
+      "summary_file": "staging/summaries/15-MOE-2022-Light.md",
+      "card_quota": "1-2张(可选)", "default_categories": ["06_assessment_rubrics", "01_goal_and_decomposition"]
+    },
+    {
+      "id": "paper-vanlehn-dup", "prefix": "", "type": "paper", "format": "skip",
+      "title": "EffectivenessOfTutoring_Vanlehn.pdf — 与 VanLehn 2011 MD5 相同, 已去重, 不蒸馏",
+      "content": "N/A",
+      "whitelist": "skip", "focus": [], "summary_file": "", "card_quota": "0", "default_categories": []
+    }
+  ]
+}

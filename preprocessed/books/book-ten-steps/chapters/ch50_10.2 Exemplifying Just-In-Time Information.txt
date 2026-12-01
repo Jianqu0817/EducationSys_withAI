@@ -1,0 +1,84 @@
+Step 7: Design Procedural Information  209
+in the manual (Chandler & Sweller, 1996). It is, after all, the splitting of the
+learner’s attention between the task environment and the manual that creates
+the problem, not the use of the manual per se. This split-attention problem
+thus can be solved by either integrating the JIT information in the task
+environment or, vice versa, by integrating relevant parts of the task environ-
+ment in the manual. At present, new modes of presentation such as augmented
+reality are making this problem smaller (you might refer back to Figure 2.4).
+To use the example previously mentioned, the process operator could wear a
+pair of augmented reality glasses that present the JIT information at the time
+and place that the operator is looking.
+10.2  Exemplifying Just-In-Time Information
+JIT information can best be exemplified using concrete examples in the context
+of whole tasks. Demonstrations exemplify the use of procedures and the appli-
+cation of rules, whereas instances exemplify prerequisite knowledge elements.
+Demonstrations
+The rules and procedures presented in JIT information displays can be dem-
+onstrated to the learners. It is not uncommon, for example, that online dis-
+plays like the one presented in Figure 10.1 contain a ‘show me’-link, which
+animates the corresponding cursor movements and menu selections, giving
+the learner or user the opportunity to observe how the rules are applied or
+how the steps are performed in a concrete situation. This is the equivalent of
+a colleague or teacher saying “let me show you how to do it!” The Ten Steps
+strongly suggests providing such demonstrations in the context of whole,
+meaningful tasks. Thus, demonstrations of recurrent aspects of a skill ideally
+coincide with modeling examples or other suitable types of learning tasks.
+This allows learners to see how a particular recurrent aspect of a task fits
+within meaningful whole-task performance.
+Going back to students learning to search for relevant research literature,
+at some point in their training they will receive JIT information on how
+to operate the search program. A particular JIT information display might
+present the step-by-step procedure for limiting a search to particular publi-
+cation types (e.g., books, journal articles, dissertations) or years. This proce-
+dure is preferably demonstrated in the context of the whole learning task,
+showing how to limit the search to publication types relevant for the task
+at hand instead of dreaming up a demonstration for an imaginary situation.
+Another situation is where a complex troubleshooting skill requires execut-
+ing a standard procedure to detect when a specific value is out of range. This
+standard procedure is best demonstrated as part of a modeling example for
+the whole troubleshooting skill, where the learner’s attention is focused on
+those recurrent aspects spotlighted in the demonstration.
+
+210  Step 7: Design Procedural Information
+Instances
+In addition to demonstrating procedures or rules (‘show me’), it may be
+helpful to give concrete examples or instances of possible knowledge ele-
+ments (i.e., facts, concepts, plans, and principles) prerequisite to correctly
+using the rules or carrying out the procedural steps. Just like demonstrations
+of rules and procedures, instances are best presented in the context of the
+learning tasks. Thus, if a concrete page layout is presented as an instance of
+the concept ‘page style’ (see the box in Figure 10.1), this should be a set of
+specifications that is as relevant as possible for the specific task at hand (here
+changing the page orientation). In the case where students learn to search
+for relevant research literature, a JIT information display on how to limit
+the search to particular publication types would provide concept definitions
+of those publication types. Again, if a concrete instance is shown of one
+particular type of publication, this should preferably be a publication that is
+relevant for the search task at hand.
+Van Merriënboer and Luursema (1996) describe CASCO (Completion
+ASsignment COnstructor), an intelligent tutoring system for teaching com-
+puter programming in which all procedural information is presented and
+demonstrated just-in-time. The system uses completion tasks in which the
+learners have to complete partially written computer programs. When a par-
+ticular piece of programming code is used for the first time in part of a to-
+be-completed program, an online JIT information display presents how-to
+instructions and prerequisite knowledge for using this particular pattern of
+code. At the same time, the instantiated code is highlighted in the given part
+of the computer program, offering a concrete instance exemplifying the use
+of the code in a realistic computer program.
+Combining JIT Information Displays With
+Demonstrations and Instances
+JIT information is always specified at the entry level of the learners and can
+thus be immediately understood, suggesting the use of a deductive-expository
+strategy for information presentation (cf. Figure 7.3). This means that the
+instructional designer works from the general procedural steps and rules in
+the JIT information displays to the concrete examples of those steps and
+rules (i.e., demonstrations) and from the general prerequisite information
+to the concrete examples of this prerequisite information (i.e., instances).
+This strategy is time-effective and takes maximum advantage of the fact
+that learners already possess the prior knowledge necessary to easily under-
+stand the given how-to information. The use of an inductive or inquisitory
+strategy to promote elaboration is superfluous here. Ideally, JIT informa-
+tion displays are presented simultaneously with those demonstrations and
+instances that are part of the same learning task as the displays are connected

@@ -1,0 +1,896 @@
+Closing Remarks  325
+Instructional Design Tools
+Compared to other design fields, there are few computer-based design tools
+available for instructional designers (Van Merriënboer & Martens, 2002).
+The available tools are either very general (e.g., for making flowcharts or
+concept maps) or they focus on the ADDIE phases of development (e.g.,
+producing slide shows, authoring e-learning applications) and implementa-
+tion (e.g., learning management systems, MOOC platforms). For the analy-
+sis and design phases, De Croock et al. (2002) describe a prototype design
+tool that supports the application of the Ten Steps in a flexible way, allowing
+for zigzag design approaches. Its main function is to support the construction
+of a training blueprint consisting of the four components. The design tool
+provides functions for entering, editing, storing, maintaining, and reusing
+analysis and design products, providing templates for easily entering infor-
+mation in a way consistent with the Ten Steps. Furthermore, it provides
+functions to check whether the analysis and design products are complete,
+internally consistent, and in line with the Ten Steps.
+Future research is needed to develop more powerful computer-based
+tools that offer functionalities additional to the ones already mentioned.
+First, such tools should not only support the construction of a training
+blueprint but also of the standards and scoring rubrics necessary for assess-
+ing learner performance and combine both in some kind of tasks-standards
+matrix (cf. Figure 5.4). Second, tools should support the realization of indi-
+vidualized learning trajectories; thus, they must specify how information
+on learner performance and learner progress is either used to select tasks or
+to generate advice to learners on how to select their own tasks. Finally, the
+tools should support intertwining blueprints for domain-specific skills and
+domain-­general skills—this complex task would greatly profit from com-
+puter support and is expected to become more and more important given
+the current focus in education on 21st-century skills.
+16.3  A Final Word
+In April 2000, the magazine Training expressed a growing discontent with
+instructional systems design in a cover story with the title Is ISD R.I.P.?
+(Gordon & Zemke, 2000). A panel of instructional design experts addressed
+the question of whether instructional design was dead and argued that main-
+stream instructional design was waning because it could not deal with the
+highly complex skills needed in modern society, was not based on sound
+learning and performance theory, and used a cookbook approach that
+forced designers in an unproductive straitjacket. Whether the arguments
+for ­writing-off instructional design were completely valid or not, nearly
+20 years later these are precisely the central issues in task-centered models
+
+326  Closing Remarks
+such as the Ten Steps: a focus on complex learning, a strong basis in learning
+theory, and a highly flexible design approach (Francom, 2017; Van Merriën-
+boer, Gros, & Niegemann, 2018). It is our hope that the Ten Steps as well as
+other task-centered models for whole-task education contribute to a further
+revival of the field of instructional design. Such a revival is badly needed to
+cope with the educational requirements of a fast-changing and increasingly
+more complex world.
+
+Appendix 1
+
+Step 1—Design Learning Tasks
+Design learning tasks or whole-task problems that require the learners to perform all
+relevant constituent skills in a coordinated fashion. Learning tasks must show high
+variability of practice. Start with learning tasks with high support and guidance and
+slowly decrease support and guidance to zero (scaffolding). Specify product-oriented
+learner support (e.g., case studies, completion problems) to exemplify standards
+and templates for good solutions to problems and process-oriented learner support
+(e.g., modeling examples, process worksheets) to exemplify effective approaches to
+problem solving. The learners may perform learning tasks in a simulated or real task
+environment; the physical fidelity of the task environment increases as the training
+program progresses.
+Step 2—Design Performance
+Assessments
+Performance objectives are set for all constituent skills involved in whole-
+task performance. Their interrelationships are represented in a skill hierarchy.
+Performance objectives always include an action verb, the conditions under which
+the constituent skill needs to be performed, tools and objects used, and the
+standards (i.e., criteria, values, attitudes) for acceptable performance. Constituent
+skills are classified as nonrecurrent, recurrent, or recurrent-to-be automated. Use
+identified standards for developing scoring rubrics. Development portfolios allow
+for the assessment of all relevant aspects of performance and the monitoring
+of improvement on particular aspects (vertical assessment) as well as overall
+performance (horizontal assessment).
+
+Step 3—Sequence Learning Tasks
+Organize learning tasks in simple-to-complex task classes in order to develop a global
+outline of the training program. Each task class describes a category of more or
+less equally complex tasks that learners will work on during the training. If even
+the simplest task class that can be defined is still too complex to start the training
+with, then split the skill hierarchy in skill clusters. These skill clusters may be
+seen as parts of the complex cognitive skill and are best sequenced in a backward
+chaining approach with snowballing. A cyclical process of performing tasks, assessing
+task performance, and selecting new tasks might be implemented for designing
+individualized learning trajectories. Use on-demand education if task-selection skills
+need to be taught to the learners.
+Step 4—Design Supportive
+Information
+Supportive information presents and exemplifies at the beginning and parallel to each
+task class, generally applicable information describing cognitive strategies (SAPs)
+and mental models (conceptual, causal, and structural models). By default, use an
+inductive-expository strategy for novice learners (first present examples and then
+the general information), and a deductive-inquisitory strategy for more experienced
+learners later in the educational program (first present the general information
+and then ask the learners for examples). Finally, design cognitive feedback inviting
+learners to compare their own cognitive strategies and mental models with those of
+others. Use resource-based learning if information literacy skills need to be taught to
+the learners.
+
+Step 5—Analyze Cognitive Strategies
+Analyze the cognitive strategies that guide experts’ task performance or problem-
+solving behavior. The analysis results typically take the form of SAPs, which describe
+the successive phases and sub phases in task performance and represent them in a
+linear sequence or in a SAP-chart. Specify heuristics or rules of thumb that might be
+helpful to successfully complete each phase or subphase and specify the standards
+for successful completion of each phase or subphase. SAPs may pertain to the whole
+complex cognitive skill or to one or more of its nonrecurrent constituent skills.
+Step 6—Analyze Mental Models
+Analyze the mental models that experts use to reason about their tasks. Mental
+models are representations of how the world is organized for a particular domain;
+they might be helpful in performing nonrecurrent constituent skills. The analysis
+results typically take the form of conceptual models (What is this?), structural
+models (How is this organized?), and causal models (How does this work?). The
+different types of models can also be combined when necessary. Make a (graphic)
+representation of each model by identifying and describing simple schemas (i.e.,
+concepts, plans, and principles) and how these relate to each other.
+
+Step 7—Design Procedural
+Information
+Design procedural information for each learning task in the form of JIT information
+displays, specifying how to perform the recurrent aspects practiced for this task.
+Give complete information at first, and then fade. Teach at the level of the least
+experienced learner. Do not require memorization; instead have the procedure
+available as it is being practiced. Provide all steps in the procedure and all facts,
+concepts, and principles necessary to perform it. Give demonstrations of a
+procedure and instances of facts/concepts/etc. coinciding with case study. Give
+immediate, corrective feedback about what is wrong, why it is wrong, and corrective
+hints. Use solicited information presentation if deliberate practice skills need to be
+taught to the learners.
+Step 8—Analyze Cognitive Rules
+Analyze expert task performance to identify cognitive rules or procedures that
+algorithmically describe correct performance of recurrent constituent skills.
+A cognitive rule describes the exact condition under which a certain action has to
+be performed (IF condition THEN action). A procedure is a set of steps and decisions
+that are always applied in a prescribed order. Perform a procedural analysis (e.g.,
+information-processing analysis) for recurrent skills that show a temporal order of
+steps. Perform a rule-based analysis for recurrent skills that show no temporal order
+of steps.
+
+Step 9—Analyze Prerequisite
+Knowledge
+Further analyze the results of the procedural or rule-based analysis from Step 8 and
+specify for each cognitive rule the knowledge that enables the correct performance
+of this rule, or for each procedural step or decision the knowledge that enables
+performing the step or making the decision. The question to ask is: What must the
+learner know in order to be able to apply this rule, or to perform this procedural
+step, correctly? Represent the knowledge as simple facts, concepts, principles, or
+plans.
+Step 10—Design Part-Task Practice
+Design part-task practice for recurrent constituent skills that need a very high level of
+automaticity after the training and for which learning tasks cannot provide enough
+practice to reach this. For procedures with many steps and/or decisions, or for
+large rule sets, work from parts to the whole. Then provide repetitive practice until
+mastered. Use divergent examples that are representative of the span of situations
+where the skill will be used. Practice first for accuracy, next for speed, and finally
+for speed and accuracy under high workload. Practice on distributed, not massed,
+training schedule. Intermix with learning tasks. Use independent part-task practice if
+deliberate practice skills need to be taught.
+
+Appendix 2
+
+334  Appendix 2
+Task Class 1:
+Learners are confronted with situations where the concepts in the—to be
+searched—domain are clearly defined. Only a few articles are written
+about the subject and articles are only written in one research field.
+Thus, the search needs only to be performed on titles of articles in one
+database from the particular field of research. There are only a few search
+terms needed to perform the search, and the search will yield a limited
+number of articles.
+Supportive Information: Modeling example
+Learners watch an expert performing a literature search explaining his/her
+actions while doing so.
+Supportive Information: Presentation of cognitive strategies
+• 
+SAP of the four phases in performing a literature search: (a) selecting an
+appropriate database, (b) formulating a search query, (c) performing a
+search, and (d) selecting results.
+•  SAPs for quickly scanning the relevance of scientific articles.
+Supportive Information: Presentation of mental models
+• 
+Conceptual model of literature-search concepts.
+• 
+Structural model of how databases are organized and can be used.
+• 
+Conceptual model of different types of scientific articles and how they are
+organized.
+Learning Task 1.1: Case study
+Learners receive three worked-out (good)
+examples of literature searches. Each
+example describes different research
+questions in the same subject matter
+domain, the search query, and the
+produced list of articles. The learners
+have to study the examples and explain
+why the different search queries
+produced the desired results.
+Learning Task 1.2: Completion
+Learners receive a research question
+and an incomplete search query that
+produces a list containing irrelevant
+items. They must refine the search query
+using additional search terms, perform
+the search, and select the relevant
+articles.
+Procedural
+Information
+• 
+Procedures for
+operating the search
+program
+• 
+Procedures for using a
+thesaurus
+Learning Task 1.3: Conventional
+Learners receive a research question. They
+have to perform a literature search for
+the ten most relevant articles.
+Procedural
+Information
+• 
+Procedures for
+operating the search
+program (fading)
+• 
+Procedures for using a
+thesaurus (fading)
+
+Appendix 2  335
+Task Class 2:
+Learners are confronted with situations where the concepts in the to-be-
+searched domain are clearly defined. A large number of articles are
+written about the subject, but only in one field of research. Therefore, the
+search needs only to be performed on titles of articles in one database
+from the particular field of research. However, many search terms need
+to be interconnected with Boolean operators to limit the otherwise large
+number of articles the search can yield.
+Supportive Information: Case study
+Learners receive three worked-out (good) examples of literature searches.
+Each example contains an elaborate search query in which Boolean
+operators are used.
+Supportive Information: Inquiry for mental models
+Learners are asked to identify templates of search queries describing
+Boolean combinations of search terms that can be used to make search
+queries more specific.
+Learning Task 2.1: Imitation + constraint
+Learners have a worked-out example of
+a research question available, a list of
+articles and an elaborate Boolean search
+query to produce the list of articles. They
+receive a similar research question and
+a goal to produce a list with a limited
+number of relevant articles. By imitating
+the given example they must formulate
+the search query, perform the search,
+and select relevant articles. They can only
+perform the search after the search query
+is approved.
+Procedural
+Information
+• 
+Syntax for specifying
+Boolean search queries
+ Part-Task Practice
+•  Applying Boolean operators
+Learning Task 2.2: Completion
+Learners receive a research question
+and a list of search terms. They have to
+formulate a search query by combining
+the given search terms using Boolean
+operators.
+Procedural
+Information
+• 
+Syntax for specifying
+Boolean search queries
+(fading)
+Learning Task 2.3: Conventional
+Learners receive a research question. They
+have to perform a literature search for
+the ten most relevant articles.
+Procedural
+Information
+• 
+Syntax for specifying
+Boolean search queries
+(fading)
+Supportive Information: Cognitive feedback
+Learners receive feedback on their approach to solve the problem in
+Learning Task 2.3.
+
+336  Appendix 2
+Task Class 3:
+Learners are confronted with situations where the concepts in the to-be-
+searched domain are not clearly defined. Identical terms are used for
+different concepts, and identical concepts are described with different
+terms. A large number of articles are written about the subject, and
+articles are written in several fields of research. Therefore, along with
+searching for titles of articles, the search also needs to be performed
+on abstracts and texts. Also, databases from different fields of research
+have to be searched. Many search terms need to be interconnected with
+Boolean operators to make sure that all relevant articles (using different
+terminology) are found and that irrelevant articles (using the same
+terminology as relevant ones) are excluded.
+Supportive Information: Presentation of cognitive strategies
+SAP for determining the number of databases to search and whether to also
+search on abstracts and full texts.
+Supportive Information: Presentation of mental models
+• 
+Structural model of templates of search queries describing Boolean
+combinations of search terms that can be used to search for articles
+about ill-defined subjects.
+• 
+Conceptual model of different types of databases for different fields of
+study, describing structure, special search requirements, etc.
+Learning Task 3.1: Completion + Reverse
+Learners receive a research question and
+an elaborate search query. They have
+to predict which databases should be
+used and then perform the query. They
+then have to refine the query and select
+relevant articles.
+Procedural
+Information
+• 
+Procedures for
+searching specific
+databases
+Part-Task Practice
+•  Applying Boolean operators
+Learning Task 3.2: Conventional
+Learners receive a research question. They
+have to perform a literature search for
+the ten most relevant articles.
+Procedural
+Information
+• 
+Procedures for
+searching specific
+databases (fading)
+Supportive Information: Cognitive feedback
+Learners receive feedback on their approach to solve the problem in
+Learning Task 3.2.
+
+Achtenhagen, F. (2001). Criteria for the development of complex teaching-learning envi-
+ronments. Instructional Science, 29, 361–380.
+Aleven, V., Stahl, E., Schworm, S., Fischer, F., & Wallace, R. (2003). Help seeking and
+help design in interactive learning environments. Review of Educational Research, 73,
+277–320.
+Alred, G. J., Brusaw, C. T., & Oliu, W. E. (2012). Handbook of technical writing (10th ed.).
+Boston, MA: Bedford St. Martins.
+Anderson, J. R. (2007). How can the human mind occur in the physical universe? Oxford, UK:
+Oxford University Press.
+Anderson, J. R., & Lebière, C. J. (1998). The atomic components of thought. Mahwah, NJ:
+Lawrence Erlbaum Associates.
+Anderson, L. W., & Krathwohl, D. R. (Eds.). (2001). A taxonomy for learning, teaching, and
+assessing: A revision of Bloom’s taxonomy of educational objectives. New York: Longman.
+Ausubel, D. P. (1960). The use of advance organizers in the learning and retention of
+meaningful verbal material. Journal of Educational Psychology, 51, 267–272.
+Ausubel, D. P. (1968). Educational psychology: A cognitive view. New York: Holt, Rinehart,
+and Winston.
+Ayres, P. L. (1993). Why goal-free problems can facilitate learning. Contemporary Educa-
+tional Psychology, 18, 376–381.
+Baartman, L. K. J., Bastiaens, Th. J., Kirschner, P. A., & van der  Vleuten, C. P. M. (2006).
+The wheel of competency assessment: Presenting quality criteria for competency
+assessment programs. Studies in Educational Evaluation, 32, 153–170.
+Bagley, E., & Shaffer, D. W. (2009). When people get in the way: Promoting civic think-
+ing through epistemic game play. International Journal of Gaming and Computer-Mediated
+Simulations, 1(1), 36–52.
+Bagley, E., & Shaffer, D. W. (2011). Promoting civic thinking through epistemic game play.
+In R. Ferdig (Ed.), Discoveries in gaming and computer-mediated simulations: New interdisci-
+plinary applications (pp. 111–127). Hershey, PA: IGI Global.
+Barbazette, J. (2006). Training needs assessment: Methods, tools, and techniques. San Francisco,
+CA: Pfeiffer.
+Barnes, C. B., Christensen, C. R., & Hansen, A. J. (1994). Teaching and the case method: Text,
+cases and readings. Harvard, MA: Harvard Business Review Press.
+Beckers, J., Dolmans, D., & van Merriënboer, J. J. G. (2016). e-Portfolios enhancing stu-
+dents’ self-directed learning: A systematic review of influencing factors. Australasian
+Journal of Educational Technology, 32(2), 32–46.
+References
+
+338  References
+Beers, P. J., Boshuizen, H. P. A., & Kirschner, P. A. (2007). The analysis of negotiation of
+common ground in CSCL. Learning and Instruction, 17, 427–435.
+Benedikt Frey, C., & Osborne, M. A. (2017). The future of employment: How susceptible
+are jobs to computerisation. Technological Forecasting and Social Change, 114, 254–280.
+Benjamin, A. S., & Tullis, J. G. (2010). What makes distributed practice effective? Cognitive
+Psychology, 61, 228–247.
+Birnbaum, M., Kornell, N., Bjork, E. L., & Bjork, R. A. (2013). Why interleaving enhances
+inductive learning: The role of discrimination and retrieval. Memory and Cognition, 41,
+392–402.
+Bjork, R. A., Dunlosky, J., & Kornell, N. (2013). Self-regulated learning: Beliefs, tech-
+niques, and illusions. Annual Review of Psychology, 64, 417–444.
+Blume, B. D., Ford, J. K., Baldwin, T. T., & Huang, J. L. (2010). Transfer of training: A meta-
+analytic review. Journal of Management, 36(4), 1065–1105.
+Blumenfeld, P. C., Soloway, E., Marx, R. W., Krajcik, J. S., Guzdial, M.,  & Palincsar,
+A.  (1991). Motivating project-based learning: Sustaining the doing, supporting the
+learning. Educational Psychologist, 26, 369–398.
+Boud, D. (1995). Enhancing learning through self-assessment. New York: RoutledgeFalmer.
+Brand-Gruwel, S., Wopereis, I. G. J. H., & Vermetten, Y. (2005). Information problem solv-
+ing by experts and novices: Analysis of a complex cognitive skill. Computers in Human
+Behavior, 21, 487–508.
+Bray, C. W. (1948). Psychology and military proficiency. Princeton, NJ: Princeton University
+Press.
+Briggs, G. E., & Naylor, J. C. (1962). The relative efficiency of several training methods as
+a function of transfer task complexity. Journal of Experimental Psychology, 64, 505–512.
+Brinkman, W., Tjiam, I. M., Schout, B. M. A., Hendrikx, A. J. M., Witjes, J. A., Scherpbier,
+A. J. J. A., & van Merriënboer, J. J. G. (2011). Designing simulator-based training for
+nephrostomy procedure: An integrated approach of cognitive task analysis (CTA) and
+4-component instructional design (4C/ID). Journal of Endourology, 25(Supplement 1),
+A29–A29.
+Bruner, J. S. (1960). The process of education. Cambridge, MA: Harvard University Press.
+Bullock, A. D., Hassell, A., Markham, W. A., Wall, D. W., & Whitehouse, A. B. (2009). How
+ratings vary by staff group in multisource feedback assessment of junior doctors. Medi-
+cal Education, 43, 516–520.
+Butler, D. L., & Winne, P. H. (1995). Feedback and self-regulated learning: A theoretical
+synthesis. Review of Educational Research, 65, 245–281.
+Camp, G., Paas, F., Rikers, R., & van Merriënboer, J. J. G. (2001). Dynamic problem selec-
+tion in air traffic control training: A comparison between performance, mental effort,
+and mental efficiency. Computers in Human Behavior, 17, 575–595.
+Carbonell, K. B., Stalmeijer, R. E., Könings, K. D., Segers, M., & van Merriënboer, J. J. G.
+(2014). How experts deal with novel situations: A review of adaptive expertise. Educa-
+tional Research Review, 12, 14–29.
+Carlson, R. A., Khoo, H., & Elliott, R. G. (1990). Component practice and exposure to a
+problem solving context. Human Factors, 32, 267–286.
+Carlson, R. A., Sullivan, M. A., & Schneider, W. (1989). Component fluency in a problem-
+solving context. Human Factors, 31, 489–502.
+Carr, J. F.,  & Harris, D. E. (2001). Succeeding with standards: Linking curriculum, assess-
+ment, and action planning. Alexandria, VA: Association for Supervision & Curriculum
+Development.
+
+References  339
+Carroll, J. M. (2003). Minimalism beyond the Nurnberg Funnel. Cambridge, MA: MIT Press.
+Carroll, J. M., & Carrithers, C. (1984). Blocking learner error states in a training-wheels
+system. Human Factors, 26, 377–389.
+Chandler, P., & Sweller, J. (1996). Cognitive load while learning to use a computer pro-
+gram. Applied Cognitive Psychology, 10, 151–170.
+Charlin, B., Roy, L., Brailovsky, C., Goulet, F., & van der Vleuten, C. (2000). How to
+build a script concordance test to assess the reflective clinician. Teaching and Learning
+in Medicine, 12, 189–195.
+Chiu, J. L., & Chi, M. T. H. (2014). Supporting self-explanation in the classroom. In V. A.
+Benassi, C. E. Overson, & C. M. Hakala (Eds.), Applying science of learning in education:
+Infusing psychological science into the curriculum (pp. 91–103). Washington, DC: American
+Psychological Association.
+Choi, H. H., van Merriënboer, J. J. G., & Paas, F. (2014). Effects of the physical environ-
+ment on cognitive load and learning: Towards a new model of cognitive load. Educa-
+tional Psychology Review, 26, 225–244.
+Chu, Y. S., Yang, H. C., Tseng, S. S., & Yang, C. C. (2014). Implementation of a model-
+tracing-based learning diagnosis system to promote elementary students’ learning in
+mathematics. Educational Technology and Society, 17, 347–357.
+Claramita, M., & Susilo, A. P. (2014). Improving communication skills in the Southeast
+Asian health care context. Perspectives on Medical Education, 3, 474–479.
+Clark, R. E. (Ed.). (2001). Learning from media: Arguments, analysis, and evidence. Greenwich,
+CT: Information Age Publishing.
+Clark, R. E., Feldon, D. F., van Merriënboer, J. J. G., Yates, K. A., & Early, S. (2008). Cog-
+nitive task analysis. In J. M. Spector, M. D. Merrill, J. J. G. van Merriënboer, & M. P.
+Driscoll (Eds.), Handbook of research on educational communications and technology (3rd ed.,
+pp. 577–594). Mahwah, NJ: Lawrence Erlbaum Associates/Routledge.
+Collins, A., Brown, J. S., & Newman, S. E. (1989). Cognitive apprenticeship: Teaching the
+craft of reading, writing, and mathematics. In L. B. Resnick (Ed.), Knowing, learning,
+and instruction: Essays in honor of Robert Glaser (pp. 453–493). Hillsdale, NJ: Lawrence
+Erlbaum Associates.
+Collins, A., & Ferguson, W. (1994). Epistemic forms and epistemic games: Structures and
+strategies to guide inquiry. Educational Psychologist, 28(1), 25–42.
+Corbalan, G., Kester, L.,  & van Merriënboer, J. J. G. (2008). Selecting learning tasks:
+Effects of adaptation and shared control on efficiency and task involvement. Contempo-
+rary Educational Psychology, 33, 733–756.
+Corbalan, G., Kester, L., & van Merriënboer, J. J. G. (2009a). Dynamic task selection:
+Effects of feedback and learner control on efficiency and motivation. Learning and
+Instruction, 19, 455–465.
+Corbalan, G., Kester, L., & van Merriënboer, J. J. G. (2009b). Combining shared control
+with variability over surface features: Effects on transfer test performance and task
+involvement. Computers in Human Behavior, 25, 290–298.
+Corbalan, G., Kester, L., & van Merriënboer, J. J. G. (2011). Learner-controlled selection
+of tasks with different surface and structural features: Effects on transfer and efficiency.
+Computers in Human Behavior, 27, 76–81.
+Crossman, E. R. F. W. (1959). A theory of the acquisition of speed-skill. Ergonomics, 2,
+153–166.
+Custers, E. J. F. M. (2015). Thirty years of illness scripts: Theoretical origins and practical
+applications. Medical Teacher, 37, 457–462.
+
+340  References
+Davis, D. A., Mazmanian, P. E., Fordis, M., van Harrison, R., Thorpe, K. E., & Perrier,
+L. (2006). Accuracy of physician self-assessment compared with observed measures
+of competence: A systematic review. Journal of the American Medical Association, 296,
+1094–1102.
+De Bruin, A. B. H., & van Merriënboer, J. J. G. (Eds.). (in press). Bridging cognitive
+load and self-regulated learning research: A complementary approach to contempo-
+rary issues in educational research. Learning and Instruction, whole special issue. doi:
+10.1016/j.learninstruc.2017.06.001
+De Croock, M. B. M., Paas, F., Schlanbusch, H.,  & van Merriënboer, J. J. G. (2002).
+ADAPTit: Instructional design tools for training design and evaluation. Educational
+Technology Research and Development, 50(4), 47–58.
+De Croock, M. B. M., & van Merriënboer, J. J. G. (2007). Paradoxical effects of informa-
+tion presentation formats and contextual interference on transfer of a complex cogni-
+tive skill. Computers in Human Behavior, 23, 1740–1761.
+De Groot, A. D. (1966). Perception and memory versus thought. In B. Kleinmuntz (Ed.),
+Problem solving: Research, method, and theory. New York: Wiley & Sons.
+De Jong, A. J. M., Linn, M. C., & Zacharia, Z. C. (2013). Physical and virtual laboratories
+in science and engineering education. Science, 340, 305–308.
+De Jong, A. J. M., Sotiriou, S.,  & Gillet, D. (2014). Innovations in STEM education:
+The Go-Lab federation of online labs. Smart Learning Environments, 1(3), 1–16. doi:
+10.1186/s40561-014-0003-6
+De Smet, M. J. R., Broekkamp, H., Brand-Gruwel, S., & Kirschner, P. A. (2011). Effects of
+electronic outlining on students’ argumentative writing performance. Journal of Com-
+puter Assisted Learning, 27, 557–574.
+Dick, W., Carey, L., & Carey, J. O. (2014). The systematic design of instruction (8th ed.). Upper
+Saddle River, NJ: Pearson.
+Dolmans, D. H. J. M., Wolfhagen, I. H. A. P., & van Merriënboer, J. J. G. (2013). Twelve
+tips for implementing whole-task curricula: How to make it work? Medical Teacher, 35,
+801–805.
+Dory, V., Gagnon, R., Vanpee, D., & Charlin, B. (2012). How to construct and imple-
+ment script concordance tests: Insights from a systematic review. Medical Education, 46,
+552–563.
+Dunning, D., Heath, C., & Suls, J. (2004). Flawed self-assessment: Implications for health,
+education, and the workplace. Psychological Science in the Public Interest, 5, 69–106.
+Edwards, R., & Fenwick, T. (2016). Digital analytics in professional work and learning.
+Studies in Continuing Education, 38, 213–227.
+Ericsson, K. A. (2015). Acquisition and maintenance of medical expertise: A perspective
+from the expert-performance approach with deliberate practice. Academic Medicine, 90,
+1471–1486.
+Ericsson, K. A., & Lehmann, A. C. (1996). Expert and exceptional performance: Evi-
+dence of maximal adaptation to task constraints. Annual Review of Psychology, 47,
+273–305.
+Ertmer, P. A., & Russell, J. D. (1995). Using case studies to enhance instructional design
+education. Educational Technology, 35(4), 23–31.
+Eva, K. W., & Regehr, G. (2007). Knowing when to look it up: A new conception of self-
+assessment ability. Academic Medicine, 82, S81–S84.
+Fastré, G. M. J., van der Klink, M. R., Amsing-Smit, P., & van Merriënboer, J. J. G. (2014).
+Assessment criteria for competency-based education: A study in nursing education.
+Instructional Science, 42, 971–994.
+
+References  341
+Fastré, G. M. J., van der Klink, M. R., Sluijsmans, D., & van Merriënboer, J. J. G. (2013).
+Towards an integrated model for developing sustainable assessment skills. Assessment
+and Evaluation in Higher Education, 38, 611–630.
+Fastré, G. M. J., van der Klink, M. R., & van Merriënboer, J. J. G. (2010). The effects
+of performance-based assessment criteria on student performance and self-assessment
+skills. Advances in Health Sciences Education, 15, 517–532.
+Fisk, A. D., & Gallini, J. K. (1989). Training consistent components of tasks: Developing
+an instructional system based on automatic-controlled processing principles. Human
+Factors, 31, 453–463.
+Francom, G. M. (2017). Principles for task-centered instruction. In C. M. Reigeluth, B. J.
+Beatty, & R. D. Myers (Eds.), Instructional design theories and models: The learner-centered
+paradigm of education (Vol. 4, pp. 65–91). New York: Routledge.
+Francom, G. M., & Gardner, J. (2014). What is task-centered learning? TechTrends, 58,
+28–36.
+Fraser, K., Huffman, J., Ma, I., Sobczak, M., McIlwrick, J., Wright, B., & McLaughlin,
+K. (2014). The emotional and cognitive impact of unexpected simulated patient death.
+Chest, 145, 958–963.
+Frederiksen, N. (1984). Implications of cognitive theory for instruction in problem solv-
+ing. Review of Educational Research, 54, 363–407.
+Frerejean, J., van Strien, J. L. H., Kirschner, P. A., & Brand-Gruwel, S. (2016). Completion
+strategy or emphasis manipulation? Task support for teaching information problem
+solving. Computers in Human Behavior, 62, 90–104.
+Gagné, R. M. (1968). Learning hierarchies. Educational Psychologist, 6, 1–9.
+Gagné, R. M., & Merrill, M. D. (1990). Integrative goals for instructional design. Educa-
+tional Technology Research and Development, 38, 23–30.
+Garon-Carrier, G., Boivin, M., Guay, F., Kovas, Y., Dionne, G., Lemelin, J-P., Séguin, J.,
+Vitaro, F., & Tremblay, R. (2016). Intrinsic motivation and achievement in mathematics
+in elementary school: A longitudinal investigation of their association. Child Develop-
+ment, 87, 165–175.
+Gerjets, P.,  & Kirschner, P. A. (2009). Learning from multimedia and hypermedia. In
+N. Balacheff, S. Ludvigsen, A. J. M. de Jong, A. Lazonder, & S. Barnes (Eds.), Technology-
+enhanced learning: Principles and products (pp. 251–272). Dordrecht, The Netherlands:
+Springer.
+Gerjets, P., Walter, C., Rosenstiel, W., Bogdan, M., & Zander, T. O. (2014). Cognitive state
+monitoring and the design of adaptive instruction in digital environments: Lessons
+learned from cognitive workload assessment using a passive brain-computer interface
+approach. Frontiers in Neuroscience, 8, article 385.doi: 10.3389/fnins.2014.00385
+Gessler, M. (2009). Situated learning and cognitive apprenticeship. In R. Maclean  &
+D. Wilson (Eds.), International handbook of education for the changing world of work
+(pp. 1611–1625). Berlin, Germany: Springer.
+Ginns, P. (2005). Meta-analysis of the modality effect. Learning and Instruction, 15, 313–331.
+Ginns, P. (2006). Integrating information: A meta-analysis of the spatial contiguity and
+temporal contiguity effects. Learning and Instruction, 16, 511–525.
+Gopher, D., Weil, M., & Siegel, D. (1989). Practice under changing priorities: An approach
+to the training of complex skills. Acta Psychologica, 71, 147–177.
+Gordon, J., & Zemke, R. (2000). The attack on ISD. Training, 37(4), 42–53.
+Govaerts, M. J., van der Vleuten, C. P. M., Schuwirth, L. W., & Muijtjens, A. M. (2005). The
+use of observational diaries in in-training evaluation: Student perceptions. Advances in
+Health Sciences Education, 10, 171–188.
+
+342  References
+Gropper, G. L. (1973). A technology for developing instructional materials. Pittsburgh, PA:
+American Institutes for Research.
+Gropper, G. L. (1983). A  behavioral approach to instructional prescription. In C. M.
+Reigeluth (Ed.), Instructional design theories and models (Vol. 1, pp. 101–161). Hillsdale,
+NJ: Lawrence Erlbaum Associates.
+Guasch, T., Esposa, A., Alvareza, I. M., & Kirschner, P. A. (2013). Effects of feedback on
+collaborative writing in an online learning environment: Type of feedback and the
+feedback-giver. Distance Education, 34, 324–338.
+Gulikers, J. T. M., Bastiaens, Th. J., & Martens, R. (2005). The surplus value of an authentic
+learning environment. Computers in Human Behavior, 21, 509–521.
+Haji, F. A., Khan, R., Regehr, G., Ng, G., de Ribaupierre, S., & Dubrowski, A. (2015).
+Operationalising elaboration theory for simulation instruction design: A Delphi study.
+Medical Education, 49, 576–588.
+Halff, H. M. (1993). Supporting scenario- and simulation-based instruction: Issues from
+the maintenance domain. In J. M. Spector, M. C. Polson, & D. J. Muraida (Eds.), Auto-
+mating instructional design: Concepts and issues (pp. 231–248). Englewood Cliffs, NJ: Edu-
+cational Technology Publications.
+Hambleton, R. K., Jaeger, R. M., Plake, B. S., & Mills, C. (2000). Setting performance stand-
+ards on complex educational assessments. Applied Psychological Measurement, 24, 355–366.
+Hammick, M., Freeth, D., Koppel, I., Reeves, S., & Barr, H. (2007). A best evidence sys-
+tematic review of interprofessional education: BEME Guide no. 9. Medical Teacher, 29,
+735–751.
+Harden, R. M., Stevenson, W., Downie, W. W., & Wilson, G. M. (1975). Assessment of
+clinical competence using objective structured examination. British Medical Journal, 1,
+447–451.
+Hartley, J. (1994). Designing instructional text (3rd ed.). London, UK: Kogan Page.
+Hattie, J., & Timperley, H. (2007). The power of feedback. Review of Educational Research,
+77, 81–112.
+Hays, R. T., & Singer, M. J. (1989). Simulation fidelity in training system design: Bridging the
+gap between reality and training. New York: Springer.
+Helsdingen, A. S., van Gog, T., & van Merriënboer, J. J. G. (2011a). The effects of practice
+schedule on learning a complex judgment task. Learning and Instruction, 21, 126–136.
+Helsdingen, A. S., van Gog, T., & van Merriënboer, J. J. G. (2011b). The effects of practice
+schedule and critical thinking prompts on learning and transfer of a complex judgment
+task. Journal of Educational Psychology, 103, 383–398.
+Hennekam, S. (2015). Career success of older workers: The influence of social skills and
+continuous learning ability. Journal of Management Development, 34, 1113–1133.
+Herrington, J., & Parker, J. (2013). Emerging technologies as cognitive tools for authentic
+learning. British Journal of Educational Technology, 44, 607–615.
+Hill, J., & Hannafin, M. J. (2001). Teaching and learning in digital environments: The
+resurgence of resource-based learning. Educational Technology Research and Development,
+49(3), 37–52.
+Holland, J. H., Holyoak, K. J., Nisbett, R. E., & Thagard, P. R. (Eds.). (1989). Induction:
+Processes of inference, learning, and discovery. Cambridge, MA: MIT press.
+Holsbrink-Engels, G. A. (1997). The effects of the use of a conversational model and
+opportunities for reflection in computer-based role-playing. Computers in Human
+Behavior, 13, 409–436.
+
+References  343
+Holtslander, L. F., Racine, L., Furniss, S., Burles, M., & Turner, H. (2012). Developing and
+piloting an online graduate nursing course focused on experiential learning of qualita-
+tive research methods. Journal of Nursing Education, 51, 345–348.
+Hoogerheide, V., van Wermeskerken, M., Loyens, S. M. M., & van Gog, T. (2016). Learning
+from video modeling examples: Content kept equal, adults are more effective models
+than peers. Learning and Instruction, 44, 22–30.
+Hoogveld, A. W. M., Paas, F., & Jochems, W. M. G. (2005). Training higher education
+teachers for instructional design of competency-based education: Product-oriented
+versus process-oriented worked examples. Teaching and Teacher Education, 21, 287–297.
+Huwendiek, S., de Leng, B. A., Zary, N., Fischer, M. R., Ruiz, J. G., & Ellaway, R. (2009).
+Towards a typology of virtual patients. Medical Teacher, 31, 743–748.
+Janssen-Noordman, A. M. B., van Merriënboer, J. J. G., van der Vleuten, C. P. M., &
+Scherpbier, A. J. J. A. (2006). Design of integrated practice for learning professional
+competences. Medical Teacher, 28, 447–452.
+Jarodzka, H., Balslev, T., Holmqvist, K., Nyström, M., Scheiter, K., Gerjets, P., & Eika, B.
+(2012). Conveying clinical reasoning based on visual observation via eye-movement
+modelling examples. Instructional Science, 40, 813–827.
+Jelley, R. B., Goffin, R. D., Powell, D. M., & Heneman, R. L. (2012). Incentives and alter-
+native rating approaches: Roads to greater accuracy in job performance assessment?
+Journal of Personnel Psychology, 11(4), 159–168.
+Jonassen, D. H. (1992). Cognitive flexibility theory and its implications for designing CBI.
+In S. Dijkstra, H. P. M. Krammer, & J. J. G. van Merriënboer (Eds.), Instructional models in
+computer-based learning environments (NATO ASI Series F, Vol. 104, pp. 385–403). Berlin,
+Germany: Springer.
+Jonassen, D. H. (1997). Instructional design models for well-structured and ill-structured
+problem-solving learning outcomes. Educational Technology Research and Development,
+45, 65–94.
+Jonassen, D. H. (1999). Designing constructivist learning environments. In C. M. Reige-
+luth (Ed.), Instructional design theories and models: A new paradigm of instructional theory
+(Vol. 2, pp. 215–239). Mahwah, NJ: Lawrence Erlbaum Associates.
+Jonassen, D. H. (2000). Computers as mindtools for schools: Engaging critical thinking (2nd ed.).
+Upper Saddle River, NJ: Prentice Hall.
+Jonassen, D. H., Tessmer, M., & Hannum, W. H. (1999). Task analysis methods for instructional
+design. New York: Routledge.
+Juttner, M., & Neuhaus, B. J. (2012). Development of items for a pedagogical content
+knowledge test based on empirical analysis of pupils’ errors. International Journal of Sci-
+ence Education, 34, 1125–1143.
+Kahneman, D. (2011). Thinking, fast and slow. New York: Palgrave Macmillan.
+Kali, Y., McKenney, S., & Sagy, O. (2015). Teachers as designers of technology enhanced
+learning. Instructional Science, 43, 173–179.
+Kalyuga, S. (2009). Knowledge elaboration: A cognitive load perspective. Learning and
+Instruction, 19, 402–410.
+Kalyuga, S., Ayres, P., Chandler, P., & Sweller, J. (2003). The expertise reversal effect. Edu-
+cational Psychologist, 38(1), 23–31.
+Kalyuga, S., Rikers, R., & Paas, F. (2012). Educational implications of expertise reversal
+effects in learning and performance of complex cognitive and sensorimotor skills.
+Educational Psychology Review, 24, 313–337.
+
+344  References
+Kester, L., & Kirschner, P. A. (2012). Cognitive tasks and learning. In N. Seel (Ed.), Ency-
+clopedia of the sciences of learning (pp. 619–622). New York: Springer.
+Kester, L., Kirschner, P. A., & van Merriënboer, J. J. G. (2004). Information presentation
+and troubleshooting in electrical circuits. International Journal of Science Education, 26,
+239–256.
+Kester, L., Kirschner, P. A., & van Merriënboer, J. J. G. (2005). The management of cogni-
+tive load during complex cognitive skill acquisition by means of computer-simulated
+problem solving. British Journal of Educational Psychology, 75, 71–85.
+Kester, L., Kirschner, P. A., & van Merriënboer, J. J. G. (2006). Just-in-time information
+presentation: Improving learning a troubleshooting skill. Contemporary Educational Psy-
+chology, 31, 167–185.
+Kester, L., Kirschner, P. A., van Merriënboer, J. J. G., & Baumer, A. (2001). Just-in-time
+information presentation and the acquisition of complex cognitive skills. Computers in
+Human Behavior, 17, 373–392.
+Kicken, W., Brand-Gruwel, S., & van Merriënboer, J. J. G. (2008). Scaffolding advice on
+task selection: A safe path toward self-directed learning in on-demand education. Jour-
+nal of Vocational Education and Training, 60, 223–239.
+Kicken, W., Brand-Gruwel, S., van Merriënboer, J. J. G., & Slot, W. (2009a). Design and
+evaluation of a development portfolio: How to improve students’ self-directed learning
+skills. Instructional Science, 37, 453–473.
+Kicken, W., Brand-Gruwel, S., van Merriënboer, J. J. G., & Slot, W. (2009b). The effects of
+portfolio-based advice on the development of self-directed learning skills in second-
+ary vocational education. Educational Technology Research and Development, 57, 439–460.
+Kirschner, P. A. (1992). Epistemology, practical work and academic skills in science educa-
+tion. Science and Education, 1, 273–299.
+Kirschner, P. A. (2009). Epistemology or pedagogy, that is the question. In S. Tobias &
+T. M. Duffy (Eds.), Constructivist instruction: Success or failure? (pp. 144–157). New York:
+Routledge.
+Kirschner, P. A. (2015). Facebook as learning platform: Argumentation superhighway or
+dead-end street? Computers in Human Behavior, 53, 621–625.
+Kirschner, P. A., Ayres, P. L., & Chandler, P. (2011). Contemporary cognitive load theory
+research: The good, the bad, and the ugly. Computers in Human Behavior, 27, 99–105.
+Kirschner, P. A., & Davis, N. (2003). The pedagogic benchmarks for ICT teacher educa-
+tion. Technology, Pedagogy and Education, 12, 127–149.
+Kirschner, P. A., & Kirschner, F. (2012). Mental effort. In N. Seel (Ed.), Encyclopedia of the
+sciences of learning (pp. 2182–2184). New York: Springer.
+Kirschner, P. A., Martens, R. L., & Strijbos, J. W. (2004). CSCL in higher education?
+A framework for designing multiple collaborative environments. In J. W. Strijbos, P. A.
+Kirschner, & R. L. Martens (Eds.), What we know about CSCL, and implementing it in
+higher education (pp. 3–30). Boston, MA: Kluwer Academic Publishers.
+Kirschner, F., Paas, F., & Kirschner, P. A. (2009). Individual and group-based learning
+from complex cognitive tasks: Effects on retention and transfer efficiency. Computers in
+Human Behavior, 25, 306–314.
+Kirschner, P. A., & Selinger, M. (2003). The state of affairs of teacher education with
+respect to ICT. Technology, Pedagogy, and Education, 12, 5–17.
+Kirschner, P. A., Sweller, J., & Clark, R. E. (2006). Why minimal guidance during instruc-
+tion does not work: An analysis of the failure of constructivist, discovery, problem-
+based, experiential, and inquiry-based teaching. Educational Psychologist, 46(2), 75–86.
+
+References  345
+Kirschner, P. A., & van Merriënboer, J. J. G. (2013). Do learners really know best? Urban
+legends in education. Educational Psychologist, 48(3), 169–183.
+Kirschner, P. A.,  & Wopereis, I. G. J. H. (2003). Mindtools for teacher communities:
+A European perspective. Technology, Pedagogy, and Education, 12, 107–126.
+Kogan, J. R., Holmboe, E. S., & Hauer, K. E. (2009). Tools for direct observation and
+assessment of clinical skills of medical trainees: A systematic review. Journal of the Ameri-
+can Medical Association, 302, 1316–1326.
+Kok, E. M., de Bruin, A. B. H., Leppink, J., van Merriënboer, J. J. G., & Robben, S. G. F.
+(2015). Case comparisons: An efficient way of learning radiology. Academic Radiology,
+22, 1226–1235.
+Kok, E. M., de Bruin, A. B. H., Robben, S., & van Merriënboer, J. J. G. (2013). Learning
+radiological appearances of diseases: Does comparison help? Learning and Instruction,
+23, 90–97.
+Kok, E., & Jarodzka, H. (2017). Before your very eyes: The value and limitations of eye
+tracking in medical education. Medical Education, 51, 114–122.
+Könings, K. D., Seidel, T., & van Merriënboer, J. J. G. (2014). Participatory design of
+learning environments: Integrating perspectives of students, teachers, and designers.
+Instructional Science, 42, 1–9.
+Koriat, A. (1997). Monitoring one’s own knowledge during study: A  cue-utilization
+approach to judgments of learning. Journal of Experimental Psychology: General, 126,
+349–370.
+Kostons, D., van Gog, T., & Paas, F. (2012). Training self-assessment and task-selection
+skills: A cognitive approach to improving self-regulated learning. Learning and Instruc-
+tion, 22, 121–132.
+Kruger, J., & Dunning, D. (1999). Unskilled and unaware of it: How difficulties in recog-
+nizing one’s own incompetence lead to inflated self-assessments. Journal of Personality
+and Social Psychology, 77, 1121–1134.
+Lazonder, A. W., & van der Meij, H. (1995). Error-information in tutorial documentation:
+Supporting users’ errors to facilitate initial skill learning. International Journal of Human-
+Computer Studies, 42, 185–206.
+Lehmann, T., Hähnlein, I., & Ifenthaler, D. (2014). Cognitive, metacognitive and moti-
+vational perspectives on preflection in self-regulated online learning. Computers in
+Human Behavior, 32, 313–323.
+Lievens, F., & de Soete, B. (2015). Situational judgment test. In J. D. Wright (Ed.), Inter-
+national encyclopedia of the social & behavioral sciences (2nd ed., pp. 13–19). Oxford, UK:
+Elsevier.
+Lim, J., Reiser, R. A., & Olina, Z. (2009). The effects of part-task and whole-task instruc-
+tional approaches on acquisition and transfer of a complex cognitive skill. Educational
+Technology Research and Development, 57, 61–77.
+Linden, M. A., Whyatt, C., Craig, C., & Kerr, C. (2013). Efficacy of a powered wheelchair
+simulator for school aged children: A randomized controlled trial. Rehabilitation Psy-
+chology, 58, 405–411.
+Littlejohn, A., & Buckingham Shum, S. (Eds.). (2003). Reusing online resources. Journal
+of Interactive Media in Education, 1, whole special issue.
+Long, Y., Aman, Z., & Aleven, V. (2015). Motivational design in an intelligent tutoring
+system that helps students make good task selection decisions. In C. Conati, N. Heffer-
+nan, A. Mitrovic, & M. F. Verdejo (Eds.), Artificial Intelligence in education (pp. 226–236).
+Cham, Switzerland: Springer.
+
+346  References
+Louis, M. R., & Sutton, R. I. (1991). Switching cognitive gears: From habits of mind to
+active thinking. Human Relations, 44, 55–76.
+Lowrey, W., & Kim, K. S. (2009). Online news media and advanced learning: A test of
+cognitive flexibility theory. Journal of Broadcasting and Electronic Media, 53, 547–566.
+Loyens, S., Kirschner, P. A., & Paas, F. (2011). Problem-based learning. In S. Graham, A.
+Bus, S. Major, & L. Swanson (Eds.), APA educational psychology handbook-application to
+learning and teaching (Vol. 30, pp. 403–425). Washington, DC: American Psychological
+Association.
+Lukosch, H., van Bussel, R., & Meijer, S. (2013). Hybrid instructional design for serious
+gaming. Journal of Communication and Computer, 10, 1–8.
+Mager, R. F. (1997). Preparing instructional objectives: A critical tool in the development of effective
+instruction (3rd ed.). Atlanta, GA: The Center for Effective Performance.
+Maggio, L. A., Ten Cate, O., Irby, D. M., & O’Brien, B. C. (2015). Designing evidence-
+based medicine training to optimize the transfer of skills from the classroom to clinical
+practice: Applying the four component instructional design model. Academic Medicine,
+90, 1457–1461.
+Maran, N. J., & Glavin, R. J. (2003). Low- to high-fidelity simulation: A continuum of
+medical education? Medical Education, 37, 22–28.
+Mayer, R. E. (Ed.). (2014). The Cambridge handbook of multimedia learning (2nd rev. ed.).
+Cambridge, MA: Cambridge University Press.
+Mayer, R. E., Heiser, J., & Lonn, S. (2001). Cognitive constraints on multimedia learn-
+ing: When presenting more material results in less understanding. Journal of Educational
+Psychology, 93, 187–198.
+McDaniel, M. A., & Schlager, M. S. (1990). Discovery learning and transfer of problem-
+solving skill. Cognition and Instruction, 7, 129–159.
+McGaghie, W. C., Issenberg, S. B., Petrusa, E. R., & Scalese, R. J. (2010). A critical review
+of simulation-based medical education research: 2003–2009. Medical Education, 44,
+50–63.
+Melo, M., & Miranda, G. L. (2015). Learning electrical circuits: The effects of the 4C-ID
+instructional approach in the acquisition and transfer of knowledge. Journal of Informa-
+tion Technology Education: Research, 14, 313–337.
+Merrill, M. D. (2012). First principles of instruction. New York: Pfeiffer.
+Merrill, P. (1987). Job and task analysis. In R. M. Gagné (Ed.), Instructional technology: Foun-
+dations (pp. 141–173). Hillsdale, NJ: Lawrence Erlbaum Associates.
+Mettes, C. T. W., Pilot, A., & Roossink, H. J. (1981). Linking factual knowledge and pro-
+cedural knowledge in solving science problems: A case study in a thermodynamics
+course. Instructional Science, 10, 333–361.
+Miller, G. E. (1990). The assessment of clinical skills/competence/performance. Academic
+Medicine, 65, S63–S67.
+Mills, R., Tomas, L.,  & Lewthwaite, B. (2016). Learning in earth and space science:
+A review of conceptual change instructional approaches. International Journal of Science
+Education, 38, 767–790.
+Moulton, C. A., Regehr, G., Lingard, L., Merritt, C., MacRae, H. (2010). Slowing down
+to stay out of trouble in the operating room: Remaining attentive in automaticity.
+Academic Medicine, 85, 1571–1577.
+Moust, J. H. C., van Berkel, H. J. M., & Schmidt, H. G. (2005). Signs of erosion: Reflec-
+tions on three decades of problem-based learning at Maastricht University. Higher
+Education, 50, 665–683.
+
+References  347
+Mueller, P. A., & Oppenheimer, D. M. (2014). The pen is mightier than the keyboard:
+Advantages of longhand over laptop note taking. Psychological Science, 25, 1159–1168.
+Mulder, Y. G., Lazonder, A. W., & de Jong, A. J. M. (2011). Comparing two types of model
+progression in an inquiry learning environment with modelling facilities. Learning and
+Instruction, 21, 614–624.
+Nadolski, R. J., Kirschner, P. A., & van Merriënboer, J. J. G. (2006). Process support in
+learning tasks for acquiring complex cognitive skills in the domain of law. Learning and
+Instruction, 16, 266–278.
+Nadolski, R. J., Kirschner, P. A., van Merriënboer, J. J. G., & Hummel, H. G. K. (2001).
+A model for optimizing step size of learning tasks in competency-based multimedia
+practicals. Educational Technology Research and Development, 49, 87–103.
+Nadolski, R. J., Kirschner, P. A., van Merriënboer, J. J. G., & Wöretshofer, J. (2005). Devel-
+opment of an instrument for measuring the complexity of learning tasks. Educational
+Research & Evaluation, 11, 1–27.
+Naylor, J. C., & Briggs, G. E. (1963). Effects of task complexity and task organization
+on the relative efficiency of part and whole training methods. Journal of Experimental
+Psychology, 65, 217–224.
+Nelson, T. O., & Narens, L. (1990). Metamemory: A theoretical framework and new find-
+ings. The Psychology of Learning and Motivation, 26, 125–141.
+Newell, A.,  & Simon, H. A. (1972). Human problem solving. Englewood Cliffs, NJ:
+Prentice-Hall.
+Nixon, E. K., & Lee, D. (2001). Rapid prototyping in the instructional design process.
+Performance Improvement Quarterly, 14, 95–116.
+Nkambou, R., Bordeau, J., & Mizoguchi, R. (Eds.). (2010). Advances in intelligent tutoring
+systems. Berlin, Germany: Springer.
+Norman, G. R., & Schmidt, H. G. (2000). Effectiveness of problem-based learning: The-
+ory, practice and paper darts. Medical Education, 34, 721–728.
+Norman, G. R., van der Vleuten, C. P. M., & van der Graaff, E. (1991). Pitfalls in the
+pursuit of objectivity: Issues of validity, efficiency and acceptability. Medical Education,
+23, 119–126.
+Noroozi, O., Kirschner, P. A., Biemans, H., & Mulder, M. (2017, online first). Promoting
+argumentation competence: Extending from first- to second-order scaffolding through
+adaptive fading. Educational Psychology Review. doi: 10.1007/s10648-017-9400-z
+Nuckles, M., Hubner, S., Dumer, S., & Renkl, A. (2010). Expertise reversal effects in
+writing-to-learn. Instructional Science, 38, 237–258.
+O’Flaherty, J., & Phillips, C. (2015). The use of flipped classrooms in higher education:
+A scoping review. Internet and Higher Education, 25, 85–95.
+Paas, F., Tuovinen, J. E., van Merriënboer, J. J. G., & Darabi, A. (2005). A motivational per-
+spective on the relation between mental effort and performance: Optimizing learner
+involvement in instruction. Educational Technology Research and Development, 53, 25–34.
+Paas, F., van Gog, T., & Sweller, J. (Eds.). (2010). Cognitive load theory: New concep-
+tualizations, specifications, and integrated research perspectives. Educational Psychology
+Review, 22, 115–121.
+Paas, F., & van Merriënboer, J. J. G. (1994). Variability of worked examples and transfer
+of geometrical problem-solving skills: A cognitive-load approach. Journal of Educational
+Psychology, 86, 122–133.
+Paik, E. S., & Schraw, G. (2013). Learning with animation and illusions of understanding.
+Journal of Educational Psychology, 105, 278–289.
+
+348  References
+Paivio, A. (1986). Mental representations. Oxford, UK: Oxford University Press.
+Palmeri, T. J. (1999). Theories of automaticity and the power law of practice. Journal of
+Experimental Psychology: Learning, Memory, and Cognition, 25, 543–551.
+Petrusa, E. R. (2002). Clinical performance assessment. In G. R. Norman, C. P. M. van der
+Vleuten, & D. I. Newble (Eds.), International handbook for research in medical education (pp.
+673–709). Dordrecht, The Netherlands: Kluwer Academic Publishers.
+Popova, A., Kirschner, P. A., & Joiner, R. (2014). Enhancing learning from lectures with
+epistemic primer podcasts activity—a pilot study. International Journal of Learning Tech-
+nology, 9, 323–337.
+Postma, T. C., & White, J. G. (2015). Developing clinical reasoning in the classroom—
+analysis of the 4C/ID-model. European Journal of Dental Education, 9, 74–80.
+Postma, T. C., & White, J. G. (2016). Developing integrated clinical reasoning compe-

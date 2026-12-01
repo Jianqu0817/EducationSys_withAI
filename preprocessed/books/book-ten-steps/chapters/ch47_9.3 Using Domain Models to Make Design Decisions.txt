@@ -1,0 +1,192 @@
+Step 6: Analyze Mental Models  193
+because the identified domain models rest on generally accepted concep-
+tions, plans, and laws in the domain. In addition to this rational analysis, the
+instructional designer can and should analyze the mental models of novice
+learners in the field. This is an ‘empirical’ analysis because it describes the
+actual models used by the target group. There are often considerable dif-
+ferences between the domain models which describe the effective men-
+tal models used by competent task performers and the intuitive or naïve
+­mental models of novice learners in that domain. Such intuitive or naïve
+mental models are often fragmented, inexact, and incomplete; they may
+reflect misunderstandings or misconceptions, and the learners are typically
+unaware of the underlying relationships between the elements. Figure 9.5,
+for example, provides examples of a novice learner’s intuitive conceptual
+models of the Earth (Vosniadou & Brewer, 1992). An example of an intuitive
+structural model is that of the Internet as a centralized system (which it is
+not!) in which all computer systems are connected to one central server. An
+example of an intuitive causal model is that the tides are exclusively caused
+by the revolution of the moon.
+Intuitive mental models are often very hard to change. One approach to
+achieving this change is beginning instruction with the existing intuitive
+models (i.e., using inductive teaching methods) and slowly progressing toward
+increasingly more effective models in a process of conceptual change (Mills,
+Tomas, & Lewthwaite, 2016). Another approach is using instructional meth-
+ods that help learners question the effectiveness of their intuitive model,
+such as contrasting it with more accurate models or taking multiple perspec-
+tives on it. These approaches are briefly discussed in the next section.
+9.3 
+Using Domain Models to
+Make Design Decisions
+As stated, Step 6 is only performed if information on domain models is not
+available in existing documentation and/or instructional materials. If it is
+Figure 9.5  Examples of a child’s naïve mental models of the Earth.
+
+194  Step 6: Analyze Mental Models
+performed, the results of the analysis provide the basis for a number of design
+activities. In particular, specified domain models may help to further refine
+an existing sequence of task classes by using a progression of mental models
+and to design an important part of the supportive information. In addition,
+identifying intuitive mental models may affect several design decisions.
+Refining Task Classes Through a
+Progression of Mental Models
+Domain models can be used for refining an existing sequence of task classes
+via mental model progression (see Section 6.1). The first task class is defined
+as a category of learning tasks that can be correctly performed based on
+the simplest domain model. This model already contains the concepts that
+are most representative, fundamental, and concrete and should be powerful
+enough to enable the formulation of nontrivial learning tasks that learners
+may work on. Increasingly more complex task classes correspond one-to-
+one with increasingly more complex domain models. In general, models
+that are more complex contain more—different types of—elements and/or
+more relationships between those elements than earlier models that are less
+complex (Mulder, Lazonder, & de Jong, 2011). They either add complexity
+or detail to a part or aspect of the former models and become elaborations
+or embellishments of them or provide alternative perspectives on solving
+problems in the domain. In mental model progression, all models thus share
+the same essential characteristics: Each more complex model builds upon
+the previous models. This process continues until a level of elaboration and
+a set of models offering different perspectives are reached that underlie the
+final exit behavior.
+Table 9.2 provides an example of a mental model progression in the field
+of troubleshooting electrical circuits (White  & Frederiksen, 1990). Each
+Table 9.2 
+Mental
+model
+progression
+in
+the
+domain
+of
+electronics
+trouble­shooting.
+Model progression
+Content of model
+Corresponding task class
+Zero-order
+model
+Basic circuit principles
+Types of conductivity
+
+Current and absence/
+presence of resistance
+Learning tasks requiring
+understanding of how
+voltages, current flows, and
+resistances are related
+First-order model
+Concept of feedback
+Analog circuits
+
+Relating voltage, current,
+and resistance
+Learning tasks requiring
+detecting and understanding
+feedback
+Quantitative
+model
+Kirchov’s law
+Ohm’s law
+Wheatstone bridges
+Learning tasks requiring
+computing voltages,
+currents, and resistances
+across points
+
+Step 6: Analyze Mental Models  195
+model enables learners to carry out tasks that may also occur in the postin-
+structional environment. In this domain, causal models describe the prin-
+ciples that govern the behavior of electrical circuits and their components
+such as batteries, resistors, capacitors, and so forth. Three simple-to-complex
+causal models are:
+•
+Zero-order models, containing principles relating the mere presence or
+absence of resistance, voltage, and current to the behavior of a circuit.
+They can be used to answer a question like “Will the light bulb in this
+circuit be on or off?”
+•
+First-order models, containing principles that relate changes in one thing
+to changes in another. They can be used to answer a question like
+“Is there in this circuit an increase in voltage when the resistance is
+lowered?”
+•
+Quantitative models, containing principles that express the laws of electricity,
+such as Kirchov’s law and Ohm’s law. They can be used to answer a ques-
+tion like “What is the voltage across the points X and Y in this circuit?”
+Designing Supportive Information
+Domain models provide the basis for designing the part of the supportive
+information related to mental models. First, they may be explicitly presented
+to learners because they tell them how things are labeled, built, and work in
+a particular domain (see Section 7.1). An educational specification is often
+needed to ensure that the domain model is formulated in such a way that it
+is clearly understandable for the learners for whom it is designed. Second,
+domain models may help the instructional designer find case studies that
+give concrete examples of the classification, organization, and working of
+things (see Section 7.2). Those case studies may be seen either as learning
+tasks with maximum product-oriented support or as illustrations of mental
+models (refer back to Figure 7.2). Third, domain models may fulfill a role
+in providing cognitive feedback to learners because learners can then be
+asked to compare their own solutions with a presented domain model (see
+Section 7.4). If learners, for example, have written a scientific article, they
+may then compare the structure of their own article with a given structural
+model (cf. Figure 9.3) or with a specific article from a scientific journal in
+that domain. If a learner has reached a diagnosis of a particular error, (s)he
+can then check the credibility of his or her own diagnosis with a given fault
+tree (cf. Figure 9.4). Such reflective activities help learners elaborate on the
+supportive information and construct more accurate mental models.
+Dealing With Intuitive Mental Models
+The identification of intuitive mental models that novice learners possess
+may affect decision making for the design activities discussed. With regard to
+
+196  Step 6: Analyze Mental Models
+refining task classes, the existence of intuitive models may be a reason to start
+from those existing models and to provide a relatively large number of task
+classes; that is, to work slowly from the intuitive, ineffective models, via more
+effective but still incomplete and fragmented models, toward more effective,
+more complete, and more integrated models. This allows learners to care-
+fully compare and contrast, at each level of complexity, the new and more
+powerful models with previous, less powerful models. Ideally, expert scien-
+tific models then gradually replace the novice intuitive models (cf. the naïve
+models of the earth in Figure 9.5 that gradually become more accurate from
+left to right). It should, however, be stressed that intuitive mental models
+may be highly resistant to change (e.g., Steinberg, Brown, & Clement, 1990).
+With regard to designing supportive information, the existence of strong
+intuitive mental models might be a reason to select instructional methods that
+explicitly focus on the elaboration of new information. First, with regard to
+case studies, it is desirable to present a relatively large number of case studies
+to illustrate the domain model and to present those case studies from multiple
+viewpoints. For instance, when teaching a model of the earth, the supportive
+information may be in the form of satellite images of the earth from dif-
+ferent perspectives (always showing a sphere but with different continents),
+and when teaching the working of the tides, case studies may show that the
+tides are stronger in the Atlantic Ocean than in the Mediterranean Sea and
+are thus not only affected by the relative location of the moon and the sun
+to the earth but also by the shape, size, and boundaries of the body of water.
+Second, inductive-expository methods and guided discovery methods should be
+preferred above deductive methods. The former two methods help learners
+refine their existing models and construct models that are more effective.
+Leading questions such as “Why do ships disappear beyond the horizon?”
+and “What happens if you start walking in a straight line and never stop?”
+may help refine a model of the earth. Questions such as “When is it spring
+tide?” and “When is it neap tide?” may help build a model of how the tides
+work. Third, feedback by discovery should stimulate learners to critically com-
+pare and contrast their own models with more effective or more scientific
+models. Here, learners could compare their own model of the earth with a
+globe, and they could compare their own predictions of the tides with the
+actual measurements provided by the coast guard.
+Analyzing Mental Models Versus Analyzing
+Cognitive Strategies
+Mental models describe how the world is organized, while cognitive strate-
+gies (Chapter 8) describe how task performers’ actions in this world are
+organized. The Ten Steps assumes a reciprocal relationship between mental
+models and cognitive strategies, indicating that one is of little use without
+the other. The better organized a learner’s knowledge about a particular

@@ -1,0 +1,357 @@
+299
+27   When Testing Kills Learning
+DOI: 10.4324/9781003228165-33
+JOHN BIGGS ON CONSTRUCTIVE ALIGNMENT
+WHEN TESTING KILLS
+LEARNING
+27
+
+300
+6
+Assessment
+WHEN TESTING KILLS
+LEARNING
+ARTICLE
+Assessing for learning: Some dimensions underlying new
+approaches to educational assessment1
+QUOTE
+“Educational considerations should drive testing, not psychometric
+or political ones.”2
+Why You Should Read This Article
+Robert McNamara was, by any standards, a wildly successful man.
+Harvard graduate, president of Ford motors, then rising to the heights as
+U.S. Secretary of Defence in the 1960s. McNamara epitomised American
+élan, one of the men characterised by David Halberstam as “The Best
+and the Brightest”3 that America had to offer. But he had one major
+flaw – he saw the world in numbers. During the Vietnam War, McNamara
+employed a strategic method he had successfully used during his days at
+Ford where he created data points for every element of production and
+quantified everything in a ruthless fashion to improve efficiency and
+production. One of the main metrics he used as Defence Secretary was to
+evaluate progress and inform strategy was body counts. “Things you can
+count, you ought to count”, claimed McNamara, “loss of life is one”.4
+The problem with this was that the Vietnam war was characterised by
+the unmeasurable chaos of human conflict, not the definable production
+of parts on a factory assembly line. Things spun out of control as
+McNamara’s statistical method failed to take into account numerous
+unseen variables and the public turned against American involvement
+in the war through a cultural outcry that would change the country.
+1
+
+BIGGS, J. (1995). ASSESSING FOR LEARNING: SOME DIMENSIONS UNDERLYING NEW APPROACHES TO
+EDUCATIONAL ASSESSMENT. ALBERTA JOURNAL OF EDUCATIONAL RESEARCH, 41(1), 1–17. REPRINTED
+BY PERMISSION FROM SPRINGER NATURE.
+2
+IBID., P. 1.
+3
+HTTPS://EN.WIKIPEDIA.ORG/WIKI/THE_BEST_AND_THE_BRIGHTEST
+4
+
+MCNAMARA, R. MCNAMARA: VIETNAM WAR A MISTAKE. UPI ARCHIVES. AVAILABLE VIA WWW.UPI.COM/
+ARCHIVES/1995/04/09/MCNAMARA-VIETNAM-WAR-A-MISTAKE/6984797400000/
+The McNamara
+Fallacy and the
+problem with
+numbers
+27
+
+301
+27   When Testing Kills Learning
+Although on paper America was “winning” the war, ultimately they
+lost it. As the war became more and more untenable, McNamara had
+to increasingly justify his methods. Far from providing an objective
+clarity, his algorithmic approach gave a misleading picture of what was
+becoming an unfathomably complex situation. While there is some merit
+to this approach in certain situations, there is a deep arrogance in the
+reduction of complex human processes to statistics, an aberration which
+led the sociologist Daniel Yankelovitch coining the term the “McNamara
+fallacy”:
+1. Measure whatever can be easily measured.
+2. Disregard that which cannot be measured easily.
+3. Presume that which cannot be measured easily is not important.
+4. Presume that which cannot be measured easily does not exist.5
+These principles will be recognisable to many of us in education –
+certainly the first two are consistent with some aspects of standardised
+testing, inspections and graded lesson observations and this is just one
+approach that John Biggs criticises in this paper. A central theme in this
+article and indeed in his broader body of work is that testing should
+be guided by educational aims and purposes not by the mechanism of
+measurement itself.
+Abstract of the Article
+The theory and practice of assessing learning are currently
+undergoing a paradigm shift. The critical realisation in producing
+this change is that educational considerations should drive testing,
+not psychometric or political ones. Three dimensions interact to
+yield different modes of assessment, including different kinds of
+performance assessment: the measurement vs. the standards model
+of testing, quantitative and qualitative assumptions as to the nature
+of what is learned, and whether the learning and testing is situated
+or decontextualised. The modes of assessment so generated are
+suited for different educational aims, but the most appropriate modes
+are under-represented in current practice, with quantitative and
+decontextualised modes being greatly over-represented, resulting in
+backwash often deleterious to teaching and learning. Conceptual and
+structural difficulties in implementing qualitative and situated modes
+of assessment are discussed.
+5
+YANKELOVICH, CITED IN O’MAHONY, 2017, PP. 281–282
+
+302
+6
+Assessment
+The Article
+For the last 100 years, the assessment of education achievement has
+been dominated by what Biggs calls the measurement model in which test
+item scores are deemed to be consistent with each other and thus align
+along a single dimension. From this assumption, the technologies of test
+construction, which items were selected, and the reliability and validity
+of tests followed. This watered-down model of testing was then applied
+in the classroom in the belief that traits are normally distributed across a
+range which must mean that test scores are too (see HLH, Chapter 13). In
+other words, very few students are high ability, most are of average ability,
+and a few are low ability such as what you’d expect on a classic bell curve.
+The problem with this is that there is very little alignment between the
+aspired outcomes, what is taught, and what is assessed. So, for example,
+one page of writing in which a student writes a speech or a letter is then
+subjectively assessed by one person, given a percentage number, and used
+to create a rank order of student ability in a class. Worse still, this number
+is seen to be stable across domains of knowledge, so a 60% score in English
+is seen as “equal” to a 60% score in Biology so that an average across all
+subjects can be determined. The central argument here is that using this
+form of measurement in the classroom to assess student ability makes no
+sense because there are simply too many unseen variables. Biggs claims,
+however, that the problem here is not that teachers are incompetent but
+rather that the “technology of assessment that grew out of test theory . . .
+lacked a basis in psychological theory” (Wilson & Kirby, 1994, p. 107).
+In contrast, criterion reference testing is what Taylor (1994) calls the
+standards model of assessment, which is based on such assumptions as
+“public standards can be set; they can be reached by most students, albeit
+by different kinds of performance; and fair and consistent judgments
+are possible to determine whether the standards have been met or not”
+(p. 2). In this model, a performance is “assessed” against a rubric or set of
+criteria and it doesn’t matter what the rest of the class got: if this student
+wrote a speech which fulfils the A criteria as defined in the rubric, then it
+scored an A. If all the students in the class wrote speeches which fit with
+the criteria of an A, then the whole class gets an A. This is completely
+different to the measurement model which asserts that there must be a
+distribution of ability (see also Chapter 26). The problem with this model
+is that the criteria used aren’t related to what was taught. This will be
+familiar to many teachers in the humanities who have to interpret the
+vaguest set of assessment criteria to mark a piece of work. For example,
+what exactly distinguishes an “accomplished” piece or writing from a
+“sophisticated” piece of writing? These are the kind of debates English
+teachers have all the time.
+The measurement
+model of assessment
+Criterion referenced
+testing, based on
+standards
+
+303
+27   When Testing Kills Learning
+The Quantitative and Qualitative Traditions
+According to Biggs, there are, broadly speaking, two views of assessment:
+quantitative and qualitative. The quantitative view is really the McNamara
+fallacy in action where numbers give a false view of the thing to be
+measured. For example, Lohman (1993) give the example of a multiple-
+choice test based on the 200th anniversary of the U.S. Constitution. There
+was only one question on the test referring to Thomas Jefferson which
+was: “Who was the signer of the constitution who had six children?” The
+issue here for Biggs is that this tells the child that every item on the test
+is equally important and that the task should be to get 10/10 as opposed
+to thinking about how discrete elements of knowledge interact and lead
+to greater understanding. Lohman recounts that, after a year, he asked a
+student what they remembered of Jefferson to which the child said “he
+has six children” but remembered nothing of his role in the constitution.
+Such a form of testing sends out the message that:
+There is no need to separate main ideas from details; all are worth
+one point. And there is no need to assemble these ideas into a coher­
+ent summary or to integrate them with anything else because that is
+not required. (Lohman, 1993, p. 19)
+In contrast, the qualitative tradition is rooted in nineteenth century
+phenomenology and later Gestalt psychology. Within this paradigm,
+the dominant approach is constructivism which Biggs explains is a
+“family of theories rather than any one, according to which students are
+assumed to learn cumulatively, actively interpreting and incorporating
+new material with what they already know” in which “an active learner
+seeking meaning by constructing knowledge rather than by receiving
+and storing knowledge” (p. 4). However, Biggs’ own view and that
+contained in this article is one informed by cognitive psychology in
+which comprehension of a topic “evolves cumulatively over the long haul,
+having ‘horizontal’ interconnections with other topics and subjects, and
+‘vertical’ interconnections with previous and subsequent learnings in the
+same topic” (p. 4).
+Situated and Decontextualised Assessment
+In recent years assessment has incorporated a range of ecological
+approaches such as “authentic” assessment which claims that children
+should be tested on material that can be applied in the “real world”. This
+is related to the notion of situated cognition where for Brown et al. (1989;
+see Chapter 23 in HLH), learning needs to take place in a context where
+knowledge is not a disembodied series of items but rather used within
+The quantitative and
+qualitative traditions
+of assessment
+Situated cognition
+
+304
+6
+Assessment
+a context which is in some way “authentic”. In other words, instead of
+teaching students how to solve mathematical problems, they should be
+taught how to solve real world problems (such as managing a business
+budget, dividing up pizza, or interior design geometrical problems) using
+mathematical principles.
+However, for Biggs this approach “grabs the moral high ground” (p. 5)
+and a central problem with this view for him is that if schools were only
+to teach kids to discover knowledge for themselves in an authentic or
+real-world setting, then humankind would not have progressed as much
+as we have. He writes: “If knowing and doing were inseparable, there
+could be a problem in accounting for civilization; to know only through
+doing virtually requires each generation to reinvent the wheel” (p. 5).
+Indeed, the purpose of schools is to enable children to learn knowledge in
+a decontextualised fashion and so there must be a way of assessing that
+declarative and procedural knowledge in a meaningful way. If everything
+we had to teach children was done in a real-world way, then what is the
+point of school? Also, is school not the real world for a 14-year-old?
+Biggs is probably most well-known for his work on SOLO taxonomy
+in the 80s, which he describes as a “systematic way of describing how
+a learner’s performance grows in complexity when mastering many
+tasks, particularly the sort of tasks undertaken in school” (p. 6). This
+approach is really his way of reconciling the quantitative and qualitative
+traditions, and it has gained a lot of popularity; however, it is not without
+its problems.
+SOLO taxonomy
+BACKWASH: PROBLEM OR SOLUTION?
+Backwash refers to the idea that instead of designing a broad a
+balanced curriculum, then considering methods of teaching it and
+finally a valid and reliable way of assessing progress, what actually
+happens is the reverse: testing drives what is on the curriculum
+and how it is taught (see also Chapter 7 on the tail wagging
+the dog). The most egregious example of this is teaching to the
+test. One of the central problems of backwash is that it rewards
+the wrong thing in a test where “those who typically focus on
+and reproduce detail (a ‘surface’ approach to learning) like the
+strategy and do well, but those who adopt a more academic or
+‘deep’ approach, originally better than surface learners, become
+frustrated and do progressively worse” (p. 9).
+It can be very difficult to assess this difference. A fascinating
+example of this is a study (Wong, 1994) in which a parallel test
+(Continued)
+Backwash: the tail
+wagging the dog
+
+305
+27   When Testing Kills Learning
+Conclusions
+As any teacher working in a school or university will know, there is an
+“almost irresistible pressure on teachers to use quantitative marking
+schemes, because marks are easily added up and averaged, and make
+discrimination between students extremely easy” (p. 14). This is the
+McNamara fallacy in action where we measure what can easily be
+measured and disregard what cannot be. This mode of assessment which
+is now dominant (writing this in 1995 but which has undoubtedly become
+more widespread since) is one which is informed by “political and
+utilitarian administrative ends rather than educational ones” (p. 12).
+Arising from this then are three questions or “dimensions” as Biggs
+puts it. Firstly, what’s the function of testing: “is it to rank individuals
+along some assumed trait, as in Taylor’s measurement model, or to refer
+an individual’s performance to a standard?” (p. 10). Secondly, what’s
+the nature of what it is that is to be assessed? Is it performance or the
+development of understanding? And lastly, what’s the context in which
+the test item is placed? is it in a real-world context or is it abstract and
+decontextualised? From here, Biggs makes a key statement:
+We then need to distinguish between testing the student’s developing
+understanding of a concept, particularly but not essentially of declar­
+ative knowledge, and the student’s ability to involve that knowledge
+in a task that has ecological validity with respect to the learning
+goals. (p. 10)
+This is easier said that done of course. All major stakeholders appear
+to prefer the illusory certainty of a number over the ambiguity of what
+learning looks like in actuality. After all, two things can be true at the
+same time: a student can be working at both an A grade and a D grade
+The function and
+context of testing
+(Continued)
+was set on a Maths topic where students answered questions
+both quantitatively and qualitatively. The difference between the
+students was really between novices and experts where novices
+are characterised by solving problems correctly but in a very
+algorithmic way and experts solving the same problems in an
+original way based on first principles. Surprisingly, it was the
+same student who was both novice and expert, with the variable
+being the test item type. What is important then is to “think in
+increasingly complex ways about a topic, not to obtain a certain
+number of correct items” (p. 9).
+
+306
+6
+Assessment
+within the same domain. So, in order to assess more effectively what
+students have learned, we probably need to give up the idea that we can
+represent learning in a number. The signal to noise ratio is often so low
+that we should accept that assessment is really just a messy indicator or
+learning rather than an accurate measurement of it.
+Takeaways
+
+Q Performance in the form of numbers can give a false picture of progress.
+
+Q The curriculum should determine the test not the other way around.
+
+Q Authentic or real-world tasks/assessment would require each
+generation to reinvent the wheel.
+
+Q Teaching to the test is bad for long term learning.
+
+Q Constructive alignment means linking aspired outcomes, what is
+taught and what is assessed.
+References
+BIGGS, J. B., & COLLIS, K. F. (1982). EVALUATING THE QUALITY OF
+LEARNING: THE SOLO TAXONOMY. ACADEMIC PRESS. AVAILABLE VIA HTTP://
+UDPRISM01.UCD.IE/TALISPRISM/DOOPENURLSEARCH.DO?SID=TALIS:PROD_
+TALIS&PID=KEY%3A64921%3BARTIFACTTYPE%3AMARC21SLIM%3BSEARCHLOCATION%3ATALISLMS
+BROWN, J. S., COLLINS, A., & DUGUID, P. (1989). SITUATED COGNITION AND THE CULTURE
+OF LEARNING. EDUCATIONAL RESEARCHER, 18(1), 32–41.
+LOHMAN, D. F. (1993). TEACHING AND TESTING TO DEVELOP FLUID ABILITIES. EDUCATIONAL
+RESEARCHER, 22(7), 12–23.
+O’MAHONY S. (2017). MEDICINE AND THE MCNAMARA FALLACY. THE JOURNAL OF THE ROYAL
+COLLEGE OF PHYSICIANS OF EDINBURGH, 47(3), 281–287.
+WILSON, R. J., & KIRBY, J. R. (1944). INTRODUCTION: SPECIAL ISSUE ON COGNITION AND
+ASSESSMENT. THE ALBERTA JOURNAL OF EDUCATIONAL RESEARCH, 40, 105–108.
+WONG, C. S. (1994). USING A COGNITIVE APPROACH TO ASSESS ACHIEVEMENT IN SECONDARY SCHOOL
+MATHEMATICS. UNPUBLISHED M.ED. DISSERTATION, UNIVERSITY OF HONG KONG.
+Suggested Readings and Links
+BIGGS, J. B. (2003). TEACHING FOR QUALITY LEARNING AT UNIVERSITY. THE OPEN
+UNIVERSITY PRESS.
+RAMSDEN, P. (1984). THE CONTEXT OF LEARNING. IN F. MARTON, D.
+HOUNSELL, & N. ENTWISTLE, N. (EDS.), THE EXPERIENCE OF LEARNING.
+SCOTTISH ACADEMIC PRESS.
+TAYLOR, C. (1994). ASSESSMENT FOR MEASUREMENT OR STANDARDS:
+THE PERIL AND PROMISE OF LARGE SCALE ASSESSMENT REFORM. AMERICAN
+EDUCATIONAL RESEARCH JOURNAL, 31, 231–262.
+WEBSITES
+BLOG BY DAVID DIDAU RE-EVALUATING THE EFFECTIVENESS
+OF SOLO TAXONOMY:
+HTTPS://LEARNINGSPY.CO.UK/LEARNING/
+CHANGED-MIND-SOLO-TAXONOMY/
+
+307
+27   When Testing Kills Learning
+PIECE IN THE MIT REVIEW ON THE PROBLEMS WITH A DATA
+DRIVEN APPROACH BY KENNETH CUKIER AND VIKTOR
+MAYER-SCHÖNBERGERARCHIVE
+AVAILABLE VIA WWW.TECHNOLOGYREVIEW.COM/2013/05/31/178263/
+THE-DICTATORSHIP-OF-DATA/
+BLOG BY DAISY CHRISTODOULOU IN WHICH SHE ARGUES THAT
+TEACHING KNOWLEDGE AND TEACHING TO THE TEST ARE VERY
+DIFFERENT THINGS.
+AVAILABLE VIA HTTPS://DAISYCHRISTODOULOU.COM/2017/01/
+TEACHING-KNOWLEDGE-OR-TEACHING-TO-THE-TEST/
+BLOG BY CARL HENDRICK ON THE MCNAMARA FALLACY
+AND THE PROBLEM WITH USING NUMBERS TO EVALUATE
+PERFORMANCE AND PROGRESS IN EDUCATION:
+AVAILABLE VIA HTTPS://CHRONOTOPEBLOG.COM/2015/04/04/THE-
+MCNAMARA-FALLACY-AND-THE-PROBLEM-WITH-NUMBERS-IN-EDUCATION/
+VIDEO
+DYLAN WILIAM, A LEADING AUTHORITY ON ASSESSMENT ON
+WHAT DO WE MEAN BY ASSESSMENT FOR LEARNING?
+HTTPS://YOUTU.BE/Q-MYBW36_DA

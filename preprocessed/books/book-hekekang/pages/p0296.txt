@@ -1,0 +1,46 @@
+参考文献
+[1]  
+ Baldwin L,Sabry K. Learning styles for interactive learning systems. Innovations in Education and Teaching
+International,40 （4） David Moore, Dave Hobbs .Learning Style Theory and Computer Mediated
+Communication. http :/ /oufcnt2. open. ac. uk/ ~ Hilary_Atkins/edmedia. htm , (2004.6).
+[2]
+Carr - Chelman A A, Reigeluth C M. Whistling in the Dark? ID in the Schools. In R. Reiser & J.
+Dempsey (Eds.), Trends and Issues in Instructional Design and Technology. Englewood Cliffs, NJ:
+Merrill/Prentice-Hall:2002.
+[3]
+Distance education and learning style, http://www. etc. edu. cn/eet/index. html.
+[4]
+Dowding Tim. Managing chaos ( or how to survive the instructional development process. Educational
+Technology 31（January），1991:26-31.
+[5]
+EllenWeber.有效的学生评价[M］.国家基础教育课程改革“促进教师发展与学生成长的评价研究”
+项目组译.北京：中国轻工业出版社，2003.
+[6]
+INDEX OF LEARNING STYLES ( ILS) ,http://www. ncsu. edu/felder - public/ILSpage. html.
+[7]
+Kasowitz A. Tools for Automating Instructional Design,1998.
+[8]
+ -   a      
+[9]
+David M M. “ An Integrated Model for Automating Instructional Design and Delivery. " In Automating
+Instructional Design: Concepts and Issues, edited by Michael Spector, Martha C. Polson, and Daniel J.
+Muraida. Englewood Cliffs, NJ: Educational Technology Publications, 1993.
+[10] Merrill , Trends and Issues in Instructional Design and Technology. 2nd ed. NJ : /Prentice - Hall, 2005.
+[11]
+Patricia Yee Hsieh et al. Workshop: Authoring Shells for Intelligent Tutoring Systems.
+[12]
+Rita Richey, Trends in Instructional Design: Emerging Theory - Based Models , Performance Quarterly, 8
+(3），pp.96-110.1995.
+[13]
+Reiser R A. A History of Instructional Design and Technology:Part Il: A History of Instructional Design,
+http://www. aect. org/pdf/etr&d/4902/4902 -04. pdf (2005.6).
+[14]加涅，等．教学设计原理[M].上海：华东师范大学出版社，1999.
+[15] Spector J M, Song D. Automated instructional design advising. In R. D. Tennyson & A. Barron (Eds. ).
+Automating instructional design: Computer - based development and delivery tools. Brussels : Springer -
+Verlag. 1995: Pp. 377 -402.
+[16] Stolovitch H, Keeps E. Handbook of Human Performance Technology [ M]. San Francisco: Josssey -
+Bass/Pfeiffer. 1992.
+[17]
+Dick W, Carey L, Carey J O. The Systematic Design of Instruction. 5th Edition. Allyn & Bacon. 5
+edition.2000.
+[18]Yeongmahn Y. What can we learn from chaos theory? An alternative approach to instructional systems

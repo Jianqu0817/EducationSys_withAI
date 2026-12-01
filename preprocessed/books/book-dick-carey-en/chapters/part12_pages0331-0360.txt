@@ -1,0 +1,2032 @@
+Concepts
+299
+inadvertent complexity or clues in the items, then learners’ performance on the set
+of items should be relatively consistent. With small groups, differences of 10 or 20
+percent are not considered large, but differences of 40 percent or more should cause
+concern. Notice in Table 11.1 that item data are consistent within objectives 1 and 2.
+In contrast, the data are inconsistent within objectives 3 and 4. For objective 3, two
+items are quite consistent (85 and 90), whereas one item, 6, yielded a much lower
+difficulty index (30). Such a pattern reflects either inadvertent complexity in the item
+or a different skill being measured. The pattern in objective 4 illustrates two consis-
+tent items (50 and 45) and one outlier (90). This type of pattern reflects either a clue
+in item 8 or a different skill being measured. When inconsistent difficulty indices are
+observed within an objective, it indicates that the items within the set should be re-
+viewed and revised prior to reusing them to measure learner performance. If the item
+is judged sound, then it reflects an aspect of instruction that should be reconsidered.
+Learners’ Item-by-Objective Performance
+‘The second type of analysis that can be
+conducted using the item-by-objective table is individual learner performance. Before
+conducting this analysis, you should eliminate any items judged faulty during the item
+analysis. The last four columns in the table contain the individual performance data.
+The first two of these columns contain the number and percent of items answered
+correctly by each learner. The last two columns contain the number and percent of
+objectives mastered by each learner. Answering all items within an objective was set
+as the criterion for mastery.
+The hypothetical data for learners in Table 11.1 illustrate that individuals in the
+group performed quite differently on the test. Two individuals mastered all four ob-
+jectives, and the scores for the other three learners range from no objectives mastered
+to 75 percent. If these data represented performance on entry behaviors or skills to
+be included in the instruction, then they would suggest who was ready for instruc-
+tion and whether instruction was actually needed by some members of the sample.
+In contrast, if they reflected posttest performance, then the designer could make in-
+ferences about the necessity of revising the instruction. Data about learners’ perfor-
+mance on items and objectives provide different information, and for the formative
+evaluator, data on objectives mastered are more informative than raw scores.
+Learners’ Performance across Tests
+‘The item-by-objective table provides the data
+for creating tables to summarize learners’ performances across tests. Table 11.2
+illustrates how learner-by-objective mastery can be illustrated across tests adminis-
+tered. The data are presented for only five of the twenty students in the analysis, and
+a summary for the twenty students is presented at the bottom of the table. The first
+table
+Student Performance on the Pretest and Posttest by Objective
+et
+bard
+PR = pretest; PS = posttest; 1 = mastered.
+Note: Table includes data for only five of twenty students in the evaluation but summary percentages reflect
+data for entire group.
+
+300
+Chapterii Revising Instructional Materials
+row identifies the objectives, the second row identifies the tests, and subsequent rows
+are used to record students’ mastery of objectives on each test. The two summary rows
+at the bottom of the table contain the percentage of the twenty learners who mastered
+each objective on each test and the increase or decrease in percentages from pretest
+to posttest for each objective. Ideally, the percentages of learners who mastered each
+objective should increase from pretests to posttests. Such a pattern is illustrated for
+all four objectives in Table 11.2.
+You may also want to summarize learners’ performances across tests using the
+percentage of objectives mastered on each test, as illustrated in Table 11.3. The top
+row identifies the test and the number of objectives measured by each one. Subsequent
+rows contain the percentage of objectives mastered by each student on each test. The
+bottom row contains the average percentage of objectives mastered by the group on
+each test. From these data the designer could infer that: (1) the group selected was
+appropriate for the evaluation, (2) the instruction covered skills not previously mas-
+tered by the group, and (3) the instruction was effective in improving learners’ skills.
+Graphing Learners’ Performances
+Another way to display data is through various
+graphing techniques. A graph may show the pretest and posttest performance for each
+objective in the formative evaluation study. You may also want to graph the amount
+of time required to complete the instructional materials as well as the amount of time
+required for the pretest and posttest. An example of a pretest/posttest performance
+graph appears in Figure 11.1.
+Another graphic technique for summarizing formative evaluation data involves
+the instructional analysis chart. This procedure requires the determination of the av-
+erage pretest and posttest performance of learners participating in the formative eval-
+uation on each of the skills indicated on the instructional analysis chart. The designer
+uses a copy of the instructional analysis chart without the statement of skills. See
+Figure 11.2 for an example of this technique. The pretest and posttest scores for each
+objective are entered in the appropriate boxes. This provides an interesting display
+of the interrelationships of the scores on the various skills in the instructional mate-
+rials. It will become apparent if learners’ performances decline as they approach the
+top of the hierarchy. You may also find a skill mastered by only a few learners that
+seems to have little effect on the subsequent mastery of superordinate skills.
+Other Types of Data
+There are other kinds of data to summarize and analyze in addi-
+tion to learners’ performance on objectives. It has been found that a good way to sum-
+marize data from an attitude questionnaire is to indicate on a blank copy of the
+questionnaire the percent of learners who chose each alternative to the various questions.
+table
+Entry Skill, Pretest, and Posttest Data Summarized by the Percent of Total
+Possible Objectives
+3
+9
+a
+Student
+Entry Skill
+Pretest Instructional
+Posttest
+Number
+Objectives
+Objectives
+Objectives
+Note: The mean scores are based on the performance of all twenty students even though the data for only
+five are illustrated.
+
+100
+90
+oe
+80
+70
+Sas Posttest
+60
+—— Pretest
+Average
+Percentage
+Performance
+|
+|
+1
+2
+3
+4
+5
+6
+f
+:
+Objectives
+fi gure
+Pretest/Posttest Graph Showing Learner
+11.1
+Performance
+If you also request open-ended, general responses from the learners, then you can sum-
+marize them for each question.
+Other important types of data are the comments obtained from learners, from
+other instructors involved in the formative evaluation, and from subject-matter ex-
+perts who react to the materials. Data and information that are collected in perfor-
+mance context formative evaluations may have to be summarized in descriptive
+fashion. Since it is almost impossible to summarize these comments in tabular or
+graphic form, it is better to try to relate each of these comments to the instructional
+figure
+11.2
+for a Hypothetical Instructional Analysis
+Summary of Pretest and Posttest Scores
+Concepts
+301
+
+302
+Chapter 11 Revising Instructional Materials
+materials themselves or to the objective in the materials to which they refer. These
+comments can be written directly on a copy of the materials.
+The final type of data summary you may wish to prepare is related to any alter-
+native approaches you may have used during either the small-group evaluations or
+field trials. These data may be performance on specific test items, responses on an at-
+titude questionnaire, or even an indication of total learning time.
+Sequence for Examining Data
+As you prepare summaries of your data, you will quickly begin to get an overall pic-
+ture of the general effectiveness of your instructional materials and the extent of re-
+visions that may be required. Remember to be open to revisions of your design and
+materials in all steps of the model. After generally examining the data, we suggest that
+you use the data in the following sequence.
+Instructional Analysis and Entry Skills
+First, after removing data for any defective
+items, you should examine the remaining data with regard to the entry skills of learn-
+ers. Did the learners in the formative evaluation have the entry skills you anticipated?
+If so, did they succeed with the instructional materials? If they did succeed, but did
+not have the required skills, then you must question whether you have identified crit-
+ical entry skills.
+Objectives, Pretests, and Posttests
+The second step is to review the pretest and
+posttest data as displayed on the instructional analysis chart. If you sequenced the
+materials appropriately and if you identified skills that are hierarchically dependent
+on each other, then learners’ pretest performances should decrease as you move up-
+ward through the hierarchy—that is, there should be poorer learner performance on
+the terminal objective than on the earlier skills. When the instruction is working well,
+there will, of course, be no decline in learner performance as learners complete the
+skills at the top of the analysis. These data will help you identify exactly where prob-
+lems exist and perhaps even suggest a change in the instructional sequence for cer-
+tain skills.
+Third, you might examine the pretest scores to determine the extent to which
+individual learners, and the group as a whole, had already acquired the skills that
+you were teaching. If they already possess most of the skills, then you will receive
+relatively little information about the effectiveness of the instruction or how it might
+be improved. If they lack these skills, you will have more confidence in the analyses
+that follow.
+By comparing pretest with posttest scores objective by objective, which is the usual
+procedure when you examine the instructional analysis chart, you can assess learner
+performance on each particular objective and begin to focus on specific objectives and
+the related instruction that appear to need revision. You may need to revise the con-
+ditions or the criteria specified in the objectives. Recall that conditions are used to
+control the complexity of performance tasks, and your criteria may be too lenient or
+harsh for the target group.
+As you identify objectives on which the learners performed poorly, examine the
+exact wording of the objective and the associated test items and the exact student an-
+swers to the items. Before revising the instructional materials, refer to your item analy-
+sis table to see whether poor test items, rather than the materials, indicated poor
+learner performance. All that may be needed are revised test items rather than a ma-
+jor revision of the instructional materials.
+Learning Components of Instructional Strategy and Materials
+The next step is to
+examine the instructional strategy associated with the various objectives with which
+
+Concepts
+303
+learners had difficulty. Was the planned strategy actually used in the instructional ma-
+terials? Are there alternative strategies that might be employed? The final step is to
+examine the materials themselves to evaluate the comments about problem areas made
+by learners, instructors, and subject-matter experts.
+Learning Time
+An important concern in any formative evaluation is the amount
+of time required by students to complete the instructional materials. It may be nec-
+essary for you to revise the materials to make them fit within a particular time pe-
+riod. This is an extremely difficult task, and it must be done with great care. With
+individualized materials it is not unusual for the slowest learner to take two or three
+times longer than the fastest learner. Knowing what to remove from the materials
+or change without interfering with learning is very difficult to determine. Often
+the decision can be made only after a trial/revise/trial/revise process with target
+learners.
+Media, Materials, and Instructional Procedures
+Data that relate to the implemen-
+tation of the instructional materials must also be examined. We suggested earlier that
+you might gather misleading data because of the faulty operations of media equipment.
+There may also have been disruptions in the classroom, an extended lunch break, or
+any one of a variety of other kinds of activities that are common to various instruc-
+tional settings. Since these disruptions cannot be controlled, they simply must be noted
+and explained.
+On the other hand, there are procedural concerns that can be controlled. Were
+learners hindered by the logistics required to use the materials? Were there questions
+about how to proceed from one step to the next? Were there long delays in getting test
+scores? These are the kinds of implementation procedural problems that often are
+identified in questionnaires and debriefing discussions. Solutions to such problems
+must be found and incorporated into either the instruction or the instructors’ man-
+ual to make the instructional activity run more smoothly.
+Revision Process
+We suggest that as you begin the revision process, you summarize your data as sug-
+gested in this chapter. Table 11.4 contains a template designers can use for organiz-
+ing the information gathered from all sources, and it uses the elements of the
+instructional strategy as the framework. In the table, the components of the instruc-
+tional strategy are listed in the left column, and additional columns are provided for
+Template for Summarizing Information from a Formative Evaluation
+11.4
+Instructional Strategy
+Proposed Changes to
+PROBLEM
+EVIDENCE
+IDENTIFIED
+INSTRUCTION
+AND SOURCE
+COMPONENT
+Entry skills test
+Motivational material
+Pretest
+Information presentation
+Learner participation
+Posttest
+Attitude questionnaire
+Transfer to performance
+context
+
+304
+Chapter11 Revising Instructional Materials
+summarizing (1) any problems identified with a component, (2) the changes that are
+being proposed based on the problems, and (3) the evidence gathered illustrating the
+problem. The evidence might name sources such as the materials, assessments, data
+summaries, observations, or interviews. Such a summary will help focus the designer
+on work to be done and when a design team is involved, it will enable conversations
+and negotiations about next steps in the project.
+We recognize that the needs of instructional designers will differ according to the
+type of materials with which they are working; however, the strategy suggested here
+should apply to almost any instructional design effort. For example, if you have taught
+a psychomotor skill, then your posttest performance would be recorded on a rubric
+of some sort, and summarized on your instructional analysis chart. There might also
+be a paper and pencil test of subordinate skills and knowledge. These scores should
+be examined in connection with their associated motor skills. The use of attitude re-
+sponses and learning time would be the same for any type of instruction.
+Given all the data from a small-group evaluation or field trial, the designer must
+make decisions about how to make the revisions. It is almost always apparent where
+the problems are, but it is not always apparent what changes should be made. If a com-
+parison of several approaches has been embedded in the formative evaluation, then
+the results should indicate the type of changes to be made. Otherwise, the strategies
+suggested for revising instruction following the one-to-one evaluations also apply at
+this point—namely, use the data, your experience, and sound learning principles as
+the bases for your revisions.
+One caution: Avoid responding too quickly to any single piece of data, whether
+it is the learners’ performance on a particular objective, a comment from an individ-
+ual learner, or an observation by a subject-matter expert. They are all valuable pieces
+of information, but you should attempt to corroborate these data with other data. Look
+for performance as well as observational data that will help you focus on particular
+deficiencies in the instructional materials.
+An additional suggestion: When summarizing data from the field evaluation, you
+should be careful to summarize it in an accurate and clear fashion. You will find that
+these data will be of interest not only to you as the instructional designer but will also
+serve as an effective vehicle to show others how learners performed with your in-
+struction. The table and graphs can provide both a general and a detailed description
+of the overall performance of the learners.
+Revision of Selected Materials and Instructor-Led Instruction
+The data summary and revision procedures described previously are equally appro-
+priate whether the instructor develops original instructional materials, uses a vari-
+ety of selected materials, or works from an instructor’s guide. The types of data that
+are collected, the ways in which they are summarized, and the ways in which they
+are used to direct the revision process are all similar. When working with selected
+materials, however, there is little opportunity to revise the materials directly, espe-
+cially if they are commercially produced and copyrighted. With copyrighted materi-
+als, the instructor can consider the following adaptations for future trials: (1) omit
+portions of the instruction, (2) include other available materials, or (3) simply develop
+supplementary instruction. Procedures for the use of materials should also be recon-
+sidered in light of formative evaluation data.
+Instructors working from an instructor’s guide have the same flexibility as the
+developer for changing instruction. A pretest and a posttest, together with an attitude
+questionnaire, should provide data for a thorough analysis of the instruction.
+Summary tables that indicate performance on each objective should be prepared.
+Examine learner performance on test items and objectives and then relate learner per-
+formance by objective to the instructional analysis diagram.
+
+Case Study: Group Leadership Training
+305
+The instructor’s notes from the guide should reflect questions raised by learners
+and responses to those questions. Learners’ questions should be examined to deter-
+mine whether basic misunderstandings have developed. Were the responses to the ques-
+tions sufficient to provide adequate performance by learners on the related test items?
+An instructor who used an instructor’s guide is also likely to obtain a greater
+“spread” in the scores on tests and reactions on attitude questionnaires. Research data
+indicate that, by the very nature of group-paced, interactive instruction, some students
+are unlikely to understand the concepts as rapidly as others do during a given class
+period. Since there are typically no embedded remedial strategies in group instruc-
+tion, such learners learn progressively less during a series of lessons, and receive pro-
+gressively poorer scores; their attitudes will likely reflect this situation. In this
+interactive, group-paced mode, learners’ performance is likely to resemble a bell curve
+distribution (i.e., a few high scores, a few low scores, and mostly average scores).
+Identifying learners who are performing poorly and inserting appropriate activ-
+ities are important components of the revision process for the instructor who is us-
+ing an interactive
+instructional
+approach. Unlike using written instructional
+materials, the instructor can revise the presentation during its implementation and
+note the reasons for the change.
+One final observation needs to be made. We have stressed that you are working
+with a systems approach to build an instructional system, and when you change one
+component of the system, you are changing the whole system. You need to be aware,
+therefore, that when you make changes through the revision process, you cannot as-
+sume that the remaining unchanged instruction will necessarily maintain its initial
+effectiveness. You may hope your changes are for the better, but you cannot assume
+that they always are.
+Examples
+|
+Bees on the degree of elaboration necessary to illustrate the process and products
+required for revising instructional materials, the examples within this chapter
+are all focused on the following case study related to leadership training.
+Case Study: Group Leadership Training
+Dp” from the instructional goal on leading group discussions is used to illustrate
+techniques for summarizing and analyzing data collected during formative eval-
+uation activities. Examples provided in this case study are designed to illustrate pro-
+cedures you might use for either a small-group evaluation or field trial of materials
+and procedures. Of course the types of tables, graphs, and summary procedures you
+actually use should be tailored to your instructional materials, tests, instructional con-
+text, and learners. These examples simply show some ways the information gathered
+could be summarized for the group leadership unit.
+Recall that, based on interviews with learners in the performance context (cur-
+rent NCW leaders and police support personnel), some decisions were made about
+how these adult learners would be tested. Due to learner sensitivity, they would not
+be pretested on verbal information or leadership performance objectives; pretests
+would simply assess their ability to recognize leadership skills demonstrated by oth-
+ers during staged
+NCW meetings. The decision was also made not to have individual
+learners identify themselves on their pretest or practice exercise papers. Learners were
+identifiable on the posttests because these consisted of actual group leadership. Not
+having identified the learners, individual member performance cannot be traced across
+
+306
+Chapter11 Revising Instructional Materials
+tests; however, total group performance can be monitored, which would provide ev-
+idence of instructional effectiveness.
+Formative evaluation data for twenty learners were collected during a field trial
+of the instruction. Assessment data were collected for the twelve leader actions that
+encourage and stifle group cooperation contained within objectives 6.4.2 and 6.5.1.
+Recall that the same twelve actions are embedded within these two objectives. During
+the pretest, learners viewed a simulated NCW meeting on video and marked their
+observation form each time the leader exhibited one of the twelve enhancing or stifling
+actions (objective 6.4.2). Assessment data for objective 6.4.2 were also collected dur-
+ing learner participation activities within the instruction. Posttest data were collected
+only for the learners’ group leadership actions exhibited during simulated NCW meet-
+ings (objective 6.5.1). Attitudinal data were collected using a questionnaire and
+debriefing at the end of session 10.
+Analysis of Item-by-Objective Data across Tests
+Table 11.5 contains a summary of learners’ responses on the pretest for objective 6.4.2.
+There are twelve behaviors within the objective, and they were summarized similar
+to test items within an objective on an objective-style test. Each of the twelve en-
+couraging and stifling actions is listed across the top of the table, and the twenty learn-
+ers are listed in the far-left column. The first step in summarizing performance data
+from any test is to determine how to score learners’ responses. When an objective-
+style test is administered, obtaining a score is relatively easy for each learner by count-
+ing the number of test items answered correctly. Scoring live performance
+assessments, however, requires some planning. (See the pretest in Figure 9.2, p. 240.)
+In scoring the pretest, the designer made the following decisions. Each of the
+enhancing and stifling actions was exhibited by the leader three times during the
+simulated meeting. Learners were given credit if their tally was within one point of
+the exhibited actions; thus, a tally of 2, 3, or 4 occurrences earned credit, and a 1 was
+placed in the student-by-behavior cell in the summary chart in Table 11.5. Further,
+enhancing and stifling behaviors for each of the twelve actions were combined to cre-
+ate a total test score from 0 to 12. To receive credit for any one of the twelve actions,
+learners had to classify correctly both the enhancing and stifling behaviors within a
+skill. For example, if they correctly classified the enhancing behaviors for action 3 but
+not the stifling behaviors for action 3, they did not receive credit for action 3. Notice
+the shaded pairs of cells for each learner in the table. These pairs of cells reflect the
+skills for which learners received credit.
+The row totals (each learner’s score in the far-right column) were obtained by
+summing the shaded action pairs within each learner’s row. The first row of column
+totals at the bottom of the table reflects the percentage of learners classifying each en-
+hancing and each stifling action correctly. The last row on the bottom of the chart
+contains the percentage of the group that classified each of the twelve pairs of actions
+correctly.
+With the pretest data summarized in this manner, the analysis and interpreta-
+tion began. First, individual learner performance (far-right column) was examined.
+Was the group heterogeneous in their group leadership skills as anticipated? The de-
+signer concluded that their performance on the pretest was heterogeneous or very dif-
+ferent. The highest possible score on the test was 12 points, and their scores ranged
+from 11 to 0. Three of the learners earned scores of 9 (75 percent) or above, four earned
+scores between 6 and 8, four earned scores of 4 and 5, and nine, or almost half the
+group, earned scores of 3 (25 percent) or less.
+The next step was to examine the total group’s performance on each Ge the be-
+haviors (bottom row). A reasonable question to answer from pretest data was, “Do
+the learners need this instruction, or do they already possess the skills?” Between 10
+
+table
+BLS
+Case Study: Group Leadership Training
+Pretest Data Summarized by Learners across Behaviors (Horizontal)
+and Behaviors across Learners (Vertical)
+*binapehalte 8 Si eae ee
+) elena eat by pew
++) —-}+/-]4+]-—]+)-]+
+|-]+ [-— ]+]-]4+]-]+
+on
+pe
+FW We
+1
+7
+rae
+a
+GBR
+8 ABR
+3.
+Jes
+ie
+br
+Pe
+a
+a eed
+So
+COND
+[m/s
+[ow
+[tw
+|
+[Oo
+“I
+wm
+|e
+foo
+[pope
+naz2nwar
+perce
+ereter
+ee
+——
+i. 1 |
+m
+we fat
+ata fata fafat [fafa fafatiy
+2 VET ERY
+peta)
+| | dds pail |
+ea
+1 | | s
+CVC RE
+RRR" BRE
+Pitt] | | |). laa aa | aaa} 1| [6
+eetieetiey fafa] | | ia es
+ERREREREER
+BRR:
+|: 6h
+Pitatititats|
+pita} pith tifattih
+[ado
+0 OE BEN ES A a
+| «SRR RRR
+Ea Dori
+im:
+ata} dita
+ib itih bl afi tids
+ZBEURRRERARERREe
+ME
+BRERRRERE.
+HBR
+RRE
+ofS.
+BERBARRREEeReE
+< SJR BRERRERERR
+Bee
+ioe fe BB
+EBB
+i
+pT
+th df oh de tal dat |
+Leeds
+| tata} | tT | pbb jai} fb] fata
+[
+fs
+et
+ey
+on 3
+hile
+oe
+ie
+aletellatalels|ololale
+e
+uw
+3
+un
+3
+tw uw
+to uw
+-
+>PoA
+OO
+Ho
+—_
+7
+tata Fm
+Tae a
+7
+if
+il
+|e
+aa
+6
+ed
+1
+E EB
+uw
+*Percentage of learners receiving credit for correctly classifying each enhancing (+) and stifling (—)
+**Percentage of learners receiving credit for correctly classifying both the enhancing and the stifling
+actions within a skill.
+and 55 percent of the group correctly classified each pair of skills. From these data
+the designer can conclude that, with the possible exception of learner 1, instruction
+in enhancing cooperative group interaction was warranted. In addition, their per-
+formance in classifying the enhancing and stifling actions (next to last row) was con-
+trasted. The learners were better at recognizing the enhancing behaviors demonstrated
+than the stifling ones. In fact, they were better at classifying stifling behaviors for only
+one skill, 5, willingly turns over the floor to group members who interrupt rather than
+talking over interrupting members.
+In this instruction, objective 6.4.2 was not included on the posttest since the
+posttest consisted of demonstrating the twelve encouraging actions and avoiding the
+stifling ones while leading a discussion group. The designer contrasted the learners’
+pretest performance for objective 6.4.2 with their performance on the participation
+307
+
+308
+Chapter11 Revising Instructional Materials
+exercise embedded within instruction. Although this is not typical, there were no other
+data following instruction that could be used to compare with their pretest perfor-
+mance. This contrast allowed loosely examining the effects of instruction for objec-
+tives 6.1.1 through 6.4.2. Learner participation data should always be considered
+tentative; however, it might provide some evidence of growth or change from the
+pretest. The observation sheet learners used in the learner participation exercise was
+scored in the same manner as the pretest, which made comparisons possible.
+Analysis of Data across Tests
+Figure 11.3 contains a graph of learners’ achievement for objectives 6.4.2 and 6.5.1.
+The left side of the graph contains percentage levels used to identify the percentage
+of the twenty students who mastered each of the twelve behaviors. The twelve actions
+are listed along the bottom of the graph. With the data arranged as in Figure 11.3, the
+designer was able to make observations about instruction related to the encouraging
+actions and the learners’ achievement.
+The lower line in the figure represents learners’ pretest performance on objective
+6.4.2, and these data were transferred directly from the bottom row of Table 11.5. The
+top row of data illustrates their classification skills on the learner participation activ-
+ity that was included within the instruction. This activity followed instruction on ob-
+jectives 6.1.1 through 6.4.2. Notice that at this point in the instruction, 80 percent or
+more of the group correctly classified all twelve of the leader behaviors. This high level
+of performance across the twelve skills and the learners’ growth between the pretest
+and the practice activity indicate that instruction was effective in helping learners rec-
+ognize these encouraging and stifling actions when they are exhibited by others.
+The center row of data illustrates learners’ demonstration of the twelve behav-
+iors during the posttest administered at the end of session 10. Setting the criterion
+for effective instruction at 80 percent of the group successfully demonstrating each
+skill, the designer concluded that instruction was adequate for eight of the twelve
+Percentage
+Correct
+100
+90
+80
+70
+60
+50
+40
+30
+20
+10
+0
+1
+2
+3
+4
+5
+6
+7
+8
+ee
+ay
+Slay
+oe
+Leader Behaviors That Encourage/Stifle Cooperative Group Interaction
+-@ Pretest
+—+i-
+Participation
+—&-
+Posttest
+3
+Percentage of Group Recognizing Twelve Leader Actions That
+fi Q UTE] _ Encourage and Discourage Cooperative Group Interaction on
+the Pretest and Posttest (Objective 6.4.2) and Demonstrating
+ols
+Encouraging Behaviors as They Lead Group Discussions
+(Objective 6.5.1 Posttest Only)
+
+Case Study: Group Leadership Training
+309
+behaviors. It was ineffective, however, for helping learners consistently demonstrate
+the following encouraging actions:
+4. Hesitates and pauses between speakers rather than filling quiet gaps with per-
+sonal points of view (75 percent)
+5. Willingly turns over floor when interrupted rather than continuing to talk or
+interrupting group members (65 percent)
+8. Uses comments to keep the discussion centered on the group rather than en-
+couraging the discussion to flow through the leader (e.g., evaluating speaker’s com-
+ments) (70 percent)
+12. Praises group effort and accomplishment rather than singling out particular
+people for praise (50 percent)
+Notice in this data that learners were better at recognizing the twelve encourag-
+ing or stifling behaviors in other leaders than they were at consistently exhibiting the
+actions themselves during a meeting. This differentiation is consistent with the hi-
+erarchical order of these two skills in the instructional goal analysis.
+Analysis of Attitudinal Data
+At the end of session 10, learners were asked to complete the attitudinal question-
+naire contained in Figures 10.1 and 10.2 (pp. 272 and 238). The questionnaire was
+scored by summing the ratings of all learners (twenty) for each question and then di-
+viding the sum by twenty to obtain the group’s mean rating for each question. These
+values were then rounded to the nearest whole number. The range of responses (high-
+est and lowest rating given for each question) was also identified.
+These data are recorded on a blank copy of the questionnaire that is included in
+Figure 11.4. The mean rating for each item is circled on the questionnaire, and the
+range is indicated using a vertical line over the lowest and highest rating for each item.
+The mean rating is calculated by summing all learners’ responses to an item and then
+dividing this sum by the number of learners who answered the item. At this point,
+items indicating potential problems can be flagged. In this instance, a potentially prob-
+lematic question was defined as one having a mean or average score of 3 or lower and
+an asterisk was placed to the left of items with means in this area.
+Related to learners’ perceptions of their attention levels during instruction, they
+were attentive during all activities, and they believed all objectives covered were rel-
+evant to their new positions as
+NCW leaders (mean 4 or higher). Moving to the con-
+fidence questions, the range of responses, or distance between the lowest and highest
+rating, increased, and the mean score for their confidence in actually using these ac-
+tions dropped to 3. Within the clarity category, all instruction was rated satisfacto-
+rily except for the videos of NCW meetings. For overall satisfaction, problems were
+identified for pace of instruction and self-satisfaction.
+fi gure
+Summary of Field Test Group’s Responses on the Attitude Questionnaire
+for Main Step 6: Manage Cooperative Group Interaction, Session 10,
+11.4
+Objectives 6.1.1 through 6.5.1
+Session 10: Engendering Cooperative Member Behaviors
+Date:
+Instructions: Use the following questionnaire to judge the effectiveness of to-
+day’s session on engendering cooperative member behaviors. Please rate the
+quality of the instruction for you in each of the five main categories included on
+the form. For each of the instructional areas listed on the left, circle the response
+on the right that best reflects your perception of the quality level. At the bottom
+of the form, please comment on aspects of tonight’s session that you consider to
+be particular strengths and/or problems.
+Thank you.
+(continued)
+
+310
+Chapteri11 Revising Instructional Materials
+fi g UT € | continued
+rman
+al
+a
+11.4
+I. Attention: To what degree did the following instructional activities hold
+your interest or attention?
+Attention Levels
+(Circle one level for each area)
+Instructional Areas
+A. Reading and analyzing annotated diaglogues
+of NCW meetings illustrating the following:
+(
+l
+Jerid
+ee I
+3 (4)5 Very Attentive
+1. Member actions that aid cooperative interaction
+2. Strategies leaders use to encourage
+group cooperation
+B. Watching and analyzing videotapes of NCW
+meetings depicting the following:
+(
+(
+Little gy 203 (4) 5 Very Attentive
+3. Positive member actions that aid
+(
+cooperative interaction
+Watilem
+ees
+mae (5) Very Attentive
+4. NCW leaders engendering cooperative
+Oe
+=e cin ic tet
+Little
+1 2 3 4G) Very Attentive
+C. Acting as group leader to:
+5. Engender cooperative member behaviors
+in my group
+5 cot = o _ bo
+oo pa
+—
+< @ a > a oO =} a. = oO
+II. Relevance: To what degree do you believe the following skills are relevant for helping
+you provide effective leadership in NCW problem-solving meetings?
+Relevance Levels
+6. Recognizing cooperative member behaviors
+itil
+during meetings
+Little1
+2 3 4G)Very Relevant
+7. Engendering cooperative member behaviors
+al
+during meetings
+Little1
+2 3 4 G)very Relevant
+Ill. Confidence: What level of confidence do you have that you can effectively use these
+group interaction management skills in NCW problem-solving
+discussions?
+Confidence Levels
+8. Recognizing cooperative member behaviors
+\
+I
+during meetings
+latte
+e2n3 G)s Very Confident
+during meetings
+Little 1 2 @)4 5 Very Confident
+IV. Clarity: What level of clarity do you believe the following instructional materials
+and activities have?
+Clarity Level
+15. Instructions for our group leadership activity
+
+Case Study: Group Leadership Training
+Pro
+Te)
+continued
+11.4
+16. Checklists we used to find positive
+a
+leader actions
+Little 1 2 3G)5 Very Clear
+17. Feedback on exercises for positive member
+|
+J
+and leader actions
+Little 1 2 3) 5 Very Clear
+V. Satisfaction: Overall, how satisfied were you with
+the following:
+Satisfaction Level
+|
+i
+18. The facilities
+Little 1
+2
+3 4G)Very Satisfied
+19. The instructor(s)
+Little1
+2 3G) 5 Very Satisfied
+(
+{
+K 20. The pace
+Little1 2(3)4 5 Very Satisfied
+(
+21. The instruction
+ites 23 (4) 5 Very Satisfied
+X 22. Yourself, relative to the new skills you have
+{
+(
+developed/refined
+Little 1 2 G4 5 Very Satisfied
+VI. Please comment on aspects of this session that were strengths and problems
+for you personally.
+Introduction:
+Good, interesting
+Need food
+Objectives:
+Good; Clear; Liked
+Easy to fallow
+Annotated dialogues: Easy to follau;
+Easy to find actions;
+Strengths
+Interactive leadership session:
+Liked problem areas; Relevant topics
+311
+
+312
+Chapter 11 Revising Instructional Materials
+At this point the four questions with means at or below the criterion for unsat-
+isfactory ratings were examined. Instructional parts with potential problems are the
+following:
+9, Confidence in engendering cooperative group behavior
+13, Videos of meetings
+20, Pace of instruction
+22. Self-satisfaction with new skill levels
+It is possible that these four questions were related. For example, questions 9 and
+22, confidence and self-satisfaction, could have been linked; they could also have been
+related to the reported pacing and video problems.
+Learners’ open comments provided more information on these topics. Each
+learner’s comments were content analyzed, similar comments were clustered across
+learners, and a summary of the issues they discussed were included on the question-
+naire form. Related to the video problem, they thought the televised meetings went too
+fast for careful observation, and they were unable to watch the meeting progress and
+mark their observation forms at the same time. They also reported not having enough
+time to practice their leadership skills in the interactive meetings. Finally, several noted
+that they had trouble with some of the cooperation-stifling actions and believed the ac-
+tions were in direct conflict with conventions of polite conversation. In follow-up in-
+terviews, the designer discovered that learners believed it was polite to comment when
+someone suggests a new idea because the comment illustrates to the speaker that oth-
+ers were listening and understood the comment. The difference between conventions
+of polite conversation and leader behaviors that stifle cooperative interaction could have
+accounted for learners’ poor posttest performance in actions 4, 5, 8, and 12. It is typ-
+ically not considered polite to leave a large, obvious gap in a conversation (4), allow
+others to interrupt (5), not comment on others’ ideas (8), and not praise individuals
+for particularly good ideas and contributions (12). The designer concluded that the
+difference between cooperation-engendering behaviors in a group and conventions of
+polite conversation should be directly addressed in the instruction.
+Plans for Revising Instruction
+At this point in formative evaluation of the leadership training instruction, it was pre-
+mature to make final decisions about changes in the materials for one segment of a
+total unit of instruction, Before actually making some changes, other lessons would
+be field-tested and analyzed. ‘The changes would be made based on the overall effec-
+tiveness of the unit; however, data gathered in session 10 were used to create an in-
+structional revision analysis table such as the one in Table 11.6. The table has four
+parts. The component being evaluated is listed in the left column. Problems identi-
+fied and potential changes were described in the next two columns. The last column
+contains the evidence used to justify the change and its source. The resources used
+to complete the table were (1) test data and observations of students using the mate-
+rials, (2) notes and remarks students made in the materials, and (3) information taken
+from the attitude questionnaire. The materials revision prescriptions were drawn
+directly from the verbal descriptions of each item analysis table made previously.
+As the designers moved through the formative evaluation process, they noted that
+changes made in the materials could have consequences other than the ones anticipated.
+If extensive changes were made, such as inserting instruction for skills considered pre-
+viously to be prerequisites for the leaders and excusing those with formal coursework
+and leadership experience from selected lessons, then another field trial should be con-
+ducted with these changes in place to see whether the desired impact was realized.
+Appendix L, 1 through 7, contains the formative evaluation data summaries, and
+the revision prescriptions matrix is included in Appendix M for the case study on writ-
+ing composition.
+
+Case Study; Group Leadership Training
+313
+table
+Instructional Revision Analysis Form
+3 hi Bd ©
+Instructional
+Proposed
+Strategy
+Change in
+Evidence
+Source
+Problem
+Instruction
+and Source
+Motivational,
+None
+None
+Learners reported
+introductory
+good attention levels,
+material
+clarity of purpose,
+and relevance of in-
+struction (attitude
+questionnaire and
+debriefing session).
+Pretest
+Video meeting was
+Add instructions to
+Comments came
+too quick; learners
+pause video while
+from attitude
+had difficulty
+marking the obser-
+questionnaires,
+watching meeting
+vation form.
+instructor comments,
+and marking their
+and debriefing
+observation form at
+session,
+the same time.
+Information
+Performance levels
+Add more informa-
+Information came
+presentation
+on skills 4, 5, 8, and
+tion and examples of — from the following
+12 were inadequate.
+these behaviors in
+sources:
+the presentations,
+© Posttest scores for
+a
+rf
+these skills
+Conflict was re-
+Directly address the
+e Attitude
+ported between sti-
+differences between
+questionnaire
+fling behaviors and
+leadership actions
+© Debriefing session
+conventions of polite
+that engender COOpel- —
+» Observation during
+conversation.
+ative group behavior
+Interactive
+and conventions of
+meetings
+polite conversation.
+State differences and
+explain the purpose
+for the differences,
+Learner
+(6.4.2) Video meeting
+Add instructions to
+Attitude
+participation
+was too quick; learn-
+pause video while
+questionnaire
+ers had difficulty
+marking the observa-
+watching meeting
+tion form.
+and marking their
+observation form at
+the same time.
+Posttest
+There was inadequate
+Move learners into
+Attitude
+time available for
+groups as they finish
+questionnaire
+each learner to
+individualized activi-
+perform.
+ties. Watch, however;
+this may tend to
+place all the strong
+performers together
+and the novices
+together.
+Attitude
+None
+None
+Questionnaire did
+questionnaire
+detect areas of
+weakness and obtain
+explanations for them.
+Information obtained
+>
+was corroborated with
+posttest data,
+debriefing, and
+instructor's comments.
+
+SUMMARY
+The data you collect during the formative evaluation
+should be synthesized and analyzed in order to locate
+potential problems in the instructional materials.
+Your data summaries should include learners’ re-
+marks in the materials, their performance on the
+pretest and posttest, their responses on the attitude
+questionnaire, their comments during debriefing ses-
+sions, and information gained from the performance
+context. Once you get the data summarized you
+should perform the following analyses:
+1. Examine the summarized data relative to entry
+skills and draw implications about the entry be-
+haviors of students in your target group.
+2. Review summarized pretest and posttest data
+both for total performance and objective-by-
+objective performance. Superimpose the averages
+on your instructional analysis chart. Draw infer-
+ences about your group’s performance on each
+test item and each objective. You may want to
+compare data obtained from the entry skill items
+_with pretest and posttest data as well.
+3. Examine the objectives, test items, and instruc-
+tional strategy for those objectives for which
+RUBRIC FOR EVALUATING DATA SUMMARY AND |NTERPRETATION
+student performance failed to meet your estab-
+lished criteria. Check the objectives, test items,
+vocabulary, sequence, and instructional strategy
+for those objectives prior to making direct
+changes in the instructional materials.
+4. Check procedures and implementation directions
+as well as equipment required for instruction for
+possible guides to revision.
+5. Develop a materials revision analysis table that
+describes
+problems,
+changes,
+evidence
+that
+changes are needed, and sources of evidence cited
+for each component in the materials.
+6. Revise instruction based on your prescriptions in
+the materials revision analysis table. Delay any re-
+visions that may depend on information from the
+field testing of other lessons.
+These data synthesis and analysis activities are
+undertaken following each of the one-to-one, small-
+group, and field trial formative evaluations. If you
+make major revisions in your materials following the
+field trial, then another trial is advisable to check the
+effectiveness of your revisions.
+The following rubric contains criteria for evaluating data summary and interpretation. You can use it to plan
+data analysis for your own project, evaluate your analysis materials, or share with others for evaluating your
+materials.
+Designer note: If an element is not relevant for your project, mark NA in the No column.
+No
+Some _ “Yes
+1. Content experts?
+A. Experts
+Do the information summaries include data from:
+2. Managers and supervisors (performance context)?
+3. Trainers/teachers (learning context)?
+B. Learners
+Do the information summaries include data from:
+. Attitudes?
+=
+wd
+1. Readiness for instruction (entry skills)?
+. Pretest—posttest growth by skill?
+. Comments within materials (clarity, sequence, chunk, ete.)?
+5. Total learning times for each session?
+C. Procedures
+Do the information summaries include data about:
+1. Media and equipment?
+2. Personnel?
+3. Facilities?
+4, Budget?
+5. Schedules?
+6
+D.A
+ees)
+dal
+|
+LITT
+|
+. Management of learners through materials?
+nalysis
+Were issues and problems summarized by and linked to:
+2. Preinstructional activities?
+3. Readiness/pretest?
+314
+1. Participants (e.g., experts, learners)?
+
+Some _ Yes
+4. Information presentation?
+5. Learner participation?
+6. Assessments?
+7. Follow-through for transfer?
+315
+Practice
+E. Revision Strategy
+Do suggested revisions reflect systematic thinking in that they are logical
+and linked to problems identified in the:
+strategy)?
+. Instructional materials?
+. Instructional procedures?
+. Media and delivery system?
+OB
+W
+bo
+1. Design decisions (e.g., analysis of needs, solutions, goals, learners, contexts, instructional
+. Resources (funding, personnel, time, facilities, equipment, etc.)?
+The final revision of your materials should be effective in bringing about the intended learning with members
+of your target audience. Then you are ready to reproduce or publish an effective set of instructional materials.
+PRACTICE
+if
+table
+What data would you use to determine whether
+learners in your target group actually possessed
+the entry skills identified in your instructional
+analysis and whether those you identified were
+relevant to your instruction?
+. When should you develop instruction for pre-
+requisite skills?
+. What type of data table should you create to pro-
+vide the information necessary to determine the
+exact nature of problems that learners have with
+the instruction?
+. Why should you construct a narrative explana-
+tion from data tables of problems that are identi-
+fied with each test? a
+a
+Table
++ Ws Oey
+Objective) 1 |
+1 = Correct answer.
+Incorrect answer is left blank.
+ace 1h
+pisieriz i
+ot PO Re a a Be
+aie
+Blea trish sia istelod bee
+fee eae
+a
+PEND ENE EH
+SS SOO Oe Oe NES AUR OT
+ei
+5. Why should you summarize performance by
+objective across pretest and posttest?
+6. What materials should you evaluate using an
+attitude questionnaire?
+7. What information should you include in an
+instructional revision analysis table?
+8. Table
+11.7 contains an incomplete item-by-
+objective table for five learners. Use the raw data
+to calculate the following:
+¢ Raw score for each learner
+e Percent of items correct for each learner
+¢ Number of objectives passed by each
+learner
+PERCENTAGE
+RAW
+PERCENT
+OBJECTIVES | OF OBJECTIVES
+ITEM
+10/11}12|
+SCORE
+CORRECT
+PASSED
+PASSED
+To pass an objective, all items within the objective must be correct since each item was constructed to test a different facet of the
+objective.
+
+316
+Chapter11 Revising Instructional Materials
+e¢ Number of learners answering each item
+correctly.
+e Percent of learners answering each item
+correctly
+e Percent of learners passing each
+objective
+You may want to transfer the data to a spreadsheet
+such as EXCEL to complete your calculations.
+Four students who participated in the field trial of the
+writing composition materials demonstrated on the
+entry skills test that they had not mastered the entry
+skills. They were included in the field trial to deter-
+mine whether the subordinate skills identified as en-
+try skills were correctly classified for the instructional
+goal. Figure 11.5 contains the percentage of these four
+students who mastered the declarative sentences sub-
+ordinate skills on the pretest, embedded test, and de-
+clarative sentences portion of the posttest. Answer the
+following questions based on their performance data
+in the chart.
+9. Did students appear to need instruction on all of
+the skills?
+10. Based on pretest and posttest data, for which
+skills did students appear to benefit from the
+instruction?
+11. Apart from those skills students had mastered
+prior to instruction, for which skills was in-
+struction not effective?
+12. Based on their achievement in the unit, what
+would you recommend as next steps for these
+students?
+100
+80
+| Pretest
+[] Embedded
+60
+HB Posttest
+40
+20
+0
+a)
+:
+5.10
+5.11
+Purpose
+Identify
+Name Punct.
+Punctuate
+Recognize
+Write
+fi g ure
+Mastery of Each Objective on the Pretest, Embedded Items, and Posttest
+11.5
+for Four Students Who Did Not Possess the Required Entry Skills
+_ FEEDBACK
+1. You would use item and objective analysis data from
+the items on the pretest and posttest. Data from the
+entry skills pretest would tell you whether students
+possessed the entry skills. Data from tests used
+with the instructional materials would tell you
+whether you had actually identified relevant entry
+skills. If students perform poorly on the entry skills
+items, yet are successful on subsequent tests, then
+you need to reexamine the entry skills you have
+identified.
+2. You should not develop instruction for prerequisite
+skills prior to at least the one-to-one evaluation of
+your materials. As you could see in the Case Study
+section, data from the field test will tell you
+whether and for what specific objectives such ma-
+terials are needed.
+3. You should construct an item/objective analysis
+table. It should be constructed in a manner to en-
+able you to analyze correct answers as well as in-
+correct answers. Correct answer analysis tells
+you whether your instruction was effective; in-
+correct answer analysis tells you what went
+wrong and helps you focus on revisions that
+might help.
+4. You should construct a narrative analysis from the
+data for each test while the information is fresh in
+your mind, because this information becomes one
+basis for the instructional revisions analysis table.
+If you do not do it and have many raw data tables
+from several tests before you, it is very difficult to
+focus and pinpoint problems that have occurred.
+
+5. The summary tables highlight trends in perfor-
+mance. If learners failed to master an objective on
+the pretest, was it mastered on the posttest?
+. All components of the materials should be eval-
+uated on the attitude questionnaire. It is recom-
+mended
+that an
+attitude
+questionnaire
+be
+administered at the same time that materials are
+used by learners. We recommend embedding at-
+titude questions within the lessons so students
+comment while the material is fresh in their
+minds. If this approach is used, then care must be
+taken not to disrupt the flow of learning.
+. Aninstructional revision analysis table should con-
+tain five types of information: (a) the name of the
+component, (b) problems identified with the com-
+ponent, (c) changes to be made in the instruction,
+(d) evidence from either test or questionnaire data,
+remarks in materials, and observations of how pro-
+table
+11.8 a ee
+Table
+References and Recommended Readings
+317
+cedures worked, and (e) the source of evidence
+cited as the reason(s) for changes.
+8. See Table 11.8.
+10.
+EME
+12.
+RAW
+PERCENT
+OBJECTIVES | OBJECTIVES
+10/11}12 | SCORE
+CORRECT
+PASSED
+PASSED
+htt tht
+Percent
+passing
+objective
+1 = Correct answer.
+Incorrect answer is left blank.
+. Based on the pretest/posttest data in the chart,
+students do not appear to need instruction for
+subordinate skills 5.8 and 5.9.
+Based on pretest and posttest data, students ap-
+peared to benefit from instruction for subordinate
+skills 5.6 and 5.7.
+Instruction was not effective for subordinate
+skills 5.10 and 5.11.
+These four students should be branched to indi-
+vidualized instruction covering recognizing the
+elements of complete sentences as well as addi-
+tional instruction on recognizing and writing
+declarative sentences.
+PERCENT OF
+a a ee aS
+SRR
+Noes
+te eS
+Pee
+a
+aD RR a Ee
+sae
+as
+Bac Bees
+pata dt
+To pass an objective, all items within the objective must be correct since each item was constructed to test a different facet of the
+objective.
+REFERENCES AND RECOMMENDED READINGS
+ll references at the end of Chapter 10, Designing and Conducting
+Formative Evaluations, are appropriate for this chapter on instruc-
+tional materials revision. For additional resources on data synthesis, analy-
+sis, and interpretation, consult the references at the end of Chapter 7,
+Developing Assessment Instruments. These texts all address data syn-
+thesis, analysis, and interpretation in addition to instrument construction
+procedures and criteria.
+
+chapter TWELVE
+Codut
+POEMS
+BE revice
+eG baer
+p
+Instruction
+Analysis
+Identify
+Write
+Develop
+Instructional
+Performance [== _~=—s Assessment
+Goal(s)
+Objectives
+Instruments
+Analyze
+Learners and
+:
+Contexts
+|
+objectives
+» Describe the purpose of summative evaluation.
+» Describe the two phases of summative evaluation and the decisions resulting from each
+phase.
+» Design a summative evaluation for comparing alternative sets of candidate instructional
+materials.
+» Contrast formative and summative evaluation by purpose and design.
+
+| Designing and Conducting
+>
+Summative Evaluations
+Design and
+Develop
+Develop
+Conduct
+4
+and Select
+;
+5
+Instructional
+#+———————
+:
+————_?_
+Formative
+Instructional
+:
+Strategy
+:
+Evaluation
+Materials
+‘
+of Instruction
+os
+ae
+——
+Design and
+Conduct
+Summative
+EVE
+h
+ale) a)
+Background
+Oe have learned that formative evaluation is the process of collecting data and
+information in order to improve the effectiveness of instruction. In sharp
+contrast, summative evaluation is the process of collecting data and information in
+order to make decisions about the acquisition or continued use of some instruction.
+The distinction between formative and summative evaluation became important
+several decades ago when advocates for each new public school curriculum and each
+new media delivery system claimed that it was better than its competitors. Studies
+were conducted as soon as possible to determine the “winner.” Often the innovation
+did not do as well as traditional instruction. This came as no surprise to experienced
+evaluators, who knew that the innovation was really in draft form whereas the tra-
+ditional instruction had been used, and revised, for many years.
+Persuasive arguments were made to postpone such comparisons until an inno-
+vation had been formatively evaluated and revised to the point that all the major
+problems were removed, and it was suitable for routine use. Then it would be
+appropriate to compare the innovation to other forms of instruction or to document
+exactly what the new innovation could do in terms of learner performance, attitudes,
+instructor reactions, costs, durability, and compatibility with other instruction in a
+curriculum or organization. It is not necessary to have a comparison between or
+319
+
+320
+Chapter12 Designing and Conducting Summative Evaluations
+among instructional products to have a summative evaluation.
+A summative study
+can be done to document the effects of a single innovation.
+For the designer, the fundamental importance of formative evaluation for the
+effective use of the systematic design process cannot be overstated. Every designer
+should be able to conduct formative evaluations with confidence. Such is not as much
+the case with summative evaluation as it was originally conceived. When it came to
+an impartial study of the effects of an innovative delivery system or an innovative
+curriculum, or both, most decision makers did not want the study to be conducted by
+a developer or advocate for one of the competing formats of instruction; thus, exter-
+nal or third-party evaluators were often hired to conduct summative evaluations.
+In recent years the tenor of summative evaluations has changed. The question is
+no longer “Which is better?” Instead it is “Did the intervention, including the in-
+struction, solve the problem that led to the need for the instruction in the first place?”
+In other words, instruction is being considered as a solution to a problem, and the ul-
+timate summative evaluation question is “Did it solve the problem?”
+But is this not the question we were also asking in performance-context forma-
+tive evaluation? Yes, it is, but with a very different purpose. In the formative evalua-
+tion phase we wanted to use the information to revise the instruction so it would
+promote use of skills and the effectiveness of the skills in the performance context.
+Now, in the summative evaluation, we are asking whether, after the formative eval-
+uation (or whatever design strategy has been used by the developer) is complete, the
+instruction is effective in solving our performance problem.
+Interest has shifted from comparisons of innovations and statements of posttest
+performance to demonstrations of learner performance in the context in which the
+skills were intended for use. Are they used, and do they work? In order to answer
+these questions, there are two phases of summative evaluation. The first focuses on
+the relationship between the instruction of interest and the needs of the organization.
+This analysis is done through the use of available documentation. The second phase
+is a field trial of the instruction that is similar to the third phase of formative evalu-
+ation, except it is now conducted for a different purpose—namely, to determine
+whether it produces the desired results for the decision maker.
+In the sections that follow, we will refer at different times to instruction and
+instructional materials. We use these terms synonymously. Our intent is to refer to
+the summative evaluation of any form that instruction might take, whether that is
+video, instructor-guided, self-instructional materials, or computer-based instruction.
+So, when we use the terms instruction or instructional materials, you should consider
+them to mean any form of instruction.
+Concepts
+ummative evaluation is defined as the design of evaluation studies and the col-
+lection of data to verify the effectiveness of instructional materials with target
+learners. Its main purpose is to make go—no-go decisions about maintaining currently
+used instructional materials or about adopting materials that have the potential for
+meeting an organization’s defined instructional needs. The materials evaluated may
+or may not have undergone formative evaluation and revision. Materials evaluated
+may come from commercial publishers, a consulting firm, or an individual. The scope
+of the materials varies as well. They may be intended for a one-day workshop, a short
+course of some type, or for a semester or year of instruction. The scope of the mate-
+rials does not change the basic design of the study. Rather, it influences the amount
+of time required to complete it.
+A summative evaluation has two main phases: expert judgment and field trial. The
+purpose of the expert judgment phase is to determine whether currently used in-
+struction or other candidate instruction has the potential for meeting an organization’s
+
+321
+Concepts
+defined instructional needs. The purpose of the field trial phase is to document the
+effectiveness of promising instruction with target group members in the intended
+setting. The analyses and decisions to be made during each phase and the evaluation
+activities supporting each one are listed in Table 12.1.
+The activities undertaken in the expert judgment phase to decide whether can-
+didate instruction is promising include (1) evaluating the congruence between the or-
+ganization’s instructional needs and candidate instruction,
+(2) evaluating the
+completeness and accuracy of candidate instruction, (3) evaluating the instructional
+strategy contained in the candidate instruction, (4) evaluating the utility of the in-
+struction, and (5) determining current users’ satisfaction with the instruction. When
+instruction has been tailored to the defined needs of the organization, systematically
+designed and developed, and formatively evaluated prior to the summative evaluation,
+then the expert judgment phase has been accomplished. The expert judgment phase
+is imperative when the organization is unfamiliar with the instruction and its devel-
+opmental history.
+The field trial phase has two components. The first is outcomes analysis, which
+involves determining the effect of instruction on learners’ skills, on the job (trans-
+fer), and on the organization (need resolution). The second component, called
+management analysis, includes assessing instructor and supervisor attitudes related
+to learner performance, implementation feasibility, and costs.
+The field trial for the summative evaluation includes documenting learner per-
+formance and attitudes, documenting instructor/implementer attitudes, and docu-
+menting procedures and resources required to implement the instruction. The main
+table
+i
+bg?"
+ed
+The Expert Judgment and Field Trial Phases of Summative Evaluation
+Summative Evaluation
+EXPERT JUDGMENT PHASE
+FIELD TRIAL PHASE
+Overall Decisions
+Do the materials have the potential for meeting
+Are the materials effective with target
+this organization’s needs?
+learners in the prescribed setting?
+Specific Decisions
+Congruence Analysis: Are the needs and goals
+of the organization congruent with those in the
+instruction?
+Content Analysis: Are the materials complete,
+accurate, and current?
+Design Analysis: Are the principles of learning,
+instruction, and motivation clearly evident in the
+materials?
+Feasibility Analysis: Are the materials conve-
+nient, durable, cost-effective, and satisfactory for
+current users?
+Outcomes Analysis:
+,
+Impact on Learners: Are the achieve-
+ment and motivation levels of learners
+satisfactory following instruction?
+Impact on Job: Are learners able to
+transfer the information, skills, and
+attitudes from instructional setting to
+the job setting or to subsequent units of
+related instruction?
+Impact on Organization: Are learners’
+changed behaviors (performance, atti-
+tudes) making positive differences in the
+achievement of the organization’s mis-
+sion and goals (e.g., reduced dropouts,
+resignations; improved attendance,
+achievement; increased productivity,
+grades)?
+Management Analysis:
+1. Are instructor and manager attitudes
+satisfactory?
+2. Are recommended implementation
+procedures feasible?
+3. Are costs related to time, personnel,
+equipment, and resources reasonable?
+
+322
+Chapter 12 Designing and Conducting Summative Evaluations
+purpose of the field trial is to locate both the strengths and weaknesses of the in-
+struction, to determine their causes, and to document the strengths and problems.
+Both the expert judgment and the field trial can be focused on one set of in-
+structional materials or on competing sets of materials. Typically the expert judgment
+phase is used to choose among available instruction in order to select one or two sets
+of materials that appear most promising for a field trial. Both phases are described in
+more detail in the following sections. In reading the material on the expert judgment
+phase, assume that the instruction to be evaluated is unfamiliar to you and that you
+are faced with the decision of whether to recommend expending additional effort and
+cost for a field trial.
+Expert Judgment Phase of Summative Evaluation
+Congruence Analysis
+Organization’s Needs. Regardless of whether the summative evaluation involves
+materials comparisons or is focused on one set of instructional materials, the evalu-
+ator must determine the congruence between the organization’s needs, the charac-
+teristics of their target learners, and the needs and characteristics the candidate
+materials were designed to address. To perform the congruence analysis, you should
+first obtain a clear description of the organization’s needs, which includes an accu-
+rate description of the entry skills and characteristics of the target learners. After ob-
+taining this information, you should locate instructional materials that have potential
+for meeting the organization’s needs. For each set of candidate materials identified,
+you should obtain a clear description of the goals and objectives of the instruction
+and the target audience for which it is intended. This information can sometimes be
+found in a foreword or preface in the materials themselves or in the instructor’s man-
+ual. If these descriptions are too general, then you may wish to contact the publisher
+of the materials for more detailed information.
+Resources. You should also analyze the congruence between the resources the
+organization has available for purchasing and implementing instructional materials
+and the costs of obtaining and installing candidate materials. Materials that are too
+costly, however effective, often cannot be considered by an organization. The facili-
+ties and equipment available in the organization and those required to implement the
+instruction should also be contrasted.
+Once adequate descriptions are obtained, you should compare (1) the organiza-
+tion’s needs versus needs addressed in the materials, (2) the organization’s target
+groups versus target groups for the materials, and (3) the organization’s resources ver-
+sus requirements for obtaining and implementing the instruction. The information
+from your congruence analysis should be shared with appropriate decision makers.
+Although you may be asked to make recommendations, the persons who make the
+final decisions about which of the candidate materials to include in a summative eval-
+uation, or whether to even continue the evaluation, will vary greatly from one orga-
+nization to another.
+Several groups of questions related to the design of quality materials should be ad-
+dressed for any instruction selected for a summative evaluation. These questions should
+be answered prior to engaging in any field trials of the materials with learners.
+1. Are the materials and any accompanying assessments accurate and complete?
+2. Is the instructional strategy adequate for the anticipated types of learning outcomes?
+3. Can the materials be used effectively?
+4. Are current users of the materials satisfied?
+If some or all of the candidate materials are judged to be unsound in these important
+aspects, then continuing the summative evaluation would be fruitless. Supervisors
+should be informed of your judgments following this phase of the summative
+
+evaluation, and again they should be asked whether they wish to continue the sum-
+mative evaluation.
+The manner in which we design and conduct this phase of the summative eval-
+uation is similar to some of the strategies used in the one-to-one formative evalua-
+tion, but it has some distinctive features as well. Let’s consider each cluster of
+questions in turn.
+Content Analysis
+Because you may not be a content expert in the materials you eval-
+uate, it may be necessary to engage a content expert as a consultant. What you must
+consider is how best to use this expert. One strategy would be to provide the experts
+with copies of all candidate materials and ask them to judge the accuracy and com-
+pleteness of the materials for the organization’s stated goals. A better, more cost-effective
+strategy would be to work with the expert(s) to produce an instructional analysis of the
+stated goal. The document the expert(s) produces should include both the goal analy-
+sis and the subordinate skills analysis. A framework that identifies and sequences the
+main steps and subordinate skills in the goal would be a valuable standard against which
+you can evaluate the accuracy and completeness of any candidate materials.
+How can the framework be used? The skills included in the framework can be
+converted to a checklist or rating scale the evaluator uses to review and judge the qual-
+ity of the candidate materials and any accompanying tests.
+Design Analysis
+Similar to the one-to-one formative evaluation, you need to evalu-
+ate the adequacy of the components of the instructional strategy included in the
+candidate materials. As an external evaluator, you may not know whether particular
+components of the strategy are present, and if present, whether they have the poten-
+tial for gaining and maintaining learners’ attention. Again, checklists that can be used
+for reviewing and comparing candidate materials would be the most thorough and
+time-saving approach.
+In developing the checklists, you should list the components of the instructional
+strategy in the far-left column and use the remaining columns for recording related in-
+formation about candidate materials. Although the basic components of the strategy
+do not change, you may want to adopt criteria related to each component based on
+the type of learning outcome(s) addressed in the materials. The evaluator’s response
+format can also be expected to vary based on the nature of the instruction.
+Utility and Feasibility Analysis
+The third area of questions about the instructional
+materials relates to the utility of the candidate materials. For each set, you should con-
+sider such factors as the availability of a learner guide or syllabus and an instructor’s
+manual. Factors related to the durability of the materials are another consideration.
+Another is any special resources, such as instructor capabilities, equipment, or envi-
+ronments (e.g., learning centers) that are required. A utility concern is whether the
+materials require group or individual pacing. You may also wish to revisit the issue
+of the relative costs of obtaining and implementing the materials. In fact, any factors
+that might enhance or restrict the utility of the materials for the organization should
+be considered.
+To design this part of the summative evaluation, you may need to interview the
+persons in the organization who requested the evaluation. Through discussions with
+them you can ensure that you have determined their needs, resources, and constraints.
+They may help to identify utility questions that you may not have considered.
+Using the utility questions you select, you can design a summary form to focus
+your attention on each question as you reevaluate all the candidate materials. As in
+the previous examples, the important questions can be listed in the left column of your
+checklist and a separate response column provided for each set of materials. One pos-
+sible difference between this checklist and the preceding ones is that you may need
+to include descriptive information related to each set of materials rather than simply
+Concepts
+323
+
+324
+Chapter12 Designing and Conducting Summative Evaluations
+judging the presence or absence of selected criteria. Briefly summarizing the de-
+scriptive information in tabular form will assist you in making the appropriate com-
+parisons across materials and in formulating your recommendations.
+Current User Analysis
+One other analysis that you may wish to include in your de-
+sign is to seek additional information about the candidate materials from organiza-
+tions that are experienced in using them. The names of current users can often be
+obtained from the publishers of the materials.
+What types of information should you seek from the users? One type of infor-
+mation involves data about the target learners in the other settings. For example, what
+are their entry skills and motivations for studying the materials? What are their pretest
+and posttest performance levels using the instruction? Finally, what are their attitudes
+about the materials?
+Another type of information relates to the instructor’s perceptions of the mate-
+rials. For example, are the materials easy to use? What problems have they experi-
+enced in implementing the materials? What resources are required to use them? Do
+they plan to continue using the materials, and if not, why?
+Depending on the logistics involved, you may wish to travel to the other organi-
+zation, or you may decide to gather the information through questionnaires and
+telephone interviews. Either way you should plan carefully before obtaining the
+information.
+At this point you have concluded the expert judgment phase of the summative
+evaluation. Based on the data you have gathered, you should be able to determine
+whether a field trial phase of the summative evaluation is warranted and to recom-
+mend the most promising set or sets of materials for the field trial phase. The evalu-
+ation design and procedures used to conduct this part of the evaluation should be
+documented in your evaluation report, together with your recommendations and ra-
+tionale. Figure 12.1 illustrates the sequence of tasks involved in the expert judgment
+phase and the decisions summative evaluators make as they progress toward a field
+trial of given instruction.
+Field Trial Phase of Summative Evaluation
+Outcomes Analysis
+‘The second phase of the summative evaluation is the field trial.
+During the trial the instruction is implemented as intended, within the organization,
+and with selected target learners. The field trial typically includes the following parts:
+planning for the evaluation, preparing for the implementation, implementing in-
+struction and collecting data, summarizing and analyzing data, and reporting results.
+Table 12.2 contains a matrix that summarizes the activities related to each part
+of the evaluation. Each column is headed by one of the main parts, and activities re-
+lated to each are listed beneath. All activities in the first column, Planning, should be
+completed from top to bottom before beginning the activities in the second column,
+Preparing. Similarly, activities in the second column should be sequenced from top
+to bottom, and they should be completed prior to moving to the third column,
+Implementing/Collecting Data. At the point of instruction implementation and data
+collection, however, this top-to-bottom sequencing pattern within each part ceases.
+Data related to each area (across rows) should be collected using the most time- and
+cost-efficient schedule. This is true for the sequence of data summary and report sec-
+tions, as well. The activities in the last three columns are presented in this sequence
+simply to illustrate their relationship to the activities named in the first two columns.
+The following paragraphs describe each of these summative field trial activities in
+more detail.
+Planning. The first planning activity is the design of your field trial. The exact
+nature of the design depends on several factors, including the needs assessment, the
+
+Perform congruence analysis for
+organization and instruction
+Satisfactory?
+————————_—_——_»
+Eliminate from further consideration
+No
+|
+Yes
+Perform content analysis
+on congruent instruction
+Satisfactory?
+———————————__»
+Eliminate from further consideration
+No
+|
+Yes
+Perform design analysis on
+congruent, accurate, complete
+instruction
+Satisfactory? 9 —————______»
+Eliminate from further consideration
+Yes
+NG
+Perform feasibility analysis on
+well-designed instruction
+Satisfactory? ———_——»
+Eliminate from further consideration
+No
+{
+Yes
+Perform current
+user analysis
+Satisfactory?
+———————————_»>
+Eliminate from further consideration
+No
+|
+Yes
+Conduct field trials for those materials judged as most promising during the
+expert judgment phase of summative evaluation
+fi gure
+Sequence of Stages of Analysis during the Expert
+12.1
+Judgment Phase of Summative Evaluation
+nature of materials, and whether competing materials are included. You may need to
+evaluate only one set of materials using one group, one set of materials using several
+groups with different characteristics or in different settings, or competing sets of ma-
+terials using comparable groups and settings.
+Another design activity is to describe clearly the questions to be answered dur-
+ing the study. Basically, your questions should yield information for both outcomes
+analysis (impact on learner, job, and organization) and management analysis.
+Questions will undoubtedly relate to learners’ entry-skill levels, their pretest and
+posttest performance on the objectives, and their attitudes. They may also relate to
+any resources, equipment, or facilities needed. They could relate to the skills and at-
+titudes of those responsible for implementing the instruction. Others might relate to
+the implementation procedures and schedules. The precise areas of questions you in-
+clude will depend on the nature of and resources for the study.
+Concepts
+325
+
+ajeuones pue
+suonepusmmM0sayy
+ajeuonel pue
+SUONepuoMIMODaY
+jorduit
+woyeziuesio pue ‘gof
+‘IourIeJ] Io} ajeuone.1
+‘suOnepusmm0da1
+‘uoneurldxy
+ayeuonel pue
+SUONEPUSMIMIOIIY
+usIsap Jo
+suOnPMT eqluioseq
+s}insay
+Butyoday
+Aytaoe pue aatoalqo
+Aq surayqoid won
+-ByUstME|duN aqLioseq
+eatoealgo
+Aq rojonsut Aq
+surayqoid aqriosaq
+Azewuins spnigiy
+aAQoef[go
+Aq
+[enptarpur
+pure dnois Aq
+Areuruins }$9}-Ssoig
+[EBD pape
+dnois 10} stsAjeue
+2aqoalqo-Aq-m9}]
+yuourdinbe pue
+‘sarqTpoey ‘saoinosar Aq
+sma[qoid
+aqiiosaq
+eyeg buizAjeuy
+pue
+Buizieuwns
+(MaTAIa}U]
+“‘monPAIasqQ)
+ceAooyjo
+Sulutely,
+(A\oLAI9}0T
+‘mouPeAIesqQO)
+cSUOHBOI pO
+cuonejuemedut
+Jo AVpHeA
+(coaya
+‘8Sf) 1x9q000 gof ut
+souPuLIojied I9UIvaT
+(erreuuonsano
+‘MOTAIOIOT
+‘HOnBAIESqQ)
+esepnjnie
+Joules]
+(s}sansog/-91d)
+ea0urwmiojied Iourea]
+(ereuuOsen(G)
+‘MOIAIO]UT
+‘MONPAIASqO)
+cayenbapy
+Buryel109
+/buruswajduy
+$10}9nijsur
+Joy
+BUTTE
+aplAolg
+sI0JONISUt sn payas
+STTEYS AFAA,
+$10}INIJSUT
+1922S
+sIourea] BNpsydS
+(Hep)
+sTpys Aue Apa,
+a[dures 192785
+qusudinbe
+‘sey
+-T[lovy
+‘Saomosai
+urelqO
+snqeyjAs Ajipoul/ajesig
+Suse] pue UO oNIysuUtT
+IO} a[Npayas 19
+syUSTAN Sut UleIGC,
+Bbuuedaig
+S19sBUPUL/S1O}ON.IYSUI
+io} papeau gururey
+Aue dojasap pure uejg
+pepeeu si0jonijsut
+jo Joquinu aqiiosaq
+s1oZBUPW
+IO
+S10}
+-onjsul Jo seniiqedes
+ee ea
+sisAyeue JUsUIOSeURYy
+pepesu
+sjenptarput
+pue
+sdnois
+jo
+Joquinu
+aqiidseq
+dnois
+398181
+JO
+sonstia]deIeyo/STPyS
+Aqua
+[Rap
+aqiioseq
+popesa
+yuowdinba ‘saniyoey
+‘so0Imosal
+sqLinsaq
+sisATBusB SoUI0IINO
+wonenyeAd UsIsaq
+buiuuejd
+[ELL] UOLJENICAJ SALJEULLNS © 10} SALPLALJIY JO MALAL3AO
+e1qe}
+326
+
+In addition to the questions related to performance in the learning context, there
+is the whole set of questions about performance in the transfer context. Plans must
+be made to do follow-through activities with some or all of the participants in the in-
+struction. Interviews, questionnaires, and observations can be used with learners and
+their managers, peers, and subordinates in order to determine the impact in the per-
+formance context. The same kinds of questions that were included in the field trial
+in the formative evaluation would also be asked here and should be planned for well
+in advance of the study.
+With the instructional materials and a skeleton of the evaluation design in hand,
+you can describe the resources, facilities, and equipment appropriate for the study.
+This activity is included prior to planning for the sample, because any limitations you
+encounter in this area will undoubtedly influence the nature of the group you can
+use. Plan initially for the ideal requirements and then negotiate to determine the fea-
+sibility of these requests.
+With the available resources issue settled, you can turn your attention to de-
+scribing the ideal target learners. Your prescription should include their entry skills
+and any other characteristics that are relevant for the materials (e.g., prior experiences,
+present position, and personal goals). You also need to determine the number of learn-
+ers you will need (or can afford) and how many groups you will need. In making this
+determination you should estimate conservatively, because quality and not quantity
+of data is the criterion. Often twenty to thirty carefully selected individuals who are
+truly representative of the target group will suffice. The term group is not intended
+to infer group-paced instruction; it refers to the number of individuals from whom
+data will be collected.
+Once you know how many learners will be included in the study, you can decide
+how many instructors or managers you will need. Besides the ideal number to include,
+you should describe any skills they will need to implement the instruction. The avail-
+ability of appropriate instructors may cause you to modify the number of learners in
+the design. If limiting learners is not feasible, then you may need to plan to train sev-
+eral instructors.
+The final planning activity is to develop orientation and perhaps training for the
+instructors. A good summative evaluation will require the cooperation of those who
+are implementing the instruction. They must feel that they are an important part of
+the study, that they are informed, and that their opinions count. Developing initial
+rapport with this group and maintaining a cooperative relationship throughout the
+study will enhance the quality of the field trial and the data you are able to obtain.
+One final caution: the instructors must believe that you are not evaluating either them
+or the learners. From the outset the focus must be on evaluating the instruction.
+Building trust and being sensitive to learners’ needs will help ensure your access
+to the setting and to the data. In fact, it may be a good idea to refer to them as
+implementer/evaluators throughout the study.
+Preparing. The activities in the preparation stage flow from the decisions made
+during the planning stage. They involve obtaining all the materials, instruments,
+resources, and people prescribed. When a trade-off must be made between what is
+prescribed and what is available, you may need to note these changes in the limita-
+tions section of your report.
+Implementing/Collecting Data. During the implementation of instruction you
+will need to collect all the types of data prescribed. You might include performance
+measures, observations, interviews, and questionnaires. The density of your data
+collection will depend both on your questions and on your resources. At a minimum
+you will want pretest-posttest data and information about learners’ perceptions of
+the materials and procedures. This information usually can be obtained inexpensively
+and unobtrusively by the instructors. After an appropriate amount of time has passed,
+conduct the follow-up evaluation in the performance context.
+Concepts
+327
+
+328
+table
+"273
+Chapter 12 Designing and
+Conducting Summative Evaluations
+Summarizing and Analyzing Data. The data summary techniques described
+for the formative evaluation field trial are appropriate for the summative field trial.
+At a minimum you will want to produce objective-by-item tables and to summarize
+learners’ performance by group and individual. You will also want to create tables to
+compare individual and group progress from pretests to posttests and to describe their
+use in the performance context.
+In analyzing the data, you will want to document areas of the instruction that
+were ineffective and the potential reasons for the weaknesses. You will also want to
+document areas of the instruction that were effective. During a summative evalua-
+tion field trial, it is important to provide a balanced analysis of both the strengths and
+weaknesses of the materials. Focusing only on weaknesses will result in a biased report
+of the worth of the materials.
+Reporting Results. The nature of your summative evaluation report depends on
+your design. If you included both the expert judgment and the field trial phases, then
+both should be documented in the report. For each one you should describe the gen-
+eral purpose, the specific questions, the design and procedures, the results, and your
+recommendations and rationale. The rationale for your recommendations should be
+anchored in the data you present in the results section.
+You should always consider the reader as you design and produce your report.
+After analyzing several program evaluation reports, Fitzpatrick, Sanders, and Worthen
+(2004) concluded that, although the reports were informative, they were also arsenic
+in print! You may want to follow their formatting suggestion for remedying this prob-
+lem. They suggest beginning the report with an executive summary or abstract that
+highlights your final recommendations and rationale. Readers can then selectively read
+the remainder of the technical documentation to verify the quality of your procedures
+or the validity of your conclusions. (You can formatively evaluate technical reports
+just as you would formatively evaluate instruction.)
+Comparison of Formative and Summative Evaluations
+Formative and summative evaluations differ in several aspects. These differences are
+summarized in Table 12.3. The first difference is related to the purpose for conducting
+each type of evaluation. Formative evaluations are undertaken to locate weaknesses and
+A Comparison of Formative and Summative Evaluation
+Formative Evaluation
+Summative Evaluation
+Purpose
+Locate weaknesses in instruc-
+Document strengths and weaknesses
+tion in order to revise it
+in instruction in order to decide
+whether to maintain or adopt it
+Phases or Stages
+One-to-one
+Expert judgment
+Small group
+Field trial
+Field trial
+Instructional
+Systematically designed in-
+Produced in-house or elsewhere
+Development
+house and tailored to the needs
+not necessarily following a systems
+History
+of the organization
+approach
+Materials
+One set of materials
+One set of materials or several
+competing sets
+Position of
+Member of design and develop-
+_—‘ Typically an external evaluator
+Evaluator
+ment team
+Outcomes
+A prescription for revising
+A report documenting the design,
+instruction
+procedures, results, recommenda-
+tions, and rationale

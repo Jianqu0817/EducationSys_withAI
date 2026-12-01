@@ -1,0 +1,575 @@
+6   When Thinking and Acting Become One
+59
+DOI: 10.4324/9781003228165-7
+DONALD SCHÖN ON REFLECTIVE PRACTICE
+WHEN THINKING AND
+ACTING BECOME ONE
+6
+O
+N
+CE
+ Y
+O
+U
+ST
+AR
+T
+PA
+YI
+N
+G
+AT
+TE
+NT
+IO
+N
+T
+O
+TH
+E
+RE
+FL
+EC
+TI
+V
+E
+BA
+CK
+-A
+N
+D-
+FO
+RT
+H
+WI
+TH
+ T
+HE
+ P
+HE
+N
+O
+M
+E
+N
+A
+OF
+ D
+AI
+LY
+ L
+IF
+E
+IN
+ T
+HI
+S
+W
+AY
+…
+…I
+T
+CA
+N
+BE
+GI
+N
+T
+O
+FE
+EL
+ L
+IK
+E
+A
+D
+A
+N
+CE
+
+60
+6
+1
+Teacher Effectiveness, Development, Growth
+WHEN THINKING AND
+ACTING BECOME ONE
+BOOK
+The reflective practitioner
+1
+QUOTE “Our knowing is in our action.” 
+2
+Why You Should Read This Book
+There was once a village situated on the banks of a river. One day, as the
+villagers worked in a nearby field, they saw an alarming sight: a baby
+floating towards them down stream. They rushed to the baby’s aid, pulling it
+to safety, but that was far from the end of their worries. A few minutes later,
+another baby was seen drifting down the river, followed moments later by
+another. Over the coming days and weeks, a steady stream of babies kept
+coming and it soon became clear that something had to be done.
+In desperate response, the village set up watchtowers to stop babies
+from drifting past unnoticed; they established a dedicated day care to
+look after the youngsters; and community meetings turned to questions
+of the long-term welfare of the children, who would need loving homes
+and a good education. Meanwhile, one villager who had just retrieved
+yet another baby from the river, had a revelation. He ran straight to a
+community meeting that was already in session, flung open the doors
+and posed a question nobody had yet thought of, let alone voiced because
+they were too wrapped up in action than thought: “When is someone
+going to head upstream and find out how those babies ended up in the
+river in the first place?!”
+The parable of the river (McKinlay, 1975) has often been used to
+examine root causes but it’s also a study in the power of thoughtful
+in-the-moment reflection. In this case, set against the reactionary
+1
+SCHÖN, D. (1983) THE REFLECTIVE PRACTITIONER. BASIC BOOKS. REPUBLISHED WITH PERMISSION OF
+HACHETTE BOOKS GROUP, PERMISSION CONVEYED THROUGH COPYRIGHT CLEARANCE CENTER,
+INC.
+2
+IBID., P. 49
+
+61
+6   When Thinking and Acting Become One
+behaviours of the community at large, it takes one villager to catch
+themselves, reframe the situation, and identify what was laying beneath
+the surface all along: a potentially solvable problem that can only be
+attended to if it is first articulated as such.
+Thinking through and reacting to one’s engagement in a task while
+engaged in it is a difficult but not impossible skill. It requires one to
+reflect-in-action and consider the possibilities that exist outside our
+initial field of view. Indeed, it turns out professionals engage in this kind
+of reflection all the time, and one of the most influential books ever
+written about such practices is the focus of this chapter: The Reflective
+Practitioner by Donald A. Schön.
+Abstract of the Book
+A leading M.I.T. social scientist and consultant examines five professions,
+engineering, architecture, management, psychotherapy, and town
+planning to show how professionals really go about solving problems.
+The best professionals, Donald Schön maintains, know more than they
+can put into words. To meet the challenges of their work, they rely less on
+formulas learned in graduate school than on the kind of improvisation
+learned in practice. This unarticulated, largely unexamined process is the
+subject of Schön’s provocatively original book, an effort to show precisely
+how reflection-in-action works and how this vital creativity might be
+fostered in future professionals.
+The Book
+The Illusion of Order
+Schön begins his book by asserting that much of what we think we know
+about professional knowledge and practice is based on a misguided
+understanding of how professions are structured to begin with – a
+phenomenon he refers to as Technical Rationality.
+The basic premise of technical rationality rests on what we might call
+“the illusion of order”. That is to say, the erroneous belief that there exists
+a straight line between the knowledge underpinning a given practice and
+its successful enactment. To show us what he means, Schön turns to Edgar
+Schein (1973) who described three components to professional knowledge:
+1. An underlying discipline or basic science component upon which the
+practice rests or from which it is developed.
+2. An applied science or “engineering” component from which many
+of the day-to-day diagnostic procedures and problem-solutions are
+derived.
+Technical Rationality
+
+62
+1
+Teacher Effectiveness, Development, Growth
+3. A skills and attitudinal component that concerns the actual per­
+formance of services to the client, using the underlying basic and
+applied knowledge.
+For Schön, organising any professional domain in this way represents
+the illusion of order because it relies on an unrealistically neat and
+predictable relationship between one part of the professional structure
+and the next. According to such a construction, anyone preparing to
+enter a profession must first learn the underlying principles governing it,
+then consider their application, before finally graduating to the point of
+enacting that understanding.
+This has been true of our approach to teaching for the longest time,
+where we so often assume that teachers must first “know their stuff” in a
+theoretical sense before arriving at a level of understanding that means
+they’re “ready” for clinical experience. This is akin to making a five-year-
+old complete sixth months’ worth of worksheets on how to ride a bike
+before deeming them “ready” to operate one for the first time.
+Technical rationality also assumes that the progression of professional
+knowledge flows neatly in the opposite direction. As such, when
+someone becomes part of a profession and faces a problem to be solved,
+all they need to do is retrace their steps back through the bread-crumbed
+path of applied understanding and foundational principles governing
+the problem and, “Hey presto!” the solution will present itself. Again, this
+would look something like the five-year-old falling off the bike at the first
+attempt and returning to their worksheets to diagnose what went wrong.
+The assumption is that everything we need to solve the problem can be
+found in the long-established foundations of knowledge that preceded
+us: reminiscent of the villagers from the parable of the river, who know
+how to set up watchtowers and day cares and school systems but have
+fallen into the convenience of relying only on such prior knowledge as the
+presumptive answer to the problem of floating babies.
+Schön argues that this conception of how knowledge passes neatly
+back and forth through practice fails to appreciate a fundamental truth:
+the world is much more complex than that. To illustrate his point, he
+offers a case from the world of medicine (p. 41):
+A physician who recognizes a case of measles can map it onto a
+system of techniques for diagnosis, treatment and prognosis. But a
+unique case falls outside the categories of applied theory; an unstable
+situation slips out from under them. A physician cannot apply
+standard techniques to a case that is not in the books.
+In this example (which we hope you will see as imminently transferable
+to the world of teaching) Schön reveals the reality behind the curtain of
+Hierarchies of
+understanding
+Managing complexity
+
+63
+6   When Thinking and Acting Become One
+technical rationality. For starters, the case doesn’t end with the physician
+giving up on the patient altogether. In the real world the physician would
+never say, “Ah well, the answer isn’t in one of my textbooks so . . . good
+luck kid!” and neither would a teacher in an analogous situation. In the
+real world, a professional would try to find the means of diagnosing the
+problem, not because of technical rationality but despite it. To shine a
+light on what technical rationality has missed, Schön therefore turns to
+the nature of problem solving itself.
+From Problem Solving to Problem Setting
+For Schön, the main limitation of technical rationality is that it has
+very little to say about how real people solve real problems. He draws
+this distinction by arguing that, “From the perspective of Technical
+Rationality, professional practice is a process of problem solving”
+for which “problems of choice or decision are solved through the
+selection, from available means, of the one best suited to established
+ends” (p. 39).
+Since we’ve already seen in the parable of the river that problems don’t
+always present us with “established ends”, problem solving falls short as a
+description for how to deal with such challenges. In language borrowed
+from John Dewey (1938) Schön states that “The situations of practice are
+not problems to be solved but problematic situations characterized by
+uncertainty, disorder and indeterminacy” (p. 16), and since real-world
+problems “do not present themselves to the practitioner as givens” they
+must be “constructed from the materials of problematic situations, which
+are puzzling, troubling and uncertain” (p. 40). In other words, when faced
+with uncertainty and complexity, simply turning to “what is known” in
+order to engage in problem solving will often prove inadequate. Instead,
+Schön offers a more realistic definition of what professionals actually do,
+namely problem setting.
+To illustrate the difference, Schön offers the example of engineers
+setting about the task of building a road. Rather than simply “building a
+road” engineers “deal usually with a complex and ill-defined situation in
+which geographic, topological, financial, economic and political issues
+are all mixed up together”. For Schön, these overlapping concerns cannot
+technically be defined as “a problem”, in much the same way that “what to
+do with babies floating down a river” is not yet “a problem” in the fullest
+sense of the term. Rather, these are problematic situations that first need
+to be set (or problematised) in terms that can be managed and to which
+one can reasonably respond. Schön therefore defines problem setting as
+the process by which “we name the things to which we will attend and
+frame the context in which we will attend to them” (p. 40).
+From Problem
+Solving to Problem
+Setting
+Problem solving vs
+problem setting
+Naming and setting
+problems
+
+64
+1
+Teacher Effectiveness, Development, Growth
+So how might people, be they physicians, engineers, or teachers, move
+from problem solving to problem setting in their own practice? To answer
+this question, Schön introduces us to two fundamentally important
+ideas: knowledge-in-action and reflection-in-action.
+Knowing and Reflecting in Action
+Schön’s argument about the nature of problems and how we meet them is
+closely linked to his ideas about knowledge and action. As we’ve already
+explored, technical rationality would have us believe that knowledge
+precedes action, serving as the logical precursor for the challenges we
+face. For Schön, this is misguided because, “Our knowing is ordinarily
+tacit, implicit in our patterns of action and in our feel for the stuff with
+which we are dealing”. Indeed, he goes on to suggest that knowing and
+doing likely happen all at once: “It seems right to say that our knowing is
+in our action” (p. 49).
+Schön then suggests a logical extension to the idea of knowledge-in-
+action which he introduces in deceptively simple terms. He plainly states
+that, “we sometimes think about what we are doing” (p. 54) and that this
+is why we have found so many ways to describe “thinking on your feet”
+or “keeping your wits about you”. This is the language we turn to when
+knowledge-in-action becomes reflection-in-action.
+Schön offers a variety of reflection-in-action examples, such as
+the tight-rope walker (who knows how to make tiny but life-saving
+adjustments in balance from moment-to-moment); the baseball
+pitcher (who begins to get a “feel” for the ball and how to manipulate
+it within a series of pitches); or the jazz musician (who can take the
+fundamental structure of a tune but improvise their way to ever-more
+creative variations in real time). All such examples show people who are
+displaying both knowledge-in-action and reflection-in-action: an ability
+to think and act (then reflect and adjust and act again) seemingly in
+complete concert, with apparent fluidity, and often in ways that escape
+easy definition – even by those doing the task.
+Actualising Reflection-in-Action
+If knowledge- and reflection-in-action are identifiable in the ways
+described, it follows that there must be specific traits that one might
+hope to emulate. To this end, Schön breaks down features of a reflection-
+in-action approach to professional practice. We’ll explore some of them
+here, with reference to what each might look like in the context of
+teaching.
+Knowing and acting
+at once
+Acting and reflecting
+at once
+
+65
+6   When Thinking and Acting Become One
+Understanding the Nature of Your Own “Problem Setting”
+When considering what it means to “set” a problem, Schön reminds us of
+important questions that effective practitioners tend to ask themselves
+along the way (p. 133):
+
+Q Can I solve the problem I have set?
+
+Q Do I like what I get when I solve this problem?
+
+Q Have I made the situation coherent?
+
+Q Have I made it congruent with my fundamental values and theories?
+
+Q Have I kept inquiry moving?
+The idea of “keeping inquiry moving” in the last of these questions
+essentially means that once a complex situation has been reframed into
+a problem to be solved, that then becomes a new context all its own,
+thus demanding fresh inquiry. A school leader might identify that the
+school’s perception of a dip in reading scores is based on an inaccurate
+premise, only to replace that theory with yet another misguided one. The
+questions Schön offers are a way of checking that the new world you’ve
+created for yourself by setting the problem is in fact the one you want and
+need to be occupying.
+Bringing Past Experiences to Bear on New Situations
+It might seem contradictory, especially given what we have had to say
+about technical rationality up till now, to champion the impact of prior
+knowledge on new problems. Of course, applying received wisdom
+carelessly rarely meets the needs of a novel challenge. What Schön
+argues instead is that (p. 139):
+
+Q Prior experience provides a practitioner with, “a repertoire of
+examples, images, understandings, and actions”.
+
+Q When a practitioner makes sense of a new situation, they “see the
+unfamiliar situation as both similar to and different from the familiar
+one”.
+
+Q The familiar “functions as a precedent or a metaphor . . . for the
+unfamiliar” which means we can “see unfamiliar situations as familiar
+ones”.
+Every experience we have contributes to an ever-growing mental
+model, filled with examples and non-examples which can be “held
+up alongside” new situations to render them more familiar. A highly
+experienced teacher can walk into a classroom that is not their own and
+immediately gain a sense of what’s happening. This is because they have
+the accumulated wisdom of every classroom they’ve ever entered to help
+them make sense of this one.
+New problem, new
+context
+Past experiences
+Building mental
+models
+
+66
+1
+Teacher Effectiveness, Development, Growth
+Running on-the-Spot Experiments
+If technical rationality defines “experimentation” in the classical sense,
+reflection-in-action adopts a more pragmatic approach in which the
+uncertainty of the real world can’t always be controlled as though in
+laboratory conditions. Instead, Schön defines three forms of real-time
+experimentation for reflective practice:
+
+Q Exploratory Experiments is described as “the probing, playful
+activity by which we get a feel for things”. It happens “when action
+is undertaken only to see what follows, without accompanying
+predictions or expectations”. A teacher spends the early weeks of the
+new year getting to know their students and finds ways for them to
+get to know each other. The stakes are low and the main intent is to
+build relationships but there’s much to reflect on from these early
+interactions.
+
+Q Move-Testing Experiments happen when we introduce something new
+into a new situation to see what happens. For Schön, “Any deliberate
+action with an end in mind is, in this sense, an experiment”. Based
+on what they’ve come to know about their students and the working
+dynamic of the classroom in the opening weeks, the same teacher
+tries out a new seating plan before reflecting on the impact it has on
+classroom dynamics.
+
+Q Hypothesis-Testing Experiments involve making predictions about what
+we think will happen in a given circumstance before confirming or
+denying the hypothesis in question based on observable evidence. The
+same teacher who started the new year getting to know students and
+then made a move to put them in a new seating plan is now making
+bets about what approaches to instruction will work best for these
+students in this context given those prior choices.
+Unlike classical hypothesis experimentation (in which the subject
+of the experiment is not to be interfered with for fear of biasing the
+results) reflection-in-action inevitably leads to direct involvement
+because the practitioner is necessarily a part of what’s being observed.
+Indeed, reflection-in-action is perhaps best captured when the
+practitioner displays, and finds themselves a part of, all three forms of
+experimentation at once.
+It’s seen in the teacher who is simultaneously observing classroom
+dynamics in light of what was learned early in the year; determining
+the effectiveness of the seating plan in supporting the students as they
+go about a given task; adjusting instructional practice in real time to
+meet the needs of each new instructional situation; setting and solving
+problems almost as quickly as they can be defined. In other words, what
+we call teaching.
+Running
+experiments of
+which you are a part
+Exploratory
+experiments
+Move-testing
+experiments
+Hypothesis-testing
+experiments
+
+67
+6   When Thinking and Acting Become One
+Conclusions
+Schön’s ideas have proved hugely influential because of the way he
+invites us to rethink our very relationship with the world around us,
+the knowledge we bring to bear on it, and the thoughts and actions we
+engage in – all at once. Once you start paying attention to this reflective
+back-and-forth with the phenomena of daily life it can begin to feel like a
+dance, or, as Schön puts it, “a practitioner’s reflective conversation with a
+situation”.
+In order to conduct such conversations, Schön reminds us that we
+must stay attentive: to ourselves, to the choices we make as practitioners,
+and to the “back-talk” of those situations with which we converse. Schön
+talks of reflection-in-action as requiring a kind of “double vision” in
+which we “must act in accordance with the view [we have] adopted” but
+remain open to the reality that we “can always break it open later, indeed,
+must break it open later in order to make sense of [our] transaction with
+the situation” as we set and frame and change it through our evolving
+practice.
+Every time we bring something to bear on a situation, the situation
+becomes new again and so does our relationship with it, thus making
+it ripe for fresh inquiry. This is what makes complex, rich practices like
+teaching so very rewarding; it’s also why any teacher who tells you that
+they have it licked is either deluded or a liar. Indeed, in a world defined by
+reflective practice, it can truly be said that “the end of all our exploring/
+Will be to arrive where we started/And know the place for the first time”
+(Eliot, 1942).
+Takeaways
+
+Q We have come to see professional practice through a lens of technical
+rationality in which rational problem solving, grounded in underlying
+principles is the way to go.
+
+Q This conception is misguided because real-world problems are
+complex and messy.
+
+Q To meet this complexity, we must move from a problem-solving stance
+(in which it is assumed we know all we need to know to meet what we
+think is up) to a problem-setting stance (in which we first name and
+frame the terms of the thing we are hoping to address).
+
+Q In order to make this shift, Schön offers us reflection-in-action:
+the ability to think about, reflect upon, and make changes to our
+practice in ways that are directly connected to and sometimes
+indistinguishable from that practice.
+
+Q In practical terms, any practitioner can do this by understanding the
+nature of the problems we face and the way we “set” them, bringing
+
+68
+1
+Teacher Effectiveness, Development, Growth
+past experiences to bear on new situations, and running on-the-spot
+experiments to determine whether our hypotheses and actions are
+contributing to our desired aims.
+References
+DEWEY, J. (1938). LOGIC: THE THEORY OF INQUIRY. HOLT.
+ELIOT, T. S. (1942). LITTLE GIDDING. FABER AND FABER.
+MCKINLAY, J. B. (1975). A CASE FOR REFOCUSING UPSTREAM: THE POLITICAL ECONOMY
+OF SICKNESS. IN J. D. ENELOW & J. B. HENDERSON (EDS.), APPLYING BEHAVIORAL SCIENCE TO
+CARDIOVASCULAR RISK (PP. 9–25). AMERICAN HEART ASSOCIATION.
+SCHEIN, E. (1973). PROFESSIONAL EDUCATION. MCGRAW-HILL.
+SCHÖN, D. (1983). THE REFLECTIVE PRACTITIONER. BASIC BOOKS.
+Suggested Readings and Links
+ARGYRIS, C., & SCHÖN, D. (1974). THEORY IN PRACTICE: INCREASING
+PROFESSIONAL EFFECTIVENESS. JOSSEY-BASS PUBLISHERS.
+GIBBS, G. (1988). LEARNING BY DOING: A GUIDE TO TEACHING AND LEARNING
+METHODS. FURTHER EDUCATION UNIT.
+RYLE, G. (1949). THE CONCEPT OF MIND. HUTCHINSON’S UNIVERSITY LIBRARY.
+SHULMAN, L. S. (2004). THE WISDOM OF PRACTICE: VOL. 1: ESSAYS ON TEACHING,
+LEARNING, AND LEARNING TO TEACH. JOSSEY-BASS INC.
+SIMON, H. A., & LAIRD, J. (2019). THE SCIENCES OF THE ARTIFICIAL. MIT.
+VIDEOS
+IN THIS VIDEO,
+DONALD SCHÖN DESCRIBES IN HIS OWN WORDS THE
+ORIGINS OF TECHNICAL RATIONALITY AND THE FUNDAMENTAL PRINCIPLES
+BEHIND REFLECTION-IN-ACTION.
+AVAILABLE VIA WWW.YOUTUBE.COM/WATCH?V=LD9QJCMINMO
+THIS VIDEO SHOWS HOW REFLECTING-IN-ACTION AND
+REFLECTING-ON-ACTION CAN BE USEFUL TOOLS FOR TEACHERS.
+AVAILABLE VIA WWW.YOUTUBE.COM/WATCH?V=X2MFNE91JLK
+WEBSITES
+GETTING STARTED WITH REFLECTIVE PRACTICE:
+THIS RESOURCE
+OFFERS FRAMEWORKS FOR THE EFFECTIVE IMPLEMENTATION OF REFLECTIVE
+PRACTICE IN TEACHING.
+AVAILABLE VIA HTTPS://TINYURL.COM/BHHD7R3N
+REFLECTIVE PRACTICE:
+THIS WEBSITE OFFERS A USEFUL DISTILLATION
+OF TEACHER-FOCUSED REFLECTIVE PRACTICES, INCLUDING A BANK OF
+REFLECTION-IN-ACTION QUESTIONS.
+AVAILABLE VIA HTTPS://TINYURL.COM/3E35ZTR2
+
+2     Curriculum development/Instructional design
+69
+DOI: 10.4324/9781003228165-8
+In Alice’s Adventures in Wonderland,
+1 written by Lewis Carroll and first
+published in 1865, 7-year-old Alice is walking around Wonderland
+aimlessly trying to figure out how to get home when she comes across the
+Cheshire Cat. The following conversation ensues:
+alice:  “Would you tell me, please, which way I ought to go from here?”
+the cheshire cat:  “That depends a good deal on where you want to get to”.
+alice:  “I don’t much care where”.
+the cheshire cat:  “Then it doesn’t much matter which way you go”.
+alice:  “. . . so long as I get SOMEWHERE”.
+the cheshire cat:  “Oh, you’re sure to do that, if only you walk long enough”.
+The Cheshire Cat’s sardonic response to Alice at the end of this exchange
+offers a telling insight into the nature of our intentions, our actions, and
+the results that arise whenever we set out on a journey of discovery. In
+this moment, the Cat suggests to Alice that even her lack of direction will
+result in her getting somewhere; it’s just difficult to say for certain where
+that “somewhere” will be.
+This relationship between intentions and outcomes is perhaps best
+summed up by a phrase often attributed to W. Edwards Deming: “Every
+system is perfectly designed to get the results it gets”. If this is true, the
+question then becomes whether the system in question intended to arrive
+at its results or, like Alice, it ended up “somewhere” by happenstance
+more than design.
+That is a question that has challenged educators for the longest time.
+Answering it can come in forms as simple as developing a set of goals
+for the end of the semester or the year, like getting a good grade or
+evaluation, or it can be as complicated as articulating how best to teach or
+learn something rich and complex in a meaningful way.
+1
+WWW.ADOBE.COM/BE_EN/ACTIVE-USE/PDF/ALICE_IN_WONDERLAND.PDF
+CURRICULUM DEVELOPMENT/
+INSTRUCTIONAL DESIGN
+SECTION 2
+
+70
+2
+Curriculum development/Instructional design
+In the real world, we have different kinds of maps that help us get to
+where we want to go; in education we have curricula to guide us – and
+it is through the designing and enacting of curricula that the intentions
+of education become realised. As such, whatever the aim of learning, a
+crucial factor is the manner in which those intentions are articulated,
+understood, and enacted – such that what is intended to be taught and
+what is eventually learned are closely related.
+In this section, we consider these challenges by asking these questions:
+How do we align our teaching so that what we want students to learn,
+how we teach them, and how we evaluate their learning form a consistent
+whole? How can we then best develop our instruction to achieve what we
+set out to achieve? And, How do we formulate objectives so that we can
+teach effectively, efficiently, and enjoyably?

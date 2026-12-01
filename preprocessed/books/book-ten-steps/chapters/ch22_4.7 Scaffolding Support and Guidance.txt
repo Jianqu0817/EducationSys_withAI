@@ -1,0 +1,99 @@
+Step 1: Design Learning Tasks  79
+Tutor Guidance
+The different types of problem-solving guidance discussed can also be given by
+a teacher. A teacher fulfilling this role is typically called a ‘tutor’ in the context
+of problem-based learning, a ‘coach’ in the context of project-based learning,
+or a ‘workplace supervisor’ in the context of apprenticeship learning. A tutor
+can closely monitor the learner’s problem-solving process and take appropriate
+actions when deemed necessary. For example, in case of an impasse in problem
+solving, the tutor may demonstrate effective problem-solving strategies to the
+learners or, in perceptual domains, point out where the learners should look
+(cf. modeling examples), provide useful rules of thumb, lead learners into the
+next problem-solving phase (cf. process worksheets), or stop them to ensure
+that they successfully complete one phase before entering the next (cf. per-
+formance constraints). A  great advantage of one-on-one tutor guidance is
+that real-time monitoring of the problem-solving process makes it possible to
+notice and follow specific difficulties that learners encounter during problem
+solving. A disadvantage, however, is the amount of manpower involved.
+4.7  Scaffolding Support and Guidance
+Scaffolding is typically seen as providing an optimal level of support and
+guidance and fading of that support and guidance when this is appropriate
+(Reiser, 2004), as in a scaffold that supports the construction of a new build-
+ing and that is slowly taken away as the building nears completion. Initially,
+support and guidance enable a learner to achieve a goal or carry out an
+action that is not achievable without that support and guidance. When the
+learner becomes capable of achieving the desired goal or of carrying out
+the required action, the support and guidance is gradually diminished or
+removed until it is no longer needed. Because irrelevant, ineffective, exces-
+sive, or insufficient support and guidance can hamper the learning process
+(by adding extraneous cognitive load to the learner), it is critical to deter-
+mine the right type and amount of learner support and guidance needed
+and to fade it at the appropriate time and rate. This is similar to Vygotsky’s
+(1978) ‘zone of proximal development’: To optimize learning, learning tasks
+must be challenging and a little beyond reach of the learner, but thanks to
+available guidance and support the learner is able to successfully complete
+the tasks (see also Step 3 on sequencing tasks).
+Scaffolding complex performance does not ‘direct’ learners, as is the case
+when teaching an algorithm, but rather guides them during their work on
+rich learning tasks. Modeling the use of cognitive strategies by thinking
+aloud or by eye-movement modeling examples; providing process work-
+sheets, guiding questions, and checklists; applying performance constraints;
+and giving parts of the solution as is done in several types of learning tasks are
+all examples of such problem-solving support and guidance (see Table 4.6).
+
+80  Step 1: Design Learning Tasks
+There is a strict necessity for scaffolding due to the expertise reversal effect (for
+examples of this effect, see Kalyuga et al., 2003; Kalyuga, Rikers, & Paas,
+2012). Research on expertise reversal indicates that highly effective instruc-
+tional methods for novice learners can lose their effectiveness and even have
+negative effects when used with more experienced learners and vice versa.
+There is overwhelming evidence that unguided conventional tasks force
+novice learners to use weak problem-solving methods such as means-ends
+analysis, where they are recursively searching for means that reduce the dif-
+ference between the current state and a goal state. These weak methods yield
+a very high cognitive load and bear little relation to schema-construction
+processes concerned with learning to recognize problem states and their
+associated solution steps. Thus, for novice learners, learning to carry out
+unguided conventional tasks is different from and incompatible with the
+way they are ‘supposed to be’ carried out, that is, the way that experts carry
+them out. Giving novices proper support and guidance is necessary to allow
+learning to occur (van Merriënboer, Kirschner, & Kester, 2003).
+For more experienced learners, support and guidance may not be nec-
+essary or may even be detrimental to learning because more experienced
+Table 4.6  Scaffolding techniques and type of fading.
+Technique
+Fading
+Modeling cognitive strategies
+by thinking aloud
+First explicate all decision-making,
+problem-solving, and reasoning
+processes in detail, but reduce the
+level of detail as learners acquire
+more expertise.
+Modeling cognitive strategies
+by eye-movement modeling
+examples
+First give video examples with dynamic
+information showing the eye-
+movement patterns of experts, but
+remove the eye-tracking information
+in a later stage.
+Providing process worksheets,
+guiding questions, or
+checklists
+Slowly reduce the amount of (sub)
+phases, questions, and rules-of thumb
+that are given to the learner.
+Applying performance
+constraints
+First block all learner actions not
+necessary to reach a solution, and
+continuously make more and more
+actions available to the learner.
+Examples or parts of the
+solution
+Work from case studies or fully worked
+examples, via completion assignments,
+towards conventional tasks. This
+fading guidance is also known as the
+‘completion strategy.’

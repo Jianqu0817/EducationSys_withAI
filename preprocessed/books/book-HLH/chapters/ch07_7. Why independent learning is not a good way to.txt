@@ -1,0 +1,433 @@
+65
+7    INDEPENDENT LEARNERS
+7
+WHY INDEPENDENT
+LEARNING IS NOT A GOOD
+WAY TO BECOME AN
+INDEPENDENT LEARNER
+SELF REGULATION
+
+66
+II
+PREREQUISITES FOR LEARNING
+PAPER
+
+“A social cognitive view of self-regulated academic
+learning”1
+WHY INDEPENDENT
+LEARNING IS NOT A GOOD
+WAY TO BECOME AN
+INDEPENDENT LEARNER
+7
+QUOTE
+“Student’s self-efficacy perceptions depend in part on each of four
+other types of personal influence, students’ knowledge, metacogni-
+tive processes, goals, and affect”.
+Why you should read this article
+When we think of a “self-regulated person”, we imagine a highly
+confident individual planning their day meticulously and executing
+every task like a machine. This person’s motivational energy is often
+imagined as an internal force: they are “driven” in some way by some
+interior engine that propels them towards success. Motivational posters
+and inspirational quotes put forward the idea that if you “look inside
+and just believe in yourself” then anything is possible, but what about
+the importance of external factors on motivation, achievement, and the
+ability to self-regulate? We all want students to be self-regulated people
+who are able to regulate their own learning. But what can teachers
+actually do about it?
+In this article, Zimmerman’s social cognitive approach to self-
+regulation is significant because he moves the debate away from such
+theoretical approaches that view self-regulation as an internal state that
+is personally discovered, to one that is strongly influenced by external
+factors such as environmental conditions, teacher instruction and
+modelling and peer/parental influence.
+SELF-REGULATION
+Ability to manage
+one’s emotions and
+behaviour
+1
+
+ZIMMERMAN, B. J. (1989). A SOCIAL COGNITIVE VIEW OF SELF-REGULATED ACADEMIC LEARNING.
+JOURNAL OF EDUCATIONAL PSYCHOLOGY, 81, 329–339.
+
+67
+7    INDEPENDENT LEARNERS
+What does that mean specifically? Well, Zimmerman offers a model
+of self-regulation that has a symbiotic relationship between three key
+factors: personal, behavioural, and environmental. These three elements
+form what he calls a “triadic reciprocality” in which they work together to
+affect students’ self-regulatory states. He builds upon the work of Alfred
+Bandura (1986, p. 454) who noted that how students perform is a product
+of exterior forces just as much as interior ones: “Behavior is, therefore, a
+product of both self-generated and external sources of influence”.
+SELF-REGULATED LEARNING STRATEGIES are
+actions and processes directed at acquiring information or skill
+that involve agency, purpose, and instrumentality perceptions
+by learners. They include such methods as organizing and
+transforming information, self-consequating, seeking information,
+and rehearsing or using memory aids”.
+SELF-REGULATED
+LEARNING
+Triadic reciprocality
+Why is this important? Well one of the most common aims in
+education is to create so called independent learners, however allowing
+students to work independently is paradoxically probably a bad way to
+achieve this end. The widely held constructivist view that students need
+minimal guidance and that instructors should be seen and not heard
+(first vocally aired by Jerome Bruner in 1961) is probably not the most
+effective way of affecting student self-regulation (at least not in the
+long run). Rather, providing clear instruction and explicit modelling of
+solutions and strategies and changing environmental conditions can
+have a dramatic impact on student achievement (Kirschner, Sweller, &
+Clark, 2006; Rosenshine, 2012).
+A key facet of self-regulation is what Bandura (1982) called “self-
+efficacy” which is related to two key elements; the knowledge and use of
+specific learning strategies and self-monitoring of performance.
+SELF-EFFICACY is an individual’s belief in his or her innate
+ability to achieve goals. In Bandura’s words it’s a personal
+judgement of “how well one can execute courses of action
+required to deal with prospective situations”. In other words, it’s
+whether you think that you can do what is asked of you.
+SELF-EFFICACY
+It is important to note that self-efficacy is not a general skill but rather
+is something very much domain specific. For example, a student may
+have high self-efficacy in history but low self-efficacy in mathematics. It
+may be the case that their subject knowledge of history means they can
+
+68
+II
+PREREQUISITES FOR LEARNING
+break down bigger tasks into smaller, more achievable ones and will have
+good internal models of what success looks like in that subject, whereas
+their lack of mathematical knowledge means they don’t even know
+where to start.
+A big question facing all educators is how exactly do you create more
+self-regulated learners? Zimmerman’s paper is significant because he
+emphasises the importance of wider socialising agents on this process
+such as teachers, parents and peers. He also offers a useful table of 14 self-
+regulated learning strategies that were highly correlated with student
+academic success such as goal-setting, environmental structuring and
+seeking social assistance.
+Original abstract of the article
+Researchers interested in academic self-regulated learning have
+begun to study processes that students use to initiate and direct their
+efforts to acquire knowledge and skill. The social cognitive conception of
+self-regulated learning presented here involves a triadic analysis
+of component processes and an assumption of reciprocal causality
+among personal, behavioural, and environmental triadic influences.
+This theoretical account also posits a central role for the construct of
+academic self-efficacy beliefs and three self-regulatory processes: self-
+observation, self-judgement, and self-reactions. Research support for
+this social cognitive formulation is discussed, as is its usefulness for
+improving student learning and academic achievement.
+The article
+Zimmerman defines self-regulated learning as “the degree to which
+students are metacognitively, motivationally, and behaviorally active
+participants in their own learning processes” (p. 337). A vital element
+here is that students have knowledge of specific knowledge, skills,
+and strategies to achieve specific outcomes whereby self-efficacy – the
+perceptions one has about one’s ability to organise and execute skills to
+achieve those outcomes – plays an important role.
+“METACOGNITION” means cognition about cognition, or to
+put it more simply; thinking about thinking. If a student realises
+that they are not learning in an optimum way and change their
+practice by adopting more productive strategies, then they are
+thinking metacognitively.
+METACOGNITION
+Awareness and
+understanding of
+one’s own thought
+processes
+
+69
+7    INDEPENDENT LEARNERS
+Now there is a lot of “self” going here and a lot of this might sound
+like everything is going on solely within the head of the student, but
+Zimmerman offers the following model (see Figure 7.1) based on the work
+of Bandura (1986) as a way of showing that many exterior forces also
+affect the learner:
+FIGURE 7.1
+A TRIADIC
+ANALYSIS OF
+SELF-REGULATED
+FUNCTIONING
+Students with high self-efficacy have two specific characteristics. First,
+they have more effective learning strategies (Kurtz & Borkowski, 1984)
+and second, they have better self-monitoring of their learning outcomes
+(Diener & Dweck, 1978; Kuhl, 1985; Pearl, Bryan, & Herzog, 1983) than
+students displaying low self-efficacy. In other words, student self-efficacy
+is directly related to what students know they can do in a particular area
+to modify their behaviour. However, when an instructor models how to
+solve problems explicitly, this can also greatly affect student self-efficacy.
+Schunk (1981) found that an adult modelling mathematics problem
+solving to fourth graders resulted in significantly higher self-efficacy (and
+better division accuracy) than comparable fourth graders in a control
+group where here was no modelling.
+An important point to make is that self-regulated learning is not
+an absolute state but is highly variable in time and dependent on
+context (Thoresen & Mahoney, 1974) and so the idea that you can teach
+generic independent learning skills that will transfer to a wide range of
+situations is highly problematic. A key element in whether a student
+is self-regulated or not will be the level of subject knowledge they will
+have in that particular domain. For example, a student with an extensive
+knowledge of “Macbeth” and the broader social and historical context
+around the play will easily be able to identify a set of revision tasks that
+will consolidate their knowledge and understanding. Furthermore, they
+will be able to quickly identify what they don’t know and try to relate
+any new knowledge to what they already know. As Zimmerman writes,
+“students’ general knowledge of mathematics will contribute to their
+ability to divide the week’s assignment into manageable daily tasks”
+(p. 332).
+Skills are domain
+specific
+
+70
+II
+PREREQUISITES FOR LEARNING
+Furthermore, self-regulation has a lot to do with effective planning
+and a lot of the metacognitive decision making that students make
+will depend on their goals. One way of achieving this is to set
+intermediate goals with very specific actions in time and difficulty
+level (Bandura, 1982). Without any specificity, long-term goals rarely
+work as they learner  has nothing to “grip onto” as it were. This is why
+the often given advice of “do your best” has little effect on motivation
+or learning (Locke, Shaw, Saari, & Latham, 1981) which again
+underlines the fact that many attempts to motivate students are of
+little use.
+So what are the environmental factors that can influence student
+self-regulation? Zimmerman gives special mention to five factors:
+modelling, verbal persuasion, direct assistance from teachers, and finally
+the structure of the learning context. Modelling can be particularly
+effective with low achieving learners as Bandura (1986) points out:
+“effective coping strategies can boost the self-efficacy of individuals who
+have undergone many experiences confirming their inefficacy” (p. 400).
+If learners identify with the coping strategy, that is to say if they feel it
+looks like them trying to solve the problem, then they are far more likely
+to benefit. For example, showing students an errorless mastery model
+is far less effective than showing them a coping model requiring high
+concentration, persistence, and increased effort (Schunk, Hanson, &
+Cox, 1987). Additionally, students experiencing verbal persuasion during
+a task have been shown to have increased self-efficacy (Zimmerman &
+Rocha, 1984).
+Conclusions/implications of the work for educational
+practice
+So instead of thinking about self-regulation as a purely internal
+process, we can think about the behavioural and social experiences
+that affect student self-regulation. Why is this important and what
+exactly are the strategies students can use? Well first, it means that
+teachers can actually help students to better self-regulate through
+modelling, verbal persuasion, and explicitly teaching specific strategies
+and second, this paper has a very useful table (see Table 7.1) of 14
+self-reported strategies that high school students use. Interestingly,
+these were very similar to strategies that had been studied in
+laboratory research (Zimmerman & Martinez-Pons, 1988); 13 out of
+14 of these strategies discriminated between student achievement
+on higher and lower tracks and were also highly correlated with
+teacher predictions of student self-regulation during class and
+subsequent test scores.
+Goal-setting should
+be specific in time,
+action, and difficulty
+MODELLING
+Demonstrating and
+explaining specific
+strategies
+
+71
+7    INDEPENDENT LEARNERS
+TABLE 7.1 
+SELF-
+REGULATED
+LEARNING
+STRATEGIES
+(ADAPTED
+FROM EFFENEY,
+CARROLL, &
+BARR, 2013).
+Categories/
+Strategies
+Definitions: Statements indicating …
+1
+Self-evaluating
+student-initiated evaluations of the quality or progress of their
+work; e.g. “I check over my work to make sure I did it right”.
+ 2
+Organising and
+transforming
+student-initiated overt or covert rearrangement of instructional
+materials to improve learning; e.g. “I make an outline before I
+write my paper”.
+ 3
+Goal-setting and
+planning
+students’ setting of educational goals or subgoals and planning
+for sequencing, timing, and completing activities related to those
+goals; e.g. “First, I start studying two weeks before exams, and I
+pace myself”.
+4
+Seeking
+information
+student-initiated efforts to secure further task information from
+non-social sources when undertaking an assignment; e.g. “Before
+beginning to write the paper, I go to the library to get as much
+information as possible concerning the topic”.
+ 5
+Keeping records
+and monitoring
+student-initiated efforts to record events or results; e.g. “I took
+notes of the class discussions”; “I kept a list of the words I got
+wrong”.
+ 6
+Environmental
+structuring
+student-initiated efforts to select or arrange the physical setting
+to make learning easier; e.g. “I isolate myself from anything that
+distracts me”; “I turned off the radio so I can concentrate on
+what I am doing”.
+ 7
+Self-consequating
+student arrangement or imagination of rewards or punishment
+for success or failure; e.g. “If I do well on a test, I treat myself to a
+movie”.
+ 8
+Rehearsing and
+memorising
+student-initiated efforts to memorise material by overt or covert
+practice; e.g. “In preparing for a math test, I keep writing the
+formula down until I remember it”.
+ 9 -11
+Seeking social
+assistance
+student-initiated efforts to solicit help from peers (9), teachers
+(10), and adults (11); e.g. “If I have problems with math
+assignments, I ask a friend to help”.
+12 -14
+Reviewing
+records
+student-initiated efforts to reread notes (12), tests (13), or
+textbooks (14) to prepare for class or further testing; e.g. “When
+preparing for a test, I review my notes”.
+15
+Other
+learning behaviour that is initiated by other persons such as
+teachers or parents, and all unclear verbal responses; e.g. “I just do
+what the teacher says”.
+How to use the work in your teaching
+One way to approach student self-regulation is to “reverse-engineer”
+what successful self-regulation looks like. Explicitly teaching these above
+strategies to students and asking them to think about them on three
+
+72
+II
+PREREQUISITES FOR LEARNING
+levels: their own beliefs, their actual behaviour, and their environment
+will help them to feel they have more control over their own progress.
+First, ask students to read through Zimmerman’s 14 self-regulated
+learning strategies and ask them to rate themselves on a scale of 1 to 10
+on how effectively they use each strategy in their own practice. In doing
+this, you are encouraging students to think metacognitively about their
+own learning. Second, ask them to apply these strategies to a specific
+domain of a particular subject in which they could improve.
+Finally, self-regulation is not a state which learners achieve just
+by working on their own. When students are novices (and almost all
+students are novices) it can be counterproductive to think students
+can regulate their own learning. By modelling successful solutions
+to problems and giving clear guidance and persuasion at the outset,
+teachers can have a big impact on student self-efficacy. By presenting
+material in such a way that students feel “OK, I can do this” you are
+helping them on the way to becoming a self-regulated learner.
+Takeaways
+■
+■Self-regulated learning is not just an internal process but rather a com-
+bination of personal, behavioural, and environmental factors.
+■
+■Independent learning is probably a bad way for a novice to become an
+independent learner.
+■
+■Telling learners to “do your best” is not effective. Long-term goals
+should be broken down into intermediate goals and most importantly,
+they should be specific.
+■
+■Teacher modelling and verbal persuasion can have a big impact on
+student self-efficacy.
+■
+■Students who know more in a particular domain are better able to
+think metacognitively about their learning in that domain.
+■
+■Make sure that learners have the knowledge and skills necessary for
+self-regulating their learning.
+References
+BANDURA, A. (1982). SELF-EFFICACY MECHANISM IN HUMAN AGENCY. AMERICAN PSYCHOLOGIST,
+37, 122–147.
+BANDURA, A. (1986). SOCIAL FOUNDATIONS OF THOUGHT AND ACTION: A SOCIAL COGNITIVE THEORY.
+ENGLEWOOD CLIFFS, NJ: PRENTICE-HALL.
+BRUNER, J. S. (1961). THE ART OF DISCOVERY. HARVARD EDUCATIONAL REVIEW, 31, 21–32.
+DIENER, C. L., & DWECK, C. S. (1978). AN ANALYSIS OF LEARNED HELPLESSNESS: CONTINUOUS
+CHANGES IN PERFORMANCE STRATEGY AND ACHIEVEMENT COGNITIONS FOLLOWING FAILURE.
+JOURNAL OF PERSONALITY AND SOCIAL PSYCHOLOGY, 36, 451–462.
+EFFENEY, G., CARROLL, A., & BAHR, N. (2013). SELF-REGULATED LEARNING: KEY STRATEGIES
+AND THEIR SOURCES IN A SAMPLE OF ADOLESCENT MALES1. AUSTRALIAN JOURNAL OF EDUCATIONAL
+AND DEVELOPMENTAL PSYCHOLOGY, 13, 58E74.
+Learners are
+usually novices and
+should be taught
+accordingly (see
+Chapter 1)
+
+73
+7    INDEPENDENT LEARNERS
+KIRSCHNER, P. A., SWELLER, J., & CLARK, R. E. (2006). WHY MINIMAL GUIDANCE DURING
+INSTRUCTION DOES NOT WORK: AN ANALYSIS OF THE FAILURE OF CONSTRUCTIVIST, DISCOVERY,
+PROBLEM-BASED, EXPERIENTIAL, AND INQUIRY-BASED TEACHING. EDUCATIONAL PSYCHOLOGIST,
+46(2), 75–86. 10.1207/S15326985EP4102_1 (OPEN ACCESS).
+KUHL, J. (1985). VOLITIONAL MEDIATORS OF COGNITIVE-BEHAVIOR CONSISTENCY: SELF-
+REGULATORY PROCESSES AND ACTION VERSUS STATE ORIENTATION. IN J. KUHLV AND
+J. BEXKMAN (EDS.), ACTION CONTROL (PP. 101–128). NEW YORK, NY: SPRINGER.
+KURTZ, B. E., & BORKOWSKI, J. G. (1984). CHILDREN’S METACOGNITION: EXPLORING
+RELATIONS AMONG KNOWLEDGE, PROCESS, AND MOTIVATIONAL VARIABLES. JOURNAL OF
+EXPERIMENTAL CHILD PSYCHOLOGY, 37, 335–354.
+LOCKE, E. A., SHAW, K. N., SAARI, L. M., & LATHAM, G. P. (1981). GOAL SETTING AND TASK
+PERFORMANCE: 1969–1980. PSYCHOLOGICAL BULLETIN, 90, 125–152.
+PEARL, R., BRYAN, T., & HERZOG, A. (1983). LEARNING DISABLED CHILDREN’S STRATEGY
+ANALYSES UNDER HIGH AND LOW SUCCESS CONDITIONS. LEARNING DISABILITY QUARTERLY, 6,
+67–74.
+ROSENSHINE, B. (2012). PRINCIPLES OF INSTRUCTION: RESEARCH-BASED STRATEGIES THAT ALL
+TEACHERS SHOULD KNOW. AMERICAN EDUCATOR, 36(1), 12–19. AVAILABLE FROM WWW.AFT.ORG/
+SITES/DEFAULT/FILES/PERIODICALS/ROSENSHINE.PDF.
+SCHUNK, D. H. (1981). MODELING AND ATTRIBUTION EFFECTS ON CHILDREN’S DEVELOPMENT:
+A SELF-EFFICACY ANALYSIS. JOURNAL OF EDUCATIONAL PSYCHOLOGY. 75, 93–105.
+SCHUNK, D. H., HANSON, A. R., & COX, P. D. (1987). STRATEGY SELF-VERBALIZATION DURING
+REMEDIAL LISTENING COMPREHENSION INSTRUCTION. JOURNAL OF EDUCATIONAL PSYCHOLOGY, 53,
+54–61.
+THORESEN, C. E., & MAHONEY, M. J. (1974). BEHAVIORAL SELF-CONTROL. NEW YORK, NY: HOLT,
+RINEHART & WINSTON.
+ZIMMERMAN, B. J. (1989). A SOCIAL COGNITIVE VIEW OF SELF-REGULATED ACADEMIC
+LEARNING. JOURNAL OF EDUCATIONAL PSYCHOLOGY, 81, 329–339. AVAILABLE FROM HTTPS://PDFS.
+SEMANTICSCHOLAR.ORG/E1FF/53E710437E009F06BC264B093A2BA9523879.PDF.
+ZIMMERMAN, B. J., & MARTINEZ-PONS, M. (1988). CONSTRUCT VALIDATION OF A STRATEGY
+MODEL OF STUDENT SELF-REGULATED LEARNING. JOURNAL OF EDUCATIONAL PSYCHOLOGY, 80,
+284–290.
+ZIMMERMAN, B. J., & ROCHA, J. (1984). INFLUENCE OF A MODEL'S VERBAL DESCRIPTION OF
+TOY INTERACTIONS ON KINDERGARTEN CHILDREN’S ASSOCIATIVE LEARNING. JOURNAL OF
+APPLIED DEVELOPMENTAL PSYCHOLOGY, 5, 281–291.
+Suggested readings and links
+BARRY ZIMMERMAN: LEARNING AND THE ADOLESCENT MIND.
+CONCISE OVERVIEW OF ZIMMERMAN’S WORK.
+AVAILABLE FROM HTTP://LEARNINGANDTHEADOLESCENTMIND.ORG/
+PEOPLE_04.HTML.
+BARRY J. ZIMMERMAN, AN EDUCATOR WITH PASSION FOR
+DEVELOPING SELF-REGULATION OF LEARNING THROUGH
+SOCIAL LEARNING. PAPER PRESENTED AT AERA.
+AVAILABLE FROM HTTPS://FILES.ERIC.ED.GOV/FULLTEXT/ED518491.PDF.
+BANDURA, A. (1986). SOCIAL FOUNDATIONS OF THOUGHT AND ACTION: A SOCIAL
+COGNITIVE THEORY. ENGLEWOOD CLIFFS, NJ: PRENTICE HALL.
+BROWN, A.L. (1978). KNOWING WHEN, WHERE, AND HOW TO REMEMBER:
+A PROBLEM OF METACOGNITION. IN R. GLASER (ED.), ADVANCES IN
+INSTRUCTIONAL PSYCHOLOGY (VOL. 7, PP. 55–111). NEW YORK, NY: ACADEMIC
+PRESS.
+BUTLER, D. L., & WINNE, P. H. (1995). FEEDBACK AND SELF-REGULATED
+LEARNING: A THEORETICAL SYNTHESIS. REVIEW OF EDUCATIONAL RESEARCH,
+65(3), 245–281.
+FLAVELL, J. H. (1979) METACOGNITION AND COGNITIVE MONITORING:
+A NEW AREA OF COGNITIVE-DEVELOPMENTAL INQUIRY. AMERICAN
+PSYCHOLOGIST, 34, 906–911.

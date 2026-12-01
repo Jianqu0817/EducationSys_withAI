@@ -1,0 +1,264 @@
+Step 7: Design Procedural Information  201
+10.1 
+Providing Just-In-Time Information
+Displays
+Learners need procedural information to carry out the recurrent aspects
+of learning tasks. Just-in-time (JIT) information displays specify how to carry
+out those tasks at a level of detail that can be immediately understood by
+all learners (Kester, Kirschner, & van Merriënboer, 2006). It is often called
+‘how-to instruction,’ ‘rule-based instruction,’ or ‘step-by-step instruction’
+and is usually either presented by an instructor or made available in the form
+of manuals, (online) help systems, job aids, quick reference guides, help-apps
+on tablets and/or smartphones, and so forth. Because the procedural infor-
+mation is identical for many, if not all, learning tasks that invoke the same
+recurrent constituent skills, it is typically provided by the first learning task
+for which the recurrent aspect is relevant. For subsequent learning tasks, it is
+diminished as learners gain more expertise and no longer need the help (this
+principle is called fading).
+JIT information combines two things: rules and how to use them.
+First, it concerns the cognitive rules that allow one to carry out particu-
+lar recurrent aspects of performance in a correct, algorithmic fashion.
+The analysis of those rules, or of procedures that combine those rules,
+is discussed in Chapter 11 (Step 8: Analyze cognitive rules). Second, it
+concerns those things that the learner should know in order to be able
+to correctly apply those rules (i.e., prerequisite knowledge). The analysis
+of those prerequisite knowledge elements, such as facts, concepts, plans,
+and principles, is discussed in Chapter  12 (Step 9: Analyze prerequi-
+site knowledge). Clearly, there is a unidirectional relationship between
+cognitive rules and prerequisite knowledge: Prerequisite knowledge is
+preconditional to correct use of the cognitive rules, but not the other
+way round.
+Both rules and prerequisite knowledge are best presented during prac-
+tice, precisely when they are needed by the learner. When learning to play
+golf and making your first drives on the driving range, your instructor will
+probably tell you how to hold your club (a rule), what a ‘club’ is (a concept
+prerequisite to the use of the rule), how to take your stance (a rule), how to
+swing the club and follow through with your swing (a rule), and what ‘fol-
+lowing through’ is (a concept prerequisite to the use of the rule). Although
+it is possible to present all of this information beforehand in a classroom
+lesson or in a textbook, it makes more sense and is more effective to present
+it exactly when it is needed, because its activation in working memory dur-
+ing task performance helps learners construct appropriate cognitive rules
+in their long-term memory—a basic learning process that is known as rule
+formation (see Box 10.1).
+
+202  Step 7: Design Procedural Information
+Box 10.1  Rule Formation and Procedural
+Information
+Well-designed procedural information enables learners to perform,
+and learn to perform, the recurrent aspects of learning tasks. The pres-
+entation of procedural information should simplify embedding it in
+cognitive rules that directly steer behavior, that is, evoke particular
+actions under particular conditions. Together with strengthening (see
+Box 13.1), rule formation is the major process responsible for schema
+or rule automation. John R. Anderson’s Adaptive Control of Thought
+(ACT-R) theory is one of the most comprehensive theories describ-
+ing the learning processes responsible for the formation of cognitive
+rules.
+Weak Methods
+In the early stages of learning a complex skill, the learner may receive
+information about the skill by reading textbooks, listening to lectures,
+studying examples, and so on. The general idea is that this infor-
+mation may be encoded in declarative memory and be interpreted
+by weak methods in order to generate behavior. Weak methods are
+problem-solving strategies that are independent of the particular
+problem; they are generally applicable and include methods such as
+means-ends analysis, forward-chaining search, subgoaling, hill climb-
+ing, analogy, trial-and-error, and so forth. According to ACT-R, weak
+methods are innate and can be used to solve problems in any domain.
+However, this process is very slow, takes up many cognitive resources,
+and is prone to errors. Learning, on the one hand, involves the con-
+struction of cognitive schemas by means of induction (see Box 4.1)
+and elaboration (see Box 7.1), which makes performance much more
+efficient and effective because acquired cognitive strategies and men-
+tal models may be interpreted to guide the problem-solving process.
+On the other hand, it also involves the formation of rules that even-
+tually directly steer behavior—without the need for interpretation.
+This process often starts by following how-to instructions, watch-
+ing demonstrations, and/or studying worked-out examples, after
+which cognitive rules are further refined in a process of production
+compilation.
+Production Compilation
+Production compilation creates new, task-specific cognitive rules by
+combining more general rules and eliminating conditions, in such a
+
+Step 7: Design Procedural Information  203
+way that one rule never has more than one retrieval from declarative
+memory. Taatgen and Lee (2003) provide an example where there
+are three rules (also called ‘productions’—that is why this process
+is called production compilation) for computing the sum of three
+numbers:
+Rule 1:
+IF
+The goal is to add three numbers
+THEN
+Send a retrieval request to declarative memory for the sum of
+the first two numbers
+Rule 2:
+IF
+The goal is to add three numbers AND the sum of the first two
+numbers is retrieved
+THEN
+Send a retrieval request to declarative memory for the sum that
+has just been retrieved and the third number
+Rule 3:
+IF
+The goal is to add three numbers AND the sum of the first two
+and the third number is retrieved
+THEN
+The answer is the retrieved sum
+In production compilation, new rules are learned by specializing and
+combining rules that fire in sequence while maintaining the con-
+straint of performing only one retrieval from declarative memory. This
+is accomplished by eliminating the retrieval request in the first rule
+and the retrieval condition in the second rule. Suppose that the three
+numbers that are being added by the learner are 1, 2, and 3. This would
+first produce two new rules, a combination of Rules 1 and 2 and a
+combination of Rules 2 and 3:
+
+204  Step 7: Design Procedural Information
+Rule 1&2:
+IF
+The goal is to add 1, 2, and a third number
+THEN
+Send a retrieval request to declarative memory for the sum of 3
+and the third number
+Rule 2&3:
+IF
+The goal is to add three numbers and the third number is 3, AND
+the sum of the first two numbers is retrieved and is equal to 3
+THEN
+The answer is 6
+With more practice, each of these two rules can be combined with one of
+the original three rules to form a new rule that combines all three rules:
+Rule 1&2&3:
+IF
+The goal is to add 1, 2, and 3
+THEN
+The answer is 6
+Compared with the original three rules, the new rule is highly task-
+specific—it will only work for the numbers 1, 2, and 3. With produc-
+tion compilation, people learn new rules only if the new rules are
+more specific than the rules they already possess. Thus, they will learn
+new, task-specific rules only for situations that frequently occur (as is
+typical for recurrent constituent skills!). For example, people probably
+learn the rule that allows them to automatically answer the question
+what the sum of 1, 2, and 3 is, but not the rule that allows them to
+automatically answer the question what the sum of 5, 9, and 7 is.
+Further Reading
+Anderson, J. R. (2007). How can the human mind occur in the physical
+universe? Oxford, UK: Oxford University Press.
+Taatgen, N. A., & Lee, F. J. (2003). Production compilation: A simple mech-
+anism to model complex skill acquisition. Human Factors, 45, 61–76.
+
+Step 7: Design Procedural Information  205
+Partitioning Procedural Information in Small Units
+JIT information has a modular structure and is organized in small displays
+where each display corresponds with one rule or one procedure for reach-
+ing a meaningful goal. The displays are clearly separated from each other
+according to a principle called closure, which indicates that the displays are
+clearly distinct from each other and self-contained (i.e., they can be fully
+understood without consulting additional information sources). Organiza-
+tion of the information in small units is essential, because only by present-
+ing relatively small amounts of new information can we prevent cognitive
+overload when learners are simultaneously working on the learning tasks
+and processing the how-to instructions.
+Figure 10.1 provides a familiar example of a JIT information display pre-
+sented on a computer screen. The display is clearly oriented towards one
+goal, namely, ‘changing the page orientation of a document’ between por-
+trait and landscape. It provides the procedure for reaching this goal, and each
+Figure 10.1 
+Example of a JIT information display presenting the procedure
+for changing document orientation (based on OpenOffice.org
+Writer).
+
+206  Step 7: Design Procedural Information
+instruction corresponds with one procedural step. Some steps may require
+prerequisite knowledge, such as knowledge of the concepts ‘page style,’ ‘por-
+trait,’ and ‘landscape.’ In the example, these are hot, clickable words on a
+computer screen with a different color (here gray-toned and underlined)
+than the main text and linked to certain concept-specific or action-specific
+information (hyperlinks). The box in Figure 10.1 shows the concept defini-
+tion that appears if the learner or user clicks the link ‘Page Style.’ Clicking
+the other links will yield similar concept definitions. Finally, this example
+shows that some goals may refer to lower-level sub goals with their own
+procedures: for instance, applying the page style to a single page or applying
+the page style to all subsequent pages.
+Formulating JIT Information
+The most important requirement for formulating JIT information is that
+each rule or procedural step is specified at the entry level of the learners. Ide-
+ally, even the lowest-level ability learners must be able to apply the presented
+rules, or carry out the presented actions, without making errors—under
+the very important assumption that they already possess the prerequisite
+knowledge. This requirement is directly related to the main distinguish-
+ing characteristic between a systematic approach to problem solving (SAP)
+and a procedure: In a SAP, success is not guaranteed, because the phases
+merely guide the learner through a heuristic problem-solving process, but in
+a procedure success is guaranteed because the steps provide an algorithmic
+description of how to reach the goal (Note: It is always possible to apply a
+rule or carry out an action incorrectly and have the procedure fail). Because
+each step or rule is formulated at a level that it is directly understandable for
+each learner, no particular reference has to be made during the presenta-
+tion to related knowledge structures in long-term memory. Elaboration is
+important for reaching an understanding of supportive information, but it
+is superfluous if the given information is immediately comprehensible, as
+should be the case for procedural information.
+It is important to use an action-oriented writing style for JIT informa-
+tion displays, which entails using the active voice, writing in short sen-
+tences, and not spelling everything out. If a procedure is long and/or has
+many different branches, it is often better presented graphically. Moreover,
+when procedures specify the operation of complex machinery, it may be
+helpful to depict physical models of those devices in exploded views or
+via other graphical representations. The analysis of tools and objects into
+physical models will be briefly discussed in Section 12.1. There are many
+more guidelines for micro-level message design and technical writing that
+will not be discussed in this book (see, e.g., Alred, Brusaw, & Oliu, 2012;
+Carroll, 2003).
+
+Step 7: Design Procedural Information  207
+Preventing Split Attention
+When making use of JIT information, learners must divide their attention
+between the learning task that they are working on and the JIT information
+presented so as to specify how to perform the recurrent aspects of the task.
+In this situation, learners must continuously switch their attention between
+the JIT information and the learning task to mentally integrate the two. This
+continuous switching between mental activities (i.e., carrying out the task
+and processing the JIT information) may increase extraneous cognitive load
+(see Box 2.1) and hamper learning. Compare this with trying to hit a golf
+ball while, at the same time, the golf pro is giving you all types of pointers
+on your stance, your grip, the angle of your arms, and so forth. This split-
+attention effect has been well documented in the literature (for a review, see
+Ginns, 2006). To prevent the split-attention effect, it is of utmost importance
+to fully integrate the JIT information into the task environment and to
+replace multiple information sources with a single, integrated information
+source. This physical integration removes the need for mental integration,
+reduces extraneous cognitive load, and has positive effects on learning.
+Figure 10.2 provides an example of a task environment in which students
+learn to troubleshoot electrical circuits with the aid of a computer simula-
+tion. In the upper figure, the diagram of the electrical circuit on the left side
+of the screen is separated from the JIT information on the right side, caus-
+ing split attention because the learner must constantly move back and forth
+between the circuit and its components on the left-hand side of the screen
+and the information about the components on the right. In the lower figure,
+the exact same JIT information is fully integrated into the diagram of the
+electrical circuit such that the learner does not have to split his/her atten-
+tion between a component in the circuit and the information about that
+component. The integrated format has been shown to have positive effects
+on learning (Kester, Kirschner, & van Merriënboer, 2004, 2005).
+A special type of split attention occurs with paper-based or mobile
+device-based manuals (or checklists, quick reference guides, etc.) containing
+procedural information that relates to a real-life task environment. In such
+a situation, it may be impossible to integrate the information in the task
+environment. For instance, if a medical student is diagnosing a patient or if
+a process operator is starting up a distiller, the relevant procedural informa-
+tion cannot be integrated into the task environment. One option to prevent
+learners from having to divide their attention between the task environ-
+ment and the procedural information here is to include representations of
+the task environment in the manual. For instance, if the task environment
+is a computer-based environment, then you can include screen-captures in
+the manual, and if the task environment is an operating task for a particular
+machine, then you can include pictures of the relevant parts of the machine
+
+Figure 10.2 
+An electrical circuit with nonintegrated JIT information (above)
+and integrated JIT information (below).

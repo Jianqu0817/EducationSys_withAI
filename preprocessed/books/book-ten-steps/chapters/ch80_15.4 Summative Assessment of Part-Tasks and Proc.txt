@@ -1,0 +1,156 @@
+Programs of Assessment  305
+nics, thermodynamics, energetics, and material sciences is taught because it
+helps students work on their engineering problems (i.e., the learning tasks),
+a progress test would include questions or items from all of these different
+domains.
+The progress test is then periodically given to all students in the cur-
+riculum regardless of their year of training. For instance, in a four-year cur-
+riculum, the test could be given four times per year to all students, meaning
+that each student would have to make the test 16 times. For each assessment,
+all students receive an identical test; thus, a first-year student is doing pre-
+cisely the same test as a fourth-year student. For subsequent assessments, the
+tests are equivalent to each other, meaning that for each new test, items are
+randomly drawn from a very large item pool. For one learner, a minimum
+score might be expected of, for example, 6% for the first test, 12% for the
+second test, 18% for the third test, 24% for the fourth test (at the end of
+the first year), and so on until 96% for the sixteenth, final test at the end
+of the four‑year curriculum. Thus, progress test results make the growth of
+knowledge throughout the curriculum visible, like a development portfolio
+makes the growth of complex skills or competencies throughout the cur-
+riculum visible. Ideally, points-of-improvement identified in a development
+portfolio can be related to progress test results, meaning that a student shows
+particular weaknesses in performance because of a lack of knowledge in
+one or more subjects. Then, the student can be advised to restudy or further
+study these particular subjects. The format of the progress test has some
+other advantages over traditional end-of-course tests. For example, it pre-
+cludes the possibility for students to prepare themselves specifically for the
+test, thereby preventing memorization and superficial learning (for a further
+discussion of progress testing, see Wrigley et al., 2012).
+15.4 
+Summative Assessment of Part-Tasks
+and Procedural Information
+According to the Ten Steps, teaching and assessment of part-tasks on the
+shows-how level should be limited to to-be-automated recurrent skills. Then,
+summative assessment of those part-tasks can have added value. The assess-
+ment of all other types of part-tasks as well as acquired procedural infor-
+mation is discouraged by the Ten Steps. Though these assessments are not
+uncommon in existing educational programs, they suffer from exactly the
+same problems as teaching based on part-tasks rather than whole tasks. This
+will be further explained in the next subsections.
+Assessment of Part-tasks in the Ten Steps
+The standards for to-be-automated recurrent constituent skills, for which
+part-task practice is provided in the Ten Steps, will mainly focus on accuracy,
+
+306  Programs of Assessment
+speed, and time-sharing capabilities. Thus, when part-tasks are summatively
+assessed, it is not only the accuracy that counts but also the speed and the
+ability to perform the skill together with other skills (i.e., time-sharing).
+This guideline is often neglected in educational practice. For example, when
+children in primary school learn the multiplication tables, assignments like
+3 × 4 and 7 × 5 should primarily be assessed on speed rather than only on
+accuracy, because multiplication of numbers smaller than 10 is typically clas-
+sified as a to-be-automated recurrent constituent skill; assignments like 23 × 64
+and 573 × 12, in contrast, should be assessed on accuracy, because multipli-
+cation of numbers greater than 10 is typically classified as a normal recurrent
+constituent skill. As another example, when nurses- and doctors-in-training
+learn cardiopulmonary resuscitation (CPR), which will typically be classi-
+fied as a to-be-automated recurrent skill, they should primarily be assessed
+on speed and time-sharing capabilities (assuming that they do it properly),
+such as being able to keep an eye on the environment and give directions to
+bystanders while doing the CPR.
+The separate assessment of part-tasks, which always make an appeal on to-
+be-automated recurrent constituent skills in the Ten Steps, has some added
+value to only assessing whole-task performance because it might indicate
+when a learner has reached the standards and may stop practicing the part-
+task. In other words, summative assessment of part-tasks might be used as
+an entry requirement for whole-task practice. For example, the nurses- and
+doctors-in-training learning CPR might not be allowed to work on the
+emergency department of a hospital, where they are confronted with criti-
+cal whole tasks, before they have successfully reached the speed and time-
+sharing standards of the part-task CPR training. Yet this does not mean that
+the to-be-automated recurrent aspects of whole-task performance do not
+need to be assessed anymore! Performing a part-task in isolation is different
+from performing it in the context of a whole task, because the latter requires
+coordination of the part-task with the other aspects of the whole task. Thus,
+assessment of whole-task performance on the does-level, including its to-be-
+automated recurrent aspects, will also be required.
+Superfluity of the Assessment of Procedural Information
+In the Ten Steps, procedural information is relevant to to-be-automated recur-
+rent constituent skills that may be practiced as part-tasks and as aspects of
+whole tasks as well as to normal recurrent constituent skills that are only
+practiced as aspects of whole tasks. For to-be-automated recurrent constitu-
+ent skills, ‘knowing’ the prerequisite knowledge and ‘knowing how’ to apply
+the rules does not predict speed and time-sharing capabilities. For example,
+one might be perfectly able to explain the algorithm for doing multiplica-
+tion, but this does not mean that an immediate answer can be given to the
+assignment 36 × 87—the answer (3,132) still has to be ‘computed.’ But also
+
+Programs of Assessment  307
+for normal recurrent constituent skills, ‘knowing’ the prerequisite knowl-
+edge and ‘knowing how’ to apply the rules often does not predict accuracy.
+Take, for example, the soccer fan who is watching a game at home on the
+couch. (S)he can often precisely explain what a player must do and how this
+should be done—while far from being able to perform those actions him- or
+herself. Thus, the summative assessment of procedural information does not
+have any added value to assessing whole-task performance and/or assessing
+part-task performance; good performance assessments make the assessment
+of procedural information fully superfluous. This is not to say it can have
+no value to formatively assess the quality of acquired procedural informa-
+tion, for example when typical errors (Section 11.2) and/or misconceptions
+­(Section 12.2) may explain the occurrence of errors.
+Problems With the Assessment of Nonrecurrent
+Part-Tasks
+According to the Ten Steps, only part-tasks which are classified as ‘to-be-
+automated recurrent’ are separately practiced and assessed. All other part-
+tasks are only trained in exceptional cases (see Chapter 6, where part-tasks
+were used for backward chaining with snowballing and whole-part sequenc-
+ing), but even then, they are not more than stepping stones toward whole-
+task practice and will thus not be assessed in a summative sense. Yet in many
+existing curriculums, practice and assessment on the shows-how level takes
+place with part-tasks that can, according to the Ten Steps, not be classified
+as to-be-automated recurrent. Curriculums in the health professions, for
+example, use objective structured clinical examinations (OSCE; Harden et al.,
+1975) as an approach based on objective testing and direct observation of
+student performance during planned clinical encounters. The typical OSCE
+includes ‘test stations’ in which examinees are expected to perform specific
+clinical tasks within a specified time period (see Figure 15.4). To complete
+the examination, students rotate through a series of stations (as few as two or
+as many as 20) each measuring only particular aspects of whole-task perfor-
+mance. OSCE stations are most often planned clinical encounters in which
+a student interacts with a standardized simulated patient. A trained observer
+scores the learner’s performance for part-tasks such as taking a patient his-
+tory, performing a physical examination or diagnostic procedure, or advising
+a patient. A standardized rating form or checklist specifies the evaluation
+criteria and the scoring system to be used for each station. The more items
+that are marked as ‘completed’ on the checklist, the higher the score.
+OSCEs suffer from at least three problems, similar to the problems of
+using—nonrecurrent—part-tasks for teaching, namely a lack of: (a) authen-
+ticity, (b) context, and (d) variability. With regard to authenticity, OSCEs
+tend to focus more on what the learner has to do (i.e., the response format)
+than on the nature of the task given to the learner (i.e., the stimulus format).
+
+308  Programs of Assessment
+What one is measuring or the validity of assessment, however, is more deter-
+mined by the stimulus format than by the response format (Schuwirth &
+van der Vleuten, 2004). Just like good learning tasks, good assessment tasks
+should be authentic and be based on real-life tasks. The classic OSCE in
+health professions curriculums is not successful in this because it consists of
+short stations assessing skills in a fragmented way (e.g., station 1: examination
+of the abdomen; station 2: communication with the patient, etc.) and in a
+context that is educational rather than professional. This is far from authentic
+to the real situation the OSCE intends to emulate.
+This brings us to the second, somewhat related problem, namely that of
+context. As just described, performing a part-task in isolation is different
+from performing it in context and, in particular, from performing it together
+with other tasks. Suppose a learner in the OSCE example here successfully
+completed both station 1 (examination of the abdomen) and station 2 (com-
+munication with patient). Would this mean the learner is able to communi-
+cate with the patient and is able to explain to the patient what (s)he is doing
+while (s)he is doing it, during the examination of the abdomen? The simple
+answer is no. Doing both tasks at the same time requires coordination and
+also increases complexity, thus cognitive load; if this is what doctors must be
+able to do (i.e., if this is the whole task), then the tasks should be practiced
+together and also be assessed together. If this is not properly realized in the
+Figure 15.4 
+The objective structured clinical examination (OSCE) with a
+series of test stations.

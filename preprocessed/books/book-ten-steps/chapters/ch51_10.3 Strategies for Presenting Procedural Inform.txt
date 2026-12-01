@@ -1,0 +1,188 @@
+Step 7: Design Procedural Information  211
+to. This was already illustrated in the bottom part of Figure 10.2, where
+the JIT information displays are fully integrated with the learning task in
+space and in time (i.e., there is maximal spatial and temporal contiguity, thus
+minimizing the split-attention effect). In this way, the JIT information is best
+positioned in the context of the whole task.
+In conclusion, it should be noted that more demonstrations of a rule or
+procedure and/or more instances of its prerequisite knowledge elements
+might be desirable to fully exemplify a JIT information display. These dem-
+onstrations and instances must be divergent for all situations the JIT informa-
+tion applies to. A demonstration will typically show the application of only
+one version of a procedure. For instance, the procedure for changing the
+page orientation (Figure 10.1) may be used to change the orientation of
+one page or the whole document. Therefore, the procedure may be dem-
+onstrated by changing the layout of one page, but it may also be demon-
+strated by changing the layout of the whole document. Ideally, the whole
+set of demonstrations given to the learner is divergent, representative for
+all situations that can be handled with the procedure. Likewise, an instance
+only concerns one example of a concept, plan, or principle. If an instance is
+presented to exemplify the concept ‘page style,’ the instance may show dif-
+ferent footers, headers, and orientations. As for demonstrations, the whole
+set of instances should ideally be representative for all entities covered by the
+concept, plan, or principle.
+10.3 
+Strategies for Presenting Procedural
+Information
+Procedural information should preferably be active in learners’ working
+memory when learning tasks are practiced so that it can be easily converted
+into task-specific cognitive rules in a process of rule formation (refer back
+to Box 10.1). Thus, optimal availability of procedural information during
+practice must be ensured. To this end, the timing of the information presen-
+tation is important because the new information must be active in working
+memory when it is needed to carry out the task. The presentation of JIT
+information can be unsolicited, meaning that it is explicitly presented to the
+learner when this is deemed necessary by the instructor or other intelligent
+pedagogical agent, or solicited, meaning that the learner consults it when
+s(he) needs it. Unsolicited information presentation can take place either
+before or during task performance, yielding three presentation strategies:
+1. Unsolicited JIT information presentation. Procedural information is spon-
+taneously presented to the learners, providing step-by-step instructions
+that are concurrently acted upon by the learners. The learners have no
+control over the presentation. The relevant procedural steps are thus
+directly activated in the learners’ working memory.
+
+212  Step 7: Design Procedural Information
+2. Unsolicited information presentation in advance. Procedural information is
+presented in advance, and learners need to memorize it before they
+use it when performing a learning task for the first time. During task
+performance, the procedural steps are easily accessible in the learners’
+long-term memory and thus readily activated in working memory.
+3. Solicited JIT information presentation. Learners consult the procedural
+information precisely when they need it and thus have control over the
+presentation. The relevant procedural steps are directly activated in the
+learners’ working memory.
+Unsolicited JIT Information Presentation
+The most familiar type of unsolicited JIT information presentation is given
+by an instructor acting like an ‘Assistant Looking Over Your Shoulder’ (his
+name is Aloys) who gives specific directions on how to perform recurrent
+aspects of learning tasks. This form of contingent tutoring (Wood & Wood,
+1999) is exhibited, for example, by the teacher who closely watches individ-
+ual students while they work on learning tasks in a laboratory and who gives
+a specific student directions like “no, you should point the test-tube away
+from you . . .” or “all right, and now you calibrate the meter this way . . .”, or
+by the coach who observes her players from the side of the playing field and
+shouts directions like “Sarah, remember to bend your knees . . .” or “John,
+keep your shoulder down . . . .” These how-to instructions involve the recur-
+rent aspects of performance rather than the more complex conceptual and
+strategic issues (i.e., supportive information). You always point a test-tube
+away from you and you always keep your shoulder down while batting.
+Nevertheless, it is extremely difficult to determine when to present what
+type of JIT information. The instructor must continuously monitor whole-
+task performance of individual learners and interpret this performance to
+‘predict’ when particular JIT information is needed by a particular learner
+in a particular situation. There have been attempts to automate unsolicited
+JIT information presentation in the field of intelligent tutoring and intelli-
+gent help systems, but this has proven to be very difficult if learners perform
+complex and open-ended learning tasks. This is only possible if learners only
+perform one recurrent aspect of a complex task as part-task practice (see
+Step 10 in Chapter 13: Design part-task practice).
+Because an instructor is often not available and because the automation of
+contingent tutoring is extremely difficult, the Ten Steps suggests explicitly
+presenting JIT information displays together with the first learning task for
+which they are relevant as a default presentation strategy. This is also called
+system-initiated help (Aleven et al., 2003). The JIT information is connected
+to a learning task that requires the use of the new rule or procedure. Fig-
+ure 10.3 provides an example. A doctor-in-training is conducting minimally
+invasive surgery and is looking at two displays. One display shows what is
+
+Step 7: Design Procedural Information  213
+happening in the surgery that is taking place at that very moment. The other
+is a demonstration video presenting the correct use of the surgical tools dur-
+ing a successful operation in a JIT manner. Thus, the doctor-in-training can
+imitate the demonstration to correctly perform the recurrent aspects of the
+surgical intervention.
+Unsolicited Information Presentation in Advance
+Another traditional approach to the presentation of procedural information
+has learners memorize it before they start working on the learning tasks. By
+doing this, learners store information in long-term memory so that it may
+be activated in working memory when needed for performing the recurrent
+aspects of learning tasks. The procedural information is already specified at a
+level immediately understandable by all learners, so that mindful elaboration
+of the information (i.e., deliberately connecting it to what is already known)
+is not critical. Instead, instructional methods typically encourage learners to
+maintain the new information in an active state by repeating it, either aloud
+or mentally, in order to store it in memory. This repetition of information is
+Figure 10.3 
+A doctor-in-training watching a demonstration video while con-
+ducting a minimally invasive surgical operation.
+
+214  Step 7: Design Procedural Information
+called rehearsal. The use of mnemonics (e.g., phrases, acronyms, visual imagery,
+other tricks) and the formation of more or less relatively small meaningful
+information clusters may facilitate memorization. Two of the better-known
+mnemonics are “i before e, except after c, or when sounded as ‘ay’ as in
+neighbor and weigh” and “Roy G Biv” (red, orange, yellow, green, blue,
+indigo, violet, for remembering the colors of the visible-light spectrum and
+their sequence). As an example of clustering, suppose that knowledge of
+shorthand international airport destinations (JFK for New York, AMS for
+Amsterdam, etc.) is necessary for handling airfreight; useful clusters would be
+‘destinations in Europe,’ ‘destinations in South America,’ and so forth.
+Prior memorization is not recommended by the Ten Steps for two reasons.
+First, such memorization makes it impossible to demonstrate a presented
+rule or procedure or to give instances of its prerequisite knowledge elements
+in the context of performing whole learning tasks. For instance, if learners
+need to memorize that a particular software package uses function keys F9
+to synchronize folders, Alt-F8 to edit macros, and Alt-F11 to go to Visual
+Basic before they work with the package, what these function keys actu-
+ally do cannot be simultaneously demonstrated in the context of using the
+package. This hinders the development of an integrated knowledge base in
+which the nonrecurrent and recurrent aspects of working with the software
+are interrelated (Van Merriënboer, 2000). In other words, memorization in
+advance can easily lead to fragmented knowledge that is hard to apply in
+real-life tasks. Second, memorization is a very dull activity for learners and
+adds nothing to more active approaches, as described in the previous and in
+the next subsection.
+Solicited JIT Information Presentation
+Although unsolicited JIT information presentation is probably the most
+effective way to help learners form cognitive rules, it may not always be desir-
+able and is also not always possible. It is not always desirable because some-
+times we want learners to develop self-directed learning skills—­specifically,
+skills aimed at the successive refinement and automation of recurrent aspects
+of performance (‘deliberate practice’; Ericsson, 2015). Obviously, learners
+can only acquire these skills if they have some control over the necessary
+procedural information. Chapter 14 discusses the development of deliberate
+practice skills in a process of second-order scaffolding.
+It is also not always possible to apply unsolicited JIT information-­
+presentation. First, contingent tutoring is very difficult to implement if no
+human tutor is available. Second, system-initiated help may also be difficult
+to implement if the designer has no control over the learning tasks that the
+learners will be confronted with. Then, it may not be feasible to connect the
+JIT information displays to the learning tasks. For instance, if training takes
+place on the job, it is not uncommon for the learner to be confronted with
+authentic but arbitrary problems that cannot be foreseen by the instructional
+
+Step 7: Design Procedural Information  215
+designer. A good example of this is when a medical student is in training at
+a hospital. In this situation, there is no real control over the order in which
+(s)he will encounter different patients with different symptoms and different
+diseases. This makes system-initiated help impossible.
+In these situations, procedural information can be actively solicited by
+the learners and provided by the instructor (who is then acting as an ‘assis-
+tant on demand’ rather than an ‘assistant looking over your shoulder’) or by
+specialized instructional materials (e.g., manuals, help and decision support
+systems, job aids, quick reference guides—all of which are increasingly being
+made available on mobile devices such as smartphones and tablets). Thus,
+whereas the JIT information is not presented directly and explicitly when
+it is needed for the learning tasks, it is at least easily available and readily
+accessible for the learners during practice. There are three basic guidelines
+for unsolicited JIT information presentation: (a) present small modular units,
+(b) write in an action-oriented style, and (c) minimize split attention.
+With regard to modular structure, well-designed to-be-solicited materials
+ideally should support random access. Thus, JIT information displays should
+be as independent of one another as possible so that learners can jump
+around in any direction. Whereas complete independence may be impos-
+sible to realize, displays should be as independent as possible by providing
+closure, meaning that they can be understood without consulting ‘outside’
+information because they are written for the lowest-level ability learner.
+With regard to action-oriented writing, it is important that the learner is actu-
+ally invited to perform the recurrent aspects of the learning task. Van der Meij
+(2003) gives an example of an uninviting and ineffective invitation to act:
+This writing is uninviting because there are no words that prompt the
+learner to act. The user is stimulated to read rather than to act. The word
+‘note’ refers to a remark on the side, an addendum. The learner cannot really
+act or explore, because there are no alternatives that can be tried out. In an
+action-oriented style, the words clearly prompt the learner to act and the
+invitation comes just at the right moment. There are no side notes, but rather
+true alternatives that can be tried out, as in the following display inviting
+learners to browse a text:

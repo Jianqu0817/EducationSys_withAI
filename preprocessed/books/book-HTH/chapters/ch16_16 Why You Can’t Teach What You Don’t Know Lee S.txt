@@ -1,0 +1,388 @@
+16   Why You Can’t Teach What You Don’t Know
+177
+DOI: 10.4324/9781003228165-20
+WHY YOU CAN’T TEACH
+WHAT YOU DON’T KNOW
+LEE SCHULMAN ON TEACHER KNOWLEDGE
+16
+^CDN?/:
+Colorless green ideas sleep
+furiously
+
+178
+4
+Pedagogical Content Knowledge
+16
+WHY YOU CAN’T TEACH
+WHAT YOU DON’T KNOW
+ARTICLE
+Knowledge and teaching: Foundations of the new
+reform1
+QUOTE
+“Perhaps the most enduring and powerful scholarly influences on
+teachers are those that enrich their images of the possible.”2
+Why You Should Read This Article
+In his 1958 magnum opus Personal Knowledge, Michael Polanyi defines
+“tacit knowledge” as anything we know how to do but cannot explicitly
+explain how we do it, such as the complex set of skills needed to ride a bike
+or the instinctive ability to stay afloat in water. It is the ephemeral, elusive
+form of knowledge that resists classification or codification and that can
+only be gleaned through immersion in the experience itself. In most cases,
+it’s not even something that can be expressed through language. As he so
+beautifully puts it, “we can know more than we can tell”.3
+For Polanyi, explicit knowledge is hugely important in becoming
+proficient at anything but without the tacit dimension of knowing how
+to use and apply that knowledge, one can only arrive at an abstract and
+approximate appreciation of it:
+Textbooks of diagnostics teach the medical student the several symptoms
+of different diseases, but this knowledge is useless, unless the student has
+learnt to apply it at the bedside. The identification of the species to which
+an animal or plant belongs, resembles the task of diagnosing a disease; it
+too can be learnt only by practicing it under a teacher’s guidance.4
+1
+
+SHULMAN, L., (1987) KNOWLEDGE AND TEACHING: FOUNDATIONS OF THE NEW REFORM. HARVARD
+EDUCATIONAL REVIEW, 57(1), 1–23. REPUBLISHED WITH PERMISSION OF HARVARD EDUCATIONAL
+REVIEW; PERMISSION CONVEYED THROUGH COPYRIGHT CLEARANCE CENTER, INC.
+2
+IBID., P. 10.
+3
+
+POLANYI, M. (1966) THE TACIT DIMENSION (P.  4). DOUBLEDAY  & CO (REPRINTED PETER SMITH,
+GLOUCESTER, MA, 1983).
+4
+
+POLANYI, M. (1962). PERSONAL KNOWLEDGE: TOWARDS A POST-CRITICAL PHILOSOPHY (P. 602). UNIVERSITY
+OF CHICAGO PRESS.
+Explicit versus tacit
+knowledge
+
+179
+16   Why You Can’t Teach What You Don’t Know
+The really difficult thing about teaching is that a lot of it is invisible and
+so there is always an ongoing debate about standards to be used to not
+only monitor but also to observe teacher effectiveness. In this article, Lee
+Schulman argues for a more cohesive knowledge base for the teaching
+profession in terms of curricular knowledge and pedagogical content
+while also acknowledging the elusive nature of the kinds of knowledge
+that need to be systematised. He calls for a particular kind of scrutiny
+of teaching which he terms “wisdom-of-practice” studies where the
+complexities and subtleties of effective teacher knowledge are closely
+observed and recorded: “Practitioners simply know a great deal that they
+have never even tried to articulate” (p. 12). However he is clear that for
+effective learning to happen, clear instruction is vital: “teaching requires
+a special kind of expertise or artistry, for which explaining and showing
+are the central features” (p. 12). Essentially, Schulman argues for a
+systematic and cohesive knowledge base for teaching that should replace
+the “currently incomplete and trivial definitions of teaching” (p. 20) held
+by the wider community.
+Abstract of the Article
+Lee S. Shulman builds his foundation for teaching reform on an
+idea of teaching that emphasises comprehension and reasoning,
+transformation, and reflection. “This emphasis is justified”, he writes,
+“by the resoluteness with which research and policy have so blatantly
+ignored those aspects of teaching in the past”. To articulate and justify
+this conception, Shulman responds to four questions: what are the
+sources of the knowledge base for teaching? In what terms can these
+sources be conceptualised? What are the processes of pedagogical
+reasoning and action? and What are the implications for teaching
+policy and educational reform? The answers – informed by philosophy,
+psychology, and a growing body of case-work based on young and
+experienced practitioners – go far beyond current reform assumptions
+and initiatives. The outcome for educational practitioners, scholars, and
+policymakers is a major redirection in how teaching is to be understood
+and teachers are to be trained and evaluated.
+The Article
+There are two central questions in this article; firstly what should
+teachers know and secondly what should they know how to do? There
+have been calls for many years for the training and development of
+teachers to follow other professions where there is a systematic base
+of knowledge, extended internship and training periods, and a more
+
+180
+4
+Pedagogical Content Knowledge
+cohesive model of national certification of standard however an ongoing
+issue in the teaching profession is that “richly developed portrayals of
+expertise” (p. 1) are rare.
+To that end, Shulman sketches an example of teaching expertise
+in the form of Nancy, a veteran English teacher teaching a unit on
+Moby Dick in which she is likened to a “symphony conductor, posing
+questions, probing for alternative views, drawing out the shy while
+tempering the boisterous” (p. 2). A key aspect of Nancy’s expertise
+is a “mental index” for books she had taught many times before and
+which she was able to deftly combine with pedagogical knowledge with
+great effect. However, her teaching style is not prescriptive or static in
+any sense but highly flexible and adaptable to meet the needs of her
+students to such an extent that she’s able to get the students to work
+independently. He notes that she can “not only conduct her orchestra
+from the podium, she can sit back and watch it play with virtuosity by
+itself” (p. 3).
+He then asks the questions “What does Nancy believe, understand,
+and know how to do that permits her to teach as she does?” and “Can
+other teachers be prepared to teach with such skill?” (p. 3). He makes
+the interesting point that while there are plenty of descriptions of the
+management of pupils in the classroom there’s precious little of the
+management of ideas in the classroom.
+In attempting to address these questions, he borrows from Piaget’s
+model of observing how the very young collate and organise knowledge
+and observes “neophyte” teachers in their journey from complete
+novices towards experts with all the attendant mistakes along the
+way. Indeed, what he describes as “error, success, and refinement”
+(p. 4) are seen as an integral part of a teacher gaining expertise. These
+observations were then compared with veteran teachers like Nancy who
+display expertise regularly while novice teachers display this “haltingly”
+although occasionally masterfully also. The key question Shulman asks
+is, again, what do teachers know (or not know) that allows them to teach
+in such a way?
+Running concurrently with this, Shulman notes that he’s also working
+to systematise this knowledge at a policy level seeking to establish a set of
+teacher standards which
+must be closely tied to the findings of scholarship in the academic
+disciplines that form the curriculum (such as English, physics, and
+history) as well as those that serve as foundations for the process
+of education (such as psychology, sociology, or philosophy); they
+must possess intuitive credibility (or “face validity”) in the opinions
+of the professional community in whose interests they have been
+Expert versus novice
+teachers
+
+181
+16   Why You Can’t Teach What You Don’t Know
+designed; and they must relate to the appropriate normative con­
+ceptions of teaching and teacher education. (p. 5)
+Shulman notes that most teacher training comprises a general aptitude
+test, some evidence of competency in a subject domain followed by
+classroom observations to establish expertise and worthiness. This
+represents a trivialisation of teaching for him claiming that “Teachers
+themselves have difficulty in articulating what they know and how they
+know it” (p. 6). In addition, he also warns against genericism where the
+subject matter to be taught and the context of the classroom are over
+ignored. This mistake is then compounded according to him where
+observers who are observing teachers have no subject expertise in the
+lesson being observed. We might pause to ask the question, should a
+Biology teacher be observing and evaluating a History teacher or vice
+versa? For Schulman, the observer can only really comment on generic
+pedagogical elements of the lesson, a mistake which he claims “an
+acceptable strategy for research became an unacceptable policy for
+teacher evaluation” (p. 7).
+Categories of the Knowledge Base
+Schulman then attempts to list the categories of knowledge that underlie
+the teacher understanding as they might be in the headings of a book on
+effective teaching: content knowledge, general pedagogical knowledge,
+curriculum knowledge, pedagogical content knowledge (“that special
+amalgam of content and pedagogy that is uniquely the province of
+teachers, their own special form of professional understanding”
+[p. 8]), knowledge of learners and their characteristics, knowledge of
+educational contexts, knowledge of educational ends, purposes, and
+values, and their philosophical and historical grounds.
+In the classroom, subject knowledge is integral to effective teaching as
+it frees teachers to improvise like a jazz musician, however pedagogical
+content knowledge is also an important category because it’s the one
+“most likely to distinguish the understanding of the content specialist
+from that of the pedagogue” (p. 8). In terms of what research or as
+he calls it, “formal education scholarship” teachers should know,
+Schulman poetically notes that possibly the most powerful influences
+on teachers are those that “enrich their images of the possible: their
+visions of what constitutes good education, or what a well-educated
+youngster might look like if provided with appropriate opportunities and
+stimulation” (p. 10).
+A very interesting point made is that research on teaching is more
+applicable to some subjects than others: “Rosenshine (1986) has observed
+Subject specific
+expertise matters
+Knowledge allows
+for more creative
+flexibility
+
+182
+4
+Pedagogical Content Knowledge
+that effective teaching research has much less to offer to the teaching of
+understanding, especially of complex written material; thus, the research
+applies more to teaching a skill like multiplication than to teaching
+critical interpretations of, say, the Federalist Papers” (p. 10). Certainly the
+rendering of Nancy’s virtuosic performance as an English teacher would
+bear this out. Another issue highlighted about the teaching profession is
+its “extensive individual and collective amnesia” (p. 11), meaning there’s
+no enduring representation of great achievements in the way that other
+professions do such as architecture, law, or medicine. He writes “teaching
+is conducted without an audience of peers. It is devoid of a history of
+practice” (p. 10). In addition, he warns against turning research into a
+prescription noting that to codify general principles runs the risk of
+simplifying the “otherwise outrageously complex activity of teaching”
+(p. 11). Despite this, he does categorise what he refers to as “aspects of
+pedagogical reasoning” [see Table 16.1].
+TABLE 16.1
+A MODEL OF
+PEDAGOGICAL
+REASONING
+AND ACTION
+(SHULMAN, L., 1987,
+REPUBLISHED
+WITH PERMISSION
+OF HARVARD
+EDUCATIONAL
+REVIEW;
+PERMISSION
+CONVEYED
+THROUGH
+COPYRIGHT
+CLEARANCE
+CENTER, INC.).
+A Model of Pedagogical Reasoning and Action
+Comprehension
+of purposes, subject matter structures, ideas within and outside the discipline
+Transformation
+Preparation: critical interpretation and analysis of texts, structuring, and segmenting,
+development of a curricular repertoire, and clarification of purposes
+Representation: use of a representational repertoire which includes analogies,
+metaphors, examples, demonstrations, explanations, and so forth
+Selection: choice from among an instructional repertoire which includes modes of
+teaching, organising, managing, and arranging
+adaptation and tailoring to Student characteristics: consideration of conceptions,
+preconceptions, misconceptions, and difficulties, language, culture, and motivations,
+social class, gender, age, ability, aptitude, interests, self concepts, and attention
+Instruction
+Management, presentations, interactions, group work, discipline, humour,
+questioning, and other aspects of active teaching, discovery or inquiry instruction,
+and the observable forms of classroom teaching
+Evaluation
+checking for student understanding during interactive teaching
+testing student understanding at the end of lessons or units
+evaluating one’s own performance, and adjusting for experiences
+Reflection
+Reviewing, reconstructing, re-enacting and critically analysing one’s own and the
+class’s performance, and grounding explanations in evidence
+New Comprehensions
+of purposes, subject matter, students, teaching, and self
+consolidation of new understandings, and learnings from experience
+
+183
+16   Why You Can’t Teach What You Don’t Know
+The article ends by warning against the dangers of prescription and
+that we should aim to “achieve standards without standardization”
+(p. 20). Moreover, teachers can’t be adequately assessed by observing
+their teaching performance without reference to the content being
+taught. For Schulman, evaluation and reflection are retrospective
+in nature as opposed to the prospective nature of preparing and
+“knowing” material to be taught. Really successful teachers are reflective
+practitioners engage in a process where the teacher “reconstructs,
+reenacts, and/or recaptures the events, the emotions, and the
+accomplishments” (p. 20) of what has transpired in the teaching and
+learning process. As a result of this, teachers arrive at a form of “new
+comprehension” of what is to be taught, its broader purposes and of the
+students themselves.
+Content and
+pedagogy are
+intertwined
+“ADMIRAL FARRAGUT” TEACHING
+CAN A GOOD TEACHER TEACH ANY SUBJECT? No
+not really. Schulman goes to great lengths to illustrate the
+fact that without a solid understanding of what’s to be taught,
+a teacher can’t harness the improvisational techniques that
+are so characteristic of experts in any given domain. A useful
+analogy here is the jazz musician whose playing appears to
+be completely random in nature but who’s only able to do
+so because of a solid understanding of the standard on which
+they’re playing. He gives an excellent example of this from
+his research which describes a teacher (Colleen) who when
+teaching English literature and the close reading of poetry is
+highly confident, able to draw students in, and harness her
+considerable knowledge to flexibly improvise and respond to
+any student misunderstanding. However, when teaching a unit
+on grammar she’s far less at home because she’s trained in
+literature not language and as a result, the lesson suffers:
+“Colleen looked like a different teacher during that lesson. Her
+interactive style evaporated. In its place was a highly didactic,
+teacher-directed, swiftly paced combination of lecture and tightly
+controlled recitation: Socrates replaced by DISTAR. I sometimes
+refer to such teaching as the Admiral Farragut style, ‘Damn the
+questions, full speed ahead’. Students were not given opportunities
+to raise questions or offer alternative views”.
+
+184
+4
+Pedagogical Content Knowledge
+Conclusions
+Teaching a group of children over an extended period of time is one of
+those highly specialised acts where tacit knowledge is perhaps more
+of a prerequisite than others. It involves a million subtle nuances that
+are often invisible to the untrained eye, and as Schulman reminds us,
+are often invisible to teachers themselves. Knowing what will work last
+period on a Friday, knowing how one particular student will respond
+to a particular kind of feedback, knowing how to phrase that question
+just right to a particular kind of class who is struggling, knowing
+when students need to read in silence or have an animated discussion,
+knowing how to pitch a tricky concept at just the right point in the
+term or knowing how to deal with a 12-year-old who has recently been
+bereaved and still get them through the year are all forms of tacit
+knowledge that are difficult to truly understand unless experienced
+first-hand. On top of that, knowing how to assimilate all those elements
+and navigate the demands of an ever-changing curriculum, parental
+engagement, marking and assessment and the undulating rhythms of
+the school year are all forms of tacit knowledge that are difficult to even
+define by its very best practitioners, never mind codify and teach to
+someone else.
+A key claim in this article is that being a really effective teacher means
+being knowledgeable about what they’re teaching. They don’t just need
+to understand it but they should understand it in “several ways”. This
+knowledge gives a teacher the confidence to explain the content in a clear
+and cohesive fashion, address any student misconceptions or questions
+as they arise, be able to draw links and analogies with other knowledge
+that might illuminate student understanding or as Schulman puts it
+“understand how a given idea relates to other ideas within the same
+subject area and to ideas in other subjects as well” (p. 16). In addition,
+teachers need to be aware of the broader purposes of what they’re doing
+to attend to the “equality of opportunity and equity among students of
+different backgrounds and cultures” (p. 15). Ultimately, Schulman argues
+that knowledge of subject is not enough and that effective teaching lies at
+“the intersection of content and pedagogy” (p. 15).
+Takeaways
+
+Q A sound knowledge of what you are teaching is essential to becoming
+an expert teacher.
+
+Q It’s not enough to know what you are teaching. You need to know it in
+“several ways”.
+
+Q “Explaining and showing” are an essential part of the artistry of
+teaching.
+Knowing content in
+“several ways”
+
+185
+16   Why You Can’t Teach What You Don’t Know
+
+Q A “representational repertoire” of examples, analogies and
+connections to other knowledge is vital.
+
+Q Being a good teacher in one subject doesn’t mean you’re a good
+teacher in another.
+References
+POLANYI, M. (1962). PERSONAL KNOWLEDGE: TOWARDS A POST-CRITICAL PHILOSOPHY. UNIVERSITY OF
+CHICAGO PRESS.
+POLANYI, M. (1966). THE TACIT DIMENSION. GLOUCESTER, DOUBLEDAY & CO. (REPRINTED PETER
+SMITH, GLOUCESTER, MA, 1983).
+ROSENSHINE, B. (1986, APRIL). UNSOLVED ISSUES IN TEACHING CONTENT: A CRITIQUE OF A
+LESSON ON FEDERALIST PAPER NO. 10. PAPER PRESENTED AT THE MEETING OF THE AMERICAN
+EDUCATIONAL RESEARCH ASSOCIATION, SAN FRANCISCO, CA.
+SHULMAN, L. (1987). KNOWLEDGE AND TEACHING: FOUNDATIONS OF THE NEW REFORM.
+HARVARD EDUCATIONAL REVIEW, 57(1), 1–23. AVAILABLE VIA HTTP://HEPGJOURNALS.ORG/DOI/
+PDF/10.17763/HAER.57.1.J463W79R56455411
+Suggested Readings and Links
+LOUGHRAN, J., BERRY, A., & MULHALL, P. (2012). PEDAGOGICAL
+CONTENT KNOWLEDGE. IN J. LOUGHRAN, A. BERRY, & P. MULHALL (EDS.),
+UNDERSTANDING AND DEVELOPING SCIENCE TEACHERS’ PEDAGOGICAL
+CONTENT KNOWLEDGE. PROFESSIONAL LEARNING (VOL. 12). SENSE
+PUBLISHERS. HTTPS://DOI.ORG/10.1007/978-94-6091-821-6_2
+SCHULMAN, L. (1986). THOSE WHO UNDERSTAND: KNOWLEDGE
+GROWTH IN TEACHING. EDUCATIONAL RESEARCHER, 15(2), 4–14.
+AVAILABLE VIA HTTPS://JOURNALS.SAGEPUB.COM/DOI/10.3102/00131
+89X015002004
+VIDEOS
+PCK SUMMIT KEYNOTE: DR. LEE SHULMAN
+AVAILABLE VIA WWW.YOUTUBE.COM/WATCH?V=NZJMYVFRYSE
+WHY CONTENT KNOWLEDGE MATTERS IN TEACHING AND
+THE IMPLICATIONS FOR TEACHER EDUCATION
+AVAILABLE VIA HTTPS://YOUTU.BE/ZRTW4A1ITO4

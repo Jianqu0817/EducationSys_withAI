@@ -1,0 +1,413 @@
+Step 2: Design Performance Assessments  101
+that are helpful for developing a highly detailed training blueprint. Last but
+not least, the standards that are part of the performance objectives provide
+a basis for the development of performance assessments as described in the
+next section.
+5.4  Performance Assessments
+Performance objectives specify, among other things, the standards for
+acceptable performance which consist of relevant criteria, values, and atti-
+tudes. These standards are necessary because they give learners information
+about the desired exit performance and, when compared with actual per-
+formance, the realized quality of their performance on the learning tasks
+(Fastré, van der Klink, & van Merriënboer, 2010; Hambleton et al., 2000).
+The Ten Steps is, in the first place, concerned with performance assess-
+ment of whole tasks and not with the assessment of acquired knowledge
+and part-tasks, because learners primarily learn to perform these whole
+tasks (i.e., the first component of 4C/ID) and only acquire knowledge and
+carry out part-task practice because it helps them improve their whole-
+task performance. Moreover, the focus of the Ten Steps is on formative
+assessment, with improving the learning as its main goal because learning
+is considered to be more important than performance as such. Thus, in
+this section, constituent skills or aspects of performance that do not yet
+satisfy the standards are not seen as shortcomings but rather as points of
+improvement for the learner. Chapter 15 will briefly describe program-
+matic assessment in educational programs based on the Ten Steps, includ-
+ing summative assessment of knowledge and part-tasks.
+Scoring Rubrics
+For the purpose of performance assessment, standards are typically included
+in assessment forms or scoring rubrics that contain an indication of each
+aspect or constituent skill to be assessed, the standards for acceptable perfor-
+mance of this skill, and a scale of values for rating each standard (Fastré et al.,
+2013, 2014) In addition, a scoring rubric may also include definitions and
+examples to clarify the meaning of specific constituent skills and standards.
+Table 5.3 provides an example of a—small part of a—scoring rubric and
+contains aspects of performance that have been classified as nonrecurrent,
+recurrent, and recurrent to-be-automated. All are constituent skills of the
+complex skill ‘searching for relevant research literature’ (please refer back to
+the skill hierarchy in Figure 2.2).
+For nonrecurrent aspects of performance such as ‘translating the client’s
+research question into relevant search terms,’ standards will not only take
+the form of criteria but also of values and attitudes. While criteria relate to
+minimum requirements that are either met or not met (e.g., yes/no), values
+
+Table 5.3 
+Example of a partial scoring rubric for the complex skill ‘searching for relevant research literature.’
+Performance aspect/constituent skill
+Standards as specified in the performance objective
+Scale of values
+Translating client’s question into
+relevant search terms
+(nonrecurrent)
+Attitude:
+Communication with the client in order to clarify
+and specify the research questions is correct, in
+service, and pleasant.
+• 
+Unable to begin effectively.
+• 
+Begins, but fails to complete task
+with required attitude.
+• 
+Minor flaws but satisfactory.
+• 
+Acceptable behavior.
+• 
+Exemplary behavior.
+Please explain your answer.
+Criterion:
+All proposed search terms are listed in the
+applicable thesauri.
+Yes/No
+Value:
+Relevance of the proposed search terms has been
+checked with the client according to the normal
+working procedures.
+• 
+No
+• 
+Partly
+• 
+Complete
+Please explain your answer.
+Criterion:
+Time between receiving the research question from
+the client and checking the relevance of proposed
+search terms is not more than five working days.
+Yes/No
+Operating search program
+(recurrent not to be automated)
+Criterion:
+Operating the search program is faultless and does
+not interfere with the search task itself.
+Yes/No
+Value:
+Shortcuts rather than mouse-driven menu choices
+are used to prevent RSI.
+• 
+No
+• 
+Mostly
+• 
+Always
+Using Boolean operators
+(recurrent to be automated)
+Criterion:
+Use of Boolean operators (AND, OR, NOR) is
+faultless and very fast.
+Yes/No
+To be continued for all other relevant aspects of performance . . .
+
+Step 2: Design Performance Assessments  103
+and attitudes typically require scale values with qualitative labels (e.g., insuf-
+ficient, almost sufficient, just sufficient, amply sufficient, excellent). Each
+point on the scale should be clearly labeled and defined. There are two rules
+of thumb here. First, avoid scales with more than six or seven points, as such
+scales give a false sense of exactness and it is often hard for assessors to make
+such subtle assessment decisions. Second, use only as many points as neces-
+sary to adequately cover the range that needs to be determined. Depending
+on the criterion this might range from very poor to excellent performance
+but could also be simply can or cannot perform the activity. Standards are
+relatively firm for recurrent aspects of performance. In contrast to the qual-
+ity of nonrecurrent aspects, the accuracy of recurrent aspects can thus be
+judged more often with a simple correct or incorrect (i.e., either according
+to specified rules or not). A well-designed scoring rubric pays attention to
+all aspects of performance and typically contains more than one standard for
+each aspect or constituent skill (Baartman et al., 2006).
+Narrative reports should normally be used to complement the rated
+scoring rubrics (in Table 5.3, indicated by “Please explain your answer”).
+Qualitative, narrative information carries a lot of weight; it is often much
+richer and is higher appreciated by learners than simple numerical ratings
+(Govaerts et al., 2005). It is, for example, quite clear that having obtained a
+rating of 2 out of 5 for counseling skills during a patient encounter should
+raise some concern with the learner, but it does not tell us what the learner
+actually did and what the points of improvement are for future performance.
+Thus, narrative information is often required for effective formative assess-
+ment and should, where possible, be added to quantitative scores.
+Monitoring Progress
+Scoring rubrics can be used to assess performance on one single learning task,
+but, more importantly, they can also be used to monitor progress made over
+learning tasks. Here, it should be noted that one constant set of standards and
+thus the same scoring rubrics should be used for the assessment of all learning
+tasks in the whole educational program. At the start of the first task class, the
+learner tries to reach the relevant standards, but only for the simplest versions
+of the task and with ample support and guidance. At the end of the first task
+class, the learner should be able to carry out the simplest versions of the task
+without support and guidance and according to the relevant standards. This
+continues until the beginning of the final task class, where the learner tries to
+reach the same standards for the most complex versions of the task and with
+ample support and guidance, and at the end of the final task class, the most
+complex versions of the task, again without support and at those standards.
+Thus, it is not the level of the standards that changes throughout the edu-
+cational program but, in contrast, the complexity of the learning tasks and
+the support and guidance provided to learners for carrying out those tasks.
+
+104  Step 2: Design Performance Assessments
+One particular standard must first be reached for a simple/supported task,
+and later for increasingly more complex/less supported tasks, but the stand-
+ard itself remains the same. This has two important advantages. First, the
+learner can be confronted with all standards from the very beginning of the
+program, which provides a good impression of the final attainment level that
+must be reached at the end of the program. In this way, the learner knows
+what to aim for. Second, it ensures that assessments are based on a broad
+and varied sample of learning tasks, which is important for reaching reliable
+assessments. ‘One measure of performance is no measure of performance,’
+and most studies conclude that reliable performance assessments require at
+least 8–10 tasks (Kogan, Holmboe, & Hauer, 2009).
+Figure 5.4 provides the standards-tasks matrix as a schematic representa-
+tion of how assessments are gathered during the educational program. In
+the rows are the learning tasks, and the X’s indicate on which standards the
+tasks are assessed. Many of the tasks will contain support and guidance, but
+at the end of each task class or level of complexity there will also be unsup-
+ported tasks (in Figure 5.4, T4–T5 and T9). In the columns are the standards
+for performance. These standards are hierarchically ordered according to the
+Standards
+Learning Tasks
+Standards – terminal objective
+Standards –
+Level 1
+s1
+T1
+T2
+T3
+T4
+T5
+T6
+T7
+T8
+T9
+T10
+And so forth...
+s2
+s3
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+X
+s4
+s5
+s6
+s7
+s8
+s9
+s10
+s11
+s12
+Standards –
+Level 1
+Standards – Level 1
+Figure 5.4  Standards-tasks matrix for monitoring learner progress.
+
+Step 2: Design Performance Assessments  105
+skill hierarchy on which the performance objectives and the standards are
+based (in Figure 5.4, there are only three hierarchical levels, but there can be
+more). The standards-tasks matrix can be used to illustrate three principles:
+(a) a distinction can be made between vertical assessment and horizontal
+assessment, (b) the number of relevant standards will increase when tasks
+become more complex, and (c) the increase of the number of relevant stand-
+ards later in the training program can be counterbalanced by assessing on a
+more global level.
+First, vertical assessment focuses on one particular standard: It tells how a
+learner is doing and developing over tasks on one particular aspect of per-
+formance. It reflects the learner’s mastery of distinct aspects of performance
+and yields particularly important information for the identification of points
+for improvement. Horizontal assessment, in contrast, takes all standards into
+account: It reflects how a learner is doing overall and how overall perfor-
+mance is developing over tasks (Sluijsmans, Straetmans, & van Merriënboer,
+2008). It thus reflects the learner’s mastery of the whole complex skill and
+is thus more appropriate for making progress decisions—for example, if a
+learner is ready to continue to a next task class. The use of horizontal and
+vertical assessments for the selection of new learning tasks is part of Step 3
+of the Ten Steps and will be further discussed in the next chapter (in Sec-
+tion 6.4, Individualized Learning Trajectories).
+Second, Figure 5.4 shows that the number of relevant standards increases
+when tasks become more complex, that is, there are more X’s in the lower
+rows than in the higher rows. Although there is a constant set of standards
+for the entire educational program, this does not imply that each separate
+learning task can be assessed based upon the exact same set of standards.
+Not all standards are relevant for all tasks, and more standards will often
+become relevant for more complex tasks. For example, constituent skills of
+the complex skill ‘searching for research literature’ include ‘selecting appro-
+priate databases,’ ‘formulating search queries,’ ‘performing searches,’ and
+‘selecting results’ (cf. Figure 2.2). Each of those constituent skills has its own
+performance objectives and its own standards. However, for the first task
+class, learners may perform searches in only one particular database, and thus
+the standards for ‘selecting appropriate databases’ are not relevant for the
+learning tasks in this task class for the simple reason that there is nothing to
+choose. In general, more and more standards will become relevant as learners
+progress through the educational program and tasks become more complex.
+Third, performance objectives and related standards are hierarchically
+ordered, according to the skill hierarchy, making it possible to vary the level
+of detail of the assessments. Figure 5.5, for example, depicts the standards for
+‘searching for relevant research literature’ ordered according to their cor-
+responding skill hierarchy. The use of standards associated with constituent
+skills high in the hierarchy assess performance at a global level; the added
+use of standards lower in the hierarchy assess performance at an intermediate
+
+106  Step 2: Design Performance Assessments
+level, and the added use of standards at the lowest level of the hierarchy
+assess performance at a highly detailed level (cf. the hierarchical levels of
+standards in the top rows of Figure 5.4). For example, only the standards at
+the level of the constituent skills ‘selecting appropriate databases,’ ‘formulat-
+ing search queries,’ ‘performing searches,’ and ‘selecting results’ are taken into
+account for global assessment. For intermediate-level assessment, standards
+that are part of the performance objectives for constituent skills lower in the
+hierarchy are also taken into account: In addition to standards for ‘formulat-
+ing the search query,’ for example, standards for ‘combining search terms in
+the query’ and ‘translating the client’s research question into relevant search
+terms’ are also taken into account (e.g., pleasant communication [value];
+only use search terms listed in thesauri [criterion]; check relevance of search
+terms using normal working procedures [value]; and complete task within
+five working days [criterion]). For a highly detailed assessment, standards that
+are part of the performance objectives at the lowest level of the hierarchy
+are also taken into account: In addition to standards for ‘combining search
+terms in the query,’ for example, standards for ‘using Boolean operators’ are
+taken into account (e.g., use of Boolean operators is faultless and very fast
+[criterion]). In general, highly detailed assessments will be limited to those
+constituent skills that are not yet mastered by the learners or for which
+learners still have to improve their performance. This makes it possible to
+counterbalance for the fact that more and more standards become relevant
+later in the educational program: Standards that have already been reached
+by the learners are then only assessed on a more global level.
+Figure 5.5 
+Level of detail of assessments related to the hierarchy of constitu-
+ent skills, with their corresponding performance objectives and
+standards.
+
+Step 2: Design Performance Assessments  107
+Development Portfolios
+Development portfolios provide excellent opportunities to implement the
+principles just outlined (Kicken et al., 2009a, 2009b; Van Merriënboer & van
+der Vleuten, 2012). In addition, electronic development portfolios (Beckers,
+Dolmans, & van Merriënboer, 2016) may take over administrative duties
+and computational tasks to provide overviews and summaries, give vertical
+and horizontal assessments, switch to more global assessments when specific
+standards have been reached by the learner, and so forth. A development
+portfolio includes scoring rubrics for assessing the learner’s performance
+on—both supported and unsupported—learning tasks. The assessor can
+select the relevant aspects of performance for each task; for example, from a
+hierarchical list with global objectives at the top and more detailed objectives
+lower in the hierarchy. For each objective, the portfolio shows the standards
+(i.e., criteria, values, attitudes) for acceptable performance and the associ-
+ated scoring rubrics, allowing the assessor to rate the aspect of performance
+under consideration. This process is repeated for all aspects relevant to the
+learning task assessed, and if multiple tasks are assessed, it is repeated for all
+tasks. To improve the informative value of the portfolio, scoring rubrics need
+not be limited to quantitative ratings of particular aspects of performance
+but also include narrative reports, which might be given by the assessor in
+a separate text box, or multimedia information, including spoken messages,
+photographs, and video fragments uploaded into the portfolio. The same
+development portfolio with the same scoring rubrics and thus the same
+standards should be used throughout the educational program so that the
+learner is confronted with all relevant standards from its start. Although the
+learner will not be assessed on all standards immediately, the final attainment
+levels of the program are communicated right from the beginning and help
+the learner work towards them.
+As an example, Figure 5.6 presents a screenshot of an electronic devel-
+opment portfolio used for student hairstylists (STEPP—Structured Task
+Evaluation and Planning Portfolio; Kicken et al., 2009a, 2009b). After each
+learning task, which will typically take the form of styling a client’s or a life-
+like model’s hair, the assessor can update the development portfolio, using
+a computer available at school, in the salon, or even at home. If preferred,
+the portfolio can also be updated after performing a number of tasks. Each
+completed task is characterized in terms of its complexity (i.e., the task class
+it belongs to) and its support/guidance, for example an independently per-
+formed task, a task performed partly by the employer or trainer and partly
+by the learner, or even a task performed by a more experienced peer student
+or trainer and only observed by the learner (i.e., a modeling example). The
+assessor can also upload digital photographs of the client’s hairstyle before
+and after the treatment. To assess performance on a completed task, the asses-
+sor selects the constituent skills relevant for the performed task from the left
+side of the screen (see left part of Figure 5.6).
+
+108  Step 2: Design Performance Assessments
+The constituent skills of the complex skill ‘styling hair’ are hierarchically
+ordered and include, for example, washing and shampooing, haircutting,
+permanent waving, and coloring, but also communicating with clients, sell-
+ing hair care products, operating the cash register, and so forth. Clicking the
+right mouse button on a selected constituent skill shows the performance
+objective for this skill, including standards for acceptable performance (i.e.,
+criteria, values, attitudes). The assessor selects a relevant aspect at the desired
+level of detail by clicking the left mouse button, revealing a scoring rubric
+for this aspect on the right side of the screen. This also makes it possible to
+judge the global aspects first and, only if desired, unfold these global aspects
+to judge the more specific aspects and so forth, until the highest level of detail
+(i.e., the lowest level of the hierarchy) is reached. This offers the opportunity
+to use a high level of detail for judging new or problematic aspects of the
+completed task and, at the same time, use a more global level for judging
+aspects of the task that have already been mastered. At the chosen level of
+detail, the assessor fills out the scoring rubric, the time spent on this aspect
+of performance and, in a separate text box, points for improvement. This
+process is repeated for all aspects relevant for the learning task being assessed,
+and if more than one task is assessed, it is repeated for all tasks. The use of a
+Figure 5.6 
+Screenshot of an electronic development portfolio for student
+hairstylists.

@@ -1,0 +1,977 @@
+product interests you and confine the interview to that product.
+2. Take charge of the interview. Do not hear out a rehearsed sales routine but
+ask directly for the information.
+
+92  How to read a paper
+Chapter 6
+Table 6.1  Checklist for a randomised controlled trial based on the CONSORT
+statement
+Title/abstract
+Do the title and abstract say how participants were allocated to
+interventions (e.g. ‘random allocation’, ‘randomised’ or
+‘randomly assigned’)?
+Introduction
+Is the scientific background and rationale for the study
+adequately explained?
+Methods
+Objectives
+Were the specific objectives and/or hypothesis to be tested stated
+explicitly?
+Participants and
+setting
+Does the paper state the eligibility criteria for participants and the
+settings and locations where the data were collected?
+Interventions
+Does the paper give precise details of the intervention(s) and the
+control intervention(s) and how and when they were
+administered?
+Outcomes
+Have the primary and secondary outcome measures been clearly
+defined? When applicable, have the methods used to enhance
+the quality of measurements (e.g. multiple observations,
+training of assessors) been set out?
+Sample size
+How was sample size determined? When applicable, were any
+interim analyses and/or rules for stopping the study early
+explained and justified?
+Blinding
+(masking)
+Does the paper state whether or not participants, those
+administering the interventions and those assessing the
+outcomes were blinded to group assignment? How was the
+success of blinding assessed?
+Statistical
+methods
+Were the statistical methods used to compare groups for primary and
+secondary outcome(s) and any subgroup analyses, appropriate?
+Details of randomisation
+Sequence
+generation
+Was the method used to generate the random allocation
+sequence, including details of any restrictions (e.g. blocking,
+stratification), clearly described?
+Allocation
+concealment
+Was the method used to implement the random allocation
+sequence (e.g. numbered containers or central telephone)
+stated, and was it made clear whether the sequence was
+concealed until interventions were assigned?
+Implementation
+Does the paper say who generated the allocation sequence, who
+enrolled participants and who assigned participants to their
+groups?
+Results
+Flow diagram
+Is a clear diagram included showing the flow of participants
+through the trial? This should report, for each group, the
+numbers of participants randomly assigned, receiving intended
+treatment, completing the study protocol and analysed for the
+primary outcome.
+Protocol
+deviations
+Are all deviations from the original study protocol explained and
+justified?
+Recruitment
+dates
+Have the authors given the date range during which participants
+were recruited to the study?
+
+Papers that report clinical trials of simple interventions  93
+Chapter 6
+3. Request independent published evidence from reputable peer-­reviewed
+journals.
+4. Do not look at promotional brochures, which often contain unpublished
+material, misleading graphs and selective quotations.
+5. Ignore anecdotal ‘evidence’ such as the fact that a medical celebrity is pre-
+scribing the product.
+6. Using the ‘STEP’ acronym, ask for evidence in four specific areas:
+•• Safety –­ that is, likelihood of long-­term or serious adverse effects caused
+by the drug (remember that rare but serious adverse reactions to new
+drugs may be poorly documented).
+•• Tolerability, which is best measured by comparing the pooled with-
+drawal rates between the drug and its most significant competitor.
+•• eEficacy, of which the most relevant dimension is how the product
+compares with your current favourite.
+•• Price, which should take into account indirect as well as direct costs
+(see section ‘Ten questions to ask about an economic analysis’).
+7. Evaluate the evidence stringently, paying particular attention to the power
+(sample size) and methodological quality of clinical trials and the use of
+surrogate endpoints. Apply the CONSORT checklist (Table 6.1). Do not
+accept theoretical arguments in the drug’s favour (e.g. ‘longer half life’)
+without direct evidence that this translates into clinical benefit.
+Table 6.1  (Continued)
+Title/abstract
+Do the title and abstract say how participants were allocated to
+interventions (e.g. ‘random allocation’, ‘randomised’ or
+‘randomly assigned’)?
+Baseline data
+Are the baseline demographic and clinical characteristics of each
+group described?
+Numbers
+analysed
+Is the number of participants (denominator) in each group included
+in each analysis, and is the analysis by ‘intention to treat’?
+Outcomes and
+estimation
+For each primary and secondary outcome, is there a summary of
+results for each group, and the estimated effect size and its
+precision (e.g. 95% confidence interval)?
+Ancillary
+analyses
+Are all additional analyses described and justified, including
+subgroup analyses, both prespecified and exploratory?
+Adverse events
+Have the authors reported and discussed all important adverse
+events?
+Discussion
+Interpretation
+Is the interpretation of the results justified, taking into account
+study hypotheses, sources of potential bias or imprecision and
+the dangers of multiple comparisons?
+Generalisability
+Have the authors made defensible estimate of the generalisability
+(external validity) of the trial findings?
+Source: Reproduced from Schulz et al. [36] with permission of BMJ Publishing
+Group Ltd.
+
+94  How to read a paper
+Chapter 6
+8. Do not accept the newness of a product as an argument for changing to
+it. Indeed, there are good scientific arguments for doing the opposite.
+9. Decline to try the product via starter packs or by participating in small-­
+scale, uncontrolled ‘research’ studies.
+10. Record in writing the content of the interview and return to these notes
+if the rep requests another audience.
+For more sophisticated advice on how to debunk sponsored clinical trial
+reports that attempt to blind you with statistics, see Montori and colleagues’
+helpful users’ guide [43] and (more tangentially but worth noting) Goldacre’s
+blockbuster on the corporate tricks of ‘big pharma’ [13].
+A note on vaccine trials
+Vaccine trials, a form of RCT designed to test the efficacy of a vaccine in
+preventing disease, have been around for decades, but fast-­track vaccine tri-
+als (in which a new vaccine is rapidly developed in a race against time during
+an epidemic or pandemic) came into the spotlight in 2020 with the rapid
+development of several coronavirus disease 2019 (COVID-­19) vaccines which
+saved millions of lives worldwide. (You can read the story of the Oxford
+vaccine on the COVID-­19 Oxford Vaccine Trial website: https://www.
+research.ox.ac.uk/area/coronavirus-research/vaccine). In April 2020, the UK
+Government rapidly set up  a Vaccine Taskforce and tasked NHS Digital
+develop a service for the ­public to register their interest in participating in
+COVID-­19 vaccine RCTs. This was done through NHS DigiTrials (https://
+digital.nhs.uk/services/nhs-­digitrials), a digital platform which provides a
+service to support and accelerate clinical trials, and reduce the effort and cost
+of developing new drugs and vaccines.
+Vaccine trials also paved the way for new treatments. The success of
+mRNA vaccines against COVID-­19, for example, has sparked renewed inter-
+est in mRNA as a means of delivering therapeutic proteins [44]. But fast-­
+track vaccines against COVID-­19 were not a panacea, and they generated a
+number of controversies. A detailed discussion of all these controversies is
+beyond the scope of this book, but we share one here because it illustrates an
+important basic point about RCTs: that while an experimental trial is a very
+good way of testing the efficacy of a drug or vaccine, it’s not a rock-­solid way
+of detecting rare harms. This is because RCTs are powered to detect a clini-
+cally important difference in efficacy (that is, answering the question ‘How
+well does the drug or vaccine work?’). They are therefore almost always
+underpowered to detect a serious adverse effect that happens only once in
+several thousand patients (in other words, an RCT is less good for answering
+the question ‘is the drug or vaccine 100% safe?’).
+
+Papers that report clinical trials of simple interventions  95
+Chapter 6
+While the benefits of the different vaccines against COVID-­19 outweighed
+the risks of harm in most people, some troubling findings began to appear in
+2021: the Oxford/AstraZeneca vaccine became linked to very rare but occa-
+sionally serious and even fatal blood clots in young women. This finding was
+unexpected and puzzling, and had not been suspected, despite several large
+and well-­conducted clinical trials. The mystery was solved by Professor
+Marie Scully, a consultant haematologist at University College London hos-
+pitals, who identified the mechanism for this rare adverse effect –­ a combina-
+tion of increased tendency for the blood to clot and low platelets –­ and a test
+for it (the PF4 test). Based on an understanding of the underlying mecha-
+nism, doctors now know how to diagnose and treat this rare adverse effect.
+Young people (especially women under the age of 30) in whom the risks of
+this particular vaccine may outweigh the benefits may now choose to have an
+alternative vaccine. You can read more about this remarkable story in
+Bosley [45], Scully et al. [46] and Perry et al. [47]. We discuss the importance
+of mechanistic evidence further in Chapter 18.
+Exercises based on this chapter
+1. Get hold of some advertisements for drugs, from medical journals and in
+publicly oriented sources (DTCA). What claims are being made for these
+products? Are the outcomes ‘hard’ or surrogate? Are the claims made to
+consumers different from those made to doctors? What questions would
+you ask a drug rep if they were trying to persuade you to prescribe the drug?
+2. Using search methods described in Chapter 2, search the literature for evi-
+dence on the management of female sexual dysfunction. Look for review
+articles (especially systematic reviews). What pharmaceutical products are
+recommended for this condition? What outcomes are measured in studies?
+To what extent is the efficacy of drugs for female sexual dysfunction attrib-
+utable to: (a) a placebo effect, and (b) the use of surrogate outcomes?
+3. Review the publications on the controversial granting of accelerated
+approval (by the US FDA in June 2021) to aducanumab for treating
+Alzheimer’s disease. Can you describe why the surrogate end point, the
+drug’s amyloid-­reducing effects, was problematic? Base your answer on
+the ideal features of a surrogate end point listed in Box 6.2.
+References
+1. NHS England. Clinical trials. 2022. https://www.nhs.uk/conditions/clinical-­trials
+(accessed 4 September 2023).
+2. National In statute for Health and Care Research. Clinical Trials Guide, version 2.
+2019. https://www.nihr.ac.uk/documents/clinical-­trials-­guide/20595 (accessed 4
+September 2023).
+
+96  How to read a paper
+Chapter 6
+3. Godlee F. Doctors, patients, and the drug industry. BMJ 2009; 338: b463.
+4. Liang BA, Mackey T. Direct-­to-­consumer advertising with interactive internet
+media: global regulation and public health issues. JAMA 2011; 305: 824–­5.
+5. Shmerling RH. Harvard Health Ad Watch: How direct-­to-­consumer ads hook us.
+Harvard Health [blog post]. 3 March 2022. https://www.health.harvard.edu/blog/
+harvard-­health-­ad-­watch-­what-­you-­should-­know-­about-­direct-­to-­consumer-­
+ads-­2019092017848 (accessed 4 September 2023).
+6. Mackey TK, Cuomo RE, Liang BA. The rise of digital direct-­to-­consumer adver-
+tising? Comparison of direct-­to-­consumer advertising expenditure trends from
+publicly available data sources and global policy implications. BMC Health
+Services Research 2015; 15: 236.
+7. Kaphigst KA, Dejong W, Rudd RE, et al. A content analysis of direct-­to-­consumer
+television prescription drug advertisements. Journal of Health Communication
+2004; 9: 515–­28.
+8. Spurling GK, Mansfield PR, Montgomery BD, et al. Information from pharma-
+ceutical companies and the quality, quantity, and cost of physicians’ prescribing: a
+systematic review. PLoS Medicine 2010; 7: e1000352.
+9. O’Brien MA, Rogers S, Jamtvedt G, et al. Educational outreach visits: effects on
+professional practice and health care outcomes. Cochrane Database of Systematic
+Reviews 2007(4): CD000409.
+10. Becker SJ, Midoun MM. Effects of direct-­to-­consumer advertising on patient
+­prescription requests and physician prescribing: a systematic review of psychiatry-­
+relevant studies. Journal of Clinical Psychiatry 2016; 77: e1293–­300.
+11. Gray MP, San-­Juan-­Rodriguez A, Chen N, et al. Impact of direct-­to-­consumer
+drug advertising during the Super Bowl on drug utilization. Research in Social
+Administrative Pharmacy 2020; 16: 1136–­9.
+12. Sackett DL, Haynes RB, Tugwell P. Clinical Epidemiology: A basic science for
+­clinical medicine. Boston, MA: Little Brown; 1985.
+13. Goldacre B. Bad Pharma: How medicine is broken, and how we can fix it. London:
+Fourth Estate; 2013.
+14. Tavel ME. The placebo effect: the good, the bad, and the ugly. American Journal of
+Medicine 2014; 127: 484–­8.
+15. Howick J, Friedemann C, Tsakok M, et al. are treatments more effective than
+­placebos? a systematic review and meta-­analysis. PLoS One 2013; 8: e62599.
+16. Goodacre S. Uncontrolled before-­after studies: discouraged by Cochrane and the
+EMJ. Emergency Medicine Journal 2015; 32: 507–­8.
+17. Ramos R, Comas-­Cufí M, Martí-­Lluch R, et al. Statins for primary prevention of
+cardiovascular events and mortality in old and very old adults with and without
+type 2 diabetes: retrospective cohort study. BMJ 2018; 362: k3359.
+18. Gøtzsche PC, Liberati A, Torri V, et al. Beware of surrogate outcome measures.
+International Journal of Technology Assessment in Health Care 1996; 12: 238–­46.
+19. Habibi R, Lexchin J, Mintzes B, et al. Unwarranted claims of drug efficacy in phar-
+maceutical sales visits: are drugs approved on the basis of surrogate outcomes pro-
+moted appropriately? British Journal of Clinical Pharmacology 2017; 83: 2549–­56.
+20. Dawoud D, Naci H, Ciani O, et al. Raising the bar for using surrogate endpoints
+in drug regulation and health technology assessment. BMJ 2021; 374: n2191.
+
+Papers that report clinical trials of simple interventions  97
+Chapter 6
+21. Ackley SF, Zimmerman SC, Brenowitz WD, et al. Effect of reductions in amyloid
+levels on cognitive change in randomized trials: instrumental variable meta-­
+analysis. BMJ 2021; 372: n156.
+22. Mahase E. Three FDA advisory panel members resign over approval of
+Alzheimer’s drug. BMJ 2021; 373: n1503.
+23. Roxby P. Alzheimer’s drug aducanumab not approved for use in EU. BBC News
+17  December 2021. https://www.bbc.com/news/health-­59699907 (accessed 11
+September 2023).
+24. European Medicines Agency. Aduhelm (application withdrawn). 2022. https://
+www.ema.europa.eu/en/medicines/human/withdrawn-­applications/aduhelm
+(accessed 11 September 2023).
+25. Portman D, Palacios S, Nappi RE, et al. Ospemifene, a non-­oestrogen selective
+oestrogen receptor modulator for the treatment of vaginal dryness associated with
+postmenopausal vulvar and vaginal atrophy: a randomised, placebo-­controlled,
+phase III trial. Maturitas 2014; 78: 91–­8.
+26. Archer DF, Goldstein SR, Simon JA, et al. Efficacy and safety of ospemifene in
+postmenopausal women with moderate-­to-­severe vaginal dryness: a phase 3,
+­randomized, double-­blind, placebo-­controlled, multicenter trial. Menopause 2019;
+26: 611–­21.
+27. Connolly SJ. Use and misuse of surrogate outcomes in arrhythmia trials.
+Circulation 2006; 113: 764–­6.
+28. Messerli FH, Staessen JA, Zannad F. Of fads, fashion, surrogate endpoints and
+dual RAS blockade. European Heart Journal 2010; 31: 2205–­8.
+29. Harel Z, Gilbert C, Wald R, et  al. The effect of combination treatment with
+aliskiren and blockers of the renin-­angiotensin system on hyperkalaemia and
+acute kidney injury: systematic review and meta-­analysis. BMJ 2012; 344: e42.
+30. Maguire S. Discourse and adoption of innovations: a study of HIV/AIDS
+­treatments. Health Care Management Review 2002; 27: 74.
+31. Kemp R, Prasad V. Surrogate endpoints in oncology: when are they acceptable for
+regulatory and clinical decisions, and are they currently overused? BMC Medicine
+2017; 15: 134.
+32. Walia A, Haslam A, Prasad V. FDA validation of surrogate endpoints in oncology:
+2005–­2022. Journal of Cancer Policy 2022; 34: 100364.
+33. Ciani O, Manyara AM, Chan A-­W, et al. Surrogate endpoints in trials: a call for
+better reporting. Trials 2022; 23: 991.
+34. SPIRIT/CONSORT-­SURROGATE
+reporting
+group.
+SPIRIT/CONSORT-­
+SURROGATE Reporting Guidelines for Surrogate Endpoints. Glasgow: Medical
+Research Council/Chief Scientist Office Social and Public Health Sciences Unit,
+University of Glasgow. https://www.gla.ac.uk/schools/healthwellbeing/research/
+mrccsosocialandpublichealthsciencesunit/programmes/complexity/methods-­
+development/spirit-­consort-­surrogate (accessed 11 September 2023).
+35. Lundh A, Lexchin J, Mintzes B, et al. Industry sponsorship and research outcome.
+Cochrane Database of Systematic Reviews. 2017; (2): MR000033.
+36. Schulz KF, Altman DG, Moher D, et  al. CONSORT 2010 statement: updated
+guidelines for reporting parallel group randomised trials. BMJ 2010; 340: c332.
+
+98  How to read a paper
+Chapter 6
+37. Boutron I, Altman DG, Moher D, et al. CONSORT Statement for Randomized
+Trials of Nonpharmacologic Treatments: A 2017 update and a CONSORT
+­extension for nonpharmacologic trial abstracts. Annals of Internal Medicine
+2017; 167: 40–­7.
+38. Liu X, Rivera SC, Moher D, et al. Reporting guidelines for clinical trial reports
+for interventions involving artificial intelligence: the CONSORT-­AI Extension.
+BMJ 2020; 370: m3164.
+39. Junqueira DR, Zorzela L, Golder S, et  al. CONSORT Harms 2022 statement,
+explanation, and elaboration: updated guideline for the reporting of harms in
+­randomised trials. BMJ 2023; 381: e073725.
+40. Turner L, Shamseer L, Altman DG, et al. Does use of the CONSORT Statement
+impact the completeness of reporting of randomised controlled trials published in
+medical journals? A Cochrane review. Systematic Reviews 2012; 1: 60.
+41. Chalmers I, Glasziou P, Godlee F. All trials must be registered and the results
+published. BMJ 2013; 346: f105.
+42. Herxheimer A. Getting good value from drug reps. Drug and Therapeutics
+Bulletin 1983; 21: 13–­15.
+43. Montori VM, Jaeschke R, Schünemann HJ, et  al. Users’ guide to detecting
+­misleading claims in clinical research reports. BMJ 2004; 329: 1093–­6.
+44. Rohner E, Yang R, Foo KS, et al. Unlocking the promise of mRNA therapeutics.
+Nature Biotechnology 2022; 40: 1586–­600.
+45. Boseley S. How UK doctor linked rare blood-­clotting to AstraZeneca Covid jab.
+The Guardian 13 April 2021. https://www.theguardian.com/society/2021/apr/13/
+how-­uk-­doctor-­marie-­scully-­blood-­clotting-­link-­astrazeneca-­covid-­jab-­university-­
+college-­london-­hospital (accessed 21 February 2024).
+46. Scully M, Singh D, Lown R, et al. Pathologic antibodies to platelet factor 4 after
+ChAdOx1  nCoV-­19 vaccination. New England Journal of Medicine 2021; 384:
+2202–­11.
+47. Perry RJ, Tamborska A, Singh B, et  al. Cerebral venous thrombosis after
+­vaccination against COVID-­19  in the UK: a multicentre cohort study. Lancet
+2021; 398: 1147–­56.
+
+How to Read a Paper: The Basics of Evidence-Based Healthcare, Seventh Edition.
+Trisha Greenhalgh and Paul Dijkstra.
+© 2025 John Wiley & Sons Ltd. Published 2025 by John Wiley & Sons Ltd.
+Papers that report trials
+of complex interventions
+Chapter 7
+Complex interventions
+In Chapter 6, we defined a simple intervention (such as a drug) as one that is
+well demarcated (i.e. it is easy to say what the intervention comprises) and
+lends itself to an ‘intervention on’ versus ‘intervention off’ research design.
+A complex intervention is one that is not well demarcated (i.e. it is hard to
+say  precisely what the intervention is) and which poses implementation
+­challenges for researchers. Complex interventions generally involve
+­multiple interacting components and may operate at more than one level
+(e.g. both individual and organisational) [1]. They include:
+•• advice or education for patients
+•• education or training for health care staff
+•• interventions that seek active and ongoing input from the participant (e.g.
+physical activity, dietary interventions, lay support groups or psychologi-
+cal therapy delivered either face to face or online)
+•• a medical device or smartphone application that requires the patient to use
+it in a particular way and perhaps enter data to be sent remotely to the
+clinician
+•• organisational interventions intended to increase the uptake of evidence-­
+based practice (e.g. audit and feedback), which are discussed in more
+detail in a separate book, How to Implement Evidence-­Based Healthcare [2].
+Professor Penny Hawe and her colleagues [3] have argued that a complex
+intervention can be thought of as a ‘theoretical core’ (the components that
+make it what it is, which researchers must therefore implement faithfully)
+and additional non-­core features that may (indeed, should) be adapted
+­flexibly to local needs or circumstances. For example, if the intervention is
+providing feedback to doctors on how closely their practice aligns with an
+
+100  How to read a paper
+Chapter 7
+evidence-­based hypertension guideline, the core of the intervention might be
+information on what proportion of patients in a given time period achieved
+the guideline’s recommended blood pressure level. The non-­core elements
+might include how the information is given (orally, by letter and by email),
+whether the feedback is given as numbers or as a diagram, whether it is given
+confidentially or in a group-­learning situation and so on.
+Complex interventions need to go through a development phase so that
+the different components can be optimised before being tested in a full-­scale
+randomised controlled trial (RCT) [4]. Typically, there is an initial develop-
+ment phase of qualitative interviews or observations, and perhaps a small
+survey to find out what people would find acceptable, which feed into the
+design the intervention. This is followed by a small-­scale pilot trial
+(­effectively a ‘dress rehearsal’ for a full-­scale trial, in which a small number of
+participants are randomised to see what practical and operational issues
+come up), and finally the full, definitive trial [1].
+Here’s an example. One of Trisha’s research students, a doctor, wanted to
+study the impact of yoga classes on the control of diabetes. She initially spent
+some time interviewing people with diabetes and yoga teachers who worked
+with clients who had diabetes. She designed a small questionnaire to ask peo-
+ple with diabetes if they were interested in yoga, and found that some, but not
+all, were. All this was part of her development phase. The previous research
+literature on the therapeutic use of yoga gave her some guidance on core ele-
+ments of the intervention; for example, there appeared to be good theoretical
+reasons why the focus should be on relaxation-­type exercises rather than the
+more physically demanding strength or flexibility postures.
+The student’s initial interviews and questionnaires gave her a great deal of
+useful information, which she used to design the non-­core elements of the
+yoga intervention. She knew, for example, that her potential participants
+were reluctant to travel very far from home, that they did not want to attend
+more than twice a week, that the subgroup most keen to try yoga were the
+recently retired (age 60–­69  years) and that many potential participants
+described themselves as ‘not very bendy’ and were anxious not to overstretch
+themselves. All this information helped her design the detail of the inter-
+vention, such as who would do what, where, how often, with whom, for how
+long and using what materials or instruments.
+Disappointingly, when the carefully designed complex intervention was
+tested in an RCT, it had no impact on diabetes control compared with waiting
+list controls [5]. In the discussion section of the paper reporting the findings
+of the yoga trial, we offered two alternative interpretations. The first inter-
+pretation was that, contrary to previous non-­randomised study findings,
+yoga has no effect on diabetes control. The second interpretation was that
+yoga may have an impact but despite our efforts in the development phase,
+
+Papers that report trials of complex interventions  101
+Chapter 7
+the complex intervention was inadequately optimised. For example, many
+people found it hard to get to the group, and several people in each class did
+not do the exercises because they found them ‘too difficult’. Furthermore,
+while the yoga teachers put a great deal of effort into the twice-­weekly classes
+and they gave people a tape and a yoga mat to take home, they did not empha-
+sise to participants that they should practise their exercises every day. As we
+discovered, hardly any of the participants did any exercises at home.
+To optimise yoga as a complex intervention in diabetes, therefore, we
+might consider measures such as: (1) getting a doctor or nurse to ‘prescribe’
+it, so that the patient is more motivated to attend every class; (2) working
+with the yoga teachers to design special exercises for older, under-­confident
+people who cannot follow standard yoga exercises and (3) stipulating more
+precisely what is expected as ‘homework’.
+This example shows that when a trial of a complex intervention produces
+negative results, this does not necessarily prove that all adaptations of this
+intervention will be ineffective in all settings. Rather, it tends to prompt the
+researchers to go back to the drawing board and ask how the intervention
+can be further refined and adapted to make it more likely to work. Note that
+because our yoga intervention needs more work, we did not go on directly to
+a full-­scale RCT but returned to the development phase to try to refine the
+intervention.
+Box 7.1 shows some examples of recently published complex intervention
+studies. Not included in that list (or this chapter) are studies of artificial intel-
+ligence interventions, which are covered in Chapter 17.
+Ten questions to ask about a paper describing
+a complex intervention
+The Medical Research Council (MRC) has published a framework in the
+BMJ for developing and evaluating complex interventions [1]. The questions
+given later, about how to appraise a paper describing a complex intervention,
+are based on this MRC framework and other methodological studies [9, 10].
+See also the 2017 extension of the CONSORT statement to include non-­
+pharmacological treatments [11].
+Box 7.1  Examples of complex intervention studies
+•
+• A complex intervention to help women with depression in contexts of
+adversity in South Africa [6]
+•
+• Designing community exercise programmes for older people [7]
+•
+• Improving the coordination of cancer care in France [8]
+
+102  How to read a paper
+Chapter 7
+Question one: What is the problem for which this complex intervention is seen
+as a possible solution?
+It is all too easy to base a complex intervention study on a series of unques-
+tioned assumptions. Teenagers drink too much alcohol and have too much
+unprotected sex, so surely educational programmes are needed to tell them
+about the dangers of this behaviour? This does not follow, of course! The
+problem may be teenage drinking or sexual risk-­taking, but the underlying
+cause of that problem may not be ignorance but (for example) peer pressure
+and messages from the media. By considering precisely what the problem is,
+you will be able to look critically at whether the intervention has been
+(explicitly or inadvertently) designed around an appropriate theory of action
+(see question 4).
+Question two: What was  done in  the developmental phase of  the research
+to inform the design of the complex intervention?
+There are no fixed rules about what should be done in a developmental
+phase, but the authors should state clearly what they did and justify it. If the
+developmental phase included qualitative research (this is usually the case),
+see Chapter 12 for detailed guidance on how to appraise such papers. If a
+questionnaire was used, see Chapter 14. When you have appraised the empir-
+ical work using checklists appropriate to the study design(s), consider how
+these findings were used to inform the design of the intervention. The design
+of the intervention will probably need to be informed by both qualitative and
+quantitative data; how to bring these different sources together is a complex
+challenge which is covered elsewhere [6].
+Question three: What were the  core and  non-­core components of  the
+intervention?
+To put this question another way: (1) what are the things that should be
+standardised so they remain the same wherever the intervention is imple-
+mented? And (2) what are the things that should be adapted to context and
+setting [3]? The authors should state clearly which aspects of the interven-
+tion should be standardised and which should be adapted to local contin-
+gencies and priorities. An under-­standardised complex intervention may
+lead to a paucity of generalisable findings; an over-­standardised one may be
+unworkable in some settings and hence, overall, an underestimate of the
+potential effectiveness of the core elements. The decision as to what is ‘core’
+and what is ‘non-­core’ should be made on the basis of the findings of the
+developmental phase.
+Remember to unpack the control intervention in just as much detail as you
+unpack the experimental one. If the control was ‘nothing’ (or waiting list),
+describe what the participants in the control arm of the trial will not be
+
+Papers that report trials of complex interventions  103
+Chapter 7
+receiving compared with those in the intervention arm. More likely, the
+­control group will receive a package that includes (for example) an initial
+assessment, some review visits, some basic advice and perhaps a leaflet or
+helpline number.
+Defining what the control group is offered will be particularly important
+if the trial addresses a controversial and expensive new care package. In a
+trial of telehealth known as the Whole Systems Demonstrator, the findings
+were interpreted by some commentators as showing that telehealth installed
+in people’s homes leads to significantly lower use of hospital services and
+improved survival rates (albeit at high cost per case)  [12]. However, the
+­intervention group actually received a combination of two interventions:
+the telehealth equipment and regular phone calls from a nurse. The control
+group received no telehealth equipment –­ but no phone calls from the nurse
+either. Perhaps it was the human contact, not the technology, that made the
+difference. Frustratingly, we cannot know. Arguably, the control group
+should have received the phone calls too!
+Question four: What was  the theoretical mechanism of  action of  the
+intervention?
+The authors of a study on a complex intervention should state explicitly how
+the intervention is intended to work, including how the different compo-
+nents fit together. This statement is likely to change as the results of the devel-
+opmental phase are analysed and incorporated into the refinement of the
+intervention.
+It is not always obvious why an intervention works (or why it fails to work),
+especially if it involves multiple components aimed at different levels (e.g.
+individual, family and organisation). A few years ago, Trisha’s team reviewed
+the qualitative sections of research trials on school-­based feeding pro-
+grammes for disadvantaged children [13]. In 19 studies, all of which had
+tested this complex intervention in an RCT (see the linked Cochrane review
+and meta-­analysis [14]), we found a total of six different mechanisms by this
+intervention may have improved nutritional status, school performance or
+both: long-­term correction of nutritional deficiencies; short-­term relief of
+hunger; the children felt valued and looked after; reduced absenteeism;
+improved school diet inspired improved home diet and improved literacy
+in one generation improved earning power and hence reduced the risk of
+poverty in the next generation.
+When critically appraising a paper on a complex intervention, you will
+need to make a judgement on whether the mechanisms offered by the authors
+are plausible and adequate. Common sense is a good place to start here, as is
+discussion among a group of experienced clinicians and service users. You
+may have to deduce the mechanism of action indirectly if the authors did not
+
+104  How to read a paper
+Chapter 7
+state it explicitly. A review a few years ago by Grol and Grimshaw [15] showed
+that only 27% of studies of implementing evidence included an explicit
+­theory of change.
+Question five: What outcome measures were used and were they sensible?
+With a complex intervention, a single outcome measure may not reflect
+all the important effects that the intervention may have. While a trial of
+a  drug against placebo in diabetes would usually have a single primary
+­outcome measure (typically the HbA1c blood test) and perhaps two or
+three  secondary outcome measures (such as body mass index, overall
+­cardiovascular risk and quality of life), a trial of an educational intervention
+may have multiple outcomes, all of which are important in different ways. In
+addition to markers of diabetic control, cardiovascular risk and quality of
+life, it would be important to know whether staff found the educational
+intervention acceptable and practicable to administer, whether people
+showed up to the sessions, whether the participants’ knowledge changed,
+whether they changed their self-­care behaviour, whether the organisation
+became more patient-­centred, whether calls to a helpline increased or
+decreased, and so on.
+When you have answered questions one to five, you should be able to
+express a summary so far in terms of population, intervention, comparison
+and outcome, although this is likely to be less succinct than an equivalent
+summary for a simple intervention. Now, let’s turn to the results section of
+the paper.
+Question six: What were the findings?
+Note, from question five, that a complex intervention may have significant
+impact on one set of outcome measures but no significant impact on other
+measures. Findings such as these need careful interpretation. Trials of self-­
+management interventions (in which people with chronic illness are
+taught to manage their condition by altering their lifestyle and titrating
+their medication against symptoms or home-­based tests of disease status)
+are widely considered to be effective. In fact, such programmes rarely
+change the underlying course of the disease or make people live longer –­
+they just make people feel more confident in managing their illness [16,17]!
+Sometimes, however, researchers produce a complex intervention that
+does improve ‘hard’ outcomes like disease severity. For example, Hilary
+Pinnock and her team showed that, in relation to self-­management inter-
+ventions for asthma, improvements in both disease severity and quality of
+life are  possible if self-­management education is accompanied by two
+things: addition of a ­personalised action plan and regular professional
+
+Papers that report trials of complex interventions  105
+Chapter 7
+review  [18]. If that intervention sounds complex, it is  –­ but that’s the
+­reality of changing behaviour.
+Question seven: What process evaluation was  done and  what were the  key
+findings? In  particular, to  what extent was  the intervention implemented
+as planned (‘implementation fidelity’)?
+A process evaluation is a (mostly) qualitative study carried out in parallel
+with an RCT, which collects information on the practical challenges faced
+by front-­line staff trying to implement the intervention [1,9,10,19]. In our
+study of yoga in diabetes, for example, researchers (one of whom was a
+­medical student doing a BSc project) sat in on the yoga classes, inter-
+viewed patients and staff, collected the minutes of planning meetings and
+generally asked the question ‘How’s it going?’ [5]. One key finding from
+this was the inappropriateness of some of the venues. Only by actually
+being there when the yoga class was happening could we have discovered
+that it’s impossible to relax and meditate in a public leisure centre with
+regular announcements over a very loud intercom! Process evaluations
+should determine whether the intervention was implemented as planned
+(‘fidelity’) or if compromises were made (e.g reducing the intensity of con-
+tact) [20]. They will also capture the views of participants and staff about
+how to refine the intervention and/or why it may not be working as
+planned.
+Question eight: If the findings were negative, to what extent can this be explained
+by implementation failure and/or inadequate optimisation of the intervention?
+This question follows on from the process evaluation. In Trisha’s review of
+school-­based feeding programmes (see question 4), many studies had nega-
+tive results and, on reading the various papers, the review team came up with
+a number of explanations why school-­based feeding might not improve
+either growth or school performance [13]. For example, the food offered may
+not have been consumed, or it provided too little of the key nutrients; the
+food consumed may have had low bioavailability in undernourished children
+(e.g. it was not absorbed because their intestines were swollen and damaged);
+there may have been a compensatory reduction in food intake outside
+school (e.g. the evening meal was given to another family member if the child
+was known to have been fed at school); supplementation may have occurred
+too late in the child’s development or the programme may not have been
+implemented as planned (e.g. in one study, some of the control group were
+given food supplements because front-­line staff felt, probably rightly, that
+it was unethical to give food to half the hungry children in a class but not the
+other half).
+
+106  How to read a paper
+Chapter 7
+Question nine: If the findings varied across different subgroups, to what extent
+have the authors explained this by refining their theory of change?
+Did the intervention improve the outcomes in women but not in men? In
+highly educated affluent people with good Internet access but not in less-­
+educated, less well-­off people with poor or no Internet access? In primary
+care settings but not in secondary care? Or in Manchester but not in Delhi?
+If so, ask why. This ‘why’ question is another judgement call, because it’s a
+matter of interpreting findings in context. In general, ‘why’ questions can’t
+be answered purely by applying a technical algorithm or checklist. Look in
+the discussion section of the paper and you should find the authors’ expla-
+nation of why subgroup X benefited but subgroup Y didn’t. They should also
+have offered a refinement of their theory of change that takes account of
+these differences. For example, the studies of school feeding programmes we
+reviewed a few years ago showed (overall) statistically greater benefit in
+younger children, which led the authors of these studies to suggest that there
+is a critical window of development, after which even nutritionally rich sup-
+plements have limited impact on growth or performance [13,14].
+Question ten: What further research do the authors believe is needed and is this
+belief justified?
+As you will know if you have read this chapter up to this point, complex
+interventions are multifaceted, nuanced and impact on multiple different
+outcomes. Authors who present studies of such interventions have a respon-
+sibility to tell us how their study has shaped the overall research field. They
+should not conclude merely that ‘more research is needed’ (an inevitable
+follow-­on from any scientific study) but they should indicate where research
+efforts might best be focused. Indeed, one of the most useful conclusions
+might be a statement of the areas in which further research is not needed!
+The authors should state, for example, whether the next stage should be new
+qualitative research, a new and bigger RCT or further analysis of data already
+gathered.
+Exercises based on this chapter
+1. Before you look up any literature, design a complex intervention to
+­promote smoking cessation in pregnant women. Remember that
+­smoking is more prevalent in poor, disadvantaged (e.g. homeless) and
+some minority ethnic groups (who may not be fluent in English). When
+you have  designed your intervention, do a literature search to find
+­studies of actual interventions. What did the researchers do? What was their
+theory of change? What did they find –­ and what explains these findings?
+
+Papers that report trials of complex interventions  107
+Chapter 7
+2. Design a complex intervention to improve the quality of education for a
+clinical group (doctors, nurses, midwives and so on). Think about how
+you might intervene to change the behaviour of both students and teach-
+ers. What is your theory of change? What initial qualitative work might
+you do to develop your intervention? What would be the core features of
+your intervention? If you were going to test this intervention in an RCT,
+what would your control intervention be and what would your process
+evaluation look like?
+3. Think about a non-­drug intervention such as education, psychotherapy
+or patient use of apps. Hunt out some RCTs of interventions you’re
+­thinking of using yourself (or recommending to patients). Describe
+both  the ‘core’ and ‘non-­core’ elements of the intervention. Apply the
+CONSORT checklist for non-­drug interventions to evaluate the study’s
+quality [11].
+References
+1. Skivington K, Matthews L, Simpson SA, et al. A new framework for developing and
+evaluating complex interventions: update of Medical Research Council guidance.
+BMJ 2021; 374, n2061.
+2. Greenhalgh T. How to Implement Evidence-­Based Healthcare. Oxford: Wiley-­
+Blackwell; 2018.
+3. Hawe P, Shiell A, Riley T. Complex interventions: how ‘out of control’ can a
+­randomised controlled trial be? BMJ 2004; 328(7455): 1561–­3.
+4. O’Cathain A, Croot L, Duncan E, et  al. Guidance on how to develop complex
+­interventions to improve health and healthcare. BMJ Open 2019; 9(8): e029954.
+5. Skoro-­Kondza L, Tai SS, Gadelrab R, et al. Community based yoga classes for type
+2 diabetes: an exploratory randomised controlled trial. BMC Health Services
+Research 2009; 9(1): 33.
+6. Burgess RA, Jeske N, Rasool S, et al. Exploring the impact of a complex interven-
+tion for women with depression in contexts of adversity: a pilot feasibility study of
+COURRAGE-­plus in South Africa. International Journal of Social Psychiatry 2022;
+68(4): 873–­80.
+7. Bird ML, Mortenson WB, Eng JJ. Evaluation and facilitation of intervention fidelity
+in community exercise programs through an adaptation of the TIDier framework.
+BMC Health Services Research 2020; 20: 68.
+8. Colombani F, Sibé M, Kret M, et al. EPOCK study protocol: a mixed-­methods
+research program evaluating cancer care coordination nursing occupations in
+France as a complex intervention. BMC Health Services Research 2019; 19: 483.
+9. Noyes J, Booth A, Moore G, et  al. Synthesising quantitative and qualitative
+­evidence to inform guidelines on complex interventions: clarifying the purposes,
+designs and outlining some methods. BMJ Global Health 2019; 4(Suppl 1):
+e000893.
+
+108  How to read a paper
+Chapter 7
+10. Paparini S, Papoutsi C, Murdoch J, et al. Evaluating complex interventions in con-
+text: systematic, meta-­narrative review of case study approaches. BMC Medical
+Research Methodology 2021; 21: 225.
+11. Boutron I, Altman DG, Moher D, et al. CONSORT statement for randomized tri-
+als of nonpharmacologic treatments: a 2017 update and a CONSORT extension
+for nonpharmacologic trial abstracts. Annals of Internal Medicine 2017;167:
+40–­47Schulz.
+12. Steventon A, Bardsley M, Billings J, et al. Effect of telehealth on use of secondary
+care and mortality: findings from the Whole System Demonstrator cluster ran-
+domised trial. BMJ 2012; 344: e3874.
+13. Greenhalgh T, Kristjansson E, Robinson V. Realist review to understand the effi-
+cacy of school feeding programmes. BMJ 2007; 335: 858–­61.
+14. Kristjansson EA, Robinson V, Petticrew M, et al. School feeding for improving the
+physical and psychosocial health of disadvantaged elementary school children.
+Cochrane Database of Systematic Reviews 2007; (1): CD004676.
+15. Grol R, Grimshaw J. From best evidence to best practice: effective implementa-
+tion of change in patients’ care. Lancet 2003; 362: 1225–­30.
+16. Foster G, Taylor S, Eldridge S, et al. Self-­management education programmes by
+lay leaders for people with chronic conditions. Cochrane Database of Systematic
+Reviews 2007; (4): CD005108.
+17. Nolte S, Osborne RH. A systematic review of outcomes of chronic disease self-­
+management interventions. Quality of Life Research 2013; 22: 1805–­16.
+18. Pinnock H, Parke HL, Panagioti M, et al. Systematic meta-­review of supported
+self-­management for asthma: a healthcare perspective. BMC Medicine 2017;
+15(1): 64.
+19. Lewin S, Glenton C, Oxman AD. Use of qualitative methods alongside ran-
+domised controlled trials of complex healthcare interventions: methodological
+study. BMJ 2009; 339: b3496.
+20. Hasson H. Systematic evaluation of implementation fidelity of complex interven-
+tions in health and social care. Implementation Science 2010; 5: 67.
+
+How to Read a Paper: The Basics of Evidence-Based Healthcare, Seventh Edition.
+Trisha Greenhalgh and Paul Dijkstra.
+© 2025 John Wiley & Sons Ltd. Published 2025 by John Wiley & Sons Ltd.
+Papers that report diagnostic
+or screening tests
+Chapter 8
+Ten suspects in the dock
+If you are new to the concept of validating diagnostic tests, and if algebraic
+explanations (‘let’s call this value x. . .’) leave you cold, the following example
+may help you. Ten suspects are awaiting trial for murder. Only three of them
+actually committed a murder; the other seven are innocent of any crime.
+A jury hears each case and finds six of the suspects guilty of murder. Two
+of the convicted are true murderers. Four suspects are wrongly imprisoned.
+One murderer walks free.
+This information can be expressed in what is known as a two-­by-­two table
+(Figure 8.1). Note that the ‘truth’ (i.e. whether or not each suspect really com-
+mitted a murder) is expressed along the horizontal title row, whereas the
+jury’s verdict (which may or may not reflect the truth) is expressed down the
+vertical title row.
+You should be able to see that these figures, if they are typical, reflect a
+number of features of this particular jury:
+•• This jury correctly identifies two in every three true murderers.
+•• It correctly acquits three of every seven innocent people.
+•• If this jury has found a person guilty, there is still only a one in three
+chance that the person actually committed the murder.
+•• If this jury found a person innocent, they have a three in four chance of
+actually being innocent.
+•• In 5 cases of every 10, the jury gets the verdict right.
+These five features constitute, respectively, the sensitivity, specificity,
+­positive predictive value, negative predictive value and accuracy of this jury’s
+performance. The rest of this chapter considers these five features applied to
+diagnostic (or screening) tests when compared with a ‘true’ diagnosis or gold
+standard. Later in this chapter, we introduce a sixth, slightly more complicated
+
+110  How to read a paper
+Chapter 8
+(but very useful), feature of a diagnostic test –­ the likelihood ratio. (After you
+have read the rest of this chapter, look back at this section. You should, by
+then, be able to work out that the likelihood ratio of a positive jury verdict in
+the above-­mentioned example is 1.17, and that of a negative one 0.78. If you
+can’t, don’t worry –­ many eminent clinicians have no idea what a likelihood
+ratio is.)
+Validating diagnostic tests against a gold standard
+Let’s consider a urine dipstick test and diabetes, which was the example
+­originally offered in the first edition of this book when urine testing for
+­diabetes was widespread in UK. Urine testing is now out of favour (for good
+reason) and that’s why the example is still a good one to work through. A
+middle-­aged man had been feeling thirsty and had asked his general practi-
+tioner (GP) to be tested for diabetes, which runs in his family. An assistant in
+his GP’s surgery had asked him to produce a urine specimen and dipped a
+special stick in it. The stick stayed green, which meant, apparently, that there
+was no sugar (glucose) in his urine. This, the assistant had said, meant that he
+did not have diabetes. Is this possible?
+You should be able to explain to the patient that the test result did not
+necessarily mean this at all, any more than a ‘not guilty’ verdict necessarily
+means that someone is innocent of murder. According to the World
+Health Organization (WHO) and UK National Institute for Health and Care
+Excellence (NICE), we should suspect a diagnosis of type 2 diabetes ‘if an
+adult presents with persistent hyperglycaemia that may be accompanied
+by clinical features’. Typical symptoms of diabetes include thirst, passing large
+amounts of urine, blurred vision, tiredness. Persistent hyperglycaemia is
+defined as HbA1c of 48 mmol/mol (6.5%) or more; fasting plasma glucose
+level of 7 mmol/l or more; or random plasma glucose of 11.1 mmol/l or more
+in the presence of symptoms or signs of diabetes (although, in a symptomatic
+True criminal status
+Jury verdict
+‘Guilty’
+‘Innocent’
+Murderer
+Not murderer
+Rightly convicted
+Wrongly acquitted
+Wrongly convicted
+Rightly acquitted
+2 suspects
+4 suspects
+1 suspect
+3 suspects
+Figure 8.1  2 × 2 table showing outcome of trial for 10 suspects accused of murder.
+
+Papers that report diagnostic or screening tests  111
+Chapter 8
+patient, a single HbA1c or fasting plasma glucose level can be used, it is sen-
+sible to repeat the tests to confirm the diagnosis of type 2 diabetes) and
+plasma glucose of 11.1 mmol/l 2 hours after a 75-­g oral glucose load (the
+much-­dreaded ‘glucose tolerance test’, where the participant has to glug
+down every last drop of a sickly glucose drink and wait 2 hours for a blood
+test) [1–­3]. These values must be achieved on two separate occasions if the
+person has no symptoms but on only one occasion if they have typical symp-
+toms of diabetes (thirst, passing large amounts of urine, etc.).
+These stringent criteria can be termed the gold standard for diagnosing dia-
+betes. In other words, if you fulfil the WHO/NICE criteria, you can call yourself
+diabetic, and if you don’t, you can’t (although note that official definitions of
+what is and isn’t a disease change regularly, and indeed, every time we produce
+a new edition of this book we have to see whether the ones we have cited have
+changed in the light of further evidence). The same cannot be said for dipping
+a stick into a random urine specimen. For one thing, you might have true dia-
+betes but have a high renal threshold; that is, your kidneys conserve glucose
+much better than most people’s, so your blood glucose level would have to be
+higher than most people’s for any glucose to appear in your urine. Alternatively,
+you may be an otherwise normal individual with a low renal threshold, so glu-
+cose leaks into your urine even when there isn’t any excess in your blood (this
+happens, for example, in pregnancy). In fact, as anyone with diabetes will tell
+you, diabetes is very often associated with a negative test for urine glucose. This
+is why urine testing, despite the advantages listed in the next paragraph, should
+generally not be used in either diagnosis or monitoring of diabetes [4].
+There are, however, many advantages in using a urine dipstick rather than
+the full-­blown glucose tolerance test to check whether someone might have
+diabetes. The test is inexpensive, convenient, easy to perform, acceptable to
+most patients and gives an instant, yes/no result. In real life, people like the
+person in the above example may decline to take an oral glucose tolerance test,
+especially if they are self-­employed and asked to miss a day’s work for the test,
+or even to have a blood test. Even if the patient was prepared to go ahead with
+it, their GP might decide (rightly or wrongly) that their symptoms did not merit
+the expense of this relatively sophisticated investigation. We hope you can see
+that even though the urine test cannot say for sure if ­someone is diabetic, it has
+something of a practical edge over the gold ­standard. That, of course, is why
+some people still use it, especially in low-­resource environments.
+To assess objectively just how useful the urine glucose test for diabetes
+is, we would need to select a sample of people (say, 100) and do two tests
+on each of them: the urine test (screening test) and a standard oral glucose
+tolerance test (gold standard). We could then see, for each person, whether
+the result of the screening test matched the gold standard. Such an exercise is
+known as a validation study. We could express the results of the validation
+
+112  How to read a paper
+Chapter 8
+study in a two-­by-­two table (also known as a two-­by-­two matrix), as in
+Figure 8.2, and calculate various features of the test as in Table 8.1, just as
+we did for the features of the jury above.
+If the values for the various features of a test (such as sensitivity and
+­specificity) fell within reasonable limits, we would be able to say that the
+Result of screening test
+a + b
+a + c
+c + d
+b + d
+a
+c
+b
+d
+Result of gold standard test
+Disease positive
+Test positive
+True positive
+False positive
+Test negative
+False negative
+True negative
+Disease negative
+Figure 8.2  2 × 2 table notation for expressing the results of a validation study for a
+diagnostic or screening test.
+Table 8.1  Features of a diagnostic test that can be calculated by comparing it with a
+gold standard in a validation study
+Feature of the
+test
+Alternative name
+Question that the feature
+addresses
+Formula (see
+Figure 8.1)
+Sensitivity
+True positive rate
+(positive in
+disease)
+How good is this test at
+picking up people who have
+the condition?
+a/a + c
+Specificity
+True negative rate
+(negative in
+health)
+How good is this test at
+correctly excluding people
+without the condition?
+d/b + d
+Positive
+predictive
+value
+Post-­test
+probability of a
+positive test
+If a person tests positive, what
+is the probability that they
+have the condition?
+a/a + b
+Negative
+predictive
+value (NPV)
+Indicates the post-­
+test probability
+of a negative
+testa
+If a person tests negative, what
+is the probability that they
+do not have the condition?
+d/c + d
+Accuracy
+–­
+What proportion of all tests
+have given the correct result
+(i.e. true positives and true
+negatives as a proportion of
+all results)?
+a + d/a + b + c + d
+Likelihood
+ratio of a
+positive test
+–­
+How much more likely is
+positive test to be found in a
+person with, as opposed to

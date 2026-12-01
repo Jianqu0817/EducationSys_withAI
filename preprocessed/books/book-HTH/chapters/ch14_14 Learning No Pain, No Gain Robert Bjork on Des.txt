@@ -1,0 +1,470 @@
+14    Learning
+151
+DOI: 10.4324/9781003228165-17
+ROBERT BJORK ON DESIRABLE DIFFICULTIES
+LEARNING: NO PAIN,
+NO GAIN
+14
+1
+2
+3
+4
+5
+INTER—
+LEAVING
+CONTEXTUAL
+INTERFERENCE
+SPACED
+PRACTICE
+REDUCED
+FEEDBACK
+TESTS FOR
+LEARNING
+
+152
+3
+Teaching Techniques
+14
+LEARNING: NO PAIN,
+NO GAIN
+CHAPTER
+Memory and metamemory considerations in the
+­training of human beings
+1
+QUOTE
+
+“Conditions that yield a high rate of correct responses during
+training can fail to support performance in the posttraining
+environment; conversely, conditions that appear to slow or
+impede performance during training can enhance the subsequent
+real-world performance.” 
+2
+Why You Should Read This Chapter
+Imagine you’re training to play a sport like football (soccer for our
+American friends) – and the coach trains you in all of the aspects of
+the game but without an opponent. Or that you’re practicing free kicks
+but with a row of dummy defenders and without a goalkeeper. While
+you may perfect some specific aspects of the different situations, you’ll
+probably be near worthless in a match. Why? Because you haven’t
+practiced dribbling while a defender has tried to steal the ball or when
+two or more defenders converge on you or . . . for the free kick, you’ve
+learned to kick the ball, but there were no defenders jumping and/or
+rushing you, no teammates ready to change the ball’s trajectory and no
+goalkeeper who tried to break your concentration or who dove to block
+your shot. These are some of the things, among many, that you encounter
+in a real life match. A good trainer will add these to the training. They’ll
+make all of the things more difficult to carry out, but these difficulties
+are desirable because only with them will you learn and acquire the
+skills needed to play your position in a match situation. The trainer has
+1
+BJORK, R. A. (1994B). MEMORY AND METAMEMORY CONSIDERATIONS IN THE TRAINING OF HUMAN
+BEINGS. IN J. METCALFE  & A. SHIMAMURA (EDS.), METACOGNITION: KNOWING ABOUT KNOWING
+(PP. 185–205). MIT PRESS.
+2
+BJORK, R. A. (1994A). INSTITUTIONAL IMPEDIMENTS TO EFFECTIVE TRAINING. IN D. DRUCKMAN & R. A.
+BJORK (EDS.), LEARNING, REMEMBERING, BELIEVING: ENHANCING INDIVIDUAL AND TEAM PERFORMANCE
+(PP. 295–306). NATIONAL ACADEMY PRESS.
+
+153
+14    Learning
+employed “desirable difficulties”; strategically chosen and implemented
+impediments that have helped you learn and ultimately function better
+when you really need to.
+Robert Bjork is the man who coined the phrase desirable difficulties
+with respect to learning and training. This chapter discusses what
+desirable difficulties are, how and why they work, and what a number of
+desirable difficulties for learning are.
+Abstract of the Chapter
+In recent papers, Christina and Bjork (1991) and Schmidt and Bjork
+(1992) have argued that training programs are often much less effective
+than they could be. A central part of the argument is that individuals
+responsible for training are often misled as to what are, and are not,
+effective conditions of practice. Conditions that enhance performance
+during training are assumed, implicitly or explicitly, to be the conditions
+of choice with respect to enhancing the goal of training: namely, long-
+term posttraining performance. That assumption, however, is frequently
+questionable and sometimes dramatically wrong. Manipulations that
+speed the rate of acquisition during training can fail to support long-
+term posttraining performance, while other manipulations that appear
+to introduce difficulties for the learner during training can enhance
+posttraining performance.
+The Chapter
+The goal of education or teaching is, or at least should be, that learners
+can remember and recall what they’ve learnt long after it’s been taught
+and that they can transfer what they’ve learnt to new/other situations
+both inside and outside the school environment. In other words the
+learning should be durable, not only until the exam or the end of the
+term but much later in the next class, school level, and the rest of their
+lives even after not using it for a while.
+A second goal of education is to help learners form a representation
+(we call this a mental or cognitive schema) that they can quickly and
+easily access the knowledge or skill when it’s needed. That learners
+can draw upon that schema in situations that differ from the learning
+situation and generalise it to those situations. In Bjork’s words, “Stated
+in terms of human memory, then, we would like a training program
+not only to produce a stored representation of the targeted knowledge
+in long-term memory, but also to yield a representation that remains
+accessible (recallable) as time passes and contextual cues change”
+(p. 186–187).
+Remember and
+recall
+Cognitive schema
+
+154
+3
+Teaching Techniques
+Human memory is peculiar in that we don’t store information in our
+long-term memories as literal recordings that we can play back when
+needed, but rather that we store it in a semantic way in terms of what it
+means to us and how it’s associated to other things in our memory.
+SEMANTIC VS. EPISODIC MEMORY
+Semantic memory is the knowledge that we have accumulated
+in our long-term memories about what we know of the
+world around us. It consists of facts, ideas, and concepts and is
+entwined in our experiences and is dependent on our culture.
+Examples of what we can have in our semantic memory include
+the number of lines in a sonnet and the possible rhyme schemes
+used, what the northern lights (aurora borealis) are, how to
+bake cookies, and knowing what animals are mammals and what
+the characteristics of mammals are.
+Episodic memory, on the other hand, is a type of long-
+term memory that involves the recollection of specific events,
+situations, and experiences that we have encountered (i.e.,
+episodes in our lives). Examples of what we can have in our
+episodic memory are what you remember about how you
+felt when you first read a Shakespeare sonnet, how your
+grandmother’s cookies tasted and smelled, what the northern
+lights looked like in Finland when you camped there with your
+partner, and how amazed you were when you saw a tree shrew
+and a blue whale at a museum exhibition and learned that they
+were both mammals.
+Semantic and
+episodic memory
+The more often and the more ways we store (encode) it, the better.
+A second peculiarity of our memory is that retrieving information itself
+is a powerful learning event. The information that we recall isn’t left in
+the same state it was prior to our retrieving it. Retrieving the information
+actually makes that information more recallable in the future. Bjork calls
+the act of retrieval a memory modifier. The more often and the more ways
+we retrieve information the better and easier future recall is. He posits
+that “as a learning event . . . a successful retrieval can be considerably
+more potent than an additional study opportunity, particularly in
+terms of facilitating long-term recall” (p. 188). In other words, durable
+and flexible learning is partly determined by how that information is
+encoded/stored (i.e., whether and how it is understood) and partly by
+practicing the retrieval process.
+Encoding and
+Retrieval
+
+155
+14    Learning
+The Need to Introduce Difficulties for the Learner
+Bjork at this point asks the question: “What specific manipulations of
+training, then, are best able to foster the long-term goals of training,
+whether stated in terms of measures of posttraining performance or in
+terms of underlying memory representations?” (p. 189). While being
+cognisant of the fact that the exact blend of techniques is debatable,
+one general characteristic of that mixture is that it would introduce
+difficulties and challenges for the learner. At this point he introduces
+five – in his words – manipulations that we today call desirable
+difficulties.
+The first manipulation (desirable difficulty) is varying the conditions
+of practice. Similar to what Van Merriënboer posits in his 4 Component
+Instruction Design model (4C/ID; see Chapter 8) Bjork states that
+“introducing variation and/or unpredictability in the training
+environment causes difficulty for the learner but enhances long-term
+performance – particularly the ability to transfer training to novel but
+related task environments” (p. 189). We now call this interleaving. Yes,
+practicing the same thing over and over in the same situation will lead to
+speed and accuracy at that moment (for example practicing calculating
+the area of a right-angle triangle for ten such triangles and a day later
+doing the same for an obtuse triangle, and so on), but when confronted
+with all different types of triangles where you need to calculate the area,
+it would have been better to have mixed all the different types of triangles
+during learning and practice. Practicing tasks in random fashion, rather
+than blocking by task type, might impair performance during learning
+but enhances long-term performance.
+The second desirable difficulty is providing contextual interference. Very
+similar to the first, here you make the task environment – not the task –
+more variable or unpredictable “in a way that creates, at least temporarily,
+interference for the learner” (p. 190). Here, things are practiced under
+conditions in which certain contextual factors prohibit quick and smooth
+mastery like varying the difficulty or the redundancy of information
+(sometimes certain information is present and sometimes it isn’t).
+Consider troubleshooting and then remedying a process like distilling
+whisky. In one task the process is disrupted by one factor (the heat of the
+stoking fire) and in the other the amount of sugar in the malted barley.
+Anyone learning to distil whisky would have to contend with this kind
+of contextual interference, yet an approach such as this has been shown
+to lead to better retention and transfer performance than practice under
+non-interfering conditions.
+The third difficulty is distributing practice on a given task. We as
+teachers and students as learners tend to mass practice or study sessions
+Interleaving
+Contextual
+interference
+Distributed practice
+or Spaced practice
+
+156
+3
+Teaching Techniques
+into one long whole (e.g., cramming for an exam the night before) which
+produces better short-term performance or recall on the exam, while
+distributing practice or study sessions on a given task over time (e.g.,
+studying for the exam over a few shorter study sessions spread over time)
+is markedly superior for long-term performance or recall.
+Difficulty number four is reducing feedback to the learner. Bjork
+notes that while it’s commonly held that giving feedback aids in skill
+acquisition, and the more immediate, frequent, and/or accurate it is,
+the better it is for learning and performance. In contrast, he states that
+based upon research by Richard Schmidt and colleagues (e.g., Schmidt,
+1991; Winstein & Schmidt, 1990), reducing feedback frequency makes
+life more difficult for the learner during training, but can enhance post-
+training performance. The reason for this is that frequent feedback
+can guide learners toward expected performance and even create a
+dependency where they rely on the feedback to guide their behaviour.
+When this happens, “the learning needed to produce proficient
+posttraining performance in retention or transfer either does not occur
+or occurs only at a weak level” (Christina & Bjork, 1991, p. 47), putting the
+learner at a disadvantage when there is little or no feedback.
+The fifth and final desirable difficulty is using tests as learning events,
+what we now call retrieval practice. In this respect, retrieving what has
+been learnt is considerably better for long-term retention than restudying
+what you’ve learnt in facilitating future recall. Also, prior testing
+increases the learning on subsequent study trials (that is, reading, testing,
+and then rereading). As is the case with the other desirable difficulties,
+using tests rather than restudy or increasing the difficulty of such tests,
+may seem counter­productive during learning as measured by a test at
+the end of the study session, but leads to better recall after a delay. This
+success is increased when the testing events are spaced over time (see
+difficulty 3).
+The Million Dollar Question
+The question is then, if we know all of this then why “are massed
+practice, excessive feedback, fixed conditions of training, and limited
+opportunities for retrieval practice – among other nonproductive
+manipulations – such common features of real-world training
+programs?” (p. 193). Bjork chalks this up to three things: misperceptions
+of the trainer, metamemory considerations, and misperceptions of the
+learner.
+“Misperceptions of the teacher” is an umbrella term for a number of
+phenomena. First, teachers are overexposed to the daily performance
+and evaluative reactions of their students. Teachers are vulnerable to,
+Reducing feedback
+Retrieval practice
+Teacher
+misperceptions
+
+157
+14    Learning
+in Bjork’s words, “a type of operant conditioning, where the reinforcing
+events are improvements in the performance and/or happiness” (p. 193)
+of students. Second, teachers are often evaluated in terms of their
+students” performance and satisfaction. Short-term performance and
+ease of study determine the evaluation score more than long-term
+learning and transfer. Third, teachers don’t see the long-term results.
+Students go off to other grades with other teachers or even other schools
+so later success or failure isn’t seen.
+PERFORMANCE VS. LEARNING
+When we speak of “learning” we’re talking about relatively long-
+lasting/permanent changes in our long-term memory (Kirschner
+et al., 2006) or behaviour. On the other hand, when we speak of
+“performance” we’re talking about temporary changes or variations
+in our knowledge or behaviour that is usually determined
+during or directly after the learning experience. In other words,
+performance is a short-term change while learning is long-term
+change. One is observable while the other is largely invisible.
+Performance vs.
+Learning
+Metamemory, or what we nowadays call metacognition, is the extent
+to which learners can validly and reliably judge their own learning
+or competence. Bjork states, “Individuals who have illusions of
+comprehension or competence pose a greater hazard to themselves and
+others than do individuals who correctly assess that they lack some
+requisite information or skill” (p. 194). Judging one’s own learning isn’t
+something that children or adolescents (and very often also adults) are
+very good at. Rereading gives the illusion of having learnt something
+because when you reread something you think “Yeah, I recognise that”,
+but recognising that you’ve read something before is quite different from
+being able to recall it later. Also, rapid progress which one experiences
+when doing the same calculation of triangle area ten times in a row is
+comforting to the learner, though little learning may be happening.
+Struggling and making errors, on the other hand, are distressing, even
+though real learning may be happening. This misreading of progress can
+lead students to prefer less effective study strategies above effective ones.
+Finally, misperceptions of the learner where one index is used to predict
+another can inhibit using successful strategies. Learners, for example,
+may be fooled by their own successes during learning. They observe their
+own performance during learning and then assume that their success in
+the learning situation (i.e., the ability to calculate a right-angle triangle’s
+Metacognition
+Learner
+misperceptions
+
+158
+3
+Teaching Techniques
+area after the fourth or fifth of ten massed tasks) predicts future success
+and that instances of failure inherent to desirable difficulties (i.e.,
+varying practice conditions or contextual interference) predict future
+failure. In effect, they rely on an “unreliable index – the current ease of
+access to a correct answer or procedure – as a measure of the extent to
+which learning in a broader sense has been achieved” (p. 196). A second
+unreliable index is familiarity or fluency. When something looks
+familiar to you, as just mentioned with respect to rereading, you use that
+familiarity, wrongly, as an index for learning.
+An implication of these misperceptions is that both the learner and the
+teacher don’t receive meaningful objective information on the teaching/
+learning process, but rather misleading subjective experiences. In this
+way we risk denying both the feedback essential for valid assessment of
+their current state of knowledge.
+SEEING TEACHING AS AN INNATE GIFT IS TOXIC
+TEACHING IS A COMPLEX skill requiring strong initial
+learning, but also effective life-long formal, informal, and nonformal
+learning. Both school management and teachers often see teaching
+not as something learnt, but, rather, as a gift bestowed on certain
+people. If you view teaching ability as an innate talent, criticism
+of your teaching – however constructive and specific it is – will
+often be seen as a personal attack on you and will subsequently
+be rejected and/or lead to bad feelings towards the critic. On the
+other hand, the well-meant criticism might be accepted, but then
+as evidence of your limited potential as a teacher which could
+make you less inclined to seek advice and feedback in the future,
+as well as limit your exploring alternative techniques and methods.
+This “innate ability” notion is remarkably widespread. At lunch
+and elsewhere, we talk to each other about family, politics, sports,
+the weather, the stock market . . . “but rarely, if ever, about teaching
+strategies and techniques. It is as though talking about such matters
+is off limits – possibly because one is at risk of implying that a
+colleague has failings as a teacher or that one has an elevated
+opinion of one’s own ‘gifts’ as a teacher” (Bjork, 1994a).
+Conclusions
+The best way to ensure that learners (1) remember and recall what they’ve
+learnt long after it’s been taught and that (2) they can transfer what
+they’ve learnt to new/other situations both inside and outside the school
+
+159
+14    Learning
+environment involves making the learner’s life a little more difficult
+in the short term. A way to do this is to introduce study and teaching
+strategies like varying the training conditions, inducing contextual
+interference, distributing practice in time and space, reducing feedback
+frequency, and using tests to learn. This requires a number of dramatic
+changes in all those in the education system.
+At the teacher level, Robert Bjork’s work means that teachers must
+gather information on student learning, not only from the tests and
+exams they give, but from longer term assessment experiences. It
+also means that they need to throw off the yoke of judging their own
+teaching in terms of student satisfaction and fluency of the teaching.
+That students like it, find it to be fun, think that they’ve understood and
+learnt, and/or can go through the lesson quickly doesn’t mean that they
+actually learnt something and can recall and apply it in the long-term and
+in different situations.
+Parallel to this, two other changes are needed. First, teachers must
+prove to (not just show) students that having things go a little slower
+and be a little harder are not bad things; that is, that the saying “No pain,
+no gain” is true for learning. Second, schools and other organisations
+must stop evaluating teachers and their teaching in terms of student
+performance, satisfaction, and/or self-reported judgements of learning
+during the lessons or at the end of the semester. They need to carry out
+comprehensive objective analyses of real, long-term learning looking at
+later successes and failures in settings far removed from both the original
+learning and the teacher.
+Takeaways
+
+Q Intuition and standard practice are poor guides to teaching.
+
+Q Learning and performance are not the same thing.
+
+Q Introducing one or more desirable difficulties leads to better, long-
+term learning and transfer; no pain, no gain.
+
+Q Practicing tasks in random fashion, rather than blocking by task type,
+might impair performance during learning but enhances long-term
+performance.
+
+Q Providing contextual interference leads to better retention and
+transfer performance than practice under non-interfering conditions.
+
+Q Distributing practice on a given task instead of massing it is markedly
+superior is for long-term performance or recall.
+
+Q Though reducing feedback frequency makes life more difficult for the
+learner during training, it can enhance post-training performance.
+
+Q Using tests as learning events and not only as assessment moments is
+better for long-term retention than restudying what you’ve learnt in
+facilitating future recall.
+
+160
+3
+Teaching Techniques
+
+Q Using desirable difficulties is hindered by teacher misperceptions,
+student metacognition, and teacher misperceptions.
+
+Q Employing desirable difficulties requires a change in how the teacher
+assesses their own teaching and their students’ learning as well in how
+schools and organisations evaluate teachers.
+References
+BJORK, R. A. (1994A). INSTITUTIONAL IMPEDIMENTS TO EFFECTIVE TRAINING. IN D. DRUCKMAN &
+R. A. BJORK (EDS.), LEARNING, REMEMBERING, BELIEVING: ENHANCING INDIVIDUAL AND TEAM
+PERFORMANCE (PP. 295–306). NATIONAL ACADEMY PRESS.
+BJORK, R. A. (1994B). MEMORY AND METAMEMORY CONSIDERATIONS IN THE TRAINING OF
+HUMAN BEINGS. IN J. METCALFE & A. SHIMAMURA (EDS.), METACOGNITION: KNOWING ABOUT
+KNOWING (PP. 185–205). MIT PRESS.
+CHRISTINA, R. W., & BJORK, R. A. (1991). OPTIMIZING LONG-TERM RETENTION AND TRANSFER.
+IN D. DRUCKMAN & R. A. BJORK (EDS.), IN THE MIND’S EYE: ENHANCING HUMAN PERFORMANCE
+(PP. 23–56). NATIONAL ACADEMY PRESS.
+KIRSCHNER, P. A., SWELLER, J., & CLARK, R. E. (2006). WHY MINIMAL GUIDANCE DURING
+INSTRUCTION DOES NOT WORK: AN ANALYSIS OF THE FAILURE OF CONSTRUCTIVIST, DISCOVERY,
+PROBLEM-BASED, EXPERIENTIAL, AND INQUIRY-BASED TEACHING. EDUCATIONAL PSYCHOLOGIST,
+46(2), 75–86.
+SCHMIDT, R. A. (1991). FREQUENT AUGMENTED FEEDBACK CAN DEGRADE LEARNING: EVIDENCE
+AND INTERPRETATIONS. IN G. E. STELMACH & J. REQUIN (EDS.), TUTORIALS IN MOTOR NEUROSCIENCE
+(PP. 59–75). KLUWER ACADEMIC PUBLISHERS.
+SCHMIDT, R. A., & BJORK, R. A. (1992). NEW CONCEPTUALIZATIONS OF PRACTICE: COMMON
+PRINCIPLES IN THREE PARADIGMS SUGGEST NEW CONCEPTS FOR TRAINING. PSYCHOLOGICAL
+SCIENCE, 3, 207–217.
+WINSTEIN, C. J., & SCHMIDT, R. A. (1990). REDUCED FREQUENCY OF KNOWLEDGE OF
+RESULTS ENHANCES MOTOR SKILL LEARNING. JOURNAL OF EXPERIMENTAL PSYCHOLOGY: LEARNING,
+MEMORY, AND COGNITION, 16, 677–691.
+Suggested Readings and Links
+BJORK, E. L., & BJORK, R. A. (2011). MAKING THINGS HARD ON
+YOURSELF, BUT IN A GOOD WAY: CREATING DESIRABLE DIFFICULTIES TO
+ENHANCE LEARNING. IN M. A. GERNSBACHER, R. W. PEW, L. M. HOUGH, J. R.
+POMERANTZ, & FABBS FOUNDATION (EDS.), PSYCHOLOGY AND THE REAL
+WORLD: ESSAYS ILLUSTRATING FUNDAMENTAL CONTRIBUTIONS TO SOCIETY
+(PP. 56–64). WORTH PUBLISHERS.
+AVAILABLE VIA HTTPS://BJORKLAB.PSYCH.UCLA.EDU/WP-CONTENT/
+UPLOADS/SITES/13/2016/04/EBJORK_RBJORK_2011.PDF
+AN INTERVIEW WITH ELIZABETH AND ROBERT BJORK
+AVAILABLE VIA HTTPS://BJORKLAB.PSYCH.UCLA.EDU/WP-CONTENT/
+UPLOADS/SITES/13/2016/04/EBJORK_RBJORK_2011.PDF
+VIDEOS
+ROBERT BJORK AND ELIZABETH BJORK:
+MAKING THINGS HARD ON
+YOURSELF, BUT IN A GOOD WAY
+Address given upon receiving the James McKeen Catteell Fellow Award May 2016
+in Chicago at the 28th Annual Convention of the Association for Psychological
+Science.
+AVAILABLE VIA WWW.YOUTUBE.COM/WATCH?V=HSZDN8WMUZ4
+
+161
+14    Learning
+HOW TO STUDY TO MAXIMISE PERFORMANCE:
+ELIZABETH BJORK &
+ROBERT BJORK:
+In their informative, research-based TEDx talk, Elizabeth and Robert Bjork offer
+invaluable study skills for everyone who wants to maximise performance when it
+really counts.
+AVAILABLE VIA WWW.YOUTUBE.COM/WATCH?V=0NIXM74NWXS
+A presentation by plus a Q&A with Blake Harvard on Bjork and Bjork’s desirable
+difficulties. He discusses four conditions that promote desirable difficulties for
+learning, how he creates these conditions in his classroom, and how teachers can
+work to make their learners desire these difficulties.
+AVAILABLE VIA HTTPS://THEEFFORTFULEDUCATOR.COM/2020/07/23/
+DESIRABLE-DIFFICULTIES-PRESENTATION/
+WEBSITES
+THE BJORK LEARNING AND FORGETTING LAB
+AVAILABLE VIA HTTPS://BJORKLAB.PSYCH.UCLA.EDU/

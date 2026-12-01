@@ -1,0 +1,354 @@
+2   TAKE A LOAD OFF ME
+13
+2
+TAKE A LOAD OFF ME
+PROBLEM SOLVING
+
+14
+1
+HOW DOES OUR BRAIN WORK?
+QUOTE
+“There seems to be no clear evidence that conventional problem
+solving is an efficient learning device and considerable evidence
+that it is not”.
+Why you should read this article
+Cognitive load theory has been described by Dylan Wiliam as “the single
+most important thing for teachers to know”. This theory is based on
+the limited ability of the working memory to code information. Once
+learners have built up schemata of knowledge that allow them to work
+on problems without exceeding their cognitive bandwidth, then they can
+work independently. Without it, their work might be in vain.
+Why is this important? Solving problems is possibly the hottest
+topic in education at the moment. It forms the basis of a number
+of constructivist approaches to teaching and learning such as
+problem-based learning, inquiry-based learning, discovery learning,
+experiential learning, and constructivist learning. Also, it’s one of the
+most highly regarded components of what has come to be known as
+twenty-first century skills. And finally, it has taken centre stage for
+many people in both education and industry who propagate the notion
+that the most important thing at the moment is the acquisition of
+generic, domain-independent skills and that the best way to learn to
+solve problems is by solving them (e.g. inquiry/discovery learning).
+What’s the problem? Well let’s say you’re confronted with a problem
+that you need to solve. If you’re well versed in the subject area, that is
+to say you have a great deal of the knowledge relevant to solving the
+PAPER
+
+“Cognitive load during problem solving: Effects on
+learning”1
+TAKE A LOAD OFF ME
+2
+Working memory
+temporarily holds
+new information
+CONSTRUCTIVISM
+Theory that
+we construct
+knowledge from our
+experiences
+1
+
+SWELLER, J. (1988). COGNITIVE LOAD DURING PROBLEM SOLVING: EFFECTS ON LEARNING.
+COGNITIVE SCIENCE, 12, 257–285. DOI: 10.1207/S15516709COG1202_4.
+
+15
+2   TAKE A LOAD OFF ME
+problem and you’ve also solved similar problems, then you follow the
+necessary steps to define, solve and then evaluate your solution. You
+might choose to use a problem-solving strategy that you’ve used before,
+but only after determining its similarity to the problem at hand and,
+thus, whether that strategy is relevant. That is to say you make use of the
+knowledge and strategies you have stored in your long-term memory.
+Here, we speak of your having domain-specific knowledge, domain-
+specific procedural knowledge (i.e. knowing what the steps for solution
+are) and strategies, and the ability (i.e. the skill) to carry out the steps.
+If, on the other hand, you’re not knowledgeable in the area, then
+you’re in trouble. The most often used strategy is a version of what is
+known as means–ends analysis. Here you work backwards, comparing
+your current state (where you are at the moment) with the goal state
+(where you need to be; the solution) and you look for moves (steps that
+you possibly can carry out) that will reduce this distance. All of this
+requires much mental effort. In that process, you will also need to search
+for and find problem-relevant information, which is very hard to do if
+you know little about the area. The process ends up being little more
+than high mental-effort trial-and-error which is neither effective nor
+efficient and which often leads to frustration at how long it’s taking and
+the number of dead-ends encountered. In other words, the process is
+also not very enjoyable.
+LONG-TERM
+MEMORY
+Permanent store of
+knowledge
+Means-ends
+analysis reduces the
+difference between
+desired end goal and
+current state
+MENTAL EFFORT is about how hard a person tries to actively
+process presented information. It is a combination of perceived
+demand characteristics (how complex the task is combined with the
+level of expertise of the person carrying out the task), perceived
+self-efficacy (the extent that one believes that (s)he is capable of
+performing in a specific manner to attain specific goals), and level/
+depth of information processing (the degree to which a person
+encodes/recodes a source) such that the first two influence the
+last which determines the amount of invested mental effort.
+Mental effort
+depends on task
+complexity and level
+of expertise
+John Sweller’s article forms the basis for why domain-specific knowledge
+is so necessary for solving problems and why domain-independent skills,
+such as problem-solving, collaborating, writing, communicating, and so
+forth, don’t exist. If only researchers, teachers, administrators, educational
+policy makers, and politicians had read and applied the content of this
+article, then we could have saved a lot of wasted time, money, and energy
+spent chasing those elusive domain-independent skills.
+
+1
+HOW DOES OUR BRAIN WORK?
+16
+Abstract of the article
+There is significant evidence that the main distinguishing factor between
+experts and novices in problem-solving is domain-specific knowledge.
+There is also emerging evidence that conventional problem-solving
+skills are not effective in acquiring schemata. It is suggested that a
+reason for this is that both of these processes clash and that conventional
+means-ends analysis uses up a large amount of cognitive bandwidth
+which in turn is not available for acquiring schemata. This study uses
+experimental evidence, a computational model and discusses theoretical
+and practical implications.
+The article
+According to John Sweller, extensive research on expert–novice
+distinctions lie at the basis of his article. Experts and novices differ in
+their memory of problem state configurations, their problem-solving
+strategies, and the features they use categorising problems. We know
+that experts and novices differ with respect to their memory of problem
+state configurations since A. D. de Groot (1946, 1978) studied the difference
+between chess masters and less experienced players. De Groot found that
+the grandmasters didn’t have a superior working memory nor were they
+more creative or better at problem solving, but rather they remebered
+more meaningful chess-positions. As Daisy Christodolou (2020) writes,
+These expert chess players have memorised the typical patterns of
+thousands of chess games. When they see a chess end game and
+rapidly decide what move to make, they can do so because they can
+compare the game state to all the board positions they have stored
+in long-term memory. They aren’t reasoning; they’re recalling. Or
+rather, their ability to reason is bound up with recall.
+This has been replicated in many fields and is now seen as a given (Chase
+& Simon, 1973a, 1973b). As regards problem-solving strategies, the strategies
+used by expert and novice problem solvers also differ. As stated, novices
+use means–ends analysis while experts, in contrast, begin by choosing
+a strategy that they’re familiar with (usually from solving analogous
+problems) and then work forwards to solve the problem. Experts can
+work forwards because they recognise each problem and each problem
+state from previous experience and know which moves are appropriate.
+They have cognitive schemata in their long-term memory which allow
+this (Larkin, McDermott, Simon, & Simon, 1980; Simon & Simon, 1978).
+Finally, regarding the features used to categorise problems, experts group
+problems based on deep structures such as the mode of solution while
+
+2   TAKE A LOAD OFF ME
+17
+novices group problems according to surface structures such as how they
+look (Chi, Glaser, & Rees, 1982; Hinsley, Hayes, & Simon, 1977).
+In addition, inquiry-based instruction requires the learner to search
+a problem space for problem-relevant information. All problem-based
+searching makes heavy demands on working memory. Furthermore,
+that working memory load does not contribute to the accumulation of
+knowledge in long-term memory because while working memory is being
+used to search for problem solutions, it is not available and cannot be
+used to learn. Indeed, it is possible to search for extended periods of time
+with quite minimal alterations to long-term memory (e.g. see Sweller,
+Mawer, & Howe, 1982). The goal of instruction is rarely simply to search
+for or discover information. The goal is to give learners specific guidance
+about how to cognitively manipulate information in ways that are
+consistent with a learning goal, and store the result in long-term memory.
+Inquiry-based
+instruction is
+demanding on
+working memory
+A SIMPLE EXAMPLE of categorisation based on deep
+or surface-level structures is how an expert baker may see
+a problem as opposed to a novice. For the novice, rising is
+rising and so if (s)he has learned that increasing the baking
+temperature of soda bread will make it rise better and faster,
+(s)he will then see a similar problem with getting normal bread
+to rise more quickly as a question of raising the temperature.
+Unfortunately for the novice, while the surface structures may
+be similar (getting bread to rise), the deep structures aren’t. The
+rising process with baking soda is a chemical one; heat catalyses
+and thus speeds up the chemical process. Yeast, on the other
+hand, causes dough to rise based on a biological process; yeast
+digests carbohydrates and produces carbon dioxide and alcohol.
+This process works optimally at 37° Celsius and temperatures
+above a certain level kill the yeast (that’s why we bake the
+dough after letting it rise in a warm place!).
+EXAMPLE
+Categorisation
+In the rest of the article, Sweller shows how conventional problem-solving
+is inefficient for acquiring problem-solving schemata and how this lies
+in the demands made upon our cognitive architecture, and primarily
+the demands made upon our working memory. Based on a theoretical
+discussion and a number of empirical studies he shows that while solving
+conventional problems via means–ends analysis used by novices can lead
+to problem-solution, it doesn’t lead to schema acquisition; the cognitive
+effort expended during conventional problem-solving can lead to the
+problem goal, but not to learning (an educational goal).
+
+1
+HOW DOES OUR BRAIN WORK?
+18
+Conclusions/implications of the work for educational
+practice
+Sweller concludes that: (1) conventional problem-solving through
+means–ends analysis imposes high cognitive load; (2) how we solve
+problems and how we acquire cognitive schemata differ greatly; (3) the
+cognitive effort expended by conventional problem-solving doesn’t
+aid schema acquisition; (4) as schema acquisition is a basic component
+of problem-solving expertise, developing expertise may be stunted
+by emphasising problem-solving; and (5) you don’t learn how to solve
+problems by solving problems!
+In other words if you want your students to learn to solve problems,
+they first need both the declarative and procedural knowledge within
+the subject area of the problem in question. This is also true if you want
+to teach them to communicate, discuss, write, or whatever twenty-first-
+century skill people are talking about. You can’t communicate about
+something, write about something, discuss or argue about something etc.
+without first knowing about that something and then also knowing the
+rules (i.e. the procedures) for doing it.
+How to use the work in your teaching
+As a teacher, it is imperative that you avoid means–end problem-solving.
+This approach of working backwards from the goal to the problem and
+then from the givens to the solution creates too much cognitive load
+and hinders learning. This means that you need to create situations
+where learners can work forwards. First, they need the (pre)requisite
+knowledge. Then, they need to have had multiple exposures to situations
+where they have employed strategies that may be similar to the strategy
+needed to solve a specific problem.
+One of the best ways to do this is to interleave content and problems
+while teaching as opposed to blocking (Van Merriënboer & Kirschner,
+2018, call this variability of practice). Blocking involves solving one
+type of problem at a time before the next (for example, “problem A”
+before “problem B” and so forth. The learning pattern formed looks
+like this: AAABBBCCC. Interleaving, in contrast, involves solving
+several related problems mixed up together. The learning pattern here
+looks like this: ABCBCAACB. This approach helps the learner to choose
+the correct strategy to solve a problem and helps them see the links,
+similarities, and differences between problem states. It also leads to
+increased transfer.
+INTERLEAVING
+Mixing up topics to
+be learned
+Learning through
+problem-solving
+induces high
+cognitive load/
+mental effort
+
+2   TAKE A LOAD OFF ME
+19
+Takeaways
+■
+■Acquiring/learning a procedure to solve a problem is not the same as
+being able to solve a problem. The former is a type of knowledge (pro-
+cedural knowledge), the latter is a skill.
+■
+■If the learner has no relevant concepts or procedures in long-term
+memory, the only thing to do is blindly search for possible solution
+steps … novices can engage in problem-solving for extended periods
+and learn almost nothing.
+■
+■Learning happens best when methods are in line with human cogni-
+tive structure.
+■
+■While solving problems might lead to solving a problem (i.e. reaching
+the problem’s goal state) in the short term, it doesn’t lead to learning
+how to solve problems (i.e. education’s goal state) in the long term.
+■
+■Means–end analysis is a bad way to solve a problem. Sometimes the
+best way to solve a problem is not to “problem solve”.
+References
+CHASE, W., & SIMON, H. (1973A). PERCEPTION IN CHESS. COGNITIVE PSYCHOLOGY, 4, 55–81.
+AVAILABLE FROM WWW.SCIENCEDIRECT.COM/SCIENCE/ARTICLE/PII/0010028573900042.
+CHASE, W., & SIMON, H. (1973B). THE MIND’S EYE IN CHESS. IN W. G. CHASE (ED.), VISUAL
+INFORMATION PROCESSING (PP. 215–281). NEW YORK, NY: ACADEMIC PRESS.
+CHI, M., GLASER, R., & REES, E. (1982). EXPERTISE IN PROBLEM SOLVING. IN R. STERNBERG (ED.),
+ADVANCES IN THE PSYCHOLOGY OF HUMAN INTELLIGENCE (VOL. 1, PP. 7–75). HILLSDALE, NJ: ERLBAUM.
+REPORT AVAILABLE FROM HTTPS://FILES.ERIC.ED.GOV/FULLTEXT/ED215899.PDF.
+CHRISTODOLOU, D. (2020). THE UNEXPECTED REVOLUTION. OXFORD: OXFORD UNIVERSITY
+PRESS.
+DE GROOT, A. D. (1946). HET DENKEN VAN DEN SCHAKER [THINKING PROCESSES IN CHESS PLAYERS].
+AMSTERDAM, THE NETHERLANDS: NOORD HOLLANDSCHE.
+DE GROOT, A. D. (1978). THOUGHT AND CHOICE IN CHESS (REVISED TRANSLATION OF D. GROOT,
+1946; 2ND ED.). THE HAGUE, THE NETHERLANDS: MOUTON PUBLISHERS.
+HINSLEY, D., HAYES, J., & SIMON, H. (1977). FROM WORDS TO EQUATIONS: MEANING AND
+REPRESENTATION IN ALGEBRA WORD PROBLEMS. IN P. CARPENTER AND M. JUST (EDS.), COGNITIVE
+PROCESSES IN COMPREHENSION (PP. 89–106). HILLSDALE, NJ: ERLBAUM. AVAILABLE FROM HTTPS://
+PDFS.SEMANTICSCHOLAR.ORG/0782/1978CB34A5273C39C98B94F7EDF4EE84BBC5.PDF.
+LARKIN, J., MCDERMOTT, J., SIMON, D., & SIMON, H. (1980). MODELS OF COMPETENCE IN
+SOLVING PHYSICS PROBLEMS. COGNITIVE SCIENCE, 4, 317–348. AVAILABLE FROM HTTPS://READER.
+ELSEVIER.COM/READER/SD/PII/S0364021380800085?TOKEN=75D0E739752622785071354BFBC7FD
+18E8A61202899ABDD0AA1B72CB73F9C5D45989867ABD62EF16E5C8ACDC84DBD525.
+SIMON, D., & SIMON, H. (1978). INDIVIDUAL DIFFERENCES IN SOLVING PHYSICS PROBLEMS. IN
+R.  SIEGLER, (ED.), CHILDREN’S THINKING: WHAT DEVELOPS? (PP. 215–231). MAHWAH, NJ: ERLBAUM.
+SWELLER, J. (1988). COGNITIVE LOAD DURING PROBLEM SOLVING: EFFECTS ON LEARNING.
+COGNITIVE SCIENCE, 12, 257–285. AVAILABLE FROM HTTPS://PDFS.SEMANTICSCHOLAR.ORG/
+D88C/481743DB95687BF9D2861C16CD006F67A0A1.PDF.
+SWELLER, J., MAWER, R., & HOWE, W. (1982). CONSEQUENCES OF HISTORY-CUED AND
+MEANS-ENDS STRATEGIES IN PROBLEM SOLVING. AMERICAN JOURNAL OF PSYCHOLOGY, 95, 455–483.
+VAN MERRIËNBOER, J. J. G., & KIRSCHNER, P. A. (2018). TEN STEPS TO COMPLEX LEARNING
+(THIRD EDITION). NEW YORK, NY: ROUTLEDGE.
+
+1
+HOW DOES OUR BRAIN WORK?
+20
+Suggested readings and links
+BADDELEY, A. & HITCH, G. (1974). WORKING MEMORY. IN G. H. BOWER
+(ED.), THE PSYCHOLOGY OF LEARNING AND MOTIVATION: ADVANCES IN RESEARCH
+AND THEORY (VOL. 8, PP. 47–89). NEW YORK, NY: ACADEMIC PRESS.
+SWELLER, J., CLARK, R. E., & KIRSCHNER, P. A. (2010). TEACHING
+GENERAL PROBLEM-SOLVING SKILLS IS NOT A SUBSTITUTE FOR, OR A
+VIABLE ADDITION TO, TEACHING MATHEMATICS. NOTICES OF THE AMERICAN
+MATHEMATICAL SOCIETY, 57, 1303–1304.
+AVAILABLE FROM WWW.AMS.ORG/NOTICES/201010/RTX101001303P.PDF.
+SWELLER, J., CLARK, R. E., & KIRSCHNER, P. A. (2010). MATHEMATICAL
+ABILITY RELIES ON KNOWLEDGE TOO. AMERICAN EDUCATOR, 34(4), 34–35.
+AVAILABLE FROM WWW.RESEARCHGATE.NET/PUBLICATION/254913250_
+MATHEMATICAL_ABILITY_RELIES_ON_KNOWLEDGE_TOO.
+CLARK, R. E., KIRSCHNER, P. A., & SWELLER, J. (2012). PUTTING
+STUDENTS ON THE PATH TO LEARNING: THE CASE FOR FULLY GUIDED
+INSTRUCTION. AMERICAN EDUCATOR, 36(1), 6–11.
+AVAILABLE FROM WWW.AFT.ORG/SITES/DEFAULT/FILES/PERIODICALS/
+CLARK.PDF.
+A Conversation with John Sweller. In mid-2017 Ollie Lovell
+met with John Sweller to ask him a few questions that he
+had about cognitive load theory, and his work. John was
+gracious enough to let him record the conversation and
+turn it into a series of blog posts. All together, these posts
+amount to almost 9000 words of text, so they have been
+split into nine different sub-posts for the convenience of
+readers.
+AVAILABLE FROM WWW.OLLIELOVELL.COM/PEDAGOGY/JOHNSWELLER.
+A DISCUSSION OF WORKING MEMORY FROM SIMPLY PSYCHOLOGY.
+AVAILABLE FROM WWW.SIMPLYPSYCHOLOGY.ORG/WORKING%20
+MEMORY.HTML.
+WHAT YOU NEED TO KNOW ABOUT COGNITIVE LOAD: A CONVERSATION
+WITH JOHN SWELLER.
+AVAILABLE FROM HTTP://THEELEARNINGCOACH.COM/PODCASTS/55/.
+
+2   TAKE A LOAD OFF ME
+21
+AND HERE’S ANOTHER PRESENTATION BY JOHN SWELLER
+AT RESEARCHED MELBOURNE IN 2017 ENTITLED WITHOUT AN
+UNDERSTANDING OF HUMAN COGNITIVE ARCHITECTURE, INSTRUCTION IS BLIND.
+Our knowledge of human cognition has advanced
+substantially over the last few decades. That knowledge
+has considerable implications for instructional design
+but is almost unknown among instructional designers.
+Cognitive load theory is an instructional design theory
+based on our knowledge of human cognition. In this talk
+John Sweller describes those aspects of human cognition
+that are relevant to instruction and briefly describes some
+of the instructional implications that follow.
+AVAILABLE FROM HTTPS://YOUTU.BE/GOLPFI9LS-W.

@@ -1,0 +1,1103 @@
+guide decision-­making in a global emergency. For this reason, the science of
+rapid reviews progressed apace during the pandemic and more than 3000
+such reviews were produced on aspects of COVID-­19 [19]. Note that a rapid
+systematic review is not the same as a random, half-­hearted review. Like all
+systematic reviews, rapid reviews must use rigorous and transparent meth-
+ods but, to achieve an appropriate trade-­off with timeliness, they are allowed
+to leave some stones unturned. The question of how to make these trade-­offs
+without compromising quality is disputed, as illustrated by a paper advocat-
+ing ‘for rapid reviews to be described as what they truly are, restricted reviews
+or partial systematic reviews’ [20]. The Cochrane Collaboration has a meth-
+ods group devoted to rapid systematic reviews [21].
+Question three: Was risk of bias of individual studies assessed and the studies
+weighted accordingly?
+Chapters  3 and  4 and Appendix 1 provide some checklists for assessing
+whether a paper should be rejected outright on methodological grounds. But
+given that only around 1% of clinical trials are said to be beyond criticism
+methodologically [22], the practical question is how to ensure that a ‘small
+but perfectly formed’ study is given the weight it deserves in relation to a
+larger study whose methods are adequate but more open to criticism. As the
+PRISMA statement emphasises, the key question is the extent to which
+the methodological flaws are likely to have biased the review’s findings [8].
+The term quality assessment refers to the ‘measurement of the extent that
+methodological safeguards against bias have been implemented’, while risk-­
+of-­bias assessment refers to ‘bias judgments based on such quality assess-
+ment’ [23]. You can read more about the differences between quality-­ and
+risk-­of-­bias assessment in Kamper et al. [24] and Büttner et al. [25,26].
+Methodological shortcomings that invalidate the results of trials are often
+generic (i.e. they are independent of the subject matter of the study; see
+Appendix 1), but there may also be certain methodological features that
+distinguish between good, medium and poor quality in a particular field.
+Hence, one of the tasks of a systematic reviewer is to draw up a list of crite-
+ria, ­including both generic and particular aspects of risk of bias, against
+
+Papers that summarise other papers  135
+Chapter 9
+which to judge each trial. In theory, a composite numerical score could be
+calculated which would reflect ‘overall risk of bias’. In reality, however, care
+should be taken in developing such scores as there is no gold standard for
+the ‘true’ risk of bias of a trial and such composite scores may prove neither
+valid nor reliable in practice. If you are interested in reading more about the
+science of developing and applying risk of bias criteria to studies as part of a
+systematic review, see the latest edition of the Cochrane Reviewers’
+Handbook [11]. A study by Niederer and co-­authors illuminates how, in
+chronic low back pain, the effects of exercise trials at high risk of bias may
+be overestimated or underestimated [27]. After the authors accounted for
+risk of bias, they concluded that ‘motor control and stabilisation exercises
+may represent the most effective exercise therapies for chronic low back
+pain’ [27].
+Question four: How sensitive are the results to the way the review has been
+performed?
+If you don’t understand what this question means, look up the tongue-­in-­
+cheek paper by Counsell and colleagues [28] some years ago in the BMJ,
+which ‘proved’ an entirely spurious relationship between the result of shaking
+a dice and the outcome of an acute stroke. The authors report a series of
+artificial dice-­rolling experiments in which red, white and green dice,
+respectively, represented different therapies for acute stroke.
+Overall, the ‘trials’ showed no significant benefit from the three therapies.
+However, the simulation of a number of perfectly plausible events in the
+process of meta-­analysis, such as the exclusion of several of the ‘negative’
+trials through publication bias (see subsection ‘Sources of bias in randomised
+controlled trials’ in Chapter 4), a subgroup analysis that excluded data on red
+dice therapy (because, on looking back at the results, red dice appeared to be
+harmful) and other, essentially arbitrary, exclusions on the grounds of
+‘methodological quality’ led to an apparently highly significant benefit of
+‘dice therapy’ in acute stroke.
+You cannot, of course, cure anyone of a stroke by rolling a dice, but if these
+simulated results pertained to a genuine medical controversy (such as which
+postmenopausal women would be best advised to take hormone replacement
+therapy or whether breech babies should routinely be delivered by caesarean
+section), how would you spot these subtle biases? The answer is you need to
+work through the what-­ifs. What if the authors of the systematic review had
+changed the inclusion criteria? What if they had excluded unpublished stud-
+ies? What if their ‘risk of bias weightings’ had been assigned differently?
+What if trials of higher overall risk of bias had been included (or excluded)?
+What if all the unaccounted-­for patients in a trial were assumed to have died
+(or been cured)?
+
+136  How to read a paper
+Chapter 9
+An exploration of what-­ifs is known as a sensitivity analysis. If you find
+that fiddling with the data like this in various ways makes little or no
+­difference to the review’s overall results, you can assume that the review’s
+conclusions are relatively robust. If, however, the key findings disappear
+when any of the what-­ifs changes, the conclusions should be expressed far
+more cautiously and you should hesitate before changing your practice in
+the light of them. For more on sensitivity analysis, see the Cochrane
+Handbook.
+Question five: Have the numerical results been interpreted with common sense
+and due regard to the broader aspects of the problem?
+As the next section shows, it is easy to be phased by the figures and graphs
+in a systematic review. But any numerical result, however precise, accu-
+rate, ‘significant’ or otherwise incontrovertible, must be placed in the con-
+text of the painfully simple and (often) frustratingly general question that
+the review addressed. The clinician must decide how (if at all) this numer-
+ical result, whether significant or not, should influence the care of an indi-
+vidual patient.
+A particularly important feature to consider when undertaking or apprais-
+ing a systematic review is the external validity of included trials (Box 9.3). A
+trial may be of high methodological quality (and low risk of overall bias) and
+have a precise and numerically impressive result but it may, for example, have
+been conducted on participants under the age of 60, and hence may not apply
+at all to people over 75 for good physiological reasons. The inclusion in sys-
+tematic reviews of irrelevant studies is guaranteed to lead to absurdities and
+reduce the credibility of secondary research.
+Box 9.3  Assigning weight to trials in a systematic review
+Each trial should be evaluated in terms of its:
+•
+• risk of bias –­ that is, extent to which the design and conduct are likely to
+have prevented systematic errors (see section ‘Was systematic bias avoided
+or minimised?’);
+•
+• precision –­ that is, a measure of the likelihood of random errors (usually
+depicted as the width of the confidence interval around the result);
+•
+• external validity –­ that is, the extent to which the results are generalisable or
+applicable to a particular target population.
+Additional aspects of ‘quality’ such as scientific importance, clinical impor-
+tance and literary quality are rightly given great weight by peer reviewers and
+journal editors, but are less relevant to the systematic reviewer once the
+­question to be addressed has been defined.
+
+Papers that summarise other papers  137
+Chapter 9
+Meta-­analysis for the non-­statistician
+If we had to pick one term that exemplifies the fear and loathing felt by so
+many students, clinicians and consumers towards evidence-­based healthcare,
+that word would be ‘meta-­analysis’. The meta-­analysis, defined as a statistical
+synthesis of the numerical results of several trials that all addressed the same
+question, is the statisticians’ chance to pull a double whammy on you. First,
+they frighten you with all the statistical tests in the individual papers, and
+then they use a whole new battery of tests to produce a new set of odds ratios,
+confidence intervals and values for significance.
+As we confessed in Chapter 5, we too tend to go into panic mode at the
+sight of ratios, square root signs and half-­forgotten Greek letters. But before
+you consign meta-­analysis to the set of specialised techniques that you will
+never understand, remember two things. First, the meta-­analyst may wear an
+anorak but they are on your side. A good meta-­analysis is often easier for the
+non-­statistician to understand than the stack of primary research papers from
+which it was derived, for reasons we are about to explain. Second, the underly-
+ing statistical principles used for meta-­analysis are the same as the ones for
+any other data analysis –­ it’s just that some of the numbers are bigger.
+The first task of the meta-­analyst, after following the preliminary steps for
+systematic review in Figure 9.1, is to decide which of all the various outcome
+measures chosen by the authors of the primary studies is the best one (or
+ones) to use in the overall synthesis. In trials of a particular chemotherapy
+regimen for pancreatic cancer, for example, some authors will have published
+cumulative mortality figures (i.e. the total number of people who have died
+to date) at cut-­off points of 3 and 12 months, whereas other trials will have
+published 6-­month, 12-­month and 5-­year cumulative mortality. Some
+authors will report on time to death, perhaps as hazard ratio or median. The
+meta-­analyst might decide to concentrate on 12-­month mortality because
+this result can be easily extracted from all the papers. They may, however,
+decide that 3-­month mortality is a clinically important end-­point, and would
+need to write to the authors of the remaining trials asking for the raw data
+from which to calculate these figures.
+In addition to crunching the numbers, part of the meta-­analyst’s job
+description is to tabulate relevant information on the inclusion criteria, sam-
+ple size, baseline patient characteristics, withdrawal (‘drop-­out’) rate and
+results of primary and secondary end-­points of all the studies included. If this
+task has been performed properly, you will be able to compare both the meth-
+ods and the results of several trials whose authors wrote up their research in
+different ways. Although such tables are often visually daunting, they save you
+having to plough through the methods sections of each paper and compare
+one author’s tabulated results with another author’s pie chart or histogram.
+
+138  How to read a paper
+Chapter 9
+These days, the results of meta-­analyses tend to be presented in a fairly
+standard form. This is partly because meta-­analysts often use computer
+­software to do the calculations for them (see the latest edition of the Cochrane
+Reviewers’ handbook for an up-­to-­date menu of options [11]) and most such
+software packages include a standard graphics tool that presents results as
+illustrated in Figure 9.2. We have reproduced (with the authors’ permission)
+this pictorial representation (colloquially known as a forest plot; the typical
+plot looks like a forest of lines [29]) of the pooled odds ratios of eight RCTs
+of therapy for depression. Each of these eight studies had compared a group
+receiving cognitive behavioural therapy (CBT) with a control group that
+received no active treatment and in whom pharmacotherapy (PHA, i.e. drug
+treatment) was discontinued  [30]. The primary (main) outcome in this
+meta-­analysis was relapse within 1 year.
+The eight trials, each represented by the surname of the first author and
+the year that paper was published (e.g. ‘Blackburn 1986’) are listed, one below
+the other on the left hand side of the figure. The horizontal line corresponding
+to each trial shows the likelihood of relapse by 1 year in patients randomised
+to CBT compared with patients randomised to PHA. The ‘blob’ in the middle
+of each line is the point estimate of the difference between the groups (the
+best single estimate of the benefit in improved relapse rate by offering CBT
+rather than PHA) and the width of the line represents the 95% confidence
+interval of this estimate (see section ‘Have confidence intervals been
+Study name
+Blackburn, 1986
+9.60
+0.85 108.72
+0.07
+Dobson, 2008
+3.25
+0.88
+12.01
+0.08
+Evans, 1992
+9.00
+0.81 100.14
+0.07
+Hollon, 2005
+2.86
+0.94
+8.71
+0.07
+Jarret, 2000
+0.50
+0.04
+6.68
+0.60
+Kovacs, 1981
+2.88
+0.73
+11.38
+0.13
+Shea, 1992
+1.66
+0.65
+4.21
+0.29
+Simons, 1986
+3.15
+0.67
+14.86
+0.15
+2.61
+1.58
+4.31
+Favours PHA Favours CBT
+0.00
+0.1 0.2
+0.5 1
+2
+5
+10
+Odds
+ratio
+Lower
+limit
+Upper
+limit
+p-Value
+Statistics for each study
+Odds ratio and 95% Cl
+Figure 9.2  Forest plot showing long-­term effects of cognitive behaviour therapy
+(CBT) compared with no active treatment and discontinuation of pharmacotherapy
+(PHA). Source: Cuijpers et al. [30]. Reproduced with permission from BMJ Publishing
+Group Ltd. (Nowadays, most Forest plots have only one vertical line, making them
+easier to interpret.)
+
+Papers that summarise other papers  139
+Chapter 9
+calculated, and do the authors’ conclusions reflect them?’). The key vertical
+line to look at, known as the line of no difference, is the one marking the odds
+ratio (OR) of 1.0. Note that if the horizontal line for any trial does not cross
+the line of no difference, there is a 95% chance that there is a ‘real’ difference
+between the groups.
+As we argued in Chapter 5, if the confidence interval of the result (the
+horizontal line) does cross the line of no difference (i.e. the vertical line at
+OR = 1.0), that can mean either that there is no significant difference between
+the treatments, and/or that the sample size was too small to allow us to be
+confident about whether there was a beneficial or harmful difference between
+the treatments. The various individual studies give point estimates of the
+odds ratio of CBT compared with PHA (of between 0.5 and 9.6), and the
+confidence intervals of some studies are so wide that they don’t even fit on
+the graph, hence the arrows at their left or right end.
+Now, here comes the fun of meta-­analysis. Look at the tiny diamond below
+all the horizontal lines. This represents the pooled data from all eight trials
+(overall OR CBT : PHA = 2.61, meaning that CBT has 2.61 times the odds of
+preventing relapse compared with PHA), with a new, much narrower, confi-
+dence interval of this OR (1.58–­4.31). Because the diamond does not overlap
+the line of no difference, we can say that there is a statistically significant
+difference between the two treatments in terms of the primary end-­point
+(relapse of depression in the first year). Now, in this example, seven of the
+eight trials suggested a benefit from CBT, but in none of them was the sample
+size large enough for that finding to be statistically significant.
+Note, however, that this neat little diamond does not mean that you should
+offer CBT to every patient with depression. It has a much more limited mean-
+ing –­ that the average patient in the trials presented in this meta-­analysis is
+likely to benefit in terms of the primary outcome (relapse of depression
+within a year) if they receive CBT instead of PHA. The choice of treatment
+should, of course, take into account how the patient feels about embarking on
+a course of CBT (see Chapter 16) and also on the relative merits of this ther-
+apy compared to other treatments for depression. The paper from which
+Figure 9.2 is taken also described a second meta-­analysis that showed no
+significant difference between CBT and continuing antidepressant therapy,
+suggesting, perhaps, that patients who prefer not to have CBT may do just as
+well by continuing to take their tablets [30].
+As this example shows, ‘non-­significant’ trials (i.e. ones that, on their own,
+did not demonstrate a significant difference between treatment and control
+groups) often make an important contribution to a pooled result in a meta-­
+analysis that is statistically significant. The most famous example of this, which
+the Cochrane Collaboration adopted as its logo (Figure  9.3), is the meta-­
+analysis of seven trials of the effect of giving steroids to mothers who were
+
+140  How to read a paper
+Chapter 9
+expected to give birth prematurely [31]. Only two of the seven trials showed
+a statistically significant benefit (in terms of survival of the infant), but the
+improvement in precision (i.e. the narrowing of confidence intervals) in the
+pooled results, shown by the narrower width of the diamond compared with
+the individual lines, demonstrates the strength of the evidence in favour of
+this intervention. This meta-­analysis showed that infants of steroid-­treated
+mothers were 30–­50% less likely to die than infants of mothers in the control
+group. This example is discussed further in section ‘Why are health
+professionals slow to adopt evidence-­based practice?’ in relation to changing
+clinicians’ behaviour.
+You may have worked out by now that anyone who is thinking about
+doing a clinical trial of an intervention should first do a systematic review,
+with a meta-­analysis if possible, of all the previous trials on that same inter-
+vention. In practice, researchers only occasionally do this  [32]. This was
+graphically illustrated when Dean Fergusson and colleagues of the Ottawa
+Health Research Institute published a cumulative meta-­analysis of all RCTs
+carried out on the drug aprotinin in perioperative bleeding during cardiac
+surgery [33]. They lined up the trials in the order they had been published
+and worked out what a meta-­analysis of ‘all trials done so far’ would have
+shown (had it been performed at the time). The resulting cumulative meta-­
+analysis had shocking news for the research communities. The beneficial
+effect of aprotinin reached statistical significance after only 12 trials (i.e.
+back in 1992). But because nobody did a meta-­analysis at the time, a further
+52 clinical trials were undertaken. All these trials were scientifically
+THE COCHRANE
+COLLABORATION
+Figure 9.3  Cochrane Collaboration logo.
+
+Papers that summarise other papers  141
+Chapter 9
+­unnecessary and hence, strictly speaking, unethical (because half the patients
+were denied a drug that had been proved to improve outcome). Figure 9.4
+illustrates this waste of effort.
+Ref #
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+25
+26a
+26b
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+54
+55
+56
+57a
+57b
+58
+59
+60
+61
+62
+63
+64
+65
+66
+67
+# Pts
+Odds Ratios with 95% Confidence Intervals
+Year of
+Publication
+Dec - 87
+Mar-89
+Apr-89
+Sep-90
+Oct-90
+Dec-90
+Jun-91
+Sep-91
+Dec-91
+Apr-92
+Jun-92
+Jun-92
+Jun-92
+Nov-92
+Dec-92
+Jan-93
+Jul-93
+Aug-93
+Dec-93
+Jan-94
+Feb-94
+Feb-94
+Feb-94
+Apr-94
+Jul-94
+Aug-94
+Aug-94
+Oct-94
+Oct-94
+Dec-94
+Dec-94
+Feb-95
+Feb-95
+Feb-95
+Apr-95
+Jun-95
+Jun-95
+Sep-95
+Oct-95
+Oct-95
+Oct-95
+May-96
+Jul-96
+Aug-96
+Aug-96
+Oct-96
+Dec-96
+Jan-97
+Jan-97
+Aug-97
+Sep-97
+Dec-97
+Oct-98
+Oct-98
+Nov-98
+Aug-99
+Sep-99
+Mar-00
+Dec-00
+Dec-00
+Jan-01
+Sep-01
+Sep-01
+Jun-02
+22
+Favours Aprotinin
+Favours Control
+99
+175
+219
+257
+0.11 (0.03, 0.38)
+0.22 (0.09, 0.52)
+0.28 (0.20, 0.38)
+0.29 (0.23, 0.38)
+0.30 (0.24, 0.38)
+0.33 (0.26, 0.41)
+0.34 (0.29, 0.41)
+296
+376
+396
+455
+486
+601
+2385
+2445
+2495
+2664
+2754
+2795
+3005
+3044
+3146
+3201
+3342
+3396
+3475
+3575
+3668
+3724
+3822
+3854
+3882
+4047
+4147
+4210
+4240
+4338
+4382
+4420
+4450
+4548
+4578
+4832
+4882
+4975
+5023
+5135
+5326
+5970
+6008
+6060
+6227
+6333
+6376
+6442
+6507
+7303
+7360
+7510
+7593
+7677
+7697
+7897
+7952
+8011
+8040
+0.01
+0.1
+1
+10
+100
+Figure 9.4  Cumulative meta-­analysis of randomised controlled trials of aprotinin
+in cardiac surgery [33]. Source: Reproduced from [33] / with permission of Sage
+Publications.
+
+142  How to read a paper
+Chapter 9
+If you have followed the arguments on meta-­analysis of published trial
+results this far, you might like to read up on the more sophisticated technique
+of meta-­analysis of individual participant data, which provides a more accu-
+rate and precise figure for the point estimate of effect [34] and the PRISMA
+for Individual Participant Data statement [35]. You might also be interested
+to read up on network meta-­analysis: meta-­analysis of multiple interventions
+(instead of the traditional meta-­analysis of two interventions at a time) [36].
+Explaining heterogeneity
+In everyday language, ‘homogeneous’ means ‘of uniform composition’ and
+‘heterogeneous’ means ‘many different ingredients’. In the language of meta-­
+analysis, homogeneity means that the results of each individual trial are
+compatible with the results of any of the others. Homogeneity can be
+estimated at a glance once the trial results have been presented in the format
+illustrated in Figures 9.2 and 9.5. In Figure 9.2, the lower confidence interval
+of every trial is below the upper confidence interval of all the others (i.e. the
+horizontal lines all overlap to some extent). Statistically speaking, the trials
+could be homogeneous (although not necessarily as the overlap could be
+minimal). Conversely, in Figure  9.5, there are some trials whose lower
+confidence interval is above the upper confidence interval of one or more
+other trials (i.e. some lines do not overlap at all). These trials may be said to
+be heterogeneous.
+You may have spotted by now that declaring a set of trials heterogeneous
+on the basis of whether their confidence intervals overlap is somewhat arbi-
+trary, as the confidence interval itself is arbitrary (it can be set at 90%, 95%,
+99% or indeed any other value). The definitive test involves a slightly more
+sophisticated statistical manoeuvre than holding a ruler up against the forest
+plot. Two commonly used statistical manoeuvres are: (1) the I2; and (2) a
+variant of the chi-­square (χ2) test (see Chapter 5, Table 5.1), as the question
+addressed is, ‘Is there greater variation between the results of the trials than
+is compatible with the play of chance?’.
+I2, a value between 0% and 100%, describes the percentage of total variation
+across studies that is due to heterogeneity rather than chance [37]; larger ­values
+indicate higher heterogeneity (25% = low; 50% = moderate; 75% = high). I2 is
+simple to calculate and its interpretation is intuitive [37]. I2 can be calculated
+and compared across meta-­analyses of different sizes, of different types of
+study and using different types of outcome data (e.g. dichotomous, quantita-
+tive or time to event) [37].
+The χ2 statistic for heterogeneity is explained in more detail by
+Thompson  [38,39], who offers the following useful rule of thumb: a χ2
+
+Papers that summarise other papers  143
+Chapter 9
+­statistic has, on average, a value equal to its degrees of freedom (in this case,
+the number of trials in the meta-­analysis minus one), so a χ2 of 7.0 for a set
+of eight trials would provide no evidence of statistical heterogeneity. In fact,
+it would not prove that the trials were homogeneous either, particularly
+because the χ2 test has low power (see section ‘Were preliminary ­statistical
+questions addressed?’) to detect small but important levels of
+heterogeneity.
+A χ2 value much greater than the number of trials in a meta-­analysis tells
+us that the trials that contributed to the analysis are different in some
+important way from one another. There may, for example, be known
+differences in method (e.g. authors may have used different questionnaires to
+assess the symptoms of depression) or known clinical differences in the trial
+participants (e.g. one centre might have been a tertiary referral hospital
+to  which all the sickest patients were referred). There may, however, be
+unknown or unrecorded differences between the trials which the meta-­
+analyst can only speculate upon until they have extracted further details from
+the trials’ authors. Remember: demonstrating statistical heterogeneity is a
+mathematical exercise and is the job of the statistician, but explaining this
+heterogeneity (i.e. looking for, and accounting for, clinical heterogeneity) is an
+interpretive exercise and requires imagination, common sense and hands-­on
+clinical or research experience.
+Figure 9.5, which is reproduced with permission from Thompson’s [39]
+chapter on the subject, shows the results of 10 trials of cholesterol-­lowering
+strategies. The results are expressed as the percentage reduction in heart
+0
+Pooling project
+Israeli
+Central Sweden
+Honolulu
+Whitehall
+Renfrew-Paisley
+MRFIT screenees
+Gothenburg
+BUPA
+British Regional Heart
+10
+20
+% Reduction
+30
+40
+50
+Figure 9.5  Reduction in heart disease risk by cholesterol-­lowering strategies.
+Source: Thompson [39]. Reproduced with permission of Wiley.
+
+144  How to read a paper
+Chapter 9
+­disease risk associated with each 0.6 mmol/l reduction in serum cholesterol
+level. The horizontal lines represent the 95% confidence intervals of each
+result, and it is clear, even without being told the χ2 statistic of 127, that the
+trials are highly heterogeneous.
+To simply ‘average out’ the results of the trials in Figure 9.5 would be very
+misleading. The meta-­analyst must return to their primary sources and ask,
+‘In what way was trial A different from trial B, and what do trials E, F and H
+have in common which makes their results cluster at one extreme of the
+figure?’ In this example, a correction for the age of the trial participants
+reduced χ2 from 127 to 45. In other words, most of the ‘incompatibility’ in
+the results of these trials can be explained by the fact that embarking on a
+strategy (such as a special diet) that successfully reduces your cholesterol
+level will be substantially more likely to prevent a heart attack if you are 45
+than if you are 85.
+This, essentially, is the essence of the grievance of Professor Hans
+Eysenck [40], who has constructed a vigorous and entertaining critique of
+the science of meta-­analysis. In a world of lumpers and splitters, Eysenck is a
+splitter, and it offends his sense of the qualitative and the particular (see
+Chapter 12) to combine the results of studies that were performed on differ-
+ent populations in different places at different times and for different
+reasons.
+Eysenck’s reservations about meta-­analysis are borne out in the infamously
+discredited meta-­analysis that demonstrated (wrongly) that there was sig-
+nificant benefit to be had from giving intravenous magnesium to heart attack
+victims. A subsequent megatrial involving 58 000 patients (ISIS-­4) failed to
+find any benefit whatsoever, and the meta-­analysts’ misleading conclusions
+were subsequently explained in terms of publication bias, methodological
+weaknesses in the smaller trials and clinical heterogeneity  [41,42].
+(Incidentally, for more debate on the pros and cons of meta-­analysis versus
+megatrials, see Hennekens and Demets [43].)
+Trisha once took on the question of heterogeneity with Simon Griffin [44],
+who had published a meta-­analysis of primary studies into the management
+of diabetes by primary health care teams. Although Trisha has a high regard
+for Simon as a scientist, she felt that he had not been justified in performing
+a mathematical summation of what she believed were very different studies,
+which had all addressed slightly different questions. As Trisha said in her
+commentary on his article, ‘four apples and five oranges make four apples
+and five oranges, not nine apple-­oranges’ [45]. But Simon numbers himself
+among the lumpers, and some scholars have argued that he was entirely cor-
+rect to analyse his data as he did. Debates will no doubt continue between
+‘lumpers’ and ‘splitters’.
+
+Papers that summarise other papers  145
+Chapter 9
+New approaches to systematic review
+This chapter has addressed the most commonly used approach to systematic
+review: synthesising trials of therapy. If you are comfortable with that, you
+might like to start exploring the literature on more challenging forms of
+systematic review, such as diagnostic studies  [46,47] and the emerging
+science of systematic review of qualitative research, for which a brand-­new
+series was published in 2018 in the Journal of Clinical Epidemiology [48–­53]
+and the enticing idea of ‘living systematic reviews’ (a sort of wiki approach in
+which the review is never declared finished but is placed on the Internet and
+updated in an ongoing way)  [54]. You might be interested in systematic
+reviews and meta-­analysis of prognosis research studies [55,56] or studies on
+causation [57]. See also our brief mention of rapid systematic reviews under
+question 4 above, and Evidence Aid (https://evidenceaid.org) a not-­for-­profit
+organisation that provides summaries of systematic reviews (on topics like
+earthquakes, health of refugees and asylum seekers, managing mental
+injuries in disasters, COVID-­19, Zika, and Ebola) to decision-­makers [58].
+Trisha and colleagues have developed new approaches to systematic
+review, known as realist and meta-­narrative review [59,60], which highlight
+and explore (rather than attempt to ‘average out’) the fundamental differ-
+ences between primary studies –­ an approach that we think is particularly
+useful for developing systematic reviews in health care policymaking. But
+these relatively small-­print applications are all beyond the basics, and if you
+are reading this book to get you through a medical exam, you will probably
+find that they aren’t on the syllabus.
+If you found yourself sympathising with Professor Eysenck in the previous
+section, you might like to look at some other theoretical critiques of
+systematic review. Trisha co-­authored a paper arguing for the advantages of
+narrative review over conventional systematic review, especially when the
+key task is to illuminate and make sense of the literature on a very broad topic
+area (as opposed to synthesising data on a very narrow topic) [61]. But we
+shouldn’t throw the baby out with the bath water. The kind of systematic
+review recommended by the Cochrane Collaboration, in its place, saves lives.
+Finally, a few words on using automated tools or artificial intelligence (AI) to
+assist systematic reviewers. This fast-­moving area will no doubt change
+dramatically between us writing this chapter and you reading it! Using
+‘systematic review automation tools’, a small group of experienced systematic
+reviewers (with complementary skills and protected time to focus on the
+systematic review) took 2 weeks to complete a systematic review of the impact
+of increased fluid intake on recurrence of urinary tract infection (UTI) in
+individuals at risk for UTIs [62]. However, some of the systematic reviewers of
+
+146  How to read a paper
+Chapter 9
+this ‘2-­week systematic review’ concurred: ‘Not all systematic reviews can be
+completed in 2 weeks –­ but many can be (and should be)’ [63]. And it seems
+like, for the majority of systematic review tasks where a systematic review
+automation tool was used, the time required to complete that task was reduced
+for novice researchers too, while methodological quality was maintained [64].
+When used appropriately, AI tools could also speed up the review process [65].
+To facilitate the title and abstract screening process in systematic reviews, an
+open-­source AI tool ‘ASReview’ was published in 2021 [66] with time-­saving
+potential in simulation studies [67,68]. Active learning models for screening
+prioritisation could significantly reduce the workload in systematic reviews [67].
+Exercises based on this chapter
+1. Using the search techniques you read about in Chapter 2, find a systematic
+review and meta-­analysis to answer the following questions. In each case,
+critically appraise the article(s) you find using the checklist for systematic
+reviews in Appendix 1 and guided by the questions listed in this chapter.
+a. Does the ‘Mediterranean diet’ reduce mortality from heart disease?
+b. Should pregnant women with breech presentation be offered planned
+vaginal delivery or planned elective caesarean section?
+c. Should people with sickle-­cell anaemia be given transfusions of normal
+red blood cells?
+2. If you want to learn more about living systematic review and network meta-­
+analysis, have a look at this paper: ‘Which treatment is most effective for
+patients with Achilles tendinopathy? A living systematic review with net-
+work meta-­analysis of 29 randomised controlled trials’ [69]. What is a living
+systematic review? Discuss why you think this type of systematic review
+and meta-­analysis is appropriate, or not, for the research question: Which
+treatment is most effective for patients with Achilles tendinopathy?
+References
+1. Caveman A. The invited review –­ or, my field, from my standpoint, written by me
+using only my data and my ideas, and citing only my publications. Journal of Cell
+Science 2000; 113: 3125–­6.
+2. Pauling L. How to live longer and feel better. New York, NY: WH Freeman; 1986.
+3. McAlister FA, Clark HD, van Walraven C, et al. The medical review article revisited:
+has the science improved? Annals of Internal Medicine 1999; 131: 947–­51.
+4. Oxman AD, Guyatt GH. The science of reviewing research. Annals of the New York
+Academy of Sciences 1993; 703: 125–­34.
+5. Antman EM, Lau J, Kupelnick B, et al. A comparison of results of meta-­analyses of
+randomized control trials and recommendations of clinical experts: treatments for
+myocardial infarction. JAMA 1992; 268: 240–­8.
+
+Papers that summarise other papers  147
+Chapter 9
+6. Chalmers I, Altman DG, eds. Systematic Reviews. London: BMJ; 1996.
+7. Knipschild P. Systematic reviews: some examples. BMJ 1994; 309: 719–­21.
+8. Moher D, Liberati A, Tetzlaff J, et al. Preferred Reporting Items for Systematic
+Reviews and Meta-­Analyses: The PRISMA statement. Journal of Clinical
+Epidemiology 2009; 62: 1006–­12.
+9. Moher D, Shamseer L, Clarke M, et al. Preferred reporting items for systematic
+review and meta-­analysis protocols (PRISMA-­P) 2015 statement. Systematic
+Reviews 2015; 4: 1.
+10. Shea BJ, Reeves BC, Wells G, et al. AMSTAR 2: a critical appraisal tool for system-
+atic reviews that include randomised or non-­randomised studies of healthcare
+interventions, or both. BMJ 2017; 358: j4008.
+11. Higgins J, Thomas J, Chandler J, et al., eds. Cochrane Handbook for Systematic
+Reviews of Interventions, 2nd edn. Hoboken, NJ: Wiley-­Blackwell; 2019.
+12. Rhee TM, Lee SR, Choi EK, et al. Efficacy and safety of oral anticoagulants for
+atrial fibrillation patients with chronic kidney disease: a systematic review
+and meta-­analysis. Frontiers in Cardiovascular Medicine 2022 Jun 10; 9:
+885548.
+13. Morrison A, Polisena J, Husereau D, et al. The effect of English-­language restriction
+on systematic review-­based meta-­analyses: a systematic review of empirical studies.
+International Journal of Technology Assessment in Health Care 2012; 28: 138–­44.
+14. Hartling L, Featherstone R, Nuspl M, et al. The contribution of databases to the
+results of systematic reviews: a cross-­sectional study. BMC Medical Research
+Methodology 2016; 16: 127.
+15. Greenhalgh T, Peacock R. Effectiveness and efficiency of search methods in sys-
+tematic reviews of complex evidence: audit of primary sources. BMJ 2005; 331:
+1064–­5.
+16. Tricco AC, Antony J, Zarin W, et al. A scoping review of rapid review methods.
+BMC Medicine 2015; 13: 224.
+17. Evidence-­based medicine: how COVID can drive positive change. Nature 2021;
+593: 168–­168.
+18. Borah R, Brown AW, Capers PL, et al. Analysis of the time and workers needed to
+conduct systematic reviews of medical interventions using data from the
+PROSPERO registry. BMJ Open 2017; 7: e012545.
+19. COVID-­19 Evidence Network to support Decision-­making. McMaster
+Health  Forum. http://www.mcmasterforum.org/networks/covid-­end (accessed
+23 November 2023).
+20. Munn Z, Pollock D, Barker TH, et al. The dark side of rapid reviews: a retreat from
+systematic approaches and the need for clear expectations and reporting. Annals
+of Internal Medicine 2023; 176: 266–­7.
+21. Garritty C, Stevens A, Gartlehner G, et al. Cochrane Rapid Reviews Methods
+Group to play a leading role in guiding the production of informed high-­quality,
+timely research evidence syntheses. Systematic Reviews 2016; 5: 184.
+22. Pirosca S, Shiely F, Clarke M, et al. Tolerating bad health research: the continuing
+scandal. Trials 2022; 23: 458.
+23. Furuya-­Kanamori L, Xu C, Hasan SS, et al. Quality versus risk-­of-­bias assessment
+in clinical research. Journal of Clinical Epidemiology 2021; 129: 172–­5.
+
+148  How to read a paper
+Chapter 9
+24. Kamper SJ. Risk of bias and study quality assessment: linking evidence to practice.
+Journal of Orthopaedic and Sports Physical Therapy 2020; 50: 277–­9.
+25. Büttner F, Winters M, Delahunt E, et al. Identifying the ‘incredible’! Part 1: assess-
+ing the risk of bias in outcomes included in systematic reviews. British Journal of
+Sports Medicine 2020; 54: 798–­800.
+26. Büttner F, Winters M, Delahunt E, et al. Identifying the ‘incredible’! Part 2: Spot the
+difference –­ a rigorous risk of bias assessment can alter the main findings of a
+systematic review. British Journal of Sports Medicine 2020; 54: 801–­8.
+27. Niederer D, Weippert M, Behrens M. What modifies the effect of an exercise treat-
+ment for chronic low back pain? A meta-­epidemiologic regression analysis of risk
+of bias and comparative effectiveness. Journal of Orthopaedic and Sports Physical
+Therapy 2022; 52: 792–­802.
+28. Counsell CE, Clarke MJ, Slattery J, et al. The miracle of DICE therapy for acute
+stroke: fact or fictional product of subgroup analysis? BMJ 1994; 309: 1677–­81.
+29. Lewis S, Clarke M. Forest plots: trying to see the wood and the trees. BMJ 2001;
+322: 1479–­80.
+30. Cuijpers P, Hollon SD, van Straten A, et al. Does cognitive behaviour therapy have
+an enduring effect that is superior to keeping patients on continuation pharmaco-
+therapy? A meta-­analysis. BMJ Open 2013; 3: e002542.
+31. Egger M, Higgins JPT, Davey Smith G, eds. Systematic Reviews in Health Research:
+Meta-­analysis in context. 3rd edn. Hoboken, NJ: Wiley; 2022.
+32. Draborg E, Andreasen J, Nørgaard B, et al. Systematic reviews are rarely used to
+contextualise new results-­a systematic review and meta-­analysis of meta-­research
+studies. Systematic Reviews 2022; 11: 189.
+33. Fergusson D, Glass KC, Hutton B, et al. Randomized controlled trials of aprotinin
+in cardiac surgery: could clinical equipoise have stopped the bleeding? Clinical
+Trials 2005; 2: 218–­32.
+34. Riley RD, Tierney JF, Stewart LA, eds. Individual Participant Data Meta-­Analysis:
+A handbook for healthcare research. Hoboken, NJ: Wiley; 2021.
+35. Stewart LA, Clarke M, Rovers M, et al. Preferred Reporting Items for a Systematic
+Review and Meta-­analysis of Individual Participant Data: The PRISMA-­IPD
+statement. JAMA 2015; 313: 1657–­65.
+36. Hutton B, Salanti G, Caldwell DM, et al. The PRISMA Extension Statement for
+Reporting of Systematic Reviews Incorporating Network Meta-­analyses of Health
+Care Interventions: checklist and explanations. Annals of Internal Medicine 2015;
+162: 777–­84.
+37. Higgins J, Thompson SG, Deeks JJ, et  al. Measuring inconsistency in meta-­
+analyses. BMJ 2003; 327: 557–­60.
+38. Thompson SG. Why sources of heterogeneity in meta-­analysis should be investi-
+gated. BMJ 1994; 309: 1351–­5.
+39. Thompson SG. Why and how sources of heterogeneity should be investigated. In:
+Egger M, Smith G, Altman DG, eds. Systematic Reviews in Health Care: Meta-­
+analysis in context. London: BMJ Books; 2001. pp. 157–­75.
+40. Eysenck H. Meta-­analysis and its problems. BMJ 1994; 309: 789–­92.
+41. Higgins JPT, Spiegelhalter DJ. Being sceptical about meta-­analyses: a Bayesian
+perspective on magnesium trials in myocardial infarction. International Journal of
+Epidemiology 2002; 31: 96–­104.
+
+Papers that summarise other papers  149
+Chapter 9
+42. Egger M, Smith GD. Misleading meta-­analysis. BMJ 1995; 310: 752–­4.
+43. Hennekens CH, Demets D. The need for large-­scale randomized evidence without
+undue emphasis on small trials, meta-­analyses, or subgroup analyses. JAMA 2009;
+302: 2361–­2.
+44. Griffin S. Diabetes care in general practice: meta-­analysis of randomised control
+trials. BMJ 1998; 317: 390–­6.
+45. Greenhalgh T. Commentary: Meta-­analysis is a blunt and potentially misleading
+instrument for analysing models of service delivery. BMJ 1998; 317: 395–­6.
+46. Deeks JJ, Bossuyt PM, Leeflang MM, Takwoingi Y (eds). Cochrane Handbook for
+Systematic Reviews of Diagnostic Test Accuracy. Chichester: Wiley; 2023.
+47. McInnes MDF, Moher D, Thombs BD, et  al. Preferred Reporting Items for a
+Systematic Review and Meta-­analysis of Diagnostic Test Accuracy Studies: The
+PRISMA-­DTA statement. JAMA 2018; 319: 388–­96.
+48. Noyes J, Booth A, Cargo M, et  al. Cochrane Qualitative and Implementation
+Methods Group guidance series-­paper 1: introduction. Journal of Clinical
+Epidemiology 2018; 97: 35–­8.
+49. Harris JL, Booth A, Cargo M, et al. Cochrane Qualitative and Implementation
+Methods Group guidance series-­paper 2: methods for question formulation,
+searching, and protocol development for qualitative evidence synthesis. Journal of
+Clinical Epidemiology 2018; 97: 39–­48.
+50. Noyes J, Booth A, Flemming K, et al. Cochrane Qualitative and Implementation
+Methods Group guidance series-­paper 3: methods for assessing methodological
+limitations, data extraction and synthesis, and confidence in synthesized qualita-
+tive findings. Journal of Clinical Epidemiology 2018; 97: 49–­58.
+51. Cargo M, Harris J, Pantoja T, et al. Cochrane Qualitative and Implementation
+Methods Group guidance series-­paper 4: methods for assessing evidence on
+intervention implementation. Journal of Clinical Epidemiology 2018; 97:
+59–­69.
+52. Harden A, Thomas J, Cargo M, et al. Cochrane Qualitative and Implementation
+Methods Group guidance series-­paper 5: methods for integrating qualitative and
+implementation evidence within intervention effectiveness reviews. Journal of
+Clinical Epidemiology 2018; 97: 70–­8.
+53. Flemming K, Booth A, Hannes K, et al. Cochrane Qualitative and Implementation
+Methods Group guidance series-­paper 6: reporting guidelines for qualitative,
+implementation, and process evaluation evidence syntheses. Journal of Clinical
+Epidemiology 2018; 97: 79–­85.
+54. Elliott JH, Synnot A, Turner T, et al. Living systematic review: 1. Introduction-­the
+why, what, when, and how. Journal of Clinical Epidemiology 2017; 91: 23–­30.
+55. Riley RD, Moons KGM, Snell KIE, et al. A guide to systematic review and meta-­
+analysis of prognostic factor studies. BMJ 2019; 364: k4597.
+56. Damen JAA, Moons KGM, van Smeden M, et al. How to conduct a systematic
+review and meta-­analysis of prognostic model studies. Clinical Microbiology and
+Infection 2023; 29: 434–­40.
+57. Khan KS, Ball E, Fox CE, et  al. Systematic reviews to evaluate causation: an
+­overview of methods and application. Evidence-­Based Medicine 2012; 17: 137–­41.
+58. Evidence Aid. Evidence Collections Archive. https://evidenceaid.org/evidence
+(accessed 20 February 2024).
+
+150  How to read a paper
+Chapter 9
+59. Wong G, Greenhalgh T, Westhorp G, et  al. RAMESES publication standards:
+meta-­narrative reviews. BMC Medicine 2013; 11: 20.
+60. Wong G, Greenhalgh T, Westhorp G, et al. RAMESES publication standards: real-
+ist syntheses. BMC Medicine 2013; 11: 21.
+61. Greenhalgh T, Thorne S, Malterud K. Time to challenge the spurious hierarchy
+of systematic over narrative reviews? European Journal of Clinical Investigation
+2018; 48.
+62. Clark J, Glasziou P, Del Mar C, et al. A full systematic review was completed in
+2 weeks using automation tools: a case study. Journal of Clinicl Epidemiology 2020;
+121: 81–­90.
+63. Clark J, Scott AM, Glasziou P. Not all systematic reviews can be completed in
+2 weeks: but many can be (and should be). Journal of Clinical Epidemiology 2020;
+126: 163.
+64. Clark J, McFarlane C, Cleo G, et al. The impact of systematic review automation
+tools on methodological quality and time taken to complete systematic review
+tasks: case study. JMIR Medical Education 2021; 7: e24418.
+65. van Dijk SHB, Brusse-­Keizer MGJ, Bucsán CC, et al. Artificial intelligence in sys-
+tematic reviews: promising when appropriately used. BMJ Open 2023; 13:
+e072254.
+66. van de Schoot R, de Bruin J, Schram R, et al. An open source machine learning
+framework for efficient and transparent systematic reviews. Nature Machine
+Intelligence 2021; 3: 125–­33.
+67. Ferdinands G, Schram R, de Bruin J, et al. Performance of active learning models
+for screening prioritization in systematic reviews: a simulation study into the
+Average Time to Discover relevant records. Systematic Reviews 2023; 12: 100.
+68. Ferdinands G. AI-­assisted systematic reviewing: selecting studies to compare
+bayesian versus frequentist SEM for small sample sizes. Multivariate Behavioral
+Research 2021; 56: 153–­4.
+69. Vlist AC van der, Winters M, Weir A, et al. Which treatment is most effective for
+patients with Achilles tendinopathy? A living systematic review with network
+meta-­analysis of 29 randomised controlled trials. British Journal of Sports Medicine
+2021; 55: 249–­56.
+
+How to Read a Paper: The Basics of Evidence-Based Healthcare, Seventh Edition.
+Trisha Greenhalgh and Paul Dijkstra.
+© 2025 John Wiley & Sons Ltd. Published 2025 by John Wiley & Sons Ltd.
+Papers that advise you what
+to do (guidelines)
+Chapter 10
+The great guidelines debate
+Never was the chasm between frontline clinicians and backroom
+policymakers wider than in their respective attitudes to clinical guidelines.
+Policymakers (in the broadest sense, including everyone who has a view
+on how medicine ought to be practised in an ideal world, including
+politicians, senior managers, clinical directors, academics and teachers)
+tend to love guidelines. Some frontline clinicians (i.e. people who spend
+all their time seeing patients) may have a strong aversion to guidelines or,
+at least, to the kind of guideline that dictates rather than just advises what
+to do in particular circumstances.
+Before we carry this controversial topic any further, we need a definition
+of guidelines, for which the following will suffice:
+Guidelines are systematically developed statements to assist practitioner
+decisions about appropriate healthcare for specific clinical circumstances.
+A great paper on evidence-­based guidelines (what they are, how they are
+developed, why we need them and what the controversies are) was written by
+one of Trisha’s ex PhD students, Professor Deborah Swinglehurst [1]. We
+have drawn on her review in this chapter. One important distinction Deborah
+makes in her paper is between guidelines (which are usually expressed in
+terms of general principles and leave room for judgement within broad
+parameters) and protocols, which she defines as follows: ‘Protocols are
+instructions on what to do in particular circumstances. They are similar to
+guidelines but include less room for individual judgement, are often produced
+for less experienced staff, or for use in situations where eventualities are
+predictable’.
+
+152  How to read a paper
+Chapter 10
+The purposes that guidelines serve are given in Box  10.1. Clinician
+­resistance to guidelines has a number of explanations:
+•• Clinical freedom (‘I’m not having anyone telling me how to manage my
+patients’).
+•• Debates among experts about the quality of evidence (‘Well, if they can’t
+agree among themselves . . .’).
+•• Lack of appreciation of evidence by practitioners (‘That’s all very well, but
+when I trained we were always taught to hold back on steroids for asthma.’).
+•• Defensive medicine (‘I’ll check all the tests anyway –­ belt and braces.’).
+•• Strategic and cost constraints (‘We can’t afford to replace the equipment.’).
+•• Specific practical constraints (‘Where on earth did I put those guidelines?’).
+•• Reluctance of patients to accept procedures (‘Mrs Brown insists she needs
+a cervical smear every year.’).
+•• Competing influences of other non-­medical factors (‘When we get the
+new computer system up and running . . .’).
+•• Lack of appropriate, patient-­specific feedback on performance (‘I seem to
+be treating this condition OK.’).
+•• Confusion (‘The guideline doesn’t seem to help me with the problem I’m
+facing.’).
+The image of the medical buffoon blundering blithely through the outpa-
+tient clinic still diagnosing the same illnesses and prescribing the same drugs
+they learnt about at medical school 40 years previously and, never having
+read a paper since, knocks the ‘clinical freedom’ argument right out of the
+arena. Such hypothetical situations are grist to the mill of those who would
+impose ‘expert guidelines’ on most, if not all, medical practice and hold to
+account all those who fail to keep in step.
+Box 10.1  Purpose of guidelines
+1 To make evidence-­based standards explicit and accessible (but see subse-
+quent text: few guidelines currently in circulation are truly evidence-
+­based).
+2 To make decision-­making in the clinic and at the bedside easier and more
+objective.
+3 To provide a yardstick for assessing professional performance.
+4 To delineate the division of labour (e.g. between GPs and consultants).
+5 To educate patients and professionals about current best practice.
+6 To improve the cost-­effectiveness of health services and reduce waste.
+7 To serve as a tool for external control.
+
+Papers that advise you what to do (guidelines)  153
+Chapter 10
+But the counter argument to the excessive use, and particularly the compul-
+sive imposition of clinical guidelines, is a powerful one and it was expressed
+very eloquently some years ago by the late Professor Sir John Grimley Evans [2]:
+There is a fear that in the absence of evidence clearly applicable to the
+case in the hand a clinician might be forced by guidelines to make use of
+evidence which is only doubtfully relevant, generated perhaps in a differ-
+ent grouping of patients in another country at some other time and using
+a similar but not identical treatment. This is evidence-­biased medicine;
+it is to use evidence in the manner of the fabled drunkard who searched
+under the street lamp for his door key because that is where the light was,
+even though he had dropped the key somewhere else.
+Grimley Evans’ fear, which every practising clinician shares but few can
+articulate, is that politicians and health service managers who have jumped
+on the evidence-­based medicine (EBM) bandwagon will use guidelines to
+decree the treatment of diseases rather than of patients. They will, it is feared,
+make judgements about people and their illnesses subservient to published
+evidence that an intervention is effective ‘on average’ (this happened to Trisha
+a few years ago; you can read about it in Greenhalgh [3]. This, and other real
+and perceived disadvantages of guidelines, are given in Box 10.2 [2]. But if
+you read the above-­mentioned distinction between guidelines and protocols,
+Box 10.2  Drawbacks of guidelines (real and perceived)
+1 Guidelines may be intellectually suspect and reflect ‘expert opinion’, which
+may formalise unsound practice.
+2 By reducing medical practice variation, they may standardise to ‘average’
+rather than best practice.
+3 They might inhibit innovation and prevent individual cases from being
+dealt with discretely and sensitively.
+4 Guidelines developed at national or regional level may not reflect local
+needs or have the ‘ownership’ of local practitioners.
+5 Guidelines developed in secondary care may not reflect demographic, clinical
+or practical differences between this setting and the primary care setting.
+6 Guidelines may produce undesirable shifts in the balance of power between
+different professional groups (e.g. between clinicians and academics,
+orthopaedic surgeons and physiotherapists, gynaecologists and midwives,
+or purchasers and providers). Hence, guideline development may be per-
+ceived as a political act.
+7 Out-­of-­date guidelines might hold back the implementation of new
+research evidence.
+
+154  How to read a paper
+Chapter 10
+you will probably have realised that a good guideline wouldn’t force you to
+abandon common sense or judgement –­ it would simply flag up a recom-
+mended course of action for you to consider.
+Nevertheless, even a perfect guideline can make work for the busy clini-
+cian as this quote from an article in the Lancet illustrates:
+We surveyed one [24-­hour] acute medical take in our hospital. In a rela-
+tively quiet take, we saw 18 patients with a total of 44 diagnoses. The
+guidelines that the on call physician should have read, remembered and
+applied correctly for those conditions came to 3679 pages. This number
+included only NICE [National Institute for Health and Care Excellence],
+the Royal Colleges and major societies from the last 3 years. If it takes
+2 min to read each page, the physician on call will have to spend 122 h
+reading to keep abreast of the guidelines [4].
+The mushrooming guidelines industry owes its success at least in part to a
+growing ‘accountability culture’ that is now (many argue) being set in stat-
+ute in many countries. In the UK National Health Service, all doctors, nurses,
+pharmacists and other health professions now have a contractual duty
+to ­provide clinical care based on best available research evidence. Officially
+­produced or sanctioned guidelines (e.g. those produced by NICE; www.
+nice.org.uk) are a way of both supporting and policing that laudable goal.
+While the medicolegal implications of ‘official’ guidelines have rarely been
+tested in the UK, courts in North America have ruled that guideline develop-
+ers can be held liable for faulty guidelines. A few years ago, a US court refused
+to accept adherence to an evidence-­based guideline (which advised doctors
+to share the inherent uncertainty associated with prostate-­specific antigen
+(PSA) testing in asymptomatic middle-­aged men, and make a shared deci-
+sion on whether the test was worth doing) as defence by a doctor being sued
+for missing an early prostate cancer in an unlucky 53-­year-­old [5]. Partly on
+the basis of that court case, the guidelines were initially altered (which greatly
+increased the number of PSA tests done on asymptomatic men, as well as the
+amount of anxiety and further tests, all with low yield). The author of the
+original article spent the next 10 years fighting to put the evidence back into
+the evidence-­based guideline; he published a follow-­up paper in 2015 to
+announce that he had ‘won’ [6].
+For a more detailed review of the topic of guideline adherence, see Trisha’s
+book How to Implement Evidence Based Healthcare, where she reviews
+different approaches to influencing clinician behaviour and also different
+theoretical models of change [7]. The remainder of this chapter addresses
+what to do with a guideline if you want to evaluate it (i.e. decide on its validity

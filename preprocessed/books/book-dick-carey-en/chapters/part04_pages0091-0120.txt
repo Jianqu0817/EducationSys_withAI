@@ -1,0 +1,2233 @@
+a Identifying Subordinate
+and Entry Skills
+—<—<—
+Y
+Y
+i
+Design and
+;
+Develop
+seve
+Conduct
+i
+and Select
+’
+Instructional
+:
+Formative
+Instructional
+|
+:
+Strategy
+:
+Evaluation
+Materials
+'
+:
+of Instruction
+|
+Design and
+Conduct
+Summative
+Evaluation
+Background
+his is the second chapter on the instructional analysis process. In the prior chap-
+ter, the procedures for carrying out a goal analysis were described. After the steps
+in the goal have been identified, it is necessary to examine each step to determine what
+learners must know or be able to do before they can learn to perform that step in the
+goal. This second step in the instructional analysis process is referred to as subordi-
+nate skills analysis.
+The purpose is to identify the appropriate set of subordinate skills for each step.
+If required skills are omitted from the instruction, and many students do not already
+have them, then the instruction will be ineffective. On the other hand, if superfluous
+skills are included, the instruction will take more time than it should, and the un-
+necessary skills may actually interfere with learning the required skills. The identi-
+fication of either too many or too few skills can be a problem.
+Several processes are used to identify subordinate skills. We will describe each of
+the techniques and indicate how they can be applied to various types of
+goals. We will
+begin with “pure” goals—that is, goals in which the steps are only intellectual or psy-
+chomotor skills. Complex goals, however, often involve several domains. A combi-
+nation approach that can be used with complex goals will also be described.
+59
+
+60
+Chapter 4 Identifying Subordinate and Entry Skills
+Concepts
+Hierarchical Approach
+The hierarchical analysis approach is used to analyze individual steps in the goal analy-
+sis that are classified as intellectual or psychomotor skills. To understand the hierar-
+chical approach, consider an instructional goal that requires the student to justify the
+recommendation that a particular piece of real estate should be purchased at a par-
+ticular time. This is an intellectual skill goal, and it requires students to learn a num-
+ber of rules and concepts related to the assessment of property values, the effect of
+inflation on property values, the financial status of the buyer, and the buyer’s short-
+and long-term investment goals. The skills in each of these areas would depend on
+knowledge of the basic concepts used in the financial and real estate fields. In this ex-
+ample, it would be extremely important to identify and teach each of the critical rules
+and concepts prior to teaching the steps for analyzing a particular real estate purchase
+situation and making a recommendation.
+How does the designer go about identifying the subordinate skills a student must
+learn in order to achieve a higher-level intellectual skill? The hierarchical analysis tech-
+nique suggested by Gagné (1985) consists of asking the question “What must the stu-
+dent already know so that, with a minimal amount of instruction, this task can be
+learned?” By asking this question, the designer can identify one or more critical sub-
+ordinate skills that will be required of the learner prior to attempting instruction on
+the step itself. After these subordinate skills have been identified, the designer then
+asks the same question with regard to each of them, namely, “What is it that the stu-
+dent must already know how to do, the absence of which would make it impossible
+to learn this subordinate skill?” This will result in identifying one or more additional
+subordinate skills. If this process is continued with lower and lower levels of subor-
+dinate skills, one quickly reaches a very basic level of performance, such as being able
+to recognize whole numbers or being able to recognize letters.
+To get a visual understanding of how the designer “builds” the hierarchical analy-
+sis, consider the generic hierarchy shown in Figure 4.1. Here a “rule” serves as the
+immediate subordinate skill required to learn a particular problem-solving skill. It is
+important to understand that box 2 represents one step in performing the goal. After
+the rule has been identified (box 2.4), the designer then asks, “What must the stu-
+dent know how to do in order to learn the rule?” The answer is that the student must
+learn two concepts, which are represented in boxes 2.2 and 2.3. When asked, “What
+must the student know how to do to learn the concept in box 2.2?” the answer is noth-
+ing, so no additional skills are listed. For box 2.3, the question results in the identifi-
+cation of a relevant discrimination, which is shown in box 2.1. Figure 4.1 represents
+how the analysis would appear when laid out in a diagram.
+Figure 4.1 is consistent with Gagné’s hierarchy of intellectual skills. Gagné has
+noted that in order to learn how to perform problem-solving skills, learners must first
+know how to apply the rules that are required to solve the problem. The immediate
+subskills to the instructional goal are the rules that must be applied in the problem
+situation.
+Further, Gagné has noted that rules are based on recognizing the components or
+concepts that are combined in the rules. In other words, in order to learn the rela-
+tionship among “things,” you must be able to classify them. The subordinate skills
+required for any given rule are typically classifying the concepts that are used in the
+rules. Finally, the learner must be able to discriminate whether a particular example
+is relevant to the concept.
+This hierarchy of skills is helpful to the designer because it can be used to sug-
+gest the type of specific subordinate skills that will be required to support any par-
+ticular step in the goal. If the step is a problem-solving skill (or selecting and using a
+number of rules), then the subskills should include the relevant rules, concepts, and
+
+Concepts
+61
+Step from
+problem-
+solving goal
+2
+Rule identified as
+“What learner needs to know
+to solve problem”
+2.4
+First concept identified as
+Second concept identified as
+“What learner needs to
+“What learner needs to know
+know to learn rule”
+to learn rule”
+aes
+2.3
+Discrimination identified as
+“What learner needs to know
+to learn second concept”
+een
+fi gure
+Hypothetical Hierarchical Analysis of a Step from a Problem-
+4.1
+Solving Goal
+discriminations. On the other hand, if the application of a single rule is being taught,
+then only the subordinate concepts and discriminations would be taught.
+To apply the hierarchical approach to the steps in the goal analysis, the designer
+applies it to each step in the goal, including any decision steps. The question is asked,
+“What would the learner have to know in order to learn to do the first step in per-
+forming the goal?” The question is repeated for each of the subskills for the first step
+and then for each of the remaining steps in the goal. If this approach were used with
+the hypothetical problem-solving goal that was shown in Figure 4.1, the result might
+resemble that shown in Figure 4.2.
+Observe in Figure 4.2 that the same subskills have been identified as in the orig-
+inal methodology suggested by Gagné. The fact that no subskills are listed for steps
+1, 3, and 4 indicates the designer’s determination that there are no relevant skills the
+learner must master before being taught these steps. This is often a perfectly reason-
+able assumption.
+An example resulting from using the hierarchical instructional analysis technique
+appears in Figure 4.3. In the diagram it can be seen that step 8 from the goal analy-
+sis requires students to estimate to the nearest one-hundredth of a unit (plus or minus
+
+Problem-Solving Goal
+|
+Concept 2 |
+Concept 1 |
+figure
+4.2
+Hypothetical Hierarchical Analysis of Steps in a Problem-
+Solving Goal
+Given a scale marked off in tenths,
+identify the location of a point on the
+scale in decimal form by estimating
+between 2 tenth marks to the
+nearest hundredth, and report the
+reading to within + .01 units
+8
+Divide a scale
+Estimate to the nearest + .01
+a designated point on a scale
+Identify a designated
+marked only in tenths
+into hundredths
+5
+6
+Identify a designated point on
+a tenth-unit scale to the
+nearest tenth
+marked only in tenths units
+Divide a scale
+marked only in whole
+units into tenths
+4
+Divide distance
+between two points
+into ten equal parts
+Identify a designated point on
+a whole-number scale to the
+nearest whole number
+{
+3
+figure
+point on a hundredth-
+unit scale in decimal
+form to the nearest
+hundredth
+Subordinate Skills Analysis for Scale-Reading Example
+4.3
+
+Concepts
+63
+Instructional Goal: Given a scale marked
+off in tenth units, identify the location of a
+point on the scale in decimal form by
+estimating between 2 tenth divisions to
+the nearest hundredth, and report the
+reading to within + .01 units
+Locate
+Identify
+Estimate to the nearest
+designated
+upper
++ .01 a designated point
+point on
+and lower
+on a scale marked only
+scale
+tenths units
+in tenths units
+1
+2
+3
+Report the location
+of the designated
+point on a hundredth-
+unit scale in decimal
+form to the nearest
+hundredth
+4
+Identify a designated
+Divide into hundredths
+point on a tenth-unit
+a scale marked only
+scale to the nearest tenth
+in tenths
+22
+3.3
+Divide a scale
+marked only in whole
+units into tenths
+3.2
+Identify a designated
+point on a whole-number
+scale to the nearest
+whole number
+2,1
+Divide distance
+between two points
+into ten equal parts
+3.1
+figure
+4.4
+Hierarchical Analysis of Steps in a Goal Analysis
+one one-hundredth) a designated point on a linear scale marked only in tenths. Three
+subordinate skills have been identified for step 8, related to estimating a point to the
+nearest hundredth on a scale marked only in tenths units, dividing that scale into sub-
+units, and identifying a designated point on a particular scale. Each of these skills has
+subordinate skills that are identified.
+The use of hierarchical analysis is also illustrated in Figure 4.4. Notice that the
+cognitive task performed by the learner is shown in the four successive substeps
+labeled 1, 2, 3, and 4 from the goal analysis. In this particular example, the subordi-
+nate skills are the same as those identified for the same skill in Figure 4.3; however,
+it should be noted that they are organized somewhat differently.
+These particular analyses were not devised on the basis of one attempt at the
+process—or even two or three. It takes a number of attempts at identifying the verti-
+cal subordinate skills and their interrelationships before you can be satisfied that all
+the relevant skills are identified and stated appropriately. It is almost impossible to
+know when an appropriate and valid hierarchical analysis of an instructional goal has
+been achieved.
+After you are satisfied that you have identified all the subskills required for stu-
+dents to master your instructional goal, you will want to diagram your analysis. The
+following conventions are used when diagramming a hierarchical analysis:
+1. The instructional goal is stated at the top. All the steps in the goal appear in num-
+bered boxes at the top of the hierarchy.
+
+64
+Chapter 4 Identifying Subordinate and Entry Skills
+2. All subordinate intellectual skills appear in boxes that are attached via lines com-
+ing from the tops and bottoms of
+boxes.
+3. Verbal information and attitudinal skills are attached to intellectual and motor
+skills via horizontal lines, as will be shown in subsequent sections.
+4. Arrows should indicate that the flow of skills is upward toward the goal.
+5. If two lines should not intersect, then use an arch as shown for the line between
+box 2 and box 7 in Figure 4.3. The interpretation is that the skill in step 2 is
+required for steps 5 and 7, but not step 6.
+6. Statements of all subordinate skills, including decisions, should include verbs that
+indicate what the student must be able to do. Avoid boxes that include only nouns.
+7. Hierarchies, in the real world, are not necessarily symmetrical, and they can take
+on all kinds of shapes. There is no one correct appearance for a hierarchy.
+8. If one of the steps in the goal analysis is a question and is represented by a deci-
+sion diamond, it is necessary to determine whether there are subordinate skills
+required to make that decision.
+Doing a hierarchical analysis for each step is not easy because we are not accus-
+tomed to thinking about the content of instruction from this point of view. One way
+to proceed is to ask, “What mistake might students make if they were learning this
+particular skill?” Often the answer to this question is the key to identifying the ap-
+propriate subordinate skills for the skill in question. The kinds of misunderstandings
+that students might have will indicate the understandings, also known as skills, which
+they must have. For example, if students might err because they become confused
+between stalactites and stalagmites, then an important subordinate skill would be the
+ability to classify examples of these two entities.
+It is important to review your analysis several times, making sure that you have
+identified all the subskills required for students to master the instructional goal. At
+this point you should again use the backward-stepping procedure, from the highest,
+most complex skill in your hierarchy to the lowest, simplest skills required by your
+learners. This will allow you to determine whether you have included all the neces-
+sary subskills. It may be possible to check the adequacy of your back-stepping analy-
+sis by starting with the simplest skills in your hierarchy and working upward through
+the subskills to the most complex skills. You should also ask the following questions:
+1. Have I included subskills that relate to the identification of basic concepts, such
+as objects or object qualities? (Example: Can a tetrahedron be identified?)
+2. Have I included subskills that enable students to identify abstractions by means
+of a definition? (Example: Can the student explain what a city is or show what
+an emulsion is?)
+3. Have I included subskills that will enable students to apply rules? (Example: Can
+the student make sentence verbs agree with subjects or simplify mixed fractions?)
+4. Have I included subskills in the analysis that will enable students to learn how
+to solve problems demonstrating mastery of the instructional goal?
+You may be able to identify subskills you have omitted by using these questions
+to evaluate your instructional analysis. You may also make another type of interesting
+discovery, namely, that your instructional goal is limited to having students learn how
+to make discriminations or identify concepts. Although these skills are obviously
+important, you may want to modify the goal statement by requiring students to use
+a rule or to solve problems that require the use of the concepts and discriminations
+that you originally stated in your goal.
+You may also find that you have included skills that are “nice to know” but are
+not really required in order to achieve your goal. Many designers begin with the at-
+titude that these skills are important and should be included. In the end, superfluous
+tasks often confuse learners or unnecessarily increase the length of the instruction,
+which can cause the instruction for more important tasks to be rushed or omitted due
+
+Concepts
+65
+to time constraints. You do not need to include everything you know about a topic in
+a hierarchy. The whole point of using the hierarchical approach is to identify just what
+the learner must know to be successful—nothing more and nothing less. Although it
+is sometimes tempting not to do so, our best advice is to let the analysis identify the
+skills for you. It is absolutely the best starting point.
+As you proceed with the instructional analysis, it is important to have a clear idea
+of the distinction between the steps and substeps of performing a goal and subordi-
+nate skills. The steps and substeps are the activities that an expert or competent person
+would describe as the steps in the performance. The subordinate skills would not nec-
+essarily be identified by a competent person when describing the process. These are
+the skills and knowledge that learners will have to learn before they can perform the
+steps in the goal. For example, if you were teaching someone to boil water, one of the
+steps would be “Turn on the burner.” One of the subordinate skills for that step would
+be “Identify examples of burners.” If you were actually boiling water, you would never
+say, “This is the burner;” you would simply put the pan with the water on the burner.
+Obviously you must recognize a burner, but verbally identifying it is not a step in the
+process of boiling water.
+Procedural Analysis
+Sometimes when looking at the steps in a goal analysis for intellectual or psychomo-
+tor skills, one or more of the steps in the goal analysis will be found to contain an ad-
+ditional set of mental or physical steps. When this is the case one simply lists out the
+skills from left to right in the same step-by-step manner as was done for the original
+goal analysis, as shown in the following diagram.
+Ls f+ 2 f+] 2 F+{«
+[5 |
+Steps 1 through 5 are the original steps in the goal analysis. Step 2.1 is subordinate to
+step 2 as in any typical hierarchical relationship. Steps 4.1, 4.2, and 4.3 are subskills
+of step 4 in that they detail the three additional procedural steps of which step 4 is com-
+posed. Step 4.2.1 is subordinate to step 4.2 in a normal hierarchical relationship.
+Consider the following examples of steps in an instructional goal. The first is “Place
+jack under bumper of car.” While this could be described as a series of steps for an adult
+population, it is probably best represented as one step in the process of changing a tire
+on acar. But what about a problem-solving step like “Conduct needs assessment”? This
+is a step in a goal of designing instruction that surely is too large to be a single step for
+any audience. It should be broken down into steps such as “Describe ideal status,”
+“Design instruments for data collection,” “Collect data to document current status,” and
+“Determine gap between ideal status and current status.” Now consider this final ex-
+ample. Suppose one of the steps in a goal analysis is “boil water.” Most adults should
+know what to do, or they could be taught quickly. For learners who are young children
+you might want to list the substeps as “Get pan from cupboard,” “Fill with water,” “Place
+pan on burner,” “Turn on burner,” “Is water bubbling?” and “Remove pan.” This is an
+extremely simple example, but it illustrates how substeps are identified. Figure 4.6 later
+in this chapter (p. 75) is another example of how one step in a goal analysis (step 4) is
+
+66 = Chapter 4 Identifying Subordinate and Entry Skills
+broken down into additional procedural steps (steps 4.1 through 4.5). For additional
+description of procedural analysis, readers are referred to Chapter 3 where techniques
+were covered thoroughly in the description of goal analysis.
+Cluster Analysis
+Cluster analysis is used when the instructional goal or a main subskill in the goal
+requires learning verbal information. We demonstrated previously that it makes little
+sense to try to do a goal analysis of a verbal information goal because no logical
+procedure is inherent in the goal. Instead, you move directly to the identification of
+information needed to achieve the goal.
+How do you identify the subordinate skills that should be taught? The answer is
+almost always apparent from the statement of the goal itself. If the student must be
+able to identify the states associated with each capital city, then there are fifty sub-
+skills, one associated with each state and its capital. It would be useless to write those
+out as part of the analysis. They could easily be reproduced from a text. In contrast,
+the subskills are sometimes not as apparent, as in the goal “List five major causes of
+inflation.” The answer may depend on a particular economic theory. In this case, it
+might be worth listing the five major reasons as part of what we will refer to as a clus-
+ter analysis.
+The most meaningful analysis of a verbal information goal is to identify the major
+categories of information that are implied by the goal. Are there ways that the infor-
+mation can be clustered best? The state capitals might be clustered according to
+geographic regions; the bones of the body might be clustered by major parts of the
+body such as head, arms, legs, and trunk. If the goal were to be able to list all the major
+league baseball cities, they might be clustered by American and National Leagues and
+then by divisions.
+How do you diagram a cluster analysis? One way is to use the hierarchical tech-
+nique with the goal at the top and each major cluster as a subskill, clearly labeled as
+a verbal information cluster analysis and not a hierarchy. It would be just as easy to
+use an outline format and simply list each of the clusters.
+It is sometimes embarrassing for teacher-designers to find that when instructional
+analysis techniques are used, an instructional goal that they have often taught and for
+which they would like to develop systematically designed instruction is, in fact, sim-
+ply verbal information. They can feel guilty that they are not teaching rules and prob-
+lem solving, but this guilt is sometimes misplaced. There are times when the acquisition
+of verbal information is critically important. For example, learning vocabulary in a for-
+eign language is verbal information that is the foundation of learning a very complex set
+of communication skills. The verbal information we must learn as children or as adults
+is the vehicle we use to develop much more complex concepts and rules. Verbal infor-
+mation goals should not be automatically discarded on discovery but considered for
+their relevance to other important educational goals. Verbal information is the knowl-
+edge base called on when we execute our how-to intellectual skills.
+Analysis Techniques for Attitude Goals
+In order to determine the subordinate skills for an attitudinal goal, the designer should
+ask, “What must learners do when exhibiting this attitude?” and “Why should they
+exhibit this attitude?” The answer to the first question is almost always a psychomotor
+skill or an intellectual skill. The purpose of the goal is to get the learner to choose to
+do either a psychomotor or an intellectual skill; therefore, the first half of the analy-
+sis for an attitudinal goal requires hierarchical analysis techniques, which aids in iden-
+tifying the subskills that will be required if the learner chooses to do them. If the
+learner is to choose to jog, then it is necessary to teach the learner to jog. If the learner
+is to choose to appreciate a certain body of literature, then the student must learn to
+comprehend and analyze it.
+
+Concepts
+67
+The second part of the analysis is “Why should the learner make a particular
+choice?” The answer to this question is usually verbal information. The verbal
+information may either be analyzed using a separate cluster analysis, or it may
+be integrated, as verbal information, into the basic hierarchical analysis that was done
+for the first half of the analysis. The verbal information constitutes the persuasive
+part of attitude shaping, along with modeling and reinforcement, and it should
+be included as an integral part of the instructional analysis.
+In order to represent an attitude on an instructional analysis chart, simply write
+the attitude goal in a box beside the psychomotor or intellectual skill goal that will be
+analyzed. Connect the two main boxes with a line like this:
+Motor or
+intellectual skill
+Attitude goal
+This connecting line shows that the motor or intellectual skill is supporting the
+attitudinal goal. At this point it is obvious that we are beginning to combine the var-
+ious analysis techniques. These combinations, sometimes called information maps,
+are described in the following section.
+Analysis Techniques for Combination Domains
+We have just described how an attitudinal goal can be analyzed using a hierarchical
+analysis. It is quite common to find that the instructional analysis process results in
+identifying a combination of subordinate skills from several domains for a goal that
+was classified as belonging to only one domain.
+Consider, for example, the combination of intellectual skills and verbal informa-
+tion. It is not unusual when doing a hierarchical analysis to identify knowledge that
+the learner should “know.” Just “knowing something” is not an intellectual skill as
+we have defined it here and therefore would not, by the rules, appear on an intellec-
+tual skills hierarchy. But often it is important that this knowledge, which is verbal in-
+formation, appear as a part of the analysis of what must be learned to achieve the
+instructional goal. Briggs and Wager (1981) therefore suggest that the verbal infor-
+mation be shown in the diagram with a connecting line like this:
+a
+This indicates that the verbal information in the right-hand box is used in support of
+the intellectual skill in the left-hand box. In a hierarchy, it might look like this:
+Boxes 1, 3, and 4 represent intellectual skills, whereas box 2 is verbal information.
+
+68
+Chapter 4 Identifying Subordinate and Entry Skills
+What happens if you put all the diagramming techniques together? It is conceiv-
+able that an attitude goal with a psychomotor component might require subordinate
+intellectual skills and verbal information and look something like this:
+Psychomotor
+component of
+the goal
+Attitude
+goal
+The diagram indicates that the primary goal is for learners to develop an attitude that
+will be demonstrated by the execution of some psychomotor skill. The psychomotor
+skill is composed of three steps—1, 2, and 3. A subskill analysis of skill 2 indicates
+that it includes five steps, 2.1 through 2.5. Two intellectual skills, 2.1.1 and 2.1.2, are
+subordinate to step 2.1. The intellectual skill 2.4.2 requires verbal information, 2.4.1,
+in order to support step 2.4.
+Instructional Analysis Diagrams
+At this point we will review the diagramming procedures for doing an instructional
+analysis. The first step, of course, is to classify your instructional goal and perform a
+goal analysis. Then select the appropriate technique(s) for identifying the subordi-
+nate skills.
+Type of Goal or Step
+Type of Subordinate Skills Analysis
+Intellectual skill
+Hierarchical*
+Psychomotor skill
+Hierarchical*
+Verbal information
+Cluster
+Attitude
+Hierarchical* and/or cluster
+*Note that hierarchical analyses can contain sequences of procedural steps.
+As the designer proceeds with the analysis, the subordinate skills are visually dis-
+played in diagrams. When diagrammed, any particular set of subskills required to reach
+a terminal objective can have a variety of structural appearances. The following dia-
+gram is generally used to represent a goal analysis. There are no subordinate skills,
+so all the skills are diagrammed in one continuous line.
+
+It is also traditional to place superordinate skills above the skills on which they
+are dependent. In this way, the reader will automatically recognize the implied learn-
+ing relationship of the subskills. This is illustrated in the following diagram. Notice
+that subskills 1.1, 1.2, and 1.3 do not depend on each other, but that learning skill 1
+requires the previous learning of 1.1, 1.2, and 1.3. Objectives 2, 3, and 4 are not
+interdependent; 4.1 and 4.2 must be learned prior to 4.
+Instructional goal
+The following diagram illustrates the dependence of subsequent skills on those
+preceding them.
+The student must learn subskill 1 in order to learn to perform subskill 2. Likewise,
+before subskill 4 can be learned, subskills 1, 2, and 3 must be mastered; thus, these
+skills form a hierarchy. Note, this does not mean that 1, 2, 3, and 4 are performed in
+sequence. If they were, then they would be the substeps of a superordinate skill, and
+would be diagrammed as follows:
+Concepts
+69
+
+70
+Chapter 4 Identifying Subordinate and Entry Skills
+In addition, we noted that attitudinal goals can be indicated by the following:
+Psychomotor or
+intellectual skill
+component of
+the goal
+Attitude goal
+Verbal information is indicated by connecting it to an intellectual skill via a line and
+a triangle containing the letter V.
+Skil
+<q
+Verbal information
+Skill in using these diagramming conventions should help you grasp the implied
+relationship of subskills in an instructional analysis diagram. The order for learning
+each skill is also implied through the sequencing of skills.
+Take note of the numbers that have appeared in the various diagrams of subor-
+dinate skills. Do not interpret them to mean more than they do. At this point in the
+instructional design process, the numbers in the boxes are used simply as a shorthand
+method for referring to the box; they do not represent the sequence in which the skills
+will be taught. Using these numbers, we can discuss the relationship between box 7
+and box 5 without describing the skills that are involved. We should not be thinking
+about how we will teach these skills but rather ensuring that we have the correct skills
+included in our analysis. At a later point in the design process, it will be necessary to
+decide on the instructional sequence for the skills, and you may wish to renumber
+the skills at that time.
+Why is the instructional analysis process so critical to the design of instruction?
+It is a process the instructional designer can use to identify those skills really needed
+by the student to achieve the terminal objective—and to help exclude unnecessary
+skills. This may not appear to be a terribly strong argument when considered in light
+of a particular instructional goal that you might select. You might feel that you are so
+thoroughly familiar with the content and skills required of the student that this type
+of analysis is superfluous. You may be assured, however, that as you become involved
+in a variety of instructional design projects you cannot be a subject-matter expert in
+all areas. It will be necessary to engage in analytic processes of this type with a variety
+of subject-matter specialists to identify the critical skills that will result in efficient
+and effective instruction.
+Entry Skills
+The instructional analysis process serves another important function that we have
+not yet discussed. It helps the designer identify exactly what learners will already
+have to know or be able to do before they begin the instruction, called entry skills be-
+cause learners must already have mastered them in order to learn the new skills
+included in the instruction. We will describe how the designer identifies entry
+skills and indicate why this is so important.
+The procedure used to identify entry skills is directly related to the subordinate
+skills analysis process. You know that with the hierarchical analysis you ask, “What
+does the learner need to know in order to learn this skill?” The answer to this ques-
+tion is one or more subordinate skills. With each successive set of subordinate skills,
+the bottom of the hierarchy will contain very basic skills.
+Assume you have such a highly developed hierarchy representing the array of skills
+required to take a learner from the most basic level of understanding up to your in-
+structional goal. It is likely, however, that your learners already have some of these skills,
+making it unnecessary to teach all the skills in the extended hierarchy. To identify the
+
+entry skills for your instruction, examine the hierarchy or cluster analysis and identify
+those skills that a majority of the learners will have already mastered before beginning
+your instruction. Draw a dotted line above these skills in the analysis chart. The skills
+that appear above the dotted line will be those you must teach in your instruction,
+whereas those below the line are called entry skills.
+Why are entry skills so important? Defined as the skills that fall directly below
+the skills you plan to teach, they are the initial building blocks for your instruction,
+the basis from which learners can begin to acquire the skills presented in your in-
+struction. Without these skills, a learner will have a very difficult time trying to learn
+from your instruction. Entry skills are a key component in the design process. An ex-
+ample of how entry skills can be identified through the use of a hierarchy appears in
+Figure 4.5. This is basically the same hierarchy that appeared in Figure 4.3; however,
+three more skills have been added to the analysis chart. A dotted line has been drawn
+across the page indicating that all skills above the line will be taught in the instruc-
+tional materials. All the skills listed below the line are assumed as skills already at-
+tained by students before beginning the instruction.
+Each skill below the line was derived directly from a superordinate skill that al-
+ready appeared on the instructional analysis chart, derived by asking the question,
+“What does the learner have to be able to do in order to learn this skill?” Note that
+even the entry skills identified in Figure 4.5 have a hierarchical relationship to each
+other. The derived skills include the ability to interpret whole and decimal numbers.
+These are skills that must be mastered in order to learn skills 1 and 7, but they will
+not be taught in this instruction. Students will have to have mastered these skills before
+they begin the instruction on reading a scale.
+Instructional designers should identify expected entry skills of learners by
+continuing the instructional analysis to the point that skills identified become basic
+for their learners. The designer must assume that most, if not all, of the learners will
+have these skills. It is then a matter of simply drawing a dotted line through the
+instructional analysis chart to separate those skills to be included in the instruction
+from those skills that learners in the target population are assumed to have already
+mastered.
+The description thus far has related entry skills to a hierarchical instructional
+analysis. Similarly, if a cluster or combination approach is used in which subordinate
+skills and knowledge are identified, then the identification process can be continued
+until basic skills are identified and so indicated by the dotted line.
+You should be aware that the examples we have used have rather clearly described
+specific skills related to specific instructional goals. There are some descriptors of
+learners that may be considered as either entry skills for a particular instructional
+unit or as descriptive of the general target population. Consider the question of stu-
+dents’ reading levels.
+It is apparent that instructional materials typically depend heavily on the read-
+ing ability of students; students must have some minimum level of reading ability to
+become involved with the materials. Is the specification of reading level a description
+of a general characteristic of the learners or is it a specific entry skill that students
+must possess before beginning instruction? Clear arguments could be made on either
+side of this issue. You may be able to identify other skills that would produce similar
+problems.
+A possible technique to appropriately classify such an ability is to determine
+whether it would be worthwhile or feasible to test a learner for that particular skill
+prior to permitting the learner to begin the instruction. If the answer to that question
+is “Yes, it would be worth the time to test the learner,” then you have probably defined
+a specific entry behavior. If, on the other hand, it would seem to be inappropriate to
+test the skill of the learner (such as giving a reading test) before instruction, then the
+factor you have identified is probably better classified as a general characteristic of
+the learners for whom the unit is intended.
+Concepts
+71
+
+72
+Chapter 4 Identifying Subordinate and Entry Skills
+Given a scale marked off in tenths,
+and asked to identify the location of
+designated points on the scale to the
+nearest hundredths, read the scale in
+decimal form by estimating between
+2 tenth divisions to the nearest
+hundredth, and report the reading to
+within + .01 units 8
+Divide a scale
+marked only in tenths
+into hundredths
+Estimate to the nearest + .01
+a designated point on a scale
+marked only in tenths units
+5
+Identify a designated
+point on a hundredth-
+unit scale in decimal
+form to the nearest
+hundredth
+Divide a scale
+marked only in whole
+units into tenths
+4
+Identify a designated point on
+a tenth-unit scale to the
+nearest tenth
+Divide distance
+between two points
+into ten equal parts
+3
+Identify a designated point on
+a whole-number scale to the
+nearest whole number
+{
+t
+Skills included in instruction
+Prerequisite skills previously learned
+by students (entry behaviors)
+Interpret decimal
+numbers to the
+nearest hundredth units
+C
+Interpret decimal
+numbers to the
+nearest tenth units
+B
+Interpret whole
+numbers
+A
+figure
+4.5
+Instructional Analysis for Scale Reading Example
+
+——
+How you identify the specific entry skills for your materials will depend on where
+you stopped when you conducted your instructional analysis. If you identified only
+those tasks and skills that you plan to include in the instructional materials, then
+you will need to take each of the lowest skills in the hierarchy and determine the
+subordinate skills associated with them. These would be listed on your instructional
+analysis chart beneath a line that clearly differentiates them from subordinate skills
+that will be included in the instructional materials. If your subordinate skills analysis
+were already carried out to the point of identifying basic low-level skills, then it should
+be possible for you simply to draw a dotted line through the chart above those skills
+that you assume most learners have already acquired.
+Also note that when developing instructional materials about topics of general
+interest that emphasize information objectives, there sometimes are apparently no re-
+quired entry skills other than the ability to read the materials and to use appropriate
+reasoning skills to reach the instructional goal. If you have identified such an area,
+then it is perfectly legitimate to indicate that, although the materials are intended for
+a certain group of learners, there are no specific entry skills required to begin the
+instruction,
+The Tentativeness of Entry Skills
+The identification of entry skills is one of the real danger spots in the instructional
+design process, because the designer is making assumptions about both what the learn-
+ers must know and should already know. Obviously, the designer can err in one of
+two directions, and each has consequences. For example, with curriculum materials
+designed for only the brightest students, the subordinate skills analysis dotted line
+separating skills to be taught from skills assumed to be known would be placed rela-
+tively high on the chart, suggesting that learners already have mastered most of the
+skills described on the chart. When the assumed entry skills are not already mastered
+by the majority of the target population, the instructional materials lose their effec-
+tiveness for a large number of learners. Without adequate preparation in the entry
+skills, learners’ efforts are inefficient and the materials are ineffective.
+The second error occurs when the dotted line is drawn too low on the instruc-
+tional analysis, presuming that learners have few or none of the skills required to
+achieve the instructional goal. An error of this type is costly both in terms of devel-
+oping instructional materials that are not really needed by learners and in terms of
+the time required for learners to study skills they have already mastered.
+It should be noted that the designer is making a set of assumptions at this early
+point about the learners who will use the instruction. If time is available, a tryout sam-
+ple of group members should be tested and interviewed to determine if most of them
+have the entry skills derived from the subskills analysis. Procedures for doing this will
+be discussed in later chapters. If time does not permit this, then the assumptions will
+have to be tested at a later time in the development process. Delaying this verification
+of entry skills, however, can lead to a situation in which a lot of development has taken
+place improperly because of a mismatch between the learner and the instruction.
+If there is not a good alignment between the entry skills of the learners and the
+skills planned for inclusion in the instruction, then a fundamental question must be
+answered. Is specific content being taught, or is the target population being taught?
+If it is the former, then little or no change is required in entry skills. One simply keeps
+looking until a group of learners with the right entry skills is found. Your instruction
+is for them! If your purpose is to teach a specific group of learners, however, then the
+instruction must be modified by the addition or subtraction of instruction to match
+the entry skills that do exist within the group. There is no one correct answer to this
+dilemma. Each situation must be considered in light of the needs assessment that
+resulted in the creation of the instructional goal.
+Concepts
+73
+
+74
+Chapter 4 Identifying Subordinate and Entry Skills
+In the same manner, it is often found that only some of the intended learners have
+the entry skills. What accommodation can be made for this situation? It may be pos-
+sible to have several “starting points” within the instruction, and learners’ scores on
+entry skills tests can be used to place them at the appropriate starting point. Or the
+solution may again be that the instruction was designed for learners with certain entry
+skills. Those who do not have these skills must master them somewhere else before
+beginning the instruction. There are usually no easy answers to this all-too-common
+situation.
+i: this section we illustrate combination analysis procedures for a psychomotor skill
+and an attitude. In the Case Study that follows, there are two examples of combi-
+nation analysis procedures for intellectual skills and verbal information.
+Subordinate Skills Analysis of a Psychomotor Skill
+Instructional Goal
+Putt a golf ball into the cup.
+Psychomotor skills usually require a combination of intellectual and motor skills,
+and the intellectual skills often require supporting verbal information. The chronolog-
+ical procedure to follow in putting a golf ball was illustrated in Figure 3.2 (p. 51). At
+this point we need to continue the instructional analysis to identify the subordinate skills
+and information required to perform each step previously identified. As an illustration,
+we will first analyze the subordinate skills required to perform step 1: Plan the stroke
+required to putt the ball into the cup. The analysis appears in Figure 4.6.
+Note in the diagram that the subordinate skills required to plan the stroke are all
+intellectual skills—the psycho component of the psychomotor skill. The motor com-
+ponent occurs when the golfer translates the plan into action. Observing someone
+putting, the designer can readily see the motor part of the skill, whereas the mental
+part remains hidden. All of the mental activity required to plan the stroke should be
+completed prior to moving to step 2: Assume a stance based on the plan.
+The first step in this psychomotor skill is an intellectual skill, so we apply the hi-
+erarchical analysis procedure. In response to the question, “What would the student
+need to be able to do in order to learn how to plan the stroke?” we determine that the
+plan consists of predictions on the direction the ball should be hit and the force with
+which it should be hit. In turn, direction of the putt depends on knowing the required
+trajectory of the ball, which in turn depends on knowledge of the “lay of the land.”
+A similar analysis has been used to identify the subordinate skills associated with
+determining how hard to hit the ball.
+Two items are of importance in this example. The first is that step 1 in the goal,
+namely, making a plan about how to hit the ball, is a step that cannot be taught until
+students have learned about direction and force and their accompanying subordinate
+skills. These skills can then be combined into the step of making a plan.
+Second, examining the four subskills beneath step 4, you should again go through
+the process of determining whether each is an intellectual skill, and, if so, whether
+further hierarchical analysis is required. Steps 4.1, 4.3, 4.4, and 4.5 are motor skills
+that should require no further analysis. Step 4.2 is an intellectual skill, however, and
+it requires the use of the plan as well as all the accompanying subordinate skills listed
+for step 1. It is not necessary to repeat all these skills in the chart.
+This dependency
+can be noted by simply putting 1 in a circle under step 4.2 to indicate mae all of step
+1 must be learned before this step.
+Each of the other steps in the putting procedure would need to be analyzed to
+identify the subordinate skills required to perform it. Skill is acquired through both
+
+Examples
+Plan the
+Assume a
+Grip the
+Execute
+Stroke
+[ Evaluate
+stroke
+stance
+club
+a practice
+the ball
+the plan
+required
+based
+stroke
+based
+and
+to putt
+on the
+based on
+on the
+stroke
+the ball
+plan
+the plan
+plan
+based
+into the
+on the
+cup
+ball
+location
+6
+Execute
+stroke
+Position
+Mentally
+club
+trace
+face
+trajectory
+4.4
+41
+4.2
+Predict direction
+Predict how hard
+ball must be hit
+ball must be hit
+to obtain planned
+to reach cup given
+trajectory
+distance and green
+conditions
+1.3
+et
+Predict exact
+trajectory required
+Determine
+Predict amount
+to get ball into
+distance
+of "drag" on
+cup based on
+between ball
+ball rolling
+"lay of land"
+and cup
+over green
+decisions
+1.4
+1.6
+1.2
+Determine
+Determine
+conditions
+“lay of land"
+of green: grass
+between ball
+long, short,
+and cup:
+wet, dry
+tilt, slope
+7
+1.5
+1.1
+s
+Hierarchical Analysis of First Step in Psychomotor Skill
+fi hb
+h
+of Putting a Golf Ball
+4.6
+Goal: Putt a golf ball.
+Type of Learning: Psychomotor
+accurate mental predictions and practice at translating the predictions into physical
+actions. Much practice is required for accurate translations.
+Subordinate Skills Analysis of an Attitudinal Goal
+The attitudinal goal analysis example that follows will illustrate one technique you
+could use to develop an instructional analysis for such a goal. Starting with the goal
+statement, the necessary skills and information are identified in a step-by-step
+sequence.
+75
+
+76
+Chapter 4 Identifying Subordinate and Entry Skills
+Instructional Goal
+The learner will choose to maximize personal safety while stay-
+ing in a hotel.
+The choice to follow safety precautions while registered in a hotel requires that
+learners know about potential dangers to themselves, know the procedures to follow,
+and then actually follow the procedures. The attitudinal instructional goal was
+introduced in Chapter 3 and preliminary analysis and sequence decisions were illus-
+trated in Figure 3.3 (p. 51).
+To continue the analysis, we focus only on fire hazards. What procedures should
+a hotel occupant follow to minimize the risk of being harmed during a hotel fire? We
+identified a procedure that contains three basic steps, placed in a sequence that fits a
+natural order of events.
+1. Inquire about hotel’s fire safety rules, procedures, and precautions when check-
+ing into the hotel.
+2. Check emergency facilities in assigned room.
+3. Check emergency exits closest to room.
+The next step is to analyze the information and skills an individual would need
+to accomplish each step. Remember that one important component of shaping an at-
+titude, and thereby increasing the chances that people will demonstrate the desired
+behavior, is to provide them with information about why they should act in a certain
+way. In your analysis of these tasks, be sure to include reasons that each should be
+accomplished.
+Begin with the first task. Why should someone request fire safety information?
+Reasons would include facts about death and injury due to fires in hotels. Facts about
+the frequency of hotel fires, additional hazards in high-rise hotels, or perhaps the num-
+ber of persons killed or injured annually in hotel fires could be included. The pur-
+pose of this information is to get their attention and help them realize that they, too,
+are at risk while registered in hotels.
+Moreover, they must be able to judge whether the hotel’s reported safety pre-
+cautions and procedures are adequate, which means they will need information about
+routine fire safety precautions that they can expect to find in hotels. Thus, the first
+task in our procedure includes supporting information describing why patrons should
+gather fire safety information about hotels and what they should expect to find. The
+first subordinate skill and the supporting information could be diagrammed as
+follows:
+State danger to hotel
+residents from fires
+Why?
+At check-in, inquire
+about hotel's fire safety
+1.1.A
+precautions, rules, and
+procedures
+List routine fire
+ila,
+safety precautions
+What?
+for hotels
+1.1.B
+If we were to observe hotel patrons inquiring about fire safety procedures
+while checking into the hotel, we could correctly infer that they were choosing to
+naan their personal safety while staying in the hotel (our original attitudinal
+goal).
+From here, move to the second subordinate skill: check emergency facilities in
+assigned room. Again, they will need to know why they should do this and what they
+could expect to find, which could be diagrammed in the following manner:
+
+Examples
+State purpose of
+fire safety
+procedures and
+Why?
+Check emergency
+equipment in room
+facilities in
+1.2.A
+assigned room
+List routine fire
+safety procedures
+What?
+and equipment
+for hotel rooms
+1.2.B
+The third subordinate skill is related to why hotel guests should check emergency
+exits close to their assigned rooms and what they should expect to see, as shown in
+the next illustration.
+State necessity
+of emergency
+exits
+Why?
+Check
+emergency exits
+1.3.A
+closest to room
+List recommended
+emergency exit
+What?
+features
+1.3.B
+A completed analysis for the fire precaution skill appears in Figure 4.7. Notice
+in the diagram that the main subordinate skills are placed horizontally. Blocks of
+information required to perform each step in the procedure are connected to the
+appropriate box using this symbol:
+<b —
+After completing the analysis of skills 2 and 3, it would be wise to check each set
+of subordinate skills to determine whether they are related to the original attitudinal
+goal. If patrons were performing the tasks as specified, could we infer that they were
+demonstrating an attitude toward maximizing their personal safety while staying in
+a hotel? If the answer is yes, then we have not strayed from our original goal.
+Identification of Entry Skills
+Consider the psychomotor instructional analysis of putting a golf ball illustrated pre-
+viously in Figure 4.6. Identifying appropriate entry skills depends on the current skill
+level of the learner. We would probably not identify any entry skills for “weekend duf-
+fers” who enjoy playing golf without knowledge and skill beyond how to score the
+game and successive approximations of putting the ball into the cup. For experienced
+golfers with skill, however, we may want to place the entry skills line between the
+subordinate skills for step one (subskills 1.1 through 1.7) and main step one. The only
+way to know for sure is to observe sample learners from the target group actually
+putting the ball.
+Now, review the attitude instructional analysis on personal safety in a hotel in-
+cluded in Figure 4.7. Where would you place the entry skills line? We would assume
+that all steps in the procedures, and the information required for each step, were
+needed; therefore, no entry skills line needs to be included in the diagram.
+77
+
+78
+Chapter 4 Identifying Subordinate and Entry Skills
+Identify and follow
+emergency and safety
+procedures while staying
+in a hotel
+Choose to maximize
+personal safety while
+staying in a hotel
+Identify and follow
+Identify and follow
+Identify and follow
+safety precautions
+safety precautions
+safety precautions
+for hotel fires
+for personal safety
+for securing valuable
+while in rooms
+possessions
+1
+2
+3
+State
+purpose
+for fire
+safety
+procedures
+in room
+State
+danger
+to hotel
+residents
+from fire
+emergency
+exits
+Check fire
+emergency
+equipment
+and
+Check
+emergency
+exit
+routes
+closest
+to room
+At check-in,
+inquire
+about hotel
+safety
+rules, and
+procedures
+in assigned
+room
+List
+routine
+fire safety
+precautions
+for hotels
+List
+recommended
+emergency
+eal
+2
+procedures
+for hotel
+rooms
+fi QUTEC!
+cubordinate Skills Analysis of Selected Component of an
+4.7
+Attitudinal Instructional Goal
+Case Study: Group Leadership Training
+e continue now with the case study on leadership training for Neighborhood
+Crime Watch group leaders. We will select only pieces of the goal analysis work
+begun in Chapter 3 for more detailed subskills analysis work here, because complete
+analyses of all steps in the goal would become too lengthy and unwieldy for inclusion
+in this text. We will illustrate subskills analysis for both intellectual skills and verbal
+information.
+Hierarchical Analysis of an Intellectual Skill
+Instructional Goal
+Demonstrate effective discussion group leadership skills.
+The hierarchical approach was selected to continue the instructional analysis of
+step 6 from the goal analysis shown in Figure 3.7 (p. 53). Three main discussion leader
+
+Case Study: Group Leadership Training
+79
+actions were identified as behaviors that would aid in managing cooperative group
+interaction—engendering cooperative member behaviors, defusing blocking behav-
+iors, and alleviating group stress during a meeting. These three actions are illustrated
+and sequenced in the following diagram. Since they are not hierarchically related, there
+is some latitude in how they are sequenced. Engendering cooperative action is listed
+first because it is the most straightforward and positive of the three actions. Defusing
+blocking behaviors is listed second because it is a complement to positive actions, and
+alleviating group stress is listed last. In the superordinate skill, skill 6, the learner will
+integrate the use of the three subordinate skills in order to manage cooperative group
+interaction.
+Be
+tr
+Engender cooperative
+Defuse blocking
+Alleviate group stress
+member behaviors
+behaviors of members
+We can continue the hierarchical analysis by identifying the skills subordinate to
+each of the management skills, focusing on one task at a time. Beginning with the first,
+in order for leaders to engender cooperative behaviors, they will need to be able to
+recognize strategies for engendering cooperative behavior and to recognize group
+members’ cooperative actions. More specifically, they will need to be able to name
+strategies for encouraging cooperative interaction and name member actions that fa-
+cilitate cooperative interaction. Because these latter tasks are verbal information, they
+are connected to their respective classification tasks using verbal information sym-
+bols, which could be diagrammed as follows:
+Manage cooperative
+group interaction
+6
+Engender cooperative
+member behaviors
+Name member
+Classify group
+Classify strategies for
+actions that facilitate
+members’ actions
+encouraging
+cooperative interaction
+as cooperative
+cooperation
+Name strategies for
+encouraging
+cooperation
+Now let’s turn our attention to the second task in the diagram: defusing block-
+ing behaviors of group discussion members. To demonstrate this skill, leaders would
+need to classify strategies for defusing blocking behaviors as well as group member
+actions that block cooperative interaction. Each of these behaviors has a verbal in-
+formation component consisting of naming defusing strategies and naming member
+actions that block cooperative interaction, as the following diagram illustrates:
+Defuse blocking
+behaviors of members
+Classify group
+members’ actions as
+blocking behaviors
+Classify strategies for
+defusing blocking
+behaviors
+Name strategies for
+defusing blocking
+behaviors
+
+80 = Chapter 4_ Identifying Subordinate and Entry Skills
+We are now ready for the third skill: alleviating group stress. Similar to the first
+two tasks, leaders need to classify leader actions for alleviating group stress and symp-
+toms of group stress. These two tasks are supported by verbal information tasks re-
+lated to naming the strategies and naming the symptoms, which can be diagrammed
+as follows:
+Alleviate group stress
+Name symptoms
+Classify symptoms
+Classify strategies for
+Name strategies for
+of group stress
+of group stress
+alleviating group
+alleviating group
+stress
+stress
+A completed draft of the analysis thus far is included in Figure 4.8 to demonstrate
+the relationship among subtasks in the hierarchy. First, notice that the original seven
+steps provide an overview and step-by-step sequence for the instructional goal writ-
+ten at the top of the diagram. Second, notice the hierarchical substructure beneath
+step 6, which identifies the subordinate skills in the hierarchy for only step 6. Third,
+notice that the three group management steps have been arranged horizontally (sub-
+ordinate skills 6.5, 6.10, and 6.15), which implies that they are not hierarchically re-
+lated. To complete the instructional analysis for the instructional goal, you would
+identify the information to be included in the remaining verbal information tasks and
+the subordinate skills for the other major steps identified in the instructional goal.
+As you can see from this example, a thorough analysis of an intellectual skill can be-
+come quite elaborate.
+Cluster Analysis for Verbal Information Subordinate Skills
+Subordinate Skills
+Name member actions that facilitate cooperative interaction and
+name member actions that block or hamper cooperative interaction.
+Although some instructional goals are verbal information tasks, more often we
+need to perform an analysis of verbal information subordinate skills that are embed-
+ded within an intellectual skills hierarchy. Table 4.1 on page 82 contains a cluster
+analysis for two of the verbal information subordinate skills tasks in the managing
+cooperative group discussion analysis depicted in Figure 4.8. Verbal information
+for subskill 6.1, name member actions that facilitate cooperative interaction, and sub-
+skill 6.6, name member actions that block or hamper cooperative interaction, are
+included. Task 6.1 contains one cluster of information: spontaneous actions when
+introducing and reacting to new ideas. Task 6.6 contains two clusters of information:
+spontaneous, unplanned actions and planned, purposeful actions. Each of the three
+clusters has its own column in Table 4.1.
+Identification of Entry Skills
+Next consider the hierarchical instructional analysis in leading group discussions in
+- Figure 4.8. Which tasks do you believe should be labeled as entry skills for the
+Neighborhood Crime Watch leaders? For this very heterogeneous group, we label two
+skills as entry skills in Figure 4.9 on page 83. Suppose the target population were in-
+stead college graduates who had prior training in group discussion skills and several
+years of experience serving as chairs for various committees at work and in the
+community. For this group, all skills beneath 6.5, 6.10, and 6.15 would possibly be
+
+Case Study: Group Leadership Training
+Lead Group Discussions Aimed at Solving Problems
+Manage
+thought line
+5
+Summarize/
+conclude
+Convene
+group
+Prepare
+for
+discussion
+Manage
+discussion
+cooperative
+1
+group
+s.
+interaction
+6
+Engender
+Defuse
+Alleviate
+cooperative
+blocking
+group
+member
+behaviors of
+stress
+behaviors
+members
+6.5
+6.10
+6.15
+Name
+strategies for
+alleviating
+group stress
+Classify strategies for
+alleviating group stress
+6.13
+Name
+symptoms of
+group stress
+Classify
+symptoms of
+group stress
+6.12
+6.11
+Name
+Classify
+Classify
+Name
+strategies for
+strategies for
+strategies
+strategies
+encouraging
+encouraging
+for defusing
+for defusing
+cooperation
+cooperative
+blocking
+blocking
+behaviors
+behaviors
+behaviors
+6.3
+6.4
+6.9
+6.8
+Name
+Classify group
+Classify group
+Name
+member
+members’
+members’
+member
+actions that
+actions as
+actions
+actions that
+facilitate
+cooperative
+as blocking
+block/hamper
+cooperative
+behaviors
+behaviors
+cooperative
+interaction
+interaction
+6.1
+6.2
+6.7
+6.6
+fi gure
+Hierarchical Analysis of Cooperative Interaction Portion
+4.8
+of Group Discussion Goal
+81
+
+82
+Chapter 4 Identifying Subordinate and Entry Skills
+table
+4.1
+Cluster Analysis of Verbal Information Tasks for Goal on Leading Group Discussion
+NAME MEMBER ACTIONS
+THAT FACILITATE COOPERATIVE
+INTERACTION
+6.1
+Spontaneous, Unplanned
+Actions:
+6. 1.1 When introducing and
+reacting to new ideas:
+il
+6
+treats all members’ ideas fairly
+(impartiality) and with due
+consideration
+comes with open mind
+listens and considers others’
+comments
+volunteers information and
+ideas
+expects others to have sincere
+motives
+invites others to participate
+demonstrates good will
+constantly
+resists pressures to conform
+appreciates loyalties members
+feel toward others and other
+groups
+.1.2 When ideas are questioned
+by group members:
+ie admits personal errors in ideas,
+judgment
+resists tendency to abandon
+ideas too quickly
+explains ideas further to enable
+fair examination
+helps modify ideas for group
+. acceptance
+NAME MEMBER ACTIONS THAT BLOCK OR HAMPER COOPERATIVE
+INTERACTION
+6.6
+Spontaneous, Unplanned
+Actions:
+6.6.1 When introducing and
+reacting to new ideas:
+1. neglects comments made by
+colleagues who:
+a.
+rarely speak
+b. lack influence
+2. neglects comments because
+they:
+a. are poorly phrased
+b. are unpopular
+c. lack immediate appeal
+3. accepts ideas too quickly due
+to:
+a. desire to make quick
+progress
+b. advocacy by popular, articu-
+late, experienced member
+(favoritism)
+c. desire to be considered
+cooperative
+d. novelty
+4. comes with fully formed
+conclusions
+proposes and exhorts
+only remarks when invited
+misconstrues others’ motives
+neglects other’s comments,
+ideas
+9. rewards/punishes others for
+ideas
+10. pressures others to conform
+DON
+ae
+11. demeans members’ loyalties to
+others
+6.6.2 When ideas are questioned
+by group members:
+1. refuses to admit personal error
+2. shows dogmatic commitment to
+own ideas
+3. views questions as personal at-
+tack (oversensitive)
+4. reacts to questions defensively
+Planned, Purposeful
+Actions:
+6.6.3 Attempts to control others by
+building a personal image through:
+1. adopting a sage role (“I’ve been
+here longer and I know.”); remains
+quiet early, then saves the group
+with reasonable recommendations
+2. dropping names, places,
+experiences
+3. collusion (feeding cues to col-
+leagues, opening opportunities
+for each other)
+4, moving faster than others, sug-
+gests solutions before others get
+started
+5. taking extreme position, then moy-
+ing to center to appear cooperative
+6. overresponding (listening and re-
+sponding to feint cooperativeness)
+7. showing specious earnestness
+(“That’s such a gooood idea
+yooou have.”)
+8. using trendy language for popular
+appeal
+6.6.4 Attempts to control others by
+inducing feelings of inadequacy in
+them through:
+1. using technical language
+unnecessarily
+2. demanding definitions repetitively
+3. displaying studied disregard of an-
+other’s comments (going back to
+previous speaker as though noth-
+ing was said)
+4. usurping leader’s functions
+repeatedly
+6.6.5 Attempts to control others by
+delaying work of group through:
+1. summarizing unnecessarily at
+short intervals
+2. cautioning against moving too fast
+deceptively showing deliberation
+and adjustment (posture/gestures)
+6.6.6 Attempts to control others by
+putting them off balance through:
+=
+1. inappropriately changing pace,
+tone, volume
+2. distorting another’s ideas to make
+them appear contradictory, ex-
+treme, unreasonable
+3. abruptly switching from logic to
+sentimentality
+.
+4. disparaging important matters
+with over casual reaction or ver-
+bal minimization
+5. studied misrepresentation
+
+Case Study: Group Leadership Training
+Lead Group Discussions Aimed at Solving Problems
+Manage
+thought line
+5
+Summarize/
+conclude
+discussion
+Manage
+discussion
+cooperative
+1
+z
+group
+interaction
+6
+<== Entry Skills
+= <<< ---<<< Pan nnn nn nn nn nn pn nn ee enn nn nnn nn nnn nnn:
+Identify
+Identify
+cooperative
+blocking
+behaviors
+behaviors
+fi gure
+Entry Skills Line Added to Instructional Analysis for
+4.9
+Group Discussion Goal
+83
+
+84 = Chapter 4 Identifying Subordinate and Entry Skills
+classified as entry skills. The instruction for this group could focus on practicing these
+three leadership skills in interactive groups with detailed feedback on their verbal and
+nonverbal management actions during the meetings.
+Readers interested in a school curriculum example should study the subordinate
+skills analysis and identification of entry skills contained in Appendix C.
+In order to begin a subordinate skills analysis, it is
+necessary to have a clear description of the main tasks
+learners need to perform in order to accomplish the
+instructional goal. The derivation of these major steps
+was described in Chapter 3. To conduct a subordinate
+skills analysis, you must analyze each of the major
+steps in a goal. If a step is verbal information, a clus-
+ter analysis would be done. Hierarchical analysis
+should be used with intellectual and psychomotor
+skills. Sometimes sequences of procedural steps will
+be included in a hierarchical analysis.
+Goal analysis of an attitude identifies the behav-
+iors that would be exhibited if someone held that at-
+titude. During the subordinate skills analysis phase,
+Goal
+each of the behaviors would need to be analyzed.
+These behaviors can be intellectual skills, psychomo-
+tor skills, or both. Verbal information required to per-
+form either the intellectual or psychomotor skill
+would be placed within the framework to support the
+related steps in the hierarchy. This information might
+include what to expect and why a particular action
+should be performed.
+For each of the skills identified during this sub-
+ordinate skills analysis, the process is repeated. That
+is, each of the identified subordinate skills is analyzed
+to identify its respective subordinate skills. This step-
+down process is used until you believe that no further
+subordinate skills remain to be identified. At this
+Step
+Step
+Step
+Step
+Step
+Step
+Goal
+Analysis
+1
+2
+3
+4
+5
+6
+Subordinate
+skill
+Het
+skill
+Subordinate
+1.3
+Skills Analysis
+figure
+Subordinate
+skill
+skill
+Subordinate
+Substep
+Substep
+Substep
+2a
+2.2
+2.3
+Subordinate
+Verbal
+information
+2.2.2.A
+22a
+aoue
+Components of the Instructional Analysis Process
+4.10
+
+point, the designer identifies the entry skills that will
+be required of learners by drawing a dotted line be-
+low those skills that will be taught and above those
+that will not. The skills identified in the analysis that
+will not be taught are referred to as entry skills.
+The final product of the subordinate skills analy-
+sis is a framework of the subordinate skills required
+to perform each main step of the instructional goal.
+The total instructional analysis includes the instruc-
+tional goal, the main steps required to accomplish the
+goal, the subordinate skills required to accomplish
+each main step, and the entry skills. This framework
+of skills is the foundation for all subsequent instruc-
+tional design activities.
+It is important to evaluate the analysis of learn-
+ing tasks before proceeding to the next phase of de-
+sign activities, because many hours of work remain
+to be completed. The quality of the analysis will di-
+rectly affect the ease with which succeeding design
+activities can be performed and the quality of
+the eventual instruction. Specific criteria to use in
+Rubric for Evaluating Subordinate and Entry Skills
+85
+evaluating the analysis include whether all relevant
+tasks are identified, superfluous tasks are elimi-
+nated, and the relationships among the tasks are
+clearly designated through the configuration of tasks
+on the chart and the placement of lines used to con-
+nect the tasks. Producing an accurate, clear analysis
+of tasks typically requires several iterations and
+refinements.
+Figure 4.10 summarizes the major concepts from
+the last two chapters. The goal is translated into a di-
+agram of steps and substeps via the goal analysis
+process. Those steps, in turn, are used to derive the
+subordinate skills and the entry skills for the goal.
+The overall process is referred to as an instructional
+analysis. Careful instructional analysis can be com-
+plex and time consuming. In large ID projects where
+there is pressure to complete new curriculum mate-
+rials or get a product to market, designers will some-
+times use rapid prototyping techniques to speed up
+the overall ID process. There is an overview of these
+techniques in Chapter 9.
+RUBRIC FOR EVALUATING SUBORDINATE AND ENTRY SKILLS
+Following is a rubric for evaluating subordinate and entry skills. The three sections of criteria include skills state-
+ments, diagramming, and other criteria you may identify for your goal analysis project.
+Designer note: If an element is not relevant for your project, mark NA in the No column.
+No
+Some _ Yes
+A. Intellectual and Psychomotor Skills
+Does the analysis:
+1. Identify critical rules and concepts for main steps in goal?
+2. Illustrate the hierarchical relationship among skills by:
+and skills code numbers?
+a. Progressing downward from problem solving to rules, to concepts, to discriminations?
+b. Using upward pointing arrows to link hierarchical skills?
+c. Using codes—e.g., 4.2 (step 4 skill 2)—to link related skills?
+3. Have procedural subskills linked to main steps using procedural boxes left to right, arrows,
+4. Have required verbal information linked to appropriate skill?
+B. Verbal Information
+Does the analysis:
+ol
+Pach
+we4 LITT
+t
+|
+a >
+AU
+RwWHE
+w
+& Whe
+D. Other.
+hy
+2.
+~-
+|| ‘en
+2 »
+. Use main areas of content as headings?
+. Use appropriate size chunks/depth for learners?
+. Present information in logical order (e.g., spatial, chronological, familiar to unfamiliar)?
+Avoid noncritical information?
+Use appropriate format for scope (e.g., matrix, cluster, box, outline)?
+. Link information directly to related attitude or skill using “V” triangle?
+ttitudes
+Are attitudes clearly linked to appropriate:
+Behaviors that reflect the attitude (positive and negative)?
+. Verbal information needed to support the attitude?
+. Psychomotor skills needed to act in certain ways?
+. Intellectual skills needed to reason appropriately (e.g., what to do, rewards, consequences)?
+. Skills and attitudes using “A” circle and horizontal lines?
+
+In the exercises that follow, you will be asked to com-
+plete a subordinate skills analysis for psychomotor, in-
+tellectual, and verbal information goals. The topics
+and goals used in the examples are purposely different
+from those used in previous examples. Working with
+new goals at this point will provide you with a broader
+base of experience that should be beneficial when you
+select a topic and goal of your own.
+Work through each example, and then compare
+your analysis with the sample one in the Feedback
+section. If your analysis is different, locate the differ-
+ences and determine whether you would like to make
+any revisions in yours. You may like your analysis
+better than the sample provided, but you should be
+able to explain and justify the differences.
+1. Do an instructional analysis for the following
+psychomotor skill.
+Topic Changing a tire.
+Demonstrate your ability to do a procedural
+analysis by identifying the subskills required to
+perform step 2 for the following instructional goal
+on tire changing.
+Instructional Goal Change the tire on an auto-
+mobile.
+Change tire on automobile
+Obtain
+Lift
+Remove
+Replace
+Lower
+.
+good tire
+car
+tire
+tire
+car
+and tools
+1
+2
+3
+4
+5
+2. Complete a hierarchical analysis for the following
+intellectual skill.
+Topic Map skills.
+Demonstrate your ability to do a hierarchical
+analysis by identifying the subordinate skills
+required to perform each of the four main steps
+for the instructional goal on map reading.
+Instructional Goal Use a map of your town to
+locate specific places and determine the distances
+between them.
+Determine distance between locations on a map
+Use legend
+Use index to
+Locate
+Determine
+symbols to
+find name of
+specified
+distance
+locate
+street/place
+place
+between
+specified
+and locator
+on map
+specified
+places on
+block
+places
+map
+1
+2
+4
+86
+To aid your analysis, you may want to obtain a
+copy of a local city map and use it to perform each
+of these main steps. As you work, note what tasks
+you must perform and what information and
+skills you need to perform each one.
+. Complete a hierarchical analysis for the following
+intellectual skill.
+Topic Writing Composition
+Demonstrate your ability to do a combination
+intellectual skills and verbal information in-
+structional goal analysis for the following goal
+on writing composition.
+Instructional Goal In written composition,
+(1) use a variety of sentence types and accom-
+panying punctuation based on the purpose and
+mood of the sentence, and (2) use a variety of sen-
+tence types and accompanying punctuation based
+on the complexity or structure of the sentence.
+. Complete a cluster analysis for verbal information.
+Topic Parts of the body.
+Instructional Goal Name the parts of the body
+using common terminology.
+One strategy for this analysis might be to proceed
+from the head to the feet.
+. Review the psychomotor instructional analysis
+on changing a tire in Figure 4.11, assuming a tar-
+get population of high school juniors with tem-
+porary driver’s licenses. For any steps in the
+procedure identify the entry skills that you be-
+lieve are relevant for this analysis. Modify the
+procedural analysis in the diagram to reflect your
+work.
+. Review the hierarchical analysis on reading a map
+located in Figure 4.12. Assume a target popula-
+tion of sixth-grade students who are below aver-
+age, average, and above average in reading and
+arithmetic skills. Which tasks in the analysis
+would you predict are entry skills and which do
+you believe should be included in instruction for
+the sixth-grade group? Modify the diagram in
+Figure 4.12 to reflect your work.
+. Consider the verbal information on naming
+parts of the human body in Figure 4.13. Assume
+a target population of third-grade students.
+Which tasks do you believe should be considered
+entry skills? Remember that the task requires stu-
+dents to name parts, which requires spelling.
+Modify Figure 4.13 to show your work.
+
+Change tire on automobile
+Obtain
+good tire
+and tools
+1
+tire
+3
+Identify
+Place
+blocks
+behind
+and
+before
+wheels
+Deter-
+mine
+where to
+how to
+attach
+operate
+jack
+2.1
+2.4
+Remove
+Lower
+car
+Replace
+tire
+4
+Loosen
+lug nuts
+figure
+Instructional Analysis for Changing an Automobile Tire
+Aes Lak
+FEEDBACK
+1. Compare your subskills analysis for changing a tire
+with the one shown in Figure 4.11. You may also
+have identified some subskills below the skills
+labeled 2.1 through 2.6. For example, one would need
+to know the rule that “lug nuts loosen by turning
+counterclockwise” to complete step 2.5 successfully.
+2. Compare your hierarchical analysis for reading a
+map with the one shown in Figure 4.12. Analyze
+and see if you can explain differences between
+your work and Figure 4.12.
+3. Compare your hierarchical analysis for writing
+composition with the one provided in the case
+study in Appendix C.
+4. Compare your verbal information cluster analy-
+sis on parts of the body with the one shown in
+Figure 4.13.
+5. No subordinate skills are included in the in-
+structional analysis on changing a tire that should
+be designated as entry skills for this high school
+learner group.
+6. Probably only two subordinate skills in the in-
+structional analysis for the map reading goal
+would be considered entry skills; these are sub-
+ordinate skill 4.8, multiply by whole numbers,
+and skill 4.10, multiply by fractions. Students
+who cannot multiply by whole numbers or frac-
+tions would need either to have step 4 excluded
+from their instruction or receive modified in-
+struction where they calculate distance using
+only addition.
+7. Entry skills identified for the verbal information
+cluster analysis include the ability to discrimi-
+nate among the head, arms, hands, trunk, leg,
+and foot. Correct spelling of terms will be covered
+in the instruction; thus, it is not included as an
+entry skill.
+REFERENCES AND RECOMMENDED READINGS
+Briggs, L., & Wager, W. (1981). Handbook of procedures for
+the design of instruction (2nd ed.). Englewood Cliffs, NJ:
+Educational Technology Publications. This classic text
+in instructional design provides one of the most detailed
+step-by-step procedures for carrying out the ID process.
+Gagné, R. M. (1985). Conditions of learning (4th ed.). New
+York: Holt, Rinehart and Winston. This book is a classic
+in regard to many aspects of instructional design, includ-
+ing the domains of learning and hierarchical analysis.
+Gagné, R. M., Wager, W. W., Golas, K. C., & Keller, J. M.
+(2004). Principles of instructional design (5th ed.).
+Re: i?
+*
+Belmont, CA: Wadsworth/Thomson Learning. Provides
+a number of examples of the application of hierarchical
+analysis to intellectual skills.
+Gottfredson, C. (2002, June/July). Rapid task analysis:
+The key to developing competency-based e-learning.
+The E-Learning
+Developer's Journal.
+Retrieved
+December 19, 2007, from www.elearningguild.com/
+pdf/2/062502DST.pdf. Details of a procedure with ex-
+amples for instructional analysis.
+Jonassen, D. H. (1997). Instructional design models for
+well-structured and ill-structured problem-solving
+87
+
+Lv
+ajeos
+8ourR]}sIp
+:
+aquoseq
+a
+puabe
+ul
+ayeos
+3}e007
+ov
+ayeos
+89OUP}SIP
+JO}
+asodind
+aye\s
+VY
+SOIL
+G
+=
+ajeos
+:dew
+uo
+sjuasaidal
+ayeos
+Saji
+JO
+Jaquunu
+Ajusp}
+67
+(xp
+‘xe
+‘xz)
+ayeos
+Oly
+ve
+S9|IW
+JO
+JequUNU
+auILWIE}9q
+Ge
+s1a}9|
+pue
+sJaquunu
+Jo
+oly
+Wel}
+UsaMjeq
+SOURISIP
+8U}
+a]eWI}Se
+pue
+9€
+v
+seoejd
+payloads
+UseMjJEeq
+BOURISIP
+SUILIA}EQq
+€
+dew
+uo
+aoe|d
+payloads
+aye007
+SP
+oF
+eS
+re
+wb
+=
+9/898
+|
+IW
+G
+=
+,Z
+:Je[N
+UO
+vect
+:J9|NJ
+UO
+E[eos
+S@YOU!
+0}
+a]e0S
+‘AlPEOI9A
+Gp)
+ery
+jo
+yyHua|
+Ayyuap]
+UO
+SaJILW
+a]B}OY
+dew
+sepiaip
+:A\yeyuoZOY
+VL
+yeu}
+Sazenbs
+dew
+seapiaip
+:
+,
+Jo
+wayshs
+yey}
+Souenbs
+jo
+puaba}
+euyeq
+¢
+k
+SY
+JEN
+aquoseq
+wea}sks
+equoseq
+-
+6
+siequunu
+sei
+ay}
+Ajjuap!
+pue
+ybue|
+an
+puabe|
+8|OUM
+|
+|ajeos
+auo
+jenbe
+yeu}
+s}uliod
+Aue
+onente
+9}e907]
+Aq
+Aidninw
+eweu
+pue
+9}e90|
+Wajns
+Huisq
+ly
+SUOI}OEI}
+ay}
+Jo
+SyyHue}
+ajdiyjnwi
+40}
+Pe
+:
+Aq
+Aidninyy
+S@|IW
+JO
+JAqUUNU
+eUIWA}Eq
+Bape
+teu
+soouharpe
+ods
+se
+joquiAs
+auyaq
+Bulueew
+uo
+Jaquunu
+abpe
+dew
+.
+gig
+-
+LEY
+9]e907
+UO
+19}}98|
+8ye007
+nD
+ee
+at
+sjoquiAs
+(/L
+‘p/L
+‘%/L)
+e720S
+au)
+Jo
+pebuewe
+eoe|djee1s
+joquuAs
+jo
+pelioeds
+suoljoedy
+payloads
+syenbe
+yeu
+Ayyeoneqeudye
+si
+paijioeds
+asodind
+a}e}s
+a}e007
+ujHua|
+ajeos
+BuO
+UY}
+Sse}
+PUB
+UeY}
+a1OW
+ae
+UONO9SJ9}UI
+yeu)
+dew
+be
+uo
+sjulod
+Aue
+eweu
+pue
+9}e007
+ye
+sayenbs
+asenbs
+peyeso|
+puebe|
+uo
+v
+Soli}USp!
+Huljoesiajul
+dew
+uo
+SI
+a0e|djee}s
+@SOU}
+YIM
+ely
+X@PU!
+Ul
+0}
+Xepu!
+WoL}
+syoojq
+Jejnoiyed
+payloads
+aiaym
+dew
+uo
+(yjHue]
+ayeos
+<
+‘>
+‘=)
+Way}
+UseMmjeq
+eweuU
+4oo|q
+Jequinu
+puke
+J3}}9}
+Ajjoeds
+suequinu
+X@pU!
+U!
+49O/q
+sjoquwAs
+BOURJSIP
+BY}
+BJeWUISe
+‘saoR|d
+paijioads
+USAID
+yeu}
+8321S
+payloads
+aoe
+/SJOY9]
+YEU}
+B}e}S
+jO
+BWEU
+9}e907]
+yoey\
+As
+ae
+[205
+Burpeay
+dew
+104
+siskjeuy
+jeuoljon1ysu|
+ainbij
+esodind
+ayes
+xepul
+X@PUI
+JO}
+912007
+asodind
+ayes
+vl
+XOpU! JEU] E}21S
+9}2007]
+Lt
+9¢
+Le
+c
+yoo|q
+10]e90]
+pue
+sor|djeeds
+JO
+BWEU
+Pui}
+0}
+XxepuU!
+esp
+L
+dew
+uo
+saoejd
+payioads
+9290]
+0}
+sjoquiAs
+pushe]
+esp
+88

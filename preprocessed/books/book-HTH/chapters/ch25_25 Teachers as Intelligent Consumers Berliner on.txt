@@ -1,0 +1,523 @@
+25   Teachers as Intelligent Consumers
+275
+DOI: 10.4324/9781003228165-30
+TEACHERS AS INTELLIGENT
+CONSUMERS
+BERLINER ON CLASSROOM MANAGEMENT
+25
+
+276
+5
+In the Classroom
+25
+TEACHERS AS INTELLIGENT
+CONSUMERS
+CHAPTER	  Effective classroom management and instruction:
+
+A knowledge base for consultation1
+QUOTE
+
+“To be knowledgeable means to have learned a body of findings,
+to have understood a set of concepts, to have gained experience
+in using new technology, and to have assimilated certain theories
+to guide classroom observation.”2
+Why You Should Read This Chapter
+In 2012, a team of Harvard Business School researchers introduced
+us to the “IKEA effect”: the idea that consumers place more value on
+products they self-assemble (such as a night table or cabinet bought
+from the famous Swedish store) when compared to similar products
+that they didn’t have a hand in constructing. In a similar phenomenon,
+the researchers pointed out that when instant cake mixes were first
+introduced into American homes in the 1950s, manufacturers were
+disappointed in the slow uptake of sales. It was only when marketeers
+realised that they had made baking feel too easy and that an egg should
+be added to the process that sales skyrocketed. The fact that an egg plays
+almost no part in the baking or flavour of an instant cake is beside the
+point. Much more important is an enduring truth illustrated by this
+research: when you play a part in making something, you’re more likely
+to think it’s great.
+This is all well and good when it comes to furniture and cake mix
+but there’s a downside to the phenomenon which adversely affects the
+teaching profession. Teachers spend a lot of their time either creating or
+inheriting instructional materials and approaches. This means they
+1
+
+BERLINER, D. C. (1988). EFFECTIVE CLASSROOM MANAGEMENT AND INSTRUCTION: A KNOWLEDGE
+BASE FOR CONSULTATION. IN J. L. GRADEN, J. E. ZINS, & M. J. CURTIS (EDS.), ALTERNATIVE EDUCATIONAL
+DELIVERY SYSTEMS: ENHANCING INSTRUCTIONAL OPTIONS FOR ALL STUDENTS (PP. 309–325). NATIONAL
+ASSOCIATION OF SCHOOL PSYCHOLOGISTS.
+2
+IBID., P. 323.
+
+277
+25   Teachers as Intelligent Consumers
+not only have to contend with understanding, internalising, and readying
+those things for use in the classroom, they also have the important
+responsibility of deciding whether a chosen course of action is valid and
+appropriate in the first place. The challenge of interrogating your own
+approaches becomes more problematic when sentiments such as, “We
+spent the whole summer building these resources” or “We’ve always
+used the same lesson plans for this unit” come into play. This is because
+the IKEA effect can blind us to the inadequacies of our own creations.
+It’s only when we learn how to break down an approach, to understand
+and internalise exactly how it works, that we can know if it’s as good as
+it purports to be. Just ask anyone who has had to disassemble a piece of
+IKEA furniture, only to realise at that point how cheaply it had been made
+all along.
+Like any thoughtful consumer, teachers need ways to make sense
+of the instructional possibilities on offer so that they can make good
+choices. The alternative is tantamount to falling for an approach not
+because it works but because it has the allure of familiarity and ease.
+In his seminal work, Effective Classroom Management and Instruction:
+A Knowledge Base for Consultation, David C. Berliner summarises a host
+of evidence-informed approaches for effective classroom management
+that have been shown to work time and again. Just as significantly,
+perhaps, he offers teachers a lens for consuming and interrogating
+research so that they’re less likely to fall foul of the IKEA effect in their
+own practice.
+Abstract of the Chapter
+In the business world there are various professionals who regard
+the discovery that a major system is not working well, as a
+great opportunity. Trouble-shooters, problem solvers, creative
+entrepreneurs – consultants of all kinds – try to identify problems
+and then attempt to ameliorate them. In the process, of course, they
+create a market for themselves. It is my contention that problems
+exist in our system of education that can be ameliorated through the
+services of school psychologists. New roles, new markets if you will,
+exist for school psychologists if they choose to pursue them. And a
+new knowledge base for school psychologists to use their work also
+exists, giving them an advantage over less qualified professionals who
+might see the same educational problems as signs of opportunity for
+promoting their services. Throughout this chapter these two themes
+will recur: that a need exists for a special kind of consultant in the
+classroom and that school psychologists, if they learn a new body of
+scientific knowledge, are uniquely qualified to take on that role.
+
+278
+5
+In the Classroom
+The Chapter
+When it comes to classroom management, Berliner reminds us that one
+of the most important tools at a teacher’s disposal is their pedagogical
+knowledge. Despite this understanding, he points out that “because
+of the public’s belief that pedagogical knowledge was scanty and that
+whatever knowledge did exist was of little value” teacher preparation
+programs ended up cutting back on the extent to which new teachers
+were trained in pedagogical approaches. Even more tragic (and in no
+small way ironic) is that the same period of cutbacks “coincided with a
+great burst of productivity from the educational research community”
+and “now that considerable amounts of scientifically based pedagogical
+information is available there is almost no time left in teacher education
+programs to communicate this information” (p. 310).
+Though Berliner wrote this in 1988, so much of what he said is still
+true today. Many novice teachers still find themselves underprepared,
+especially in terms of practical approaches to classroom management.
+To survive, they’re forced to either build the plane while they’re flying
+it or to rely on received wisdom and hand-me-downs from colleagues,
+mentors, or frenzied internet searches. While these approaches appear to
+suffice, the teacher has no way of knowing for sure whether there exists a
+better way than the one they are cobbling together, and so the IKEA effect
+takes hold.
+In response to this, Berliner structures his article according to the
+developments in classroom organisation and management made during
+the aforementioned burst of productivity, effectively presenting the case
+for infusing these and other parts of research into our teaching practice.
+He breaks these developments down into four main categories, referring
+to them as “Our findings, our concepts, our technology and our theory”, and
+argues that each “can help teachers solve many of their problems” (p. 314)
+in their own way. As you’ll see, he presents these not just as categories of
+knowledge making up the research base for classroom management but
+also as ways of seeing, understanding, and interrogating what works in
+classrooms and why.
+Findings
+Berliner defines “findings” as those “isolated bits of information that
+every science accumulates” (p. 314). These are the empirical observations
+shown to have positive effects on student learning, with little-to-no
+adverse side effects, and which are highly replicable in study after study.
+He offers wait time (Rowe, 1974) as an archetypal example of such a
+finding, showing that when the time between a teacher asking a question
+Novice teachers are
+underprepared
+Findings: what works
+without adverse
+effects
+Wait time
+
+279
+25   Teachers as Intelligent Consumers
+and a student responding extends from 0.8 seconds (the average) to
+3 seconds, the following things happen (p. 314):
+
+Q The length of student responses increases.
+
+Q The number of alternative explanations given by students increases.
+
+Q The number of students who fail to respond decreases.
+
+Q The complexity and cognitive level of student responses increase.
+
+Q The number of unsolicited but appropriate student responses increases.
+
+Q The number of student-to-student interactions increases.
+
+Q Student achievement (in mathematics and science) goes up.
+Berliner refers to this as a “simple, scientifically derived, and well-
+validated teaching technique” that has “powerful main effects, with no
+harmful side effects”. Yet, regardless of such compelling selling points,
+Berliner is quick to remind us that wait time still hasn’t found its way
+into common enough usage in classrooms. This, he argues, is down to a
+problem of false choices. For instance, he points out how many teachers
+who try out wait time as a technique, “often realize that a slowdown in
+the pace of instructional activities may take place” meaning that “many
+are likely to abandon it” (p. 314).
+Such false choices are problematic because they rest on the
+misguided notion that the benefits of one approach (wait time) will cost
+you the benefits of another (a purposeful pace to the lesson). As you
+can see from the effects listed, it’s clear that a lesson can employ wait
+time and still can move along in a purposeful and productive manner.
+Berliner’s case for research applied in this way is simple: being armed
+with an understanding of robust and replicable findings such as these
+can clear up harmful misconceptions and, if adopted and applied
+smartly, provide the evidence-informed version of a “quick and easy
+win” for teachers.
+Concepts
+Beyond empirical findings, Berliner points to “concepts” as those ways of
+seeing classroom practice that “help us to organize our world better . . .
+by allowing us to name things, by giving us a technical vocabulary that
+we can then use with colleagues as we describe classroom phenomena”
+(p. 315). This is an important component of what it means to apply
+research because it involves teachers and schools naming and owning
+practices rather than them remaining “out there” in the further reaches
+of academia, cognitive science, or educational psychology. For something
+to work in the day-to-day of school life, we must find a way to talk about,
+internalise, and normalise the approach – all of which Berliner bounds up
+in this principle of conceptualisation.
+False choices
+Concepts:
+developing a
+common language
+
+280
+5
+In the Classroom
+One such example is that of Academic Learning Time (ALT; Fisher
+et al., 1980) which he describes as, “that part of classroom time that is
+allocated to a curriculum content area in which students are engaged and
+successful, and during which the activities or materials they are involved
+with are related to outcomes that are valued” (p. 317). The idea that we
+would have to name that the amount of time students spend engaged in
+meaningful work as having an impact on their learning seems so obvious
+as to be moot – but he shows through his own research (Berliner, 1979)
+that even when you control for contextual factors, there’s “enormous
+between-classroom variation in rates of engagement” with “40–50%
+time-on-task level in one classroom while next door . . . we may see a
+90% time-on-task level” (p. 316).
+So, what makes expert teachers stand apart from novice ones when it
+comes to maximising ALT? For this, Berliner again turns to the research
+and points out that routines are a tried and tested way for teachers to cut
+through the impediments that all-too-often prevent engaged learning
+from taking place. In one study cited by Berliner (Brooks & Hawke, 1988)
+experienced/effective teachers were compared with inexperienced/
+ineffective 7th grade math teachers. The following represents the features
+they saw playing out time and time again in either case:
+Experienced/Effective Teachers:
+Inexperienced/Ineffective Teachers:
+Q develop a routine opening that
+Q don’t have an effective day-to-day
+features visual scanning
+behavioural routine
+Q use a quick call to order in a
+Q don’t use visual scanning
+business-like tone of voice
+Q use a slower call to order in a non-
+Q have a method of roll taking that is
+business-like tone of voice
+time efficient
+Q have a procedure for taking roll that’s
+Q use an opening verbal sequence
+time consuming
+that includes behavioural and
+Q aren’t able to anticipate confusion
+academic expectations
+Q don’t make use of or even have
+Q anticipate areas of confusion in
+advanced organisation
+explanations
+Q call for questions before signalling
+the beginning of the first activity
+So, it seems reinforcing a fundamental aspect of classroom
+management at the conceptual level (variability in the amount of ALT)
+so that tried and tested approaches for maximising learning time
+(employing effective routines at the beginnings of lessons) is a challenge
+that can be named, normalised and applied.
+What’s more, we now understand that focusing student attention
+on the meaning of content through, among other things, effective
+questioning is a highly effective way to ensure that information is
+Differences between
+classrooms
+Routines
+
+281
+25   Teachers as Intelligent Consumers
+processed more deeply and retained more durably (Graesser & Olde,
+2003). In other words, we might hold onto two truths that justify the
+absolute importance of a concept like ALT: (1) the more time students
+spend paying attention to the things you want them to learn, the more
+likely they’ll be to learn that content, (2) the more deeply students are
+invited to think about the things you want them to learn, the more lasting
+their memory of that content will be.
+Technology
+Berliner refers to “technology” not in the broadest sense that we have
+come to know it but rather as “the scientifically derived tools for teaching
+and learning that we have invented” and which can solve problems for
+teachers if applied successfully. To illustrate effective technology at
+work, Berliner cites a whole host of applications, including some that
+(once again) might strike us as disarmingly straightforward at first
+glance. For instance, he turns to Good et al. (1983) and their finding that
+if, in a mathematics class, “[y]ou first start with review, second present
+new material, third do guided practice, fourth provide corrections and
+feedback, fifth give independent practice, and six provide for weekly and
+monthly review sessions, then your students are likely to achieve well”
+(p. 321). This is exactly what Barak Rosenshine calls explicit instruction
+(see Chapter 12) and what many “progressive” educators dismiss as
+something close to an algorithmic or “painting-by-numbers” approach
+to teaching – but Berliner’s argument is that when something has been
+shown to work so robustly it is at least worth paying attention to and
+experimented with as a part of one’s own practice.
+In another example, in ways similar to how one might describe the
+advent of a new technology as it is developed and then “taken to market”,
+Berliner tells the story of how specific classroom behaviour practices, first
+conceived by Jacob Kounin (1970) rose to prevalence and then entered
+widespread use. He describes how “the recommendations for teachers
+were as simple as ‘Stand at your door on opening day because . . .’ and as
+complex as deciding when to intervene in a behavior problem” (p. 321).
+These practices were first built out at the theoretical level, then turned
+into teacher-training materials at the University of Texas and Utah State
+University (Borg & Ascione, 1982) before finally being field-tested by the
+American Federation of Teachers in classrooms around the country.
+What unified these behaviour management practices was the
+confidence with which they could be employed because of the robustness
+of the process that brought them into the field in the first place. This, for
+Berliner, is one way to see the technology of classroom practice being
+put through its paces: first as a finding, then as an adopted concept that
+Importance of the
+concept Academic
+Learning Time
+Technology: tools for
+teaching and learning
+Behaviour
+management
+
+282
+5
+In the Classroom
+continues to show its worth through use, so that eventually it begins to
+feel like a trusted tool.
+Theory
+Berliner describes “theory” as what happens when we pull together the
+various strands of knowledge from Findings, Concepts, and Technologies
+into an integrated and coherent approach to teaching and learning.
+This integrated structure has a two-fold advantage: first, it enables us to
+combine previously disparate phenomena around the stuff of teaching
+and learning in an effort to better understand how and why they occur.
+Second, it provides the means by which to understand, hypothesise, test,
+and apply certain approaches – such that they can be honed for their
+most effective use.
+Berliner illustrates what this might look like by taking the classroom
+management concept of “pacing” (i.e., the effective rate at which a
+teacher is able to cover content meaningfully in a given period of time)
+and presenting how we might work through a logical, evidence-informed
+application of the approach into our own practice (pp. 322–323):
+
+Q Identifying a problem area – Berliner’s research into pacing shows that
+“with students of approximately equal ability we have recorded differences
+across classrooms in the amount of instruction covered per unit of time in
+ratios of 10 to 1”. Clearly, if pacing is a consequential component of effective
+classroom management, a wide degree of variability such as this presents
+an area in which significant improvement could well occur.
+
+Q Controlling for the variable – Since we have findings that tell us with
+replicable certainty that “pacing is causally related to achievement” we
+can “demonstrate our ability to control” for that variable. In other words,
+we can say with certainty that pacing is a validated approach, supported
+by robust evidence, that has the potential to address the problem.
+
+Q Predicting outcomes – Through observation of instruction and the
+application of concepts such as ALT, we’re able to “demonstrate that
+more-effective teachers are likely to maintain a faster pace through
+the curriculum than their colleagues”. This essentially means that we
+can now more safely say that (all other things being equal) the more
+effective a teacher is, the more likely they’ll be to employ effective
+pacing, which itself is something we now know to be effective.
+
+Q Arriving at an understanding – Now we can hang all this information
+together into a coherent theory about pacing and its effects under
+certain conditions. Namely, we can hypothesise that “the reason the
+variable called pacing is a consistent predictor of achievement is that it
+regulates the amount of opportunity students are provided for learning
+the things that they are to be held responsible for learning”.
+Theory: pulling
+together Findings,
+Concepts, and
+Technologies
+Evidence-informed
+approach to teaching
+
+283
+25   Teachers as Intelligent Consumers
+Based on our understanding of the above, we can now say that pacing
+helps students achieve, that it is a trait of effective teachers, and that
+it corresponds with other findings about time engaged in meaningful
+content. Or to put it another way: effective pacing works.
+Conclusions
+We have mentioned this caveat many times in this book but it bears
+restating here: context is everything and just because something works
+and is highly replicable doesn’t mean that it will work everywhere, all of
+the time. Berliner acknowledges this on numerous occasions, including
+during his exploration of new educational technologies, when he makes
+it clear that “[t]aking on the risk of technological change requires a safe
+and supportive environment” (p. 322).
+Nevertheless, the research Berliner cites throughout his article offers
+us insights into those approaches to classroom management that are
+more likely to help than others. Just as important as the content of his
+advice, however, is the attention he pays to the rigorous manner in
+which these theories were developed – all of which shows us how we
+should interrogate any approaches that come our way with a keen eye.
+He takes the time to examine how empirical, conceptual, technologically
+applicable, and theoretically sound approaches to teaching and learning
+can be arrived at – all of which help when considering what is or is not
+worth adopting in our own classrooms, and all of which serves as an
+effective immunisation against the IKEA effect.
+Takeaways
+
+Q Teachers are often underprepared for the classroom because they
+don’t always receive the necessary pedagogical knowledge required for
+effective classroom management.
+
+Q This results in them crafting or adopting approaches to teaching and
+learning, absent the means to differentiate between gradations of quality.
+
+Q Berliner offers four ways of addressing the problem and of interacting
+with research more broadly:
+• Findings – Empirical observations shown to have positive effects on
+student learning (e.g., wait time).
+• Concepts – Shared ways of seeing and describing classroom
+phenomena (e.g., Academic Learning Time).
+• Technology – Scientifically derived tools for teaching and learning
+(e.g., effective structures for mathematics instruction).
+• Theory – An integrated and coherent approach to teaching and
+learning, grounded in the above components (e.g., an evidence-
+informed understanding of pacing and its application in practice).
+
+284
+5
+In the Classroom
+References
+BERLINER, D. C.  (1979). TEMPUS EDUCARE. IN P. L. PETERSON & H. L. WALBERG (EDS.), RESEARCH
+ON TEACHING: CONCEPTS, FINDINGS, AND IMPLICATIONS. MCCUTCHEN.
+BORG, W. R., & ASCIONE, F. R. (1982). CLASSROOM MANAGEMENT IN ELEMENTARY
+MAINSTREAMING CLASSROOMS. JOURNAL OF EDUCATIONAL PSYCHOLOGY, 74, 85–95.
+BROOKS, D. M., & HAWKE, G. (1988). EFFECTIVE AND INEFFECTIVE SESSION OPENING TEACHER
+ACTIVITY AND TASK STRUCTURES. JOURNAL OF CLASSROOM INTERACTION, 23(1), 1–4.
+FISHER, C., BERLINER, D. C., FILBY, N., MARLIARE, R., CAHEN, L. S., & DISHAW, M. (1980).
+TEACHING BEHAVIORS, ACADEMIC LEARNING TIME, AND STUDENT ACHIEVEMENT: AN OVERVIEW.
+IN C. DENHAM & A. LIEBERMAN (EDS.), TIME TO LEARN. NATIONAL INSTITUTE OF EDUCATION,
+EDUCATION DEPARTMENT.
+GOOD, T., GROUWS, D., & EBMEIR, M. (1983). ACTIVE MATHEMATICS TEACHING. LONGMAN.
+GRAESSER, A. C., & OLDE, B. A. (2003). HOW DOES ONE KNOW WHETHER A PERSON
+UNDERSTANDS A DEVICE? THE QUALITY OF THE QUESTIONS THE PERSON ASKS WHEN THE
+DEVICE BREAKS DOWN. JOURNAL OF EDUCATIONAL PSYCHOLOGY, 95, 524–536.
+KOUNIN, J. (1970). DISCIPLINE AND GROUP MANAGEMENT IN CLASSROOMS. BASIC BOOKS.
+ROWE, M. B. (1974). WAIT-TIME AND REWARDS AS INSTRUCTIONAL VARIABLES, THEIR INFLUENCE
+ON LANGUAGE, LOGIC, AND FATE CONTROL: PT. 1. WAIT-TIME. JOURNAL OF RESEARCH IN SCIENCE
+TEACHING, 11, 81–94.
+Suggested Readings and Links
+BERLINER, D. C. (1985). EFFECTIVE CLASSROOM TEACHING: THE NECESSARY
+BUT NOT SUFFICIENT CONDITION FOR DEVELOPING EXEMPLARY SCHOOLS.
+IN G. AUSTIN & H. GARBER (EDS.), RESEARCH ON EXEMPLARY SCHOOLS.
+ACADEMIC PRESS.
+DENHAM, C., & LIEBERMAN, A. (EDS.). (1980). TIME TO LEARN. NATIONAL
+INSTITUTE OF EDUCATION.
+GAGE, N. L., BERLINER, D. C., & ROSENSHINE, B. (1987). TALKS TO
+TEACHERS: A FESTSCHRIFT FOR N.L. GAGE (PP. 93–110). RANDOM HOUSE.
+VIDEOS
+
+IN THIS VIDEO, DAVID BERLINER TALKS ABOUT THE ROLE OF RESEARCH
+IN EDUCATION – AND HOW WE GO ABOUT MAKING SENSE OF THE
+COMPLEXITY THAT LIES THEREIN.
+AVAILABLE VIA WWW.YOUTUBE.COM/WATCH?V=PJ6SGCB5PRC&T=567S
+IN THIS VIDEO, RICHARD FEYNMAN (WHOM BERLINER HAS OFTEN CITED IN
+HIS OWN WORK) TALKS ABOUT THE RELATIONSHIP BETWEEN OBSERVING
+AND UNDERSTANDING – WHICH WE THINK SERVES AS AN ELEGANT
+METAPHOR FOR HOW WE MIGHT VIEW TEACHING PRACTICE.
+AVAILABLE VIA WWW.YOUTUBE.COM/WATCH?V=ZBFM3RN4LDO
+WEBSITES
+
+OXFORD HANDBOOKS ONLINE: A COMPREHENSIVE REVIEW OF THE
+OPPORTUNITY TO LEARN (OTL) LITERATURE, OF WHICH ACADEMIC
+LEARNING TIME IS A PART.
+AVAILABLE VIA HTTPS://TINYURL.COM/P94EJWS
+
+6     Assessment
+285
+DOI: 10.4324/9781003228165-31
+ASSESSMENT
+In his book How Not To Be Wrong, Jordan Ellenberg tells the story
+of Abraham Wald – the pioneering mathematician whose grasp of
+statistics was instrumental in saving the lives of World War II fighter
+pilots.
+Wald spent much of the war working with the Statistical Research
+Group, which Ellenberg describes as “something like the Manhattan
+Project, except the weapons being developed were equations, not
+explosives”. In addition to calculating the ideal trajectory an airplane
+could adopt to avoid an arc of enemy fire, Wald and his team were tasked
+with working out the best places to fit reinforcing armour onto allied
+planes so that they could withstand a direct hit.
+When the US military approached Wald and his colleagues with this
+challenge, they brought with them a data set. These data explained the
+extent of the damage incurred when American planes returned from dog
+fights over Europe, as well as the distribution of bullet holes over their
+surface:
+Plan Section
+Bullet Holes per Square Foot
+engine
+1.11
+Fuselage
+1.73
+Fuel system
+1.55
+Rest of plane
+1.8
+SECTION 6
+
+286
+6
+Assessment
+What do you notice when you see these statistics and the
+accompanying image? If you were on Wald’s team, what part of the plane
+would you recommend be prioritised for additional armoured plating:
+the engine, the fuselage or the fuel system?
+If your response was “the fuselage”, you’re not alone. Indeed, many
+of Wald’s contemporaries drew similar conclusions and made the same
+recommendation. Nevertheless, if you had made such a suggestion, you
+would have been wrong – and Abraham Wald would have put you right.
+Wald’s genius was to see not what the data showed but what it didn’t.
+This is because the above data was collected from those planes that had
+successfully returned from battle, and not from the planes that had been
+shot down over Europe.1 Armed with this revelation, Wald famously said
+that the armour shouldn’t go where the bullet holes are, it should go
+where the bullet holes aren’t. In other words: protect the engines first.
+Wald’s example reminds us how important it is to approach the
+collection, interpretation, and analysis of data with critical consideration.
+This phenomenon is equally true of teaching – since what we choose to
+assess, how we choose to assess it, and what we do with the results is so
+influential in shaping student outcomes.
+In this chapter, we explore the functions of assessment by addressing
+the following questions: What’s the difference between formative
+and summative assessment? Does giving a right answer mean they
+understand it? and Why is teaching to the test so bad?
+1
+
+THIS IS WHAT IS KNOWN AS SURVIVORSHIP BIAS: THE LOGICAL ERROR OF CONCENTRATING ON
+THE PEOPLE OR THINGS THAT MADE IT PAST SOME SELECTION PROCESS AND OVERLOOKING
+THOSE THAT DID NOT, TYPICALLY BECAUSE OF THEIR LACK OF VISIBILITY.

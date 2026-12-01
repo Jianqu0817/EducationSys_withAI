@@ -1,0 +1,899 @@
+attitudes toward, 93
+availability of existing instructional materials, 227-228
+for certain learner characteristics, 197
+for certain task requirements and objectives, 197
+in cognitive instructional strategy, 210-213
+confirming, 227
+defined,
+166-167
+domains of learning and, 196-197
+imposed, 195-196
+instructional methods combined with, 167
+instructor-led instruction, 224-227, 274,
+283-284
+learning site constraints affecting, 97-98
+nature of, 166-167
+practical considerations in, 198-199
+production and implementation restraints on, 228
+for replacing need for instruction, 197-198
+role of instructional designer in, 224-227
+selection of, 166-168, 195-199, 227
+Design analysis
+ARCS model in, 332
+checklists for, 332-336
+expert judgment and, 323, 332-336
+Designers. See Instructional designers
+Desired status, in needs assessment, 22-23
+Dewey, John, 32
+Diagramming, in goal analysis, 44-47, 61-64,
+68-73, 99
+Dick and Carey systems approach model. See Systems
+approach model
+Dickelman, G. J., 198
+DiClemente, C. C., 271
+Directions
+for instruments to measure performance and
+products, 142
+for objective tests, 141
+Distance learning delivery systems, 195-196, 228-230
+Distance students, 179
+Domains of learning, 40, 43-44, 135, 196-197,
+210-211. See also Attitudes; Intellectual skills;
+Psychomotor skills; Verbal information skills
+Driscoll, M. P., 190, 191
+Duties, in job analysis, 24
+Educational level, in learner analysis, 94
+Elaboration (Gagné), 183
+Electronic performance support systems (EPSSs),
+197-198
+Embedded attitude questions, 176-177
+Entry skills
+classifying, 71-73
+defined, 70
+identifying, 70-73, 77-78, 80-84
+lack of, 275
+in learner analysis, 6, 70-74, 93, 300
+Index
+389
+tentativeness of, 73-74
+tests of, 132-133, 134
+Ertmer, P. A., 32, 188
+Evaluation. See also Assessment and assessment
+instruments; Formative evaluation; Summative
+evaluation
+of attitudes, 142-146, 151-152, 176-177,
+284-288
+of congruence in assessment design process,
+147-149, 153, 157
+of criterion-referenced tests, 156-158
+of existing instructional materials, 231-233, 273
+of instructional analysis, 99-100
+of instructional strategy, 202-203
+of instruments to measure performance and
+products, 149-152
+of performance objectives, 120-121
+Examples, in learning guidance, 175
+Executive routines, 184
+Expert judgment, 320, 321-324, 328-338
+components of, 320, 321-322
+congruence analysis in, 322-323, 330
+content analysis in, 323, 330-332
+current user analysis in, 324, 336-338
+design analysis in, 323, 332-336
+examples of, 328-338
+overview of, 325
+utility and feasibility analysis in, 323-324, 336, 337
+Feasibility
+data collection on, 263, 264
+expert judgment and, 323-324, 336, 337
+form for analyzing, 336, 337
+Feedback
+for intellectual skills goals, 182-183
+in learner participation, 175-176, 248-250
+psychomotor skills and, 185
+Field trials
+analyzing data from, 297-302
+criteria for, 269
+data collection for, 269
+data summary and interpretation for, 269
+described, 258
+examples of, 280-281
+in formative evaluation, 7, 258-259, 268-270,
+280-281
+learner selection for, 269
+location of, 268-269
+outcomes of, 269-270, 324-328
+overview of activities for, 326
+procedure for conducting, 269
+revision of materials and, 304
+in summative evaluation, 320-328
+Fifth Discipline, The (Senge), 5
+Fitzpatrick, J. L., 328
+
+390
+Index
+Follow-through activities
+for attitudes goals, 187
+in cognitive instructional strategy, 204-206
+for intellectual skills goals, 182-183
+for learners of different maturity and ability levels,
+179-180
+memory skills, 177
+for psychomotor skills goals, 185
+transfer of learning, 177-178
+for verbal information goals, 184
+Formative evaluation, 7, 256-293, 296-302, 328-329
+case study, 281-288
+comparison with summative evaluation, 258,
+328-329
+concept of, 258
+concerns influencing, 275-277
+data collection for, 261, 274-275
+defined, 257
+designing, 259-261
+developing instructional materials for, 233-235
+examples of, 277-288
+field trials, 258-259, 268-270, 280-281
+importance of, 319
+of instructor-led instruction, 274, 283-284
+instruments for assessing learners’ attitudes about
+instruction, 284-286
+one-to-one evaluation, 258-259, 261-266, 277-279,
+281-283, 296-297
+original use of, 257, 258
+outcomes of, 266, 268, 269-270, 273
+in performance context, 270-273
+phases of, 258-259, 261-270
+problem solving during instructional design, 277
+role of specialists in, 261
+of selected materials, 233-235, 273, 281-282, 283
+small-group evaluation, 258-259, 266-268, 279-280,
+283-284, 297-302
+Frequency counts, 145, 152
+Front-end analysis, 16-27
+job analysis in, 24
+needs assessment in, 22-23, 31
+performance analysis in, 17-22, 30-31
+Gagné, Robert M., 3, 40, 43-44, 60-61, 115-116,
+171-179, 190, 196, 257
+Gaps, in needs assessment, 22-23
+Gery, Gloria, 198
+Goal analysis. See also Instructional analysis
+alternative methods of conducting, 48-49
+analysis of substeps in, 47-50
+cluster analysis in, 66, 80, 82
+defined, 38-40
+diagramming in, 44-47, 61-64, 68-73
+hierarchical approach to, 60-65, 78-80, 81
+nature of, 40
+problems of, 48-49
+procedural analysis in, 65-66
+procedures for, 44-47
+steps in, 61, 62-63
+typical first approach to, 52-53
+Goal-centered criteria, 136-137, 232
+Goal statement
+analysis of. See Instructional analysis
+components of, 25
+Golas, K. C., 115-116
+Greer, Michael, 226
+Group characteristics, in learner analysis, 94
+Group leadership training (case study)
+assessment in, 153-158
+context analysis in, 102-106
+formative evaluation in, 281-288
+instructional analysis in, 53-54, 78-84
+instructional goals in, 30-32, 53-54
+instructional materials selection and development,
+237-250
+instructional strategies for, 203-215
+learner analysis in, 102-103
+performance objectives of, 124-126
+revising instructional materials, 305-313
+subordinate skills analysis in, 78-84
+Hale Gabe 7
+Hannafin, M. J., 190
+Hannum, W. H., 17
+Herman,
+J., 23
+Hierarchical approach
+to entry behavior analysis, 71-73
+to goal analysis, 60-65, 78-80, 81
+intellectual skills and, 78-80, 180
+Hord, S. M., 271
+Impact on learner, data collection on, 263-264,
+266
+Individual differences, 179-180
+Individualized instruction, 9-10
+Information literacy, 21
+Instruction. See Delivery systems; Instructional
+materials; Media selection
+Instructional analysis, 38-89, 300-302. See also Goal
+analysis; Instructional goals; Subordinate skills
+analysis
+case study, 78-84
+combining techniques in, 67-68
+conducting, 6
+described, 39-40
+diagramming in, 44-47, 61-64, 68-73, 99
+entry skills in, 6, 70-74, 83
+evaluation and revision of, 99-100
+examples of, 49-54, 74-84
+purpose of, 39-40
+
+Instructional design (ID)
+concept of, 3
+learning site constraints affecting, 97-98
+models of, 3-4. See also Systems approach model
+problem solving during, 277
+Instructional designers. See also Formative evaluation
+amount of facilitation by, 228-230
+defined, 10-11
+as materials developers and instructors, 224-227,
+274-275, 304-305
+as non-instructors, 226-227
+role in materials development and instructional
+delivery, 224-227
+Instructional goals
+analysis of. See Instructional analysis
+case study, 30-32, 53-54
+clarifying, 24-25, 31-32
+context and, 25-26, 31-32
+criteria for establishing, 26-27, 32
+examples of, 27-32
+front-end analysis of, 16-27
+identifying, 6, 14-37
+learners and, 25-26, 32
+methods of identifying, 15-16
+in subordinate skills analysis, 76-77, 78-80
+tools and, 25-26, 32
+Instructional materials. See also Delivery systems;
+Media selection
+amount of instructor facilitation, 228-230
+availability of existing, 227-228
+beginning development process for, 235-236
+case study, 237-250
+as components of instructional package, 340
+for design of assessment instruments, 149,
+157-158
+developing, 7, 222-255
+entry skills for, 6, 70-74, 83
+evaluation of. See Formative evaluation; Summative
+evaluation
+examples of, 235-250
+instructional designer’s role and, 224-227
+for performance objectives, 117
+for preinstructional activities, 237-239, 282, 284
+production and implementation restraints on, 228
+revising, 294-317
+selecting existing, 7, 231-233, 283, 284
+steps in development of instruction, 236-237
+Instructional objectives. See Performance objectives
+Instructional process
+components of, 2-3
+as system, 2
+Instructional strategy
+based on cognitive psychology, 171-179, 203-213
+case study, 203-215
+clustering instruction in, 170-171, 203
+Index
+391
+content sequence in, 168-170, 203
+defined, 165, 166
+delivery system selection, 166-168, 195-199, 227
+developing, 4, 7, 9, 164-221, 199-202
+evaluating, 202-203
+examples of, 199-215
+formative evaluation and, 258-259
+in learner analysis, 301-302
+learning components of, 171-179. See also Learning
+components
+media selection in, 195-199
+nature of, 3
+student groupings in, 194-195
+summative evaluation of, 332-336
+in systems approach model, 7, 9, 187-188, 194
+Instructional systems development (ISD), 3. See also
+Systems approach model
+Instruction revision, 7-8, 312-313
+Instructors. See Instructional designers
+Instructor’s manuals/guides, 230-231, 273,
+304-305
+Intellectual skills
+feedback to learners and, 182-183
+goal analysis for, 53-54
+hierarchical nature of, 78-80, 180
+learning components for achieving, 180-183
+media selection for, 196
+performance objectives for, 124-126, 153
+subordinate skills analysis for, 41-42, 49-50, 78-80,
+180-181
+summative evaluation of, 334
+test design and, 135, 153-156
+test items for, 153-156
+Interaction, in formative evaluation, 264-265
+International Society for Performance Improvement
+(ISPI), 10
+Israelite, L., 1
+Item-by-objective performance
+nature of, 297-299
+summarizing data across tests, 306-308
+Job aids, 184
+Job analysis
+defined, 24
+in goal analysis, 48
+in identifying instructional goals, 24
+Jonassen, D. H., 17, 188, 190
+Katz, L. G., 43
+Kaufman, R., 17, 23
+Kearsley, G., 179-180, 228-230
+Keller, John M., 93-94, 115-116, 172-174, 284-288,
+os i Re
+Knowledge of results, feedback as, 175-176
+Kolb, D., 183
+
+392
+Index
+Learner analysis
+ARCS model in, 93-94, 284-288
+attitudes in, 93, 94
+case study, 102-103
+components of, 92-94, 100, 102-103
+data collection for, 94-95, 102-103
+for design of assessment instruments, 149, 153, 157
+entry skills in, 6, 70-74, 93, 300
+examples of, 100, 102-103
+formative evaluation and, 275-276
+graphing learner performance, 300-302
+in identifying instructional goals, 31
+instructional goals and, 25-26, 32
+instructional strategy in, 301-302
+item-by-objective performance, 297-299,
+306-308
+media selection and, 197
+performance across tests, 299-300, 308-309
+prior knowledge in, 93
+in systems approach model, 6
+target populations in, 92-93, 94
+tryout learners in, 92-93
+Learner-centered assessment. See Criterion-referenced
+testing
+Learner-centered criteria, 137-138, 232
+Learner participation, 242-250
+assessment and, 176-177
+for attitudes goals, 186-187
+in cognitive instructional strategy, 206
+feedback in, 175-176, 248-250
+formative evaluation and, 282, 283-284
+for intellectual skills goals, 181-182
+as learning component, 175-176
+mediation of, 242
+for psychomotor skills goals, 185
+scripts for, 242, 247-248
+for verbal information goals, 183-184
+Learner selection
+for field trials, 269
+for one-to-one evaluation, 262
+for small-group evaluation, 266-267
+Learner specialists, role in formative evaluation, 261
+Learning-centered criteria, for evaluating materials,
+232
+Learning components, 171-194, 200-202
+for constructivist strategies, 187-194
+of instructional strategies, 171-179
+for learners of different maturity and ability levels,
+179-180
+sequence of, 171-179, 200-202
+summary of, 178-179
+for various learning outcomes, 180-187
+Learning context
+components of, 96-98, 101, 105-106
+data collection for, 98, 105-106
+Learning domains, 40, 43-44, 135, 196-197, 210-211.
+See also Attitudes; Intellectual skills; Psychomotor
+skills; Verbal information skills
+Learning environment, for performance objectives, 120
+Learning guidance
+for intellectual skills goals, 180-181
+as learning component, 175
+Learning moment, 2
+Learning objectives. See Performance objectives
+Learning outcomes, 180-187. See also Outcomes
+analysis
+Bloom’s domains of, 43-44
+for intellectual skills goals, 180-183
+in performance context, 273
+psychomotor skills, 184-185
+verbal information, 183-184
+Learning preferences, in learner analysis, 94
+Learning specialists, role in formative evaluation, 261
+Learning time
+in learner analysis, 303
+for learning outcomes, 265-266
+Learning/training needs assessment, 23
+Learning types, 332
+Leigh, Ds 23
+Lowther, D. L., 235
+Macrostrategies, 165
+Mager, Robert F., 17, 22, 24-25, 111, 113, 114
+Mandate, instructional goals selected by, 16
+Mastery levels
+in criterion-referenced testing, 135-136, 139
+setting mastery criteria, 139
+Materials. See Instructional materials
+Media selection, 195-199, 227-230. See also Delivery
+systems; Instructional materials
+amount of instructor facilitation and, 228-230
+availability of existing instructional materials,
+227-228
+for certain learner characteristics, 197
+for certain task requirements found in objectives, 197
+in cognitive instructional strategy, 210-213
+consolidating, 227
+for domains of learning, 196-197
+practical considerations in, 198-199
+production and implementation restraints on, 228
+for replacing need for instruction, 197-198
+Mediation
+of content presentation, 239-242
+of learner participation, 242
+of preinstructional activities, 237
+of pretests, 239
+Memory skills
+intellectual, 182-183
+nature of, 177
+verbal information and, 183-184
+
+Message, in one-to-one evaluation, 262-263
+Metacognition, 190
+Microstrategies, 165
+Mnemonics, 183
+Moore, M. G., 179-180, 228-230
+Motivation
+ARCS model for, 93-94
+design analysis and, 332
+instructional materials for, 237-239
+as learning component, 172-174
+Motor skills. See Psychomotor skills
+Needs assessment
+actual status and, 22-23
+desired status and, 22-23
+distinction between means and ends in, 23
+in identifying instructional goals, 22-23, 31
+importance of, 23
+training/learning, 23
+Neighborhood Crime Watch (NCW), 11. See also Group
+leadership training (case study)
+assessment and assessment instruments, 153-158
+cognitive instructional strategy and, 203-213
+constructivist instructional strategy and, 213-215
+formative evaluation activities, 281-288
+instructional analysis and, 78-84
+instructional goals in, 30-32, 53-54
+instructional materials selection and development,
+237-250
+leading group discussions, 30-32
+learner analysis and, 102-103
+learning context analysis and, 105-106
+performance context analysis and, 104-105
+performance objectives for, 124-126
+revising instructional materials, 305-313
+Newby, T., 188
+Newstrom, J. W., 178
+No Child Left Behind Act of 2001, 8
+Oakley-Brown, H., 23
+Objectives. See Performance objectives
+Objective testing
+defined, 132
+test design, 141
+One-to-one evaluation
+analyzing data from, 296-297
+assessments in, 265, 282-283
+case study, 281-283
+content presentation for, 282
+criteria for, 261-262
+data collection for, 262-264
+data interpretation for, 266
+described, 7, 258
+examples of, 277-279
+formative evaluation activities, 277-279
+Index
+393
+instructions for, 282
+learner participation in, 282
+learner selection for, 262
+learning time for, 265-266
+materials for, 281-282
+outcomes of, 266
+participants in, 282
+preinstructional materials for, 282
+procedures for, 264-265
+questionnaires in, 265
+Online access. See Media selection
+On-site visits, 97-98
+Open university model of distance learning, 228-230
+Organization, 183
+Organizational support, in performance context, 95
+Outcomes analysis. See also Learning outcomes
+defined, 324
+of field trials, 269-270, 324-328
+in formative evaluation, 266, 268, 269-270, 273
+of one-to-one evaluation, 266
+of small-group evaluation, 268
+in summative evaluation, 324-328
+Outcomes-based approach, 9
+Paraphrasing, for alternative assessment instruments, 143
+Participation. See Learner participation
+Performance analysis
+in business settings, 17-20
+defined, 18
+developing instruments to measure performance,
+142-146, 149-150, 284-286
+in identifying instructional goals, 18-20, 30-31
+in public school setting, 21-22
+Performance context
+case study, 104-105
+components of, 95-96, 101, 104
+criteria for, 270-271
+data collection for, 96, 292-293
+defined, 92, 95
+formative evaluation in, 270-273
+in goal analysis, 49
+outcomes in, 270-273
+procedure in, 271-273
+respondent selection for, 271
+Performance objectives
+in assessment design process, 153, 154-156
+for attitudes, 118, 119, 122-124
+case study, 124-126
+in cognitive instructional strategy, 206-210
+components overview, 114-115
+concept of, 113
+defined, 3, 113
+derivation of behaviors for, 115-116
+derivation of conditions for, 114, 115, 116-118
+derivation of criteria for, 113, 114-115, 118-119
+
+394
+Index
+Performance objectives (continued)
+developing, 6, 111-129
+evaluation of, 120-121
+examples of, 121-126
+function of, 113-114
+historical perspective on, 111-112
+informing learner of, 174
+nature of, 113
+objections to use of, 111-112
+parts of, 114-115
+process for writing, 119-120
+for psychomotor skills, 121-122
+subordinate, 113, 114-115
+test item format and, 139-141
+Performance relationship map (Robinson and
+Robinson), 19-20
+Performance support tools (PSTs), 197-198
+Performance technology, instructional goals selected
+by, 16
+Physical aspects of site, in performance context, 96
+Pipe, Peo
+7 p22
+Planning
+for cognitive instructional strategy, 204-206
+of constructivist learning environments, 192-194,
+213-215
+Portfolio assessments, 146-147
+Posttests, 133-134, 301
+Practice tests, 133, 134
+Preinstructional activities,
+172-175, 237-239
+for attitudes goals, 185-186
+in cognitive instructional strategy, 204-206
+informing learner of objectives, 174
+informing learner of prerequisite skills, 174-175
+instructional materials for, 237-239, 282, 284
+for intellectual skills goals, 180
+mediation of, 237
+motivating learners, 172-174, 237-239
+for psychomotor skills goals, 184
+sample, 238
+session objectives for, 237-239
+for verbal information goals, 183
+Prerequisite skills. See Subordinate skills analysis
+Presentation activities, for verbal information goals, 183
+Pretests, 133, 134, 239-241
+in learner analysis, 301
+mediation of, 239
+sample, 240-241
+Prior knowledge, in learner analysis, 93
+Problem solving, during instructional design, 277
+Procedural analysis, in goal analysis, 65-66
+Prochaska, J. O., 271
+Products, developing instruments to measure, 142-146,
+149-150, 284-286
+Professional and technical training model of distance
+learning, 228-230
+Psychomotor skills
+checklist for evaluating, 149-151
+feedback and, 185
+learning components for achieving, 184-185
+media selection for, 196-197
+performance objectives for, 121-122
+subordinate skills analysis for, 42, 50-51, 74-75
+summative evaluation of, 335-336
+test design and, 135
+Public school contexts, 98-99
+Questionnaires
+attitude, 309-312
+in formative evaluation, 265, 267-268,
+276-277
+sample, 285-286
+Quinn, J., 32
+Rapid prototyping approach, 49, 233-235
+Rating scales, 144-145
+Realism, of constructivist learning environments,
+191-192
+Reflexivity, 183
+Reiser, R. A., 4
+Relevance
+in ARCS model, 172-174
+of constructivist learning environments, 191-192
+of skills to workplace, 96
+Response formats, 143-145
+checklists, 143-144
+frequency count, 145, 152
+rating scales, 144-145
+Revision
+of instruction, 7-8, 312-313
+of instructional analysis, 99-100
+of instructional materials, 294-317
+of instructor-led instructions, 304-305
+process of, 303-305
+Richey, R. C., 3, 93
+Robinson, D. G., 17, 19-20
+Robinson,
+J. C., 17, 19-20
+Rogers, E. M., 271
+Rossett, A., 17, 198
+Rough draft materials, 233, 234, 237
+Russell, J. D., 235
+Russell, 7. L., 195
+Sanders, J. R., 328
+Satisfaction, in ARCS model, 172-174
+Schafer, L., 198
+Schunk, D., 178
+Scoring procedures, 145-146
+Scripts, for learner participation, 242, 247-248
+Scriven, M., 257
+Seidner, C. J., 17
+
+Self-regulation, of constructivist learning environments,
+192
+Senge, Peter, 5
+Sequencing
+for alternative assessment instruments, 143
+of content, 168-170, 203
+in criterion-referenced tests, 141
+of learning component development, 171-179,
+200-202
+Sharable Content Object Reference Model (SCORM),
+231-233
+Smaldino, S., 235
+Small-group evaluation
+analyzing data from, 297-302
+assessment of, 267-268
+case example, 283-284
+criteria for, 266
+data collection for, 266
+data summary and analysis for, 268
+described, 7, 259
+examples of, 279-280
+formative evaluation activities, 279-280
+learner selection for, 266-267
+outcomes of, 268
+procedures for, 267
+questionnaires in, 267-268
+revision of materials and, 304
+Social aspects of site, in performance context, 96
+Standards/accountability movement, 8
+Stimulus, for performance objectives, 116-117
+Student groupings, 194-195
+Subject-matter experts (SMEs), 15-16, 39-40,
+202, 261
+Subordinate skills analysis
+for attitudinal goals, 42-43, 51-52, 66-67, 75-78
+case study, 78-84
+cluster analysis in, 66, 80, 82
+cognitive strategies, 43
+diagramming in, 68-73
+entry skills, 6, 70-74
+examples of, 49-54, 74-84
+hierarchical approach to, 60-65, 78-80, 81
+informing learner of prerequisite skills,
+174-175
+intellectual skills, 41-42, 49-50, 78-80, 180-181
+nature of, 40
+performance objectives and, 114-115
+procedural analysis in, 65-66
+psychomotor skills, 42, 50-51, 74-75
+verbal information, 40-41, 52, 80
+Summarizing
+and analyzing data across tests, 308-309
+attitudinal data, 309-312
+item-by-objective data across tests, 306-308
+in summative evaluation, 328
+Index
+395
+Summative evaluation
+comparison with formative evaluation, 258, 328-329
+concept of, 258-259
+defined, 8, 258, 320
+examples of, 328-338
+expert judgment, 320, 321-324, 328-338
+field trials, 320-328
+phases of, 320-328
+purpose of, 320-321, 322-324
+Surveys, sample, 287-288
+Systems approach model
+components of, 2-3, 6-8
+constructivist strategies and, 187-194
+effectiveness of, 8-9
+instructional strategy in, 7, 9, 187-188, 194
+learning components of instructional strategies and,
+171-179
+overview of, xxiii-1, 6-8
+practices within, 2-6
+using, 10-11
+Target populations
+in formative evaluation, 261
+in learner analysis, 92-93, 94
+media selection for, 197
+Task analysis
+in job analysis, 24
+media selection and, 197
+Taxonomy of Educational Objectives (Bloom), 43-44
+Teachers. See Instructional designers
+Technical criteria, for evaluating materials, 232
+Terminal objectives, defined, 113
+Tessmer, M., 17
+Test items
+for criterion-referenced tests, 136-139
+for intellectual skills, 153-156
+for verbal information skills, 153-156
+Tools
+in analysis of learning context, 96-98
+in identifying instructional goals, 25-26, 32
+for instructional materials development, 235
+in learner analysis, 92-94
+in performance context analysis, 95-96
+Training/learning needs assessment, 23
+Transactional distance theory (Moore and Kearsley),
+179, 180, 228-230
+Transfer of learning
+intellectual skills and, 182-183
+for learners of different maturity and ability levels,
+179-180
+nature of, 177-178
+for performance objectives, 117-118
+Transfer of training, 95
+Tryout learners, 92-93
+Tyler, R., 257
+
+396
+Index
+Utility analysis
+summative evaluation of, 334-335
+expert judgment and, 323-324, 336, 337
+test items for, 153-156
+form for, 336, 337
+Wager, W. W., 67, 115-116
+Verbal information skills
+Walker, A. E., 226
+cluster analysis of, 80
+Watkins, R., 23
+learning components for achieving, 183-184
+Watters, K., 23
+media selection for, 196
+Web-based multimedia, development of, 235-236,
+performance objectives for, 124-126, 153
+241-242, 284
+subordinate skills analysis for, 40-41, 52, 80
+Worthen, B. R., 328
+
+© reson ayaa ape
+N
+Pie, artic] LIWR
+
+"No
+Longer Property of
+EWU Libraries
+!
+
+SE
+—
+ee
+“5
+i
+'
+7
+'
+peewee:
+ie)
+SE
+RD
+Mee
+scene
+me)
+_
+age
+q
+aise
+WALTER DICK
+LOU CAREY — JAMES O. CAREY
+“The Dick, Carey, Carey model is the most comprehensive, clear, and conducive support
+tool to teach introductory instructional design courses. The fact that the model is laid out at
+the beginning and followed throughout the book guides and supports the leafhing process.”
+“... the process of instructional design is clarified and logically introduced, thus providing
+valuable support to students’ first introduction to the design process .
+.
+. the clarity of the
+text enables students to practice the process as they work on independent design projects.”
+This classic book simply and clearly introduces readers to the fundamentals of instructional
+design and helps them learn the concepts and procedures for designing, developing, and
+evaluating instruction for all delivery formats. The new edition covers the impact of critical
+new technologies and the Internet. The book also addresses current design processes used
+in instructional settings and delivery systems across many curriculum and business areas
+;
+including Internet-based distance education.
+Hy
+Practical applications and instructional supports help students learn by doing.
+Examples of the types of application and support resources the book provides include:
+¢
+Two complete serial case studies focused on training and school curriculum illustrate
+applications of each step in the Dick and Carey model. (See page 30 for an example.)
+.
+Kd
+Each chapter provides comprehensive learning support for students including
+extensive practice and feedback, examples of applications, and an embedded
+a:
+temananinly
+Beige
+7
+case study. (See page 86 for an example.)
+Key additions to the new edition help prepare students for current instructional
+design environments. Examples of some of the new content in the new edition include:
+e
+Aplan with case study examples for using constructivist learning environments
+in cognitive instructional design. (See page 213.)
+More attention to learning, portable digital devices, and transfer of learning
+to the performance context. (For an example, see page 198.)
+Rubrics for evaluating products and/or procedures for each step in the model.
+(See an example on page 127.)
+ISBN-13: 978-0-205-58556-4
+ISBN-10:
+0-205-58556-6
+ai):
+‘
+|
+9.0.0 0.0
+;
+Merrill
+q
+bo:
+:
+:
+f
+\
+m
+*
+lislan imprint o
+s
+>
+sf
+‘
+2
+AN
+a ars
+9 "780205"585564
+\
+ae

@@ -1,0 +1,1912 @@
+Concepts
+119
+must be present in a response for it to be considered accurate enough. For complex
+responses, a checklist of response features may be necessary to indicate the criteria
+for judging the acceptability of a response.
+The criteria for judging the acceptability of a psychomotor skill performance may
+also need to be specified using a checklist to indicate the expected behaviors.
+Frequency counts or time limits might also be necessary. A description of the body’s
+appearance as the skill is performed may need to be included (e.¢., the position of the
+hands on a piano keyboard).
+Specifying criteria for attitudinal goals can be complex. Appropriate criteria will
+depend on such factors as the nature of the behavior observed, the context within
+which it is observed, and the age of members of the target population. It might in-
+clude a tally of the number of times a desirable behavior is observed in a given situ-
+ation. It could also include the number of times an undesirable behavior is observed.
+You may find that a checklist of anticipated behaviors is the most efficient way to spec-
+ify criteria for judging the acquisition of an attitude. A frequent problem with crite-
+ria for attitude measurement is the evaluator’s ability to observe the response within
+a given time period and circumstance; thus, compromise may be necessary.
+One problem that can arise in certain instructional settings is a statement that
+expert judgment or instructor judgment is the criterion for judging learner perfor-
+mance. It is wise to begin with a determination to avoid listing expert judgment as
+the criterion for an objective since it is not helpful to you or the learners. It only
+says that someone else will judge the learner’s performance. In situations in which
+a judge must be used, try to consider the factors you would consider if you were the
+expert judging the performance. Develop a checklist of the types of behaviors and
+include these in the statement of the objective to ensure a clear understanding of the
+criteria.
+A second problem is that criteria for an answer, product, or performance can be
+complex and specified in a variety of categories, such as (1) adequate form of a re-
+sponse (i.e., the physical structure of a response); (2) adequate function of the response
+(i.e., meeting the specified purpose or intention for the response); and (3) adequate
+qualities or aesthetics. Let’s consider two examples using these three categories to clar-
+ify the idea of complex criteria. Suppose that learners were to produce chairs. The
+chair can be judged by its features and strength (physical structure), by whether it is
+comfortable (function or purpose), and by its aesthetic appearance (color, balance,
+coordination, etc.).
+Now consider the criteria in these categories that might be applied to a written
+paragraph. Related to form, criteria might include whether it is indented and formatted
+according to structural rules. For function or purpose, criteria such as conveying in-
+formation on one topic, persuading a reader, or providing adequate directions might
+be appropriate. Related to qualities or aesthetics, criteria might include clarity, inter-
+est value, logical chronology and transition, and creativity.
+Many other different categories of criteria can be applied to learners’ answers,
+products, and performances. Other examples include categories such as social ac-
+ceptability, environmental soundness, economic viability, parsimony, and so forth.
+Designers will need to analyze the complexity of the task to be performed and, dur-
+ing this analysis, derive appropriate categories of criteria that should be considered
+in judging a learner’s response. Mastery should be judged based on whether learners’
+responses adequately meet the criteria categories and qualities within each category.
+Many instructional designers use rubrics or checklists to define complex criteria for
+acceptable responses.
+Process for Writing Objectives
+In order to make objectives, and subsequent instruction, consistent with the context
+analysis, designers should review the goal statement before writing objectives. Does
+
+120
+Chapter6 Writing Performance Objectives
+it include a description of the ultimate context in which the goal will be used? If not,
+the first step should be to edit the goal to reflect that context.
+The second step is to write a terminal objective. For every unit of instruction that
+has a goal, there is a terminal objective. The terminal objective has all three parts of
+a performance objective, and its conditions reflect the context that will be available
+in the learning environment. In other words, the goal statement describes the context
+in which the learner will ultimately use the new skills while the terminal objective
+describes the conditions for performing the goal at the end of the instruction. Ideally
+these two sets of conditions would be the same, but, by necessity, they may be quite
+different.
+After the terminal objective has been established, the designer writes objectives
+for the skills and subskills included in the instructional analysis. The next step is to
+write objectives for the subordinate skills on the instructional analysis chart. This
+will include intellectual skills, verbal information, and, in some cases, psychomotor
+skills and attitudes. You will find in later chapters that for each objective you write
+you will have a specific assessment of that skill and you will have a component of
+instruction that will teach that skill.
+But what do you do when you get to the entry skill line? You have to make an-
+other decision. If the entry skills consist of such basic skills and information that you
+think almost all members of the target population know them and would be insulted
+to be tested on them, then no objectives are required. On the other hand, if the entry
+skills reflect skills and information that may not be known to all learners, then write
+objectives for these skills.
+The steps in writing objectives are as follows:
+1. Edit goal to reflect eventual performance context.
+. Write terminal objective to reflect context of learning environment.
+3. Write objectives for each step in goal analysis for which there are no substeps
+shown.
+4. Write an objective for each grouping of substeps under a major step of the goal
+analysis, or write objectives for each substep.
+5. Write objectives for all subordinate skills.
+6. Write objectives for entry skills if some students are likely not to possess them.
+wo
+Evaluation of Objectives
+The rubric at the end of this chapter contains a list of criteria for evaluating objec-
+tives. The rubric serves as a summary of the qualities of well-written objectives, and
+it is intended for use by readers who are writing objectives for an ID project. In ad-
+dition to using a rubric to judge an objective, you can take the evaluation a step fur-
+ther to evaluate the clarity and feasibility of an objective. Construct a test item that
+will be used to measure the learners’ accomplishment of the task, and if you cannot
+produce a logical item yourself, then the objective should be reconsidered. Another
+way to evaluate the clarity of an objective is to ask a colleague to construct a test item
+that is congruent with the behavior and conditions specified. If the item produced does
+not closely resemble the one you have in mind, then the objective is not clear enough
+to communicate your intentions.
+You should also evaluate the criteria you have specified in the objective, which
+may be done by using the criteria to evaluate existing samples of the desired perfor-
+mance or response. These may be samples produced by you, by colleagues, or by any-
+one who has performed the task. You should specifically attend to whether each
+criterion named is observable within the specified conditions and time frame.
+Determining the observability of criteria usually is easier for verbal information and
+intellectual skill tasks than it is for psychomotor skill and attitudinal objectives, as
+you might suspect.
+
+Examples
+121
+While writing objectives, the designer must be aware that these statements of cri-
+teria will be used to develop assessments for the instruction. The designer might again
+check the clarity and feasibility of objectives by asking, “Could I design an item or
+task that indicates whether a learner can successfully do what is described in the ob-
+jective?” If it is difficult to imagine how this could be done in the existing facilities
+and environment, then the objective should be reconsidered.
+Another helpful suggestion is that you should not be reluctant to use two or even
+three sentences to describe your objective adequately. There is no requirement to limit
+objectives to one sentence. You should also avoid using the phrase “after completing
+this instruction” as part of the conditions under which a student will perform a skill
+as described in an objective. It is assumed that the student will study the materials
+prior to performing the skill. Objectives do not specify how a behavior will be learned.
+One final word: Do not allow yourself to become deeply involved in the seman-
+tics of objective writing. Many debates have been held over the exact word that must
+be used in order to make an objective “correct.” The point is that objectives have been
+found to be useful as statements of instructional intent. They should convey to the de-
+signer or subject matter specialist in the field what it is that the student will be able to
+do; however, objectives have no meaning in and of themselves. They are only one piece
+of the total instructional design process, and only as they contribute to that process do
+they take on meaning. The best advice at this point is to write objectives in a mean-
+ingful way and then move on to the next step in the instructional design process.
+Examples
+his section contains examples of performance objectives for psychomotor skills
+and attitudes. To aid your analysis of each example, the conditions are highlighted
+using the letters CN, the behaviors are identified with a B, and the criteria are indi-
+cated using the letters CR. You would not include these letters in your own objec-
+tives. Following each set of examples is a discussion that should also aid your analysis.
+For examples of performance objectives for verbal information and intellectual skills,
+see the Case Study section of this chapter and the school curriculum case study in
+Appendix E.
+Psychomotor Skills
+Figure 4.11 (p. 87) contains an abbreviated goal analysis for changing an automobile tire.
+The subordinate objectives in Table 6.3 are based on the substeps included in the analysis.
+As noted previously, writing performance objectives for psychomotor skills is
+more complex than writing objectives for verbal information and for many intellec-
+tual skills. In this abbreviated list of examples, notice the increased specificity in the
+conditions. Any special circumstances must be prescribed. Notice in objective 2.4 that
+the designer does not want the learner to be given blocks or to be reminded to obtain
+them. Obviously part of the demonstration will be for the learner to recall as well as
+to perform this step.
+The verbs are also important and may require some translation to ensure that the
+behaviors are observable. Notice the shifts in 2.1 from “determine how to” to “operate
+the.” To measure whether the learner has “determined how to,” observable behaviors
+needed to be identified, thus the shift in the verb.
+Notice, also, how the criteria are written. Specifying the criteria for steps in a psy-
+chomotor skill typically requires listing the substeps that must be accomplished. The
+criteria for each of these objectives contain such a list.
+Another interesting feature about objectives for psychomotor skills should be
+noted. Although each objective has its own conditions, the conditions, behaviors, and
+criteria in preceding examples are often conditions for performing any given step.
+
+122
+oo
+Chapter 6 Writing Performance Objectives
+Sample Psychomotor Skills and Matching Performance Objectives
+Matching Performance Objectives
+2.1 Determine how to
+2.1 Given a standard scissors jack and detached jack han-
+operate jack.
+dle (that is not placed beneath a car) (CN), operate the
+jack (B). Attach the handle securely, pump the handle
+so the jack lifts, release the safety catch, and lower the
+jack to its closed position (CR).
+2.2 Identify where to
+2.2 Given an unattached scissors jack and a car to be
+attach jack to car.
+lifted that is perched precariously on the brim of the
+road (CN), prepare for attaching the jack (B).
+Relocate the car to a flat, stable location; locate the
+best place on the frame of the car in proximity to the
+wheel to be removed; then position the jack squarely
+beneath the frame at that location (CR).
+2.3 Attach jack to car.
+2.3 Given a scissors jack placed squarely beneath the
+frame at the appropriate spot (CN), attach the handle
+and raise the jack (B). Jack is squarely beneath frame
+at appropriate spot and raised just to meet car frame.
+Contact between jack and car is evaluated for balance
+and adjusted if necessary. Car is not lifted and lug
+nuts are not loosened (CR).
+2.4 Place blocks behind
+2.4 Without being given blocks and without being told to
+and before wheels that
+locate appropriate blocks (CN), locate blocks and
+remain on ground.
+place behind wheels to remain on ground (B). Locate
+enough brick-size blocks of a sturdy composition and
+place one before and behind each wheel that is away
+from jack (CR).
+Goal: Change the tire on
+Terminal Objective: Given an automobile with a flat
+an automobile.
+tire, all tools required to change the tire secured in
+their normal positions in the trunk, and an inflated
+spare tire secured normally in the wheel well (CN),
+replace the flat tire with the spare tire (B). Each step
+in the procedure will be performed in sequence and
+according to criteria specified for each step (CR).
+For example, an implied condition for objective 2.2 is the successful completion of
+objective 2.1. Similarly, an implied condition for objective 2.3 is the successful com-
+pletion of objective 2.2.
+Finally, notice the criteria listed for the terminal objective. Actually listing all the
+criteria for performing this objective would require listing again all of the specific cri-
+teria for each step in the process, because completing all the steps constitutes per-
+forming the terminal objective. For this reason, the criteria listed for each objective
+should be placed on a checklist that could be used to guide the evaluation of the
+learner’s performance.
+Attitudes
+Developing objectives for the acquisition of attitudes can also be complex in terms of
+conditions, behaviors, and criteria. The examples listed in Table 6.4 are taken from
+the attitudinal goal on hotel safety included in Figure 4.7 (p. 78), and they serve as
+good illustrations of problems the designer could encounter.
+The first thing you should notice about the conditions in these objectives is that
+they would be very difficult to implement, for several reasons. Individual rights and
+privacy are two problems, and gaining access to rooms to observe whether doors were
+bolted and jewelry and money were put away is another. In such instances the designer
+would undoubtedly need to compromise. The best compromise would probably be
+to ensure that individuals know what to do should they choose to maximize their
+
+table
+6.4
+1. Choose to maximize
+safety from fires while
+registered in a hotel.
+2. Choose to maximize
+safety from intrusion
+while registered in a
+hotel.
+3. Choose to maximize
+the safety of valu-
+ables while staying
+in a hotel room.
+Examples
+Sample Attitudes and Matching Performance Objectives
+Matching Performance Objectives
+1.1 Unaware that they are being observed during hotel check-
+in (CN), travelers always (CR): (1) request a room on a
+lower floor and (2) inquire about safety features in and
+near their assigned room such as smoke alarms, sprinkler
+systems, and stairwells (B).
+Unaware they are being observed as they prepare to leave
+the hotel room for a time (CN), travelers always (CR):
+(1) leave radio or television playing audibly and lights
+burning, and (2) they check to ensure the door locks
+securely as it closes behind them (B).
+2.2 Unaware that they are being observed upon reentering
+their hotel rooms (CN), travelers always (CR) check to
+see that the room is as they left it and that no one is in
+the room. They also keep the door bolted and chained
+(B) at all times (CR).
+Unaware that they are being observed during check-in
+(CN), travelers always (CR) inquire about lockboxes and
+insurance for valuables. They always (CR) place valuable
+documents, extra cash, and unworn jewelry in a secured
+lockbox (B).
+3.2 Unaware that they are being observed upon leaving the
+room for a time (CN), travelers never (CR) leave jewelry
+or money lying about on hotel furniture (B).
+zi _
+3: _
+personal safety while in a hotel. An objective test on related verbal information or a
+problem-based scenario test may be the best the designer can do.
+Consider another attitude example that is more manageable. Recall the courte-
+ous, friendly bank tellers in Chapter 2. The attitude goal and objectives included in
+Table 6.5 for teller attitudes appear to be observable and measurable. This particular
+example will enable us to illustrate some important points. First, the conditions are
+exactly the same for all four of the selected behaviors; thus, they are written once
+before the behaviors to avoid redundancy. Recall that the measurement of attitudes
+requires that the tellers know how to act while greeting a customer and why they
+5.5
+Attitude
+Tellers will choose to
+treat customers in a
+friendly, courteous
+manner.
+Manageable Attitude and Matching Performance Objectives
+Matching
+Performance Objectives
+Unaware they are being observed during transactions with
+customers on a busy day (CN), tellers will always (CR):
+1. Initiate a transaction with a customer by: (a) smiling,
+(b) initiating a verbal greeting, (c) saying something to
+make the service appear personalized, (d) verbally excusing
+themselves if they must complete a prior transaction, and
+(e) inquiring how they can be of service (B).
+2. Conduct a customer’s transaction by: (a) listening attentively
+to the customer’s explanation, (b) requesting any necessary
+clarifying information, (c) providing any additional forms-
+required, (d) completing or amending forms as needed,
+(e) explaining any changes made to the customer, and
+(f) explaining all materials returned to the customer (B).
+3. Conclude each transaction by: (a) inquiring about any
+other services needed, (b) verbally saying, “Thank you,”
+(c) responding to any comments made by the customer,
+and (d) ending with a verbal wish (e.g., “Have a nice day,”
+“Hurry back,” or “See you soon”) (B).
+123
+
+124
+Chapter6 Writing Performance Objectives
+should act in this manner. They also must believe they are free to act in the manner
+they choose, which means that they cannot know that they are being observed.
+Another condition is that they choose to be courteous even when they are very busy.
+The designer could infer that a teller who chooses to greet customers in a friendly
+manner under these conditions possesses the desired attitude.
+Second, the criterion for acceptable performance, which is always, is also the same
+for all four objectives. This criterion therefore precedes the list of behaviors in order
+to avoid redundancy.
+Finally, the expected behaviors are listed separately beneath the conditions and
+criteria. This brief list of behaviors could be expanded to include those behaviors that
+tellers are never (CR) to exhibit while greeting a customer (e.g., wait for the customer
+to speak first and fail to look up or acknowledge a customer until ready).
+With these objectives a supervisor could develop a checklist for tallying the fre-
+quency with which each behavior occurs. From such tallies, the supervisor could in-
+fer whether the teller possessed the prescribed attitude.
+Case Study: Group Leadership Training
+W: pick up the case study again with examples of objectives for verbal informa-
+tion and intellectual skills. Only selected objectives are included here, but a com-
+plete ID process would include one or more objectives for each of the subskills identified
+in the instructional analysis. The conditions are again highlighted using the letters CN,
+the behaviors identified with a B, and the criteria indicated using the letters CR. As be-
+fore, you would not ordinarily include these letters in your own objectives. A brief dis-
+cussion follows each set of examples to point out important features of the objectives.
+Verbal Information and Intellectual Skills
+Table 6.6 includes the instructional goal and the terminal objective for the performance
+and instructional contexts. The intellectual skills in Tables 6.6 and 6.7 and the verbal
+information tasks in Table 6.7 are taken from Figure 4.8 (p. 81), which illustrated the
+instructional analysis for the instructional goal “Lead group discussions aimed at
+table
+Sample Instructional Goal with Performance Context and Terminal
+Objective with Learning Context for the Goal: Lead Group Discussions
+6.6
+Aimed at Solving Problems
+Instructional
+Instructional Goal with Performance
+Goal
+Context Added
+Lead group discussions
+During actual Neighborhood Crime Watch (NCW) meetings
+aimed at solving
+held at a designated neighborhood
+site (e.g., member home,
+problems.
+neighborhood social/meeting facility) (CN), successfully lead
+group discussions aimed at solving crime problems currently
+existing in the neighborhood (B). Member cooperation will be
+used to judge achievement of this goal (CR).
+Terminal Objective with Learning Context Added
+During simulated Neighborhood Crime Watch (NCW)
+meetings attended by new NCW leadership trainees and
+held at a county government training facility (CN),
+successfully lead group discussions aimed at solving given
+problems (B). Member cooperation will be used to judge the
+achievement of this goal (CR).
+
+Case Study: Group LeadershipTraining
+125
+table
+Sample Performance Objectives for Verbal Information and Intellectual
+Skills Tasks for the Instructional Goal “Lead Group Discussions Aimed at
+Psy
+Solving Problems”
+Main Step in
+Instructional Goal
+6. Manage cooperative
+group interaction.
+Subordinate Skills
+6.1 Name member actions
+that facilitate cooperative
+interaction.
+6.2 Classify member
+actions as cooperative
+behaviors.
+6.3 Name strategies for
+encouraging member
+cooperation.
+6.4 Classify strategies
+for encouraging
+cooperation.
+6.5 Engender cooperative
+member behaviors.
+Performance Objective for Main Step
+6.1 During simulated Neighborhood Crime Watch
+(NCW) meetings comprised of new NCW leader-
+ship trainees and held at a county government
+training facility (CN), manage cooperative group
+interaction (B). Discussion members should par-
+ticipate freely, volunteer ideas, cooperate fully
+with leader and other members (CR).
+Sample Subordinate Objectives for Main Step
+6.1.1 When requested either orally or in writing (CN) to
+name group member actions that facilitate coopera-
+tive interaction, name those actions (B). At least six
+facilitating actions should be named (CR).
+6.1.2 When asked either orally or in writing (CN) to
+indicate what members should do when their
+ideas are questioned by the group, name positive
+reactions that help ensure cooperative group in-
+teraction (B). Learner should name at least three
+possible reactions (CR).
+6.2.1 Given written descriptions of a group member’s
+actions during a meeting (CN), indicate whether
+the actions are cooperative behaviors (B). Learner
+should classify correctly at least 80 percent of the
+actions demonstrated (CR).
+6.2.2 Given videos of staged NCW meetings depicting
+members’ actions (CN), indicate whether the ac-
+tions are cooperative (B). Learner should classify
+correctly at least 80 percent of the actions
+demonstrated (CR).
+6.3.1 When asked in writing to name leader actions
+that encourage and stifle member discussion and
+cooperation (CN), name these actions (B).
+Learner should name at least ten encouraging
+and corresponding stifling actions (CR).
+6.4.1 Given written descriptions of group leader’s actions
+during a meeting (CN), indicate whether the actions
+are likely to encourage or stifle cooperative group in-
+teraction (B). Learner should correctly classify at
+least 80 percent of the actions depicted (CR).
+6.4.2 Given videos of staged NCW meetings depicting
+staged leader’s actions (CN), indicate whether
+the leader’s actions are likely to encourage or sti-
+fle member cooperation (B). Learner should clas-
+sify correctly at least 80 percent of both the
+encouraging and corresponding stifling actions
+demonstrated (CR).
+6.5.1 In simulated NCW problem-solving meetings
+with learner acting as group leader (CN), initiate
+actions to engender cooperative behavior among
+members (B). Group members cooperate with
+each other and with leader during discussion
+(CR).
+
+126
+Chapter6 Writing Performance Objectives
+problem solving.” Table 6.7 contains the objectives for a sample of subordinate intel-
+lectual skills and verbal information tasks depicted in Figure 4.8.
+Verbal Information
+In the example of verbal information objectives in Table 6.7,
+notice that the conditions specify key terms that must be used in test items presented
+to learners. For example, in subordinate objectives 6.1.1 and 6.1.2 for skill 6.1, key
+terms prescribed are “member actions that facilitate cooperative interaction”
+and “what
+members should do when their ideas are questioned.” These key terms will function as
+cues the learner will use to locate related information stored in memory. Although
+there are many different ways that corresponding test items could be formatted (e.g.,
+as complete questions or as brief statements), the key terms must be presented to the
+learner. Notice that the manner in which the key terms will be presented to learners
+is made clear, in writing. Notice also that the behaviors used in the subskill and the
+objective are the same. Even in cases when they are not exactly the same, the behav-
+iors used should enable learners to demonstrate the same covert skill (e.g., “name”
+versus “list”). Finally, consider the criterion in each objective. Because the number
+of actions named by learners will undoubtedly vary, the number of
+actions that should
+be named by learners is prescribed.
+Intellectual Skills
+In the intellectual skills examples (e.g., 6.2.1 and 6.2.2 for skill
+6.2) notice that the conditions part of the objective is similar to that used in the ver-
+bal information objectives. Not only is key terminology included (e.g., “group mem-
+ber’s actions during a meeting”), but the manner in which these actions will be
+presented is prescribed as well (e.g., “written descriptions of group actions” and
+“videos of staged NCW meetings depicting members’ actions”). In objective 6.5.1,
+there are no key terms stated in the conditions; however, the examination will take
+place in “simulated NCW problem-solving meetings with learner acting as group
+leader.” Notice that the conditions in these three intellectual skills help prescribe the
+complexity of the task. Detecting positive leader and member actions is probably eas-
+ier in a written script than in a video of interactive dialogue, which is probably
+easier than detecting the same actions when you are “ego involved”—leading the meet-
+ing yourself and processing the verbal and nonverbal behaviors of colleagues you are
+actively facilitating. Notice that the behaviors in the subordinate skills and corre-
+sponding objectives are congruent. Even when alternative terms are used, the skill
+demonstrated will be the one prescribed in the subordinate skill. Notice the criteria
+included in these objectives. In subordinate objectives 6.2.1 and 6.2.2, the learner is
+required to locate 80 percent of the cooperative behaviors demonstrated in the sce-
+narios and videos. On the other hand, the criterion for objective 6.5.1 is that mem-
+bers within the leader’s interactive groups need to cooperate with each other and the
+leader. In other words, the behavior of members within the group will provide evi-
+dence of the leader’s success. Readers can also examine the subordinate skills and per-
+formance objectives for the school curriculum case study in Appendix E.
+SUMMARY
+Before beginning to write performance objectives, you
+should have a completed instructional analysis. You
+should also have completed your learner and context
+analysis. With these products as a foundation, you are
+ready to write performance objectives for your goal, all
+steps and substeps in that goal, and subordinate skills.
+To create each objective, you should begin with the
+behaviors that are described in the skill statements. You
+will need to add both conditions and criteria to each —
+skill to transform it into a performance objective. In _
+selecting appropriate conditions, you should consider —
+(1) appropriate stimuli and cues to aid the learners’ 1
+2
+5
+
+search of their memories for associated information,
+(2) appropriate characteristics for any required re-
+source materials, (3) appropriate levels of task com-
+plexity for the target population, and (4) the relevance
+or authenticity of the context in which the skill will be
+performed. For attitudinal objectives, you will also need
+to consider circumstances in which the learners are
+free to make choices without reprisal.
+The final task is to specify a criterion or criteria
+appropriate for the conditions and behavior described
+and appropriate for the developmental level of the tar-
+get group. When there is only one correct response
+possible, many designers omit criteria as they are
+clearly implied, whereas other designers choose to in-
+sert the term correctly. When the learners’ responses
+Rubric for Evaluating Performance Objectives
+127
+can vary, as they can for tasks in all four domains, cri-
+teria that describe the characteristics of an acceptable
+response must be added. Deriving criteria for psy-
+chomotor skills and attitudes typically is more com-
+plex in that several observable behaviors generally
+need to be listed. These behaviors, however, are very
+useful for developing required checklists or rating
+scales. In specifying criteria, designers must be care-
+ful not to rely on imprecise criteria such as “expert
+judgment.” There are several categories of criteria
+that designers can consider in selecting those most
+appropriate for a given learner response, such as
+structure, function, aesthetics, social acceptability, en-
+vironmental soundness, economic viability, and so
+forth.
+RUBRIC FOR EVALUATING PERFORMANCE OBJECTIVES
+Criteria you can use for constructing and evaluating elaborated goals, terminal objectives, and performance ob-
+jectives are summarized in the following rubric to facilitate your work. Space is provided on the left side for
+marking your judgments and criteria are listed in the right column. You may want to copy the checklist to pro-
+vide to various reviewers of your materials.
+Designer note: If an element is not relevant for your project, mark NA in the No column.
+No
+Some _ Yes
+A. Goal Statement
+Does the goal statement:
+1. Describe the ultimate performance context?
+2. Describe a context that is authentic and realistic?
+B. Terminal Objective
+Is there congruence between the terminal objective:
+1. Conditions and the context of the learning environment?
+2. Behavior and the behavior in the goal statement?
+3. Criteria and the criteria in the goal statement?
+C. Performance Objective Conditions
+Do/will the conditions:
+1. Specify the cue or stimulus provided to learners?
+2. Specify resource materials/tools needed?
+3. Control complexity of task for learners’ needs?
+4. Aid transfer to performance context (authentic)?
+D. Performance Objective Behavior
+Is the behavior:
+rather than “circle”)?
+instructional goal analysis?
+E. Performance Objective Content
+1. Congruent with the behavior in the anchor step of the instructional goal analysis?
+2. The actual behavior rather than a description of how learners will respond (e.g., “classify”
+3. Clear and observable rather than vague?
+Is the content congruent with the anchor step in the
+F. Performance Objective Criteria
+Are/do criteria:
+1. Included only when needed to judge a complex task?
+Bi
+3.
+4. Include aesthetic attributes?
+5.
+parsimony)?
+Include physical or form attributes?
+Include purpose/function attributes?
+Include other relevant attributes (e.g., social acceptability, health, environment, economy,
+
+128
+Chapter6 Writing Performance Objectives
+No
+Some _ Yes
+H. (Other)
+05
+G. Overall Performance Objective
+1. Clear (you/others can construct an assessment to test learners)?
+2. Feasible in the learning and performance contexts (time, resources, etc)?
+3. Meaningful in relation to goal and purpose for instruction (not insignificant)?
+Is the performance objective:
+Your complete list of performance objectives becomes the foundation for the next phase of the design process,
+developing criterion-referenced test items for each objective. The required information and procedures are de-
+scribed in Chapter 7.
+Judge the completeness of given performance objec-
+tives. Read each of the following objectives and judge
+whether it includes conditions, behaviors, and a cri-
+terion. If any element is missing, choose the part(s)
+omitted.
+1.
+Given a list of activities carried on by the early
+settlers of North America, understand what
+goods they produced, what product resources
+they used, and what trading they did.
+a. important conditions and criterion
+b. observable behavior and important conditions
+c. observable behavior and criterion
+d. nothing
+2.
+Given a mimeographed list of states and capitals,
+match at least 35 of the 50 states with their cap-
+itals without the use of maps, charts, or lists.
+a. observable response
+b. important conditions
+c. criterion performance
+d. nothing
+3.
+During daily business transactions with cus-
+tomers, know company policies for delivering
+friendly, courteous service.
+observable behavior
+important conditions
+criterion performance
+aandb
+aandc
+cae
+op
+4.
+Students will be able to play the piano.
+a. important conditions
+b. important conditions and criterion
+performance
+c. observable behavior and criterion
+performance
+d. nothing
+5.
+Given daily access to music in the office, choose
+to listen to classical music at least half the time.
+a. important conditions
+b. observable behavior
+c. criterion performance
+d. nothing
+Convert instructional goals and subordinate skills into
+terminal and subordinate objectives. It is important
+to remember that objectives are derived from the in-
+structional goal and subordinate skills analyses. The
+following instructional goal and subordinate skills
+were taken from the writing composition goal in
+Appendix E. Demonstrate conversion of the goal and
+subordinate skills in the goal analysis by doing the
+following:
+6. Create a terminal objective from the instructional
+goal:
+In written composition, (1) use a variety of sen-
+tence types and accompanying punctuation based
+on the purpose and mood of the sentence, and (2)
+use a variety of sentence types and accompany-
+ing punctuation based on the complexity or struc-
+ture of the sentence.
+7. Write performance objectives for the following
+subordinate skills:
+5.6 State the purpose of a declarative sentence:
+to convey information
+5.7 Classify a complete sentence as a declarative
+sentence
+5.11 Write declarative sentences with correct
+closing punctuation.
+Evaluate performance objectives. Use the rubric as an
+aid to developing and evaluating your own objectives.
+8. Indicate your perceptions of the quality of your
+objectives by inserting the number of the objec-
+tive in either the Yes or No column of the check-
+list to reflect your judgment. Examine those
+objectives receiving No ratings and plan ways the
+objectives should be revised. Based on your analy-
+sis, revise your objectives to correct ambiguities
+and omissions.
+
+References and Recommended Readings
+129
+FEEDBACK
+1S
+2. a
+oe
+4.b
+Batt
+6-7. Examine the sample terminal objective and
+performance objectives for the subordinate
+skills in the writing composition case study
+in Appendix E.
+8. Evaluate your goal elaborations, terminal objec-
+tives, and your performance objectives using the
+rubric. If you want further feedback on the clar-
+ity and completeness of performance objectives
+you have written, ask a colleague for a critique
+using the rubric.
+REFERENCES AND RECOMMENDED READINGS
+Caviler, J. C., & Klein, J. D. (1998). Effects of cooperative
+versus individual learning and orienting activities dur-
+ing computer-based instruction. Educational Tech-
+nology Research and Development,
+46(1),
+5-17.
+Demonstrates the effectiveness of providing ob-
+jectives to learners.
+Gagné, R. M., Wager, W. W., Golas, K. C., & Keller, J. M.
+(2004). Principles of instructional design (5th ed.).
+Belmont, CA: Wadsworth/Thomson Learning. The
+authors describe a five-part performance objective
+and relate objectives to the various domains of
+learning.
+Gronlund, N. E. (2004). Writing instructional objectives for
+teaching and assessment (7th ed.). Upper Saddle River,
+NJ: Pearson/Merrill/Prentice Hall. Gronlund de-
+scribes the derivation of objectives for various
+types and levels of learning and their use in both
+teaching and classroom assessment.
+Mager, R. F. (1997). Preparing instructional objectives (3rd
+ed.). Atlanta, GA: Center for Effective Performance.
+This is the latest edition of Mager’s 1962 book on
+objectives. Mager’s humor is well served by the
+branching programmed-instruction format.
+Plattner, F. B. (1997). Instructional objectives. Alexandria,
+VA: American Society for Training and Development.
+Roberts, W. K. (1982). Preparing instructional objectives:
+Usefulness revisited. Educational Technology, 22(7),
+15-19. The varied approaches to writing objectives
+are presented and evaluated in this article.
+Strayer, J. (Ed.). (2003). Instructional systems design re-
+visited. Silver Springs, MD: International Society for
+Performance Improvement. This e-book compilation
+of articles from the ISPI journal Performance
+Improvement is available for download from several
+outlets.
+Yelon, S. L. (1991). Writing and using instructional ob-
+jectives. In L. J. Briggs, K. L. Gustafson, & M. H.
+Tillman (Eds.), Instructional design: Principles and ap-
+plications.
+Englewood
+Cliffs,
+NJ:
+Educational
+Technology Publications.
+
+Identify
+Instructional
+Goal(s)
+epee ange mene ee ee
+eR
+Conduct
+=» Ree ee AE
+AI
+A RE see
+ae
+Instructional
+Analysis
+:
+y
+Write
+|
+Develop
+Performance
+>
+Assessment
+Objectives
+Instruments
+§
+Analyze
+Learners and
+Contexts
+|
+a
+a
+ctives
+obje
+Describe the purpose for criterion-referenced tests.
+Describe how entry skills tests, pretests, practice tests, and posttests are used by
+instructional designers.
+Name four categories of criteria for developing criterion-referenced tests and list several
+considerations within each criterion category.
+Given a variety of objectives, write criterion-referenced, objective-style test items that meet
+quality criteria in all four categories.
+Develop instructions for product development, live performance, and attitude assessments;
+develop rubrics for evaluating learners’ work.
+Evaluate instructional goals, subordinate skills, learner and context analyses, performance
+objectives, and criterion-referenced test items for congruence.
+
+Developing Assessment
+Instruments
+’
+Develop
+-
+Instructional
+Strategy
+ae nanenneneteweenentenenenes
+¥
+Design and
+Develop
+Conduct
+and Select
+:
+:
+Formative
+Instructional
+;
+i
+Evaluation
+Materials
+of Instruction
+Design and
+Conduct
+Summative
+Evaluation
+Background
+1 Neer testing is currently at the forefront of the school-reform movement
+in the United States, and learner-centered assessment permeates the school-
+reform literature. Learning-centered assessment tasks are expected to function as learn-
+ing events, and in this model, learners are encouraged to engage in self-assessment on
+their path to assuming responsibility for the quality of their own work.
+The definitions of learner-centered assessment are congruent with traditional de-
+finitions of criterion-referenced testing, a central element of systematically designed
+instruction. Learner-centered assessments are to be criterion-referenced (i.e., linked
+to instructional goals and an explicit set of performance objectives derived from the
+goals). This type of testing is important for evaluating both learners’ progress and in-
+structional quality. The results of criterion-referenced tests indicate to the instructor
+exactly how well learners were able to achieve each instructional objective, and they
+indicate to the designer exactly which components of the instruction worked well and
+which ones need to be revised. Moreover, criterion-referenced tests enable learners
+to reflect on their own performances by applying established criteria to judge their
+own work. Such reflection aids learners in becoming ultimately responsible for the
+quality of their work.
+You may wonder why test development appears at this point in the instructional
+design process rather than after instruction has been developed. The major reason is
+131
+
+132
+Chapter7 Developing Assessment Instruments
+that the test items must correspond one to one with the performance objectives. The
+performance required in the objective must match the performance required in the
+test item or performance task. Likewise, the nature of the test items that will be given
+to learners serves as a key to the development of the instructional strategy.
+In this chapter we discuss how designers construct various types of assessment
+instruments. We use the term assessment because “testing” often implies paper and
+pencil multiple-choice tests. Assessment is used as a broader term that includes all
+types of activities effective for demonstrating learners’ mastery of new skills. At this
+point in the design process, it is necessary to construct sample assessments for each
+objective.
+Concepts
+he major concept in this chapter is criterion-referenced assessment, usually an
+instrument composed of items or performance tasks that directly measure skills
+described in one or more performance objectives. The term criterion is used because
+assessment items serve as a benchmark to determine the adequacy of a learner’s per-
+formance in meeting the objectives; that is, success on these assessments determines
+whether a learner has achieved the objectives in the instructional unit. More and more
+often the term objective-referenced is being used rather than criterion-referenced in or-
+der to be more explicit in indicating the relationship between assessments and per-
+formance objectives. Assessment items or tasks are referenced directly to the
+performance described in the objective for the instructional materials. You may there-
+fore consider these two terms—objective and criterion—essentially synonymous.
+Another use of the word criterion relates to specification of the adequacy of per-
+formance required for mastery. Examples of this second type of criterion include such
+benchmarks as the student will “answer all the items correctly,” “follow all six steps
+in the safe storage of flammable liquids,” and “cut an angle with an accuracy level of
+five degrees.” This type of criterion specification may be established for one test item
+written for one performance objective, several test items written for one objective, or
+several test items written for many objectives. Clarity in specifying objectives and cri-
+teria for adequate performance is necessary as a guide to adequate test construction.
+Based on a particular performance objective using established criteria, a posttest may
+require only one test item or it may require many.
+Four Types of Criterion-Referenced Tests and Their Uses
+There are basically four types of tests the designer may create, including the entry
+skills test, the pretest, practice or rehearsal tests, and posttests. Each of these test types
+has a unique function in designing and delivering instruction. Let’s look at each type
+of test from the viewpoint of the person who is designing instruction. What purposes
+do they serve within the instructional design process?
+Entry Skills Tests
+The first type of test, an entry skills test, is given to learners be-
+fore they begin instruction. These criterion-referenced tests assess learners’ mastery
+of prerequisite skills, or skills that learners must have already mastered before be-
+ginning instruction. Prerequisite skills appear below the dotted line on the instruc-
+tional analysis chart. If there are entry skills for an instructional unit, test items should
+be developed and used with learners during the formative evaluation.
+It may be found that, as the theory suggests, learners lacking these skills will have
+great difficulty with the instruction. In contrast, it may be found that for some rea-
+son the entry skills are not critical to success in the instruction. It should be noted
+that if there are no significant entry skills identified during the instructional analy-
+sis, then there would be no need to develop corresponding objectives and test items.
+
+Also, if some skills are more questionable than others in terms of being already mas-
+tered by the target population, then it is these questionable skills that should be
+assessed on the entry skills test.
+Pretests
+‘The purpose of a pretest is not necessarily to show a gain in learning after
+instruction by comparison with a posttest but rather to profile the learners with re-
+gard to the instructional analysis. The pretest is administered to learners before they
+begin instruction for the sake of efficiency—to determine whether they have previ-
+ously mastered some or all of the skills that are to be included in the instruction. If
+all the skills have been mastered, then the instruction is not needed. On the other
+hand, if the skills have only been partially mastered, then pretest data enable the de-
+signer to be most efficient in the creation of instruction. Perhaps only a review or a
+reminder is needed for some skills, saving time-consuming direct instruction with ex-
+amples and rehearsal for the remainder.
+Designers have some latitude in determining which enabling skills to include on
+a pretest, and they must use their judgment in selecting the objectives that are most
+important to test. Deciding which skills to include is probably unique to each in-
+structional goal and particular context. The pretest typically includes one or more items
+for key skills identified in the instructional analysis, including the instructional goal.
+Since both entry skills tests and pretests are administered prior to instruction,
+they are often combined into one instrument, which does not, however, make them
+one and the same test. Different items assess different skills from the instructional
+goal diagram, and the designer will make different decisions based on learners’ scores
+from the two sets of items. From entry skills test scores designers decide whether learn-
+ers are ready to begin the instruction. From pretest scores they decide whether the
+instruction would be too elementary for the learners and, if not too elementary, how
+to develop instruction most efficiently for a particular group.
+Should you always administer a pretest covering the skills to be taught? Sometimes
+it is not necessary. If you are teaching a topic that you know is new to your target
+population, and if their performance on a pretest would only result in random guess-
+ing, it is probably not advisable to have a pretest. A pretest is valuable only when it
+is likely that some of the learners will have partial knowledge of the content. If time
+for testing is a problem, it is possible to design an abbreviated pretest that assesses
+the terminal objective and several key subordinate objectives.
+Practice Tests
+The purpose for practice tests is to provide active learner participa-
+tion during instruction. Practice tests enable learners to rehearse new knowledge and
+skills and to judge for themselves their level of understanding and skill. Instructors
+use students’ responses to practice tests to provide corrective feedback and to moni-
+tor the pace of instruction. Practice tests contain fewer skills than either the pretest
+or posttest, and they are typically focused at the lesson rather than the unit level.
+Posttests
+Posttests are administered following instruction, and they are parallel to
+pretests, except they do not include items on entry skills. Similar to the pretest, the
+posttest measures objectives included in the instruction. As for all the tests that are
+described here, the designer should be able to link the skill (or skills) being tested with
+its corresponding item on the posttest.
+Related to selecting skills from the instructional goal analysis, the posttest should
+assess all of the objectives, especially focusing on the terminal objective. Again, as with
+the pretest, the posttest may be quite long if it measures all the subordinate skills, and
+it may be more comprehensive in terms of having more items on more of the skills in
+the instructional goal analysis. If time is a factor and a briefer test must be developed,
+then the terminal objective and important subskills should be tested. Items should be
+included to test those subskills that are most likely to give learners problems on the
+terminal objective.
+Concepts
+133
+
+134
+Chapter7 Developing Assessment Instruments
+Eventually the posttest may be used to assess learner performance and to assign
+credit for successful completion of a program or course; however, the initial purpose
+for the posttest is to help the designer identify the areas of the instruction that are
+not working. If a student fails to perform the terminal objective, the designer should
+be able to identify where in the learning process the student began not to understand
+the instruction. By examining whether each item is answered correctly and linking
+the correct and incorrect responses to the anchor subordinate skill, the designer should
+be able to do exactly that.
+All four types of tests are intended for use during the instructional design process.
+After the formative evaluation of the instruction has been completed, however, it may
+be desirable to drop part or all of the entry skills test and the pretest. It would also be
+appropriate to modify the posttest to measure only the terminal objective. In essence,
+much less time would be spent on testing when the design and development of the
+instruction is complete.
+A summary of the test types, design decisions, and the ob-
+jectives typically included on each type of test follows.
+Test Type
+Designer’s Decision
+Objectives Typically Tested
+Entry skills test
+e Are target learners ready
+e Prerequisite skills or those
+to enter instruction?
+skills below the dotted
+e Do learners possess the
+line in the instructional
+required prerequisite skills?
+analysis
+Pretests
+e Have learners previously
+e Terminal objectives
+mastered the enabling
+e Main steps from the goal
+skills?
+analysis
+e Which particular skills
+have they previously
+mastered?
+e How can I most
+efficiently develop this
+instruction?
+Practice tests
+e Are students acquiring
+¢ Knowledge and skills for a
+the intended knowledge
+subset of objectives within
+and skills?
+the goal
+e What errors and
+e Scope typically at the les-
+misconceptions are
+son rather than the unit
+they forming?
+level
+e Is instruction clustered
+appropriately?
+e Is the pace of instruc-
+tion appropriate for the
+learners?
+Posttests
+e Have learners achieved
+¢ The terminal objective
+the terminal objective?
+Is the instruction more
+or less effective for each
+main step and for each
+subordinate skill?
+Where should instruc-
+tion be revised?
+Have learners mastered
+the intended informa-
+tion, skills, and
+attitudes?
+Main steps and their sub-
+ordinate skills
+—_eeeeeeaeaoeN__
+
+Concepts
+135
+Test Design
+How does one go about designing and developing a criterion-referenced test? A pri-
+mary consideration is matching the learning domain with an item or assessment task
+type. Objectives in the verbal information domain typically require objective-style test
+items, typically including formats such as short-answer, alternative response, match-
+ing, and multiple-choice items. It is relatively easy to examine learners’ verbal infor-
+mation responses, whether written or oral, and judge whether they have mastered a
+verbal information objective. Learners either recall the appropriate information or
+they do not.
+Objectives in the intellectual skills domain are more complex, and they generally
+require either objective-style test items, the creation of a product (e.g., musical score,
+research paper, widget), or a live performance of some type (e.g., conduct an orches-
+tra, act in a play, or conduct a business meeting). At higher levels of intellectual skills,
+it is more difficult to create an assessment item or task, and it is more difficult to judge
+the adequacy of a response. What if an objective requires the learner to create a unique
+solution or product? It would be necessary to write directions for the learner to fol-
+low, establish a set of criteria for judging response quality, and convert the criteria
+into a checklist or rating scale, often called a rubric, that can be used to assess those
+products.
+Assessment in the attitudinal domain can also be complex. Affective objectives
+are generally concerned with the learner’s attitudes or preferences. Usually there is
+no direct way to measure a person’s attitudes (e.g., whether they support diversity
+within the organization). Items for attitudinal objectives generally require that either
+the learners state their preferences or that the instructor observes the learners’ be-
+havior and infers their attitudes from their actions. For example, if learners volun-
+tarily engage in advocacy for the promotion of minority employees on three different
+occasions, the instructor may infer that they support diversity. From these stated pref-
+erences or observed behaviors, inferences about attitudes can be made.
+Test items for objectives in the psychomotor domain are usually sets of directions
+on how to demonstrate the tasks, and they typically require the learner to perform a
+sequence of steps that collectively represents the instructional goal. Moreover, crite-
+ria for acceptable performances need to be identified and converted into a checklist
+or rating scale that the instructor uses to indicate whether each step is executed prop-
+erly. The checklist can be developed directly from the skills and execution qualities
+identified in the instructional analysis. The designer may also wish to test the sub-
+ordinate skills for the motor skills. Often these are intellectual skills or verbal infor-
+mation that can be tested using an objective-item format before having the student
+perform the psychomotor skill. On occasion the performance of a psychomotor skill,
+such as making a ceramic pot, results in the creation of a product. It is possible to de-
+velop a list of criteria for judging the adequacy of this product.
+Mastery Levels
+For each performance objective you write there must be a criterion level specified,
+which indicates how well the student must perform the skill described in the objec-
+tive on the assessments you provide. In essence, the criterion indicates the mastery
+level required of the student. The concept of mastery level, as opposed to criterion
+level, is more often applied to a test for an entire unit of instruction or an entire course.
+An instructor may state that, in order for learners to “master” this unit, they must
+achieve a certain level of performance. The question remains, “How do you determine
+what the mastery level should be?”
+Researchers who work with mastery learning systems suggest that mastery is
+equivalent to the level of performance normally expected from the best learners.
+
+136
+Chapter7 Developing Assessment Instruments
+This method of defining mastery is clearly norm-referenced (i.e., a group com-
+parison method), but sometimes it may be the only standard that can reasonably
+be used.
+A second approach to mastery is one that is primarily statistical. If designers
+want to make sure that learners “really know” a skill before they go on to the next
+instructional unit, then sufficient opportunities should be provided to perform the
+skill so that it is nearly impossible for correct performance to be the result of chance
+alone. When multiple-choice test items are used, it is fairly simple to compute the pro-
+bability that any given number of correct answers to a set of items could be due to
+chance. With other types of test items it is more difficult to compute the probability
+of chance performance but easier to convince others that performance is not just a
+matter of chance. Simply exceeding the chance level of performance, however, may
+not be a very demanding mastery level. Setting it higher than chance often is a rather
+arbitrary decision.
+An ideal mastery level is one defined by an exact, explicit level of performance
+that defines mastery. It might be argued that in order for soldiers to learn to send en-
+coded messages, they must be able to spell standard military terms. In this circum-
+stance, a mastery level of 100 percent for a unit on spelling military terms is not
+entirely arbitrary. It is based on the criticality of the skill in question to the learning
+of subsequent skills. The greater the relationship between the two, the higher the mas-
+tery level should be set. As a general principle, mastery level for any performance
+should be considered with respect to both evaluating the performance at that point
+in time and enhancing the learning of subsequent, related skills in the unit or in the
+rest of the course.
+In some situations, the best definition of mastery is the level required to be
+successful on the job. With many complex skills there is a continuum of performance,
+with the novice or beginner at one end and the experienced expert at the other. What
+level is required in the workplace or on the transfer task that the learner will even-
+tually be expected to perform? The performance context analysis can yield useful in-
+formation regarding the expected level of performance and can be used in the design
+of the criterion-referenced assessment process. If no one is currently using the skills,
+then managers or subject-matter experts must use their professional judgment to
+estimate mastery levels. If the levels prove to be unrealistic, they can be adjusted in
+the future.
+Test Item Criteria
+Regardless of the type of learning involved in the objective, appropriate test item writ-
+ing techniques should be applied to the development of criterion-referenced tests,
+There are four categories of test item qualities that should be considered during the
+creation of test items and assessment tasks. These categories are goal-centered crite-
+ria, learner-centered criteria, context-centered criteria, and assessment-centered cri-
+teria. Each category of quality is described in the following paragraphs.
+Goal-Centered Criteria
+Test items and tasks should be congruent with the termi-
+nal and performance objectives. They should match the behavior, including the ac-
+|
+tion and concepts, prescribed. To match the response required in a test item to the
+;
+behavior specified in the objective, the designer should consider the learning task or
+verb prescribed in the objective. Objectives that ask the student to state or define, per-
+|
+form with guidance, or perform independently will all require a different format for ques-
+tions and responses.
+It is critical that test items measure the exact behavior described in the objective,
+For example, if an objective indicates that a student will be able to match descriptions
+of certain concepts with certain labels, then the test items must include descrip-
+tions of concepts and a set of labels, which the student will be asked to match.
+
+Concepts
+137
+Let’s look at an example. Given a scale marked off in tenths and asked to iden-
+tify designated points on the scale, label the designated points in decimal form in units
+of tenths. Corresponding test items for this objective follow:
+A
+B
+pa
+1.0
+2.0
+1. In tenths of units, what point on the scale is indicated at the letter A?
+2. In tenths of units, what point on the scale is indicated at the letter B?
+You can see in this example that the objective requires the learner to read exact
+points on a scale that is divided into units of one-tenth. The test item provides the
+learner with such a scale and two letters that lie at specified points on the scale, for
+which the learner must indicate the value of each in tenths.
+You will encounter more illustrations similar to this in the Examples, Case Study,
+and Practice sections. It is important to note carefully the behavior described by the
+verb of the objective. If the verb is to match, to list, to select, or to describe, then you
+must provide a test item that allows a student to match, list, select, or describe. The
+objective will determine the nature of the item. You do not arbitrarily decide to use
+a particular item format such as multiple choice. Test and item format will depend
+on the wording of your objectives.
+Test items and tasks should meet the conditions specified in the objective. If a
+special item format, equipment, simulations, or resources are prescribed, they should
+be created for the assessment. An open-book examination differs greatly from an ex-
+amination in which reference material is forbidden. The expected conditions of per-
+formance included in the performance objective serve as a guide to the test-item writer.
+Test items and tasks should provide learners with the opportunity to meet the
+criteria necessary to demonstrate mastery of an objective. One must determine the
+number of items required for judging mastery of each objective assessed and whether
+all the required criteria are included on the checklist or rating scale.
+The performance objective also includes the criteria used to judge mastery of a
+skill. No absolute rule states that performance criteria should or should not be pro-
+vided to learners. Sometimes it is necessary for them to know performance criteria
+and sometimes it is not. Learners usually assume that, in order to receive credit for
+a question, they must answer it correctly.
+Note that an assessment for the terminal objective should also be created.
+Consider how you would respond if someone asked how learners would demonstrate
+that they had achieved your instructional goal. What would you ask learners to do to
+demonstrate that they had reached mastery? The answer should describe an assess-
+ment that requires the learner to use the major steps in the goal successfully. Typically
+there would also be separate assessments for each step in the process to determine,
+as the instruction proceeds, whether learners are mastering each step as it is taught.
+Learner-Centered Criteria
+Test items and assessment tasks must be tailored to the
+characteristics and needs of the learners, including considerations such as learner
+needs, vocabulary and language levels, developmental levels for setting appropriate
+task complexity, motivational and interest levels, experiences and backgrounds, spe-
+cial needs, and freedom from bias (e.g., cultural, racial, gender).
+The vocabulary used in the directions for completing a question and in the ques-
+tion itself should be appropriate for the intended learners. Test items should not be
+written at the vocabulary level of the designer unless that level is the same as that ex-
+pected for the target learners. Learners should not miss questions because of unfa-
+miliar terms. If the definition of certain terms is a prerequisite for performing the skill,
+
+138
+Chapter7 Developing Assessment Instruments
+then such definitions should have been included in the instruction. The omission of
+necessary terms and definitions is a common error.
+Another consideration related to familiarity of contexts and experiences is that
+learners should not miss an item or task because they are asked to perform it in an un-
+familiar context or are using an unfamiliar assessment format. Items made unneces-
+sarily difficult by placing the desired performance in an unfamiliar setting not only
+test the desired behavior but also test additional, unrelated behaviors as well. Though
+this is a common practice, it is an inappropriate item-writing technique. The more
+unfamiliar the examples, question types, response formats, and test-administration pro-
+cedures, the more difficult successful completion of the test becomes. One example of
+this “staged” difficulty is creating problems using contrived, unfamiliar situations. The
+setting of the problem, whether at the beach, the store, school, or office, should be fa-
+miliar to the target group. Learners can better demonstrate skills using a familiar topic
+rather than an unfamiliar one. If an item is made unnecessarily difficult, it may ham-
+per accurate assessment of the behavior in question.
+An exception to this guideline regarding unfamiliar contexts when assessing
+higher-order intellectual skills, some psychomotor skills, and some attitudes applies
+when the successful transfer of newly learned skills into unencountered performance
+contexts is the goal of the instruction. Even in this circumstance, however, the test
+item should be situated in a logical performance context for the new skill, and strate-
+gies for analyzing and adapting to unencountered contexts should be included in the
+instruction.
+Designers must also be sensitive to issues of gender and diversity in creating items
+and tasks. Items that are biased either on the surface or statistically against any par-
+ticular group are not only inappropriate but unethical as well. Finally, designers should
+consider how to aid learners in becoming evaluators of their own work and perfor-
+mances. Self-evaluation and self-refinement are two of the main goals of all instruc-
+tion since they can lead to independent learning.
+Context-Centered Criteria
+In creating test items and assessment tasks, designers
+must consider the eventual performance setting as well as the learning or classroom
+environment. Test items and tasks must be as realistic or authentic to the actual per-
+formance setting as possible. This criterion helps to ensure transfer of the knowledge
+and skills from the learning to the performance environment.
+Feasibility and resources in the learning environment are often a consideration
+as well. Sometimes the learning setting fails to contain the equipment necessary to
+reproduce exact performance conditions. Designers must sometimes be creative in
+their attempts to provide conditions as close to reality as possible. The more realistic
+the testing environment, the more valid the learners’ responses will be. For example,
+if the behavior is to be performed in front of an audience, then an audience should
+be present for the exam.
+Assessment-Centered Criteria
+Learners can be nervous during assessment, and
+well-constructed, professional-looking items and assessment tasks can make the as-
+sessment more palatable to them. Test-writing qualities include correct grammar,
+spelling, and punctuation as well as clearly written and parsimonious directions, re-
+source materials, and questions.
+To help ensure item and task clarity and to minimize test anxiety, learners should
+be given all the necessary information to answer a question before they are asked to
+respond. Ideally, the learners should read a question or directions, mentally formu-
+late the answer, and then either supply the answer or select it from a given set of
+alternatives.
+Items written to “trick” learners often result in testing skills or behaviors not spec-
+ified in the objective. Designers should spend their time constructing good simula-
+tion items rather than inventing tricky questions. If the object is to determine how
+
+Concepts
+139
+well learners can perform a skill, then a series of questions ranging from very easy to
+extremely difficult would provide a better indication of their performance levels than
+one or two tricky questions (e.g., double negatives, misleading information, compound
+questions, incomplete information).
+There are also many rules for formatting each type of objective test item, prod-
+uct and performance directions, and rubric. These rules are most often related to pro-
+ducing the clearest item and assessment tasks possible. Ideally, learners should err
+because they do not possess the skill and not because the test item or assessment is
+convoluted and confusing. Designers who are unfamiliar with formatting rules for
+items and directions should consult criterion-referenced measurement texts that elab-
+orate formatting rules for assessments.
+Mastery Criteria
+In constructing the test, a major question that always arises is, “What is the proper
+number of items needed to determine mastery of an objective?” How many items must
+learners answer correctly to be judged successful on a particular objective? If learn-
+ers answer one item correctly, can you assume they have achieved the objective? Or
+if they miss a single item, are you sure they have not mastered the concept? Perhaps
+if you gave the learners ten items per objective and they answered them all correctly
+or missed them all, you would have more confidence in your assessment. There are
+some practical suggestions that may help you determine how many test items an ob-
+jective will require. If the item or test requires a response format that will enable the
+student to guess the answer correctly, then you may want to include several parallel
+test items for the same objective. If the likelihood of guessing the correct answer is
+slim, however, then you may decide that one or two items are sufficient to determine
+the student’s ability to perform the skill.
+If you examine the question of the number of items in terms of the learning do-
+main of the objective, it is easier to be more specific. To assess intellectual skills it is
+usually necessary to provide three or more opportunities to demonstrate the skill. With
+verbal information, however, only one item is needed to retrieve the specific infor-
+mation from memory. If the information objective covers a wide range of knowledge
+(e.g., identify state capitals), then the designer must select a random sample of the in-
+stances and assume that student performance represents the proportion of the ver-
+bal information objective that has been mastered. In the case of psychomotor skills,
+there also is typically only one way to test the skill, namely, to ask the student to per-
+form the skill for the evaluator. The goal may require the student to perform the skill
+under several different conditions. These should be represented in repeated perfor-
+mances of the psychomotor skill.
+Test Item Format and Performance Objectives
+Another important question to consider is, “What type of test item or assessment task
+will best assess learner performance?” The behavior specified in the objective pro-
+vides clues to the type of item or task that can be used to test the performance. In
+Table 7.1 the column on the far left lists the types of behavior prescribed in the per-
+formance objective. Across the top are the types of test items that can be used to eval-
+uate student performance for each type of behavior. The table includes only
+suggestions. The “sense” of the objective should suggest what type of assessment is
+most appropriate.
+As the chart indicates, certain types of performance can be tested in several dif-
+ferent ways, and some test item formats can assess specified performance better than
+others. For example, if it is important for learners to remember a fact, asking them to
+state that fact is better than requesting reactions to multiple-choice questions. Using
+the objective as a guide, select the type of test item that gives learners the best
+
+140
+Chapter7 Developing Assessment Instruments
+table
+Theat
+Type of Behavior and Related Test Item Types
+Type of Behavior
+Stated in Objective COMPLETION
+ANSWER
+State/Name
+Define
+Identify
+Discriminate
+Select
+Locate
+Evaluate/Judge
+Solve
+Discuss
+Develop
+Construct
+Generate
+Operate/Perform
+Choose (attitude)
+X
+x
+xX
+SHORT
+PS
+PS
+PS
+OD
+OP
+TS
+OO
+OX
+MATCHING
+PS
+PS
+PS
+OPS
+OP
+TS
+OS
+Types of Test Items
+MULTIPLE-
+CHOICE
+PS
+PS
+LPS
+OX
+OPS
+PS
+OS
+ESSAY
+PS
+OM
+LD
+OS
+PRODUCT
+DEVELOP.
+mm
+eX
+LIVE
+PERFORM.
+mS
+|
+OX
+OX
+LS
+OX
+opportunity to demonstrate the performance specified in the objective. There are other
+factors to consider when selecting the best test item format. Each type of test item
+has its strengths and its limitations. To select the best item type from among those
+considered adequate, weigh such factors as the response time required by learners,
+the scoring time required to analyze and judge answers, the testing environment, and
+the probability of guessing the correct answer.
+Certain item formats would be inappropriate even when they speed up the test-
+ing process. It would be inappropriate to use a true/false question to determine
+whether a student can state the correct definition of a term. Given such a choice, the
+student does not state from memory but discriminates between the definition pre-
+sented in the test item and the one learned during instruction. In addition to being
+an inappropriate response format for the behavior specified in the objective, the
+true/false question provides learners with a fifty-fifty chance of guessing the correct
+response.
+Test items can be altered from the “best possible” response format to one that
+will save testing time or scoring time, but the alternate type of question used should
+still provide learners with a reasonable opportunity to demonstrate the behavior pre-
+scribed in the objective. When the instruction is implemented, it is important that in-
+structors be able to use the evaluation procedures. The designer might use one type
+of item during development of the instruction and then offer a wider range of item
+formats when the instruction is ready for widespread use.
+The testing environment is also an important factor in item format selection.
+What equipment and facilities are available for the test situation? Can learners ac-
+tually perform a skill given the conditions specified in an objective? If equipment or
+facilities are not available, can realistic simulations, either paper and pencil or other
+formats, be constructed? If simulations are not possible, will such questions as “List
+the steps you would take to... .” be appropriate or adequate for your situation? The
+farther removed the behavior in the assessment is from the behavior specified in the
+objective, the less accurate is the prediction that learners either can or cannot per-
+form the behavior prescribed. Sometimes the exact performance as described in the
+objective is impossible to assess, and thus other, less desirable ways must be used.
+This will also be an important consideration when the instructional strategy is
+developed.
+
+Concepts
+141
+Objective Tests
+Objective tests include test items that are easy for learners to complete and designers
+to score. The answers are short, they are typically scored as correct or incorrect, and
+judging correctness of an answer is straightforward. Objective formats include com-
+pletion, short answer, true/false, matching, and multiple-choice. Test items that should
+be scored using a checklist or rubric, including essay items, are not considered to be
+objective items, and they are described in the next section on alternative assessments.
+Writing Objective Test Items
+Whether centered on goals, learners, contexts, or as-
+sessments, designers can use all four main criteria in developing effective objective
+test items. These criteria were described in detail previously, and they are presented
+in the rubric at the end of the chapter for your convenience.
+Sequencingltems
+‘There are no hard and fast rules that guide the order of item place-
+ment on a test of intellectual skills or verbal information, but there are suggestions
+that can guide placement. Final decisions are usually based on the specific testing sit-
+uation and the performance to be tested.
+A typical sequencing strategy for designers who need to hand-score constructed
+responses and to analyze responses within objectives is to cluster items for one ob-
+jective together, regardless of item format. The only type of item excepted from this
+strategy is the lengthy essay question. Such questions typically are located at the
+end of a test to aid learners in managing their time during the test. A test organized
+in this fashion is not as attractive as one organized by item format, but it is far more
+functional for both the learner and the instructor. It enables the learner to con-
+centrate on one area of information and skill at a time, and it enables the instruc-
+tor to analyze individual and group performance by objective without first
+reordering the data.
+Writing Directions
+Tests should include clear, concise directions. Beginning a test
+usually causes anxiety among learners, who will be judged according to their perfor-
+mance on the test. There should be no doubt in their minds about what they are to
+do to perform correctly on the test. There are usually introductory directions to an
+entire test and subsection directions when the item format changes.
+Test directions change according to the testing situation but usually include the
+following kinds of information:
+1. The test title suggests the content to be covered rather than simply saying
+Pretest” or “'Test.1)”
+2. A brief statement explains the objectives or performance to be demonstrated and
+the amount of credit that will be given for a partially correct answer.
+. Learners are told whether they should guess if they are unsure of the answer.
+. Instructions specify whether words must be spelled correctly to receive full credit.
+. Learners are told whether they should use their names or simply identify them-
+selves as members of a group.
+6. Time limits, word limits, or space limits are spelled out. In addition, learners
+should be informed whether they need anything special to respond to the test,
+such as number 2 pencils, machine-scorable answer sheets, a special text, or equip-
+ment such as computers, calculators, or maps.
+Ul
+Go
+It is difficult to write clear and concise test directions. What is clear to you may
+be confusing to others. Write and review directions carefully to ensure that learners
+have all the information they need to respond correctly to the test.
+Objective tests are not the only means of assessment. The next section describes
+procedures for developing alternative assessments including live performance, prod-
+uct development, and attitudes.
+
+142.
+Chapter7 Developing Assessment Instruments
+Alternative Assessment Instruments for Performances,
+Products, and Attitudes
+Developing alternative assessment instruments used to measure performance, prod-
+ucts, and attitudes does not involve writing test items per se but instead requires writ-
+ing directions to guide the learners’ activities and constructing a rubric to frame the
+evaluation of the performances, products, or attitudes. Many complex intellectual
+skills have both process and product goals. For example, consider a course in which
+this textbook might be used. The instructional goal could be “Use the instructional
+design process to design, develop, and evaluate one hour of self-instructional materi-
+als.” Students would be required to document each step in the process and produce
+a set of instructional materials. The instructor could assess the process by examining
+the students’ descriptions of their use of the process and their intermediate products
+such as an instructional analysis and performance objectives. A rating scale would
+be used to evaluate each step in the process. A separate scale would be used to eval-
+uate the instruction that is produced.
+Clearly, there are situations in which the process is the major outcome, with lit-
+tle concern for the product in the belief that with repeated use of the process the prod-
+ucts will continue to improve. In other situations, the product or result is all important,
+and the process used by the learner is not critical. As the designer, you must have the
+skills to develop both traditional tests and novel approaches that employ other forms
+of observation and rating-scale types of assessments. In this section, the methods to
+use when developing such instruments are described.
+Writing Directions
+Directions to learners for performances and products should
+clearly describe what is to be done and how, including any special conditions such
+as resources or time limits. In writing your directions, you also need to consider the
+amount of guidance that should be provided. It may be desirable to remind learners
+to perform certain steps and to inform them of the criteria that will be used in eval-
+uating their work. In such instances (e.g., developing a research paper or making a
+speech), examinees can be given a copy of the evaluation checklist or rating scale that
+will be used to judge their work as a part of the directions. In other circumstances
+(e.g., answering an essay question or changing a tire), providing such guidance would
+defeat the purpose of the test. Factors you can use in determining the appropriate
+amount of guidance are the nature of the skill tested, including its complexity, the so-
+phistication level of the target learners, and the natural situations to which learners
+are to transfer the skills as determined in your context analysis.
+Instructions to examinees related to the measurement of attitudes differ from
+those given for measuring performances and products. For accurate evaluation of at-
+titudes, it is important for examinees to feel free to “choose” to behave according to
+their attitudes. Examinees who are aware that they are being observed by a supervi-
+sor or instructor may not exhibit behaviors that reflect their true attitudes. Covertly
+observing employees, however, can be problematic in many work settings. Agreements
+are often made between employees and employers about who can be evaluated, who
+can conduct the evaluation, what can be evaluated, whether the employee is informed
+in advance, and how the data can be used. Even with these understandable limita-
+tions, it is sometimes possible through planning and prior agreements to create a sit-
+uation where reasonable assessment of attitudes can occur.
+Developing the Instrument
+In addition to writing instructions for learners, you
+will need to develop a rubric to guide your evaluation of performances, products, or
+attitudes. There are five steps in developing the instrument:
+1. Identify the elements to be evaluated.
+2. Paraphrase each element.
+
+3. Sequence the elements on the instrument.
+4. Select the type of judgment to be made by the evaluator.
+5. Determine how the instrument will be scored.
+Identify, Paraphrase, and Sequence Elements
+Similar to test items, the elements to
+be judged are taken directly from the behaviors included in the performance objec-
+tives. Recall that categories of elements typically include aspects of the physical form
+of the object or performance, the utility of the product or performance, and the aes-
+thetic qualities of the product or performance. You should ensure that the elements
+selected can actually be observed during the performance or in the product.
+Each element should be paraphrased for inclusion on the instrument. The time
+available for observing and rating, especially for an active performance, is limited, and
+lengthy descriptions such as those included in the objectives will hamper the process.
+Often only one or two words are necessary to communicate the step or facet of a prod-
+uct or performance to the evaluator. In paraphrasing, it is also important to word each
+item such that a Yes response from the evaluator reflects a positive outcome and a No
+response reflects a negative outcome. Consider the following examples for an oral
+speech:
+Incorrect
+Yes
+No
+Correct
+Yes
+No
+1. Maintains eye contact
+2. Pauses with “and, uh”
+3. Loses thought, idea
+1. Maintains eye contact
+2. Avoids “and, uh” pauses
+3. Maintains thought, idea
+In the incorrect example the paraphrased list of behaviors mixes positive and neg-
+ative outcomes that would be very difficult to score. In the correctly paraphrased list,
+items are phrased such that a yes response is a positive judgment and a no response
+is a negative one. This consistency will enable you to sum the Yes ratings to obtain
+an overall score that indicates the quality of the performance or product.
+After elements are paraphrased, they should be sequenced on the instrument. The
+order in which they are included should be congruent with the natural order of events,
+if there is one. For example, an essay or paragraph evaluation checklist would include
+features related to the introduction first, to the supporting ideas second, and to the
+conclusions last. The chronological steps required to change a tire should guide the
+order of steps on the checklist. The most efficient order for bank tellers’ behaviors
+would undoubtedly be greeting the customer, conducting the business, and conclud-
+ing the transaction. In general, the goal analysis sequence is useful for suggesting the
+sequence of elements.
+Developing the Response Format
+‘The fourth step in developing an instrument to
+measure performances, products, or attitudes is to determine how the evaluator will
+make and record the judgments. There are at least three evaluator response formats
+including a checklist (e.g., yes or no); a rating scale that requires levels of quality dif-
+ferentiation (e.g., poor, adequate, and good); a frequency count of the occurrence of
+each element considered; or some combination of these formats. The best evaluator
+response mode depends on several factors including the following: (1) the nature and
+complexity of the elements observed; (2) the time available for observing, making the
+judgment, and recording the judgment; (3) the accuracy or consistency with which
+the evaluator can make the judgments; and (4) the quality of feedback to be provided
+to the examinee.
+Checklist. The most basic of the three judgment formats is the checklist. If you
+choose the checklist, you can easily complete your instrument by including two
+columns beside each of the paraphrased, sequenced elements to be observed, a Yes
+Concepts
+143
+
+144
+Chapter7 Developing Assessment Instruments
+column to indicate that each element was present and a No column to indicate either
+the absence or inadequacy of an element. Benefits of the checklist include the num-
+ber of different elements that can be observed in a given amount of time, the speed
+with which it can be completed by the evaluator, the consistency or reliability with
+which judgments can be made, and the ease with which an overall performance score
+can be obtained. One limitation of the checklist is the absence of information pro-
+vided to examinees about why a No judgment was assigned.
+Rating Scale. A checklist can be converted to a rating scale by expanding the
+number of quality level judgments for each element where quality differentiation is
+possible. Instead of using two columns for rating an element, at least three are used.
+These three columns can include either not present (0), present (1), and good (2), or
+poor (1), adequate (2), and good (3). Including either a (0) or (1) as the lowest rat-
+ing depends on whether the element judged can be completely missing from a prod-
+uct or a performance. For example, some level of eye contact will be present in an oral
+report, and the lowest rating should be a 1. A paragraph, however, may have no con-
+cluding sentence at all; thus a score of 0 would be most appropriate in this instance.
+The particular ratings selected depend on the nature of the element to be judged.
+Similar to checklists, rating scales have both positive and negative features. On
+the positive side, they enable analytical evaluation of the subcomponents of a per-
+formance or product, and they provide better feedback to the examinee about the qual-
+ity of a performance than can be provided through a checklist. On the negative side,
+they require more time to use because finer distinctions must
+be made about the qual-
+ity of each element evaluated. They also can yield less reliable scores than checklists,
+especially when more quality levels are included than can be differentiated in the time
+available or than can be consistently rated. Imagine a rating scale that contains ten
+different quality levels on each element scale. What precisely are the differences be-
+tween a rating of 3 and 4 and a rating of 6 and 7? Too much latitude in making the
+evaluations will lead to inconsistencies both within and across evaluators.
+Two strategies for developing scales can help ensure more reliable ratings. The
+first is to provide a clear verbal description of each quality level. Instead of simply us-
+ing number categories and general terms such as (1) inadequate, (2) adequate, and
+(3) good, you should use more exact verbal descriptors that represent specific crite-
+ria for each quality level. Consider the following example related to topic sentences
+in a paragraph.
+General
+Missing
+Poor
+Adequate
+Good
+i Vopic'sentence =.
+0
+1
+2
+3
+Improved
+Correct
+Too broad/
+Correct
+specificity and
+Missing
+specific
+specificity
+interest value
+1. Topic sentences
+-.
+0
+1
+2
+3
+Both response scales have four decision levels. The first example contains verbal
+descriptors for each rating, but the question of what constitutes a poor, adequate, and
+good topic sentence remains unclear. In the improved response format, the criterion
+for selecting each rating is more clearly defined. The more specific you can be in nam-
+ing the criterion that corresponds to each quality level, the more reliable you can be
+in quantifying the quality of the element judged.
+
+The second strategy you can use for developing scales is to limit the number of
+quality levels included in each scale. There is no rule stating that all elements judged
+should have the same number of quality levels, say a four- or five-point scale. The num-
+ber of levels included should be determined by the complexity of the element judged
+and the time available for judging it. Consider the following two elements from a para-
+graph example.
+Yes
+No
+1. Indented
+ae.
+1. Indented
+0
+1
+2:
+2. Topic sentence
+=
+bbs
+2. Topic sentence
+0
+1
+2
+In the checklist on the left, the elements could each reliably be judged using this list.
+Considering the rating scales on the right, you can see an immediate problem.
+Indenting a paragraph and writing a topic sentence differ drastically in skill com-
+plexity. Imagine trying to differentiate consistently four different levels of how well
+a paragraph is indented! Yet, as indicated in the preceding example, four different lev-
+els of the quality of a topic sentence would be reasonable.
+A good rule for determining the size of the scale for each element is to ensure
+that each number or level included corresponds to a specific criterion for making the
+judgment. When you exhaust the criteria, you have all the levels that you can con-
+sistently judge.
+Frequency Count. A frequency count is needed when an element to be observed,
+whether positive or negative, can be repeated several times by the examinee during
+the performance or in the product. For example, in a product such as a written re-
+port, the same type of outstanding feature or error can occur several times. During a
+performance such as a tennis match, the service is repeated many times, sometimes
+effectively and sometimes not. In rating behaviors such as those exhibited by bank
+tellers, the teller can be observed during transactions with many different customers
+and on different days. The instances of positive and negative behaviors exhibited by
+the teller should be tallied across customers and days.
+A frequency count instrument can be created by simply providing adequate space
+beside each element in order to tally the number of instances that occur. Similar to
+the checklist, the most difficult part of constructing a frequency count instrument is
+in identifying and sequencing the elements to be observed.
+Scoring Procedure
+‘The final activity in creating an instrument to measure products,
+performances, and attitudes is to determine how the instrument will be scored. Just
+as with a paper and pencil test, you will undoubtedly need objective-level scores as
+well as overall performance scores. The checklist is the easiest of the three instrument
+formats to score. Yes responses for all elements related to one objective can be summed
+to obtain an objective-level score, and Yes responses can be summed across the total
+instrument to obtain an overall rating for the examinee on the goal.
+Objective-level scores can be obtained from a rating scale by adding together the
+numbers assigned for each element rated within an objective. A score indicating the
+examinee’s overall performance on the goals can be obtained by summing the indi-
+vidual ratings across all elements included in the instrument.
+Unlike objective tests, checklists, and rating scales, determining an appropriate
+scoring procedure for a frequency count instrument can be challenging. The best
+procedure to use must be determined on a situation-specific basis, and it depends on
+the nature of the skills or attitudes measured and on the setting. For example, when
+Concepts
+145
+
+146
+Chapter 7 Developing Assessment Instruments
+rating the interactive performance of classroom teachers or sales personnel, some
+instances of the behaviors you want to observe will occur during the evaluation,
+whereas others will not. In such cases you must consider whether a lack of occur-
+rence is a negative or neutral outcome. In another situation such as tennis, you will
+have many opportunities to observe an element such as the service and to readily
+count the number of strategically placed first serves, foot faults, or let serves. It is
+quite easy to tally the total number of serves made by a player and to calculate the
+proportion of overall serves that were strategically placed first serves, foot faults, let
+services, and so forth. Yet, once these calculations are made, you must still decide
+how to combine this information to create a score on the instructional goal related
+to serving a tennis ball.
+Regardless of how you decide to score a frequency count instrument, it is im-
+portant that you consider during the developmental process how it will be done and
+compare the consequences of scoring it one way versus an alternative way. The man-
+ner in which you need to score an instrument may require modifications to the list
+of elements you wish to observe; therefore, scoring procedures should be planned prior
+to beginning to rate learner performances. When no feasible scoring procedure can
+be found for a frequency count instrument, you might reconsider using either a check-
+list, a rating scale, or a combination format instead.
+All the suggestions included in this discussion should be helpful in the develop-
+ment of criterion-referenced tests. If you are an inexperienced test writer, you may
+wish to consult additional references on test construction. Several references on test-
+ing techniques are included at the end of this chapter.
+Portfolio Assessments
+.
+Portfolios are collections of criterion-referenced assessments that illustrate learners’
+work. These assessments might include objective-style tests that demonstrate progress
+from the pretest to the posttest, products that learners developed during instruction,
+or live performances. Portfolios might also include assessments of learners’ attitudes
+about the domain studied or the instruction.
+Portfolio assessment is defined as the process of meta-evaluating the collection of
+work samples for observable change or development. Objective tests are assessed for
+learner change or growth from pretests through posttests, and products and perfor-
+mances are tracked and compared for evidence of learner progress. There are at least
+five criteria for designing quality portfolio assessments:
+1. The instructional goals and objectives included in portfolio assessment should
+be very important and warrant the increased time required for this assessment
+format.
+2. The work samples must be anchored to specific instructional goals and perfor-
+mance objectives.
+3. The work samples should be the criterion-referenced assessments that are col-
+lected during the process of instruction.
+4, The assessments are the regular pretests and posttests, regardless of test format,
+and typically no special tests are created for portfolio assessment.
+5. Each regular assessment is accompanied by its rubric with a student’s responses
+evaluated and scored, indicating the strengths and problems within a performance.
+With the set of work samples collected and sequenced, the evaluator is ready to be-
+gin the process of assessing growth, which is often accomplished at two levels. The
+first level, learner self-assessment, is one of the tenets of the learner-centered assess-
+ment movement. Learners examine their own materials, including test scores, prod-
+ucts, performances, and scored rubrics, and they record their judgments about the
+strengths and problems in the materials. They also describe what they might do to
+improve the materials. Instructors then examine the materials set, without first
+
+Concepts
+147
+examining the evaluations by the learner, and record their judgments. Following the
+completion of the instructor’s evaluation, the instructor and the learner compare their
+evaluations, discussing any discrepancies between the two evaluations. As a result of
+this interview, they plan together next steps the learner should undertake to improve
+the quality of his or her work.
+Portfolio assessment is not appropriate for all instruction since it is very time con-
+suming and expensive. The instruction would need to span time so that the learner
+has time to develop and refine skills. The instruction should also yield the required
+products or performances for the assessment.
+A course in instructional design would be an appropriate situation for portfolio
+assessment since many products are developed and refined over a span of several
+months. The products created by the learner include an instructional goal, an in-
+structional analysis, an analysis of learners and contexts, performance objectives, as-
+sessment instruments and procedures, an instructional strategy, a set of instructional
+materials, often a formative evaluation of the materials, and a description of the
+strengths in the instruction as well as refinement prescriptions for identified prob-
+lems. During the design and development process, a rubric would be used to score
+each element in the process. At the conclusion of the course, a meta-evaluation of all
+the materials and initial rubrics would be undertaken. This is often the point where
+learners say, “If only I knew then what I know now.”
+Congruence in the Design Process
+In the systems approach to instructional design, the output from one step is the in-
+put to the next. Therefore, it is important to stop periodically to determine whether
+products being created are consistent from step to step in the process.
+At this point in the design process, the goal has been analyzed, subordinate skills
+identified, learners and contexts analyzed, objectives written, and assessments de-
+veloped. It is imperative that the skills, objectives, and assessments all refer to the same
+skills, so careful review is required in order to ensure this congruence.
+Materials for Evaluating the Design
+You will need all the materials produced thus
+far to complete the design evaluation, including the instructional analysis diagram,
+performance objectives, summaries of learner characteristics as well as performance
+and learning contexts, performance objectives, and assessments. Recall that there are
+four main categories of criteria to be considered for evaluating your overall design to
+this point—goal, learner, context, and assessment criteria. These criteria are woven
+through the evaluation of your design.
+Procedures for Evaluating the Design
+Using these main criteria, there are five steps
+in evaluating the design:
+1. Organize and present the materials to illuminate their relationships.
+2. Judge the congruence between the information and skills in instructional goal
+analysis and the materials created.
+3. Judge the congruence between the materials and the characteristics of the target
+learners.
+4. Judge the congruence between the performance and learning contexts and the
+materials.
+5. Judge the clarity of all the materials.
+Organization. How can you best organize and present your materials to evalu-
+ate them at this point in the instructional design process? Each component builds on
+the product from the previous one; therefore, the materials should be presented in a
+way that enables comparison among the various components of your design. The de-
+signer should be able to see at a glance whether the components are parallel, which
+
+148
+Chapter7 Developing Assessment Instruments
+table
+ToS.
+Structure of the Design Evaluation Chart
+Subskill
+Performance Objective
+Sample Assessment
+1
+Objective 1
+Test item
+2
+Objective 2
+Test item
+3
+Objective 3
+Test item
+Instructional Goal
+Terminal Objective
+Test item
+can be achieved by organizing the materials such that related components are together.
+Consider the structure in Table 7.2. The first column is a list of the subskills from the
+instructional goal analysis, the second column includes performance objectives for
+each skill, and the third column shows test items for each objective. The last line
+should contain the instructional goal, the terminal objective, and the test item(s) for
+the terminal objective. Using such a table, the evaluator can, at a glance, determine
+whether the materials are congruent. Table 7.3 includes an example of the type of
+material that would be listed in each section of Table 7.2.
+The sequence of subskills presented on your chart is important. If you place them
+in the order you believe they should be taught, then you will be able to receive addi-
+tional feedback from a reviewer concerning the logic you have used for sequencing
+skills and presenting instruction. This additional feedback may save steps in rewrit-
+ing or reorganizing your materials at a later point. The topic of sequencing skills will
+be addressed in greater detail in the next chapter.
+You should have other documents available for evaluators to use with your de-
+sign evaluation table. These include the instructional analysis diagram, the table of
+target learner characteristics, and the table describing the performance and learning
+contexts. All items in the design table should be keyed to the numbering of the sub-
+skills in the analysis diagram. This complete set of materials represents your in-
+structional design to this point.
+Congruence. The second step requires using the goal-centered criteria to judge
+the congruence among your materials. The congruence among the subordinate skill
+in the goal framework, its intended performance objective (conditions, behavior, and
+content), and the intended test items is critically important to the quality of your
+materials.
+A recommended procedure to follow for this part of the analysis is to compare
+the (1) subordinate skills in instructional goal analysis with the subordinate skills
+listed in the design evaluation table, (2) subordinate skills in the table with the per-
+formance objectives in the table, and (3) performance objectives (conditions, perfor-
+mance, and criteria) with the test items prescribed in the table.
+table
+va. 3
+Example of a Design Evaluation Chart
+Performance Objective
+Test Item(s)
+1. Write the formula
+1. From memory, correctly
+1. In the space provided be-
+for converting
+write the formula for con-
+low, write the formula used
+yards to meters.
+verting yards to meters.
+to convert yards to meters.
+2. Convert measures
+2. Given different lengths
+2. 5yds'
+=
+meters
+in yards to compa-
+in yards, convert the
+7.5 yds =
+meters
+rable meters.
+yards to meters, correct
+15 yds =
+meters
+to one decimal place.

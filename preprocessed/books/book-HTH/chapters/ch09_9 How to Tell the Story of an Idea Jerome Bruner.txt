@@ -1,0 +1,397 @@
+9    How to Tell the Story of an Idea
+93
+DOI: 10.4324/9781003228165-11
+JEROME BRUNER ON REPRESENTING KNOWLEDGE
+HOW TO TELL THE STORY
+OF AN IDEA
+9
+Beschränkung zeigt
+sich erst der Meister
+Only in limitation
+does the master
+show himself
+
+94
+9
+2
+Curriculum Development/Instructional Design
+HOW TO TELL THE STORY
+OF AN IDEA
+BOOK
+Toward a theory of instruction
+1
+QUOTE
+“Any idea or problem or body of knowledge can be presented in a
+form simple enough so that any particular learner can understand
+it in a recognizable form.” 
+2
+Why You Should Read This Book
+Whenever a movie deals with cognitively complex subject matter,
+filmmakers find themselves in a difficult bind. They want to do justice
+to the source material but whenever the main aim is to engage and
+entertain they can’t saturate the viewer with overly dense content. For
+instance, how would you capture the sophistication of John Nash’s
+ideas on game theory in the movie A Beautiful Mind without losing the
+attention of an audience who on the whole are unlikely to understand
+advanced mathematics?
+Filmmakers address this as a question of representation, employing a
+host of visual and storytelling techniques to convey (or at least suggest)
+that complexity. In A Beautiful Mind, Nash’s ideas are variously presented
+through analogy – such as the famous scene when Nash and his two
+friends use an aspect of game theory to decide which of three girls each
+should ask out in a bar – as well as through the visual expression of
+mathematical symbols in those scenes where Nash is seen writing out
+equations on the windows of his study.
+It can be easy to sneer at Hollywood depictions of such content as
+either dumbing down or misrepresenting the original ideas entirely.
+After all, that bar scene has been criticised by mathematicians for its
+theoretical inaccuracies, and seeing Russell Crowe write equations on a
+1
+TOWARD A THEORY OF INSTRUCTION BY JEROME S. BRUNER, CAMBRIDGE, MASS.: THE BELKNAP
+PRESS OF HARVARD UNIVERSITY PRESS, COPYRIGHT © 1966 BY THE PRESIDENT AND FELLOWS OF
+HARVARD COLLEGE. USED BY PERMISSION. ALL RIGHTS RESERVED.
+2
+IBID., P. 44.
+
+95
+9    How to Tell the Story of an Idea
+window doesn’t actually tell us anything about Nash’s theories unless we
+understand those theories to begin with. Nevertheless, there are aspects
+to the challenge of representation in storytelling that hold true with what
+we know about teaching.
+Whenever we plan to teach, the question of how to represent an idea or
+set of ideas should be central to our thinking. This is because knowledge
+can’t be conveyed in its fullest and rawest form at first blush, especially if
+learners are to stand a chance of understanding, retaining, retrieving, and
+using it effectively. Because of this, teachers can and should represent
+ideas in ways conducive with durable learning, while accurately
+conveying the necessary features of the content to be learned.
+Unlike many Hollywood movies, teachers cannot use poetic license to
+gloss over the important details of knowledge. However, like any gifted
+storyteller, it turns out there are ways for teachers to present information
+that will make it memorable and maintain its essential qualities.
+Addressing this question of how best to render information with learning
+in mind is a central concern of Jerome S. Bruner’s seminal work, Towards
+a Theory of Instruction (1966).
+Abstract of the Book
+Jerome Bruner presents a distillation of half a decade’s research and
+reflection. His theme is dual: how children learn, and how they can best
+be helped to learn – how they can be brought to the fullest realisation of
+their capacities.
+At the conceptual core of the book is an illuminating examination
+of how mental growth proceeds, and of the ways in which teaching can
+profitably adapt itself to that progression and can also help it along.
+Closely related to this is Mr. Bruner’s “evolutionary instrumentalism”,
+his conception of instruction as the means of transmitting the tools and
+skills of a culture, the acquired characteristics that express and amplify
+man’s [sic] powers – especially the crucial symbolic tools of language,
+number, and logic. Revealing insights are given into the manner in which
+language functions as an instrument of thought.
+The Book
+Teaching as Telling the Story of an Idea
+Bruner’s theories on instruction evoke natural comparisons to
+storytelling because both are concerned with representational structure.
+For Bruner, “Any idea or problem or body of knowledge can be presented
+in a form simple enough so that any particular learner can understand
+it in a recognizable form” (p. 44). This is a refreshing way to take on
+Representational
+structure
+
+96
+2
+Curriculum Development/Instructional Design
+complexity in that it doesn’t rely on surface notions of what students are
+“ready for” or “capable of” learning. The onus, rightly so, is on whether
+information is organised in such a way that it is ready to be learned – and
+that’s the job of the teacher.
+In exploring how ideas can be made ready for learning, Bruner lays out
+three structural characteristics of knowledge, each of which can affect
+the ability of any learner to master it: Mode of Representation, Economy,
+and Power.
+Mode of Representation
+For Bruner, the form an idea takes is the first significant factor to bear in
+mind when considering how to present it for learning. In much the same
+way we might break down the formal means of delivering a good story, he
+posits that any item of knowledge can be represented by a set of:
+1. Actions appropriate for achieving a set result (enactive representation).
+2. Summary images or graphics that stand for a concept without defin­
+ing it fully (iconic representation).
+3. Symbolic or logical propositions drawn from a symbolic system gov­
+erned by rules for forming and transforming propositions (symbolic
+representation).
+To illustrate each, Bruner provides the analogy of a playground see-
+saw. He talks us through how even a young child sitting on one side
+Mode of
+Representation
+Enactive
+Symbolic
+Iconic
+m1
+m2
+r1
+r2
+w1
+w1
+Fp
+FIGURE 9.1 
+BRUNER’S THREE
+FORMS OF
+REPRESENTATION.
+
+97
+9    How to Tell the Story of an Idea
+of a see-saw can intuitively ascertain that moving further out from
+the centre will increase the chances of that side going down (enactive
+representation); an older child would be able to represent this same
+phenomenon by drawing what that looks like or describing it in words
+(iconic representation); and, finally, that the nuanced specificity of a
+see-saw’s movement “can be even better described mathematically
+through reference to Newton’s Law of Moments in inertial physics” (p. 45)
+(symbolic representation).
+As you can see from Bruner’s example, the essential content being
+presented in each case is the same (placing weight further to the edge of a
+fulcrum increases the likelihood of that side going down) but the mode of
+representation in which that essential point is conveyed differs across the
+three. Understanding why each is important and applying that to a model
+for teaching is something we will return to later.
+Economy
+In an early nod to what we now refer to as cognitive load theory, Bruner
+defines “economy” when representing any domain of knowledge as
+“the amount of information that must be held in mind and processed to
+achieve comprehension” (p. 45). In much the same way as the storyteller
+who hopes to keep their audience informed but not overwhelmed,
+teachers must also find the “Goldilocks Zone“ between too much
+information to cope and not enough to matter. In addressing this tension,
+Bruner helps us see that “too much vs. not enough” might in fact be a
+false choice in the first place. Instead, applying a lens of economy to
+our representation of knowledge means we can translate knowledge
+into ever-more compact and palatable forms. Once again, Bruner offers
+elegant examples to convey what he means (thus illustrating his point).
+His first representation comes from mathematics when he argues
+that, “It is more economical to summarise the characteristics of free-
+falling bodies by the formula S=1/2 gt2 than to put a series of numbers
+into tabular form summarizing a vast set of observations made on
+different bodies dropped different distances in different gravitational
+fields” (p. 46). The second, drawn from literacy, posits that even though
+the sentence, “This is the squirrel that the dog that the girl that the man
+loved fed chased” holds exactly the same meaning as, “This is the man
+that loved the girl that fed the dog that chased the squirrel” it is the
+economy of meaning found in the latter sentence that allows it to be more
+efficiently and effectively processed by the reader. Bruner refers to the
+first type of representation as “requiring carriage of much information”
+whereas the second is reliant on “a pay-as-you-go type of information
+processing” (p. 46).
+Economy of
+representation
+Goldilocks Zone
+Too much
+information v. not
+enough
+Economical
+representations of
+knowledge
+
+98
+2
+Curriculum Development/Instructional Design
+You may already be starting to notice that Bruner’s theories on
+how to present knowledge don’t stand alone. For instance, the above
+equation on falling bodies relies on symbolic representation to make
+it more economical. There’s a telling and somewhat ironic lesson
+for teachers here: even though the modes of representation begin
+with more simplistic renderings of ideas and move to seemingly
+more complex ones, the closer you can get learners to understanding
+and utilising those more advanced modes, the easier it will in fact
+become for them to represent and make sense of new information
+themselves.
+This relationship between representation and economy offers a
+hugely generative challenge that can be laid down to learners and
+inform their approach to complexity: the more you know, the more
+elegantly you’ll be able to represent what you know. This has been
+expressed in more ways than we can count by thinkers down the years
+but perhaps Goethe said it best with, “Beschränkung zeigt sich erst
+der Meister” or “Only in limitation does the master show himself”
+(Esterhammer, 2002).
+Power
+Bruner’s definition of “power” as a characteristic of knowledge is
+perhaps the most abstract of the three and is tied up in ideas similar
+to those espoused by Goethe above. Bruner presents “power” in the
+representation of an idea is “its capacity, in the hands of the learner, to
+connect matters that, on the surface, seem quite separate” (p. 48). This is
+similar to what Chi et al. (1981) were talking about with respect to novices
+and experts which we discussed in Chapter 1 of HLH.
+In short, Bruner suggests that power equates to straightforward
+usefulness. That is to say, knowledge that is in some way useful to the
+learner (because aspects of it can be transferred and applied to other
+contexts), and knowledge that is useful to the process of learning itself
+(because the learner comes to know more about how knowledge is
+constructed and how learning happens).
+As before, Bruner points out the interconnectedness between power
+and economy, even though the two are theoretically independent. He
+offers that, “It is clear that a structure may be economical but powerless.
+But it is rare for a powerful structuring technique in any field to be
+uneconomical”. For Bruner, there exists a version of knowledge that is
+powerful precisely because it is economical, even elegant. He suggests
+that this could explain, “the faith shared by many scientists that nature is
+simple” and that “perhaps it is only when nature can be made reasonably
+simple that it can be understood” (p. 48).
+Power of
+representation
+
+99
+9    How to Tell the Story of an Idea
+This is a profound realisation with significant implications for our
+approach as teachers to the representation of knowledge. All-too-often
+in teaching, simplicity is seen as a necessary evil. Just like the Hollywood
+movie that dumbs down the source material in exchange for keeping
+the audience entertained, the price we feel we must pay whenever we
+teach something is to strip it of the things that make it rich, just so it can
+be understood. Bruner reminds us that the richness and simplicity of
+knowledge can co-exist and, moreover, that the richness of knowledge
+is best expressed as simplicity itself. That beauty in simplicity, for Bruner,
+is where the power of knowledge lies; and conveying the beauty and
+simplicity of elegant ideas is something to which all teachers should
+rightly aspire.
+From Structure to Sequence – Building the Foundations of
+Knowledge
+One caveat we might put on the above articulation of how knowledge
+ought to be structured relates to its sequencing. Even though there’s
+an elegance to understanding something well enough to render it in
+beautiful simplicity, that doesn’t mean one can necessarily head straight
+to that end point without stopping at any stations along the way. Indeed,
+we’ve already seen how simplicity is often a marker of mastery so we
+cannot assume that such elegant representations of knowledge are ready
+for most learners to pick up straight away.
+Bruner himself states that, “If it is true that the usual course of
+intellectual development moves from enactive through iconic to
+symbolic representation of the world, it is likely that an optimum
+sequence will progress in the same direction” and even when he does
+acknowledge that, “when the learner has a well-developed symbolic
+system, it may be possible to by-pass the first two stages” (p. 49) he adds
+that the learner would likely do so at their own risk.
+So, why does the sequence in which we present information matter
+just as much as the mode it takes, or the economy and power bound
+up within it? To answer this question, we can return to Bruner’s ideas
+on modes of representation, to three important ideas observed in the
+difference between the modes, and to the significant implications all that
+has for teaching:
+1. Appreciating the difference between representational modes allows
+us as teachers to structure the presentation of content in ways that
+mean learners will be more likely to understand it well. This is why
+an elementary mathematics textbook would rely on the diagram of a
+see-saw whereas a graduate-level mathematics textbook would more
+likely opt for algebraic representations of Newton’s Law.
+The power of
+simplicity in teaching
+From structure to
+sequence
+Order matters when
+sharing knowledge
+
+100
+2
+Curriculum Development/Instructional Design
+2. Since each mode offers a more sophisticated picture of a given idea
+than the previous representation, we as teachers can acknowledge
+that the more a learner comes to know, the more they can do with
+what they know. This is why an advanced mathematician would be
+able to tell us more about the nuances of how a see-saw operates
+than a four-year-old child – and why they would use the language of
+mathematics to do so.
+3. Presenting this continuum of sophistication and an idea of how
+learners move along it, Bruner demonstrates something wonder­
+ful through his observations of learners coming to terms with new
+ideas. He shows us how, even when learners move from concrete
+simplicity to more abstract and nuanced symbolic representations
+of knowledge – they still return to and rely on those original, simpler
+representations whenever they encounter that knowledge in new and
+different forms. In other words, even when a mathematician encoun­
+ters and understands a symbolic, purely mathematical representation
+of how a see-saw works, they almost certainly still rely on some iconic
+(the image of a see-saw) or enactive (the experience of being on a see-
+saw) mode of representation to help them as they make sense of it in
+those abstract, algebraic terms.
+Conclusions
+This last point offered here by Bruner is particularly profound since
+it shows teachers that the structuring and sequencing of knowledge
+isn’t just about simple scaffolding, or offering information to learners
+in ways that meet their immediate needs. It can also serve as a
+representation of how knowledge itself gets built and, as such, how
+even the seemingly simple foundations of that knowledge come to
+be relied upon whenever we recall and apply it to a new situation.
+As Bruner puts it, “While, once abstraction is achieved, the learner
+becomes free in a certain measure of things, he nonetheless continues
+to rely upon the stock of imagery that permits him to work . . . [through]
+means of exploring problems and relating them to problems already
+mastered” (p. 68).
+In this sense, Bruner’s work addresses a long-held misunderstanding
+about the nature and role of constructivism in education – namely
+that it is a pedagogical theory stating learners learn best when they
+actively engage in building their own knowledge and understanding.
+An understanding of Bruner instead positions constructivism as much
+closer to a theory of the mind, explaining how we build knowledge
+through the construction of ever-more nuanced representational models
+(Kirschner et al., 2006). Knowing this becomes useful for teachers and
+
+101
+9    How to Tell the Story of an Idea
+their practice, not because it urges us towards “discovery learning” but
+because it instead tells us how the structure of knowledge, and the forms
+in which we represent it, have hugely significant implications for how it
+is learned.
+Takeaways
+
+Q Any idea or problem or body of knowledge can be presented in a form
+simple enough so that any particular learner can understand it in a
+recognisable form.
+
+Q Knowledge can be rendered more or less recognisable and
+understandable by teachers when they consider its mode of
+representation, its economy and its power.
+
+Q Within “modes of representation”, there are ways to structure and
+sequence knowledge for student learning, namely moving from
+enactive, to iconic, and then symbolic representations of ideas.
+
+Q Even when learners become more advanced and begin to see
+knowledge in ever-more abstracted and symbolic ways – they still tend
+to ground this complexity in the foundational understanding they
+acquired from the earlier, enactive stage.
+
+Q Based on the above, ask not whether the learner is ready to understand
+a piece of knowledge; ask whether a piece of knowledge is ready to be
+understood by the learner.
+References
+BRUNER, J. (1966). TOWARD A THEORY OF INSTRUCTION. HARVARD UNIVERSITY PRESS.
+CHI, M., FELTOVICH, P. J., & GLASER, R. (1981). CATEGORIZATION AND REPRESENTATION OF
+PHYSICS PROBLEMS BY EXPERTS AND NOVICES. COGNITIVE SCIENCE, 5, 121–152.
+ESTERHAMMER, A. (2002). ROMANTIC POETRY. JOHN BENJAMINS PUBL. CO.
+KIRSCHNER, P. A., SWELLER, J., & CLARK, R. E. (2006). WHY MINIMAL GUIDANCE DURING
+INSTRUCTION DOES NOT WORK: AN ANALYSIS OF THE FAILURE OF CONSTRUCTIVIST, DISCOVERY,
+PROBLEM-BASED, EXPERIENTIAL, AND INQUIRY-BASED TEACHING. EDUCATIONAL PSYCHOLOGIST,
+41(2), 75–86.
+Suggested Readings and Links
+BRUNER, J. S. (1977). THE PROCESS OF EDUCATION. HARVARD UNIVERSITY
+PRESS.
+BRUNER, J. S., GOODNOW, J. J., & AUSTIN, G. A. (1956). A STUDY OF
+THINKING. WILEY.
+AVAILABLE VIA HTTPS://TINYURL.COM/R5SACUD4
+BRUNER, J. S. (1964). THE COURSE OF COGNITIVE GROWTH. AMERICAN
+PSYCHOLOGIST, 19, 1, 1–15.
+AVAILABLE VIA WWW.UKY.EDU/~GMSWAN3/544/BRUNER_1964_COCG.PDF
+
+102
+2
+Curriculum Development/Instructional Design
+VIDEOS
+IN THIS VIDEO,
+JEROME BRUNER TALKS ABOUT HOW TEACHING
+INFLUENCES LEARNING AND WHAT IT MEANS TO GO BEYOND THE
+INFORMATION GIVEN.
+AVAILABLE VIA WWW.YOUTUBE.COM/WATCH?V=ALJVAUXQHDS
+WEBSITES
+TEACHING WORKS:
+A COLLECTION OF RESOURCES AND VIDEOS THE
+HIGH-LEVERAGE PRACTICE “EXPLAINING AND MODELLING CONTENT”, WITH
+AN EMPHASIS ON REPRESENTATIONAL MODELS.
+AVAILABLE VIA HTTPS://TINYURL.COM/HMB8ETBK
