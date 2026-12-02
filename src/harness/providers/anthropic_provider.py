@@ -15,9 +15,9 @@ class AnthropicProvider(LLMProvider):
 
     provider_name = "anthropic"
 
-    def __init__(self, *, api_key: str, max_tokens: int = 2048) -> None:
+    def __init__(self, *, api_key: str, max_tokens: int = 2048, base_url: str | None = None) -> None:
         self.max_tokens = max_tokens
-        self._client = AsyncAnthropic(api_key=api_key)
+        self._client = AsyncAnthropic(api_key=api_key, base_url=base_url)
 
     async def stream(
         self,

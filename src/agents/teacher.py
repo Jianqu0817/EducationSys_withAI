@@ -3,11 +3,14 @@
 from __future__ import annotations
 
 from pathlib import Path
-from typing import Any
+from typing import TYPE_CHECKING, Any
 
 from ..harness.models.ui_events import StageDirectivePayload, WhiteboardPatchPayload
 from ..harness.providers.base import ToolDefinition
 from ._prompts import load_skill_prompt
+
+if TYPE_CHECKING:
+    from ..grounding.document_store import GroundingService
 
 
 def _direct_stage_parameters() -> dict[str, Any]:
@@ -16,6 +19,15 @@ def _direct_stage_parameters() -> dict[str, Any]:
     del properties["pointer"]
     pointer_properties = schema.pop("$defs")["PointerTarget"]["properties"]
     properties.update({f"pointer_{name}": options for name, options in pointer_properties.items()})
+    return schema
+
+
+def _whiteboard_tool_parameters() -> dict[str, Any]:
+    schema = WhiteboardPatchPayload.model_json_schema()
+    block_properties = schema["$defs"]["BoardBlock"]["properties"]
+    block_properties["kind"]["enum"].remove("pdf_figure")
+    data = block_properties["data"]
+    data["description"] = data["description"].split(" pdf_figure:", 1)[0]
     return schema
 
 
@@ -50,17 +62,19 @@ TEACHER_TOOLS: list[ToolDefinition] = [
     ToolDefinition(
         name="patch_whiteboard",
         description=(
-            "Append legacy concept nodes/edges or manage pages and blocks. For upsert_block, supply a block "
-            "with a stable element_id; use SVG data-board-id for pointer targets inside its drawing. "
-            "After opening another page, specify its page_id on subsequent patches."
+            "Append concept nodes/edges or manage pages and blocks. Pass objects and arrays as JSON values, "
+            "not quoted JSON. Use a stable element_id and specify page_id after opening a new page. "
+            "For a PDF crop, use blackboard_put_figure instead. "
+            'Example: {"action":"upsert_block","block":{"element_id":"formula","kind":"markdown_math","data":{"markdown":"$x^2$"}}}'
         ),
-        parameters=WhiteboardPatchPayload.model_json_schema(),
+        parameters=_whiteboard_tool_parameters(),
     ),
     ToolDefinition(
         name="direct_stage",
         description=(
-            "Set the teacher's emotion and pose for a teaching beat. Optionally point at an existing "
-            "board block or SVG submodule; write the target to the board first. This never advances the lesson."
+            "Set the teacher's emotion and pose without advancing the lesson. Point only at an existing block "
+            "or SVG data-board-id on the current page; omit pointer fields when not pointing. "
+            'Example: {"emotion":"focused","pose":"point","pointer_target_id":"formula","beat_index":1}'
         ),
         parameters=_direct_stage_parameters(),
     ),
@@ -107,6 +121,20 @@ TEACHER_TOOLS: list[ToolDefinition] = [
         },
     ),
 ]
+
+
+def teacher_tools_for_sources(grounding: GroundingService, source_doc_ids: list[str]) -> list[ToolDefinition]:
+    """Advertise the figure tool only for a lesson that has a renderable PDF."""
+    if not source_doc_ids:
+        return TEACHER_TOOLS
+    from ..harness.tools_pdf import BLACKBOARD_PUT_FIGURE_TOOL, pdf_source_ids
+
+    pdf_ids = pdf_source_ids(grounding, source_doc_ids)
+    if not pdf_ids:
+        return TEACHER_TOOLS
+    tool = BLACKBOARD_PUT_FIGURE_TOOL.model_copy(deep=True)
+    tool.parameters["properties"]["doc_id"]["enum"] = pdf_ids
+    return [*TEACHER_TOOLS, tool]
 
 
 def load_teacher_skill(skills_dir: Path | None = None, *, data_dir: Path | None = None) -> str:

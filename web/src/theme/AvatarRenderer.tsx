@@ -89,7 +89,16 @@ export function useCharacter(requestedId: string) {
   return loaded?.requestedId === requestedId ? loaded : undefined;
 }
 
-export function AvatarRenderer({
+type SpriteFrame = { source: string; name: string };
+type SpriteTransition = { current?: SpriteFrame; outgoing?: SpriteFrame };
+
+export function AvatarRenderer(props: AvatarRendererProps) {
+  // Only expressions and poses of the same requested persona share a crossfade.
+  const requestedId = props.personaId || DEFAULT_PERSONA;
+  return <AvatarPortrait key={requestedId} {...props} personaId={requestedId} />;
+}
+
+function AvatarPortrait({
   personaId,
   emotion = 'neutral',
   pose = 'idle',
@@ -97,9 +106,9 @@ export function AvatarRenderer({
   compact = false,
   className,
 }: AvatarRendererProps) {
-  const requestedId = personaId || DEFAULT_PERSONA;
-  const loaded = useCharacter(requestedId);
+  const loaded = useCharacter(personaId);
   const [failedSources, setFailedSources] = useState<string[]>([]);
+  const [{ current, outgoing }, setFrames] = useState<SpriteTransition>({});
   const { sprites, poses, portrait } = loaded?.character ?? {};
   const posture = pointing ? 'point' : poseAliases[pose] ?? pose;
   const aliases = emotionAliases[emotion] ?? [];
@@ -117,25 +126,63 @@ export function AvatarRenderer({
   const neutral = loaded && personaDirectory(loaded.id) + loaded.character.sprites.neutral;
   const desiredSource = loaded && chosenSprite ? personaDirectory(loaded.id) + chosenSprite : undefined;
   const source = [desiredSource, neutral].find((url) => url && !failedSources.includes(url));
+  const name = loaded?.character.name ?? '';
+
+  useEffect(() => {
+    if (compact || !source || source === current?.source) return;
+    let active = true;
+    const next = new Image();
+    next.src = source;
+    // Keep the previous sprite painted until the new image can actually be drawn.
+    void next.decode().then(() => {
+      if (!active) return;
+      const reducedMotion = matchMedia("(prefers-reduced-motion: reduce)").matches;
+      setFrames(previous => ({ current: { source, name }, outgoing: reducedMotion ? undefined : previous.current }));
+    }, () => {
+      if (active) setFailedSources(previous => [...previous, source]);
+    });
+    return () => { active = false; };
+  }, [compact, source, name, current?.source]);
+
+  const clearOutgoingFrame = () => {
+    setFrames(previous => previous.outgoing === outgoing ? { current: previous.current } : previous);
+  };
 
   return (
     <span
       className={['lesson-avatar', compact && 'lesson-avatar--compact', className].filter(Boolean).join(' ')}
       data-rig={loaded?.character.rig_type}
-      data-persona={loaded?.id ?? requestedId}
+      data-persona={loaded?.id ?? personaId}
       data-emotion={expression}
       data-pose={posture}
-      aria-hidden={!source ? true : undefined}
+      aria-hidden={!(compact ? source : current) || undefined}
     >
-      {source && (
+      {compact ? source && (
         <img
           className="lesson-avatar__image"
           src={source}
-          alt={loaded?.character.name ?? ''}
+          alt={name}
           draggable={false}
-          onError={() => setFailedSources((previous) => [...previous, source])}
+          onError={() => setFailedSources(previous => [...previous, source])}
         />
-      )}
+      ) : <span className="lesson-avatar__layers">
+        {outgoing && <img
+          key={outgoing.source}
+          className="lesson-avatar__image lesson-avatar__image--outgoing"
+          src={outgoing.source}
+          alt=""
+          aria-hidden="true"
+          draggable={false}
+          onAnimationEnd={clearOutgoingFrame}
+        />}
+        {current && <img
+          key={current.source}
+          className="lesson-avatar__image lesson-avatar__image--current"
+          src={current.source}
+          alt={current.name}
+          draggable={false}
+        />}
+      </span>}
     </span>
   );
 }

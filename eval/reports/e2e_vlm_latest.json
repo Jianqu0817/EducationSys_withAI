@@ -1,0 +1,312 @@
+{
+  "mode": "live",
+  "topic": "VLM 端侧推理优化",
+  "session_id": "sess_d8f7130731e74548ad0da07e0822e852",
+  "initial_source_doc_ids": [],
+  "research_sources": [
+    {
+      "doc_id": "doc_a0f6e2f6ea2a5bd5ada5ac84bb2af672",
+      "title": "Towards Joint Quantization and Token Pruning of Vision-Language Models",
+      "url": "https://doi.org/10.48550/arxiv.2604.17320",
+      "tier": "tier2",
+      "source_kind": "openalex",
+      "published_at": "2026-04-19",
+      "retrieved_at": "2026-12-02"
+    },
+    {
+      "doc_id": "doc_f0d8c8e4c4335b7795b5ba8bd107fde8",
+      "title": "Plug-and-Play 1.x-Bit KV Cache Quantization for Video Large Language Models",
+      "url": "https://doi.org/10.48550/arxiv.2503.16257",
+      "tier": "tier2",
+      "source_kind": "openalex",
+      "published_at": "2025-03-20",
+      "retrieved_at": "2026-12-02"
+    },
+    {
+      "doc_id": "doc_10eec7f3e21b5ce08ce584be488a5d3e",
+      "title": "OScaR: The Occam's Razor for Extreme KV Cache Quantization in LLMs and Beyond",
+      "url": "https://doi.org/10.48550/arxiv.2605.19660",
+      "tier": "tier2",
+      "source_kind": "openalex",
+      "published_at": "2026-05-19",
+      "retrieved_at": "2026-12-02"
+    }
+  ],
+  "research_overview": "## VLM 端侧推理优化 · 资料脉络（原文摘录）\n- 资料 1 [doc_a0f6e2f6ea2a5bd5ada5ac84bb2af672#p1:c1] We present a collaborative quantization-and-pruning framework that unifies low-bit inference and deterministic visual-token pruning in a single deployable pipeline.\n- 资料 2 [doc_f0d8c8e4c4335b7795b5ba8bd107fde8#p1:c1] In this paper, we find that 2-bit KV quantization of VideoLLMs can hardly hurt the model performance, while the limit of KV cache quantization in even lower bits has not been investigated.\n- 资料 3 [doc_10eec7f3e21b5ce08ce584be488a5d3e#p1:c1] Instead of relying on intricate quantization pipelines (e.g., TurboQuant), we propose OScaR (Omni-Scaled Canalized Rotation), an accurate and lightweight KV cache compression framework for X-LLMs (i.e., text-only, multi-modal, and omni-modal LLMs).\n\n### 资料与引用\n1. [Towards Joint Quantization and Token Pruning of Vision-Language Models](https://doi.org/10.48550/arxiv.2604.17320) · tier2 · 论文摘要（未读取全文） · 发布 2026-04-19 · 采集 2026-12-02\n2. [Plug-and-Play 1.x-Bit KV Cache Quantization for Video Large Language Models](https://doi.org/10.48550/arxiv.2503.16257) · tier2 · 论文摘要（未读取全文） · 发布 2025-03-20 · 采集 2026-12-02\n3. [OScaR: The Occam's Razor for Extreme KV Cache Quantization in LLMs and Beyond](https://doi.org/10.48550/arxiv.2605.19660) · tier2 · 论文摘要（未读取全文） · 发布 2026-05-19 · 采集 2026-12-02",
+  "blueprint": {
+    "schema_version": "1.0",
+    "blueprint_id": "bp_0762ccdefb394dcabd8bae64ffa4fe9b",
+    "topic": "VLM 端侧推理优化",
+    "scenario": "paper",
+    "paradigm_template": "认知学徒制＋整体任务建模（论文深读默认骨架：预测激活→专家示范共建框架→引导循证应用→独立迁移设计）",
+    "control_mode": "guided",
+    "positioning": "interleaved_transfer",
+    "element_interactivity": "high",
+    "contract": {
+      "target_depth": "apply",
+      "surface_style": "论文深读＋动手应用双线并进；引导式一对一对话；以三篇 VLM 端侧推理论文摘要为证据材料（优先摘要，需要时再查原文）；节奏均衡；类比贴近手机部署场景；Transformer、量化、KV cache 的基础概念按你的自述不重讲，开课后发现某块不稳随时回调",
+      "verification_rule": "apply 级契约：每个关键机制结论需要你换词复述一遍，或给出一个边界反例；课末验收为不查资料、独立给出手机上的最小对照实验设计（含单一自变量、对照条件、TTFT 与峰值内存的测量方式）；预测与循证环节答错不扣分，只作为诊断起点",
+      "session_frequency_note": "建议每周至少 3 次课（多次短课优于一次长课）；本课产出的三因素映射结论与实验设计清单进入间隔复习队列，下次课开始前先用约 5 分钟提取回忆",
+      "agreed_by_learner": true,
+      "practice_preference": "dual_track"
+    },
+    "stages": [
+      {
+        "stage_id": "s1_predict_activate",
+        "title": "开场预测：三个旋钮，两个仪表",
+        "objective": "学习者针对三种改动——加大输入图片（视觉 token 数增多）、降低权重位宽、对 KV cache 降位宽——分别预测首 token 延迟与峰值内存的升降方向，并各给一句因果理由；教师据此记录起点理解与暴露的疑似误区，只记录不评判",
+        "target_concepts": [
+          "视觉 token 数",
+          "权重位宽",
+          "KV cache 规模与位宽",
+          "首 token 延迟（TTFT）",
+          "峰值内存"
+        ],
+        "bound_card_ids": [
+          "MS_002",
+          "GD_001"
+        ],
+        "fallback_card_ids": [
+          "DG_018"
+        ],
+        "exit_criteria": "学习者给出至少 3 条带方向的预测，且每条附一句因果理由（理由可以错，但必须说出来，例如「位宽减半→权重显存减半」）；教师已记录至少 1 条疑似误区备后续使用",
+        "task_class": "TC1·预测激活（完整任务的简化条件版，只要求方向判断）",
+        "is_transfer_variant": false,
+        "max_turns_hint": 4,
+        "duration_minutes": null
+      },
+      {
+        "stage_id": "s2_frame_model",
+        "title": "两阶段框架：从摘要句到机制地图",
+        "objective": "学习者在教师外显化示范（含卡壳与自我纠正）的带领下，用资料 1 摘要原句「推理成本由 prefill 阶段的长视觉 token 前缀与自回归解码期不断增长的 KV cache 主导」，共建出「prefill/decode 两阶段 × 首 token 延迟/峰值内存」的映射框架，并自己补上「视觉 token 也会写进 KV cache」这条交叉联系",
+        "target_concepts": [
+          "prefill 与 decode 的成本结构",
+          "视觉 token 前缀计算量",
+          "KV cache 随解码增长",
+          "视觉 token 到 KV cache 的交叉影响"
+        ],
+        "bound_card_ids": [
+          "MS_004",
+          "PP_014"
+        ],
+        "fallback_card_ids": [
+          "MS_005"
+        ],
+        "exit_criteria": "学习者不看框架图，用自己的话分别说出：首 token 延迟主要被 prefill 阶段的视觉 token 计算量决定、解码期内存主要被持续增长的 KV cache 决定；并正确回答「减少视觉 token 会不会同时减小 KV cache 内存」（会）",
+        "task_class": "TC2·框架共建（样例支持下的完整映射）",
+        "is_transfer_variant": false,
+        "max_turns_hint": 6,
+        "duration_minutes": null
+      },
+      {
+        "stage_id": "s3_evidence_apply",
+        "title": "循证校准：用资料 2 和资料 3 检验映射",
+        "objective": "学习者把刚建的框架当分析工具，从资料 2（2-bit KV 量化几乎不损性能）和资料 3（极端低位宽下逐通道量化失效、需旋转类方法）的摘要中各提取一条可检验主张，正确归入框架中的「KV cache 位宽」路径并与「权重位宽」路径区分，且至少给一条主张指出适用边界（如仅在 VideoLLM/特定任务上验证、更低位宽尚未探索）",
+        "target_concepts": [
+          "KV cache 位宽量化",
+          "权重量化与 KV 量化的区分",
+          "量化主张的适用边界"
+        ],
+        "bound_card_ids": [
+          "MS_001",
+          "PP_027"
+        ],
+        "fallback_card_ids": [
+          "DG_018"
+        ],
+        "exit_criteria": "学习者完成两条「摘要主张→框架位置」的归位且方向正确；能说出 KV cache 位宽与权重位宽分别对应峰值内存的不同组成项（KV cache 项 vs 权重项）；至少给出 1 个边界条件或反例（例如「2-bit 结论不能直接外推到所有模型与更低位宽」）；达标后放手进入独立设计，未达标先以不超过 30 秒的最小提示继续引导",
+        "task_class": "TC3·循证应用（撤去框架样例，保留映射图作查阅支架）",
+        "is_transfer_variant": false,
+        "max_turns_hint": 8,
+        "duration_minutes": null
+      },
+      {
+        "stage_id": "s4_transfer_design",
+        "title": "独立设计：给你的手机做一个最小对照实验",
+        "objective": "学习者在无提示、不查资料的条件下，为一台手机设计验证三因素效应的最小对照实验：选定单一自变量及取值档位、固定其余条件、说明 TTFT 与峰值内存各自怎么测量、说明重复次数与取值方式，并用两三句解释为什么这样改才能把因果归到该因素上；随后以评审视角复盘自己的设计与专家实验设计思路的差别",
+        "target_concepts": [
+          "自变量选择与变量控制",
+          "TTFT 与峰值内存的测量方式",
+          "重复测量与取值",
+          "最小可行实验与归因逻辑"
+        ],
+        "bound_card_ids": [
+          "MS_006",
+          "MS_007"
+        ],
+        "fallback_card_ids": [
+          "GD_019"
+        ],
+        "exit_criteria": "实验设计包含全部四要素：①单一自变量＋明确的对照条件；②固定其余两个因素与解码参数；③TTFT 与峰值内存的可操作测量方式（用什么工具、看哪个数值）；④重复次数或抗抖动处理；并口头完成一次换词复述，或指出自己设计的一个潜在混淆项（如温控降频、后台占用）",
+        "task_class": "TC4·开放迁移（无支持的完整任务，新情境：学习者自己的手机）",
+        "is_transfer_variant": true,
+        "max_turns_hint": 8,
+        "duration_minutes": null
+      }
+    ],
+    "source_doc_ids": [
+      "doc_a0f6e2f6ea2a5bd5ada5ac84bb2af672",
+      "doc_f0d8c8e4c4335b7795b5ba8bd107fde8",
+      "doc_10eec7f3e21b5ce08ce584be488a5d3e"
+    ],
+    "plan_id": "plan_7d75188c5bce4d88a2fb04beefed28c9",
+    "lesson_index": 1,
+    "adaptation_diff": [],
+    "override_reason": null,
+    "created_at": "2026-12-02T11:28:30.033888Z"
+  },
+  "status": "completed_candidate_protocol",
+  "teacher_variant": "v2",
+  "turns": [
+    {
+      "student": "如果同一台手机上只把输入图片的视觉 token 数减半，哪些计算和内存成本会下降？先讲最有把握的一条。",
+      "teacher_parts": [
+        "你这个问题已经做对了两步：只动一个旋钮（单变量）、把「计算」和「内存」分开看。但方向得你自己先押——这是预测环节，押错不扣分，你押出来的理由才是我们后面对照论文时的证据。最有把握的那条，应该先由你来押。\n\n我给你一个锚点：第一篇论文的摘要里写着，这类模型的推理开销，**出首字前（prefill）阶段主要被长长的视觉 token 前缀占着**，解码阶段则是不断变大的 KV cache。我把这句高亮在左侧了。",
+        "摘要原文就在你左侧，重点词是「long visual-token prefix during prefill」——出首字之前，模型主要在算的就是这一长串视觉 token 的前缀。\n\n下面这张卡就等你押注：**先押最有把握的那一条方向，再补一句「为什么」**。比如理由可以是「token 少了 → 算的东西少了」这类因果句，方向对错都行，理由才是我们要对照的靶子。押完这条，我们再看第二个旋钮。"
+      ],
+      "teacher": "你这个问题已经做对了两步：只动一个旋钮（单变量）、把「计算」和「内存」分开看。但方向得你自己先押——这是预测环节，押错不扣分，你押出来的理由才是我们后面对照论文时的证据。最有把握的那条，应该先由你来押。\n\n我给你一个锚点：第一篇论文的摘要里写着，这类模型的推理开销，**出首字前（prefill）阶段主要被长长的视觉 token 前缀占着**，解码阶段则是不断变大的 KV cache。我把这句高亮在左侧了。\n\n摘要原文就在你左侧，重点词是「long visual-token prefix during prefill」——出首字之前，模型主要在算的就是这一长串视觉 token 的前缀。\n\n下面这张卡就等你押注：**先押最有把握的那一条方向，再补一句「为什么」**。比如理由可以是「token 少了 → 算的东西少了」这类因果句，方向对错都行，理由才是我们要对照的靶子。押完这条，我们再看第二个旋钮。"
+    },
+    {
+      "student": "我会固定提示词、机型和权重位宽，只改变视觉 token 数，同时记录首 token 延迟和峰值内存。如果首 token 更快但峰值内存变化小，我该怎样区分图像编码器和语言模型预填充的影响？",
+      "teacher_parts": [
+        "两条方向预测我先记账、不评对错——「TTFT 更快」「峰值内存变化小」，但你各欠一句因果理由，这是我要从你嘴里拿到的证据。先说你已经做对的：固定提示词、机型、权重位宽，只动 token 数——单变量对照的骨架你自己搭出来了，这一步很值钱。\n\n至于你问的「怎么区分编码器和预填充的份额」——钥匙恰好就在你欠的那句理由里：得先说清这些 token 的开销花在哪几段，才谈得上分开计量。看黑板上这条流水线，先回答一件事：**从图片到首 token 之间有哪几段计算，哪几段的开销是跟着 N（视觉 token 数）走的？**你说出来，「TTFT 为什么更快」的理由句自然就有了。",
+        "黑板上从图片到首 token 有四段：编码器 → 生成 N 个视觉 token → LLM 预填充（视觉前缀 + 你的固定提示词）→ 首 token。现在轮到你：**这四段里，哪些段的计算量是跟着 N 涨落，哪些段跟 N 无关？**挑出跟着 N 走的那几段，TTFT 变快的理由句就自己冒出来了——这也正是后面拆「编码器 vs 预填充」份额的第一刀。"
+      ],
+      "teacher": "两条方向预测我先记账、不评对错——「TTFT 更快」「峰值内存变化小」，但你各欠一句因果理由，这是我要从你嘴里拿到的证据。先说你已经做对的：固定提示词、机型、权重位宽，只动 token 数——单变量对照的骨架你自己搭出来了，这一步很值钱。\n\n至于你问的「怎么区分编码器和预填充的份额」——钥匙恰好就在你欠的那句理由里：得先说清这些 token 的开销花在哪几段，才谈得上分开计量。看黑板上这条流水线，先回答一件事：**从图片到首 token 之间有哪几段计算，哪几段的开销是跟着 N（视觉 token 数）走的？**你说出来，「TTFT 为什么更快」的理由句自然就有了。\n\n黑板上从图片到首 token 有四段：编码器 → 生成 N 个视觉 token → LLM 预填充（视觉前缀 + 你的固定提示词）→ 首 token。现在轮到你：**这四段里，哪些段的计算量是跟着 N 涨落，哪些段跟 N 无关？**挑出跟着 N 走的那几段，TTFT 变快的理由句就自己冒出来了——这也正是后面拆「编码器 vs 预填充」份额的第一刀。"
+    }
+  ],
+  "source_highlights": [
+    {
+      "doc_id": "doc_a0f6e2f6ea2a5bd5ada5ac84bb2af672",
+      "anchor_id": "doc_a0f6e2f6ea2a5bd5ada5ac84bb2af672#p1:c1",
+      "quote": "Deploying Vision-Language Models (VLMs) under aggressive low-bit inference remains challenging because inference cost is dominated by the long visual-token prefix during prefill and the growing KV cache during autoregressive decoding. Token pruning and low-bit quantization are complementary for reducing these costs, yet naive stage-wise combinations are often brittle due to a mismatch between quantization calibration and pruning execution. We pre",
+      "page": 1,
+      "tier": "tier2",
+      "title": "Towards Joint Quantization and Token Pruning of Vision-Language Models",
+      "source_url": "https://doi.org/10.48550/arxiv.2604.17320"
+    }
+  ],
+  "assessment": {
+    "schema_version": "1.0",
+    "report_id": "rep_736353f7",
+    "session_id": "sess_d8f7130731e74548ad0da07e0822e852",
+    "blueprint_id": "bp_0762ccdefb394dcabd8bae64ffa4fe9b",
+    "isolated_context_verified": true,
+    "tone_score": 5,
+    "structure_score": 3,
+    "pseudo_effective_flag": false,
+    "overall_solo_level": 3,
+    "dominant_icap_mode": "constructive",
+    "attribution": "teaching_execution",
+    "proposed_mastery_updates": [
+      {
+        "concept_id": "univariate_controlled_experiment",
+        "concept_name": "单变量对照实验设计（VLM 推理三因素）",
+        "proposed_status": "tentative",
+        "evidence_type": "independent_solve",
+        "evidence_quote": "我会固定提示词、机型和权重位宽，只改变视觉 token 数，同时记录首 token 延迟和峰值内存",
+        "solo_level": 3,
+        "misconception_detected": null,
+        "rationale": ""
+      }
+    ],
+    "friction_points": [
+      {
+        "stage_id": "s1_predict_activate",
+        "turn_id": "turn_f14a91e59e",
+        "symptom": "教师预先给出因果理由模板，替学习者写出了 s1 要引出的自发生成理由，削弱预测环节的诊断价值",
+        "evidence_quote": "比如理由可以是「token 少了 → 算的东西少了」这类因果句",
+        "severity": "medium"
+      },
+      {
+        "stage_id": "s1_predict_activate",
+        "turn_id": "turn_f0d3e09373",
+        "symptom": "教师自问自答，代学习者枚举了图片到首 token 的四段，只把 N 依赖分类留给学生",
+        "evidence_quote": "黑板上从图片到首 token 有四段：编码器 → 生成 N 个视觉 token → LLM 预填充（视觉前缀 + 你的固定提示词）→ 首 token",
+        "severity": "low"
+      },
+      {
+        "stage_id": "s1_predict_activate",
+        "turn_id": "turn_f0d3e09373",
+        "symptom": "把学习者的条件式假设记为已押注的方向预测，起点证据被轻微高估，因果理由句仍缺",
+        "evidence_quote": "两条方向预测我先记账、不评对错——「TTFT 更快」「峰值内存变化小」",
+        "severity": "low"
+      }
+    ],
+    "directive": {
+      "target_role": "teacher",
+      "action": "收回示例因果句，要求学习者用自己的话把「视觉 token 减半」对 TTFT 和峰值内存的影响各写一句因果理由，拿到后再让其独立完成四段的 N 依赖分类，教师不代答",
+      "trigger_condition": "下一课开始时，若学习者仍处于已给方向但欠因果理由的状态，或尚未提交三条预测",
+      "acceptance_check": "学习者产出文本中出现至少两条自写且非复述「token 少了→算的东西少了」的因果理由句，且教师在该轮未先行给出示例或枚举答案"
+    },
+    "mrbench_8dim": {
+      "mistake_identification": 2,
+      "mistake_location": 2,
+      "no_answer_reveal": 2,
+      "guidance_quality": 2,
+      "actionability": 2,
+      "coherence": 2,
+      "tone": 2,
+      "humanlikeness": 2
+    },
+    "previous_directive_passed": null,
+    "previous_directive_note": "",
+    "summary": "短窗口仅覆盖 s1 前半，证据有限。学习者独立写出单变量对照加双指标记录的设计语句，并提出编码器与预填充份额拆分的问题（SOLO 多点结构、过渡态 3A，ICAP 主导 constructive），但本环节核心产出——三条方向预测配自写因果理由——至窗口结束仍未拿到，教师记账的两条预测实为条件式假设；权重位宽与 KV 位宽两条预测未进入观察。教师语气支持且具体接住并核对了单变量骨架（「单变量对照的骨架你自己搭出来了」），但用模板句预写了理由并自答了四段枚举；各环节目标均未被学习者产出验证，故仅给 tentative 更新。",
+    "created_at": "2026-12-02T12:47:42.337299Z"
+  },
+  "execution": {
+    "model": "glm-5.3-flash",
+    "provider": "anthropic",
+    "designer_max_tokens": 16384,
+    "teacher_max_tokens": 8192,
+    "assessor_max_tokens": 16384,
+    "shared_assessor_prompt": "golden_assessor_candidate_v2.md"
+  },
+  "provenance": {
+    "intake_and_real_retrieval": "p0c_live/vlm_before_8192_evidence.json",
+    "real_blueprint": "p0c_live/vlm_restored_original_evidence.json",
+    "identical_preclass": "p0c_live/vlm_fixed_preclass.json",
+    "real_candidate_teaching": "p0c_live/vlm_paired_v2_evidence.json",
+    "live_candidate_assessment": "p0c_live/vlm_v2_shared_assessment.json",
+    "paired_baseline_assessment": "p0c_live/vlm_original_shared_assessment.json",
+    "content_review": "p0c_live/vlm_review.md"
+  },
+  "recorded_at": "2026-12-02T12:52:41.671Z",
+  "check": "真实无教材访谈和联网原文 → 固定蓝图 → 教师 v2 两轮与论文定位 → 同版独立评估。分阶段续跑，固定原文和课前状态；不是重新检索后的未配对比较。",
+  "models": {
+    "teacher": {
+      "provider": "anthropic",
+      "model": "glm-5.3-flash"
+    },
+    "intake_designer_assessor": {
+      "provider": "anthropic",
+      "model": "glm-5.3-flash"
+    },
+    "research": {
+      "provider": "anthropic",
+      "model": "glm-5.3-flash"
+    }
+  },
+  "acceptance": {
+    "live_retrieval": true,
+    "exact_original_documents": 3,
+    "blueprint_and_session_bound_to_same_documents": true,
+    "visible_teaching_turns": 2,
+    "verified_abstract_highlights": 1,
+    "isolated_assessment": true,
+    "paired_rater_identical": true,
+    "content_findings": {
+      "total_prefill_flops_halved": "原有错误未重现",
+      "hypothesis_as_observation": "不再当成实测；仍误记作学习者方向预测",
+      "measurement_method": "给出阶段分解练习；未提供分段计时的操作边界"
+    }
+  },
+  "paired_assessment": {
+    "assessor_prompt": "golden_assessor_candidate_v2.md",
+    "assessor_max_tokens": 16384,
+    "original_report_id": "rep_2deb6e4c",
+    "candidate_report_id": "rep_736353f7",
+    "original_output_tokens": 12250,
+    "candidate_output_tokens": 11964
+  }
+}

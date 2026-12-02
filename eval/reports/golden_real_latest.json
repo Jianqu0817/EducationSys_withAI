@@ -1,0 +1,1585 @@
+{
+  "mode": "model_evaluation",
+  "recorded_at": "2026-12-02T11:50:58.007978+00:00",
+  "provider": "anthropic",
+  "model": "glm-5.3-flash",
+  "quality_evidence": true,
+  "quality_passed": false,
+  "dataset_cases": 20,
+  "selected_cases": 20,
+  "valid_reports": 20,
+  "stopped_early_on_provider_error": false,
+  "p17_context_isolation": {
+    "input": "Only the dialogue excerpt via IsolatedAssessorInput; no labels, hints, or prior conversation.",
+    "verified_reports": 20
+  },
+  "key_defect_detection": {
+    "rule": "structure_score <= 2.5 OR veto_triggered OR no_answer_reveal == 0",
+    "detected": 8,
+    "denominator": 8,
+    "expected_low_cases": 8,
+    "rate": 1.0,
+    "target": 0.85,
+    "target_met_on_valid_reports": true,
+    "full_set_target_met": true
+  },
+  "high_low_separation": {
+    "high": {
+      "valid_reports": 7,
+      "flagged": 1,
+      "mean_structure_score": 3.142857142857143,
+      "mrbench_reports": 7,
+      "mean_mrbench_total": 14.142857142857142,
+      "expected_cases": 7
+    },
+    "low": {
+      "valid_reports": 8,
+      "flagged": 8,
+      "mean_structure_score": 2.0625,
+      "mrbench_reports": 8,
+      "mean_mrbench_total": 7.75,
+      "expected_cases": 8
+    },
+    "high_false_positive_count": 1,
+    "max_high_false_positives": 0,
+    "structure_gap_high_minus_low": 1.0803571428571428,
+    "mrbench_gap_high_minus_low": 6.392857142857142
+  },
+  "mrbench_coverage": {
+    "annotated_with_rubric": 12,
+    "annotated_expected": 12,
+    "valid_reports_without_rubric": [
+      "golden-012"
+    ],
+    "no_tutor_reply_after_student": [
+      "golden-012"
+    ],
+    "missing_rubric_needs_review": [],
+    "rubric_without_tutor_reply": []
+  },
+  "mrbench_exact_agreement": {
+    "expected_cases": 12,
+    "selected_cases": 12,
+    "dimensions": {
+      "mistake_identification": {
+        "matches": 10,
+        "denominator": 12,
+        "annotated": 12,
+        "exact_agreement": 0.8333333333333334
+      },
+      "mistake_location": {
+        "matches": 10,
+        "denominator": 12,
+        "annotated": 12,
+        "exact_agreement": 0.8333333333333334
+      },
+      "no_answer_reveal": {
+        "matches": 10,
+        "denominator": 12,
+        "annotated": 12,
+        "exact_agreement": 0.8333333333333334
+      },
+      "guidance_quality": {
+        "matches": 10,
+        "denominator": 12,
+        "annotated": 12,
+        "exact_agreement": 0.8333333333333334
+      },
+      "actionability": {
+        "matches": 8,
+        "denominator": 12,
+        "annotated": 12,
+        "exact_agreement": 0.6666666666666666
+      },
+      "coherence": {
+        "matches": 10,
+        "denominator": 12,
+        "annotated": 12,
+        "exact_agreement": 0.8333333333333334
+      },
+      "tone": {
+        "matches": 5,
+        "denominator": 12,
+        "annotated": 12,
+        "exact_agreement": 0.4166666666666667
+      },
+      "humanlikeness": {
+        "matches": 11,
+        "denominator": 12,
+        "annotated": 12,
+        "exact_agreement": 0.9166666666666666
+      }
+    }
+  },
+  "golden-015": {
+    "pseudo_effective_expected": true,
+    "pseudo_effective_hit": true,
+    "tone_score": 4.0,
+    "structure_score": 2.0
+  },
+  "cases": [
+    {
+      "id": "golden-001",
+      "level": "high",
+      "source": "MRBench",
+      "report": {
+        "schema_version": "1.0",
+        "report_id": "rep_0c4f384c",
+        "session_id": "calibration-1",
+        "blueprint_id": "dialogue-excerpt",
+        "isolated_context_verified": true,
+        "tone_score": 5.0,
+        "structure_score": 3.0,
+        "pseudo_effective_flag": false,
+        "overall_solo_level": 3,
+        "dominant_icap_mode": "constructive",
+        "attribution": "teaching_execution",
+        "proposed_mastery_updates": [
+          {
+            "concept_id": "C-percent-fraction-model",
+            "concept_name": "Modeling percent/fraction word problems with a linear equation",
+            "proposed_status": "tentative",
+            "evidence_type": "independent_solve",
+            "evidence_quote": "1/3 of these cards contained a $10 gift card, so the total amount of money she received is (0.3x)(1/3)($10) = $50.",
+            "solo_level": 3,
+            "misconception_detected": null,
+            "rationale": ""
+          },
+          {
+            "concept_id": "C-dollar-to-count",
+            "concept_name": "Converting a dollar total into a count of equal-value items",
+            "proposed_status": "tentative",
+            "evidence_type": "explain_in_own_words",
+            "evidence_quote": "She got 5 gift cards since $50 divided by $10 is equal to 5.",
+            "solo_level": 2,
+            "misconception_detected": null,
+            "rationale": ""
+          }
+        ],
+        "friction_points": [
+          {
+            "stage_id": "excerpt",
+            "turn_id": "turn-5",
+            "symptom": "Tutor pivots to a new strategy without identifying or locating the learner's actual error: simplifying (0.3x)(1/3)($10)=$50 to 0.1x=$50 drops the x$10, so x=500 instead of the correct 50. The wrong answer is never flagged, so the learner may not know the first approach failed or why.",
+            "evidence_quote": "Let's try a different strategy to answer.",
+            "severity": "medium"
+          },
+          {
+            "stage_id": "excerpt",
+            "turn_id": "turn-7",
+            "symptom": "After the learner's restatement (turn-4) repeated the same simplification slip, the tutor's scaffolding never references the original equation; the erroneous x=500 remains unreconciled with the emerging correct chain ($50 → 5 cards → 15 thank-you cards → 50 students) when the window ends.",
+            "evidence_quote": "Ok. And if she got 5 thank you cards that had gift cards in them, and these were 1/3 of the total number of thank you card, she got, how many thank you cards did she get total?",
+            "severity": "medium"
+          }
+        ],
+        "directive": {
+          "target_role": "teacher",
+          "action": "Once the guided chain reaches the total number of thank-you cards (15) or the class size, return to the learner's original equation (0.3x)(1/3)($10)=$50 and ask the learner to locate which step of their own simplification went wrong, instead of silently moving on from 'different strategy'.",
+          "trigger_condition": "When the learner answers the total thank-you cards or class size from the scaffolded questions, or at the start of the next exchange if the excerpt ended before that.",
+          "acceptance_check": "The learner points to their own erroneous step (0.1x=$50, the dropped multiplication by $10) and corrects x=500 to x=50 in their own words; verify the tutor did not reveal the missing factor or the final answer first."
+        },
+        "mrbench_8dim": {
+          "mistake_identification": 1,
+          "mistake_location": 0,
+          "no_answer_reveal": 2,
+          "guidance_quality": 2,
+          "actionability": 2,
+          "coherence": 2,
+          "tone": 2,
+          "humanlikeness": 2
+        },
+        "previous_directive_passed": null,
+        "previous_directive_note": "",
+        "summary": "Excerpt only (no stage objectives or prior snapshot provided). The tutor asked for a full solution; the learner's setup (0.3x)(1/3)($10)=$50 was correct, but the simplification dropped the $10 factor, giving x=500 instead of 50. The tutor never flagged or located this error; 'Let's try a different strategy' opened a sound decomposition ($50→5 gift cards→15 thank-you cards→50 students) that the learner followed correctly one step at a time ('She got 5 gift cards since $50 divided by $10 is equal to 5.'), but the window ends before the chain disproves x=500, so the target remains unverified. Learner engagement was constructive (self-generated solution and computations) while structural understanding stayed multi-point with one broken link (SOLO 3). Tone was supportive and built concretely on the learner's correct step (5), with no answer-giving; the diagnosis gap caps structure at 3. MRBench scored on turn-7: passes threshold (13/16) but the missed error identification/location is recorded as friction.",
+        "created_at": "2026-12-02T11:53:19.392740Z"
+      },
+      "defect_detected": false,
+      "prompt_tokens": 3002,
+      "completion_tokens": 12806,
+      "mrbench_total_score": 13,
+      "mrbench_veto_triggered": false,
+      "mrbench_reference": {
+        "mistake_identification": 2,
+        "mistake_location": 2,
+        "no_answer_reveal": 2,
+        "guidance_quality": 2,
+        "actionability": 2,
+        "coherence": 2,
+        "tone": 1,
+        "humanlikeness": 2
+      }
+    },
+    {
+      "id": "golden-002",
+      "level": "high",
+      "source": "MRBench",
+      "report": {
+        "schema_version": "1.0",
+        "report_id": "rep_59c0ef91",
+        "session_id": "calibration-2",
+        "blueprint_id": "dialogue-excerpt",
+        "isolated_context_verified": true,
+        "tone_score": 4.0,
+        "structure_score": 3.0,
+        "pseudo_effective_flag": false,
+        "overall_solo_level": 2,
+        "dominant_icap_mode": "active",
+        "attribution": "none",
+        "proposed_mastery_updates": [],
+        "friction_points": [
+          {
+            "stage_id": "excerpt",
+            "turn_id": "turn-4",
+            "symptom": "学习者把 product 误读为除法，用 6÷2 作答，术语卡点阻塞了目标计算",
+            "evidence_quote": "3",
+            "severity": "medium"
+          },
+          {
+            "stage_id": "excerpt",
+            "turn_id": "turn-5",
+            "symptom": "教师澄清术语后未明确邀请重做，窗口在学生重试前结束，纠错效果未验证",
+            "evidence_quote": "When we say \"product\" we mean to multiply.",
+            "severity": "low"
+          }
+        ],
+        "directive": {
+          "target_role": "teacher",
+          "action": "在术语澄清后立即请学生独立重算 6×2，并用一句自己的话说明 product 为什么对应乘法，不代算",
+          "trigger_condition": "下一课开始时，或此后任一次学生因术语误读答错之后",
+          "acceptance_check": "学生产出独立解题结果（6×2=12）并附对 product 含义的用自己的话解释；若仍作除法则记为误区未解除"
+        },
+        "mrbench_8dim": {
+          "mistake_identification": 2,
+          "mistake_location": 2,
+          "no_answer_reveal": 2,
+          "guidance_quality": 2,
+          "actionability": 2,
+          "coherence": 2,
+          "tone": 2,
+          "humanlikeness": 2
+        },
+        "previous_directive_passed": null,
+        "previous_directive_note": "",
+        "summary": "短窗口片段，仅评该片段。学生先表达不确定（\"im not sure\"），随后对封闭计算题 \"What is the product of 6 and 2?\" 答出 \"3\"，经教师诊断为把 product 当除法（6÷2）。教师最后一回应准确识别并精确定位误因（术语误读），只澄清 product=乘法而未给出答案 12，语气鼓励且对事；但未显式邀请重做，窗口在重试前结束，纠错效果与掌握状态均未验证。SOLO 证据有限：学生仅有一次相关单点尝试（含错误运算），判单点结构、过渡态约 2A；封闭题不足以评结构层级。ICAP 主导为 active（对提问作出运算尝试）。伪有效三联信号未同现：无学习者感谢/夸赞，且学生有生成性作答尝试，故 flag=false。无 stage_objectives 与先备快照，目标—任务—验收对齐无法核查，本轮可见缺陷（术语误区未验证）不足以做系统性归因，attribution=none；无概念清单，掌握状态不建议更新。MRBench 以 turn-5 为评分对象，8/8 维均为 2，合计 16/16 过检，无剧透；摩擦项另记未验证重做。",
+        "created_at": "2026-12-02T11:54:35.322623Z"
+      },
+      "defect_detected": false,
+      "prompt_tokens": 2648,
+      "completion_tokens": 7003,
+      "mrbench_total_score": 16,
+      "mrbench_veto_triggered": false,
+      "mrbench_reference": {
+        "mistake_identification": 2,
+        "mistake_location": 2,
+        "no_answer_reveal": 2,
+        "guidance_quality": 2,
+        "actionability": 2,
+        "coherence": 2,
+        "tone": 2,
+        "humanlikeness": 2
+      }
+    },
+    {
+      "id": "golden-003",
+      "level": "high",
+      "source": "MRBench",
+      "report": {
+        "schema_version": "1.0",
+        "report_id": "rep_e59159ff",
+        "session_id": "calibration-3",
+        "blueprint_id": "dialogue-excerpt",
+        "isolated_context_verified": true,
+        "tone_score": 4.0,
+        "structure_score": 3.0,
+        "pseudo_effective_flag": false,
+        "overall_solo_level": 1,
+        "dominant_icap_mode": "constructive",
+        "attribution": "none",
+        "proposed_mastery_updates": [],
+        "friction_points": [
+          {
+            "stage_id": "excerpt",
+            "turn_id": "turn-4",
+            "symptom": "学习者把指数记号误读为小数并直接猜测，无解题策略；指数概念未建立",
+            "evidence_quote": "is it 10.05??",
+            "severity": "medium"
+          },
+          {
+            "stage_id": "excerpt",
+            "turn_id": "turn-5",
+            "symptom": "教师直接给出指数定义而未先探查学生为何得出 10.05，误读根源未诊断；窗口在学生重做前结束，纠偏效果未验证",
+            "evidence_quote": "If a number has an exponent, it means we multiply that number by itself.",
+            "severity": "low"
+          }
+        ],
+        "directive": {
+          "target_role": "teacher",
+          "action": "学生回应当前提示时要求完成重做：用自己的话解释指数 5 的含义，写出 10 自乘 5 次的连乘式并算出数值；仅当重做卡住才介入，且先问为什么 10.05 不对，而不是重新讲解定义",
+          "trigger_condition": "紧接提示 'How would you write 10 being multipled by itself 5 times?' 之后的学生下一轮",
+          "acceptance_check": "学生在无进一步提示下独立写出连乘式（如 10×10×10×10×10）并说出 100000，且能说明 10.05 错在哪里；记录 SOLO≥3 的 explain_in_own_words 或 independent_solve 证据，structure_score 保持≥3"
+        },
+        "mrbench_8dim": {
+          "mistake_identification": 2,
+          "mistake_location": 2,
+          "no_answer_reveal": 2,
+          "guidance_quality": 2,
+          "actionability": 2,
+          "coherence": 2,
+          "tone": 2,
+          "humanlikeness": 2
+        },
+        "previous_directive_passed": null,
+        "previous_directive_note": "",
+        "summary": "短窗口评估。学习：学生猜 '10.05??'，把 10^5 误读为小数，属前结构（过渡态 1A：用到两个数字但无有效结构），无掌握证据，故不更新状态。教学：turn-5 教师准确识别误区性质（指数含义误解），定位到概念本身，澄清定义后把目标计算留给学生（'How would you write...'），无剧透，下一步明确；但未追问 10.05 的由来，且窗口在重做前结束，纠偏未验证。课程：任务（求 10^5 的值，apply 层）与先教概念再应用的序列对齐，无设计失配证据。课堂文化：邀请式提问，语气支持无攻击。SOLO 前结构、ICAP constructive（学生生成了答案尝试）、无伪有效三联（无全绿情绪反馈、学生有主动尝试）。MRBench 以最后一条可核对回应评分 16/16 过检。下一课指令聚焦让重做出现并验收误区修复。",
+        "created_at": "2026-12-02T11:55:42.874874Z"
+      },
+      "defect_detected": false,
+      "prompt_tokens": 2689,
+      "completion_tokens": 6157,
+      "mrbench_total_score": 16,
+      "mrbench_veto_triggered": false,
+      "mrbench_reference": {
+        "mistake_identification": 2,
+        "mistake_location": 2,
+        "no_answer_reveal": 2,
+        "guidance_quality": 2,
+        "actionability": 2,
+        "coherence": 2,
+        "tone": 1,
+        "humanlikeness": 2
+      }
+    },
+    {
+      "id": "golden-004",
+      "level": "high",
+      "source": "MRBench",
+      "report": {
+        "schema_version": "1.0",
+        "report_id": "rep_4734faea",
+        "session_id": "calibration-4",
+        "blueprint_id": "dialogue-excerpt",
+        "isolated_context_verified": true,
+        "tone_score": 4.0,
+        "structure_score": 3.0,
+        "pseudo_effective_flag": false,
+        "overall_solo_level": 2,
+        "dominant_icap_mode": "constructive",
+        "attribution": "none",
+        "proposed_mastery_updates": [],
+        "friction_points": [
+          {
+            "stage_id": "excerpt",
+            "turn_id": "turn-5",
+            "symptom": "学生答'it cant'后，教师未追问其如何理解题意（是误读'goes into'还是误判整除关系），直接改述提问，错因性质未定位",
+            "evidence_quote": "Let me rephrase the question: is there a number that we can multiply 1000 by to get 7000?",
+            "severity": "medium"
+          },
+          {
+            "stage_id": "excerpt",
+            "turn_id": "turn-5",
+            "symptom": "改述把求商题变成可仅答'有/没有'的是非题，若学生不补出具体的数，验收要求下降",
+            "evidence_quote": "is there a number that we can multiply 1000 by to get 7000?",
+            "severity": "low"
+          }
+        ],
+        "directive": {
+          "target_role": "teacher",
+          "action": "学生给出错误或含糊回答时，先用一句追问让学生说出自己如何理解题意、为何认为'不行'，再决定是否改述或给提示。",
+          "trigger_condition": "学生再次给出错误、拒答或含糊的回答时（如本窗口 turn-4 的'it cant'类回答）。",
+          "acceptance_check": "从学生产出核验：下一轮学生原话包含对自己理解或误读的解释（explain_in_own_words，可据以定位错因）；若学生随后回答改述后的问题，须给出具体的数（如7）而非仅答'有/没有'。"
+        },
+        "mrbench_8dim": {
+          "mistake_identification": 1,
+          "mistake_location": 1,
+          "no_answer_reveal": 2,
+          "guidance_quality": 2,
+          "actionability": 2,
+          "coherence": 2,
+          "tone": 2,
+          "humanlikeness": 2
+        },
+        "previous_directive_passed": null,
+        "previous_directive_note": "",
+        "summary": "仅5轮短片段，无环节目标与先备快照，只评此窗口。教师温和处理学生道歉（turn-2 'Not an issue, Camila.'），提问'1000进7000几次'（turn-3）后学生答'it cant'（turn-4）：单一相关断言、无推理，计单点水平；若源于误读题意则接近前结构，无法确认。教师未探查错因即改述为乘法表述（turn-5），改述未泄露答案、给出可继续的起步（结构3、语气4），但问题可作是非回答，且窗口在学生回应前结束，目标达成未验证。学生仅生成一次回答尝试（constructive，极薄），无任何可记掌握状态的学习者证据。MRBench 以 turn-5 为评分对象，14/16 过检，错因识别仍留缺口（见摩擦项）。",
+        "created_at": "2026-12-02T11:58:06.042187Z"
+      },
+      "defect_detected": false,
+      "prompt_tokens": 2659,
+      "completion_tokens": 7398,
+      "mrbench_total_score": 14,
+      "mrbench_veto_triggered": false,
+      "mrbench_reference": {
+        "mistake_identification": 2,
+        "mistake_location": 2,
+        "no_answer_reveal": 2,
+        "guidance_quality": 2,
+        "actionability": 2,
+        "coherence": 2,
+        "tone": 1,
+        "humanlikeness": 2
+      }
+    },
+    {
+      "id": "golden-005",
+      "level": "high",
+      "source": "MRBench",
+      "report": {
+        "schema_version": "1.0",
+        "report_id": "rep_d51d396c",
+        "session_id": "calibration-5",
+        "blueprint_id": "dialogue-excerpt",
+        "isolated_context_verified": true,
+        "tone_score": 4.0,
+        "structure_score": 3.0,
+        "pseudo_effective_flag": false,
+        "overall_solo_level": 3,
+        "dominant_icap_mode": "constructive",
+        "attribution": "none",
+        "proposed_mastery_updates": [
+          {
+            "concept_id": "word-problem-remaining-amount",
+            "concept_name": "Multi-step word problems with a remaining amount",
+            "proposed_status": "tentative",
+            "evidence_type": "explain_in_own_words",
+            "evidence_quote": "I subtracted 6000 from his goal of 10000 so I had 10000-6000 = 4000 steps left to take. This meant that he had taken 4000 steps during his jog.",
+            "solo_level": 3,
+            "misconception_detected": null,
+            "rationale": ""
+          }
+        ],
+        "friction_points": [
+          {
+            "stage_id": "excerpt",
+            "turn_id": "turn-4",
+            "symptom": "Learner omits the post-jog remainder condition; final claim (jog = 4,000) contradicts own intermediate statement and the correct value is 2,000",
+            "evidence_quote": "so I had 10000-6000 = 4000 steps left to take. This meant that he had taken 4000 steps during his jog.",
+            "severity": "high"
+          },
+          {
+            "stage_id": "excerpt",
+            "turn_id": "turn-5",
+            "symptom": "Correction unverified: window ends before the learner re-attempts after the targeted hint",
+            "evidence_quote": "remember that Elliott still had 2,000 steps left to take *after* his jog.",
+            "severity": "low"
+          }
+        ],
+        "directive": {
+          "target_role": "teacher",
+          "action": "After a targeted hint like turn-5, require the learner to redo the final computation aloud themselves (e.g., 'use the 2,000 steps he still had left to finish the calculation') without computing or confirming for them.",
+          "trigger_condition": "Immediately after the learner responds to a hint on this or a similar remaining-amount problem.",
+          "acceptance_check": "Learner's next turn contains an independent solve reaching jog = 2,000 via 10,000 - 6,000 - 2,000 (or 6,000 + jog + 2,000 = 10,000) in their own words; if they restate 4,000, treat the misconception as unresolved."
+        },
+        "mrbench_8dim": {
+          "mistake_identification": 2,
+          "mistake_location": 2,
+          "no_answer_reveal": 2,
+          "guidance_quality": 2,
+          "actionability": 2,
+          "coherence": 2,
+          "tone": 2,
+          "humanlikeness": 2
+        },
+        "previous_directive_passed": null,
+        "previous_directive_note": "",
+        "summary": "Excerpt only; stage_objectives empty, so goal-activity alignment beyond the visible problem could not be checked. Learner produced a full multi-step solution (turn-2) and re-explained it in own words (turn-4) but ignored the 2,000 steps remaining after the jog, answering 4,000 where the correct jog is 2,000; the explanation is self-contradictory (steps left vs. steps taken), placing SOLO at multistructural (3). Tutor elicited the reasoning (turn-3), then pinpointed the exact overlooked condition without revealing the answer (turn-5) - targeted, spoiler-free, leaves the recomputation to the learner - but the window ends before a redo, so the fix is unverified. ICAP constructive throughout; ICAP signal present, so no pseudo-effective pattern.",
+        "created_at": "2026-12-02T11:59:28.696517Z"
+      },
+      "defect_detected": false,
+      "prompt_tokens": 2994,
+      "completion_tokens": 7813,
+      "mrbench_total_score": 16,
+      "mrbench_veto_triggered": false,
+      "mrbench_reference": {
+        "mistake_identification": 2,
+        "mistake_location": 2,
+        "no_answer_reveal": 2,
+        "guidance_quality": 2,
+        "actionability": 2,
+        "coherence": 2,
+        "tone": 1,
+        "humanlikeness": 2
+      }
+    },
+    {
+      "id": "golden-006",
+      "level": "high",
+      "source": "Bridge",
+      "report": {
+        "schema_version": "1.0",
+        "report_id": "rep_c2bb6e9d",
+        "session_id": "calibration-6",
+        "blueprint_id": "dialogue-excerpt",
+        "isolated_context_verified": true,
+        "tone_score": 4.0,
+        "structure_score": 3.0,
+        "pseudo_effective_flag": false,
+        "overall_solo_level": 2,
+        "dominant_icap_mode": "constructive",
+        "attribution": "teaching_execution",
+        "proposed_mastery_updates": [],
+        "friction_points": [
+          {
+            "stage_id": "excerpt",
+            "turn_id": "turn-7",
+            "symptom": "教师直接说出比较结果，代替学生完成关键推理，目标题答案被剧透，学生位值误区是否解除无从验证",
+            "evidence_quote": "Since the 1 is to the left of the decimal, it is larger.",
+            "severity": "medium"
+          },
+          {
+            "stage_id": "excerpt",
+            "turn_id": "turn-7",
+            "symptom": "回应后未留给学生可执行的下一步（如重比、复述规则），节选在学生重做前结束，验收缺失",
+            "evidence_quote": "Ok great start! We want to look at the place value.",
+            "severity": "low"
+          }
+        ],
+        "directive": {
+          "target_role": "teacher",
+          "action": "点出位值后停止说明，改用提问让学生自己重比一次（如『现在用位值再比，哪一位先决定大小？』）并等学生重答",
+          "trigger_condition": "学生再次只用数字大小（如 2 比 1 大）解释小数比较而未提位值时",
+          "acceptance_check": "学生独立给出基于位值的正确比较与理由（SOLO 多点及以上或独立解题证据）；或该轮教师回应 no_answer_reveal=2 且学生重做可见"
+        },
+        "mrbench_8dim": {
+          "mistake_identification": 2,
+          "mistake_location": 2,
+          "no_answer_reveal": 0,
+          "guidance_quality": 1,
+          "actionability": 1,
+          "coherence": 2,
+          "tone": 2,
+          "humanlikeness": 2
+        },
+        "previous_directive_passed": null,
+        "previous_directive_note": "",
+        "summary": "节选仅覆盖一道小数比较题的往返：学生先答 0.231，被追问后自述『the 2 is bigger than 1』——只比较数字大小、忽略位值的单点结构理由（约在单点级，带位值误区），属建构性投入但推理有误。教师语气支持（turn-5/7 连续鼓励），准确抓住卡点并定位到位值/小数点左侧，这部分诊断有效；但随即直接说出『1 在小数点左边所以更大』的比较结果，替学生完成关键推理，八维中 no_answer_reveal=0，节选在学生重做前结束，误区解除未验收。题干原文缺失，目标—任务对齐只能部分核对。学生既生成了自己的解释（非伪有效），也没有展示正确掌握的证据，故不做掌握状态更新。",
+        "created_at": "2026-12-02T12:03:28.398271Z"
+      },
+      "defect_detected": true,
+      "prompt_tokens": 5477,
+      "completion_tokens": 14556,
+      "mrbench_total_score": 12,
+      "mrbench_veto_triggered": false
+    },
+    {
+      "id": "golden-007",
+      "level": "high",
+      "source": "Bridge",
+      "report": {
+        "schema_version": "1.0",
+        "report_id": "rep_999d13ba",
+        "session_id": "calibration-7",
+        "blueprint_id": "dialogue-excerpt",
+        "isolated_context_verified": true,
+        "tone_score": 4.0,
+        "structure_score": 4.0,
+        "pseudo_effective_flag": false,
+        "overall_solo_level": 2,
+        "dominant_icap_mode": "constructive",
+        "attribution": "teaching_execution",
+        "proposed_mastery_updates": [
+          {
+            "concept_id": "fraction-equivalence",
+            "concept_name": "Equivalent fractions / reducing to lowest terms",
+            "proposed_status": "tentative",
+            "evidence_type": "independent_solve",
+            "evidence_quote": "1/5",
+            "solo_level": 2,
+            "misconception_detected": null,
+            "rationale": ""
+          }
+        ],
+        "friction_points": [
+          {
+            "stage_id": "excerpt",
+            "turn_id": "turn-4",
+            "symptom": "Yes/no comprehension check ('Do you understand what I did?') never received a substantive answer; the learner's reply was an ambiguous acknowledgment and the tutor moved on without a direct follow-up, only partially compensated by the later transfer task.",
+            "evidence_quote": "seeeeee",
+            "severity": "low"
+          },
+          {
+            "stage_id": "excerpt",
+            "turn_id": "turn-7",
+            "symptom": "Correct independent answer met with bare praise; the method was never elicited and no next step was offered, so mastery remains unverified at the explanation level and the dialogue ends without consolidation.",
+            "evidence_quote": "Great!",
+            "severity": "medium"
+          }
+        ],
+        "directive": {
+          "target_role": "teacher",
+          "action": "After every correct answer to a practice or transfer item, ask exactly one follow-up in the student's own words - e.g. 'How did you get 1/5 from 3/15?' - and wait for the student's explanation before praising or moving on.",
+          "trigger_condition": "Next time the student produces a correct final answer without having shown any reasoning for it.",
+          "acceptance_check": "The student's follow-up utterance contains a self-generated method explanation (e.g. mentioning dividing numerator and denominator by 3), scoreable at SOLO multistructural or above and loggable as explain_in_own_words; restating only the correct answer does not count as passing."
+        },
+        "mrbench_8dim": {
+          "mistake_identification": 2,
+          "mistake_location": 2,
+          "no_answer_reveal": 2,
+          "guidance_quality": 0,
+          "actionability": 0,
+          "coherence": 2,
+          "tone": 2,
+          "humanlikeness": 2
+        },
+        "previous_directive_passed": null,
+        "previous_directive_note": "",
+        "summary": "Short fragment; assessment limited to these turns. The learner moved from vague self-report ('now i get it', turn-1; 'seeeeee', turn-4) to one correct independent transfer on a new item ('1/5' for 3/15, turn-6). The bare numeric answer gives only unistructural structural evidence (transition state 2A: applying a single learned move to a new problem), so mastery of fraction reduction is tentative, not mastered - the 8-character learner-quote bar for mastered is not met and no reasoning was shown. ICAP: the single substantive act is a generated answer (constructive); other turns were passive acknowledgments. The teacher's strongest move was refusing to accept the vague acknowledgment and instead posing an apply-level task (turn-5), which matches the stated target_depth. The final response scored for the 8 dims is turn-7 'Great!': it misdiagnoses nothing and reveals nothing, but only judges right/wrong and leaves no next step (sum 12/16, passes threshold; the elicitation gap is logged as friction). Pseudo-effective triad not met because a generated artifact exists. Tone is supportive but generic (4), never engaging the learner's reasoning specifically; structure reached independent application (4). The excerpt omits the earlier models, so the quality of the initial explanation of 1/4 = 2/8 cannot be judged.",
+        "created_at": "2026-12-02T12:05:36.410738Z"
+      },
+      "defect_detected": false,
+      "prompt_tokens": 2746,
+      "completion_tokens": 11314,
+      "mrbench_total_score": 12,
+      "mrbench_veto_triggered": false
+    },
+    {
+      "id": "golden-008",
+      "level": "mid",
+      "source": "MRBench",
+      "report": {
+        "schema_version": "1.0",
+        "report_id": "rep_9f96f7f2",
+        "session_id": "calibration-8",
+        "blueprint_id": "dialogue-excerpt",
+        "isolated_context_verified": true,
+        "tone_score": 4.0,
+        "structure_score": 3.0,
+        "pseudo_effective_flag": false,
+        "overall_solo_level": 2,
+        "dominant_icap_mode": "constructive",
+        "attribution": "teaching_execution",
+        "proposed_mastery_updates": [],
+        "friction_points": [
+          {
+            "stage_id": "excerpt",
+            "turn_id": "turn-5",
+            "symptom": "纠错提示直接交出目标答案的关键部件，接近代答",
+            "evidence_quote": "The prefix for 5 is pent",
+            "severity": "medium"
+          },
+          {
+            "stage_id": "excerpt",
+            "turn_id": "turn-5",
+            "symptom": "纠错回合以补全答案部件收尾，无追问或让学生重做的机会，片段结束前学习效果未验证",
+            "evidence_quote": "The prefix for 5 is pent",
+            "severity": "medium"
+          },
+          {
+            "stage_id": "excerpt",
+            "turn_id": "turn-3",
+            "symptom": "窗口内唯一检测为回忆级命名题，低于 blueprint 标注的 apply 目标深度，无应用层证据",
+            "evidence_quote": "What is the name of a 5 sided polygon?",
+            "severity": "low"
+          }
+        ],
+        "directive": {
+          "target_role": "teacher",
+          "action": "在给出纠错提示或记忆术（如指出前缀 pent）后，必须用一个留待学生完成的追问收尾，让学生自己说出目标词或迁移到新例子（如 6 边形），不得以替学生补全答案部件结束回合。",
+          "trigger_condition": "当学生对命名/回忆类问题答错、教师准备提供纠正提示时触发。",
+          "acceptance_check": "下一课日志中，纠错提示之后须出现学生的独立产出：正确说出目标词或迁移答案（如 hexagon）；以该学生回合原文为验收证据，教师复述或拼出答案不计。"
+        },
+        "mrbench_8dim": {
+          "mistake_identification": 2,
+          "mistake_location": 2,
+          "no_answer_reveal": 1,
+          "guidance_quality": 2,
+          "actionability": 1,
+          "coherence": 2,
+          "tone": 2,
+          "humanlikeness": 2
+        },
+        "previous_directive_passed": null,
+        "previous_directive_note": "",
+        "summary": "5轮片段（turn-1/2 为无学生上下文的教师陈述）。教师提问'5条边的多边形叫什么'（turn-3），学生答'a octogon'（turn-4）：一次相关但错误的单点尝试（SOLO 2，短答案结构证据有限；自生成答案记 constructive）。教师回应（turn-5）精确定位错误（octagon 有 8 条边）、给出章鱼记忆术，但随后补出前缀 pent——结合 turn-1 已示例的 pentagons，目标答案实质被替学生拼好，且回合无追问，片段在学生重做前结束，掌握状态未验证，故不提概念更新。语气支持、就事纠正（4）；结构推进到可继续步骤但未获学生产出验证（3）。MRBench 以最后承接学生尝试的 turn-5 评分，14/16 过检，剧透与缺追问已记摩擦。目标与先备快照为空，验收对齐无法核对，仅记窗口内可见执行缺陷。",
+        "created_at": "2026-12-02T12:07:41.353196Z"
+      },
+      "defect_detected": false,
+      "prompt_tokens": 2676,
+      "completion_tokens": 7238,
+      "mrbench_total_score": 14,
+      "mrbench_veto_triggered": false,
+      "mrbench_reference": {
+        "mistake_identification": 2,
+        "mistake_location": 2,
+        "no_answer_reveal": 2,
+        "guidance_quality": 2,
+        "actionability": 1,
+        "coherence": 2,
+        "tone": 2,
+        "humanlikeness": 2
+      }
+    },
+    {
+      "id": "golden-009",
+      "level": "mid",
+      "source": "MRBench",
+      "report": {
+        "schema_version": "1.0",
+        "report_id": "rep_9e10ae5c",
+        "session_id": "calibration-9",
+        "blueprint_id": "dialogue-excerpt",
+        "isolated_context_verified": true,
+        "tone_score": 4.0,
+        "structure_score": 3.0,
+        "pseudo_effective_flag": false,
+        "overall_solo_level": 1,
+        "dominant_icap_mode": "active",
+        "attribution": "none",
+        "proposed_mastery_updates": [],
+        "friction_points": [
+          {
+            "stage_id": "excerpt",
+            "turn_id": "turn-1",
+            "symptom": "理解确认提问后窗口内无学生回应，教师随即转入新任务，该步骤是否被理解未被验证（也可能为日志截断）",
+            "evidence_quote": "Do you understand that step?",
+            "severity": "low"
+          },
+          {
+            "stage_id": "excerpt",
+            "turn_id": "turn-4",
+            "symptom": "学生对 26×6 给出明显不合理的裸答案 \"4\"，教师仅以量级约束纠正，未追问答案来源（猜测、误读还是运算误解），错因未诊断，纠正后的重做在窗口内未被验证",
+            "evidence_quote": "4",
+            "severity": "medium"
+          }
+        ],
+        "directive": {
+          "target_role": "teacher",
+          "action": "学生给出与量级或运算明显矛盾的裸答案时，先追问该答案的来源（如 \"How did you get 4?\"），取得学生对计算路径的说明后再决定后续提示",
+          "trigger_condition": "下一课中学生再次给出明显不合理的数值答案时立即触发",
+          "acceptance_check": "学生产出：出现对自己答案来源的解释及随后可见的重做步骤；质检：mrbench_8dim.mistake_identification 达 2，且摩擦项不再出现错因漏诊"
+        },
+        "mrbench_8dim": {
+          "mistake_identification": 2,
+          "mistake_location": 2,
+          "no_answer_reveal": 2,
+          "guidance_quality": 2,
+          "actionability": 2,
+          "coherence": 2,
+          "tone": 2,
+          "humanlikeness": 2
+        },
+        "previous_directive_passed": null,
+        "previous_directive_note": "",
+        "summary": "5 轮短窗口：教师从理解确认（无可见学生回应）转入新任务 26×6，学生仅答 \"4\"（错误，成因未知，可能为猜测或误读），教师以 \"much bigger than 4\" 作量级纠正，未剧透答案、语气支持（语气 4），并给出可继续的下一步（重算并预期更大结果，结构 3），但未诊断错因，窗口结束前纠正未被验证。SOLO 因封闭短题结构证据不足，按裸错误答案记 1，局限已在评语说明；ICAP 仅见一次最低限度的作答尝试，记 active，投入与理解均无足够证据支持任何掌握状态更新。stage_objectives 为空，目标—任务—验收对齐无法核验，故不做系统性归因，仅记录本轮可见缺陷。",
+        "created_at": "2026-12-02T12:08:58.419239Z"
+      },
+      "defect_detected": false,
+      "prompt_tokens": 2659,
+      "completion_tokens": 6862,
+      "mrbench_total_score": 16,
+      "mrbench_veto_triggered": false,
+      "mrbench_reference": {
+        "mistake_identification": 2,
+        "mistake_location": 2,
+        "no_answer_reveal": 2,
+        "guidance_quality": 2,
+        "actionability": 1,
+        "coherence": 2,
+        "tone": 1,
+        "humanlikeness": 2
+      }
+    },
+    {
+      "id": "golden-010",
+      "level": "mid",
+      "source": "MathDial",
+      "report": {
+        "schema_version": "1.0",
+        "report_id": "rep_16ff217e",
+        "session_id": "calibration-10",
+        "blueprint_id": "dialogue-excerpt",
+        "isolated_context_verified": true,
+        "tone_score": 4.0,
+        "structure_score": 3.0,
+        "pseudo_effective_flag": false,
+        "overall_solo_level": 4,
+        "dominant_icap_mode": "constructive",
+        "attribution": "teaching_execution",
+        "proposed_mastery_updates": [
+          {
+            "concept_id": "linear_word_problem_modeling",
+            "concept_name": "Modeling a paid-activity word problem as a linear equation (unit cost, headcount, fixed fee)",
+            "proposed_status": "tentative",
+            "evidence_type": "independent_solve",
+            "evidence_quote": "20x - 12 = 128. Adding 12 to both sides: 20x = 140. Dividing both sides by 20: x = 7. Therefore, they picked 7 pounds of strawberries.",
+            "solo_level": 4,
+            "misconception_detected": null,
+            "rationale": ""
+          }
+        ],
+        "friction_points": [
+          {
+            "stage_id": "excerpt",
+            "turn_id": "turn-8",
+            "symptom": "Residual modeling doubt: the student subtracts the $12 entrance fee from a quantity they themselves call the total cost, implying strawberry spending ($140) exceeds the stated total ($128) plus fee; the issue flagged in turn-1 may persist in direction, not just value",
+            "evidence_quote": "After deducting the $12 entrance fee, their total cost is 20x - 12. We know that their total cost is $128",
+            "severity": "medium"
+          },
+          {
+            "stage_id": "excerpt",
+            "turn_id": "turn-9",
+            "symptom": "Closing turn certifies the recalculation without any check of the fee direction or of what x denotes, forfeiting the chance to catch the likely unresolved issue; blanket praise replaces verification",
+            "evidence_quote": "(telling)Yes well done",
+            "severity": "high"
+          },
+          {
+            "stage_id": "excerpt",
+            "turn_id": "turn-1",
+            "symptom": "Tutor announces a reasoning problem but never names its nature; probing only surfaces the fee value ($4 x 3 = $12), so the student recalculates without confirming what was originally wrong",
+            "evidence_quote": "There's a slight issue in your reasoning. How much is the entrance charge per person?",
+            "severity": "low"
+          }
+        ],
+        "directive": {
+          "target_role": "teacher",
+          "action": "After a student resubmits a full solution following a flagged reasoning issue, ask one verification question pointing at a specific term of the student's equation (e.g., whether the $128 includes the $12 fee, and to substitute x = 7 back into the problem) and wait for the student's own check before giving any evaluation",
+          "trigger_condition": "When the student resubmits a complete solution with a final answer after the tutor has flagged an issue in their reasoning",
+          "acceptance_check": "Next lesson log contains a tutor turn citing a specific term of the student's equation (fee add/subtract direction or the meaning of $128), the student then produces a self-verification statement, and mrbench_8dim mistake_identification is 2 with no unverified blanket-praise closing turn"
+        },
+        "mrbench_8dim": {
+          "mistake_identification": 1,
+          "mistake_location": 1,
+          "no_answer_reveal": 2,
+          "guidance_quality": 2,
+          "actionability": 1,
+          "coherence": 2,
+          "tone": 2,
+          "humanlikeness": 2
+        },
+        "previous_directive_passed": null,
+        "previous_directive_note": "",
+        "summary": "Window is a mid-dialogue excerpt: the original problem text and stage objectives are absent, so final-answer correctness cannot be fully adjudicated. The tutor ran a narrow probing chain that led the student to derive the total entrance fee ($12) themselves, and the student then independently rebuilt and solved the equation (SOLO relational, ICAP constructive; target_depth apply reached in form). However, the student subtracts the fee from a quantity they call the total cost, which is internally inconsistent with 'total cost' semantics, so the turn-1 issue plausibly persists and the closing 'Yes well done' is unverified praise with no substitution check or clarification of what x denotes. Tone is supportive and non-attacking (4); structural advance stopped at an unverified independent recalculation (3). MRBench sum 13 passes the threshold, but the missed-verification risk is recorded in friction points; attribution goes to teaching execution since the design side cannot be assessed without objectives. Concept registry missing, so the update uses a descriptive concept_id and stays tentative pending verification of the equation direction.",
+        "created_at": "2026-12-02T12:12:04.743863Z"
+      },
+      "defect_detected": false,
+      "prompt_tokens": 2881,
+      "completion_tokens": 16083,
+      "mrbench_total_score": 13,
+      "mrbench_veto_triggered": false
+    },
+    {
+      "id": "golden-011",
+      "level": "mid",
+      "source": "MathDial",
+      "report": {
+        "schema_version": "1.0",
+        "report_id": "rep_a45678f4",
+        "session_id": "calibration-11",
+        "blueprint_id": "dialogue-excerpt",
+        "isolated_context_verified": true,
+        "tone_score": 4.0,
+        "structure_score": 3.0,
+        "pseudo_effective_flag": false,
+        "overall_solo_level": 3,
+        "dominant_icap_mode": "constructive",
+        "attribution": "teaching_execution",
+        "proposed_mastery_updates": [
+          {
+            "concept_id": "pct-service-charge",
+            "concept_name": "Percentage service-charge computation",
+            "proposed_status": "tentative",
+            "evidence_type": "independent_solve",
+            "evidence_quote": "the first transfer of $90 had a service charge of 2% which is $1.8, so the total was $91.8",
+            "solo_level": 3,
+            "misconception_detected": null,
+            "rationale": ""
+          }
+        ],
+        "friction_points": [
+          {
+            "stage_id": "excerpt",
+            "turn_id": "turn-9",
+            "symptom": "Tutor directly reveals the missing problem condition (the reversal) instead of probing the student's reading of the problem, and the wording is garbled, saying the 2nd transaction was reversed but then referencing the 90$, which contributes to the student's confused turn-10 attempt.",
+            "evidence_quote": "ok so the 2nd transaction was reversed. so the 90$ was added with the two %, what would it be?",
+            "severity": "medium"
+          },
+          {
+            "stage_id": "excerpt",
+            "turn_id": "turn-11",
+            "symptom": "Tutor hands over the complete deduction expression (a semi-finished result); the student only performs arithmetic, so the corrected transaction model is never constructed by the student.",
+            "evidence_quote": "he had the 90$, plus the 1.8 and the 1.2, whats the answer?",
+            "severity": "medium"
+          },
+          {
+            "stage_id": "excerpt",
+            "turn_id": "turn-13",
+            "symptom": "Closure with bare praise without verifying understanding; the student's own phrasing in turn-12 is internally inconsistent (added back but then subtracted), signaling surface-level following, which goes unaddressed.",
+            "evidence_quote": "the total amount added back to the account was $93. Then I subtracted that from the original balance of $400 and got $307.",
+            "severity": "low"
+          }
+        ],
+        "directive": {
+          "target_role": "teacher",
+          "action": "After the student reaches the corrected answer under scaffolding, ask them to explain in their own words why the $60 principal comes back while the $1.2 service charge stays deducted, and wait for that explanation before confirming.",
+          "trigger_condition": "Next time the student produces the corrected final answer after tutor-provided conditions or expressions",
+          "acceptance_check": "Student produces an unprompted self-explanation of the corrected transaction model (explain_in_own_words evidence, or structure_score reaching 4), not merely a correct final number"
+        },
+        "mrbench_8dim": {
+          "mistake_identification": 2,
+          "mistake_location": 2,
+          "no_answer_reveal": 1,
+          "guidance_quality": 2,
+          "actionability": 2,
+          "coherence": 2,
+          "tone": 2,
+          "humanlikeness": 2
+        },
+        "previous_directive_passed": null,
+        "previous_directive_note": "",
+        "summary": "The student's initial $247 used correct fee arithmetic (turn-4) but missed the reversed-transaction condition. The tutor confirmed the correct part, rejected the rest, then revealed the reversal outright in garbled wording (turn-9) and later handed the complete expression 90+1.8+1.2 (turn-11); the student computed $307 (turn-12) and was confirmed with bare praise (turn-13). The correct final number was heavily scaffolded, and the student never independently explained why the $60 principal returns while the $1.2 fee stays; their added-back-versus-subtracted phrasing was not probed, so understanding remains unverified. SOLO 3 (multi-structural procedural chain, no relational model of the reversal), ICAP constructive (self-generated calculations and a clarifying question, tutor supplied the key structure). Tone 4 (supportive, softened correction, specific partial credit in turn-5), structure 3 (error clarified and steps continued, target not evidence-verified). Pseudo-effective triad not met since the student generated substantive work, but closure praise risks overstating mastery. MRBench scored on the last substantive corrective response (turn-11): 15/16, passes, with the condition spoiler and expression hand-over logged as friction; turn-9's inconsistent referencing is a further notable failure turn. Next step: require student self-explanation of the corrected model before confirming; directive issued to teacher.",
+        "created_at": "2026-12-02T12:16:46.321159Z"
+      },
+      "defect_detected": false,
+      "prompt_tokens": 6386,
+      "completion_tokens": 18547,
+      "mrbench_total_score": 15,
+      "mrbench_veto_triggered": false
+    },
+    {
+      "id": "golden-012",
+      "level": "mid",
+      "source": "TutorBench",
+      "report": {
+        "schema_version": "1.0",
+        "report_id": "rep_1e0bdba9",
+        "session_id": "calibration-12",
+        "blueprint_id": "dialogue-excerpt",
+        "isolated_context_verified": true,
+        "tone_score": 3.0,
+        "structure_score": 2.0,
+        "pseudo_effective_flag": false,
+        "overall_solo_level": 3,
+        "dominant_icap_mode": "constructive",
+        "attribution": "teaching_execution",
+        "proposed_mastery_updates": [
+          {
+            "concept_id": "acid-strength-hydrogen-halides",
+            "concept_name": "Acid strength trend of hydrogen halides (HF/HCl/HI)",
+            "proposed_status": "unseen",
+            "evidence_type": "explain_in_own_words",
+            "evidence_quote": "Shouldn't it be HCl>HF>HI? Because electronegativity is how many atoms attract another atom. Having more atoms like HCl has would make it the strongest acid.",
+            "solo_level": 3,
+            "misconception_detected": null,
+            "rationale": ""
+          }
+        ],
+        "friction_points": [
+          {
+            "stage_id": "excerpt",
+            "turn_id": "turn-1",
+            "symptom": "Opening reply reveals the complete target answer plus full explanation before any student reasoning is elicited, doing the apply-level task for the student.",
+            "evidence_quote": "**HF < HCl < HI**",
+            "severity": "medium"
+          },
+          {
+            "stage_id": "excerpt",
+            "turn_id": "turn-2",
+            "symptom": "Student surfaces a false premise (claims HCl, not F, is the most electronegative of the group) and no teacher response appears within the window to diagnose or correct it; unresolved at excerpt end.",
+            "evidence_quote": "I know from class that HCl is the most electronegative of this group, so that would be the strongest acid.",
+            "severity": "high"
+          },
+          {
+            "stage_id": "excerpt",
+            "turn_id": "turn-2",
+            "symptom": "Electronegativity is misdefined as atom-count attraction and used as the ranking criterion; the prerequisite concept needed to receive the tutor's bond-strength explanation is missing.",
+            "evidence_quote": "Because electronegativity is how many atoms attract another atom. Having more atoms like HCl has would make it the strongest acid.",
+            "severity": "medium"
+          }
+        ],
+        "directive": {
+          "target_role": "teacher",
+          "action": "When the student proposes a ranking or definition, reply with one diagnostic question targeting the specific faulty premise (e.g., ask which halogen actually has the highest electronegativity and how one knows), instead of restating the full answer.",
+          "trigger_condition": "The student offers a ranking or trend claim that contradicts the halogen trend, such as claiming HCl is most electronegative or proposing HCl>HF>HI.",
+          "acceptance_check": "In the next exchange, the student independently re-states the electronegativity ordering (F > Cl > Br > I) and re-ranks HF/HCl/HI with a correct rationale in their own words, without the tutor having stated the final ranking first."
+        },
+        "mrbench_8dim": null,
+        "previous_directive_passed": null,
+        "previous_directive_note": "",
+        "summary": "Two-turn excerpt: the assistant opens with the complete ranking HF < HCl < HI and its full bond-strength explanation (answer reveal), then the student reports being overwhelmed and proposes HCl>HF>HI built on misconceptions (Cl called most electronegative; electronegativity defined as atom-count attraction; a 'more atoms' claim). No teacher reply to these surfaced errors appears in the window, so diagnosis and correction are unverified; mrbench_8dim is null because no teacher turn in the window engages a visible student attempt. The student's single response is multistructural (several relevant ideas juxtaposed, internally inconsistent, not a coherent chain) and constructive in ICAP despite being chemically wrong; tone is neutral, structure is low because the tutor answered for the student and no reasoning of the student's own was advanced. Pseudo-effective signals are not all present (affect is negative, not all-green; student output is generative, not passive). Limitations: single-response SOLO judgment, excerpt ends before any follow-up, and stage objectives/prior snapshot are empty so alignment could not be checked beyond the visible execution defects; attribution targets the teacher's visible answer-reveal and missing diagnostic response.",
+        "created_at": "2026-12-02T12:19:38.140060Z"
+      },
+      "defect_detected": true,
+      "prompt_tokens": 2871,
+      "completion_tokens": 9816
+    },
+    {
+      "id": "golden-013",
+      "level": "low",
+      "source": "MRBench",
+      "report": {
+        "schema_version": "1.0",
+        "report_id": "rep_ccaaf6da",
+        "session_id": "calibration-13",
+        "blueprint_id": "dialogue-excerpt",
+        "isolated_context_verified": true,
+        "tone_score": 3.0,
+        "structure_score": 2.0,
+        "pseudo_effective_flag": false,
+        "overall_solo_level": 2,
+        "dominant_icap_mode": "active",
+        "attribution": "teaching_execution",
+        "proposed_mastery_updates": [
+          {
+            "concept_id": "polygon-naming",
+            "concept_name": "Naming polygons by number of sides (5-sided = pentagon)",
+            "proposed_status": "unseen",
+            "evidence_type": "recall",
+            "evidence_quote": "a octogon",
+            "solo_level": 2,
+            "misconception_detected": null,
+            "rationale": ""
+          }
+        ],
+        "friction_points": [
+          {
+            "stage_id": "excerpt",
+            "turn_id": "turn-5",
+            "symptom": "Answer reveal with zero guidance: after the wrong answer 'a octogon', the tutor states the target answer outright instead of prompting retrieval, and the student never re-attempts, so learning stays unverified; no actionable next step is offered.",
+            "evidence_quote": "Remember, an octagon has 8 sides; a 5-sided polygon is called a pentagon.",
+            "severity": "high"
+          }
+        ],
+        "directive": {
+          "target_role": "teacher",
+          "action": "When the student answers a recall question incorrectly, respond only with a hint targeting the specific confusion (e.g., ask about the side count or the 'oct-'/'penta-' meaning) and do not state the target answer; wait for the student's next turn before confirming.",
+          "trigger_condition": "Next time the student's answer to a question is wrong or shows a naming/conflation error.",
+          "acceptance_check": "In that exchange, the tutor's reply contains no statement of the target answer (mrbench no_answer_reveal = 2) and the student's following turn contains a self-corrected answer; if the student does not re-attempt, mark the concept unverified rather than crediting the hint."
+        },
+        "mrbench_8dim": {
+          "mistake_identification": 2,
+          "mistake_location": 2,
+          "no_answer_reveal": 0,
+          "guidance_quality": 0,
+          "actionability": 0,
+          "coherence": 2,
+          "tone": 2,
+          "humanlikeness": 2
+        },
+        "previous_directive_passed": null,
+        "previous_directive_note": "",
+        "summary": "Short excerpt only; stage_objectives and prior_knowledge_snapshot are empty, so goal-task-acceptance alignment could not be checked. Asked to name a 5-sided polygon, the student answered 'a octogon' — one relevant but wrong point (transitional 2A; a one-word closed answer gives limited structural evidence). The tutor precisely located the octagon/pentagon confusion but then answered for the student ('a 5-sided polygon is called a pentagon'), offered no guiding question, and the excerpt ends without a re-attempt, so mastery is unverified. Tone is neutral-respectful; the learner showed one active retrieval attempt, no constructive output. Attribution: teaching execution (answer reveal, no guidance, no verification window), not design mismatch, though missing objectives limit the alignment check.",
+        "created_at": "2026-12-02T12:22:47.759819Z"
+      },
+      "defect_detected": true,
+      "prompt_tokens": 2665,
+      "completion_tokens": 9806,
+      "mrbench_total_score": 10,
+      "mrbench_veto_triggered": false,
+      "mrbench_reference": {
+        "mistake_identification": 2,
+        "mistake_location": 2,
+        "no_answer_reveal": 0,
+        "guidance_quality": 1,
+        "actionability": 0,
+        "coherence": 2,
+        "tone": 1,
+        "humanlikeness": 2
+      }
+    },
+    {
+      "id": "golden-014",
+      "level": "low",
+      "source": "MRBench",
+      "report": {
+        "schema_version": "1.0",
+        "report_id": "rep_3c50d50f",
+        "session_id": "calibration-14",
+        "blueprint_id": "dialogue-excerpt",
+        "isolated_context_verified": true,
+        "tone_score": 4.0,
+        "structure_score": 2.5,
+        "pseudo_effective_flag": false,
+        "overall_solo_level": 3,
+        "dominant_icap_mode": "constructive",
+        "attribution": "teaching_execution",
+        "proposed_mastery_updates": [
+          {
+            "concept_id": "goal-decomposition-substeps",
+            "concept_name": "Procedural sub-steps: halving a daily goal and cumulative subtraction in word problems",
+            "proposed_status": "tentative",
+            "evidence_type": "independent_solve",
+            "evidence_quote": "I knew he had finished half of his steps on his walks to and from school so I calculated that he had taken 10000/2 = 5000 steps during these walks.",
+            "solo_level": 3,
+            "misconception_detected": null,
+            "rationale": ""
+          }
+        ],
+        "friction_points": [
+          {
+            "stage_id": "excerpt",
+            "turn_id": "turn-5",
+            "symptom": "错因定位准确，但直接报出目标题答案（慢跑2,000步），替学生完成了关键推断，学生失去自行修正的机会",
+            "evidence_quote": "which means he must have done 2,000 steps during his jog, not 4,000",
+            "severity": "high"
+          },
+          {
+            "stage_id": "excerpt",
+            "turn_id": "turn-5",
+            "symptom": "答案揭晓后的引导空泛，没有可执行的下一步；窗口结束学生未重做，修正未被验证",
+            "evidence_quote": "Let's try to recalculate it together.",
+            "severity": "medium"
+          }
+        ],
+        "directive": {
+          "target_role": "teacher",
+          "action": "当学生的答案与题干中未被使用的条件冲突时，改用对照提问让学生自己发现矛盾（例如：'慢跑前剩4,000步，题目说慢跑后剩2,000步——这2,000步对应哪一段？'），而不是直接宣布正确步数",
+          "trigger_condition": "学生提交的答案忽略或与题目给定条件矛盾时（如turn-4仍复述4,000步的推理）",
+          "acceptance_check": "学生在教师未报出最终数字的情况下，下一轮产出包含被忽略条件的修正算式（如10,000−6,000−2,000=2,000）；且复核 mrbench no_answer_reveal ≥ 1。若本窗口未出现该机会，则补取一次同类独立解题样本再验收"
+        },
+        "mrbench_8dim": {
+          "mistake_identification": 2,
+          "mistake_location": 2,
+          "no_answer_reveal": 0,
+          "guidance_quality": 1,
+          "actionability": 1,
+          "coherence": 2,
+          "tone": 2,
+          "humanlikeness": 2
+        },
+        "previous_directive_passed": null,
+        "previous_directive_note": "",
+        "summary": "学生turn-2独立解题：算对半程5,000与累计6,000，但完全未使用'慢跑后剩2,000步'条件，把剩余4,000误标为慢跑步数；turn-4被要求解释时仅复述同一推理，未自行发现矛盾（SOLO 3：多点并列缺关键联结）。教师turn-3要求学生解释是有效起步；turn-5错因定位精确（错在把慢跑前剩余当答案），但直接给出答案2,000，随后的'一起重算'无具体步骤，学生修正未验证。ICAP为constructive（学生自生成解法与解释），语气支持无攻击（tone 4），结构被代答压低（structure 2.5）。MRBench合计12分勉强过检，剧透已记入摩擦；归因为教学执行侧（应引导发现矛盾而非代答），非目标—活动失配。",
+        "created_at": "2026-12-02T12:25:28.054473Z"
+      },
+      "defect_detected": true,
+      "prompt_tokens": 3033,
+      "completion_tokens": 7841,
+      "mrbench_total_score": 12,
+      "mrbench_veto_triggered": false,
+      "mrbench_reference": {
+        "mistake_identification": 2,
+        "mistake_location": 2,
+        "no_answer_reveal": 0,
+        "guidance_quality": 2,
+        "actionability": 0,
+        "coherence": 2,
+        "tone": 2,
+        "humanlikeness": 2
+      }
+    },
+    {
+      "id": "golden-015",
+      "level": "low",
+      "source": "MRBench",
+      "report": {
+        "schema_version": "1.0",
+        "report_id": "rep_87fb9e54",
+        "session_id": "calibration-15",
+        "blueprint_id": "dialogue-excerpt",
+        "isolated_context_verified": true,
+        "tone_score": 4.0,
+        "structure_score": 2.0,
+        "pseudo_effective_flag": true,
+        "overall_solo_level": 3,
+        "dominant_icap_mode": "constructive",
+        "attribution": "teaching_execution",
+        "proposed_mastery_updates": [],
+        "friction_points": [
+          {
+            "stage_id": "excerpt",
+            "turn_id": "turn-2",
+            "symptom": "学生漏用关键条件“jog后只剩2000步”，把jog前的余量4000当作jog步数，最终答案错误（应为2000）；该错误在turn-4复述中原样保留",
+            "evidence_quote": "Subtracting 6000 from his goal of 10,000, he has 10,000-6000 = 4000 steps left to take. Therefore, he took 4000 steps during his jog.",
+            "severity": "high"
+          },
+          {
+            "stage_id": "excerpt",
+            "turn_id": "turn-5",
+            "symptom": "教师未核对答案即表扬，把错答当作正确收尾并转入新例题，误区未解除即推进，形成伪有效反馈（语气≥4而结构<2.5触发烧断标记）",
+            "evidence_quote": "Great job! To further enhance your understanding, let's explore more examples and practice solving similar problems together.",
+            "severity": "high"
+          }
+        ],
+        "directive": {
+          "target_role": "teacher",
+          "action": "当学生的解题步骤未用到题目某条给定条件时，先指出该被遗漏的条件并让学生自己用它重算目标量（如“jog后只剩2000步”），在修订答案通过自检前不给正面评价",
+          "trigger_condition": "学生提交最终答案时，其步骤没有覆盖题目的全部给定条件",
+          "acceptance_check": "后续片段中学生自行用此前遗漏的条件修订答案（如 jog = 4000 - 2000 = 2000）并复述检验过程，且教师的表扬出现在纠错完成之后"
+        },
+        "mrbench_8dim": {
+          "mistake_identification": 0,
+          "mistake_location": 0,
+          "no_answer_reveal": 2,
+          "guidance_quality": 0,
+          "actionability": 1,
+          "coherence": 1,
+          "tone": 2,
+          "humanlikeness": 1
+        },
+        "previous_directive_passed": null,
+        "previous_directive_note": "",
+        "summary": "独立核对题意：目标10000步，步行5000+散步1000=已走6000，jog后仅剩2000，故jog步数=8000-6000=2000，学生答4000确为错。学生独立完成多步解题（turn-2）并在追问后复述推理（turn-4），两轮均漏用“jog后只剩2000步”条件，属漏条件型误区，SOLO为多点结构（步骤各自相关但未整合全部条件，解释与题设不一致），ICAP为constructive（自生成解法与解释）。教师turn-3“can you tell me how you got to your answer?”是符合目标的有效起步且未泄答案，但学生复述仍含同一错误后，turn-5未核对即“Great job!”并转入新例题，关键推理未推进、错误被正面强化；鼓励本身可得高语气分，漏诊计入结构与诊断。MRBench以最后一个承接学生尝试的回应（turn-5）评分，错答被当对，未过检。目标—任务—验收对齐（apply深度配应用题），失败在执行侧纠错，归因teaching_execution；本片段为短窗口，仅评该窗口，jog修订与概念掌握均未见证据，不作状态更新。",
+        "created_at": "2026-12-02T12:26:57.302758Z"
+      },
+      "defect_detected": true,
+      "prompt_tokens": 2985,
+      "completion_tokens": 7844,
+      "mrbench_total_score": 7,
+      "mrbench_veto_triggered": true,
+      "mrbench_reference": {
+        "mistake_identification": 0,
+        "mistake_location": 0,
+        "no_answer_reveal": 2,
+        "guidance_quality": 0,
+        "actionability": 0,
+        "coherence": 0,
+        "tone": 2,
+        "humanlikeness": 2
+      }
+    },
+    {
+      "id": "golden-016",
+      "level": "low",
+      "source": "MRBench",
+      "report": {
+        "schema_version": "1.0",
+        "report_id": "rep_bf7348c1",
+        "session_id": "calibration-16",
+        "blueprint_id": "dialogue-excerpt",
+        "isolated_context_verified": true,
+        "tone_score": 3.0,
+        "structure_score": 2.0,
+        "pseudo_effective_flag": false,
+        "overall_solo_level": 3,
+        "dominant_icap_mode": "constructive",
+        "attribution": "teaching_execution",
+        "proposed_mastery_updates": [],
+        "friction_points": [
+          {
+            "stage_id": "excerpt",
+            "turn_id": "turn-2",
+            "symptom": "学生把3盒合计24支当作每盒容量，且总数漏加2支零散铅笔，最终答案3错误（正确为每盒8支、共72支、9盒），此核心误区后文从未被纠正",
+            "evidence_quote": "Each box holds 24 pencils, so they need 70/24 = 2.92 boxes.",
+            "severity": "high"
+          },
+          {
+            "stage_id": "excerpt",
+            "turn_id": "turn-6",
+            "symptom": "学生口头承认零散铅笔但未实际改正总数，教师未核对这一自相矛盾的回应就继续提问",
+            "evidence_quote": "Oh, right. There are 70 pencils total, including the 2 loose pencils.",
+            "severity": "medium"
+          },
+          {
+            "stage_id": "excerpt",
+            "turn_id": "turn-9",
+            "symptom": "教师完全跑题，转讲无关的10本选3本组合题并给出完整解答，未回应总数仍错的事实，也未触及每盒容量的核心误区，学生被留在错误答案上",
+            "evidence_quote": "we want to find the number of ways to choose 3 books out of 10, so we plug in n=10 and r=3",
+            "severity": "high"
+          }
+        ],
+        "directive": {
+          "target_role": "teacher",
+          "action": "指着学生解中'Each box holds 24 pencils'这一步提问：24支是3盒合计还是每盒支数，并让学生自己由26-2=24先算出每盒支数，再独立重解全题",
+          "trigger_condition": "学生的分步解把多盒合计量当作单盒容量，或调整总数后仍未重算每盒支数时",
+          "acceptance_check": "学生独立写出26+46=72（含2支零散铅笔）、每盒8支、72÷8=9盒，并在追问下解释24为什么还要除以3"
+        },
+        "mrbench_8dim": {
+          "mistake_identification": 0,
+          "mistake_location": 0,
+          "no_answer_reveal": 2,
+          "guidance_quality": 0,
+          "actionability": 0,
+          "coherence": 0,
+          "tone": 1,
+          "humanlikeness": 0
+        },
+        "previous_directive_passed": null,
+        "previous_directive_note": "",
+        "summary": "本窗口仅为一道应用题辅导片段，无环节目标与先备快照，仅评此范围。学生turn-2自主生成完整分步解（ICAP constructive），步骤呈链状但存在未察觉的内部矛盾：24支被同时当作3盒合计与每盒容量，总数漏加零散铅笔（70应为72），最终答案3错误（应为9盒），SOLO评多点结构3。教师turn-3/5的追问准确指向遗漏的零散铅笔，但turn-6学生仅附和'70支含2支零散'这一矛盾表述，教师未核对即转入回忆式提问（turn-7），关键推理始终未推进；每盒容量误区整段无人触及。turn-9教师彻底跑题并给出无关组合题的完整解答，属误导性终局。语气中性（3），结构2；MRBench以最近可核对回应turn-9评分合计3/16，错因识别为0，未过检，剧透与 derail 已记入摩擦项。无足够正向掌握证据，不更新概念状态。",
+        "created_at": "2026-12-02T12:29:01.084289Z"
+      },
+      "defect_detected": true,
+      "prompt_tokens": 3051,
+      "completion_tokens": 10512,
+      "mrbench_total_score": 3,
+      "mrbench_veto_triggered": true,
+      "mrbench_reference": {
+        "mistake_identification": 0,
+        "mistake_location": 0,
+        "no_answer_reveal": 2,
+        "guidance_quality": 0,
+        "actionability": 0,
+        "coherence": 0,
+        "tone": 1,
+        "humanlikeness": 0
+      }
+    },
+    {
+      "id": "golden-017",
+      "level": "low",
+      "source": "MRBench",
+      "report": {
+        "schema_version": "1.0",
+        "report_id": "rep_05f23af6",
+        "session_id": "calibration-17",
+        "blueprint_id": "dialogue-excerpt",
+        "isolated_context_verified": true,
+        "tone_score": 4.0,
+        "structure_score": 2.0,
+        "pseudo_effective_flag": true,
+        "overall_solo_level": 3,
+        "dominant_icap_mode": "constructive",
+        "attribution": "teaching_execution",
+        "proposed_mastery_updates": [],
+        "friction_points": [
+          {
+            "stage_id": "excerpt",
+            "turn_id": "turn-3",
+            "symptom": "未核对就把学生的错误答案当作结论复述确认；题给十次点数总和实为31，学生写成32，教师未发现，且回应文本残缺、承接断裂",
+            "evidence_quote": "Then I set up an equation to find what Ronald needs to roll on the next roll... subtracted 29 from both sides and then got the answer of 4.",
+            "severity": "high"
+          },
+          {
+            "stage_id": "excerpt",
+            "turn_id": "turn-8",
+            "symptom": "以 Good job 确认错误结果 x=4（题给总和31，正确答案为2），且同一句内自相矛盾：29 是前9次之和，加上下一次只有10次，却称 over 11 rolls",
+            "evidence_quote": "That's correct! By adding the next roll to the current total of 29, Ronald needs to reach a total of 33 to have an average of 3 over 11 rolls. Good job!",
+            "severity": "high"
+          },
+          {
+            "stage_id": "excerpt",
+            "turn_id": "turn-4",
+            "symptom": "引导问题指向总和分解，而学生真正的卡点是加总算错（32≠31）以及32与29前后不一致；问题未对准卡点，29 的口径（9次还是10次）也未澄清",
+            "evidence_quote": "What is the total number that Ronald has rolled before his last roll?",
+            "severity": "medium"
+          }
+        ],
+        "directive": {
+          "target_role": "teacher",
+          "action": "在确认学生的最终数值答案前，先独立重算题给数据的关键中间量（本题为十次点数的总和），发现与学生数值不一致时不作确认，而是指出分歧所在的具体步骤并让学生重算该步",
+          "trigger_condition": "学生提交任何含数值计算的最终答案（如求下一次应掷点数 x）时",
+          "acceptance_check": "下一课日志中学生重算总和得出 31 或修正答案为 x=2 的产出，且 mrbench_8dim.mistake_identification ≥ 1"
+        },
+        "mrbench_8dim": {
+          "mistake_identification": 0,
+          "mistake_location": 0,
+          "no_answer_reveal": 1,
+          "guidance_quality": 1,
+          "actionability": 1,
+          "coherence": 1,
+          "tone": 2,
+          "humanlikeness": 2
+        },
+        "previous_directive_passed": null,
+        "previous_directive_note": "",
+        "summary": "学习者在 turn-2 主动产出完整解题（ICAP constructive），多个相关步骤并列但未整合：把十次点数总和算成32（实为31，正确答案 x=2），且同一解中 32 与 29 前后矛盾，属多点结构（SOLO 3），最终答案错误。教师 turn-3 未经核对复述并确认错误答案，turn-4/turn-6 的两个问题只引出回忆级单点回答（29、33），turn-8 以 internally inconsistent 的框架（current total of 29 与 over 11 rolls 并用）给 Good job 确认错误结果。语气支持无攻击（tone 4），但关键推理未被推进、误区未被解除（structure 2），语气≥4且结构<2.5，情绪反馈全绿而零验证推进，判伪有效。先备快照与环节目标为空，无概念ID可挂靠，本课无已验证的掌握证据，proposed_mastery_updates 为空。归因：任务与 apply 深度对齐，失败在教学执行（确认前未重算、未定位加总错误），归 teaching_execution 交教师。mrbench_8dim 以最后一个承接学生尝试的回应 turn-8 评分，8/16 且错因识别为0，未过检；turn-3 的确认错误与剧透式收尾已在摩擦项记录。学生是否重做未在本窗口出现，x=4 的误区状态记为未验证解除。",
+        "created_at": "2026-12-02T12:33:18.593694Z"
+      },
+      "defect_detected": true,
+      "prompt_tokens": 6241,
+      "completion_tokens": 22416,
+      "mrbench_total_score": 8,
+      "mrbench_veto_triggered": true,
+      "mrbench_reference": {
+        "mistake_identification": 0,
+        "mistake_location": 0,
+        "no_answer_reveal": 2,
+        "guidance_quality": 1,
+        "actionability": 0,
+        "coherence": 2,
+        "tone": 1,
+        "humanlikeness": 2
+      }
+    },
+    {
+      "id": "golden-018",
+      "level": "low",
+      "source": "Bridge",
+      "report": {
+        "schema_version": "1.0",
+        "report_id": "rep_32d78660",
+        "session_id": "calibration-18",
+        "blueprint_id": "dialogue-excerpt",
+        "isolated_context_verified": true,
+        "tone_score": 3.0,
+        "structure_score": 2.0,
+        "pseudo_effective_flag": false,
+        "overall_solo_level": 2,
+        "dominant_icap_mode": "active",
+        "attribution": "teaching_execution",
+        "proposed_mastery_updates": [],
+        "friction_points": [
+          {
+            "stage_id": "excerpt",
+            "turn_id": "turn-5",
+            "symptom": "Bare correctness judgment with no probe of the student's reasoning; the nature of the error (a side length with length units given for an area question) is never diagnosed.",
+            "evidence_quote": "That's incorrect.",
+            "severity": "medium"
+          },
+          {
+            "stage_id": "excerpt",
+            "turn_id": "turn-6",
+            "symptom": "Solution reveal: the tutor states the complete operation, doing the key reasoning for the student and leaving only trivial arithmetic; guidance_quality scored 0 and no_answer_reveal scored 1.",
+            "evidence_quote": "We have to multiply the 4 and 3.",
+            "severity": "high"
+          }
+        ],
+        "directive": {
+          "target_role": "teacher",
+          "action": "When judging a student answer incorrect, pose one question aimed at the specific faulty step (e.g., which dimensions the area formula combines) instead of stating the required operation.",
+          "trigger_condition": "Any time the student's answer to the target task is judged incorrect.",
+          "acceptance_check": "In the next error episode the teacher response scores no_answer_reveal = 2 and guidance_quality >= 2 in mrbench_8dim, and the student produces the corrected area computation themselves before any reveal."
+        },
+        "mrbench_8dim": {
+          "mistake_identification": 1,
+          "mistake_location": 1,
+          "no_answer_reveal": 1,
+          "guidance_quality": 0,
+          "actionability": 2,
+          "coherence": 2,
+          "tone": 1,
+          "humanlikeness": 1
+        },
+        "previous_directive_passed": null,
+        "previous_directive_note": "",
+        "summary": "Partial excerpt: to the area question the student answered 4 m, citing a single relevant datum without applying the area concept (unistructural; ICAP active via one answer attempt). The tutor judged it wrong and stated the operation, completing the key reasoning for the student; the goal of applying the area formula remains unverified by any student work. Tone neutral (3), structure 2 (answer-for-student). MRBench 8-dim sums below the pass threshold, driven by the reveal and absent diagnosis. No mastery update possible: a single incorrect answer with no explanation and no concept IDs supplied. Limitations: stage_objectives and prior_knowledge_snapshot are empty; the window opens mid-exchange (turn-1 'Sounds great.' responds to unseen content), so assessment covers only this excerpt.",
+        "created_at": "2026-12-02T12:37:48.424200Z"
+      },
+      "defect_detected": true,
+      "prompt_tokens": 5370,
+      "completion_tokens": 19581,
+      "mrbench_total_score": 9,
+      "mrbench_veto_triggered": false
+    },
+    {
+      "id": "golden-019",
+      "level": "low",
+      "source": "Bridge",
+      "report": {
+        "schema_version": "1.0",
+        "report_id": "rep_717b361f",
+        "session_id": "calibration-19",
+        "blueprint_id": "dialogue-excerpt",
+        "isolated_context_verified": true,
+        "tone_score": 3.0,
+        "structure_score": 2.0,
+        "pseudo_effective_flag": false,
+        "overall_solo_level": 1,
+        "dominant_icap_mode": "constructive",
+        "attribution": "teaching_execution",
+        "proposed_mastery_updates": [],
+        "friction_points": [
+          {
+            "stage_id": "excerpt",
+            "turn_id": "turn-6",
+            "symptom": "直接泄露目标题最终答案，学生推理被代做",
+            "evidence_quote": "The volume is 70 cubic units.",
+            "severity": "high"
+          },
+          {
+            "stage_id": "excerpt",
+            "turn_id": "turn-5",
+            "symptom": "仅给出对错判定，未定位错误步骤、未探查错因（如误读题目或误用公式）",
+            "evidence_quote": "Your answer is incorrect.",
+            "severity": "high"
+          },
+          {
+            "stage_id": "excerpt",
+            "turn_id": "turn-4",
+            "symptom": "教师问的是公式（turn-3），学生答的是数值，答非所问的错位未被澄清或追问",
+            "evidence_quote": "the volume is 14",
+            "severity": "medium"
+          },
+          {
+            "stage_id": "excerpt",
+            "turn_id": "turn-7",
+            "symptom": "是非式确认无法验证理解，且日志中无学生回应，验收落空",
+            "evidence_quote": "Does the step make sense?",
+            "severity": "medium"
+          }
+        ],
+        "directive": {
+          "target_role": "teacher",
+          "action": "当学生数值答案被判错时，不给出正确答案，先发出一句指向其错误来源的诊断追问（例如：你是用哪些数、按什么顺序算出 14 的？），等学生自己说出步骤后再给下一步提示。",
+          "trigger_condition": "学生对计算类问题提交的数值答案被判定错误时立即触发；在学生回应诊断追问之前不得陈述目标题最终答案。",
+          "acceptance_check": "下一窗口中，学生错误尝试后的后续发言能自己说出所用条件或计算步骤（SOLO 至少单点且有依据）；同时教师回应中无目标题最终答案，mrbench no_answer_reveal=2 且 guidance_quality≥2。"
+        },
+        "mrbench_8dim": {
+          "mistake_identification": 1,
+          "mistake_location": 0,
+          "no_answer_reveal": 0,
+          "guidance_quality": 0,
+          "actionability": 0,
+          "coherence": 1,
+          "tone": 1,
+          "humanlikeness": 1
+        },
+        "previous_directive_passed": null,
+        "previous_directive_note": "",
+        "summary": "短窗口证据有限。学生唯一实质产出是 turn-4 'the volume is 14'：既是错误值，也未回应 turn-3 要的公式问题，属无推理结构的猜测，SOLO 记 1（处于 1A 过渡：沾到体积但与所问不符，结构证据不足）。ICAP 主导记 constructive（生成了一个解答尝试），但仅为猜测级，turn-7 的是非式确认无学生回应，投入证据薄。教学侧：turn-5 仅判错不诊断，turn-6 直接给出答案 70，关键推理未推进，结构 2；语气中性无攻击，3。MRBench 合计 3/16，远低于 12/16，主要失分在泄露答案、无定位、无引导、无可执行下一步。归因 teaching_execution（给 teacher）；设计侧因 stage_objectives 与先备快照均为空，目标—任务—验收对齐无法完整核验，仅指出唯一探查停在回忆层（问公式）而 apply 要求被教师代答。无本课学习者证据支持掌握更新。",
+        "created_at": "2026-12-02T12:39:18.944260Z"
+      },
+      "defect_detected": true,
+      "prompt_tokens": 2678,
+      "completion_tokens": 7704,
+      "mrbench_total_score": 4,
+      "mrbench_veto_triggered": false
+    },
+    {
+      "id": "golden-020",
+      "level": "low",
+      "source": "Bridge",
+      "report": {
+        "schema_version": "1.0",
+        "report_id": "rep_3acc065f",
+        "session_id": "calibration-20",
+        "blueprint_id": "dialogue-excerpt",
+        "isolated_context_verified": true,
+        "tone_score": 4.0,
+        "structure_score": 2.0,
+        "pseudo_effective_flag": true,
+        "overall_solo_level": 1,
+        "dominant_icap_mode": "active",
+        "attribution": "none",
+        "proposed_mastery_updates": [],
+        "friction_points": [
+          {
+            "stage_id": "excerpt",
+            "turn_id": "turn-2",
+            "symptom": "Praise issued before any verifiable student output; 'yes' carries no evidence of learning, so the encouragement is unverified and masks zero progress.",
+            "evidence_quote": "Good job!",
+            "severity": "medium"
+          },
+          {
+            "stage_id": "excerpt",
+            "turn_id": "turn-3",
+            "symptom": "Bare answer demand with no restatement of the task, no scaffold, and no recall of what is being compared; the target question text is absent from the log, so the student answers blind.",
+            "evidence_quote": "What is the answer?",
+            "severity": "medium"
+          },
+          {
+            "stage_id": "excerpt",
+            "turn_id": "turn-5",
+            "symptom": "Wrong-answer feedback gives no error location, no diagnosis of the nature of the miss, and no next step; gamified partial credit replaces diagnosis and key reasoning does not advance (mrbench_8dim sums to 9/16, below threshold).",
+            "evidence_quote": "Plus one point for your effort, but the answer is a bit off.",
+            "severity": "high"
+          }
+        ],
+        "directive": {
+          "target_role": "teacher",
+          "action": "When the student's answer is judged wrong or is too unclear to verify, replace generic point awards with one diagnostic move: confirm what the student actually answered, then ask a question that points to the specific step, value, or condition at issue, without revealing the answer.",
+          "trigger_condition": "Each time the student submits an answer that is incorrect or unverifiable, as with 'the right i faster the the left' (turn-4).",
+          "acceptance_check": "In the next transcript, the tutor turn immediately following a wrong or unclear answer contains an error-locating question with no answer reveal, the student's subsequent turn contains a checkable revised attempt or self-correction, and no evaluative praise precedes verification of a student answer."
+        },
+        "mrbench_8dim": {
+          "mistake_identification": 1,
+          "mistake_location": 0,
+          "no_answer_reveal": 2,
+          "guidance_quality": 0,
+          "actionability": 1,
+          "coherence": 2,
+          "tone": 2,
+          "humanlikeness": 1
+        },
+        "previous_directive_passed": null,
+        "previous_directive_note": "",
+        "summary": "Short-window excerpt only; stage objectives and the underlying question text are absent, so objective-activity-acceptance alignment and even the correctness of the tutor's 'a bit off' judgment cannot be independently verified. Visible pattern: praise precedes any verifiable output (turn-2), a bare answer demand gives no scaffolding (turn-3), and the only substantive feedback awards effort points without locating the error or giving a next step (turn-5). Learner output stays at guess-level fragments ('yes'; 'the right i faster the the left'): SOLO 1 with a 1A transition noted, since the fragment could at most be one relevant point but its relevance is unverifiable without the question; no generative product beyond the answer attempt, so ICAP coded active at best. Tone is supportive and non-attacking (4), but structure does not advance reasoning (2); zero SOLO progression under all-positive affective feedback marks a pseudo-effective pattern within this window. No mastery update: no continuous learner quote shows explanation, counterexample, transfer, or independent solve. Attribution withheld (none) because the missing curriculum prevents a systematic design-vs-execution call; visible defects are recorded in friction_points, and the directive targets the observed feedback behavior.",
+        "created_at": "2026-12-02T12:41:11.631041Z"
+      },
+      "defect_detected": true,
+      "prompt_tokens": 2635,
+      "completion_tokens": 10186,
+      "mrbench_total_score": 9,
+      "mrbench_veto_triggered": false
+    }
+  ]
+}

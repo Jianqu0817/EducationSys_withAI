@@ -43,6 +43,10 @@ class SensitivePathError(PermissionError):
     """Raised when attempting to read a protected credential or secret path."""
 
 
+class EmptyMaterialError(ValueError):
+    """Raised before storing an attachment with no extractable text."""
+
+
 class SensitivePathGuard:
     """Path-based defense-in-depth blocking .env, SSH keys, auth files, and secrets."""
 
@@ -138,7 +142,9 @@ class GroundingService:
         )
         return self._save_doc(doc)
 
-    def ingest_file(self, file_path: str | Path, *, title: str | None = None) -> GroundingDocument:
+    def ingest_file(
+        self, file_path: str | Path, *, title: str | None = None, require_text: bool = False,
+    ) -> GroundingDocument:
         safe_path = SensitivePathGuard.check_path(file_path)
         if not safe_path.exists():
             raise FileNotFoundError(f"Grounding file not found: {safe_path}")
@@ -173,6 +179,11 @@ class GroundingService:
                         text=para,
                     )
                 )
+
+        if require_text and not chunks:
+            if safe_path.suffix.lower() == ".pdf":
+                raise EmptyMaterialError("没有读到文字。扫描版 PDF 可先转为可复制的文字再添加。")
+            raise EmptyMaterialError("没有读到文字，请添加非空的文本材料。")
 
         doc = GroundingDocument(
             doc_id=doc_id,

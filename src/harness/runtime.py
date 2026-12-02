@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import asyncio
 import json
+import re
 import uuid
 from dataclasses import dataclass, field
 from datetime import datetime, timezone
@@ -15,8 +16,8 @@ from ..agents.designer import CoursePlanExhaustedError, DesignerAgent
 from ..agents.intake import IntakeAgent, IntakeDecision
 from ..agents.memory_consolidator import MemoryConsolidatorAgent
 from ..agents.practitioner import PractitionerAgent
-from ..agents.teacher import TEACHER_TOOLS, load_teacher_skill
-from ..grounding.document_store import GroundingChunk, GroundingDocument, GroundingService
+from ..agents.teacher import load_teacher_skill, teacher_tools_for_sources
+from ..grounding.document_store import GroundingChunk, GroundingDocument, GroundingService, SensitivePathError
 from ..grounding.research import CurriculumResearcher, ResearchDossier, ResearchSettings, ResearchUnavailableError
 from .gates import ForbiddenPhraseGuard, IsolatedAssessorInput, SanitizedTurn, is_non_attempt
 from .kb_loader import PedagogyKBLoader
@@ -46,7 +47,9 @@ from .models.ui_events import (
 )
 from .output_filter import StreamChannelSplitter, UserTextFilter, sanitize_user_text
 from .personas import DEFAULT_PERSONA, DEFAULT_SCENE, load_personas
-from .projection import CompactionManager, build_dynamic_system_prompt, format_learner_memory_compact, to_llm_messages
+from .projection import (
+    CompactionManager, build_dynamic_system_prompt, current_board_target_ids, format_learner_memory_compact, to_llm_messages,
+)
 from .providers.base import LLMResult, ModelSlot, ProviderConfigError, ProviderMessage, ToolDefinition
 from .providers.registry import HarnessSettings, ProviderRegistry
 from .state_machine import LessonStateMachine
@@ -93,8 +96,54 @@ class _TeacherRound:
         ]
 
 
-_ARTIFACT_TOOLS = frozenset({"patch_whiteboard", "emit_interaction_card", "highlight_source", "research_topic"})
+_ARTIFACT_TOOLS = frozenset({
+    "patch_whiteboard", "emit_interaction_card", "highlight_source", "research_topic", "blackboard_put_figure",
+})
+_STRUCTURED_TEACHER_ARGS = {
+    "patch_whiteboard": {"nodes": list, "edges": list, "block": dict},
+    "emit_interaction_card": {"options": list},
+}
 
+
+def _heal_teacher_tool_args(tool_name: str, args: dict[str, Any]) -> None:
+    """Unquote only tool parameters with a known non-string shape."""
+    for name, expected_type in _STRUCTURED_TEACHER_ARGS.get(tool_name, {}).items():
+        value = args.get(name)
+        if isinstance(value, str) and value.lstrip().startswith("[" if expected_type is list else "{"):
+            try:
+                decoded = json.loads(value)
+            except json.JSONDecodeError:
+                continue
+            if isinstance(decoded, expected_type):
+                args[name] = decoded
+    beat_index = args.get("beat_index")
+    if tool_name == "direct_stage" and isinstance(beat_index, str) and re.fullmatch(r"[+-]?[0-9]+", beat_index.strip()):
+        try:
+            args["beat_index"] = int(beat_index)
+        except ValueError:
+            pass  # Leave invalid integers to the tool's normal validation.
+
+
+
+def _resolve_pointer_target(requested_id: str, targets: list[str]) -> str | None:
+    if requested_id in targets:
+        return requested_id
+    requested = requested_id.strip().casefold()
+    if not requested:
+        return None
+
+    canonical_ids = [(target, target.casefold()) for target in targets]
+    matches = [target for target, canonical in canonical_ids if requested == canonical]
+    if not matches:
+        matches = [
+            target for target, canonical in canonical_ids
+            if (len(requested) > 1 and canonical.startswith(requested))
+            or any(
+                canonical.endswith(separator + requested) or requested.endswith(separator + canonical)
+                for separator in ":-_."
+            )
+        ]
+    return matches[0] if len(matches) == 1 else None
 
 
 _EVENT_TEXT_FIELDS = {
@@ -1102,6 +1151,7 @@ class LearningHarnessRuntime:
                 grounding_summary=grounding_excerpts,
                 persona=self.personas.teacher(session.persona_id),
                 active_directive=self._teaching_directive(session, blueprint),
+                board_target_ids=current_board_target_ids(self.jsonl_store.read_events(session_id)),
             )
             llm_messages = to_llm_messages(
                 system_prompt=system_prompt,
@@ -1111,10 +1161,10 @@ class LearningHarnessRuntime:
             )
 
             stage = LessonStateMachine.current_stage(blueprint, session)
-            tools: list[ToolDefinition] = TEACHER_TOOLS
+            tools = teacher_tools_for_sources(self.grounding, session.source_doc_ids)
             if stage.stage_id == "stage_warmup":
-                tools = []
-                for tool in TEACHER_TOOLS:
+                warmup_tools: list[ToolDefinition] = []
+                for tool in tools:
                     if tool.name == "log_learning_signal":
                         tool = tool.model_copy(deep=True)
                         tool.parameters["properties"].update({
@@ -1122,7 +1172,8 @@ class LearningHarnessRuntime:
                             "answer_quote": {"type": "string", "description": "Verbatim attempted answer from this learner turn (not a self-report)."},
                         })
                         tool.parameters["required"] += ["concept_id", "answer_quote"]
-                    tools.append(tool)
+                    warmup_tools.append(tool)
+                tools = warmup_tools
 
             # Watermark side chats once included in main context
             if undelivered_side:
@@ -1132,7 +1183,7 @@ class LearningHarnessRuntime:
                     turn_id,
                 )
 
-            provider, model_name = self.registry.get_provider(ModelSlot.STRONG)
+            provider, model_name = self.registry.get_fast_provider()
             total_pt = 0
             total_ct = 0
             has_visible_text = False
@@ -1416,6 +1467,7 @@ class LearningHarnessRuntime:
             return json.dumps({"error": "工具参数不是有效的 JSON。"}, ensure_ascii=False), session
         if not isinstance(args, dict):
             return json.dumps({"error": "工具参数必须是 JSON 对象。"}, ensure_ascii=False), session
+        _heal_teacher_tool_args(tool_name, args)
 
         # Research or control-mode edits may have attached sources while the provider streamed.
         session, _ = self.get_session(session.session_id)
@@ -1465,6 +1517,8 @@ class LearningHarnessRuntime:
             try:
                 wb_payload = WhiteboardPatchPayload.model_validate(args)
                 block = wb_payload.block
+                if block is not None and block["kind"] == "pdf_figure":
+                    raise ValueError("请用 blackboard_put_figure 裁切当前课堂 PDF 后再贴到板书。")
                 if block is not None and block["kind"] == "svg_figure":
                     svg = block["data"].get("svg")
                     if not isinstance(svg, str):
@@ -1480,6 +1534,33 @@ class LearningHarnessRuntime:
             await self._emit_event(session.session_id, turn_id, "whiteboard_patch", wb_payload.model_dump(mode="json"))
             return json.dumps({"ok": True, "action": wb_payload.action, "operation": wb_payload.operation}), session
 
+        if tool_name == "blackboard_put_figure":
+            from ..grounding.pdf_vision import PdfVisionService
+            from .tools_pdf import blackboard_put_figure
+
+            if args.get("doc_id") not in session.source_doc_ids:
+                return json.dumps({"error": "只可裁切当前课堂已绑定的 PDF。"}, ensure_ascii=False), session
+            try:
+                patch = await asyncio.to_thread(
+                    blackboard_put_figure, PdfVisionService(self.grounding, self.data_dir), **args,
+                )
+            except (FileNotFoundError, SensitivePathError, TypeError, ValueError) as exc:
+                return json.dumps({"error": str(exc)}, ensure_ascii=False), session
+
+            # Match the teaching page selected by the existing board events.
+            pages = {patch.page_id}
+            for event in self.jsonl_store.read_events(session.session_id):
+                if event.type != "whiteboard_patch":
+                    continue
+                action, page_id = event.payload.get("action"), event.payload.get("page_id")
+                if action == "new_page" and page_id:
+                    pages.add(page_id)
+                if action in ("new_page", "focus_page") and page_id in pages:
+                    patch.page_id = page_id
+            await self._emit_event(session.session_id, turn_id, "whiteboard_patch", patch.model_dump(mode="json"))
+            assert patch.block is not None
+            return json.dumps({"ok": True, "element_id": patch.block["element_id"]}), session
+
         if tool_name == "direct_stage":
             pointer = {
                 name: args[f"pointer_{name}"]
@@ -1490,19 +1571,33 @@ class LearningHarnessRuntime:
                 directive = StageDirectivePayload.model_validate({**args, "pointer": pointer or None})
             except ValueError as exc:
                 return json.dumps({"error": str(exc)}, ensure_ascii=False), session
+            result: dict[str, Any] = {"ok": True, "beat_index": directive.beat_index}
+            if directive.pointer is not None:
+                targets = current_board_target_ids(self.jsonl_store.read_events(session.session_id))
+                target = _resolve_pointer_target(directive.pointer.target_id, targets)
+                if target is None:
+                    return json.dumps({
+                        "error": "指针目标不在当前页或不唯一；使用已有 ID，或省略指针继续讲解。",
+                        "valid_element_ids": targets,
+                    }, ensure_ascii=False), session
+                directive.pointer.target_id = target
+                result["pointer_target_id"] = target
             await self._emit_event(session.session_id, turn_id, "stage_directive", directive.model_dump(mode="json"))
-            return json.dumps({"ok": True, "beat_index": directive.beat_index}), session
+            return json.dumps(result, ensure_ascii=False), session
 
         if tool_name == "emit_interaction_card":
-            card_payload = InteractionCardPayload(
-                card_kind=args.get("card_kind", "comprehension_check"),
-                card_id=f"card_{uuid.uuid4().hex[:8]}",
-                title=str(args.get("title", "理解确认")),
-                prompt=str(args.get("prompt", "")),
-                options=list(args.get("options", [])),
-                hint_level=session.hint_level,
-                concept_id=args.get("concept_id"),
-            )
+            try:
+                card_payload = InteractionCardPayload(
+                    card_kind=args.get("card_kind", "comprehension_check"),
+                    card_id=f"card_{uuid.uuid4().hex[:8]}",
+                    title=str(args.get("title", "理解确认")),
+                    prompt=str(args.get("prompt", "")),
+                    options=args.get("options", []),
+                    hint_level=session.hint_level,
+                    concept_id=args.get("concept_id"),
+                )
+            except ValueError as exc:
+                return json.dumps({"error": str(exc)}, ensure_ascii=False), session
             await self._emit_event(session.session_id, turn_id, "interaction_card", card_payload.model_dump(mode="json"))
             return json.dumps({"card_id": card_payload.card_id}, ensure_ascii=False), session
 

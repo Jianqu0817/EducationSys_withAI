@@ -2,32 +2,44 @@
 
 from __future__ import annotations
 
+import json
 import re
 import sys
 from contextlib import asynccontextmanager
+from email import policy
+from email.parser import BytesParser
+from io import BytesIO
 from pathlib import Path
 from typing import Any, AsyncIterator, Literal
 from urllib.parse import urlsplit
+from uuid import uuid4
 
 from dotenv import set_key
-from fastapi import FastAPI, HTTPException, Query, Request
+from fastapi import Depends, FastAPI, HTTPException, Query, Request, UploadFile
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import FileResponse, StreamingResponse
 from pydantic import BaseModel, ConfigDict, Field, SecretStr, ValidationError
+from pypdf.errors import PyPdfError
 
 from ..agents.designer import BlueprintCompilationError, CoursePlanExhaustedError
+from ..agents.intake import IntakeDecisionError
 from ..agents.practitioner import PracticeProtocolError
 
-from ..grounding.document_store import SensitivePathError
+from ..grounding.document_store import EmptyMaterialError, SensitivePathError
 from ..grounding.research import ResearchUnavailableError
+from ..harness.course_workspace import OPENING, CourseNotFoundError, CourseStateError, CourseWorkspace
 from ..harness.models.learner_state import InsightCategory
 from ..harness.models.lesson_blueprint import ControlMode, PracticePreference, ScenarioType, TargetDepth
 from ..harness.output_filter import sanitize_user_text
 from ..harness.personas import DEFAULT_PERSONA, DEFAULT_SCENE, PresentationChoiceError
 from ..harness.projection import learner_blueprint, project_view
+from ..harness.providers.base import ProviderConfigError
 from ..harness.providers.registry import HarnessSettings
 from ..harness.runtime import LearningHarnessRuntime, LessonProgressError, SessionBusyError, SessionNotFoundError
+from ..grounding.tts_minimax import MINIMAX_ENDPOINTS
 from .mock_scenario import stream_mock_paper_events
+from .routes_pdf import create_pdf_router
+from .routes_audio import create_audio_router
 
 
 class CreateSessionRequest(BaseModel):
@@ -49,6 +61,11 @@ class CreatePracticeRequest(BaseModel):
     topic: str = ""
     learner_id: str = "default_learner"
     persona_id: str = DEFAULT_PERSONA
+
+
+class PrepareIntakeRequest(BaseModel):
+    persona_id: str
+    scene_id: str
 
 
 class SubmitTurnRequest(BaseModel):
@@ -106,6 +123,11 @@ class PresentationSettings(BaseModel):
     font_scale: float = Field(default=1.0, ge=0.9, le=1.3)
     default_persona_id: str = "zhipu_xiaoz"
     default_scene_id: str = "clean_white"
+    tts_enabled: bool = False
+    sfx_enabled: bool = False
+    white_noise: bool = False
+    speech_volume: float = Field(default=0.8, ge=0, le=1)
+    speech_muted: bool = False
 
 
 class SettingsPatch(BaseModel):
@@ -115,20 +137,98 @@ class SettingsPatch(BaseModel):
     font_scale: float | None = Field(default=None, ge=0.9, le=1.3)
     default_persona_id: str | None = None
     default_scene_id: str | None = None
+    tts_enabled: bool | None = None
+    sfx_enabled: bool | None = None
+    white_noise: bool | None = None
+    speech_volume: float | None = Field(default=None, ge=0, le=1)
+    speech_muted: bool | None = None
     llm_model: str | None = Field(default=None, min_length=1)
+    llm_strong_model: str | None = None
     llm_cheap_model: str | None = None
     llm_vision_model: str | None = None
     llm_base_url: str | None = None
     lh_anthropic_max_tokens: int | None = Field(default=None, ge=1)
     llm_api_key: SecretStr | None = None
     anthropic_api_key: SecretStr | None = None
+    minimax_api_key: SecretStr | None = None
+    minimax_group_id: str | None = None
+    minimax_base_url: str | None = None
+    minimax_tts_model: str | None = Field(default=None, min_length=1)
+    minimax_voice_id: str | None = None
+    minimax_persona_voice_ids: dict[str, str] | None = None
 
 
 _MODEL_SETTINGS = (
-    "llm_model", "llm_cheap_model", "llm_vision_model", "llm_base_url", "lh_anthropic_max_tokens",
+    "llm_model", "llm_strong_model", "llm_cheap_model", "llm_vision_model", "llm_base_url", "lh_anthropic_max_tokens",
+    "minimax_group_id", "minimax_base_url", "minimax_tts_model", "minimax_voice_id", "minimax_persona_voice_ids",
 )
-_KEY_SETTINGS = ("llm_api_key", "anthropic_api_key")
+_KEY_SETTINGS = ("llm_api_key", "anthropic_api_key", "minimax_api_key")
 _LOOPBACK_ORIGIN = r"^https?://(127\.0\.0\.1|localhost|\[::1\])(:\d+)?$"
+
+
+_MAX_UPLOAD_BYTES = 25 * 1024 * 1024
+_UPLOAD_BODY_LIMIT = _MAX_UPLOAD_BYTES + 64 * 1024
+_UPLOAD_EXTENSIONS = {".pdf", ".md", ".txt"}
+_MULTIPART_UPLOAD_SCHEMA = {
+    "requestBody": {
+        "required": True,
+        "content": {"multipart/form-data": {"schema": {
+            "type": "object",
+            "required": ["file"],
+            "properties": {
+                "file": {"type": "string", "format": "binary"},
+                "course_id": {"type": "string"},
+                "session_id": {"type": "string"},
+            },
+        }}},
+    },
+}
+
+
+async def _read_grounding_upload(request: Request) -> tuple[UploadFile, dict[str, str]]:
+    content_type = request.headers.get("content-type", "")
+    if content_type.split(";", 1)[0].strip().lower() != "multipart/form-data":
+        raise HTTPException(415, "请使用 multipart/form-data 上传资料。")
+
+    # Keep the file and its MIME envelope bounded without an optional multipart dependency.
+    prefix = f"Content-Type: {content_type}\r\n\r\n".encode("latin-1")
+    body = bytearray(prefix)
+    async for chunk in request.stream():
+        if len(body) + len(chunk) > len(prefix) + _UPLOAD_BODY_LIMIT:
+            raise HTTPException(413, "资料不能超过 25 MB。")
+        body.extend(chunk)
+    multipart = BytesParser(policy=policy.default).parsebytes(body)
+    if not multipart.is_multipart() or multipart.defects:
+        raise HTTPException(400, "上传表单格式不正确。")
+
+    file: tuple[str, bytes] | None = None
+    fields: dict[str, str] = {}
+    for part in multipart.iter_parts():
+        name = part.get_param("name", header="content-disposition")
+        if name not in ("file", "course_id", "session_id"):
+            continue
+        payload = part.get_payload(decode=True)
+        filename = part.get_filename()
+        if part.get_content_disposition() != "form-data" or payload is None:
+            raise HTTPException(400, "上传表单格式不正确。")
+        if name == "file":
+            if file is not None or not filename:
+                raise HTTPException(400, "请上传一份资料。")
+            if len(payload) > _MAX_UPLOAD_BYTES:
+                raise HTTPException(413, "资料不能超过 25 MB。")
+            title = filename.replace("\\", "/").rsplit("/", 1)[-1].strip()
+            file = title, payload
+        else:
+            if name in fields or filename is not None:
+                raise HTTPException(400, "上传表单格式不正确。")
+            try:
+                fields[name] = payload.decode("utf-8").strip()
+            except UnicodeDecodeError as exc:
+                raise HTTPException(400, "上传表单格式不正确。") from exc
+    if file is None:
+        raise HTTPException(400, "请上传一份资料。")
+    title, payload = file
+    return UploadFile(file=BytesIO(payload), filename=title, size=len(payload)), fields
 
 
 def _public_base_url(value: str) -> str:
@@ -167,6 +267,7 @@ def create_app(
 ) -> FastAPI:
     """Create FastAPI application backed by a LearningHarnessRuntime."""
     rt = runtime or LearningHarnessRuntime(settings=settings, force_fake=force_fake)
+    workspace = CourseWorkspace(rt)
 
     @asynccontextmanager
     async def lifespan(_app: FastAPI) -> AsyncIterator[None]:
@@ -180,6 +281,8 @@ def create_app(
         description="AG-UI SSE streaming runtime, 4-layer Learner Memory, and Tier 1 Grounding API.",
     )
     app.state.runtime = rt
+    app.include_router(create_pdf_router(rt))
+    app.include_router(create_audio_router(rt.settings, rt.data_dir), dependencies=[Depends(_local_settings_request)])
 
     app.add_middleware(
         CORSMiddleware,
@@ -238,13 +341,15 @@ def create_app(
         updates = patch.model_dump(exclude_none=True)
         if updates.get("llm_base_url") and not _public_base_url(updates["llm_base_url"]):
             raise HTTPException(422, "模型服务地址须为 HTTP(S) URL，不能包含凭据、查询或片段。")
+        if "minimax_base_url" in updates and updates["minimax_base_url"] not in MINIMAX_ENDPOINTS:
+            raise HTTPException(422, "请选择 MiniMax 国内或国际服务节点。")
         previous = read_preferences()
         prefs = {key: updates[key] for key in PresentationSettings.model_fields if key in updates}
         updated = previous.model_copy(update=prefs)
         try:
             rt.personas.check_choice(
                 updated.default_persona_id,
-                DEFAULT_SCENE if updated.default_scene_id == "clean_white" else updated.default_scene_id,
+                updated.default_scene_id,
             )
         except PresentationChoiceError:
             raise HTTPException(422, "请选择已安装的教师和课堂背景。") from None
@@ -254,17 +359,75 @@ def create_app(
                 if key not in updates:
                     continue
                 value = updates[key]
-                if isinstance(value, SecretStr):
-                    value = value.get_secret_value()
-                set_key(dotenv_file, key.upper(), str(value), encoding="utf-8")
+                if key in _KEY_SETTINGS:
+                    persisted = value.get_secret_value()
+                elif key == "minimax_persona_voice_ids":
+                    value = {persona: voice.strip() for persona, voice in value.items() if voice.strip()}
+                    persisted = json.dumps(value, ensure_ascii=False)
+                else:
+                    persisted = str(value)
+                set_key(dotenv_file, key.upper(), persisted, encoding="utf-8")
                 setattr(rt.settings, key, value)
             if prefs:
                 temporary = preferences_file.with_suffix(".tmp")
-                temporary.write_text(updated.model_dump_json(indent=2) + "\n", encoding="utf-8")
+                fields = updated.model_fields_set | {"theme", "font_scale", "default_persona_id", "default_scene_id"}
+                temporary.write_text(updated.model_dump_json(include=fields, indent=2) + "\n", encoding="utf-8")
                 temporary.replace(preferences_file)
         except OSError:
             raise HTTPException(500, "无法写入本机设置。") from None
         return settings_view()
+
+    # -------- Course Intake --------
+    @app.post("/api/courses/intake")
+    async def new_course_intake() -> dict[str, Any]:
+        course_id = workspace.new_course()
+        return {"course_id": course_id, "opening": OPENING, "view": workspace.view(course_id)}
+
+    @app.get("/api/courses/intake/{course_id}")
+    async def get_course_intake(course_id: str) -> dict[str, Any]:
+        try:
+            return workspace.view(course_id)
+        except CourseNotFoundError as exc:
+            raise HTTPException(404, str(exc)) from exc
+
+    @app.post("/api/courses/intake/{course_id}/messages")
+    async def send_course_intake_message(course_id: str, req: SubmitTurnRequest) -> dict[str, Any]:
+        if not req.message.strip():
+            raise HTTPException(422, "请先写下想说的内容。")
+        try:
+            await workspace.send(course_id, req.message, intake_only=True)
+        except CourseNotFoundError as exc:
+            raise HTTPException(404, str(exc)) from exc
+        except CourseStateError as exc:
+            raise HTTPException(409, str(exc)) from exc
+        except ProviderConfigError as exc:
+            raise HTTPException(503, str(exc)) from exc
+        except IntakeDecisionError as exc:
+            raise HTTPException(502, str(exc)) from exc
+        view = workspace.view(course_id)
+        return {"view": view, "decision": view["decision"]}
+
+    @app.post("/api/courses/intake/{course_id}/prepare")
+    async def prepare_course_intake(course_id: str, req: PrepareIntakeRequest | None = None) -> dict[str, Any]:
+        prefs = read_preferences()
+        try:
+            session_id = await workspace.prepare(
+                course_id, persona_id=req.persona_id if req else prefs.default_persona_id,
+                scene_id=req.scene_id if req else prefs.default_scene_id,
+            )
+        except PresentationChoiceError as exc:
+            raise HTTPException(422, str(exc)) from exc
+        except CourseNotFoundError as exc:
+            raise HTTPException(404, str(exc)) from exc
+        except CourseStateError as exc:
+            raise HTTPException(409, str(exc)) from exc
+        except (ResearchUnavailableError, ProviderConfigError) as exc:
+            raise HTTPException(503, str(exc)) from exc
+        except BlueprintCompilationError as exc:
+            raise HTTPException(502, str(exc)) from exc
+        session, blueprint = rt.get_session(session_id)
+        return {"session_id": session_id, "session": session.model_dump(mode="json"),
+                "blueprint": learner_blueprint(blueprint)}
 
     # -------- Sessions & Turns --------
     @app.post("/api/sessions")
@@ -519,6 +682,55 @@ def create_app(
             raise HTTPException(status_code=403, detail=str(exc))
         except FileNotFoundError as exc:
             raise HTTPException(status_code=404, detail=str(exc))
+
+    @app.post("/api/grounding/upload", openapi_extra=_MULTIPART_UPLOAD_SCHEMA)
+    async def upload_grounding(request: Request) -> dict[str, Any]:
+        file, fields = await _read_grounding_upload(request)
+        try:
+            title = file.filename or ""
+            suffix = Path(title).suffix.lower()
+            if suffix not in _UPLOAD_EXTENSIONS:
+                raise HTTPException(415, "请选择 PDF、Markdown 或 TXT 材料。")
+            course_id, session_id = fields.get("course_id"), fields.get("session_id")
+            if course_id and session_id and course_id != session_id:
+                raise HTTPException(400, "只可绑定一门课程或课堂。")
+            target_id = session_id or course_id
+            target_workspace = workspace
+            if session_id:
+                session = rt.sqlite_store.get_session(session_id)
+                if session is None:
+                    raise HTTPException(404, "找不到课堂。")
+                if session.learner_id != workspace.learner_id:
+                    target_workspace = CourseWorkspace(rt, learner_id=session.learner_id)
+
+            uploads_dir = rt.data_dir / "uploads"
+            uploads_dir.mkdir(parents=True, exist_ok=True)
+            path = uploads_dir / f"{uuid4().hex}{suffix}"
+            path.write_bytes(await file.read())
+        finally:
+            await file.close()
+        try:
+            if target_id:
+                # attach resolves the target and holds the course edit lock before ingesting.
+                doc = target_workspace.attach(target_id, path, title=title)
+            else:
+                doc = rt.grounding.ingest_file(path, title=title, require_text=True)
+        except CourseNotFoundError as exc:
+            path.unlink(missing_ok=True)
+            raise HTTPException(404, str(exc)) from exc
+        except CourseStateError as exc:
+            path.unlink(missing_ok=True)
+            raise HTTPException(409, str(exc)) from exc
+        except SensitivePathError as exc:
+            path.unlink(missing_ok=True)
+            raise HTTPException(403, str(exc)) from exc
+        except EmptyMaterialError as exc:
+            path.unlink(missing_ok=True)
+            raise HTTPException(422, str(exc)) from exc
+        except (PyPdfError, ValueError) as exc:
+            path.unlink(missing_ok=True)
+            raise HTTPException(422, "无法读取资料中的文字，请检查文件。") from exc
+        return {"doc_id": doc.doc_id, "title": doc.title, "chunk_count": len(doc.chunks)}
 
     @app.get("/api/grounding/{doc_id}")
     async def get_grounding(doc_id: str) -> dict[str, Any]:

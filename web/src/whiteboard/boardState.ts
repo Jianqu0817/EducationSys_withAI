@@ -5,7 +5,8 @@ export type BoardKind =
   | "svg_figure"
   | "chart_spec"
   | "concept_graph"
-  | "code_block";
+  | "code_block"
+  | "pdf_figure";
 
 export type BoardBlock = {
   element_id: string;
@@ -29,9 +30,21 @@ export type BoardState = {
 export type GraphNode = { id: string; label: string; note?: string; highlighted?: boolean };
 export type GraphEdge = { id: string; from: string; to: string; label?: string };
 
+const conceptGraphKeys = new WeakMap<BoardBlock, number>();
+const conceptGraphOrigins = new WeakMap<object, number>();
+let nextConceptGraphKey = 0;
+
+export function conceptGraphKey(block: BoardBlock): number {
+  const existing = conceptGraphKeys.get(block);
+  if (existing !== undefined) return existing;
+  const key = ++nextConceptGraphKey;
+  conceptGraphKeys.set(block, key);
+  return key;
+}
+
 const kinds = new Set<BoardKind>([
   "markdown_math", "comparison_table", "mermaid_diagram", "svg_figure",
-  "chart_spec", "concept_graph", "code_block",
+  "chart_spec", "concept_graph", "code_block", "pdf_figure",
 ]);
 
 export function asRecord(value: unknown): Record<string, unknown> {
@@ -82,7 +95,7 @@ export function graphEdges(value: unknown, existing: GraphEdge[] = []): GraphEdg
   return [...byId.values()];
 }
 
-function patchGraph(blocks: BoardBlock[], patch: Record<string, unknown>): BoardBlock[] {
+function patchGraph(blocks: BoardBlock[], patch: Record<string, unknown>, event?: object): BoardBlock[] {
   const data = asRecord(patch.data);
   const graph = asRecord(patch.block);
   const graphData = asRecord(graph.data);
@@ -118,16 +131,26 @@ function patchGraph(blocks: BoardBlock[], patch: Record<string, unknown>): Board
     title: asText(patch.title ?? graph.title) || current?.title || "概念图",
     data: { nodes, edges, note: asText(patch.note ?? data.note ?? graphData.note ?? current?.data.note) },
   };
-  return upsert(blocks, updated);
+  return upsert(blocks, updated, event);
 }
 
-function upsert(blocks: BoardBlock[], block: BoardBlock): BoardBlock[] {
-  return blocks.some(item => item.element_id === block.element_id)
-    ? blocks.map(item => item.element_id === block.element_id ? block : item)
-    : [...blocks, block];
+function upsert(blocks: BoardBlock[], block: BoardBlock, event?: object): BoardBlock[] {
+  const index = blocks.findIndex(item => item.element_id === block.element_id);
+  const previous = blocks[index];
+  if (block.kind === "concept_graph") {
+    if (previous?.kind === "concept_graph") {
+      conceptGraphKeys.set(block, conceptGraphKey(previous));
+    } else if (event) {
+      // Stage playback and the live workbench apply the same opening event separately.
+      const key = conceptGraphOrigins.get(event) ?? conceptGraphKey(block);
+      conceptGraphOrigins.set(event, key);
+      conceptGraphKeys.set(block, key);
+    }
+  }
+  return previous ? blocks.map((item, position) => position === index ? block : item) : [...blocks, block];
 }
 
-export function applyBoardPatch(state: BoardState, patch: Record<string, unknown>): BoardState {
+export function applyBoardPatch(state: BoardState, patch: Record<string, unknown>, event?: object): BoardState {
   const action = asText(patch.action) || (patch.operation ? "append_graph" : "");
   const pageData = asRecord(patch.page);
   const requestedPageId = asText(patch.page_id ?? pageData.id);
@@ -153,13 +176,13 @@ export function applyBoardPatch(state: BoardState, patch: Record<string, unknown
   if (action === "clear_page") {
     blocks = [];
   } else if (action === "append_graph") {
-    blocks = patchGraph(blocks, patch);
+    blocks = patchGraph(blocks, patch, event);
   } else if (action === "upsert_block") {
     const raw = patch.block ? asRecord(patch.block) : patch;
     const id = asText(raw.element_id);
     const kind = asText(raw.kind) as BoardKind;
     if (!id || !kinds.has(kind)) return state;
-    blocks = upsert(blocks, { element_id: id, kind, title: asText(raw.title), data: asRecord(raw.data) });
+    blocks = upsert(blocks, { element_id: id, kind, title: asText(raw.title), data: asRecord(raw.data) }, event);
   } else {
     return state;
   }

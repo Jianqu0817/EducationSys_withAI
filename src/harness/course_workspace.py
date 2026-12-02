@@ -11,10 +11,12 @@ from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
 
+from ..grounding.document_store import GroundingDocument
 from .models.course_intake import CourseIntake
 from .models.session import SessionState
 from .models.ui_events import UIEvent
 from .output_filter import sanitize_user_text
+from .personas import DEFAULT_PERSONA, DEFAULT_SCENE
 from .runtime import LearningHarnessRuntime
 
 OPENING = "这次想学什么，学完希望能做什么？可以直接说，也可以先加一份想一起看的材料。"
@@ -59,6 +61,14 @@ def classroom_artifact(event: UIEvent, node_labels: dict[str, str]) -> str:
     return ""
 
 
+class CourseNotFoundError(ValueError):
+    """This course does not exist for the workspace learner."""
+
+
+class CourseStateError(ValueError):
+    """The current course state does not allow this operation."""
+
+
 class CourseWorkspace:
     def __init__(self, runtime: LearningHarnessRuntime, learner_id: str = "default_learner") -> None:
         self.runtime = runtime
@@ -86,13 +96,13 @@ class CourseWorkspace:
         session = self.store.get_session(course_id)
         owner = session or draft
         if owner is None or owner.learner_id != self.learner_id:
-            raise ValueError("找不到这门课程。")
+            raise CourseNotFoundError("找不到这门课程。")
         return draft, session
 
     @contextmanager
     def _editing(self, course_id: str) -> Iterator[None]:
         if course_id in self._busy:
-            raise ValueError("这门课正在处理上一项操作。")
+            raise CourseStateError("这门课正在处理上一项操作。")
         self._busy.add(course_id)
         try:
             yield
@@ -124,22 +134,32 @@ class CourseWorkspace:
             updated, doc_ids, stage_index = draft.updated_at, draft.source_doc_ids, 0
             if draft.ready and draft.decision.get("needs_web_research") and not draft.decision.get("research_overview"):
                 messages.append({"role": "system", "content": "点击「开始备课」后，会联网查找本课的论文和公开资料。"})
-        materials = []
+        attached_materials = []
         references = []
         for doc_id in doc_ids:
             doc = self.runtime.grounding.get_document(doc_id)
             if doc:
-                materials.append(doc.title)
+                attached_materials.append({
+                    "doc_id": doc.doc_id, "title": doc.title, "chunk_count": len(doc.chunks),
+                })
                 if doc.source_url:
                     kind = "学术或官方来源" if doc.tier == "tier2" else "网页参考"
                     references.append(f"· {doc.title}（{kind}，{doc.published_at or '发布日期未知'}）\n{doc.source_url}")
         if references:
             offset = len(draft.history) if draft else 0
             messages.insert(offset, {"role": "system", "content": "课程参考资料\n" + "\n".join(references)})
+        decision = (draft.decision if draft else None) or {}
         return {
             "id": course_id, "title": sanitize_user_text(title), "phase": phase, "updated_at": updated.isoformat(),
-            "messages": messages, "materials": materials, "stages": stages, "stage_index": stage_index,
-            "classroom_started": bool(session and session.turn_count),
+            "messages": messages, "materials": [item["title"] for item in attached_materials],
+            "stages": stages, "stage_index": stage_index, "classroom_started": bool(session and session.turn_count),
+            "source_doc_ids": doc_ids, "attached_materials": attached_materials,
+            "decision": {
+                "ready": decision.get("ready", False),
+                "needs_web_research": decision.get("needs_web_research", False),
+                "goal": sanitize_user_text(decision.get("goal", "")),
+                "level": sanitize_user_text(decision.get("level", "")),
+            },
         }
 
     def _classroom_history(self, course_id: str) -> list[dict[str, str]]:
@@ -158,7 +178,7 @@ class CourseWorkspace:
         return [{"role": role, "content": content} for _, role, content in timeline if content.strip()]
 
     async def send(
-        self, course_id: str, text: str, on_delta: Callable[[str], None] | None = None,
+        self, course_id: str, text: str, on_delta: Callable[[str], None] | None = None, *, intake_only: bool = False,
     ) -> None:
         text = text.strip()
         if not text:
@@ -166,6 +186,8 @@ class CourseWorkspace:
         with self._editing(course_id):
             draft, session = self._load(course_id)
             if session:
+                if intake_only:
+                    raise CourseStateError("课程已备好，请在课堂中继续。")
                 await self._teach(course_id, text, on_delta)
                 return
             assert draft is not None
@@ -203,15 +225,15 @@ class CourseWorkspace:
         finally:
             await events.aclose()
 
-    def attach(self, course_id: str, file_path: str | Path) -> None:
+    def attach(
+        self, course_id: str, file_path: str | Path, *, title: str | None = None,
+    ) -> GroundingDocument:
         with self._editing(course_id):
             draft, session = self._load(course_id)
             path = Path(file_path)
             if path.suffix.casefold() not in (".txt", ".md", ".pdf"):
                 raise ValueError("请选择 PDF、Markdown 或 TXT 材料。")
-            doc = self.runtime.grounding.ingest_file(path)
-            if not doc.chunks:
-                raise ValueError("没有读到文字。扫描版 PDF 可先转为可复制的文字再添加。")
+            doc = self.runtime.grounding.ingest_file(path, title=title, require_text=True)
             if session:
                 if doc.doc_id not in session.source_doc_ids:
                     session.source_doc_ids.append(doc.doc_id)
@@ -227,14 +249,16 @@ class CourseWorkspace:
                         f"已添加《{doc.title}》。想重点看哪一部分，还是按刚才的目标来？"})
                 draft.decision = None
                 self.store.save_intake(draft)
+            return doc
 
-    async def prepare(self, course_id: str) -> str:
+    async def prepare(self, course_id: str, *, persona_id: str = DEFAULT_PERSONA, scene_id: str = DEFAULT_SCENE) -> str:
         with self._editing(course_id):
             draft, session = self._load(course_id)
             if session:
                 return session.session_id
             if draft is None or not draft.ready or draft.decision is None:
-                raise ValueError("先和老师聊清学习目标、材料和起点，再开始备课。")
+                raise CourseStateError("先和老师聊清学习目标、材料和起点，再开始备课。")
+            self.runtime.personas.check_choice(persona_id, scene_id)
             decision = draft.decision
             # The transcript is kept outside the assessment history. The designer receives the agreed brief.
             brief = (
@@ -253,7 +277,7 @@ class CourseWorkspace:
             session, _ = await self.runtime.create_session(
                 session_id=course_id, topic=draft.title, learner_id=self.learner_id,
                 scenario=decision["scenario"], target_depth=decision["target_depth"],
-                source_doc_ids=draft.source_doc_ids, intake_brief=brief,
+                source_doc_ids=draft.source_doc_ids, intake_brief=brief, persona_id=persona_id, scene_id=scene_id,
             )
             return session.session_id
 

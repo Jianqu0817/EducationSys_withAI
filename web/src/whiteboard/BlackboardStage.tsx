@@ -2,7 +2,10 @@ import { useLayoutEffect, useRef } from "react";
 import { ChevronLeft, ChevronRight, Download, PanelsTopLeft, PenLine } from "lucide-react";
 import { BoardChart, BoardGraph, readChart } from "./boardDiagrams";
 import { BoardMarkdown, BoardMermaid, BoardSvg, safeMermaidSource, sanitizeBoardSvg } from "./boardMarkup";
-import { asList, asText, graphEdges, graphNodes, type BoardBlock, type BoardPage } from "./boardState";
+import { asList, asText, conceptGraphKey, graphEdges, graphNodes, type BoardBlock, type BoardPage } from "./boardState";
+import { useClassroomStore } from "../app/classroomStore";
+import { emptyConceptDraft, type SubmitConceptMap } from "./conceptBuilder";
+import { PdfFigureBlock } from "./PdfFigureBlock";
 import "./blackboard.css";
 
 type BlackboardStageProps = {
@@ -10,6 +13,8 @@ type BlackboardStageProps = {
   activePageId: string;
   onPageChange: (pageId: string) => void;
   variant?: "chalk" | "paper";
+  onSubmitConceptMap?: SubmitConceptMap;
+  conceptSubmitBusy?: boolean;
 };
 
 function cellText(value: unknown): string {
@@ -55,10 +60,10 @@ function BlockBody({ block }: { block: BoardBlock }) {
       return <BoardMermaid source={asText(data.source)} alt={title || "流程图"} />;
     case "svg_figure":
       return <BoardSvg source={asText(data.svg)} alt={asText(data.alt) || title || "板书图解"} />;
+    case "pdf_figure":
+      return <PdfFigureBlock block={block} />;
     case "chart_spec":
       return <BoardChart block={block} />;
-    case "concept_graph":
-      return <BoardGraph block={block} />;
     case "code_block": {
       const language = asText(data.language);
       const lines = asText(data.code).split(/\r?\n/);
@@ -108,6 +113,8 @@ function blockMarkdown(block: BoardBlock): string {
       if (!svg) return inlineText(alt);
       return [inlineText(alt), svg.labels.map(inlineText).join(" · "), fence("svg", svg.markup)].filter(Boolean).join("\n\n");
     }
+    case "pdf_figure":
+      return typeof data.page === "number" ? `来源：PDF 第 ${data.page} 页` : "";
     case "chart_spec": {
       const { type, labels, series, xLabel, yLabel } = readChart(data);
       if (type === "scatter") return mdTable(["序列", inlineText(xLabel || "X"), inlineText(yLabel || "Y")],
@@ -150,7 +157,9 @@ function downloadBoard(pages: BoardPage[]) {
   setTimeout(() => URL.revokeObjectURL(url), 1000);
 }
 
-export function BlackboardStage({ pages, activePageId, onPageChange, variant = "chalk" }: BlackboardStageProps) {
+export function BlackboardStage({ pages, activePageId, onPageChange, variant = "chalk", onSubmitConceptMap, conceptSubmitBusy }: BlackboardStageProps) {
+  const conceptDrafts = useClassroomStore(state => state.conceptDrafts);
+  const editConceptDraft = useClassroomStore(state => state.editConceptDraft);
   const currentIndex = Math.max(0, pages.findIndex(page => page.id === activePageId));
   const activePage = pages[currentIndex];
   const scroller = useRef<HTMLDivElement>(null);
@@ -199,8 +208,15 @@ export function BlackboardStage({ pages, activePageId, onPageChange, variant = "
       <div className="blackboard__surface" ref={scroller} data-board-viewport>
         {activePage?.blocks.length ? <div key={activePage.id} className="blackboard__content">
           {activePage.blocks.map(block => <article key={block.element_id} className={`blackboard__block blackboard__block--${block.kind}`} data-board-id={block.element_id} data-board-block>
-            {block.title && <h3>{block.title}</h3>}
-            <BlockBody block={block} />
+            {block.kind === "concept_graph" ? <BoardGraph
+              key={conceptGraphKey(block)} block={block} pageId={activePage.id}
+              draft={conceptDrafts.get(conceptGraphKey(block)) ?? emptyConceptDraft}
+              onDraft={update => editConceptDraft(conceptGraphKey(block), update)}
+              onSubmit={onSubmitConceptMap} submitBusy={conceptSubmitBusy}
+            /> : <>
+              {block.title && <h3>{block.title}</h3>}
+              <BlockBody block={block} />
+            </>}
             {asText(block.data.caption) && <div className="blackboard__caption"><BoardMarkdown inline source={asText(block.data.caption)} /></div>}
           </article>)}
         </div> : <div className="blackboard__empty">

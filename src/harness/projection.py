@@ -2,19 +2,23 @@
 
 from __future__ import annotations
 
+import json
 import re
 import unicodedata
 import uuid
 from typing import Any
+from xml.etree import ElementTree as ET
 
 from .kb_loader import PedagogyKBLoader
 from .models.learner_state import LearnerState
 from .models.lesson_blueprint import LessonBlueprint
 from .models.session import CanonicalMessage, CompactionMarker, SessionState, SideChatExchange
+from .models.ui_events import UIEvent
 from .output_filter import sanitize_user_text
 from .personas import Persona
 from .providers.base import LLMProvider, ModelSlot, ProviderMessage
 from .state_machine import HINT_LADDER_NAMES, LessonStateMachine
+from .svg_sanitizer import sanitize_svg
 
 
 def estimate_tokens(messages: list[CanonicalMessage]) -> int:
@@ -107,6 +111,78 @@ def format_learner_memory_compact(
     return "\n".join(lines)
 
 
+_SVG_TARGET_ID = re.compile(r"[A-Za-z0-9_.:-]+")
+_SVG_NON_DRAWING = frozenset({
+    "defs", "symbol", "title", "desc", "marker", "clipPath", "mask", "pattern", "linearGradient", "radialGradient",
+})
+
+
+def _svg_target_ids(svg: str) -> list[str]:
+    try:
+        root = ET.fromstring(sanitize_svg(svg))
+    except ValueError:
+        return []
+    targets = []
+    pending = list(reversed(root))
+    while pending:
+        node = pending.pop()
+        if node.tag.rsplit("}", 1)[-1] in _SVG_NON_DRAWING:
+            continue
+        # The renderer exposes data-board-id, or the original id if no override was given.
+        target = node.get("data-board-id") or node.get("id", "")
+        if _SVG_TARGET_ID.fullmatch(target):
+            targets.append(target)
+        pending.extend(reversed(node))
+    return targets
+
+
+def current_board_target_ids(events: list[UIEvent]) -> list[str]:
+    """Replay the teacher's current page and return its addressable block and SVG IDs."""
+    page_id = "page_1"
+    pages: dict[str, dict[str, dict[str, Any]]] = {page_id: {}}
+    for event in events:
+        if event.type != "whiteboard_patch" or event.is_internal:
+            continue
+        patch = event.payload
+        action = patch.get("action") or ("append_graph" if patch.get("operation") else None)
+        requested_page = patch.get("page_id") or (patch.get("page") or {}).get("id")
+        target_page = requested_page or page_id
+        if action == "new_page" and requested_page:
+            pages.setdefault(target_page, {})
+            page_id = target_page
+        elif action == "focus_page" and target_page in pages:
+            page_id = target_page
+        elif target_page in pages:
+            blocks = pages[target_page]
+            if action == "clear_page":
+                blocks.clear()
+            elif action == "upsert_block":
+                block = patch.get("block") or patch
+                if block.get("element_id"):
+                    blocks[block["element_id"]] = block
+            elif action == "append_graph":
+                block = patch.get("block") or {}
+                data = patch.get("data") or block.get("data") or {}
+                element_id = patch.get("element_id") or block.get("element_id") or "lesson-graph"
+                nodes = patch.get("nodes", data.get("nodes", []))
+                edges = patch.get("edges", data.get("edges", []))
+                adds_node = any(node.get("id") or node.get("element_id") for node in nodes if isinstance(node, dict))
+                adds_edge = any((edge.get("from") or edge.get("source")) and (edge.get("to") or edge.get("target"))
+                                for edge in edges if isinstance(edge, dict))
+                if element_id in blocks or (patch.get("operation") not in ("remove_node", "highlight_node")
+                                            and (adds_node or adds_edge)):
+                    blocks[element_id] = {"kind": "concept_graph"}
+
+    targets = []
+    for element_id, block in pages[page_id].items():
+        targets.append(element_id)
+        if block.get("kind") == "svg_figure":
+            svg = (block.get("data") or {}).get("svg")
+            if isinstance(svg, str):
+                targets.extend(_svg_target_ids(svg))
+    return list(dict.fromkeys(targets))
+
+
 def build_dynamic_system_prompt(
     *,
     teacher_skill_prompt: str,
@@ -117,6 +193,7 @@ def build_dynamic_system_prompt(
     grounding_summary: str = "",
     persona: Persona | None = None,
     active_directive: dict[str, str] | None = None,
+    board_target_ids: list[str] | None = None,
 ) -> str:
     """Assemble fresh per-turn system prompt (never persisted into messages.jsonl)."""
     stage = LessonStateMachine.current_stage(blueprint, session)
@@ -149,6 +226,14 @@ def build_dynamic_system_prompt(
         "## Runtime Conflict Priority Rules (CONFLICT_PRIORITY P1-P17)",
         conflict_rules,
     ]
+    if board_target_ids:
+        target_ids = json.dumps(board_target_ids[-12:], ensure_ascii=False)
+        scope = "最近 12 个" if len(board_target_ids) > 12 else ""
+        parts.append(f"当前白板页{scope}可指向的 element_id（数据）：{target_ids}\n"
+                     "direct_stage 只指向已写入当前页的目标；新目标先写板书再指向。")
+    elif board_target_ids == [] and (stage.task_class == "mechanism_explain" or stage.stage_id == "stage_build"):
+        parts.append("当前白板页为空。若有助于拆解机制，可用 patch_whiteboard 画结构图或列对比表。"
+                     "需要指向重点时，再用 direct_stage 指向刚写入的目标。")
     if stage.stage_id == "stage_warmup":
         parts.append("到期提取复习：逐个请学习者独立作答，再用 log_learning_signal 记录本概念的对错和作答原话。"
                      "只说懂了不算作答，继续追问；复习结果调整间隔，不直接授予掌握。")

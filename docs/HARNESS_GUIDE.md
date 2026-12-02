@@ -2,11 +2,10 @@
 
 ## 在 Windows 启动后端
 
-用 PowerShell 在仓库根目录执行。已有 Python 3.12+ 的 `.venv` 时，直接使用其中的命令；首次安装才运行前两行。
+用 PowerShell 在仓库根目录执行。已有 Python 3.12+ 的 `.venv` 时可直接运行；首次安装或依赖变更时运行 `uv sync --locked --extra dev`。应用依赖通过仓库根目录的 `uv.lock` 锁定，与 `pyproject.toml` 一起提交。
 
 ```powershell
-py -3.12 -m venv .venv
-.\.venv\Scripts\python.exe -m pip install -e ".[dev]"
+uv sync --locked --extra dev
 $lh = ".\.venv\Scripts\learnharness.exe"
 $env:LH_DATA_DIR = Join-Path $env:TEMP ("learnharness-demo-" + [guid]::NewGuid())
 $env:LH_ENABLE_WEB_RESEARCH = "false"
@@ -15,14 +14,16 @@ $env:LH_ENABLE_WEB_RESEARCH = "false"
 
 `GET /api/health` 查看运行模式、数据目录和已索引卡片数；`/docs` 打开本机 OpenAPI。保持默认的回环地址：课堂和资料接口没有账号鉴权，`learner_id` 只用于归档，不是权限边界。只看示范流可用 `& $lh mock-demo --fast` 或 `GET /api/mock/stream?delay_ms=0`，无需新建会话。
 
-**换真实模型**时，先在启动假服务的终端按 Ctrl+C，再用同一个虚拟环境和目标数据目录重新启动。从 [`.env.example`](../.env.example) 创建根目录的本地 `.env`（已有配置直接编辑），明确填上模型名和对应密钥，保持 `FAKE_PROVIDER=false`，启动时去掉 `--fake`。OpenAI 兼容服务用 `LLM_API_KEY`、`LLM_MODEL` 和兼容端点的 `LLM_BASE_URL`；原生 Anthropic 用 `ANTHROPIC_API_KEY` 和实际支持的 `claude...` 模型名，输出上限可用 `LH_ANTHROPIC_MAX_TOKENS` 调整，默认 2048。配置了 Anthropic 密钥的 `claude...` 模型优先走原生 Anthropic，否则有 `LLM_API_KEY` 就走 OpenAI 兼容接口。服务或凭据不通时修正配置，运行时不会自动切到假模型。密钥只放本地后端配置，不写入浏览器变量。
+**换真实模型**时，从 [`.env.example`](../.env.example) 创建或编辑本地 `.env`。Z.AI 用 `LLM_BASE_URL=https://api.z.ai/api/anthropic`、`LLM_MODEL=glm-5.3-flash` 和本机 `LLM_API_KEY`，调用 Anthropic Messages。OpenAI 兼容端点使用同名变量走 Chat Completions；原生 Anthropic 模型使用 `ANTHROPIC_API_KEY`。用同一数据目录启动服务，去掉 `--fake` 并保持 `FAKE_PROVIDER=false`。配置文件改动在重启时读取；通过本机设置页修改则立即生效。
 
-主模型负责访谈、备课、执教、独立评估和练习；`LLM_CHEAP_MODEL` 用于侧边答疑、记忆提炼、压缩和联网搜索词生成。廉价或视觉槽位未填时回用主模型；`LLM_VISION_MODEL` 是预留槽位，课堂当前走文字和工具调用。OpenAI 兼容接入要支持流式 Chat Completions（代码会发出 `stream_options.include_usage`），授课与练习还依赖 function tools；仅验证纯文本能聊，不能确认工具链能用。
+**GLM 单次输出预算。** 在实际启动目录的 `.env` 设置 `LH_ANTHROPIC_MAX_TOKENS=131072`，或在「设置 → 模型连接 → Anthropic 输出上限」填写同一数值。项目和 Windows 试用版分别读取仓库根目录、`%LOCALAPPDATA%\LearningHarness-Tryout\zai` 下的配置。131,072 是 [GLM-5.3-Flash 的 128K 模型上限](https://docs.z.ai/guides/vlm/glm-5.3-flash)，不是要求写满的长度；模型的推理和最终输出共用它。输入仍按角色、历史和工具结果分开，教学正文与工具动作继续分流。
+
+主模型用于实时执教；设置 `LLM_STRONG_MODEL` 可为备课和评估单独选模型。`LLM_CHEAP_MODEL` 用于侧边答疑、记忆提炼、压缩和联网搜索词生成。廉价或视觉槽位未填时回用主模型；`LLM_VISION_MODEL` 是预留槽位，课堂当前走文字和工具调用。OpenAI 兼容接入要支持流式 Chat Completions（代码会发出 `stream_options.include_usage`），授课与练习还依赖 function tools；仅验证纯文本能聊，不能确认工具链能用。
 
 ## 从访谈、授课到复习
 
 - **直接开一节课。** 运行 `& $lh chat --fake --topic "缩放点积注意力" --scenario paper`，或从 Web 表单、`POST /api/sessions` 直接建课。终端的 `--file <路径>` 或课中的 `/attach <路径>` 可挂 PDF、Markdown、TXT；扫描版 PDF 需先取得可复制的文字。输入问题或答案继续课堂，`/sessions` 查找会话，`/resume <session_id>` 切换；重开终端可用 `chat --resume <session_id>`，保持原数据目录与运行模式。
-- **先访谈再备课。** 想用界面访谈，使用 GLM 启动器的 `--legacy-tk` 入口（见[桌面指南](../web/README.md)）。它调用 [`CourseWorkspace`](../src/harness/course_workspace.py)；当前 Web（含 WebView）和终端直接建课，不走这次访谈。接入时依次用 `new_course()` 创建持久草稿，`send(course_id, text)` 澄清课后要做到什么、材料和起点，必要时 `attach(course_id, path)`。`view(course_id)["phase"]` 到 `ready` 后由学习者确认，调用 `prepare(course_id)`。备课沿用原课程 ID；此后 `send` 进入课堂，可接收正文增量。访谈需要本次对话中的目标原话，仅有主题或资料不算；修改需求或增加备课材料后重新确认。访谈存草稿，课堂证据从正式授课开始。
+- **先访谈再备课。** 在 Web 或桌面端选择「新建或继续课堂」，和教研员聊清想学什么、现有材料与起点。可以添加 PDF、Markdown 或 TXT；补充需求或材料后要重新确认。点击「一键备课开讲」后才创建课堂，沿用设置中的老师和场景。恢复课程继续使用该课保存的选择。
 - **接着学。** 完成一轮实际作答后运行 `/assess`，终端会等独立评估和记忆提炼。再运行 `/next-lesson` 进入新会话，读本次调整；它也会在没有最新评估时自行发起课后任务。下一节从最新的授课会话开，先结束正在生成的回合；大纲耗尽时停止。用 `/due` 看当前主题到期项，已到期的概念会进入下一课的开场回忆。
 - **练习与作业。** 从终端运行 `& $lh practice --fake --from-session <授课会话ID>`，也可指定 `--topic` 独立开练，或用 `practice --resume <练习会话ID>` 接续。先独立作答，收到只评不解的反馈后提交修订，结题才看参考解法；想继续时再发一条消息开变式。结题后 `/homework` 领取作业，授课会话也可直接领取。偏好 `dual_track`（默认）或 `homework_pack` 返回 15/60 分钟双轨题，`oral_teachback` 返回 3 分钟复述与费曼卡，`practice_session` 或 `none` 不生成作业；`none` 只允许用于概览深度。练习会话有未结题目时先结题；练习结题已单独记录证据，不走 `/assess`。
 
@@ -86,3 +87,16 @@ $py = ".\.venv\Scripts\python.exe"
 ```
 
 Golden 用 [20 段黄金对话](../eval-sets/golden_tutor_dialogues.jsonl) 检查隔离评估，报告保留缺陷检出、误杀、MRBench 对照与逐条结果；默认写 [`eval/reports/golden_latest.json`](../eval/reports/golden_latest.json)。模拟学生脚本用临时课程库跑两节课，输出证据门控、SOLO/ICAP、改课差异和用量；默认打印摘要，传 `--output` 才保存，仓库参考文件为 [`eval/reports/sim_latest.json`](../eval/reports/sim_latest.json)。`--fake` 结果用于结构与流程回归；教学效果需用指定真实模型另跑并保留报告，避免覆盖参考产物。
+
+### 真模型验收
+
+从仓库根目录执行。第三条会检索公开论文，请在这个终端启用 `LH_ENABLE_WEB_RESEARCH=true`。
+
+```powershell
+& $py -m eval.run_golden_eval --glm-flash
+& $py -m eval.run_sim_loop --persona all --teacher-persona zhipu_xiaoz --output eval/reports/sim_real_latest.json
+$env:LH_ENABLE_WEB_RESEARCH = "true"
+& $py -m eval.run_e2e_vlm
+```
+
+Golden 的正式文件要求 20/20 份可解析的隔离报告。12 段有 MRBench 专家标注的对话必须提供八维评分；其余只在有可评教师回应时评分，不适用记为 null，不计为零分。完整但未达标的结果照实记录：缺陷检出至少 7/8、高质误杀 0/7，并命中 golden-015。限流退避后仍失败或输出不全时，保留单独的 partial 文件，不覆盖正式成绩。

@@ -1,5 +1,5 @@
 import {useEffect, useRef, useState, type FormEvent, type ReactNode} from 'react'
-import {ArrowUp, BookOpen, ChevronDown, Clapperboard, Plus, Presentation} from 'lucide-react'
+import {ArrowUp, BookOpen, ChevronDown, Clapperboard, Mic, MicOff, Plus, Presentation, Square} from 'lucide-react'
 import Markdown from 'react-markdown'
 import remarkGfm from 'remark-gfm'
 import remarkMath from 'remark-math'
@@ -8,12 +8,18 @@ import {BlackboardStage} from '../../whiteboard/BlackboardStage'
 import {AvatarRenderer} from '../../theme/AvatarRenderer'
 import {PointerOverlay} from '../../theme/PointerOverlay'
 import {useClassroomStore} from '../../app/classroomStore'
-import type {Card} from '../../app/protocol'
-import {nativeWindow} from '../../app/connection'
+import type {Card, ControlMode} from '../../app/protocol'
+import {nativeWindow, updateMode} from '../../app/connection'
+import {SelectionAskButton} from '../../app/SourceReader'
+import type {SubmitConceptMap} from '../../whiteboard/conceptBuilder'
+import {InteractiveCardWidget} from '../../whiteboard/InteractiveCardWidget'
 
-export function Composer({busy, draft, onDraft, onSend}: {
+export function Composer({busy, draft, onDraft, onSend, speech, onAbort, generating}: {
   busy: boolean; draft: string; onDraft: (draft: string | ((previous: string) => string)) => void
   onSend: (message: string) => Promise<boolean>
+  speech?: {listening: boolean; onToggle: () => void}
+  onAbort?: () => void
+  generating?: boolean
 }) {
   const [submitting, setSubmitting] = useState(false)
   async function send(event: FormEvent) {
@@ -30,9 +36,74 @@ export function Composer({busy, draft, onDraft, onSend}: {
   return <form className="composer" onSubmit={send}>
     <input aria-label="给老师发消息" placeholder="输入问题或写下你的答案…" value={draft}
       onChange={event => onDraft(event.target.value)}/>
-    <button type="submit" className="primary icon-btn" title="发送" aria-label="发送"
-      disabled={busy || submitting || !draft.trim()}><ArrowUp/></button>
+    {speech && <button type="button" className="icon-btn" title={speech.listening ? '停止语音输入' : '语音输入'}
+      aria-label={speech.listening ? '停止语音输入' : '语音输入'} aria-pressed={speech.listening}
+      onClick={speech.onToggle}>{speech.listening ? <MicOff aria-hidden="true"/> : <Mic aria-hidden="true"/>}</button>}
+    {generating && onAbort ? <button type="button" className="button" onClick={onAbort}>
+      <Square aria-hidden="true"/>停止生成
+    </button> : <button type="submit" className="primary icon-btn" title="发送" aria-label="发送"
+      disabled={busy || submitting || !draft.trim()}><ArrowUp/></button>}
   </form>
+}
+
+const socraticRequest = '接下来请优先用苏格拉底式追问：先问我为什么，再根据我的回答逐层追问，保留原有学习契约和验证规则。'
+const endSocraticRequest = '我已切换课堂模式，请按当前模式继续，不再额外要求苏格拉底式追问。'
+export const isModePreferenceMessage = (message: string) => message === socraticRequest || message === endSocraticRequest
+
+export function ClassroomControls({sessionId, mode, busy, onModeChange, onSend}: {
+  sessionId: string; mode: ControlMode; busy: boolean
+  onModeChange?: (mode: ControlMode) => void
+  onSend: (message: string) => Promise<boolean>
+}) {
+  const lastPreference = useClassroomStore(state => state.log.findLast(
+    message => message.role === 'user' && isModePreferenceMessage(message.content),
+  )?.content)
+  const [savedMode, setSavedMode] = useState(mode)
+  const [changing, setChanging] = useState(false)
+  const [error, setError] = useState('')
+  useEffect(() => { setSavedMode(mode) }, [sessionId, mode])
+
+  const socratic = lastPreference === socraticRequest
+  const selected = savedMode === 'hybrid' && socratic ? 'socratic' : savedMode
+  async function select(choice: 'guided' | 'socratic' | 'self_directed') {
+    const next = choice === 'socratic' ? 'hybrid' : choice
+    setChanging(true)
+    setError('')
+    try {
+      if (next !== savedMode) {
+        const { session } = await updateMode(sessionId, next)
+        const confirmed = session.control_mode ?? next
+        setSavedMode(confirmed)
+        onModeChange?.(confirmed)
+      }
+      const request = choice === 'socratic' ? socraticRequest : socratic ? endSocraticRequest : null
+      if (request && !await onSend(request)) {
+        setError('课堂模式已更新，本次授课偏好未发出。')
+      }
+    } catch (err) {
+      setError(err instanceof Error ? err.message : '课堂模式未能更新。')
+    } finally {
+      setChanging(false)
+    }
+  }
+
+  return <div>
+    <label className="inline-actions">
+      <span>课堂模式</span>
+      <select value={selected} disabled={busy || changing} onChange={event => {
+        const choice = event.target.value
+        if (choice === 'guided' || choice === 'socratic' || choice === 'self_directed') void select(choice)
+      }}>
+        {selected === 'hybrid' && <option value="hybrid" disabled>混合引导（当前）</option>}
+        <option value="guided">老师引导</option>
+        <option value="socratic">苏格拉底追问</option>
+        <option value="self_directed">自主探索</option>
+      </select>
+      {changing && <small role="status">正在切换…</small>}
+    </label>
+    <small className="empty">选择或退出苏格拉底追问时，会在对话中发送你的授课偏好。</small>
+    {error && <p className="form-error" role="alert">{error}</p>}
+  </div>
 }
 
 const cardLabels: Record<string, string> = {
@@ -40,16 +111,33 @@ const cardLabels: Record<string, string> = {
   practice_task: '课堂练习', teach_back: '复述验收',
 }
 
-export function InteractionCard({card, busy, isDemo, onAnswer}: {
+type InteractionCardProps = {
   card: Card; busy: boolean; isDemo: boolean; onAnswer: (text: string) => Promise<boolean>
-}) {
+}
+
+export function InteractionCard(props: InteractionCardProps) {
+  const {card, busy, isDemo, onAnswer} = props
+  if (!isDemo && card.card_kind !== 'learning_contract') {
+    return <InteractiveCardWidget card={card} disabled={busy} onRespond={onAnswer}/>
+  }
+  return <ContractCard {...props}/>
+}
+
+function ContractCard({card, busy, isDemo, onAnswer}: InteractionCardProps) {
   const [draft, setDraft] = useState('')
   const [sent, setSent] = useState(false)
   const [submitting, setSubmitting] = useState(false)
+  const [failed, setFailed] = useState(false)
   async function answer(text: string) {
     if (!text.trim() || busy || submitting || sent) return
     setSubmitting(true)
-    try { setSent(await onAnswer(text.trim())) } finally { setSubmitting(false) }
+    setFailed(false)
+    try {
+      if (await onAnswer(text.trim())) setSent(true)
+      else setFailed(true)
+    } catch {
+      setFailed(true)
+    } finally { setSubmitting(false) }
   }
 
   return <article className="interaction-card">
@@ -63,25 +151,42 @@ export function InteractionCard({card, busy, isDemo, onAnswer}: {
         <input value={draft} placeholder="写下你的想法" aria-label={card.title} onChange={event => setDraft(event.target.value)}/>
         <button className="button" disabled={busy || submitting || !draft.trim()}>提交</button>
       </form>)}
+    {failed && <p className="form-error" role="alert">回答未提交，请重试。</p>}
   </article>
 }
 
 type StudioProps = {
   title: string; subtitle: string; teacher: string; personaId: string; isDemo: boolean; active: boolean
   onSetup: () => void; onDemo: () => void; onStage: () => void; onSource: () => void
-  card?: ReactNode; children?: ReactNode
+  card?: ReactNode; children?: ReactNode; lessonControls?: ReactNode
+  evidenceTarget?: {messageId: string}
+  onSubmitConceptMap?: SubmitConceptMap
+  conceptSubmitBusy?: boolean
+  onAskQuote?: (quote: string) => void
 }
 
 export function StudioView({title, subtitle, teacher, personaId, isDemo, active,
-    onSetup, onDemo, onStage, onSource, card, children}: StudioProps) {
+    onSetup, onDemo, onStage, onSource, card, children, lessonControls, evidenceTarget, onSubmitConceptMap, conceptSubmitBusy, onAskQuote}: StudioProps) {
   const {studio, log, running, selectPage} = useClassroomStore()
   const scroller = useRef<HTMLDivElement>(null)
+  const messages = useRef<HTMLDivElement>(null)
   const following = useRef(true)
   const [boardOpen, setBoardOpen] = useState(false)
 
   useEffect(() => {
     if (following.current && scroller.current) scroller.current.scrollTop = scroller.current.scrollHeight
   }, [log, running])
+
+  useEffect(() => {
+    if (!evidenceTarget) return
+    const message = messages.current?.querySelector<HTMLElement>(
+      '[data-message-id="' + CSS.escape(evidenceTarget.messageId) + '"]',
+    )
+    if (!message) return
+    following.current = false
+    message.focus({preventScroll:true})
+    message.scrollIntoView({block:'center'})
+  }, [evidenceTarget])
 
   if (!active) return <section className="welcome workspace-reading">
     <span className="welcome-symbol"><BookOpen/></span>
@@ -107,19 +212,23 @@ export function StudioView({title, subtitle, teacher, personaId, isDemo, active,
             <button className="button" onClick={onSource}><BookOpen/>原文与资料</button>
             <button className="button" onClick={onStage}><Clapperboard/>进入沉浸课堂</button>
           </div>
+          {lessonControls}
         </header>
         {studio.board.pages.some(page => page.blocks.length) &&
           <section className="studio-board">
             <button className="studio-board-toggle" aria-expanded={boardOpen} onClick={() => setBoardOpen(!boardOpen)}>
               <Presentation/>课堂板书<ChevronDown/></button>
             {boardOpen && <>
-              <BlackboardStage variant="paper" pages={studio.board.pages} activePageId={studio.board.activePageId} onPageChange={selectPage}/>
+              <BlackboardStage variant="paper" pages={studio.board.pages} activePageId={studio.board.activePageId}
+                onPageChange={selectPage} onSubmitConceptMap={onSubmitConceptMap} conceptSubmitBusy={conceptSubmitBusy}/>
               <PointerOverlay pointer={studio.directive.pointer} personaId={personaId} onStage={false} paper/>
             </>}
           </section>}
-        <div className="studio-messages" aria-label="课堂对话" role="log" aria-live="off">
+        <div className="studio-messages" ref={messages} aria-label="课堂对话" role="log" aria-live="off">
           {log.length === 0 && <p className="empty">说说你已经知道什么，或从你的第一个问题开始。</p>}
-          {log.map(message => <article className={'studio-message ' + message.role} key={message.id}>
+          {log.map(message => <article className={'studio-message ' + message.role} key={message.id}
+            data-message-id={message.id} tabIndex={-1}
+            style={evidenceTarget?.messageId === message.id ? {outline:'2px solid var(--color-accent)', outlineOffset:4, borderRadius:'var(--radius-md)'} : undefined}>
             {message.role === 'assistant' && <span className="teacher-icon">
               <AvatarRenderer compact personaId={personaId}/></span>}
             <div className="message-copy">
@@ -134,6 +243,7 @@ export function StudioView({title, subtitle, teacher, personaId, isDemo, active,
           {running && <p className="empty" role="status">老师正在回复…</p>}
           {card}
         </div>
+        {onAskQuote && <SelectionAskButton root={messages} onAsk={onAskQuote}/>}
       </div>
     </div>
     <div className="workspace-reading studio-bottom">{children}</div>

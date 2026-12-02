@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from "react";
-import { ArrowRight, ChevronDown, MessageSquareText, Pause, Play } from "lucide-react";
+import { ArrowRight, ChevronDown, MessageSquareText, Pause, Play, Volume2, VolumeX } from "lucide-react";
 import { useClassroomStore } from "../../app/classroomStore";
 import "../../theme/galgame-dialog.css";
 
@@ -16,6 +16,11 @@ type GalgameDialogProps = {
   onLog: () => void;
   onReplay: () => void;
   isDemo: boolean;
+  voiceOn: boolean;
+  voiceBusy: boolean;
+  voiceRead: boolean;
+  voiceFailed: boolean;
+  onVoice: () => void;
 };
 
 function useReducedMotion() {
@@ -30,7 +35,7 @@ function useReducedMotion() {
   return reduced;
 }
 
-export function GalgameDialogBox({ teacher, pointing, modalOpen, onLog, onReplay, isDemo }: GalgameDialogProps) {
+export function GalgameDialogBox({ teacher, pointing, modalOpen, onLog, onReplay, isDemo, voiceOn, voiceBusy, voiceRead, voiceFailed, onVoice }: GalgameDialogProps) {
   const { beats, at, stage, next, settle, auto, skip, toggleAuto, running } = useClassroomStore();
   const beat = beats[at];
   const text = beat?.text || (beat ? "请看板书。" : running ? "老师正在组织讲解…" :
@@ -65,10 +70,10 @@ export function GalgameDialogBox({ teacher, pointing, modalOpen, onLog, onReplay
   }, [beat, skip, reducedMotion, modalOpen, full, characters.length]);
 
   useEffect(() => {
-    if (!auto || !full || !hasNext || modalOpen) return;
-    const timer = window.setTimeout(next, Math.min(6000, Math.max(1100, characters.length * 60)));
+    if (!auto || !full || !hasNext || modalOpen || voiceBusy) return;
+    const timer = window.setTimeout(next, voiceRead ? 360 : Math.min(6000, Math.max(1100, characters.length * 60)));
     return () => window.clearTimeout(timer);
-  }, [auto, full, hasNext, next, characters.length, modalOpen, beat]);
+  }, [auto, full, hasNext, next, characters.length, modalOpen, beat, voiceRead, voiceBusy]);
 
   useEffect(() => {
     if (modalOpen) return;
@@ -103,6 +108,8 @@ export function GalgameDialogBox({ teacher, pointing, modalOpen, onLog, onReplay
     <span className="galgame-dialog__accessible" aria-live="polite">{speaker}：{text}</span>
     <footer className="galgame-dialog__controls">
       <div className="galgame-dialog__tools">
+        <button type="button" onClick={onVoice} aria-pressed={voiceOn} title={voiceFailed ? "重试朗读" : voiceOn ? "暂停朗读" : "开启朗读"}>
+          {voiceOn ? <Volume2/> : <VolumeX/>}{voiceFailed ? "重试朗读" : "朗读"}</button>
         <button type="button" onClick={toggleAuto} aria-pressed={auto}>{auto ? <Pause /> : <Play />}自动连播</button>
         <button type="button" onClick={() => { settle(); onLog(); }} disabled={!beat || skip}><ChevronDown />展开全部</button>
         <button type="button" onClick={onLog} className="galgame-dialog__history"><MessageSquareText />对话记录</button>

@@ -1,22 +1,99 @@
-import type { ClassroomEvent, LiveSession, LiveView, Catalog } from './protocol'
+import type {
+  AssessmentJob, AssessmentReport, Catalog, ClassroomEvent, ControlMode, CoursePlan, GroundingUpload, HomeworkPack,
+  IntakeDecision, IntakeView, LearnerBlueprint, LiveSession, LiveView, PracticeProblem, Scenario, SideChatExchange,
+  SideChatInput, TargetDepth, TtsInput,
+} from './protocol'
+
 export const mockMode = import.meta.env.VITE_MOCK_MODE === 'true'
 export const nativeWindow = new URLSearchParams(location.search).has('desktop')
 
-export async function request<T>(route:string,options:RequestInit={}):Promise<T> {
-  const res=await fetch(route,{...options,headers:{'Content-Type':'application/json',...options.headers}})
-  if(!res.ok) {
-    const info=await res.json().catch(()=>({detail:res.statusText}))
-    throw Error(typeof info.detail==='string'?info.detail:`请求失败（${res.status}）`)
+export class RequestError extends Error {
+  constructor(message: string, readonly status: number) {
+    super(message)
   }
-  return res.json()
 }
-export const catalog=()=>request<Catalog>('/api/personas')
-export const sessions=async()=>(await request<{sessions:LiveSession[]}>('/api/sessions')).sessions
-export const getView=(id:string)=>request<LiveView>('/api/sessions/'+encodeURIComponent(id))
-export const createSession=(topic:string,persona_id:string,scene_id:string)=>request<{session:LiveSession}>('/api/sessions',{method:'POST',body:JSON.stringify({topic,persona_id,scene_id})})
-export const submit=(id:string,message:string)=>request<{turn_id:string}>('/api/sessions/'+encodeURIComponent(id)+'/turns',{method:'POST',body:JSON.stringify({message})})
-export type SourceDoc={doc_id:string;title:string;tier:string;source_url?:string;chunks:{anchor_id:string;text:string;page:number}[]}
-export const getDoc=(id:string)=>request<SourceDoc>('/api/grounding/'+encodeURIComponent(id))
+
+async function fetchResponse(route: string, options: RequestInit = {}): Promise<Response> {
+  const headers = new Headers(options.headers)
+  if (typeof options.body === 'string' && !headers.has('Content-Type')) {
+    headers.set('Content-Type', 'application/json')
+  }
+  const res = await fetch(route, {...options, headers})
+  if (!res.ok) {
+    const info = await res.json().catch(() => ({detail:res.statusText}))
+    throw new RequestError(typeof info?.detail === 'string' && info.detail ? info.detail : `请求失败（${res.status}）`, res.status)
+  }
+  return res
+}
+
+export async function request<T>(route: string, options?: RequestInit): Promise<T> {
+  return (await fetchResponse(route, options)).json()
+}
+
+function post(body?: unknown): RequestInit {
+  return {method:'POST', body:body === undefined ? undefined : JSON.stringify(body)}
+}
+
+const sessionPath = (id: string) => '/api/sessions/' + encodeURIComponent(id)
+const intakePath = (id: string) => '/api/courses/intake/' + encodeURIComponent(id)
+
+export const catalog = () => request<Catalog>('/api/personas')
+export const sessions = async () => (await request<{sessions:LiveSession[]}>('/api/sessions')).sessions
+export const getView = (id: string) => request<LiveView>(sessionPath(id))
+export type SessionOptions = {scenario?:Scenario; target_depth?:TargetDepth; source_doc_ids?:string[]}
+export const createSession = (topic: string, persona_id: string, scene_id: string, options: SessionOptions = {}) =>
+  request<{session:LiveSession; blueprint:LearnerBlueprint; course_plan:CoursePlan|null}>(
+    '/api/sessions', post({topic, persona_id, scene_id, ...options}),
+  )
+export const submit = (id: string, message: string) =>
+  request<{turn_id:string}>(sessionPath(id) + '/turns', post({message}))
+
+export const startIntake = () =>
+  request<{course_id:string;opening:string;view:IntakeView}>('/api/courses/intake', post())
+// The current durable intake view includes the entire message history.
+export const getIntake = (id: string, signal?: AbortSignal) => request<IntakeView>(intakePath(id), {signal})
+export const sendIntakeMessage = (id: string, message: string) =>
+  request<{view:IntakeView;decision:IntakeDecision}>(intakePath(id) + '/messages', post({message}))
+export const prepareIntake = (id: string, persona_id: string, scene_id: string) =>
+  request<{session_id:string;session:LiveSession;blueprint:LearnerBlueprint}>(intakePath(id) + '/prepare', post({persona_id, scene_id}))
+
+export type SourceDoc = {
+  doc_id:string;title:string;tier:string;source_url?:string;source_path?:string|null;chunks:{anchor_id:string;text:string;page:number}[]
+}
+export const getDoc = (id: string) => request<SourceDoc>('/api/grounding/' + encodeURIComponent(id))
+export function uploadGrounding(file: File, target: {course_id:string} | {session_id:string}) {
+  const form = new FormData()
+  form.set('file', file)
+  if ('course_id' in target) form.set('course_id', target.course_id)
+  else form.set('session_id', target.session_id)
+  return request<GroundingUpload>('/api/grounding/upload', {method:'POST', body:form})
+}
+
+export type PracticeInput = {source_session_id?:string;topic?:string;learner_id?:string;persona_id?:string}
+export const createPractice = (input: PracticeInput) =>
+  request<{session:LiveSession;blueprint:LearnerBlueprint;problem:PracticeProblem}>('/api/sessions/practice', post(input))
+export const nextLesson = (id: string) =>
+  request<{session:LiveSession;blueprint:LearnerBlueprint;adaptation_diff:string[];course_plan:CoursePlan}>(
+    sessionPath(id) + '/next-lesson', post(),
+  )
+export const homeworkPack = (id: string) => request<HomeworkPack>(sessionPath(id) + '/homework-pack')
+export const updateMode = (id: string, control_mode: ControlMode) =>
+  request<{session:LiveSession}>(sessionPath(id) + '/mode', {method:'PATCH', body:JSON.stringify({control_mode})})
+export const abortTurn = (id: string) =>
+  request<{session_id:string;aborted:boolean}>(sessionPath(id) + '/abort', post())
+export const listReports = (id: string, signal?: AbortSignal) =>
+  request<{reports:AssessmentReport[]}>(sessionPath(id) + '/reports', {signal})
+export const assessSession = (id: string, wait = true) =>
+  request<{assessment_job:AssessmentJob;memory_job:AssessmentJob}>(sessionPath(id) + '/assess?wait=' + wait, post())
+export const createSideChat = (id: string, input: SideChatInput) =>
+  request<{exchange:SideChatExchange}>(sessionPath(id) + '/side-chats', post(input))
+export const listSideChats = (id: string, signal?: AbortSignal) =>
+  request<{side_chats:SideChatExchange[]}>(sessionPath(id) + '/side-chats', {signal})
+
+export const fetchTts = (input: TtsInput, signal?: AbortSignal) =>
+  fetchResponse('/api/audio/tts', {...post(input), signal})
+export const testTts = (input?: TtsInput, signal?: AbortSignal) =>
+  fetchResponse('/api/audio/test', {...post(input), signal})
 
 /** A fetch stream can be cancelled on course switch. Reconnect from the last accepted sequence. */
 export async function readSSE(route:string, signal:AbortSignal, accept:(event:ClassroomEvent)=>void, opened?:()=>void) {

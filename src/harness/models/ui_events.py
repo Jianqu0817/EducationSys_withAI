@@ -88,13 +88,17 @@ class BoardBlock(TypedDict):
 
     element_id: Annotated[str, Field(min_length=1)]
     kind: Literal["markdown_math", "comparison_table", "mermaid_diagram", "svg_figure",
-                  "chart_spec", "concept_graph", "code_block"]
+                  "chart_spec", "concept_graph", "code_block", "pdf_figure"]
     title: NotRequired[Annotated[str, Field(default="")]]
     data: Annotated[dict[str, Any], Field(description=(
         "markdown_math: {markdown, latex?, caption?}; comparison_table: {columns, rows}; "
         "mermaid_diagram: {source}; svg_figure: {svg, alt?}; "
-        "chart_spec: {type: bar|line, labels, series: [{name, values}]}; "
-        "concept_graph: {nodes, edges}; code_block: {code, language}."
+        "chart_spec: {type: bar|line|scatter, labels?, series: [{name, values?, points?}]}; "
+        "bar/line use labels and numeric values, scatter uses series[].points: [{x, y}] with numeric x and y. "
+        "Optional axis titles: x_label, y_label. "
+        "concept_graph: {nodes, edges}; code_block: {code, language}. "
+        "pdf_figure: {image_url, doc_id, page, bbox, caption}; page is one-based and bbox is "
+        "[x0, y0, x1, y1] normalized from the page’s top-left."
     ))]
 
 

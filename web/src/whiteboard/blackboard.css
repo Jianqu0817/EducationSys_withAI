@@ -376,6 +376,137 @@
 .blackboard__graph-note { fill: var(--board-mute); font-size: var(--text-ui-xs); }
 .blackboard__graph-edge-label { fill: var(--board-emphasis); stroke: var(--board-surface); stroke-width: 4px; paint-order: stroke fill; font-size: var(--text-ui-sm); }
 
+.blackboard__graph-header,
+.blackboard__graph-footer {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.blackboard__graph-header h3 { margin-block-end: 0; }
+.blackboard__graph-header { margin-block-end: var(--space-2); }
+.blackboard__graph-canvas { position: relative; }
+.blackboard__graph-toggle,
+.blackboard__graph-submit { margin-inline-start: auto; white-space: nowrap; }
+
+.blackboard__graph-toggle,
+.blackboard__graph-submit,
+.blackboard__graph-relation button,
+.blackboard__graph-relation input {
+  min-height: var(--control-sm);
+  padding-inline: var(--space-2);
+  border: var(--line-thin) solid var(--board-rule);
+  border-radius: var(--radius-sm);
+  font: 600 var(--text-ui-sm)/1.4 var(--font-ui);
+}
+
+.blackboard__graph-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1);
+  color: var(--board-ink);
+}
+
+.blackboard__graph-toggle:hover,
+.blackboard__graph-toggle[aria-pressed="true"] {
+  border-color: var(--board-accent);
+  color: var(--board-accent);
+  background: var(--board-band);
+}
+
+.blackboard__graph-guide,
+.blackboard__graph-footer {
+  margin: 0;
+  color: var(--board-mute);
+  font: var(--text-ui-sm)/var(--line-ui) var(--font-ui);
+}
+
+.blackboard__graph-footer { margin-block-start: var(--space-2); }
+.blackboard__graph-submit { border-color: var(--board-accent); color: var(--board-accent); }
+.blackboard__graph-submit:not(:disabled):hover { background: var(--board-band); }
+.blackboard__graph-node[role="button"],
+.blackboard__graph-learner-edge { cursor: pointer; }
+
+.blackboard__graph-node[role="button"]:hover rect,
+.blackboard__graph-node:focus-visible rect,
+.blackboard__graph-node[data-selection] rect {
+  fill: var(--board-band);
+  stroke: var(--board-accent);
+  stroke-width: 2px;
+}
+
+.blackboard__graph-node[data-selection="to"] rect { stroke: var(--board-emphasis); }
+
+.blackboard__graph-selection {
+  fill: var(--board-accent);
+  font-size: var(--text-ui-sm);
+  font-weight: 700;
+}
+
+.blackboard__graph-node[data-selection="to"] .blackboard__graph-selection { fill: var(--board-emphasis); }
+
+.blackboard__graph-edge-dash,
+.blackboard__graph-edge-hit { fill: none; pointer-events: stroke; }
+.blackboard__graph-edge-hit { stroke: transparent; stroke-width: 10px; }
+.blackboard__graph-edge-dash { stroke: var(--board-accent); stroke-width: 1.5px; stroke-dasharray: 5 4; }
+.blackboard__graph-learner-edge text { fill: var(--board-accent); }
+.blackboard__graph-learner-edge:is(:hover, :focus-visible) .blackboard__graph-edge-dash {
+  stroke-width: 2.5px;
+}
+
+.blackboard__graph-relation {
+  position: absolute;
+  z-index: 2;
+  display: grid;
+  gap: var(--space-2);
+  width: min(100%, 224px);
+  padding: var(--space-3);
+  border: var(--line-thin) solid var(--color-border);
+  border-radius: var(--radius-sm);
+  background: var(--color-surface-light);
+  color: var(--color-on-accent);
+  box-shadow: var(--shadow-paper);
+  font: var(--text-ui-sm)/1.4 var(--font-ui);
+  color-scheme: light;
+}
+
+.blackboard__graph-relation strong { padding-inline-end: var(--control-sm); font-size: var(--text-ui-base); }
+.blackboard__graph-relation button,
+.blackboard__graph-relation input {
+  color: inherit;
+  border-color: color-mix(in srgb, var(--color-on-accent) 24%, transparent);
+  background: transparent;
+}
+
+.blackboard__graph-relation button:not(:disabled):hover,
+.blackboard__graph-relation button[aria-pressed="true"] {
+  background: color-mix(in srgb, var(--color-accent) 16%, var(--color-surface-light));
+  border-color: var(--color-accent);
+}
+
+.blackboard__graph-relation .blackboard__graph-dismiss {
+  position: absolute;
+  inset: var(--space-1) var(--space-1) auto auto;
+  padding: 0;
+  width: var(--control-sm);
+  border-color: transparent;
+  font-size: var(--text-ui-base);
+}
+
+.blackboard__graph-relation .blackboard__graph-dismiss:focus-visible { position: absolute; }
+
+.blackboard__graph-options,
+.blackboard__graph-relation-input {
+  display: flex;
+  gap: var(--space-1);
+}
+
+.blackboard__graph-options { flex-wrap: wrap; }
+.blackboard__graph-options button { padding-inline: var(--space-1); }
+.blackboard__graph-relation-input input { flex: 1 1 0; min-width: 0; font-weight: 400; }
+.blackboard__graph-relation-input input:focus-visible { outline: var(--line-thin) solid var(--color-focus); }
+.blackboard__graph-duplicate { line-height: var(--line-ui); }
+
 .blackboard__figure-error,
 .blackboard__figure-pending {
   margin-block: var(--space-2);

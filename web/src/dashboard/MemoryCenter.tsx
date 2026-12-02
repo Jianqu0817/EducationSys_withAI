@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react'
-import { BrainCircuit, BookCheck, GitFork, Layers3, Pencil, Pin, PinOff, Trash2, UserRound } from 'lucide-react'
+import { BrainCircuit, BookCheck, GitFork, Layers3, List, Pencil, Pin, PinOff, Trash2, UserRound } from 'lucide-react'
+import { KnowledgeGraphCanvas } from './KnowledgeGraphCanvas'
 import { deleteInsight, demoMemory, formatReviewDate, getMemory, insightLabels, masteryLabels, updateInsight } from './memory'
 import type { Insight, LearnerMemory } from './memory'
 import './dashboard.css'
@@ -78,18 +79,30 @@ function KnowledgeView({ memory }: { memory: LearnerMemory }) {
   )
 }
 
-function GraphView({ graph }: { graph: LearnerMemory['proposition_graph'] }) {
-  if (!graph.propositions.length) return <p className="study-empty">还没有命题记录。课后提炼出的知识和推理关系会出现在这里。</p>
+type GraphViewProps = {
+  graph: LearnerMemory['proposition_graph']
+  onOpenSession?: (sessionId: string) => void
+}
+
+function GraphList({ graph, onOpenSession }: GraphViewProps) {
   const propositions = new Map(graph.propositions.map(proposition => [proposition.prop_id, proposition.statement]))
   return (
     <>
       <ul className="study-list">
-        {graph.propositions.map(proposition => (
-          <li className="study-row study-row-header" key={proposition.prop_id}>
-            <span>{proposition.statement}</span>
-            {proposition.domain_tag !== 'general' && <span className="study-tag">{proposition.domain_tag}</span>}
-          </li>
-        ))}
+        {graph.propositions.map(proposition => {
+          const sourceSession = proposition.source_session_id
+          return (
+            <li className="study-row" key={proposition.prop_id}>
+              <div className="study-row-header">
+                <span>{proposition.statement}</span>
+                {proposition.domain_tag !== 'general' && <span className="study-tag">{proposition.domain_tag}</span>}
+              </div>
+              {sourceSession && onOpenSession && (
+                <button className="study-btn" type="button" onClick={() => onOpenSession(sourceSession)}>回到来源课程</button>
+              )}
+            </li>
+          )
+        })}
       </ul>
       {graph.chains.length > 0 && (
         <div className="study-chain">
@@ -106,6 +119,25 @@ function GraphView({ graph }: { graph: LearnerMemory['proposition_graph'] }) {
         </div>
       )}
     </>
+  )
+}
+
+function GraphView({ graph, onOpenSession }: GraphViewProps) {
+  const [mode, setMode] = useState<'canvas' | 'list'>('canvas')
+  return (
+    <div className="study-graph-view">
+      <div className="study-segment study-graph-switch" role="group" aria-label="命题视图">
+        <button type="button" className="study-btn" aria-pressed={mode === 'canvas'} onClick={() => setMode('canvas')}>
+          <GitFork aria-hidden="true" />星图
+        </button>
+        <button type="button" className="study-btn" aria-pressed={mode === 'list'} onClick={() => setMode('list')}>
+          <List aria-hidden="true" />列表
+        </button>
+      </div>
+      {!graph.propositions.length ? <p className="study-empty">还没有命题记录。课后提炼出的知识和推理关系会出现在这里。</p>
+        : mode === 'canvas' ? <KnowledgeGraphCanvas graph={graph} onOpenSession={onOpenSession} />
+          : <GraphList graph={graph} onOpenSession={onOpenSession} />}
+    </div>
   )
 }
 
@@ -216,7 +248,11 @@ function InsightView({ insights, learnerId, isDemo, onUpdate }: {
   )
 }
 
-export function MemoryCenter({ learnerId, isDemo }: { learnerId: string; isDemo: boolean }) {
+export function MemoryCenter({ learnerId, isDemo, onOpenSession }: {
+  learnerId: string
+  isDemo: boolean
+  onOpenSession?: (sessionId: string) => void
+}) {
   const [layer, setLayer] = useState<Layer>('profile')
   const [memory, setMemory] = useState<LearnerMemory | null>(isDemo ? demoMemory : null)
   const [error, setError] = useState('')
@@ -266,7 +302,7 @@ export function MemoryCenter({ learnerId, isDemo }: { learnerId: string; isDemo:
             <div className="study-panel-content">
               {layer === 'profile' && <ProfileView profile={memory.profile} />}
               {layer === 'knowledge' && <KnowledgeView memory={memory} />}
-              {layer === 'graph' && <GraphView graph={memory.proposition_graph} />}
+              {layer === 'graph' && <GraphView graph={memory.proposition_graph} onOpenSession={onOpenSession} />}
               {layer === 'insights' && <InsightView insights={memory.user_insights} key={learnerId} learnerId={learnerId} isDemo={isDemo} onUpdate={next => {
                 setMemory(previous => previous && { ...previous, user_insights: next(previous.user_insights) })
               }} />}
