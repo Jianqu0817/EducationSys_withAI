@@ -1,0 +1,13 @@
+{
+  "id": "mentor_warm",
+  "name": "暖予老师",
+  "name_en": "Nuanyu",
+  "role": "温和研讨室导师",
+  "rig_type": "sprite",
+  "sprites": {
+    "neutral": "neutral.webp",
+    "warm": "encouraging.webp",
+    "encouraging": "encouraging.webp"
+  },
+  "portrait": "portrait.webp"
+}

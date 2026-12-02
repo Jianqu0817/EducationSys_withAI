@@ -1,0 +1,87 @@
+import { useEffect, useState } from 'react'
+import { CalendarClock, CircleCheck } from 'lucide-react'
+import { request } from '../app/connection'
+import { demoMemory, formatReviewDate, learnerPath, masteryLabels } from '../dashboard/memory'
+import type { KnowledgeConcept } from '../dashboard/memory'
+import '../dashboard/dashboard.css'
+
+const pageSize = 20
+
+export function ReviewQueue({ learnerId, isDemo }: { learnerId: string; isDemo: boolean }) {
+  const [reviews, setReviews] = useState<KnowledgeConcept[] | null>(isDemo ? Object.values(demoMemory.knowledge_states) : null)
+  const [limit, setLimit] = useState(pageSize)
+  const [loading, setLoading] = useState(!isDemo)
+  const [error, setError] = useState('')
+  const [attempt, setAttempt] = useState(0)
+
+  useEffect(() => {
+    if (isDemo) {
+      setReviews(Object.values(demoMemory.knowledge_states))
+      setLoading(false)
+      setError('')
+      return
+    }
+    const controller = new AbortController()
+    setLoading(true)
+    setError('')
+    void request<{ reviews: KnowledgeConcept[] }>(learnerPath(learnerId) + '/reviews/due?limit=' + (limit + 1), { signal: controller.signal })
+      .then(data => {
+        if (!controller.signal.aborted) setReviews(data.reviews)
+      })
+      .catch(failure => {
+        if (!controller.signal.aborted) setError(failure instanceof Error ? failure.message : '请求失败')
+      })
+      .finally(() => {
+        if (!controller.signal.aborted) setLoading(false)
+      })
+    return () => controller.abort()
+  }, [learnerId, isDemo, limit, attempt])
+
+  const visibleReviews = reviews?.slice(0, limit)
+  return (
+    <section className="study-view" aria-labelledby="review-title">
+      <div className="study-view-heading">
+        <span className="study-view-icon"><CalendarClock aria-hidden="true" /></span>
+        <div><h1 id="review-title">到期复习</h1><p>按到期时间查看需要再想一遍的知识点。</p></div>
+        {isDemo && <span className="study-tag">示范数据</span>}
+      </div>
+      <section className="study-panel" aria-labelledby="review-list-title">
+        <header className="study-panel-header">
+          <h2 id="review-list-title">待复习知识点</h2>
+          {visibleReviews && <span className="study-tag">{visibleReviews.length}{reviews && reviews.length > limit ? '+' : ''} 项</span>}
+        </header>
+        <div className="study-panel-content">
+          {error && <div className="study-inline"><p className="study-error" role="alert">未能加载到期复习：{error}</p><button type="button" className="study-btn" onClick={() => setAttempt(value => value + 1)}>重新加载</button></div>}
+          {loading && <p role="status" className="study-muted">正在加载到期复习…</p>}
+          {!loading && !error && visibleReviews?.length === 0 && (
+            <div className="study-empty study-empty-with-icon">
+              <CircleCheck aria-hidden="true" />
+              <div><h3>暂无到期项目</h3><p>课堂练习留下证据后，到期的知识点会出现在这里。</p></div>
+            </div>
+          )}
+          {visibleReviews && visibleReviews.length > 0 && (
+            <>
+              <ul className="study-list">
+                {visibleReviews.map(concept => (
+                  <li className="study-row study-row-header" key={concept.concept_id}>
+                    <div>
+                      <h3>{concept.concept_name}</h3>
+                      <p className="study-muted">
+                        {concept.next_review_at && <>到期于 <time dateTime={concept.next_review_at}>{formatReviewDate(concept.next_review_at)}</time></>}
+                        {concept.interval_days > 0 && <> · 间隔 {concept.interval_days} 天</>}
+                      </p>
+                    </div>
+                    <span className="study-tag" data-status={concept.status}>{masteryLabels[concept.status]}</span>
+                  </li>
+                ))}
+              </ul>
+              {!error && reviews && reviews.length > limit && (
+                <button type="button" className="study-btn" disabled={loading} onClick={() => setLimit(value => value + pageSize)}>加载更多</button>
+              )}
+            </>
+          )}
+        </div>
+      </section>
+    </section>
+  )
+}

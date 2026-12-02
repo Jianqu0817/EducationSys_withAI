@@ -1,0 +1,212 @@
+"""Offline course-interview and designer handoff integration tests."""
+
+import json
+from pathlib import Path
+
+import pytest
+
+from src.agents.designer import BlueprintCompilationError
+from src.agents.intake import IntakeDecisionError
+from src.harness.models.assessment_report import ProposedMasteryUpdate
+from src.harness.providers.base import LLMResult
+from src.harness.providers.registry import HarnessSettings
+from src.harness.runtime import LearningHarnessRuntime
+
+
+@pytest.fixture
+def runtime(tmp_path: Path) -> LearningHarnessRuntime:
+    return LearningHarnessRuntime(settings=HarnessSettings(lh_data_dir=str(tmp_path), _env_file=None), force_fake=True)
+
+
+async def test_interview_and_design_use_full_dialogue_real_excerpts_and_topic_memory(runtime, monkeypatch):
+    learner_id = "student"
+    course_id = "sess_new_course"
+    runtime.sqlite_store.get_or_create_learner(learner_id)
+    runtime.sqlite_store.apply_gated_mastery_update(
+        learner_id,
+        ProposedMasteryUpdate(
+            concept_id="pca_covariance",
+            concept_name="PCA covariance",
+            proposed_status="mastered",
+            evidence_type="explain_in_own_words",
+            evidence_quote="Covariance tracks whether two centered variables vary together.",
+            solo_level=4,
+        ),
+        session_id="sess_earlier",
+    )
+    runtime.sqlite_store.upsert_proposition(
+        learner_id, statement="The Moon is tidally locked.", domain_tag="astronomy"
+    )
+    source_text = "PCA chooses the direction of maximum variance in centered data."
+    doc = runtime.grounding.ingest_text(title="PCA 教程", text=source_text)
+    history = [
+        {"role": "user", "content": "我想学 PCA，已经会算协方差。"},
+        {"role": "assistant", "content": "学完后你要在哪类数据上自己使用 PCA？"},
+        {"role": "user", "content": "我想在二维样本上自己选主成分，并说明为什么先中心化。"},
+    ]
+    decision_payload = {
+        "ready": True,
+        "reply": "从已验证的协方差开始，基于 PCA 教程做二维样本。确认后开始备课。",
+        "topic": "PCA",
+        "goal": "独立选择二维样本主成分，解释为什么先中心化",
+        "goal_evidence": "想在二维样本上自己选主成分，并说明为什么先中心化",
+        "materials": "PCA 教程",
+        "level": "已用自己的话解释协方差；从中心化和主成分选择开始",
+        "target_depth": "apply",
+        "scenario": "skill",
+    }
+    draft_calls = 0
+
+    async def simulated_model(*, messages, **_kwargs):
+        nonlocal draft_calls
+        prompt = messages[0].content
+        context = json.loads(messages[-1].content)
+        assert f"[{doc.chunks[0].anchor_id}] {source_text}" in context["source_excerpts"]
+        assert "- Verified mastered: PCA covariance" in context["learner_memory"]
+        assert "astronomy" not in context["learner_memory"]
+        assert "tidally locked" not in context["learner_memory"]
+        if "OUTPUT_ROLE: COURSE_INTAKE" in prompt:
+            draft_calls += 1
+            assert context["history"] == (history[:1] if draft_calls == 1 else history)
+            output = decision_payload
+            if draft_calls == 1:
+                output = dict(decision_payload, ready=False, reply=history[1]["content"], goal="", goal_evidence="")
+        else:
+            assert "## Confirmed intake handoff" in prompt
+            assert decision_payload["goal"] in context["intake_brief"]
+            assert decision_payload["level"] in context["intake_brief"]
+            output = {
+                "blueprint_id": "model_may_reuse_this_id",
+                "contract": {"verification_rule": "自行估计主方向，并说明各维为何先减均值"},
+                "stages": [
+                    {
+                        "stage_id": "center_samples",
+                        "title": "用协方差理解样本中心化",
+                        "objective": "用二维散点对照原点偏移和主方向不变性",
+                        "bound_card_ids": ["MS_003"],
+                        "exit_criteria": "能解释中心化排除平移对求主方向的影响",
+                    }
+                ],
+            }
+        return LLMResult(content=json.dumps(output, ensure_ascii=False), prompt_tokens=100, completion_tokens=50)
+
+    monkeypatch.setattr(runtime.registry._fake, "complete", simulated_model)
+    first = await runtime.interview_course(
+        learner_id=learner_id, history=history[:1], source_doc_ids=[doc.doc_id], course_id=course_id
+    )
+    assert not first.ready
+    assert first.reply == history[1]["content"]
+    decision = await runtime.interview_course(
+        learner_id=learner_id, history=history, source_doc_ids=[doc.doc_id], topic_hint=first.topic, course_id=course_id
+    )
+    assert decision.ready
+    assert runtime.sqlite_store.list_sessions() == []
+    session, blueprint = await runtime.create_session(
+        topic=decision.topic,
+        learner_id=learner_id,
+        scenario=decision.scenario,
+        target_depth=decision.target_depth,
+        source_doc_ids=[doc.doc_id],
+        intake_brief=f"{decision.goal}\n{decision.level}",
+        session_id=course_id,
+    )
+    assert session.session_id == course_id
+    assert blueprint.blueprint_id != "model_may_reuse_this_id"
+    assert blueprint.scenario == "skill"
+    assert blueprint.source_doc_ids == [doc.doc_id]
+    assert blueprint.stages[0].stage_id == "center_samples"
+    assert runtime.sqlite_store.get_session_usage_summary(course_id)["total_tokens"] == 450
+
+
+async def test_bad_model_results_do_not_create_a_draft_lesson_but_legacy_fallback_remains(runtime, monkeypatch):
+    async def invalid_output(**_kwargs):
+        return LLMResult(content="{}")
+
+    monkeypatch.setattr(runtime.registry._fake, "complete", invalid_output)
+    with pytest.raises(IntakeDecisionError):
+        await runtime.interview_course(
+            learner_id="student",
+            history=[{"role": "user", "content": "我想从零学 PCA"}],
+            source_doc_ids=[],
+        )
+    with pytest.raises(BlueprintCompilationError):
+        await runtime.create_session(topic="PCA", intake_brief="零基础，独立选主成分")
+    assert runtime.sqlite_store.list_sessions() == []
+
+    _, blueprint = await runtime.create_session(topic="PCA")
+    assert blueprint.stages[0].stage_id == "stage_probe"
+
+
+async def test_offline_interview_fixture_keeps_topic_in_new_blueprint(runtime):
+    history = [{"role": "user", "content": "贝叶斯定理"}]
+    draft = await runtime.interview_course(learner_id="student", history=history, source_doc_ids=[])
+    assert not draft.ready
+    history += [
+        {"role": "assistant", "content": draft.reply},
+        {"role": "user", "content": "能用医疗阳性率更新概率"},
+    ]
+    ready = await runtime.interview_course(learner_id="student", history=history, source_doc_ids=[])
+    assert ready.ready and ready.materials == "无指定材料"
+    _, blueprint = await runtime.create_session(
+        topic=ready.topic,
+        learner_id="student",
+        display_name="新同学",
+        scenario=ready.scenario,
+        target_depth=ready.target_depth,
+        intake_brief=ready.goal,
+    )
+    assert "贝叶斯定理" in blueprint.stages[0].objective
+    assert runtime.sqlite_store.get_full_learner_state("student").profile.display_name == "新同学"
+
+async def test_topic_and_attached_material_alone_cannot_support_ready_decision(runtime, monkeypatch):
+    learner_id = "reader"
+    runtime.sqlite_store.get_or_create_learner(learner_id)
+    runtime.sqlite_store.apply_gated_mastery_update(
+        learner_id,
+        ProposedMasteryUpdate(
+            concept_id="eigenvector_prerequisite",
+            concept_name="特征向量先备：矩阵乘向量",
+            proposed_status="mastered",
+            evidence_type="explain_in_own_words",
+            evidence_quote="矩阵乘向量可以看作把各列按向量坐标加权求和。",
+            solo_level=4,
+        ),
+        session_id="sess_earlier",
+    )
+    doc = runtime.grounding.ingest_text(title="特征向量讲义", text="课后练习要求独立判断给定向量是否为特征向量。")
+    first_message = "想学特征向量，材料就是这份讲义。"
+    history = [{"role": "user", "content": first_message}]
+    decision_payload = {
+        "ready": True,
+        "reply": "按你档案里一贯的理解后能应用，目标练到独立判断。",
+        "topic": "特征向量",
+        "goal": "独立判断给定向量是否为特征向量",
+        "materials": doc.title,
+        "level": "会用矩阵乘向量",
+        "target_depth": "apply",
+        "scenario": "exam",
+        "goal_evidence": first_message,
+    }
+
+    async def simulated_model(*, messages, **_kwargs):
+        context = json.loads(messages[-1].content)
+        assert "target_depth=" not in context["learner_memory"]
+        assert "Verified mastered: 特征向量先备：矩阵乘向量" in context["learner_memory"]
+        return LLMResult(content=json.dumps(decision_payload, ensure_ascii=False))
+
+    monkeypatch.setattr(runtime.registry._fake, "complete", simulated_model)
+    pending = await runtime.interview_course(
+        learner_id=learner_id, history=history, source_doc_ids=[doc.doc_id]
+    )
+    assert not pending.ready
+    assert not pending.goal and not pending.goal_evidence
+    assert "希望自己能做到什么" in pending.reply
+    assert "档案" not in pending.reply
+
+    expressed_goal = "能独立判断给定向量是否为特征向量"
+    history += [{"role": "assistant", "content": pending.reply}, {"role": "user", "content": expressed_goal}]
+    decision_payload["goal_evidence"] = expressed_goal
+    ready = await runtime.interview_course(
+        learner_id=learner_id, history=history, source_doc_ids=[doc.doc_id], topic_hint=pending.topic
+    )
+    assert ready.ready and ready.goal_evidence == expressed_goal

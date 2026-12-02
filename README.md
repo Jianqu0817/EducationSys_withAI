@@ -4,6 +4,12 @@
 
 ---
 
+## 从这里试用和接手 Learning Harness
+
+- **想先看一堂课**：按 [Web 与 Windows 桌面指南](web/README.md) 启动小Z的离线示范课，或连接本机 API 进入真实课堂。示范回放不需要模型密钥。
+- **想接后端或做评测**：[Harness 运行与接口指南](docs/HARNESS_GUIDE.md) 给出 CLI、HTTP/SSE、持久化、续课、练习和离线评测的用法。
+- **想知道这批工作改了什么**：看[变更日志与验收结果](docs/CHANGELOG.md)；审查具体文件时用[逐文件变更清单](docs/records/2026-12-02/files.md)。新版工作台、Windows EXE 与实测证据见 [UI-1／UI-2 交付记录](docs/records/2026-12-02/ui-workbench.md)。
+
 ## 必读入口（人类成员 & AI Agent）
 
 > **所有协作成员的 AI Coding Agent 接入本仓库后，请第一时间阅读根目录的 [AGENTS.md](./AGENTS.md)！**
@@ -18,10 +24,10 @@
 
 ---
 
-## 当前资产总览（V1.1）
+## V1.1 基线资产
 
 - **`knowledge-base/`**：250 张机检 0 硬性违规的教学法原子卡片（8 大分类桶）+ `MANIFEST.yaml`（v1.1）+ `GLOSSARY.md` + `CONFLICT_PRIORITY.md`。
-- **`eval-sets/golden_tutor_dialogues.jsonl`**：20 段带专家与 MRBench 8 维评分的黄金评测对话集。
+- **`eval-sets/golden_tutor_dialogues.jsonl`**：20 段黄金评测对话，其中 12 条来自 MRBench，另有 5 条 Bridge、2 条 MathDial、1 条 TutorBench。
 - **`tools/`**：知识库解析、OCR、Schema 机检（`validate_kb.py`）与索引重建（`rebuild_manifest.py`）工具链。
 - **`archive/`**：V1.1 建设期历史材料（问卷、任务书、阶段报告、OCR 中间产物、协作包快照），**已封存只读**，清单见 `archive/README.md`。
 

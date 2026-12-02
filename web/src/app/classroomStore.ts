@@ -1,0 +1,90 @@
+import {create} from 'zustand'
+import {createBoardState, applyBoardPatch, type BoardState} from '../whiteboard/boardState'
+import {BeatPlayer, type Beat} from '../components/classroom/BeatPlayer'
+import type {ClassroomEvent, Cue, Section, Source, Card, Directive, Layout, LogEntry} from './protocol'
+
+type Stage = {board:BoardState; section:Section|null; source:Source|null; sources:Source[]; card:Card|null; directive:Directive; evidence:string}
+const freshStage=():Stage=>({board:createBoardState(),section:null,source:null,sources:[],card:null,directive:{emotion:'neutral',pose:'idle'},evidence:''})
+function perform(stage:Stage, cues:Cue[]):Stage {
+  let s=stage
+  for(const c of cues) {
+    switch(c.type) {
+      case 'whiteboard_patch': {
+        const board=applyBoardPatch(s.board,c.payload)
+        s={...s,board}
+        break
+      }
+      case 'stage_directive': s={...s,directive:c.payload};break
+      case 'stage_change': s={...s,section:c.payload};break
+      case 'source_highlight': {
+        const sources=s.sources.filter(d=>d.anchor_id!==c.payload.anchor_id)
+        s={...s,source:c.payload,sources:[...sources,c.payload]};break
+      }
+      case 'interaction_card': s={...s,card:c.payload};break
+      case 'evidence_logged': s={...s,evidence:c.payload.evidence_quote};break
+    }
+  }
+  return s
+}
+type Room = {
+  stage:Stage; studio:Stage; layout:Layout; beats:Beat[]; at:number; log:LogEntry[]; lastSeq:number; running:boolean
+  auto:boolean; skip:boolean; status:string; error:string
+  init:(log?:LogEntry[])=>void; accept:(e:ClassroomEvent)=>void; next:()=>void; settle:()=>void
+  selectPage:(id:string)=>void; mode:(m:Layout)=>void; toggleAuto:()=>void
+  user:(text:string,id:string)=>void
+}
+let player:BeatPlayer
+let followFirst=false
+const learners=new Set<string>()
+export const useClassroomStore=create<Room>((set,get)=>{
+  const freshPlayer=()=>new BeatPlayer(beat=>set(s=>{
+    const beats=[...s.beats,beat]
+    if(s.at===-1 || s.skip || followFirst) {followFirst=false;return {beats,at:beats.length-1,stage:perform(s.stage,beat.cues)}}
+    return {beats}
+  }))
+  player=freshPlayer()
+  return {
+    stage:freshStage(),studio:freshStage(),layout:'studio',beats:[],at:-1,log:[],lastSeq:0,running:false,auto:false,skip:false,status:'',error:'',
+    init(log=[]){
+      player=freshPlayer();followFirst=false;learners.clear()
+      set({stage:freshStage(),studio:freshStage(),beats:[],at:-1,log,lastSeq:0,running:false,auto:false,skip:false,status:'',error:''})
+    },
+    accept(e){
+      if(e.seq<=get().lastSeq || e.visibility==='internal')return
+      set({lastSeq:e.seq})
+      if(e.type==='run_started')set({running:true,error:''})
+      if(e.type==='text_message_start'&&e.payload.role==='user'&&e.payload.message_id)learners.add(e.payload.message_id)
+      if(e.type==='text_message_content'){
+        const {message_id:id,delta}=e.payload
+        set(s=>{
+          const prev=s.log.find(x=>x.id===id)
+          if(prev && historicalIds.has(id)) return {}
+          if(prev)return {log:s.log.map(x=>x.id===id?{...x,content:x.content+delta}:x)}
+          return {log:[...s.log,{id,role:learners.has(id)?'user':'assistant',content:delta}]}
+        })
+      }
+      const isCue = ['stage_change','source_highlight','whiteboard_patch','interaction_card','stage_directive','evidence_logged'].includes(e.type)
+      if(isCue) set(s=>({studio:perform(s.studio,[e as Cue])}))
+      if(isCue && !e.turn_id) set(s=>({stage:perform(s.stage,[e as Cue])}))
+      else player.feed(e)
+      if(e.type==='run_finished'||e.type==='run_error')set({running:false})
+      if(e.type==='run_error')set({error:e.payload.error||'老师的回复中断了。'})
+    },
+    next(){set(s=>s.at+1<s.beats.length?{at:s.at+1,stage:perform(s.stage,s.beats[s.at+1].cues)}:{})},
+    settle(){set(s=>({at:s.beats.length-1,stage:s.beats.slice(s.at+1).reduce((v,b)=>perform(v,b.cues),s.stage),auto:false,skip:true}))},
+    selectPage(id){set(s=>{
+      const display=s[s.layout]
+      return {[s.layout]:{...display,board:{...display.board,activePageId:id}}}
+    })},
+    mode(layout){set({layout})},
+    toggleAuto(){set(s=>({auto:!s.auto,skip:false}))},
+    user(text,id){get().settle();followFirst=true;set(s=>({skip:false,log:[...s.log,{id,role:'user',content:text}]}))},
+  }
+})
+
+const historicalIds=new Set<string>()
+export function enterRoom(log:LogEntry[]=[]) {
+  historicalIds.clear()
+  log.forEach(m=>historicalIds.add(m.id))
+  useClassroomStore.getState().init(log)
+}

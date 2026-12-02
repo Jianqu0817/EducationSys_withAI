@@ -1,0 +1,15 @@
+{
+  "id": "professor_logic",
+  "name": "林序教授",
+  "name_en": "Professor Lin",
+  "role": "干练逻辑教授",
+  "rig_type": "sprite",
+  "sprites": {
+    "neutral": "neutral.webp",
+    "focused": "focused.webp"
+  },
+  "portrait": "portrait.webp",
+  "poses": {
+    "point": "focused.webp"
+  }
+}

@@ -1,0 +1,118 @@
+import { useEffect, useRef, useState } from "react";
+import { ArrowRight, ChevronDown, MessageSquareText, Pause, Play } from "lucide-react";
+import { useClassroomStore } from "../../app/classroomStore";
+import "../../theme/galgame-dialog.css";
+
+const emotions: Record<string, string> = {
+  neutral: "平静", warm: "温和", focused: "专注", thinking: "思考", encouraging: "鼓励",
+  happy: "欣喜", concerned: "关切", curious: "好奇", thoughtful: "思考", smile: "微笑",
+  explaining: "讲解", point_board: "指向板书", empathetic: "安抚", explain: "讲解", think: "思考",
+};
+
+type GalgameDialogProps = {
+  teacher: string;
+  pointing: boolean;
+  modalOpen: boolean;
+  onLog: () => void;
+  onReplay: () => void;
+  isDemo: boolean;
+};
+
+function useReducedMotion() {
+  const query = "(prefers-reduced-motion: reduce)";
+  const [reduced, setReduced] = useState(() => window.matchMedia(query).matches);
+  useEffect(() => {
+    const preference = window.matchMedia(query);
+    const changed = () => setReduced(preference.matches);
+    preference.addEventListener("change", changed);
+    return () => preference.removeEventListener("change", changed);
+  }, []);
+  return reduced;
+}
+
+export function GalgameDialogBox({ teacher, pointing, modalOpen, onLog, onReplay, isDemo }: GalgameDialogProps) {
+  const { beats, at, stage, next, settle, auto, skip, toggleAuto, running } = useClassroomStore();
+  const beat = beats[at];
+  const text = beat?.text || (beat ? "请看板书。" : running ? "老师正在组织讲解…" :
+    isDemo ? "正在翻开讲义…" : "写下你的问题，开始这一课。");
+  const [progress, setProgress] = useState({ beat, count: 0 });
+  const reducedMotion = useReducedMotion();
+  const characters = Array.from(text);
+  const count = skip || reducedMotion || !beat ? characters.length : progress.beat === beat ? progress.count : 0;
+  const full = count >= characters.length;
+  const hasNext = at >= 0 && at + 1 < beats.length;
+  const teacherSpeaking = beat?.role !== "user";
+  const speaker = teacherSpeaking ? teacher : isDemo ? "示范学生" : "你";
+  const { emotion, pose } = stage.directive;
+  const teacherEmotion = pointing ? emotions.point_board : (emotion === "neutral" ? emotions[pose] : undefined) ?? emotions[emotion] ?? emotions.neutral;
+
+  const advance = () => {
+    if (!full) setProgress({ beat, count: characters.length });
+    else if (hasNext) next();
+  };
+
+  const keyboardAction = useRef(advance);
+  keyboardAction.current = advance;
+  useEffect(() => {
+    if (!beat || skip || reducedMotion || modalOpen || full) return;
+    const timer = window.setInterval(() => {
+      setProgress(previous => ({
+        beat,
+        count: Math.min(characters.length, (previous.beat === beat ? previous.count : 0) + 2),
+      }));
+    }, 28);
+    return () => window.clearInterval(timer);
+  }, [beat, skip, reducedMotion, modalOpen, full, characters.length]);
+
+  useEffect(() => {
+    if (!auto || !full || !hasNext || modalOpen) return;
+    const timer = window.setTimeout(next, Math.min(6000, Math.max(1100, characters.length * 60)));
+    return () => window.clearTimeout(timer);
+  }, [auto, full, hasNext, next, characters.length, modalOpen, beat]);
+
+  useEffect(() => {
+    if (modalOpen) return;
+    const press = (event: KeyboardEvent) => {
+      if (event.code !== "Space" || event.repeat || event.defaultPrevented) return;
+      if (event.target instanceof Element && event.target.closest(
+        "input, textarea, button, select, a, summary, [contenteditable], [role='button'], [role='tab']",
+      )) return;
+      if (!beat) return;
+      event.preventDefault();
+      keyboardAction.current();
+    };
+    window.addEventListener("keydown", press);
+    return () => window.removeEventListener("keydown", press);
+  }, [modalOpen, beat]);
+
+  return <section className="galgame-dialog" aria-label="课堂对话">
+    <header className="galgame-dialog__meta">
+      <strong className="galgame-dialog__speaker"><span aria-hidden="true" />{speaker}</strong>
+      {teacherSpeaking && beat && <span className="galgame-dialog__emotion">{teacherEmotion}</span>}
+      {beats.length > 0 && <span className="galgame-dialog__position" aria-label={`第 ${at + 1} 拍，共 ${beats.length} 拍`}>
+        {at + 1} <span>/</span> {beats.length}
+      </span>}
+    </header>
+    <button className="galgame-dialog__line" type="button" onClick={advance}
+      aria-label={full ? hasNext ? "播放下一拍" : "本拍已读完" : "显示整句"}>
+      <span className="galgame-dialog__reserve" aria-hidden="true">{text}</span>
+      <span className="galgame-dialog__speech" aria-hidden="true">{characters.slice(0, count).join("")}
+        {!full && <i className="galgame-dialog__caret" />}
+      </span>
+    </button>
+    <span className="galgame-dialog__accessible" aria-live="polite">{speaker}：{text}</span>
+    <footer className="galgame-dialog__controls">
+      <div className="galgame-dialog__tools">
+        <button type="button" onClick={toggleAuto} aria-pressed={auto}>{auto ? <Pause /> : <Play />}自动连播</button>
+        <button type="button" onClick={() => { settle(); onLog(); }} disabled={!beat || skip}><ChevronDown />展开全部</button>
+        <button type="button" onClick={onLog} className="galgame-dialog__history"><MessageSquareText />对话记录</button>
+      </div>
+      {full && !hasNext && !running && isDemo && beat
+        ? <button type="button" className="galgame-dialog__next" onClick={onReplay}>重新播放 <ArrowRight /></button>
+        : <button type="button" className="galgame-dialog__next" disabled={full && !hasNext} onClick={advance}>
+          {!full ? "显示整句" : hasNext ? "下一拍" : running ? "聆听中" : "已读完"}
+          {hasNext && <kbd>Space</kbd>}<ArrowRight />
+        </button>}
+    </footer>
+  </section>;
+}

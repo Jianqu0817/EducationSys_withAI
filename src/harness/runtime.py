@@ -1,0 +1,1661 @@
+"""Server-owned LearningHarnessRuntime & BackgroundJobManager (durable turns, 409 lock, SSE replay, side chat, P17 workers)."""
+
+from __future__ import annotations
+
+import asyncio
+import json
+import uuid
+from dataclasses import dataclass, field
+from datetime import datetime, timezone
+from pathlib import Path
+from typing import Any, AsyncIterator, Literal
+
+from ..agents.assessor import AssessorAgent
+from ..agents.designer import CoursePlanExhaustedError, DesignerAgent
+from ..agents.intake import IntakeAgent, IntakeDecision
+from ..agents.memory_consolidator import MemoryConsolidatorAgent
+from ..agents.practitioner import PractitionerAgent
+from ..agents.teacher import TEACHER_TOOLS, load_teacher_skill
+from ..grounding.document_store import GroundingChunk, GroundingDocument, GroundingService
+from ..grounding.research import CurriculumResearcher, ResearchDossier, ResearchSettings, ResearchUnavailableError
+from .gates import ForbiddenPhraseGuard, IsolatedAssessorInput, SanitizedTurn, is_non_attempt
+from .kb_loader import PedagogyKBLoader
+from .models.assessment_report import AssessmentReport
+from .models.lesson_blueprint import (
+    ControlMode, CoursePlan, LearningContract, LessonBlueprint, LessonMilestone, PracticePreference,
+    ScenarioType, StageSpec, TargetDepth,
+)
+from .models.session import (
+    CanonicalMessage,
+    JobRecord,
+    SessionState,
+    SideChatExchange,
+    ToolCallItem,
+    UsageRecord,
+)
+from .models.ui_events import (
+    EvidenceLoggedPayload,
+    InteractionCardPayload,
+    INTERNAL_EVENT_TYPES,
+    SourceHighlightPayload,
+    StageChangePayload,
+    StageDirectivePayload,
+    UIEvent,
+    UIEventType,
+    WhiteboardPatchPayload,
+)
+from .output_filter import StreamChannelSplitter, UserTextFilter, sanitize_user_text
+from .personas import DEFAULT_PERSONA, DEFAULT_SCENE, load_personas
+from .projection import CompactionManager, build_dynamic_system_prompt, format_learner_memory_compact, to_llm_messages
+from .providers.base import LLMResult, ModelSlot, ProviderConfigError, ProviderMessage, ToolDefinition
+from .providers.registry import HarnessSettings, ProviderRegistry
+from .state_machine import LessonStateMachine
+from .svg_sanitizer import sanitize_svg
+from .storage.jsonl_store import JsonlSessionStore
+from .storage.sqlite_store import SQLiteStore
+
+
+class SessionBusyError(RuntimeError):
+    """Raised when a session already has an active main turn (HTTP 409)."""
+
+
+class LessonProgressError(ValueError):
+    """The requested learning step cannot start in the current lesson state."""
+
+
+class SessionNotFoundError(KeyError):
+    """Raised when session_id does not exist."""
+
+
+@dataclass
+class _ActiveTurn:
+    turn_id: str
+    task: asyncio.Task[None] | None = None
+
+
+@dataclass
+class _TeacherRound:
+    message_id: str = field(default_factory=lambda: f"msg_{uuid.uuid4().hex[:10]}")
+    channels: StreamChannelSplitter = field(default_factory=StreamChannelSplitter)
+    user_filter: UserTextFilter = field(default_factory=UserTextFilter)
+    visible_chunks: list[str] = field(default_factory=list)
+    initial_whitespace: str = ""
+    tool_map: dict[int, dict[str, str]] = field(default_factory=dict)
+
+    def tool_calls(self) -> list[ToolCallItem]:
+        return [
+            ToolCallItem(
+                tool_call_id=entry["id"],
+                name=entry["name"],
+                arguments_json=entry["arguments"] or "{}",
+            )
+            for _, entry in sorted(self.tool_map.items())
+        ]
+
+
+_ARTIFACT_TOOLS = frozenset({"patch_whiteboard", "emit_interaction_card", "highlight_source", "research_topic"})
+
+
+
+_EVENT_TEXT_FIELDS = {
+    "stage_change": ("stage_title", "reason"),
+    "source_highlight": ("quote", "title"),
+    "whiteboard_patch": ("note",),
+    "interaction_card": ("title", "prompt"),
+    "evidence_logged": ("gate_reason",),
+}
+_DIAGNOSTIC_KEYS = frozenset({
+    "arguments", "arguments_json", "args", "internal", "internal_thought", "raw_content", "reasoning",
+    "thinking", "tool_calls",
+})
+_BOARD_TEXT_FIELDS = frozenset({
+    "alt", "caption", "content", "description", "label", "markdown", "note", "page_title", "text", "title",
+})
+
+
+def _learner_board_data(value: Any) -> Any:
+    if isinstance(value, list):
+        return [_learner_board_data(item) for item in value]
+    if isinstance(value, dict):
+        return {
+            name: sanitize_user_text(item) if name in _BOARD_TEXT_FIELDS and isinstance(item, str)
+            else _learner_board_data(item)
+            for name, item in value.items()
+            if name.casefold() not in _DIAGNOSTIC_KEYS
+        }
+    return value
+
+
+def _learner_event(event: UIEvent) -> UIEvent:
+    """Clean only display fields; keep the anchor, stage and graph identifiers usable."""
+    payload = {key: value for key, value in event.payload.items() if key.casefold() not in _DIAGNOSTIC_KEYS}
+    for field_name in _EVENT_TEXT_FIELDS.get(event.type, ()):
+        value = payload.get(field_name)
+        if isinstance(value, str):
+            payload[field_name] = sanitize_user_text(value)
+    if event.type in ("whiteboard_patch", "stage_directive"):
+        payload = _learner_board_data(payload)
+    elif event.type == "interaction_card":
+        payload["options"] = [sanitize_user_text(option) for option in payload.get("options", ())]
+    elif event.type == "run_error" and "visibility" not in event.model_fields_set:
+        payload["error"] = "课堂回复中断了，请重试。"
+    return event if payload == event.payload else event.model_copy(update={"payload": payload})
+
+
+def _learner_replay(events: list[UIEvent]) -> list[UIEvent]:
+    """Legacy streams are sanitized across old chunk boundaries, including on a resumed subscription."""
+    projected = []
+    legacy_turns: dict[str | None, tuple[_TeacherRound, int]] = {}
+    finished = {
+        event.turn_id for event in events
+        if event.type == "run_finished" and not event.payload.get("aborted")
+    }
+    for event in events:
+        if event.is_internal:
+            continue
+        if event.type == "text_message_content" and "visibility" not in event.model_fields_set:
+            turn_round = legacy_turns[event.turn_id][0] if event.turn_id in legacy_turns else _TeacherRound()
+            body, _ = turn_round.channels.feed(event.payload["delta"])
+            visible = turn_round.user_filter.feed(body)
+            legacy_turns[event.turn_id] = turn_round, len(projected)
+            event = event.model_copy(update={"payload": {**event.payload, "delta": visible}})
+        projected.append(_learner_event(event))
+    for turn_id, (turn_round, position) in legacy_turns.items():
+        if turn_id in finished:
+            tail, _ = turn_round.channels.flush()
+            tail = turn_round.user_filter.feed(tail, final=True)
+            event = projected[position]
+            projected[position] = event.model_copy(update={"payload": {**event.payload, "delta": event.payload["delta"] + tail}})
+    return [event for event in projected if event.type != "text_message_content" or event.payload["delta"]]
+
+
+class BackgroundJobManager:
+    """Concurrency-gated async worker pool (default 8) for P17 Assessor & Memory Consolidator."""
+
+    def __init__(
+        self,
+        *,
+        concurrency: int,
+        sqlite_store: SQLiteStore,
+        jsonl_store: JsonlSessionStore,
+        registry: ProviderRegistry,
+        assessor: AssessorAgent,
+        consolidator: MemoryConsolidatorAgent,
+        emit_fn: Any,
+    ) -> None:
+        self._semaphore = asyncio.Semaphore(max(1, concurrency))
+        self.sqlite_store = sqlite_store
+        self.jsonl_store = jsonl_store
+        self.registry = registry
+        self.assessor = assessor
+        self.consolidator = consolidator
+        self._emit = emit_fn
+        self._tasks: dict[str, asyncio.Task[None]] = {}
+        self._learner_memory_locks: dict[str, asyncio.Lock] = {}
+
+    def submit_assessment(self, session_id: str) -> JobRecord:
+        job = JobRecord(
+            job_id=f"job_{uuid.uuid4().hex[:10]}",
+            session_id=session_id,
+            job_type="assess",
+            status="queued",
+        )
+        self.sqlite_store.save_job(job)
+        self._enqueue_job(job)
+        return job
+
+    def submit_memory_consolidation(self, session_id: str) -> JobRecord:
+        job = JobRecord(
+            job_id=f"job_{uuid.uuid4().hex[:10]}",
+            session_id=session_id,
+            job_type="consolidate_memory",
+            status="queued",
+        )
+        self.sqlite_store.save_job(job)
+        self._enqueue_job(job)
+        return job
+
+    def reconcile_pending_jobs(self) -> None:
+        """Requeue unfinished jobs on startup, using the persisted job IDs."""
+        for job in self.sqlite_store.list_incomplete_jobs():
+            if job.job_type not in ("assess", "consolidate_memory") or job.job_id in self._tasks:
+                continue
+            if job.status == "running":
+                job = job.model_copy(update={"status": "queued", "updated_at": datetime.now(timezone.utc)})
+                self.sqlite_store.save_job(job)
+            self._enqueue_job(job)
+
+    def _enqueue_job(self, job: JobRecord) -> None:
+        runner = self._run_assessment_job if job.job_type == "assess" else self._run_memory_job
+        self._tasks[job.job_id] = asyncio.create_task(runner(job.job_id, job.session_id))
+
+    async def await_job(self, job_id: str) -> JobRecord | None:
+        task = self._tasks.get(job_id)
+        if task is not None:
+            await task
+        return self.sqlite_store.get_job(job_id)
+
+    async def _run_assessment_job(self, job_id: str, session_id: str) -> None:
+        async with self._semaphore:
+            job = self.sqlite_store.get_job(job_id)
+            if not job:
+                return
+            job = job.model_copy(update={"status": "running", "updated_at": datetime.now(timezone.utc)})
+            self.sqlite_store.save_job(job)
+            try:
+                session = self.sqlite_store.get_session(session_id)
+                if session is None:
+                    raise SessionNotFoundError(session_id)
+                blueprint = self.sqlite_store.get_blueprint(session.blueprint_id)
+                if blueprint is None:
+                    raise ValueError(f"Blueprint {session.blueprint_id} missing")
+                learner = self.sqlite_store.get_full_learner_state(session.learner_id)
+                messages = self.jsonl_store.read_messages(session_id)
+
+                # Strict P17 IsolatedAssessorInput: sanitized transcript only, zero teacher/designer prompts
+                sanitized = []
+                for message in messages:
+                    if message.visibility != "user" or message.role not in ("user", "assistant"):
+                        continue
+                    content = sanitize_user_text(message.content) if message.role == "assistant" else message.content
+                    if content.strip():
+                        sanitized.append(SanitizedTurn(
+                            turn_id=message.turn_id, role=message.role, content=content, stage_id=message.stage_id,
+                        ))
+                prior_snapshot = {
+                    cid: ks.status for cid, ks in learner.knowledge_states.items()
+                }
+                course_key = blueprint.plan_id or session_id
+                directive = self.sqlite_store.get_active_directive(course_key)
+                if directive and directive["session_id"] == session_id:
+                    directive = None  # A repeat evaluation cannot assess its own next-lesson advice.
+                isolated = IsolatedAssessorInput(
+                    session_id=session_id,
+                    blueprint_id=blueprint.blueprint_id,
+                    topic=blueprint.topic,
+                    target_depth=blueprint.contract.target_depth,
+                    stage_objectives={s.stage_id: s.objective for s in blueprint.stages},
+                    sanitized_turns=sanitized,
+                    prior_knowledge_snapshot=prior_snapshot,
+                    active_directive={k: directive[k] for k in ("target_role", "action", "trigger_condition", "acceptance_check")}
+                    if directive else None,
+                )
+
+                provider, model_name = self.registry.get_provider(ModelSlot.STRONG)
+                report, pt, ct = await self.assessor.assess(
+                    isolated_input=isolated,
+                    provider=provider,
+                    model_name=model_name,
+                )
+                self.sqlite_store.record_usage(
+                    UsageRecord(
+                        usage_id=f"use_{uuid.uuid4().hex[:10]}",
+                        session_id=session_id,
+                        role_slot="strong",
+                        agent_name="assessor",
+                        provider_name=provider.provider_name,
+                        model_name=model_name,
+                        prompt_tokens=pt,
+                        completion_tokens=ct,
+                        total_tokens=pt + ct,
+                        estimated_cost_usd=self.registry.estimate_cost_usd(model_name, pt, ct),
+                    )
+                )
+                # An evaluation requested from an archived lesson must not supersede a later lesson's advice.
+                plan = self.sqlite_store.get_course_plan(course_key)
+                if session.kind == "teaching" and (plan is None or plan.current_lesson_index == blueprint.lesson_index):
+                    if directive and report.previous_directive_passed is True:
+                        self.sqlite_store.close_active_directive(course_key, directive["directive_id"])
+                    self.sqlite_store.set_active_directive(course_key, session_id, report.directive)
+
+                # Apply every update through P2 EvidenceGate inside SQLiteStore
+                decisions: list[dict[str, Any]] = []
+                reviewed = {
+                    (event.turn_id, event.payload["concept_id"]) for event in self.jsonl_store.read_events(session_id)
+                    if event.type == "internal_thought" and event.payload.get("kind") == "review_outcome"
+                }
+                for upd in report.proposed_mastery_updates:
+                    evidence_turn = next((t.turn_id for t in reversed(sanitized) if t.role == "user"
+                                          and upd.evidence_quote and upd.evidence_quote in t.content), None)
+                    decision, _ = self.sqlite_store.apply_gated_mastery_update(
+                        session.learner_id,
+                        upd, session_id=session_id, turn_id=evidence_turn,
+                        already_reviewed=(evidence_turn, upd.concept_id) in reviewed,
+                    )
+                    decisions.append(decision.model_dump(mode="json"))
+                    ev_payload = EvidenceLoggedPayload(
+                        concept_id=upd.concept_id,
+                        concept_name=upd.concept_name,
+                        requested_status=upd.proposed_status,
+                        final_status=decision.final_status,
+                        evidence_type=upd.evidence_type,
+                        evidence_quote=upd.evidence_quote or "(none)",
+                        gate_passed=decision.gate_passed,
+                        gate_reason=decision.reason,
+                    )
+                    await self._emit(
+                        session_id,
+                        None,
+                        "evidence_logged",
+                        ev_payload.model_dump(mode="json"),
+                    )
+
+                self.sqlite_store.save_assessment_report(report)
+                job = job.model_copy(
+                    update={
+                        "status": "completed",
+                        "delivered": True,
+                        "result": {
+                            "report_id": report.report_id,
+                            "tone_score": report.tone_score,
+                            "structure_score": report.structure_score,
+                            "pseudo_effective_flag": report.pseudo_effective_flag,
+                            "decisions": decisions,
+                        },
+                        "updated_at": datetime.now(timezone.utc),
+                    }
+                )
+                self.sqlite_store.save_job(job)
+            except Exception as exc:
+                job = job.model_copy(
+                    update={
+                        "status": "failed",
+                        "error": str(exc),
+                        "updated_at": datetime.now(timezone.utc),
+                    }
+                )
+                self.sqlite_store.save_job(job)
+
+    async def _run_memory_job(self, job_id: str, session_id: str) -> None:
+        async with self._semaphore:
+            job = self.sqlite_store.get_job(job_id)
+            if not job:
+                return
+            job = job.model_copy(update={"status": "running", "updated_at": datetime.now(timezone.utc)})
+            self.sqlite_store.save_job(job)
+            try:
+                session = self.sqlite_store.get_session(session_id)
+                if session is None:
+                    raise SessionNotFoundError(session_id)
+                # Consolidators for one learner must read the effects of their predecessor.
+                lock = self._learner_memory_locks.setdefault(session.learner_id, asyncio.Lock())
+                async with lock:
+                    messages = [
+                        m for m in self.jsonl_store.read_messages(session_id) if m.visibility == "user"
+                    ]
+                    provider, model_name = self.registry.get_provider(ModelSlot.CHEAP)
+                    consolidated, pt, ct = await self.consolidator.consolidate(
+                        messages=messages,
+                        provider=provider,
+                        model_name=model_name,
+                        existing_insights=self.sqlite_store.list_user_insights(session.learner_id),
+                    )
+                    self.sqlite_store.record_usage(
+                        UsageRecord(
+                            usage_id=f"use_{uuid.uuid4().hex[:10]}",
+                            session_id=session_id,
+                            role_slot="cheap",
+                            agent_name="memory_consolidator",
+                            provider_name=provider.provider_name,
+                            model_name=model_name,
+                            prompt_tokens=pt,
+                            completion_tokens=ct,
+                            total_tokens=pt + ct,
+                            estimated_cost_usd=self.registry.estimate_cost_usd(model_name, pt, ct),
+                        )
+                    )
+
+                    if consolidated.cognitive_style_summary:
+                        self.sqlite_store.update_profile(
+                            session.learner_id,
+                            {"cognitive_style_summary": consolidated.cognitive_style_summary},
+                        )
+                    added_props = 0
+                    for prop in consolidated.propositions:
+                        self.sqlite_store.upsert_proposition(
+                            session.learner_id,
+                            statement=prop.statement,
+                            domain_tag=prop.domain_tag,
+                            source_session_id=session_id,
+                        )
+                        added_props += 1
+                    added_insights = 0
+                    for ins in consolidated.insights:
+                        inserted = self.sqlite_store.apply_consolidated_insight(
+                            session.learner_id,
+                            op=ins.op,
+                            insight_id=ins.insight_id,
+                            category=ins.category,
+                            summary=ins.summary,
+                            evidence_quote=ins.evidence_quote,
+                            confidence=ins.confidence,
+                            source_session_id=session_id,
+                        )
+                        added_insights += int(inserted)
+
+                await self._emit(
+                    session_id,
+                    None,
+                    "memory_updated",
+                    {
+                        "learner_id": session.learner_id,
+                        "propositions_added": added_props,
+                        "insights_added": added_insights,
+                    },
+                )
+                job = job.model_copy(
+                    update={
+                        "status": "completed",
+                        "delivered": True,
+                        "result": {
+                            "propositions_added": added_props,
+                            "insights_added": added_insights,
+                        },
+                        "updated_at": datetime.now(timezone.utc),
+                    }
+                )
+                self.sqlite_store.save_job(job)
+            except Exception as exc:
+                job = job.model_copy(
+                    update={
+                        "status": "failed",
+                        "error": str(exc),
+                        "updated_at": datetime.now(timezone.utc),
+                    }
+                )
+                self.sqlite_store.save_job(job)
+
+
+class LearningHarnessRuntime:
+    """Core persistent session runtime coordinating storage, state machine, providers, and SSE streaming."""
+
+    def __init__(
+        self,
+        *,
+        settings: HarnessSettings | None = None,
+        force_fake: bool = False,
+        kb_root: Path | None = None,
+        skills_dir: Path | None = None,
+    ) -> None:
+        self.settings = settings or HarnessSettings()
+        self.data_dir = self.settings.data_dir
+        self.data_dir.mkdir(parents=True, exist_ok=True)
+
+        self.personas = load_personas(self.data_dir)
+        self.registry = ProviderRegistry(self.settings, force_fake=force_fake)
+        self.jsonl_store = JsonlSessionStore(self.data_dir)
+        self.sqlite_store = SQLiteStore(self.data_dir / "learnharness.db")
+        self.kb_loader = PedagogyKBLoader(kb_root=kb_root)
+        self.grounding = GroundingService(self.data_dir, self.sqlite_store)
+        self.compactor = CompactionManager()
+
+        self.designer = DesignerAgent(self.kb_loader, skills_dir=skills_dir, data_dir=self.data_dir)
+        self.intake = IntakeAgent()
+        self.assessor = AssessorAgent(skills_dir=skills_dir, data_dir=self.data_dir)
+        self.consolidator = MemoryConsolidatorAgent(skills_dir=skills_dir, data_dir=self.data_dir)
+        self.skills_dir = skills_dir
+        self.practitioner = PractitionerAgent(
+            self.sqlite_store, skills_dir=skills_dir, data_dir=self.data_dir, registry=self.registry,
+        )
+
+        self._session_locks: dict[str, asyncio.Lock] = {}
+        self._active_turns: dict[str, _ActiveTurn] = {}
+        self._subscribers: dict[str, set[asyncio.Queue[UIEvent]]] = {}
+        self._turn_event_seq: dict[str, int] = {}
+
+        self.jobs = BackgroundJobManager(
+            concurrency=self.settings.lh_worker_concurrency,
+            sqlite_store=self.sqlite_store,
+            jsonl_store=self.jsonl_store,
+            registry=self.registry,
+            assessor=self.assessor,
+            consolidator=self.consolidator,
+            emit_fn=self._emit_event,
+        )
+
+    def _get_session_lock(self, session_id: str) -> asyncio.Lock:
+        return self._session_locks.setdefault(session_id, asyncio.Lock())
+
+    def _append_event(
+        self,
+        session_id: str,
+        turn_id: str | None,
+        event_type: UIEventType,
+        payload: dict[str, Any] | None = None,
+    ) -> UIEvent:
+        # Sequence allocation, persistence and fanout never yield to another producer.
+        seq = self._turn_event_seq.get(session_id)
+        event = UIEvent(
+            event_id=f"ev_{uuid.uuid4().hex[:10]}",
+            seq=seq if seq is not None else self.jsonl_store.next_event_seq(session_id),
+            session_id=session_id,
+            turn_id=turn_id,
+            type=event_type,
+            visibility="internal" if event_type in INTERNAL_EVENT_TYPES else "user",
+            payload=payload or {},
+        )
+        self.jsonl_store.append_event(event)
+        if seq is not None:
+            self._turn_event_seq[session_id] = seq + 1
+        for queue in self._subscribers.get(session_id, ()):
+            queue.put_nowait(event)
+        return event
+
+    async def _emit_event(
+        self,
+        session_id: str,
+        turn_id: str | None,
+        event_type: UIEventType,
+        payload: dict[str, Any] | None = None,
+    ) -> UIEvent:
+        return self._append_event(session_id, turn_id, event_type, payload)
+
+    def _record_agent_output(self, course_id: str, agent: str, result: LLMResult) -> None:
+        payload = {"agent": agent, "content": result.content, "internal_thought": result.internal_thought}
+        if result.raw_content is not None:
+            payload["raw_content"] = result.raw_content
+        self._append_event(course_id, None, "internal_thought", payload)
+
+
+    # -------- Session Creation & Management --------
+    def _course_material_excerpts(self, source_doc_ids: list[str], query: str) -> tuple[str, list[str]]:
+        titles = []
+        documents = []
+        for doc_id in source_doc_ids:
+            doc = self.sqlite_store.get_source_document(doc_id)
+            if doc is None:
+                raise ValueError(f"未找到已导入的学习材料：{doc_id}")
+            title = doc["title"]
+            titles.append(title)
+            excerpts = self.grounding.format_excerpts_for_prompt([doc_id], query, limit=2)
+            documents.append(f"{title} ({doc_id})\n{excerpts or '未提取到可读文字。'}")
+        return "\n\n".join(documents), titles
+
+    async def interview_course(
+        self,
+        *,
+        learner_id: str,
+        history: list[dict[str, str]],
+        source_doc_ids: list[str],
+        topic_hint: str = "",
+        course_id: str | None = None,
+    ) -> IntakeDecision:
+        """Interview with the learner and their sources, without creating a lesson."""
+        learner = self.sqlite_store.get_full_learner_state(learner_id, create_if_missing=False)
+        query_parts = [topic_hint] + [
+            message["content"][:300] for message in history if message["role"] == "user"
+        ]
+        source_excerpts, titles = self._course_material_excerpts(source_doc_ids, " ".join(query_parts))
+        memory_topic = " ".join(query_parts + titles).strip()
+        provider, model_name = self.registry.get_provider(ModelSlot.STRONG)
+        on_result = None
+        if course_id is not None:
+            on_result = lambda result: self._record_agent_output(course_id, "intake", result)
+        decision, pt, ct = await self.intake.interview(
+            provider=provider,
+            model_name=model_name,
+            history=history,
+            topic_hint=topic_hint,
+            learner_background=learner.profile.background,
+            learner_memory=format_learner_memory_compact(
+                learner, topic=memory_topic, include_profile_target_depth=False
+            ),
+            source_excerpts=source_excerpts,
+            on_result=on_result,
+        )
+        if course_id is not None:
+            self.sqlite_store.record_usage(
+                UsageRecord(
+                    usage_id=f"use_{uuid.uuid4().hex[:10]}",
+                    session_id=course_id,
+                    role_slot="strong",
+                    agent_name="intake",
+                    provider_name=provider.provider_name,
+                    model_name=model_name,
+                    prompt_tokens=pt,
+                    completion_tokens=ct,
+                    total_tokens=pt + ct,
+                    estimated_cost_usd=self.registry.estimate_cost_usd(model_name, pt, ct),
+                )
+            )
+        return decision
+
+    async def create_session(
+        self,
+        *,
+        topic: str,
+        learner_id: str = "default_learner",
+        scenario: ScenarioType = "paper",
+        target_depth: TargetDepth = "apply",
+        control_mode: ControlMode = "guided",
+        source_doc_ids: list[str] | None = None,
+        display_name: str = "Learner",
+        background: str = "",
+        intake_brief: str = "",
+        session_id: str | None = None,
+        persona_id: str = DEFAULT_PERSONA,
+        scene_id: str = DEFAULT_SCENE,
+        practice_preference: PracticePreference | None = None,
+        course_plan: CoursePlan | None = None,
+        previous_report: AssessmentReport | None = None,
+    ) -> tuple[SessionState, LessonBlueprint]:
+        self.personas.check_choice(persona_id, scene_id)
+        self.sqlite_store.get_or_create_learner(
+            learner_id,
+            display_name=display_name,
+            background=background,
+            target_depth=target_depth,
+            preferred_control_mode=control_mode,
+        )
+        learner_state = self.sqlite_store.get_full_learner_state(learner_id)
+        source_excerpts = ""
+        if intake_brief or previous_report:
+            source_excerpts, _ = self._course_material_excerpts(source_doc_ids or [], topic)
+        provider, model_name = self.registry.get_provider(ModelSlot.STRONG)
+        session_id = session_id or f"sess_{uuid.uuid4().hex[:10]}"
+        preference = practice_preference or learner_state.profile.practice_preference
+        LearningContract(target_depth=target_depth, practice_preference=preference)
+        blueprint, next_plan, pt, ct = await self.designer.compile_lesson(
+            provider=provider,
+            model_name=model_name,
+            topic=topic,
+            scenario=scenario,
+            target_depth=target_depth,
+            control_mode=control_mode,
+            learner=learner_state,
+            source_doc_ids=source_doc_ids,
+            intake_brief=intake_brief,
+            source_excerpts=source_excerpts,
+            on_result=lambda result: self._record_agent_output(session_id, "designer", result),
+            practice_preference=preference,
+            course_plan=course_plan,
+            previous_report=previous_report,
+            due_reviews=self.sqlite_store.list_due_reviews(learner_id, topic=topic) if previous_report else [],
+            active_directive=self.sqlite_store.get_active_directive(course_plan.plan_id) if course_plan else None,
+        )
+        if self.sqlite_store.get_blueprint(blueprint.blueprint_id) is not None:
+            # A model may reuse an ID; distinct courses must not share mutable plan ownership.
+            blueprint.blueprint_id = f"bp_{uuid.uuid4().hex}"
+        first_stage = blueprint.stages[0]
+        session = SessionState(
+            session_id=session_id,
+            learner_id=learner_id,
+            blueprint_id=blueprint.blueprint_id,
+            topic=topic,
+            scenario=scenario,
+            control_mode=control_mode,
+            persona_id=persona_id,
+            scene_id=scene_id,
+            current_stage_index=0,
+            current_stage_id=first_stage.stage_id,
+            source_doc_ids=list(source_doc_ids or []),
+        )
+        self.sqlite_store.save_blueprint(blueprint, session_id=session_id)
+        self.sqlite_store.save_session(session)
+        self.sqlite_store.save_course_plan(next_plan)
+        if practice_preference is not None:
+            self.sqlite_store.update_profile(learner_id, {"practice_preference": preference, "target_depth": target_depth})
+        self.jsonl_store.save_meta(session)
+        self.sqlite_store.record_usage(
+            UsageRecord(
+                usage_id=f"use_{uuid.uuid4().hex[:10]}",
+                session_id=session_id,
+                role_slot="strong",
+                agent_name="designer",
+                provider_name=provider.provider_name,
+                model_name=model_name,
+                prompt_tokens=pt,
+                completion_tokens=ct,
+                total_tokens=pt + ct,
+                estimated_cost_usd=self.registry.estimate_cost_usd(model_name, pt, ct),
+            )
+        )
+
+        await self._emit_event(
+            session_id,
+            None,
+            "stage_change",
+            StageChangePayload(
+                stage_id=first_stage.stage_id,
+                stage_title=first_stage.title,
+                stage_index=0,
+                total_stages=len(blueprint.stages),
+                control_mode=control_mode,
+                reason="Session initialized with LessonBlueprint.",
+            ).model_dump(mode="json"),
+        )
+        await self._emit_event(
+            session_id,
+            None,
+            "interaction_card",
+            InteractionCardPayload(
+                card_kind="learning_contract",
+                card_id=f"card_{uuid.uuid4().hex[:8]}",
+                title="《学习契约卡》表层迎合 · 底层立约",
+                prompt=(
+                    f"主题：{topic}\n"
+                    f"表层风格：{blueprint.contract.surface_style}\n"
+                    f"底层检验底线（{target_depth}）：{blueprint.contract.verification_rule}"
+                ),
+            ).model_dump(mode="json"),
+        )
+        return session, blueprint
+
+    def _teaching_directive(self, session: SessionState, blueprint: LessonBlueprint) -> dict[str, str] | None:
+        course_key = blueprint.plan_id or session.session_id
+        directive = self.sqlite_store.get_active_directive(course_key)
+        if not directive or directive["session_id"] == session.session_id:
+            return None
+        plan = self.sqlite_store.get_course_plan(course_key)
+        return directive if not plan or plan.current_lesson_index == blueprint.lesson_index else None
+
+    async def create_next_lesson(self, previous_session_id: str) -> tuple[SessionState, LessonBlueprint, CoursePlan]:
+        async with self._get_session_lock(previous_session_id):
+            previous, old_bp = self.get_session(previous_session_id)
+            if previous.kind != "teaching":
+                raise LessonProgressError("请从授课会话开启下一节课。")
+            active = self._active_turns.get(previous_session_id)
+            if active and active.task and not active.task.done():
+                raise LessonProgressError("当前回合尚未结束，请完成后再开下一课。")
+            course_key = old_bp.plan_id or previous_session_id
+            plan = self.sqlite_store.get_course_plan(course_key)
+            if plan is not None and plan.current_lesson_index != old_bp.lesson_index:
+                raise LessonProgressError("这节课已有后续课程，请从最新一节继续。")
+            reports = self.sqlite_store.list_assessment_reports(previous_session_id)
+            pending = {job.job_type: job for job in self.sqlite_store.list_jobs(previous_session_id)
+                       if job.status in ("queued", "running")}
+            transcript = self.jsonl_store.read_messages(previous_session_id)
+            last_answer = next((m for m in reversed(transcript) if m.role == "user"), None)
+            if not reports or (last_answer and last_answer.created_at > reports[0].created_at):
+                if not last_answer:
+                    raise LessonProgressError("请先完成一轮课堂对话，课后评估需要学生的作答。")
+                if "assess" not in pending:
+                    pending["assess"] = self.jobs.submit_assessment(previous_session_id)
+                if "consolidate_memory" not in pending:
+                    pending["consolidate_memory"] = self.jobs.submit_memory_consolidation(previous_session_id)
+            for kind in ("assess", "consolidate_memory"):
+                if kind in pending:
+                    finished = await self.jobs.await_job(pending[kind].job_id)
+                    if not finished or finished.status != "completed":
+                        reason = finished.error if finished else "任务未完成"
+                        label = "评估" if kind == "assess" else "记忆提炼"
+                        raise LessonProgressError(f"上一节课的{label}不可用：{reason}")
+            reports = self.sqlite_store.list_assessment_reports(previous_session_id)
+            if plan is None:
+                # Courses created before plans existed continue as rolling lessons.
+                plan = CoursePlan(
+                    plan_id=course_key, learner_id=previous.learner_id, topic=previous.topic,
+                    plan_mode="rolling_single", rationale="沿用已有课程，逐节按学习证据安排。",
+                    current_lesson_index=1, milestones=[LessonMilestone(
+                        lesson_index=1, title=previous.topic, status="active",
+                        focus_concepts=list(dict.fromkeys(c for stage in old_bp.stages for c in stage.target_concepts)) or [previous.topic],
+                    )],
+                )
+            if plan.plan_mode == "multi_lesson_syllabus" and not any(
+                item.status == "pending" and item.lesson_index > old_bp.lesson_index for item in plan.milestones
+            ):
+                # The learner explicitly requested progression after the final assessment.
+                for item in plan.milestones:
+                    if item.lesson_index == old_bp.lesson_index and item.status == "active":
+                        item.status = "completed"
+                        plan.updated_at = datetime.now(timezone.utc)
+                        self.sqlite_store.save_course_plan(plan)
+                raise CoursePlanExhaustedError("课程大纲已完成，没有待开的课。")
+            session, blueprint = await self.create_session(
+                topic=previous.topic, learner_id=previous.learner_id, scenario=previous.scenario,
+                target_depth=old_bp.contract.target_depth, control_mode=previous.control_mode,
+                source_doc_ids=previous.source_doc_ids, persona_id=previous.persona_id, scene_id=previous.scene_id,
+                course_plan=plan, previous_report=reports[0],
+            )
+            updated_plan = self.sqlite_store.get_course_plan(plan.plan_id)
+            assert updated_plan is not None
+            return session, blueprint, updated_plan
+
+    async def create_practice_session(
+        self, *, source_session_id: str | None = None, topic: str = "",
+        learner_id: str = "default_learner", persona_id: str = DEFAULT_PERSONA,
+    ) -> tuple[SessionState, LessonBlueprint, dict[str, str]]:
+        if source_session_id:
+            source, source_bp = self.get_session(source_session_id)
+            if source.kind != "teaching":
+                raise LessonProgressError("请从授课会话开始关联练习。")
+            learner_id, topic, persona_id = source.learner_id, source.topic, source.persona_id
+            scenario, scene_id, doc_ids = source.scenario, source.scene_id, source.source_doc_ids
+            contract = source_bp.contract
+        else:
+            if not topic.strip():
+                raise LessonProgressError("练习需要一个主题或来源课堂。")
+            self.personas.check_choice(persona_id, DEFAULT_SCENE)
+            profile = self.sqlite_store.get_or_create_learner(learner_id)
+            contract = LearningContract(target_depth=profile.target_depth, practice_preference=profile.practice_preference)
+            scenario, scene_id, doc_ids = "skill", DEFAULT_SCENE, []
+        stage = StageSpec(stage_id="practice", title="变式练习", objective="独立作答，根据评语修订。",
+                          exit_criteria="以自己的作答说明思路。")
+        blueprint = LessonBlueprint(blueprint_id=f"bp_{uuid.uuid4().hex}", topic=topic, scenario=scenario,
+                                    contract=contract, source_doc_ids=doc_ids, stages=[stage])
+        session = SessionState(
+            session_id=f"sess_{uuid.uuid4().hex[:10]}", learner_id=learner_id, blueprint_id=blueprint.blueprint_id,
+            kind="practice", topic=topic, scenario=scenario, current_stage_id=stage.stage_id,
+            source_doc_ids=doc_ids, persona_id=persona_id, scene_id=scene_id,
+            practice_source_session_id=source_session_id,
+        )
+        self.sqlite_store.save_blueprint(blueprint, session_id=session.session_id)
+        self.sqlite_store.save_session(session)
+        provider, model = self.registry.get_provider(ModelSlot.STRONG)
+        problem = await self.practitioner.start(session, blueprint, provider=provider, model=model)
+        session, _ = self.get_session(session.session_id)
+        self.jsonl_store.save_meta(session)
+        self._show_practice_problem(session, None, problem)
+        return session, blueprint, problem
+
+    def _show_practice_problem(self, session: SessionState, turn_id: str | None, problem: dict[str, str]) -> None:
+        card = InteractionCardPayload(card_kind="practice_task", card_id=problem["problem_id"],
+                                      title="变式练习", prompt=problem["prompt"])
+        self._append_event(session.session_id, turn_id, "interaction_card", card.model_dump(exclude_none=True))
+
+    async def generate_homework_pack(self, session_id: str) -> dict[str, Any]:
+        session, blueprint = self.get_session(session_id)
+        if session.kind == "practice" and session.active_problem_id:
+            raise LessonProgressError("请先完成当前题目，再生成课后作业。")
+        profile = self.sqlite_store.get_or_create_learner(session.learner_id)
+        return await self.practitioner.homework(session, blueprint, practice_preference=profile.practice_preference)
+
+    def get_session(self, session_id: str) -> tuple[SessionState, LessonBlueprint]:
+        session = self.sqlite_store.get_session(session_id) or self.jsonl_store.load_meta(session_id)
+        if session is None:
+            raise SessionNotFoundError(session_id)
+        blueprint = self.sqlite_store.get_blueprint(session.blueprint_id)
+        if blueprint is None:
+            raise ValueError(f"Blueprint {session.blueprint_id} not found for session {session_id}")
+        return session, blueprint
+
+    def update_control_mode(self, session_id: str, mode: ControlMode) -> SessionState:
+        session, _ = self.get_session(session_id)
+        updated = LessonStateMachine.set_control_mode(session, mode)
+        self.sqlite_store.save_session(updated)
+        self.jsonl_store.save_meta(updated)
+        return updated
+
+    async def research_for_course(
+        self,
+        course_id: str,
+        topic: str,
+        goal: str = "",
+        *,
+        prefer_academic: bool = True,
+        max_sources: int = 5,
+    ) -> ResearchDossier:
+        """Research with the cheap slot and attach genuine source anchors to a running course."""
+        if not ResearchSettings().lh_enable_web_research:
+            raise ResearchUnavailableError("联网调研已关闭。可以继续使用你提供的材料。")
+        provider, model_name = self.registry.get_provider(ModelSlot.CHEAP)
+        dossier = await CurriculumResearcher().research_topic(
+            topic, goal, provider, model_name, self.grounding,
+            prefer_academic=prefer_academic, max_sources=max_sources,
+        )
+        session = self.sqlite_store.get_session(course_id)
+        if session is None:
+            return dossier
+
+        doc_ids = list(dict.fromkeys(session.source_doc_ids + dossier.doc_ids))
+        session = session.model_copy(update={"source_doc_ids": doc_ids, "updated_at": datetime.now(timezone.utc)})
+        self.sqlite_store.save_session(session)
+        self.jsonl_store.save_meta(session)
+        for doc_id in dossier.doc_ids:
+            doc = self.grounding.get_document(doc_id)
+            if doc and doc.chunks:
+                payload = self._source_highlight(doc, doc.chunks[0])
+                await self._emit_event(
+                    course_id, session.active_turn_id, "source_highlight", payload.model_dump(mode="json")
+                )
+        return dossier
+
+    @staticmethod
+    def _source_highlight(doc: GroundingDocument, chunk: GroundingChunk) -> SourceHighlightPayload:
+        return SourceHighlightPayload(
+            doc_id=doc.doc_id,
+            anchor_id=chunk.anchor_id,
+            quote=chunk.text[:450],
+            page=chunk.page,
+            tier=doc.tier,
+            title=doc.title,
+            source_url=doc.source_url,
+        )
+
+    # -------- Durable Server-Owned Turn Execution --------
+    async def submit_turn(self, session_id: str, user_text: str) -> str:
+        """Write-ahead save user input, claim liveness (409 if busy), and start background turn task."""
+        lock = self._get_session_lock(session_id)
+        async with lock:
+            session, _ = self.get_session(session_id)
+            active = self._active_turns.get(session_id)
+            if active is not None and active.task is not None and not active.task.done():
+                raise SessionBusyError(f"Session '{session_id}' already has active turn '{active.turn_id}'.")
+
+            turn_id = f"turn_{uuid.uuid4().hex[:10]}"
+            # Write-ahead save user message BEFORE starting inference
+            user_msg = CanonicalMessage(
+                message_id=f"msg_{uuid.uuid4().hex[:10]}",
+                session_id=session_id,
+                turn_id=turn_id,
+                role="user",
+                content=user_text,
+                stage_id=session.current_stage_id,
+            )
+            self.jsonl_store.append_message(user_msg)
+
+            updated = session.model_copy(
+                update={
+                    "active_turn_id": turn_id,
+                    "turn_count": session.turn_count + 1,
+                    "updated_at": datetime.now(timezone.utc),
+                }
+            )
+            self.sqlite_store.save_session(updated)
+            self.jsonl_store.save_meta(updated)
+
+            turn_state = _ActiveTurn(turn_id=turn_id)
+            self._active_turns[session_id] = turn_state
+            turn_state.task = asyncio.create_task(
+                self._run_turn_task(session_id, turn_id, user_text)
+            )
+            return turn_id
+
+    async def wait_for_turn(self, session_id: str) -> None:
+        active = self._active_turns.get(session_id)
+        if active and active.task:
+            await active.task
+
+    async def abort_turn(self, session_id: str) -> bool:
+        """Cancel active turn cleanly while persisting any partial text emitted so far."""
+        active = self._active_turns.get(session_id)
+        if active is None or active.task is None or active.task.done():
+            return False
+        active.task.cancel()
+        try:
+            await active.task
+        except asyncio.CancelledError:
+            pass
+        session, _ = self.get_session(session_id)
+        if session.active_turn_id == active.turn_id:
+            # Cancellation before the task's coroutine starts never reaches its own handler.
+            self._clear_active_turn(session_id)
+            self._append_event(
+                session_id, active.turn_id, "run_finished",
+                {"turn_id": active.turn_id, "aborted": True, "partial_saved": False},
+            )
+        return True
+
+    async def subscribe_stream(
+        self,
+        session_id: str,
+        *,
+        after_seq: int = 0,
+        stop_on_terminal: bool = True,
+        include_internal: bool = False,
+    ) -> AsyncIterator[UIEvent]:
+        """Replay then stream learner events; opt in to diagnostics for local inspection."""
+        queue: asyncio.Queue[UIEvent] = asyncio.Queue()
+        self._subscribers.setdefault(session_id, set()).add(queue)
+        last_seq = after_seq
+        try:
+            history = self.jsonl_store.read_events(session_id, after_seq=0 if not include_internal else after_seq)
+            if not include_internal:
+                history = _learner_replay(history)
+            terminal_turns = set()
+            for ev in history:
+                if ev.seq <= after_seq:
+                    continue
+                last_seq = ev.seq
+                yield ev
+                if ev.type in ("run_finished", "run_error"):
+                    terminal_turns.add(ev.turn_id)
+            active = self._active_turns.get(session_id)
+            if stop_on_terminal and terminal_turns and (active is None or active.turn_id in terminal_turns):
+                return
+
+            while True:
+                ev = await queue.get()
+                if ev.seq <= last_seq:
+                    continue
+                last_seq = ev.seq
+                if ev.is_internal and not include_internal:
+                    continue
+                yield ev if include_internal else _learner_event(ev)
+                if stop_on_terminal and ev.type in ("run_finished", "run_error"):
+                    return
+        finally:
+            subs = self._subscribers.get(session_id)
+            if subs is not None:
+                subs.discard(queue)
+
+    async def _run_turn_task(
+        self,
+        session_id: str,
+        turn_id: str,
+        user_text: str,
+    ) -> None:
+        current_round: _TeacherRound | None = None
+        try:
+            self._turn_event_seq[session_id] = self.jsonl_store.next_event_seq(session_id)
+            await self._emit_event(
+                session_id,
+                turn_id,
+                "run_started",
+                {"turn_id": turn_id, "session_id": session_id},
+            )
+            session, blueprint = self.get_session(session_id)
+            if session.kind == "practice":
+                provider, model = self.registry.get_provider(ModelSlot.STRONG)
+                reply = await self.practitioner.turn(
+                    session, user_text=user_text, turn_id=turn_id, provider=provider, model=model,
+                )
+                if reply.problem:
+                    self._show_practice_problem(session, turn_id, reply.problem)
+                if reply.text:
+                    public_round = _TeacherRound()
+                    self._append_teacher_text(session_id, turn_id, public_round, sanitize_user_text(reply.text))
+                    self._save_teacher_round(session_id, turn_id, session.current_stage_id, public_round)
+                if reply.evidence:
+                    self._append_event(session_id, turn_id, "evidence_logged", reply.evidence.model_dump(mode="json"))
+                self._clear_active_turn(session_id)
+                self._append_event(session_id, turn_id, "run_finished", {"turn_id": turn_id, "aborted": False})
+                return
+            history = self.jsonl_store.read_messages(session_id)
+            compactions = self.jsonl_store.read_compactions(session_id)
+            undelivered_side = self.jsonl_store.read_side_chats(session_id, undelivered_only=True)
+
+            # Auto-compact if context budget exceeded
+            if self.compactor.needs_compaction(history, compactions):
+                cheap_prov, cheap_model = self.registry.get_provider(ModelSlot.CHEAP)
+                marker = await self.compactor.compact(
+                    session_id=session_id,
+                    history=history,
+                    compactions=compactions,
+                    provider=cheap_prov,
+                    model_name=cheap_model,
+                )
+                if marker is not None:
+                    self.jsonl_store.append_compaction(marker)
+                    compactions.append(marker)
+                    await self._emit_event(
+                        session_id,
+                        turn_id,
+                        "compaction_applied",
+                        {"compaction_id": marker.compaction_id, "cutoff_index": marker.cutoff_index},
+                    )
+
+            learner_state = self.sqlite_store.get_full_learner_state(session.learner_id)
+            grounding_excerpts = self.grounding.format_excerpts_for_prompt(
+                session.source_doc_ids, user_text
+            )
+            draft = self.sqlite_store.get_intake(session_id)
+            research_overview = draft.decision.get("research_overview") if draft and draft.decision else None
+            if research_overview:
+                grounding_excerpts += f"\n\n调研脉络（备课时留存）：\n{research_overview[:900]}"
+            system_prompt = build_dynamic_system_prompt(
+                teacher_skill_prompt=load_teacher_skill(self.skills_dir, data_dir=self.data_dir),
+                blueprint=blueprint,
+                session=session,
+                learner=learner_state,
+                kb_loader=self.kb_loader,
+                grounding_summary=grounding_excerpts,
+                persona=self.personas.teacher(session.persona_id),
+                active_directive=self._teaching_directive(session, blueprint),
+            )
+            llm_messages = to_llm_messages(
+                system_prompt=system_prompt,
+                history=history,
+                compactions=compactions,
+                undelivered_side_chats=undelivered_side,
+            )
+
+            stage = LessonStateMachine.current_stage(blueprint, session)
+            tools: list[ToolDefinition] = TEACHER_TOOLS
+            if stage.stage_id == "stage_warmup":
+                tools = []
+                for tool in TEACHER_TOOLS:
+                    if tool.name == "log_learning_signal":
+                        tool = tool.model_copy(deep=True)
+                        tool.parameters["properties"].update({
+                            "concept_id": {"type": "string", "enum": stage.target_concepts},
+                            "answer_quote": {"type": "string", "description": "Verbatim attempted answer from this learner turn (not a self-report)."},
+                        })
+                        tool.parameters["required"] += ["concept_id", "answer_quote"]
+                    tools.append(tool)
+
+            # Watermark side chats once included in main context
+            if undelivered_side:
+                self.jsonl_store.mark_side_chats_delivered(
+                    session_id,
+                    [s.exchange_id for s in undelivered_side],
+                    turn_id,
+                )
+
+            provider, model_name = self.registry.get_provider(ModelSlot.STRONG)
+            total_pt = 0
+            total_ct = 0
+            has_visible_text = False
+            artifact_delivered = False
+            cleaned_preludes: list[str] = []
+            for _ in range(2):
+                turn_round = current_round = _TeacherRound()
+                async for delta in provider.stream(
+                    messages=llm_messages,
+                    model=model_name,
+                    slot=ModelSlot.STRONG,
+                    tools=tools,
+                ):
+                    if delta.thinking_delta:
+                        turn_round.channels.feed_thinking(delta.thinking_delta)
+                        self._append_event(
+                            session_id, turn_id, "internal_thought",
+                            {"message_id": turn_round.message_id, "delta": delta.thinking_delta},
+                        )
+                    visible, thought = turn_round.channels.feed(delta.text_delta)
+                    if thought:
+                        self._append_event(
+                            session_id, turn_id, "internal_thought",
+                            {"message_id": turn_round.message_id, "delta": thought},
+                        )
+                    self._append_teacher_text(
+                        session_id, turn_id, turn_round, turn_round.user_filter.feed(visible)
+                    )
+                    if delta.tool_call_index is not None:
+                        index = delta.tool_call_index
+                        entry = turn_round.tool_map.setdefault(
+                            index, {"id": delta.tool_call_id or f"call_{uuid.uuid4().hex[:8]}", "name": "", "arguments": ""}
+                        )
+                        if delta.tool_call_id:
+                            entry["id"] = delta.tool_call_id
+                        if delta.tool_name:
+                            entry["name"] = delta.tool_name
+                        if delta.tool_args_delta:
+                            entry["arguments"] += delta.tool_args_delta
+                    total_pt += delta.prompt_tokens
+                    total_ct += delta.completion_tokens
+
+                tail, thought_tail = turn_round.channels.flush()
+                if thought_tail:
+                    self._append_event(
+                        session_id, turn_id, "internal_thought",
+                        {"message_id": turn_round.message_id, "delta": thought_tail},
+                    )
+                self._append_teacher_text(
+                    session_id, turn_id, turn_round, turn_round.user_filter.feed(tail, final=True)
+                )
+                tool_calls = turn_round.tool_calls()
+                self._save_teacher_round(session_id, turn_id, session.current_stage_id, turn_round)
+                current_round = None
+                has_visible_text |= bool(turn_round.visible_chunks)
+                if remaining := turn_round.user_filter.fallback_text():
+                    cleaned_preludes.append(remaining)
+                if not tool_calls:
+                    break
+
+                llm_messages.append(
+                    ProviderMessage(
+                        role="assistant",
+                        content="".join(turn_round.visible_chunks),
+                        tool_calls=[
+                            {
+                                "id": item.tool_call_id,
+                                "type": "function",
+                                "function": {"name": item.name, "arguments": item.arguments_json},
+                            }
+                            for item in tool_calls
+                        ],
+                    )
+                )
+
+                for item in tool_calls:
+                    await self._emit_event(
+                        session_id, turn_id, "tool_call_start",
+                        {"tool_call_id": item.tool_call_id, "name": item.name},
+                    )
+                    await self._emit_event(
+                        session_id, turn_id, "tool_call_args",
+                        {"tool_call_id": item.tool_call_id, "args": item.arguments_json},
+                    )
+                    result_str, session = await self._execute_teacher_tool(
+                        session=session,
+                        blueprint=blueprint,
+                        turn_id=turn_id,
+                        tool_name=item.name,
+                        arguments_json=item.arguments_json,
+                    )
+                    await self._emit_event(
+                        session_id, turn_id, "tool_call_end",
+                        {"tool_call_id": item.tool_call_id},
+                    )
+                    await self._emit_event(
+                        session_id, turn_id, "tool_call_result",
+                        {"tool_call_id": item.tool_call_id, "name": item.name, "result": result_str},
+                    )
+                    self.jsonl_store.append_message(
+                        CanonicalMessage(
+                            message_id=f"msg_{uuid.uuid4().hex[:10]}",
+                            session_id=session_id,
+                            turn_id=turn_id,
+                            role="tool",
+                            visibility="internal",
+                            content=result_str,
+                            tool_call_id=item.tool_call_id,
+                            tool_name=item.name,
+                            stage_id=session.current_stage_id,
+                        )
+                    )
+                    llm_messages.append(
+                        ProviderMessage(
+                            role="tool",
+                            tool_call_id=item.tool_call_id,
+                            name=item.name,
+                            content=result_str,
+                        )
+                    )
+                    if item.name in _ARTIFACT_TOOLS and "error" not in json.loads(result_str):
+                        artifact_delivered = True
+                if provider.provider_name == "fake":
+                    break
+
+            if not has_visible_text and (cleaned_preludes or not artifact_delivered):
+                reply = "\n".join(cleaned_preludes) or "这轮没有生成可显示的讲解。你可以重试。"
+                fallback_round = _TeacherRound()
+                self._append_teacher_text(session_id, turn_id, fallback_round, reply)
+                self._save_teacher_round(session_id, turn_id, session.current_stage_id, fallback_round)
+
+            self.sqlite_store.record_usage(
+                UsageRecord(
+                    usage_id=f"use_{uuid.uuid4().hex[:10]}",
+                    session_id=session_id,
+                    turn_id=turn_id,
+                    role_slot="strong",
+                    agent_name="teacher",
+                    provider_name=provider.provider_name,
+                    model_name=model_name,
+                    prompt_tokens=total_pt,
+                    completion_tokens=total_ct,
+                    total_tokens=total_pt + total_ct,
+                    estimated_cost_usd=self.registry.estimate_cost_usd(model_name, total_pt, total_ct),
+                )
+            )
+            session = self._clear_active_turn(session_id)
+            await self._emit_event(
+                session_id,
+                turn_id,
+                "run_finished",
+                {"turn_id": turn_id, "aborted": False, "stage_id": session.current_stage_id},
+            )
+        except asyncio.CancelledError:
+            session = self._clear_active_turn(session_id)
+            partial_saved = current_round is not None and self._save_teacher_round(
+                session_id, turn_id, session.current_stage_id, current_round, partial=True
+            )
+            await self._emit_event(
+                session_id,
+                turn_id,
+                "run_finished",
+                {"turn_id": turn_id, "aborted": True, "partial_saved": partial_saved},
+            )
+            raise
+        except Exception as exc:
+            session = self._clear_active_turn(session_id)
+            if current_round is not None:
+                self._save_teacher_round(session_id, turn_id, session.current_stage_id, current_round, partial=True)
+            self._append_event(
+                session_id, turn_id, "internal_thought",
+                {"agent": "practitioner" if session.kind == "practice" else "teacher", "kind": "run_error",
+                 "error": type(exc).__name__ if session.kind == "practice" else str(exc)},
+            )
+            await self._emit_event(
+                session_id,
+                turn_id,
+                "run_error",
+                {
+                    "turn_id": turn_id,
+                    "error": str(exc) if isinstance(exc, ProviderConfigError) else "课堂回复中断了，请重试。",
+                },
+            )
+        finally:
+            self._turn_event_seq.pop(session_id, None)
+
+    def _append_teacher_text(
+        self, session_id: str, turn_id: str, turn_round: _TeacherRound, text: str
+    ) -> None:
+        if not text:
+            return
+        if not turn_round.visible_chunks:
+            if not text.strip():
+                turn_round.initial_whitespace += text
+                return
+            text = turn_round.initial_whitespace + text
+            self._append_event(
+                session_id, turn_id, "text_message_start",
+                {"message_id": turn_round.message_id, "role": "assistant"},
+            )
+        turn_round.visible_chunks.append(text)
+        self._append_event(
+            session_id, turn_id, "text_message_content",
+            {"message_id": turn_round.message_id, "delta": text},
+        )
+
+    def _save_teacher_round(
+        self,
+        session_id: str,
+        turn_id: str,
+        stage_id: str,
+        turn_round: _TeacherRound,
+        *,
+        partial: bool = False,
+    ) -> bool:
+        if partial:
+            # Finish the private channel without exposing any previously buffered learner text on abort.
+            _, thought_tail = turn_round.channels.flush()
+            if thought_tail:
+                self._append_event(
+                    session_id, turn_id, "internal_thought",
+                    {"message_id": turn_round.message_id, "delta": thought_tail},
+                )
+        content = "".join(turn_round.visible_chunks)
+        raw_content = turn_round.channels.raw_content
+        internal_thought = turn_round.channels.internal_thought
+        tool_calls = turn_round.tool_calls()
+        if not (content or raw_content or internal_thought or tool_calls):
+            return False
+        violations = ForbiddenPhraseGuard.scan(content)
+        metadata: dict[str, Any] = {}
+        if raw_content and raw_content != content:
+            metadata["raw_content"] = raw_content
+            self._append_event(
+                session_id, turn_id, "internal_thought",
+                {"message_id": turn_round.message_id, "kind": "raw_content", "raw_content": raw_content},
+            )
+        if violations:
+            metadata["p15_violations"] = [violation.model_dump() for violation in violations]
+        self.jsonl_store.append_message(
+            CanonicalMessage(
+                message_id=turn_round.message_id,
+                session_id=session_id,
+                turn_id=turn_id,
+                role="assistant",
+                visibility="user" if content else "internal",
+                content=content,
+                internal_thought=internal_thought,
+                tool_calls=tool_calls,
+                stage_id=stage_id,
+                partial=partial,
+                metadata=metadata,
+            )
+        )
+        if content:
+            self._append_event(
+                session_id, turn_id, "text_message_end",
+                {"message_id": turn_round.message_id, "guard_violations": len(violations)},
+            )
+        return True
+
+    def _clear_active_turn(self, session_id: str) -> SessionState:
+        current, _ = self.get_session(session_id)
+        updated = current.model_copy(update={"active_turn_id": None, "updated_at": datetime.now(timezone.utc)})
+        self.sqlite_store.save_session(updated)
+        self.jsonl_store.save_meta(updated)
+        return updated
+
+    async def _execute_teacher_tool(
+        self,
+        *,
+        session: SessionState,
+        blueprint: LessonBlueprint,
+        turn_id: str,
+        tool_name: str,
+        arguments_json: str,
+    ) -> tuple[str, SessionState]:
+        try:
+            args = json.loads(arguments_json or "{}")
+        except json.JSONDecodeError:
+            return json.dumps({"error": "工具参数不是有效的 JSON。"}, ensure_ascii=False), session
+        if not isinstance(args, dict):
+            return json.dumps({"error": "工具参数必须是 JSON 对象。"}, ensure_ascii=False), session
+
+        # Research or control-mode edits may have attached sources while the provider streamed.
+        session, _ = self.get_session(session.session_id)
+        if tool_name == "research_topic":
+            query = str(args.get("query", "")).strip()
+            if not query:
+                return json.dumps({"error": "请给出要查找的主题。"}, ensure_ascii=False), session
+            try:
+                dossier = await self.research_for_course(
+                    session.session_id,
+                    query,
+                    str(args.get("goal", "")),
+                    prefer_academic=args.get("prefer_academic", True) is not False,
+                )
+            except (ResearchUnavailableError, ProviderConfigError) as exc:
+                return json.dumps({"error": str(exc)}, ensure_ascii=False), session
+            session, _ = self.get_session(session.session_id)
+            excerpts = []
+            for doc_id in dossier.doc_ids:
+                doc = self.grounding.get_document(doc_id)
+                if doc and doc.chunks:
+                    excerpts.append(self._source_highlight(doc, doc.chunks[0]).model_dump(mode="json"))
+            result = {"topic": dossier.topic, "overview_markdown": dossier.overview_markdown, "sources": excerpts}
+            return json.dumps(result, ensure_ascii=False), session
+
+        if tool_name == "highlight_source":
+            query = str(args.get("query", ""))
+            chunks = self.grounding.search_chunks(session.source_doc_ids, query, limit=1)
+            doc = self.grounding.get_document(chunks[0].doc_id) if chunks else None
+            if doc is not None:
+                payload = self._source_highlight(doc, chunks[0])
+            elif self.registry.force_fake and not session.source_doc_ids:
+                # Offline fixtures demonstrate the highlight even without an imported paper.
+                payload = SourceHighlightPayload(
+                    doc_id="inline_source",
+                    anchor_id="anchor_p1_c1",
+                    quote=sanitize_user_text(str(args.get("quote") or query)),
+                    page=1,
+                )
+            else:
+                return json.dumps({"error": "未找到可高亮的已附材料。"}, ensure_ascii=False), session
+            await self._emit_event(session.session_id, turn_id, "source_highlight", payload.model_dump(mode="json"))
+            result = {"highlighted": payload.anchor_id, **payload.model_dump(mode="json")}
+            return json.dumps(result, ensure_ascii=False), session
+
+        if tool_name == "patch_whiteboard":
+            try:
+                wb_payload = WhiteboardPatchPayload.model_validate(args)
+                block = wb_payload.block
+                if block is not None and block["kind"] == "svg_figure":
+                    svg = block["data"].get("svg")
+                    if not isinstance(svg, str):
+                        raise ValueError("SVG 图块的 data.svg 必须是字符串。")
+                    block["data"]["svg"] = sanitize_svg(svg)
+                if wb_payload.action == "upsert_block" and block is not None and "note" not in args:
+                    # The existing text classroom reads note; preserve a usable summary there.
+                    data = block["data"]
+                    detail = data.get("alt") or data.get("caption") or data.get("markdown")
+                    wb_payload.note = "\n".join(text for text in (block.get("title"), detail) if isinstance(text, str) and text)
+            except ValueError as exc:
+                return json.dumps({"error": str(exc)}, ensure_ascii=False), session
+            await self._emit_event(session.session_id, turn_id, "whiteboard_patch", wb_payload.model_dump(mode="json"))
+            return json.dumps({"ok": True, "action": wb_payload.action, "operation": wb_payload.operation}), session
+
+        if tool_name == "direct_stage":
+            pointer = {
+                name: args[f"pointer_{name}"]
+                for name in ("target_id", "style", "label")
+                if f"pointer_{name}" in args
+            }
+            try:
+                directive = StageDirectivePayload.model_validate({**args, "pointer": pointer or None})
+            except ValueError as exc:
+                return json.dumps({"error": str(exc)}, ensure_ascii=False), session
+            await self._emit_event(session.session_id, turn_id, "stage_directive", directive.model_dump(mode="json"))
+            return json.dumps({"ok": True, "beat_index": directive.beat_index}), session
+
+        if tool_name == "emit_interaction_card":
+            card_payload = InteractionCardPayload(
+                card_kind=args.get("card_kind", "comprehension_check"),
+                card_id=f"card_{uuid.uuid4().hex[:8]}",
+                title=str(args.get("title", "理解确认")),
+                prompt=str(args.get("prompt", "")),
+                options=list(args.get("options", [])),
+                hint_level=session.hint_level,
+                concept_id=args.get("concept_id"),
+            )
+            await self._emit_event(session.session_id, turn_id, "interaction_card", card_payload.model_dump(mode="json"))
+            return json.dumps({"card_id": card_payload.card_id}, ensure_ascii=False), session
+
+        if tool_name == "log_learning_signal":
+            succeeded = bool(args.get("succeeded", False))
+            is_transfer = bool(args.get("is_transfer_variant", False))
+            stage = LessonStateMachine.current_stage(blueprint, session)
+            if stage.stage_id == "stage_warmup":
+                concept = args.get("concept_id")
+                quote = args.get("answer_quote")
+                answers = [m.content for m in self.jsonl_store.read_messages(session.session_id)
+                           if m.role == "user" and m.turn_id == turn_id]
+                if (concept not in stage.target_concepts or not isinstance(quote, str) or is_non_attempt(quote)
+                        or not any(quote in answer for answer in answers) or type(args.get("succeeded")) is not bool):
+                    return '{"error":"请先取得当前复习概念的实际作答，并逐字引用。"}', session
+                if concept in {c.concept_id for c in self.sqlite_store.list_due_reviews(
+                    session.learner_id, topic=session.topic, limit=len(stage.target_concepts),
+                )}:
+                    reviewed = self.sqlite_store.record_review_outcome(session.learner_id, concept, succeeded)
+                    self._append_event(session.session_id, turn_id, "internal_thought", {
+                        "kind": "review_outcome", "concept_id": concept, "answer_quote": quote,
+                        "passed": succeeded, "interval_days": reviewed.interval_days,
+                    })
+            updated, outcome = LessonStateMachine.record_attempt(
+                blueprint, session, succeeded=succeeded, is_transfer_variant=is_transfer
+            )
+            self.sqlite_store.save_session(updated)
+            self.jsonl_store.save_meta(updated)
+            return outcome.model_dump_json(), updated
+
+        if tool_name == "advance_stage":
+            reason = str(args.get("reason", "Exit criteria satisfied."))
+            updated, outcome = LessonStateMachine.advance_stage(blueprint, session, reason=sanitize_user_text(reason))
+            self.sqlite_store.save_session(updated)
+            self.jsonl_store.save_meta(updated)
+            if outcome.stage_changed:
+                st = LessonStateMachine.current_stage(blueprint, updated)
+                await self._emit_event(
+                    session.session_id,
+                    turn_id,
+                    "stage_change",
+                    StageChangePayload(
+                        stage_id=st.stage_id,
+                        stage_title=st.title,
+                        stage_index=updated.current_stage_index,
+                        total_stages=len(blueprint.stages),
+                        control_mode=updated.control_mode,
+                        reason=reason,
+                    ).model_dump(mode="json"),
+                )
+            return outcome.model_dump_json(), updated
+
+        return json.dumps({"error": f"Unknown tool: {tool_name}"}), session
+
+    # -------- Non-Blocking Side Question Helper --------
+    async def ask_side_question(
+        self,
+        session_id: str,
+        question: str,
+        *,
+        selected_quote: str | None = None,
+        anchor_message_id: str | None = None,
+    ) -> SideChatExchange:
+        """Non-blocking side conversation (never claims main-turn liveness lock)."""
+        session, _ = self.get_session(session_id)
+        if session.kind == "practice" and session.active_problem_id:
+            raise LessonProgressError("请在当前练习中提交思路或修订，结题后可以追问解析。")
+        messages = self.jsonl_store.read_messages(session_id)
+        recent_context = "\n".join(
+            f"{m.role.upper()}: {m.content[:240]}"
+            for m in messages[-6:]
+            if m.visibility == "user" and m.role in ("user", "assistant")
+        )
+        provider, model_name = self.registry.get_provider(ModelSlot.CHEAP)
+        quote_block = f'\nSelected quote: "{selected_quote}"' if selected_quote else ""
+        result = await provider.complete(
+            messages=[
+                ProviderMessage(
+                    role="system",
+                    content=(
+                        "OUTPUT_ROLE: SIDE_HELPER\n"
+                        "You are a concise side-question helper. Answer in 1-3 crisp sentences without spoiling upcoming exercises."
+                    ),
+                ),
+                ProviderMessage(
+                    role="user",
+                    content=f"Recent lesson context:\n{recent_context}{quote_block}\n\nLearner side question: {question}",
+                ),
+            ],
+            model=model_name,
+            slot=ModelSlot.CHEAP,
+            temperature=0.3,
+        )
+        exchange = SideChatExchange(
+            exchange_id=f"side_{uuid.uuid4().hex[:10]}",
+            session_id=session_id,
+            anchor_message_id=anchor_message_id,
+            selected_quote=selected_quote,
+            question=question,
+            answer=sanitize_user_text(result.content).strip(),
+        )
+        self.jsonl_store.append_side_chat(exchange)
+        self.sqlite_store.record_usage(
+            UsageRecord(
+                usage_id=f"use_{uuid.uuid4().hex[:10]}",
+                session_id=session_id,
+                role_slot="cheap",
+                agent_name="side_helper",
+                provider_name=provider.provider_name,
+                model_name=model_name,
+                prompt_tokens=result.prompt_tokens,
+                completion_tokens=result.completion_tokens,
+                total_tokens=result.prompt_tokens + result.completion_tokens,
+                estimated_cost_usd=self.registry.estimate_cost_usd(model_name, result.prompt_tokens, result.completion_tokens),
+            )
+        )
+        await self._emit_event(
+            session_id,
+            None,
+            "side_chat_updated",
+            {"exchange_id": exchange.exchange_id, "question": question},
+        )
+        return exchange
+
+    # -------- Manual / Explicit Compaction & Assessment Helpers --------
+    async def force_compact(self, session_id: str) -> str | None:
+        self.get_session(session_id)
+        history = self.jsonl_store.read_messages(session_id)
+        compactions = self.jsonl_store.read_compactions(session_id)
+        provider, model_name = self.registry.get_provider(ModelSlot.CHEAP)
+        marker = await self.compactor.compact(
+            session_id=session_id,
+            history=history,
+            compactions=compactions,
+            provider=provider,
+            model_name=model_name,
+        )
+        if marker is None:
+            return None
+        self.jsonl_store.append_compaction(marker)
+        await self._emit_event(
+            session_id,
+            None,
+            "compaction_applied",
+            {"compaction_id": marker.compaction_id, "cutoff_index": marker.cutoff_index},
+        )
+        return marker.compaction_id
+
+    async def run_assessment_and_memory(self, session_id: str) -> tuple[JobRecord, JobRecord]:
+        """Trigger isolated P17 assessment and L1-L4 memory consolidation background jobs."""
+        session, _ = self.get_session(session_id)
+        if session.kind == "practice":
+            raise LessonProgressError("练习会话在结题时记录证据与复习间隔；课后评估请从授课会话发起。")
+        j_assess = self.jobs.submit_assessment(session_id)
+        j_mem = self.jobs.submit_memory_consolidation(session_id)
+        return j_assess, j_mem

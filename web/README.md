@@ -1,0 +1,85 @@
+# LearnHarness · Web 课堂与 Windows 学习工作台
+
+第一次体验，可打开本地 [Windows 单文件客户端](../dist/GLM-5.3-Flash-WebView.exe)，或用 Vite 在浏览器看「读懂缩放点积注意力」。两种回放都无需模型或 API Key。EXE 不随 Git 克隆；没有本地 EXE 时，可按本文构建。完整的功能变更、截图和验收见 [UI 交付记录](../docs/records/2026-12-02/ui-workbench.md)。
+
+## 在浏览器看示范课
+
+在项目根目录用 PowerShell 运行（建议 Node.js 24）：
+
+```powershell
+cd web
+npm ci
+if (-not (Test-Path .env.local)) { Copy-Item .env.example .env.local }
+npm run dev
+```
+
+打开 Vite 打印的本机地址，点击「观看示范课」可直接进入沉浸课堂。按 [Web 环境变量模板](.env.example) 创建的 `.env.local` 默认设置 `VITE_MOCK_MODE=true`；未设置该变量时，首页从本机服务模式开始，也可以手动观看示范课。示范优先读 `/api/mock/stream`，没有可用后端时回放[随前端提供的剧本](src/app/paperLesson.json)。后端可用但只想回放时，也可以在浏览器地址后加 `?demo`。
+
+## 连接本机后端，开课或续课
+
+1. **启动后端。** 开发环境需 Python 3.12 或更新版本。如果还没有 `.venv`，在项目根目录运行 `py -3.12 -m venv .venv`，再用 `.\.venv\Scripts\python.exe -m pip install -e .` 安装依赖。根据[根目录配置模板](../.env.example)设置后端工作目录里的 `.env`，也可以启动后在工作台「设置 → 模型连接」中配置。
+
+   ```powershell
+   .\.venv\Scripts\python.exe -m src.harness.cli serve --host 127.0.0.1 --port 8000
+   ```
+
+   已配置 GLM 联网版并想使用同一套模型和课程库时，改用下面的入口。先退出其他正在使用同一数据目录的课堂进程。
+
+   ```powershell
+   .\.venv\Scripts\python.exe tools\glm_flash_launcher.py serve --host 127.0.0.1 --port 8000
+   ```
+
+2. **切到本机服务。** 把 `web/.env.local` 的 `VITE_MOCK_MODE` 改为 `false`，重启 Vite，打开它打印的地址。Vite 把同源的 `/api` 请求转发到 `VITE_API_BASE`，默认目标为 `http://127.0.0.1:8000`；后端若用了其他端口，只改这个代理目标。已构建的页面也可以直接由后端在同一地址的 `/` 提供，无需启动 Vite。API 是否就绪可用 `/api/health` 检查。
+3. **选课。** 点击「新建或继续课堂」：填写主题、选授课老师与课堂背景后点「确认主题并开课」，或在「继续已有课堂」点击一门课。也可用 `?session=<session_id>` 打开指定会话。旧课保留原老师；课程进度来自本机课程库。主课堂接收公开 SSE 事件，掉线后从最后接收的序号续接；自动重连失败时点击「重新连接」。
+
+不想调用模型服务但想演练建课和对话流程，可以给后端的 `serve` 加 `--fake`，顶部会显示「模拟模型」。这会运行后端并保存会话，与不写学习记录的示范回放不同；演练时使用单独的 `LH_DATA_DIR`。
+
+### 设置与数据位置
+
+- **设置 → 外观与课堂**：切换浅色/深色、90%–130% 字号、默认教师和背景。已有课堂保留老师，背景是当前显示偏好；示范设置仅在当前页面生效，换角换景不会改写录好的台词。
+- **设置 → 模型连接**（本机服务模式）：配置主模型、经济模型、视觉模型、OpenAI 兼容地址、Anthropic 输出上限和对应的 API Key。Key 字段留空会保留已有值；设置接口只显示 Key 是否已配置，不回显值。模型设置写入后端工作目录的 `.env`，外观设置写入 `<LH_DATA_DIR>/settings.json`。不要把 Key 放进 `VITE_` 变量。
+- 从仓库根目录运行通用入口，默认数据目录是 `.learnharness_data`；[GLM 联网版入口](../tools/glm_flash_launcher.py)的工作目录是 `%LOCALAPPDATA%\LearningHarness-Tryout\zai`，默认数据目录是其 `data` 子目录。已有 `LH_DATA_DIR` 环境配置会影响实际使用的课程库；看不到旧课时，先核对启动入口与数据目录。
+
+## 课堂里能做什么
+
+| 入口 | 当前操作 |
+| --- | --- |
+| **工作台** | 以连续对话阅读老师回复、发送问题或答案；打开「课堂板书」可看公式、表格、图解或代码，打开「原文与资料」可读已附材料。顶部布局切换不改变课程或教学控制模式。 |
+| **沉浸课堂** | 点击台词或按 Space：先显示整句，再推进下一拍。「自动连播」可暂停；「展开全部」应用余下演出并打开「对话记录」。示范结束后可重新播放。立绘表情、姿态、教杆指示随演出提示改变。 |
+| **课堂板书** | 使用页签或上一页/下一页翻看已生成页。「导出笔记」在浏览器下载 `课堂板书.md`，内含已写过的所有非空页。板书由老师更新，当前没有学生拖拽改图或共写入口。 |
+| **课堂资料 → 原文 / 追问** | 资料抽屉按锚点高亮引用，显示页码与来源；桌面版可复制来源链接。选中文字后点「追问这段原文」，或直接引用整段。追问保留独立记录，沉浸课堂可以继续播放。 |
+| **课堂互动卡 / 评估** | 老师发出的卡片支持点选或输入答案，作为课堂回复提交；示范卡片只展示。正式课后在「课堂资料 → 评估」点「生成课后评估」，查看 SOLO、ICAP、课堂证据和下一课调整。开发者日志仅列隐藏事件的序号与类型。 |
+| **记忆中心 / 到期复习** | 记忆中心分四栏：学习画像、知识状态及证据、命题与推理、学习洞察。洞察可编辑、置顶、删除；画像及知识状态在这里是只读。到期复习列出知识点和复习间隔，暂不在此做题或提交复习结果。示范数据不写入个人记录。 |
+
+当前课堂输入为文本。沉浸布局的角色和教杆是画面演出，没有语音对讲和实时动捕。
+
+## Windows：从源码启动与构建单文件
+
+Windows 桌面版使用 Microsoft Edge WebView2 Runtime。它在本机随机端口启动 API，等服务就绪后打开「学习工作台」，关闭窗口会关闭这个本机服务。桌面版读取构建好的 `web/dist`，不会读取 Vite 开发服务器的页面。
+
+在项目根目录安装或更新 Python 依赖（已有虚拟环境也需安装新增的 pywebview），并用 `npm --prefix web ci` 安装 Web 依赖。将 `web/.env.local` 的 `VITE_MOCK_MODE` 设为 `false`，或不设置该变量，然后构建前端并运行桌面入口：
+
+```powershell
+.\.venv\Scripts\python.exe -m pip install -e .
+npm --prefix web run build
+.\.venv\Scripts\learnharness.exe desktop --fake
+```
+
+通用桌面入口去掉 `--fake` 后使用已配置的模型。要沿用 GLM 联网版的模型和课程库，改跑 `.\.venv\Scripts\python.exe tools\glm_flash_launcher.py`；该启动器无参数打开 WebView2，`--legacy-tk` 打开旧 Tk 界面，`serve` 只开 API 服务。要单独预览前端构建，在 `web` 中运行 `npm run preview`；预览只会使用已有构建。
+
+**需要分发时**，先完成上述前端构建，再从项目根目录用创建 `.venv` 的基础 Python 运行 [打包脚本](../tools/build_glm_flash.py)（需 PATH 上的 `uv`，下例以 Python 3.12 为例）：
+
+```powershell
+py -3.12 tools\build_glm_flash.py
+```
+
+脚本在临时目录新建构建环境，把 Python 入口、当前 `web/dist`、美术资源、Skill 和知识库打包，打印新 `GLM-5.3-Flash.exe` 的路径；不会覆盖仓库已有的 EXE，不打包本机 `.env` 和课程库。交付时以脚本打印的文件为准。
+
+新版截图：[工作台](evidence/ui1-workbench.png) · [沉浸课堂](evidence/ui1-stage.png) · [课堂资料抽屉](evidence/ui1-drawer.png)。
+
+## 替换教师素材，或调整演出
+
+- **角色与场景。** 示范默认小Z（智谱娘），还可选暖予老师或林序教授。背景可选极简纯白、暮色书房、日光研讨室。参见[小Z角色设定](../docs/persona_zhipu_xiaoz.md)。真课角色语气由后端读取启动时的 `<LH_DATA_DIR>/personas.json`；按 ID 更新其中的 `personas` / `scenes`，重启服务生效。场景插画由前端按固定场景 ID 选择。
+- **立绘覆写。** 后端托管页面和 WebView2 会优先取 `<LH_DATA_DIR>/personas/<角色 ID>/character.json` 及同目录的自定义图片，缺少的单个文件按相同路径回退到内置 [`public/assets/personas/`](public/assets/personas/)。Vite 开发服务器默认直接取仓库自带文件。角色清单指定 `rig_type`、`sprites.neutral`、表情差分和 `portrait`；缺少差分时回到 neutral。当前以 sprite 图片渲染，`layered_2d` / `live2d` 是预留类型。
+- **板书与指示。** `whiteboard_patch` 先创建有 `element_id` 的块；`stage_directive.pointer.target_id` 指向该块或子元素。SVG 子模块可用 `data-board-id` 或 `id` 标记；数学块支持 `data.markdown` 的行内/块公式，或 `data.latex`。Mermaid 禁用可执行交互；SVG 只用静态图元与同文档引用。
+- **图表数据。** 折线和柱状图用 `type: "line" | "bar"`、`labels` 及 `series[].values`；散点用 `type: "scatter"` 及每组的 `series[].points: [{x, y}]`（数字坐标）。当前后端字段说明仍只列折线和柱状；散点经同一 `chart_spec.data` 字典传到前端。

@@ -1,0 +1,220 @@
+.galgame-stage {
+  --stage-ink: var(--color-ink);
+  --stage-muted: var(--color-ink-soft);
+  --stage-location-surface: var(--color-surface);
+  --stage-location-border: var(--color-border);
+  isolation: isolate;
+  position: relative;
+  display: flex;
+  flex: 1 0 auto;
+  min-width: 0;
+  min-height: calc(100svh - var(--topbar-height));
+  overflow: clip;
+  background: var(--color-surface);
+  color: var(--stage-ink);
+}
+
+.galgame-stage[data-setting="illustrated"] {
+  --stage-ink: var(--stage-light-ink);
+  --stage-muted: var(--stage-light-muted);
+  --stage-location-surface: var(--stage-dark-glass);
+  --stage-location-border: var(--stage-light-border);
+  background: var(--stage-backdrop);
+}
+
+.galgame-stage__backdrop,
+.galgame-stage__backdrop::after {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+}
+
+.galgame-stage__backdrop {
+  background-position: center;
+  background-size: cover;
+}
+
+.galgame-stage__backdrop::after {
+  content: "";
+  background: linear-gradient(95deg, var(--stage-shade-start), var(--stage-shade-mid)),
+    linear-gradient(0deg, var(--stage-shade-end), transparent 56%);
+}
+
+.galgame-stage__frame {
+  display: grid;
+  grid-template-rows: auto clamp(var(--stage-board-height), calc(100svh - var(--stage-chrome-budget)), var(--stage-max-board-height)) auto;
+  align-content: start;
+  gap: var(--space-3);
+  width: min(100%, var(--stage-content-width));
+  min-width: 0;
+  margin-inline: auto;
+  padding: var(--space-5) clamp(var(--space-4), 4vw, var(--space-16)) var(--space-3);
+}
+
+.galgame-stage__heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: var(--space-4);
+}
+
+.galgame-stage__title {
+  min-width: 0;
+}
+
+.galgame-stage__title h1 {
+  margin-block: var(--space-1);
+  font-family: var(--font-reading);
+  font-size: clamp(var(--text-ui-xl), 3vw, calc(var(--space-10) * var(--font-scale)));
+  font-weight: 700;
+  line-height: 1.28;
+  overflow-wrap: anywhere;
+}
+
+.galgame-stage__title p,
+.galgame-stage__context {
+  color: var(--stage-muted);
+  font-size: var(--text-ui-base);
+  line-height: var(--line-ui);
+}
+
+.galgame-stage__context {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  font-size: var(--text-ui-xs);
+  font-weight: 650;
+  letter-spacing: .12em;
+}
+
+.galgame-stage__context::before {
+  content: "";
+  width: var(--space-6);
+  border-block-start: var(--line-thin) solid currentColor;
+}
+
+.galgame-stage__location {
+  display: flex;
+  flex: none;
+  align-items: center;
+  gap: var(--space-2);
+  min-height: var(--control-md);
+  padding-inline: var(--space-3);
+  border: var(--line-thin) solid var(--stage-location-border);
+  border-radius: var(--radius-md);
+  background: var(--stage-location-surface);
+  color: var(--stage-ink);
+  font-size: var(--text-ui-sm);
+}
+
+.galgame-stage__location svg {
+  width: var(--icon-sm);
+  height: var(--icon-sm);
+  color: var(--stage-muted);
+}
+
+.galgame-stage__status {
+  padding-inline-start: var(--space-2);
+  border-inline-start: var(--line-thin) solid var(--stage-location-border);
+  color: var(--stage-muted);
+}
+
+.galgame-stage__set {
+  display: grid;
+  position: relative;
+  min-height: 0;
+}
+
+.galgame-stage__set[data-cast="true"] {
+  grid-template-columns: minmax(0, 1fr) minmax(var(--stage-cast-width), 30%);
+  gap: var(--space-2);
+}
+
+.galgame-stage__board {
+  min-width: 0;
+  min-height: 0;
+  z-index: 1;
+}
+
+.galgame-stage__cast {
+  position: relative;
+  min-width: 0;
+  min-height: 0;
+}
+
+.galgame-stage__cast .lesson-avatar {
+  position: absolute;
+  inset-block: calc(-1 * var(--space-6)) calc(-1 * var(--space-8));
+  inset-inline: 0;
+  width: 100%;
+  height: auto;
+}
+
+.galgame-stage > .galgame-stage__frame > .room-footer {
+  color: var(--stage-muted);
+}
+
+.galgame-stage .room-footer button {
+  color: var(--stage-ink);
+}
+
+.galgame-stage .room-footer .footer-line,
+.galgame-stage .beat-track i {
+  background: color-mix(in srgb, var(--stage-ink) 22%, transparent);
+}
+
+.galgame-stage .beat-track i.passed {
+  background: var(--stage-ink);
+}
+
+@media (max-width: 1020px) {
+  .galgame-stage__set[data-cast="true"] {
+    grid-template-columns: minmax(0, 1fr) minmax(var(--stage-small-cast), 23%);
+  }
+
+  .galgame-stage .blackboard__svg > svg {
+    min-width: var(--board-tablet-min-figure);
+  }
+}
+
+@media (max-width: 540px) {
+  .galgame-stage__frame {
+    --stage-board-height: var(--stage-mobile-board-height);
+    gap: var(--space-2);
+    padding: var(--space-3) var(--space-2);
+  }
+
+  .galgame-stage__heading {
+    flex-direction: column;
+    gap: var(--space-2);
+  }
+
+  .galgame-stage[data-cast="true"] .galgame-stage__heading {
+    min-height: var(--stage-small-cast);
+  }
+
+  .galgame-stage[data-cast="true"] .galgame-stage__title {
+    padding-inline-end: var(--stage-small-cast);
+  }
+
+  .galgame-stage__set[data-cast="true"] {
+    display: block;
+  }
+
+  .galgame-stage__board {
+    height: 100%;
+  }
+
+  .galgame-stage__cast {
+    position: absolute;
+    inset-block-end: 100%;
+    inset-inline-end: var(--space-1);
+    width: var(--stage-small-cast);
+    height: var(--stage-small-cast);
+  }
+
+  .galgame-stage__cast .lesson-avatar {
+    inset-block: 0;
+    height: 100%;
+  }
+}
