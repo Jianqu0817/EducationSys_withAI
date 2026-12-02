@@ -1,0 +1,230 @@
+"""Anchored source grounding and sensitive-path guard (P3)."""
+
+from __future__ import annotations
+
+import hashlib
+import json
+import re
+from pathlib import Path
+from typing import Any, Literal
+from uuid import NAMESPACE_URL, uuid5
+
+from pydantic import BaseModel, Field
+from pypdf import PdfReader
+
+from ..harness.storage.sqlite_store import SQLiteStore
+
+
+class GroundingChunk(BaseModel):
+    """Anchored paragraph-level excerpt from a source document."""
+
+    anchor_id: str
+    doc_id: str
+    page: int = 1
+    chunk_index: int = 0
+    text: str
+
+
+class GroundingDocument(BaseModel):
+    """Ingested local material or public research source."""
+
+    doc_id: str
+    title: str
+    source_path: str | None = None
+    tier: str = "tier1"
+    chunks: list[GroundingChunk] = Field(default_factory=list)
+    source_url: str | None = None
+    published_at: str | None = None
+    retrieved_at: str | None = None
+    source_kind: Literal["arxiv", "openalex", "web"] | None = None
+
+
+class SensitivePathError(PermissionError):
+    """Raised when attempting to read a protected credential or secret path."""
+
+
+class SensitivePathGuard:
+    """Path-based defense-in-depth blocking .env, SSH keys, auth files, and secrets."""
+
+    _BLOCKED_NAMES = (
+        ".env",
+        "id_rsa",
+        "id_ed25519",
+        "auth.json",
+        "credentials.json",
+        "secrets.json",
+    )
+    _BLOCKED_SUBSTRINGS = (
+        ".ssh",
+        "credentials",
+        "secret",
+        ".git/config",
+        ".git\\config",
+    )
+
+    @classmethod
+    def check_path(cls, raw_path: str | Path) -> Path:
+        path = Path(raw_path).expanduser().resolve()
+        name = path.name.lower()
+        normalized = str(path).lower()
+
+        if name in cls._BLOCKED_NAMES or name.startswith(".env."):
+            raise SensitivePathError(f"Blocked sensitive path: {path.name}")
+        for sub in cls._BLOCKED_SUBSTRINGS:
+            if sub in normalized:
+                raise SensitivePathError(f"Blocked sensitive path pattern '{sub}': {path.name}")
+        return path
+
+
+class GroundingService:
+    """Ingests materials as anchored chunks without changing their source tier."""
+
+    def __init__(self, data_dir: Path, sqlite_store: SQLiteStore) -> None:
+        self.grounding_dir = Path(data_dir) / "grounding"
+        self.grounding_dir.mkdir(parents=True, exist_ok=True)
+        self.sqlite_store = sqlite_store
+
+    @staticmethod
+    def _split_paragraphs(text: str) -> list[str]:
+        raw_blocks = re.split(r"\n\s*\n+", text.strip())
+        chunks: list[str] = []
+        for blk in raw_blocks:
+            cleaned = re.sub(r"\s+", " ", blk).strip()
+            if cleaned:
+                chunks.append(cleaned)
+        return chunks
+
+    def _save_doc(self, doc: GroundingDocument) -> GroundingDocument:
+        payload = doc.model_dump_json(indent=2)
+        (self.grounding_dir / f"{doc.doc_id}.json").write_text(payload, encoding="utf-8")
+        self.sqlite_store.save_source_document(
+            doc_id=doc.doc_id,
+            title=doc.title,
+            source_path=doc.source_path,
+            tier=doc.tier,
+            chunk_count=len(doc.chunks),
+            data_json=payload,
+        )
+        return doc
+
+    def ingest_text(
+        self, *, title: str, text: str, doc_id: str | None = None,
+        tier: Literal["tier1", "tier2", "tier3"] = "tier1",
+        source_url: str | None = None, published_at: str | None = None,
+        retrieved_at: str | None = None,
+        source_kind: Literal["arxiv", "openalex", "web"] | None = None,
+    ) -> GroundingDocument:
+        if source_url:
+            # Separate public revisions from both other URLs and Tier 1 uploads.
+            revision = uuid5(NAMESPACE_URL, "\n".join((source_url, text)))
+            resolved_id = doc_id or f"doc_{revision.hex}"
+        else:
+            digest = hashlib.sha256(f"{title}:{text[:200]}".encode("utf-8")).hexdigest()[:10]
+            resolved_id = doc_id or f"doc_{digest}"
+        paragraphs = self._split_paragraphs(text)
+        chunks = [
+            GroundingChunk(
+                anchor_id=f"{resolved_id}#p1:c{idx + 1}",
+                doc_id=resolved_id,
+                page=1,
+                chunk_index=idx + 1,
+                text=p,
+            )
+            for idx, p in enumerate(paragraphs)
+        ]
+        doc = GroundingDocument(
+            doc_id=resolved_id, title=title, chunks=chunks, tier=tier, source_url=source_url,
+            published_at=published_at, retrieved_at=retrieved_at, source_kind=source_kind,
+        )
+        return self._save_doc(doc)
+
+    def ingest_file(self, file_path: str | Path, *, title: str | None = None) -> GroundingDocument:
+        safe_path = SensitivePathGuard.check_path(file_path)
+        if not safe_path.exists():
+            raise FileNotFoundError(f"Grounding file not found: {safe_path}")
+
+        doc_id = f"doc_{hashlib.sha256(str(safe_path).encode('utf-8')).hexdigest()[:10]}"
+        doc_title = title or safe_path.name
+        chunks: list[GroundingChunk] = []
+
+        if safe_path.suffix.lower() == ".pdf":
+            reader = PdfReader(str(safe_path))
+            for page_idx, page in enumerate(reader.pages, start=1):
+                page_text = page.extract_text() or ""
+                for c_idx, para in enumerate(self._split_paragraphs(page_text), start=1):
+                    chunks.append(
+                        GroundingChunk(
+                            anchor_id=f"{doc_id}#p{page_idx}:c{c_idx}",
+                            doc_id=doc_id,
+                            page=page_idx,
+                            chunk_index=c_idx,
+                            text=para,
+                        )
+                    )
+        else:
+            raw_text = safe_path.read_text(encoding="utf-8", errors="replace")
+            for c_idx, para in enumerate(self._split_paragraphs(raw_text), start=1):
+                chunks.append(
+                    GroundingChunk(
+                        anchor_id=f"{doc_id}#p1:c{c_idx}",
+                        doc_id=doc_id,
+                        page=1,
+                        chunk_index=c_idx,
+                        text=para,
+                    )
+                )
+
+        doc = GroundingDocument(
+            doc_id=doc_id,
+            title=doc_title,
+            source_path=str(safe_path),
+            chunks=chunks,
+        )
+        return self._save_doc(doc)
+
+    def get_document(self, doc_id: str) -> GroundingDocument | None:
+        raw: dict[str, Any] | None = self.sqlite_store.get_source_document(doc_id)
+        if raw is None:
+            file_path = self.grounding_dir / f"{doc_id}.json"
+            if not file_path.exists():
+                return None
+            raw = json.loads(file_path.read_text(encoding="utf-8"))
+        return GroundingDocument.model_validate(raw)
+
+    def search_chunks(self, doc_ids: list[str], query: str, *, limit: int = 3) -> list[GroundingChunk]:
+        terms = [t.lower() for t in re.findall(r"\w+", query) if len(t) >= 2]
+        scored: list[tuple[str, int, GroundingChunk]] = []
+        first_document: GroundingDocument | None = None
+        for doc_id in doc_ids:
+            doc = self.get_document(doc_id)
+            if doc is None:
+                continue
+            if doc.chunks and (first_document is None or doc.tier < first_document.tier):
+                first_document = doc
+            for chunk in doc.chunks:
+                low = chunk.text.lower()
+                score = sum(1 for t in terms if t in low) if terms else 1
+                if score > 0 or not terms:
+                    scored.append((doc.tier, score, chunk))
+        scored.sort(key=lambda candidate: (candidate[0], -candidate[1]))
+        if not scored and first_document:
+            return first_document.chunks[:limit]
+        return [chunk for _, _, chunk in scored[:limit]]
+
+    def format_excerpts_for_prompt(self, doc_ids: list[str], query: str, *, limit: int = 3) -> str:
+        chunks = self.search_chunks(doc_ids, query, limit=limit)
+        documents = {doc_id: self.get_document(doc_id) for doc_id in {chunk.doc_id for chunk in chunks}}
+        lines = []
+        for chunk in chunks:
+            doc = documents[chunk.doc_id]
+            kind = "用户材料"
+            if doc.source_url:
+                kind = "论文摘要" if doc.source_kind in {"arxiv", "openalex"} else "网页正文摘录"
+            date_label = "页面日期" if doc.source_kind == "web" else "发布"
+            date = f"{date_label} {doc.published_at}" if doc.published_at else "发布日期未知"
+            if doc.retrieved_at:
+                date += f" · 采集 {doc.retrieved_at}"
+            source = f" · {doc.source_url}" if doc.source_url else ""
+            label = f"（{doc.tier} · {kind} · {date}{source}） "
+            lines.append(f"{label}[{chunk.anchor_id}] {chunk.text[:450]}")
+        return "\n".join(lines)

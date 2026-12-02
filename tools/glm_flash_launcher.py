@@ -1,0 +1,50 @@
+"""Windows release entry point: open the classroom by default, or run a CLI command."""
+
+from __future__ import annotations
+
+import multiprocessing
+import os
+import sys
+from pathlib import Path
+
+
+def main() -> None:
+    # HarnessSettings reads .env from this directory, not from the bundle or launch folder.
+    local_app_data = Path(os.getenv("LOCALAPPDATA") or Path.home() / "AppData" / "Local")
+    work_dir = local_app_data / "LearningHarness-Tryout" / "zai"
+    work_dir.mkdir(parents=True, exist_ok=True)
+    os.chdir(work_dir)
+    os.environ["ANTHROPIC_BASE_URL"] = "https://api.z.ai/api/anthropic"
+    os.environ.setdefault("LH_DATA_DIR", str(work_dir / "data"))
+
+    # A caller’s shell may be configured for a different provider or a fake run.
+    for name in (
+        "ANTHROPIC_API_KEY", "ANTHROPIC_AUTH_TOKEN", "ANTHROPIC_CUSTOM_HEADERS",
+        "LLM_API_KEY", "LLM_MODEL", "LLM_CHEAP_MODEL", "FAKE_PROVIDER",
+    ):
+        os.environ.pop(name, None)
+
+    args = sys.argv[1:]
+    if args and args != ["--legacy-tk"]:
+        from src.harness.cli import app
+
+        app()
+        return
+
+    from src.harness.runtime import LearningHarnessRuntime
+
+    runtime = LearningHarnessRuntime()
+    if args == ["--legacy-tk"]:
+        from src.harness.course_workspace import CourseWorkspace
+        from src.harness.desktop import run_desktop
+
+        run_desktop(CourseWorkspace(runtime))
+    else:
+        from src.harness.webview_desktop import run_webview_desktop
+
+        run_webview_desktop(runtime)
+
+
+if __name__ == "__main__":
+    multiprocessing.freeze_support()
+    main()

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48">
+  <style>svg { --book-background: #eaf1f9; --book-stroke: #315e90; }</style>
+  <rect width="48" height="48" rx="8" fill="var(--book-background)"/>
+  <path d="M10 14q7-3 14 2 7-5 14-2v20q-7-3-14 2-7-5-14-2z M24 16v20"
+        fill="none" stroke="var(--book-stroke)" stroke-width="2" stroke-linejoin="round"/>
+</svg>

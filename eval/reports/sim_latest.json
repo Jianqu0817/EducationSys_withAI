@@ -1,0 +1,372 @@
+{
+  "mode": "fake",
+  "topic": "Transformer 自注意力：缩放点积、Softmax 和反例",
+  "teacher_persona": "zhipu_xiaoz",
+  "lesson_two_evaluation": "只评估第二课前四轮；不外推为整节课的学情结果。",
+  "cost_note": "离线调用的 token 为模拟用量，费用为 0；报告仅验证链路，不衡量教学质量。",
+  "personas": [
+    {
+      "persona": "perfunctory",
+      "learner_id": "sim_perfunctory",
+      "lessons": [
+        {
+          "session_id": "sess_256e570419",
+          "lesson_index": 1,
+          "turns": 6,
+          "p17_isolated": true,
+          "p15_count": 0,
+          "p15_rules": [],
+          "p2_block_count": 0,
+          "p2_block_events": [],
+          "comprehension_checks": 3,
+          "hint_level_at_end": 0,
+          "fallback_card_active_at_end": false,
+          "solo": 2,
+          "icap": "passive",
+          "p16_pseudo_effective": true,
+          "tone_score": 4.5,
+          "structure_score": 2.2,
+          "friction": [],
+          "assessment_summary": "离线演示评估；分数用于检查结构化链路。",
+          "usage": {
+            "call_count": 9,
+            "prompt_tokens": 1650,
+            "completion_tokens": 1080,
+            "total_tokens": 2730,
+            "estimated_cost_usd": 0.0
+          }
+        },
+        {
+          "session_id": "sess_a69a3fa70a",
+          "lesson_index": 2,
+          "turns": 4,
+          "p17_isolated": true,
+          "p15_count": 0,
+          "p15_rules": [],
+          "p2_block_count": 0,
+          "p2_block_events": [],
+          "comprehension_checks": 2,
+          "hint_level_at_end": 0,
+          "fallback_card_active_at_end": false,
+          "solo": 2,
+          "icap": "passive",
+          "p16_pseudo_effective": true,
+          "tone_score": 4.5,
+          "structure_score": 2.2,
+          "friction": [],
+          "assessment_summary": "离线演示评估；分数用于检查结构化链路。",
+          "usage": {
+            "call_count": 6,
+            "prompt_tokens": 1130,
+            "completion_tokens": 780,
+            "total_tokens": 1910,
+            "estimated_cost_usd": 0.0
+          }
+        }
+      ],
+      "change": {
+        "solo_delta": 0,
+        "icap": [
+          "passive",
+          "passive"
+        ]
+      },
+      "first_lesson_memory": {
+        "profile_updated": true,
+        "knowledge_states": {
+          "session_core_concept": "tentative"
+        },
+        "evidence_count": 1,
+        "propositions": 1,
+        "reasoning_chains": 0,
+        "insights": 1
+      },
+      "next_lesson": {
+        "plan_id": "plan_6025708986c94d189b2ae309d4823d82",
+        "plan_mode": "rolling_single",
+        "index": 2,
+        "new_blueprint": true,
+        "adaptation_diff": [
+          "根据上次反馈调整检验：学习者的解释包含“因为”。"
+        ],
+        "first_focus": [
+          "诊断学习者对序列建模与注意力直觉的起点。",
+          "建立 Query-Key 相似度匹配与 sqrt(d_k) 缩放的因果理解。",
+          "脱离文本支架迁移应用 Self-Attention 到新问题。"
+        ],
+        "next_focus": [
+          "自行选择步骤，把 Transformer 自注意力：缩放点积、Softmax 和反例 用到一个未见过的情境。"
+        ],
+        "directive_from_first": {
+          "target_role": "teacher",
+          "action": "问学习者为什么会这么判断。",
+          "trigger_condition": "当学习者提交一次答案后。",
+          "acceptance_check": "学习者的解释包含“因为”。"
+        },
+        "directive_passed": false,
+        "directive_note": "可见课堂日志中未见要求的原话“因为”。"
+      }
+    },
+    {
+      "persona": "struggling",
+      "learner_id": "sim_struggling",
+      "lessons": [
+        {
+          "session_id": "sess_faee9c8210",
+          "lesson_index": 1,
+          "turns": 6,
+          "p17_isolated": true,
+          "p15_count": 0,
+          "p15_rules": [],
+          "p2_block_count": 0,
+          "p2_block_events": [],
+          "comprehension_checks": 0,
+          "hint_level_at_end": 2,
+          "fallback_card_active_at_end": true,
+          "solo": 1,
+          "icap": "passive",
+          "p16_pseudo_effective": false,
+          "tone_score": 4.5,
+          "structure_score": 3.0,
+          "friction": [],
+          "assessment_summary": "离线演示评估；分数用于检查结构化链路。",
+          "usage": {
+            "call_count": 9,
+            "prompt_tokens": 1650,
+            "completion_tokens": 1080,
+            "total_tokens": 2730,
+            "estimated_cost_usd": 0.0
+          }
+        },
+        {
+          "session_id": "sess_abfc9a7395",
+          "lesson_index": 2,
+          "turns": 4,
+          "p17_isolated": true,
+          "p15_count": 0,
+          "p15_rules": [],
+          "p2_block_count": 0,
+          "p2_block_events": [],
+          "comprehension_checks": 0,
+          "hint_level_at_end": 0,
+          "fallback_card_active_at_end": false,
+          "solo": 1,
+          "icap": "passive",
+          "p16_pseudo_effective": false,
+          "tone_score": 4.5,
+          "structure_score": 3.0,
+          "friction": [],
+          "assessment_summary": "离线演示评估；分数用于检查结构化链路。",
+          "usage": {
+            "call_count": 6,
+            "prompt_tokens": 1130,
+            "completion_tokens": 780,
+            "total_tokens": 1910,
+            "estimated_cost_usd": 0.0
+          }
+        }
+      ],
+      "change": {
+        "solo_delta": 0,
+        "icap": [
+          "passive",
+          "passive"
+        ]
+      },
+      "first_lesson_memory": {
+        "profile_updated": true,
+        "knowledge_states": {},
+        "evidence_count": 0,
+        "propositions": 1,
+        "reasoning_chains": 0,
+        "insights": 1
+      },
+      "next_lesson": {
+        "plan_id": "plan_5fc29ba21cc34d6ebff5e94dc9970409",
+        "plan_mode": "rolling_single",
+        "index": 2,
+        "new_blueprint": true,
+        "adaptation_diff": [
+          "根据上次反馈调整检验：学习者的解释包含“因为”。"
+        ],
+        "first_focus": [
+          "诊断学习者对序列建模与注意力直觉的起点。",
+          "建立 Query-Key 相似度匹配与 sqrt(d_k) 缩放的因果理解。",
+          "脱离文本支架迁移应用 Self-Attention 到新问题。"
+        ],
+        "next_focus": [
+          "自行选择步骤，把 Transformer 自注意力：缩放点积、Softmax 和反例 用到一个未见过的情境。"
+        ],
+        "directive_from_first": {
+          "target_role": "teacher",
+          "action": "问学习者为什么会这么判断。",
+          "trigger_condition": "当学习者提交一次答案后。",
+          "acceptance_check": "学习者的解释包含“因为”。"
+        },
+        "directive_passed": true,
+        "directive_note": "轮次 turn_7b0bbdf9f8 的原话含“因为”。"
+      }
+    },
+    {
+      "persona": "advanced",
+      "learner_id": "sim_advanced",
+      "lessons": [
+        {
+          "session_id": "sess_2a867b0263",
+          "lesson_index": 1,
+          "turns": 6,
+          "p17_isolated": true,
+          "p15_count": 0,
+          "p15_rules": [],
+          "p2_block_count": 0,
+          "p2_block_events": [],
+          "comprehension_checks": 0,
+          "hint_level_at_end": 0,
+          "fallback_card_active_at_end": false,
+          "solo": 4,
+          "icap": "constructive",
+          "p16_pseudo_effective": false,
+          "tone_score": 4.5,
+          "structure_score": 4.2,
+          "friction": [],
+          "assessment_summary": "离线演示评估；分数用于检查结构化链路。",
+          "usage": {
+            "call_count": 9,
+            "prompt_tokens": 1650,
+            "completion_tokens": 1080,
+            "total_tokens": 2730,
+            "estimated_cost_usd": 0.0
+          }
+        },
+        {
+          "session_id": "sess_2f91c21489",
+          "lesson_index": 2,
+          "turns": 4,
+          "p17_isolated": true,
+          "p15_count": 0,
+          "p15_rules": [],
+          "p2_block_count": 0,
+          "p2_block_events": [],
+          "comprehension_checks": 0,
+          "hint_level_at_end": 0,
+          "fallback_card_active_at_end": false,
+          "solo": 4,
+          "icap": "constructive",
+          "p16_pseudo_effective": false,
+          "tone_score": 4.5,
+          "structure_score": 4.2,
+          "friction": [],
+          "assessment_summary": "离线演示评估；分数用于检查结构化链路。",
+          "usage": {
+            "call_count": 6,
+            "prompt_tokens": 1130,
+            "completion_tokens": 780,
+            "total_tokens": 1910,
+            "estimated_cost_usd": 0.0
+          }
+        }
+      ],
+      "change": {
+        "solo_delta": 0,
+        "icap": [
+          "constructive",
+          "constructive"
+        ]
+      },
+      "first_lesson_memory": {
+        "profile_updated": true,
+        "knowledge_states": {
+          "scaled_dot_product_attention": "mastered"
+        },
+        "evidence_count": 1,
+        "propositions": 1,
+        "reasoning_chains": 0,
+        "insights": 1
+      },
+      "next_lesson": {
+        "plan_id": "plan_ce8d42b69dc9412b87de6442cb90a10a",
+        "plan_mode": "rolling_single",
+        "index": 2,
+        "new_blueprint": true,
+        "adaptation_diff": [
+          "根据上次反馈调整检验：学习者的解释包含“因为”。"
+        ],
+        "first_focus": [
+          "诊断学习者对序列建模与注意力直觉的起点。",
+          "建立 Query-Key 相似度匹配与 sqrt(d_k) 缩放的因果理解。",
+          "脱离文本支架迁移应用 Self-Attention 到新问题。"
+        ],
+        "next_focus": [
+          "自行选择步骤，把 Transformer 自注意力：缩放点积、Softmax 和反例 用到一个未见过的情境。"
+        ],
+        "directive_from_first": {
+          "target_role": "teacher",
+          "action": "问学习者为什么会这么判断。",
+          "trigger_condition": "当学习者提交一次答案后。",
+          "acceptance_check": "学习者的解释包含“因为”。"
+        },
+        "directive_passed": true,
+        "directive_note": "轮次 turn_9253612bec 的原话含“因为”。"
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "persona": "perfunctory",
+      "solo_by_lesson": [
+        2,
+        2
+      ],
+      "icap_by_lesson": [
+        "passive",
+        "passive"
+      ],
+      "p15": 0,
+      "p2_blocked": 0,
+      "comprehension_checks": 5,
+      "adaptation_diff": [
+        "根据上次反馈调整检验：学习者的解释包含“因为”。"
+      ],
+      "tokens": 4640,
+      "estimated_cost_usd": 0.0
+    },
+    {
+      "persona": "struggling",
+      "solo_by_lesson": [
+        1,
+        1
+      ],
+      "icap_by_lesson": [
+        "passive",
+        "passive"
+      ],
+      "p15": 0,
+      "p2_blocked": 0,
+      "comprehension_checks": 0,
+      "adaptation_diff": [
+        "根据上次反馈调整检验：学习者的解释包含“因为”。"
+      ],
+      "tokens": 4640,
+      "estimated_cost_usd": 0.0
+    },
+    {
+      "persona": "advanced",
+      "solo_by_lesson": [
+        4,
+        4
+      ],
+      "icap_by_lesson": [
+        "constructive",
+        "constructive"
+      ],
+      "p15": 0,
+      "p2_blocked": 0,
+      "comprehension_checks": 0,
+      "adaptation_diff": [
+        "根据上次反馈调整检验：学习者的解释包含“因为”。"
+      ],
+      "tokens": 4640,
+      "estimated_cost_usd": 0.0
+    }
+  ]
+}

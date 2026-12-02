@@ -1,0 +1,95 @@
+.teacher-pointer {
+  --pointer-shaft: var(--pointer-shaft-ink);
+  --pointer-chalk: var(--pointer-mark-ink);
+  --pointer-tip: var(--pointer-tip-ink);
+  --pointer-tip-glow: var(--pointer-tip-shadow);
+  --pointer-label-surface: var(--pointer-label-bg);
+  --pointer-label-text: var(--pointer-label-ink);
+  --pointer-label-border: var(--pointer-label-rule);
+  position: fixed;
+  inset: 0;
+  z-index: 20;
+  pointer-events: none;
+  overflow: hidden;
+  color: var(--pointer-chalk);
+}
+.teacher-pointer[data-ink="paper"] {
+  --pointer-chalk: var(--color-accent-ink);
+  --pointer-tip: var(--color-accent);
+  --pointer-tip-glow: var(--color-accent-ink);
+  --pointer-label-surface: var(--color-surface);
+  --pointer-label-text: var(--color-ink);
+  --pointer-label-border: var(--color-border);
+}
+.teacher-pointer[hidden] { display: none; }
+.teacher-pointer__stick {
+  position: absolute;
+  inset: 0;
+  overflow: visible;
+  width: 100%;
+  height: 100%;
+}
+.teacher-pointer__shaft,
+.teacher-pointer__shaft-shadow,
+.teacher-pointer__handle { stroke-linecap: round; }
+.teacher-pointer__shaft-shadow { stroke: var(--pointer-shadow); stroke-width: 6; }
+.teacher-pointer__shaft { stroke: var(--pointer-shaft); stroke-width: 3.25; }
+.teacher-pointer__handle { stroke: var(--pointer-handle-ink); stroke-width: 4.2; }
+.teacher-pointer__tip {
+  fill: var(--pointer-tip);
+  stroke: var(--pointer-tip-glow);
+  filter: drop-shadow(0 0 var(--space-1) var(--pointer-tip-glow));
+  stroke-width: 1;
+}
+.teacher-pointer__act { position: absolute; inset: 0; }
+.teacher-pointer__chalk {
+  position: absolute;
+  overflow: visible;
+  filter: drop-shadow(0 var(--line-thin) var(--line-thin) var(--pointer-shadow));
+  animation: teacher-pointer-mark .42s cubic-bezier(.24,.73,.27,1) both;
+}
+.teacher-pointer[data-ink="paper"] .teacher-pointer__chalk { filter: none; }
+.teacher-pointer__chalk path {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2.1;
+  stroke-linecap: round;
+}
+.teacher-pointer__chalk .teacher-pointer__trace { stroke-width: 1; opacity: .49; }
+.teacher-pointer__pulse {
+  position: absolute;
+  border: var(--line-thin) solid var(--pointer-chalk);
+  border-radius: var(--radius-md);
+  box-shadow: 0 0 0 var(--line-thin) color-mix(in srgb, var(--pointer-chalk) 33%, transparent);
+  animation: teacher-pointer-pulse 1.85s ease-out infinite;
+}
+.teacher-pointer__label {
+  position: absolute;
+  box-sizing: border-box;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  padding: var(--space-1) var(--space-2);
+  border: var(--line-thin) solid var(--pointer-label-border);
+  border-radius: var(--radius-sm);
+  background: var(--pointer-label-surface);
+  color: var(--pointer-label-text);
+  font: 650 var(--text-ui-xs)/1.25 var(--font-ui);
+  box-shadow: var(--shadow-paper);
+  animation: teacher-pointer-label-in .22s .12s both;
+}
+@keyframes teacher-pointer-mark {
+  from { clip-path: inset(calc(-1 * var(--space-2)) 100% calc(-1 * var(--space-2)) calc(-1 * var(--space-2))); }
+  to { clip-path: inset(calc(-1 * var(--space-2))); }
+}
+@keyframes teacher-pointer-label-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+@keyframes teacher-pointer-pulse {
+  0% { box-shadow: 0 0 0 0 color-mix(in srgb, var(--pointer-chalk) 60%, transparent); }
+  72%, 100% { box-shadow: 0 0 0 var(--space-2) transparent; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .teacher-pointer *, .teacher-pointer path { animation: none; }
+}

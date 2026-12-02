@@ -1,0 +1,51 @@
+LearnHarness UI-1 / UI-2 · 2026-12-02
+由本次执行输出摘录；省略临时数据路径、会话标识及进程标识。
+
+[最终前端构建] 在 web/ 执行 npm run typecheck && npm run build && npm test
+> learning-harness-classroom@0.1.0 typecheck
+> tsc --noEmit
+> learning-harness-classroom@0.1.0 build
+> tsc --noEmit && vite build
+vite v7.3.8 building client environment for production...
+Vite 提示有压缩前大于 500 kB 的代码分块。
+✓ built in 7.34s
+> learning-harness-classroom@0.1.0 test
+> node --test tests/beat-player.test.mjs tests/pointer-overlay.test.mjs
+✔ BeatPlayer keeps explicit action beats together and splits uncued prose at semantic boundaries (1.3978ms)
+✔ PointerOverlay resolves original nested SVG IDs and follows the clipped viewport (1.0437ms)
+ℹ tests 2
+ℹ suites 0
+ℹ pass 2
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 85.4996
+
+[Python 全量] 在项目根目录执行 .venv\Scripts\pytest.exe -v tests
+tests/test_webview_host.py::test_serves_spa_bundle_and_persona_overrides PASSED [ 97%]
+tests/test_webview_host.py::test_settings_persist_apply_and_never_return_keys PASSED [100%]
+============================= 47 passed in 29.20s =============================
+另一次同工作区 47 项逐项结果见同目录 pytest.txt。
+
+[浏览器联调 · Edge / FastAPI 假模型 / 独立数据]
+Built FastAPI SPA: 228/44/320/14px, native-size preview, accumulated live conversation, side chat, reports, memory/review routes and settings. Mock SSE: math/SVG/Mermaid, three pages, avatar and drawer.
+实测主动断开 SSE 后继续使用 after_seq；保持追问抽屉打开时，舞台自动前进。
+以下图表补验针对最终前端源文件，未新增永久测试。
+All 3 chart types render; scatter uses numeric x spacing and exports x,y coordinates.
+VITE_MOCK_MODE=true starts locally with no FastAPI; packaged replay renders SVG/avatars and exits cleanly.
+
+[最终单文件 · Windows Edge WebView2]
+dist/GLM-5.3-Flash-WebView.exe
+大小：56,311,996 字节
+单窗口：学习工作台，逻辑尺寸 1280 × 820，可见耗时 4.968 秒（含单文件解包）
+窗口中加载打包 SPA：通过
+/api/health：ok；fake_provider=true；已索引教学卡 250 张
+/assets/index-C2lIqDHx.js：793,023 字节
+/assets/index-DRfVnBpr.css：84,955 字节
+内置角色清单：加载通过
+实机布局：工作台 → 沉浸课堂 → 工作台
+关窗后退出服务并释放端口：通过
+--legacy-tk：TkTopLevel 可打开并退出
+
+没有请求外部模型；使用模拟密钥检查 API 不回传密钥。
