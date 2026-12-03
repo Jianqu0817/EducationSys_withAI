@@ -95,13 +95,22 @@ class ProviderRegistry:
 
         return self._provider_for(self.resolve_model_name(slot))
 
+    def get_blueprint_provider(self) -> tuple[LLMProvider, str]:
+        """Compile a confirmed brief without spending the reply on GLM's default maximum reasoning."""
+        model = self.resolve_model_name(ModelSlot.STRONG)
+        endpoint = urlsplit(self.settings.llm_base_url.rstrip("/"))
+        if (endpoint.hostname == "api.z.ai" and endpoint.path.endswith("/anthropic")
+                and model.lower() in {"glm-5.4", "glm-5.3", "glm-5.3-flash"}):
+            return self._provider_for(model, blueprint_effort="low")
+        return self.get_provider(ModelSlot.STRONG)
+
     def get_fast_provider(self) -> tuple[LLMProvider, str]:
         """Use the default model for live teaching, even when planning uses a strong override."""
         if self.force_fake:
             return self.get_provider(ModelSlot.STRONG)
         return self._provider_for(self.resolve_model_name(fast=True))
 
-    def _provider_for(self, model_name: str) -> tuple[LLMProvider, str]:
+    def _provider_for(self, model_name: str, *, blueprint_effort: str | None = None) -> tuple[LLMProvider, str]:
         endpoint = self.settings.llm_base_url.rstrip("/")
         if urlsplit(endpoint).path.endswith("/anthropic"):
             # Only send the explicitly configured endpoint key to a third-party host.
@@ -109,13 +118,17 @@ class ProviderRegistry:
                 raise ProviderConfigError("Set LLM_API_KEY for this Anthropic-compatible endpoint.")
             return AnthropicProvider(
                 api_key=self.settings.llm_api_key.get_secret_value(), base_url=endpoint,
-                max_tokens=self.settings.lh_anthropic_max_tokens,
+                max_tokens=self.settings.lh_anthropic_max_tokens, blueprint_effort=blueprint_effort,
             ), model_name
 
-        if model_name.startswith("claude") and self.settings.anthropic_api_key:
+        if endpoint in ("https://api.anthropic.com", "https://api.anthropic.com/v1") or (
+            not endpoint and model_name.startswith("claude") and self.settings.anthropic_api_key
+        ):
+            if not self.settings.anthropic_api_key:
+                raise ProviderConfigError("请填写 Anthropic 官方 API Key。")
             return (
                 AnthropicProvider(
-                    api_key=self.settings.anthropic_api_key.get_secret_value(), max_tokens=self.settings.lh_anthropic_max_tokens
+                    api_key=self.settings.anthropic_api_key.get_secret_value(), base_url="https://api.anthropic.com", max_tokens=self.settings.lh_anthropic_max_tokens
                 ),
                 model_name,
             )
@@ -129,10 +142,10 @@ class ProviderRegistry:
                 model_name,
             )
 
-        if self.settings.anthropic_api_key:
+        if not endpoint and self.settings.anthropic_api_key:
             return (
                 AnthropicProvider(
-                    api_key=self.settings.anthropic_api_key.get_secret_value(), max_tokens=self.settings.lh_anthropic_max_tokens
+                    api_key=self.settings.anthropic_api_key.get_secret_value(), base_url="https://api.anthropic.com", max_tokens=self.settings.lh_anthropic_max_tokens
                 ),
                 model_name,
             )

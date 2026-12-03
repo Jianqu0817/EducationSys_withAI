@@ -1,5 +1,5 @@
-import { useLayoutEffect, useRef } from "react";
-import { ChevronLeft, ChevronRight, Download, PanelsTopLeft, PenLine } from "lucide-react";
+import { useContext, useLayoutEffect, useRef } from "react";
+import { ChevronLeft, ChevronRight, Download, Maximize2, Minimize2, PanelsTopLeft, PenLine } from "lucide-react";
 import { BoardChart, BoardGraph, readChart } from "./boardDiagrams";
 import { BoardMarkdown, BoardMermaid, BoardSvg, safeMermaidSource, sanitizeBoardSvg } from "./boardMarkup";
 import { asList, asText, conceptGraphKey, graphEdges, graphNodes, type BoardBlock, type BoardPage } from "./boardState";
@@ -7,6 +7,7 @@ import { useClassroomStore } from "../app/classroomStore";
 import { emptyConceptDraft, type SubmitConceptMap } from "./conceptBuilder";
 import { CodeSandboxBlock } from "../addons/CodeSandboxBlock";
 import { PdfFigureBlock } from "./PdfFigureBlock";
+import { BoardReadingContext, MarkdownDocBlock } from "./MarkdownDocBlock";
 import "./blackboard.css";
 
 type BlackboardStageProps = {
@@ -16,6 +17,8 @@ type BlackboardStageProps = {
   variant?: "chalk" | "paper";
   onSubmitConceptMap?: SubmitConceptMap;
   conceptSubmitBusy?: boolean;
+  boardFocus?: boolean;
+  onToggleBoardFocus?: () => void;
 };
 
 function cellText(value: unknown): string {
@@ -37,8 +40,12 @@ function mathSource(data: BoardBlock["data"]): string {
 }
 
 function BlockBody({ block }: { block: BoardBlock }) {
+  const readingActions = useContext(BoardReadingContext);
   const { data, element_id: id, kind, title } = block;
   switch (kind) {
+    case "markdown_doc":
+      return <MarkdownDocBlock elementId={id} title={title} subtitle={asText(data.subtitle)} markdown={asText(data.markdown)}
+        collapsible={data.collapsible !== false} defaultExpanded={data.default_expanded !== false} {...readingActions} />;
     case "markdown_math":
       return <div className="blackboard__math" data-board-id={`${id}:math`}><BoardMarkdown source={mathSource(data)} /></div>;
     case "comparison_table": {
@@ -100,6 +107,8 @@ function fence(language: string, content: string): string {
 function blockMarkdown(block: BoardBlock): string {
   const { data, kind } = block;
   switch (kind) {
+    case "markdown_doc":
+      return [inlineText(asText(data.subtitle)), asText(data.markdown)].filter(Boolean).join("\n\n");
     case "markdown_math":
       return mathSource(data);
     case "comparison_table": {
@@ -162,7 +171,7 @@ function downloadBoard(pages: BoardPage[]) {
   setTimeout(() => URL.revokeObjectURL(url), 1000);
 }
 
-export function BlackboardStage({ pages, activePageId, onPageChange, variant = "chalk", onSubmitConceptMap, conceptSubmitBusy }: BlackboardStageProps) {
+export function BlackboardStage({ pages, activePageId, onPageChange, variant = "chalk", onSubmitConceptMap, conceptSubmitBusy, boardFocus, onToggleBoardFocus }: BlackboardStageProps) {
   const conceptDrafts = useClassroomStore(state => state.conceptDrafts);
   const editConceptDraft = useClassroomStore(state => state.editConceptDraft);
   const currentIndex = Math.max(0, pages.findIndex(page => page.id === activePageId));
@@ -184,9 +193,17 @@ export function BlackboardStage({ pages, activePageId, onPageChange, variant = "
   return <section className="blackboard" data-variant={variant} data-board-stage data-board-page={activePage?.id} aria-label="课堂板书">
     <header className="blackboard__toolbar">
       <div className="blackboard__heading"><PenLine size={16} strokeWidth={1.7} aria-hidden="true" /><span>课堂板书</span></div>
-      <button type="button" className="blackboard__download" onClick={() => downloadBoard(pages)} disabled={!pages.some(page => page.blocks.length)} title="导出全部板书为 Markdown">
-        <Download size={15} strokeWidth={1.7} aria-hidden="true" /><span>导出笔记</span>
-      </button>
+      <div className="blackboard__tools">
+        {onToggleBoardFocus && <button type="button" className="blackboard__download blackboard__focus"
+          aria-pressed={boardFocus} onClick={onToggleBoardFocus} aria-label="专注黑板"
+          title={boardFocus ? "恢复老师立绘" : "展开完整黑板，只显示老师头像"}>
+          {boardFocus ? <Minimize2 size={15} aria-hidden="true" /> : <Maximize2 size={15} aria-hidden="true" />}
+          <span>{boardFocus ? "恢复立绘" : "专注黑板"}</span>
+        </button>}
+        <button type="button" className="blackboard__download" onClick={() => downloadBoard(pages)} disabled={!pages.some(page => page.blocks.length)} aria-label="导出笔记" title="导出全部板书为 Markdown">
+          <Download size={15} strokeWidth={1.7} aria-hidden="true" /><span>导出笔记</span>
+        </button>
+      </div>
     </header>
     <nav className="blackboard__pagination" aria-label="板书分页">
       <div ref={pageList} className="blackboard__pages">
@@ -219,7 +236,7 @@ export function BlackboardStage({ pages, activePageId, onPageChange, variant = "
               onDraft={update => editConceptDraft(conceptGraphKey(block), update)}
               onSubmit={onSubmitConceptMap} submitBusy={conceptSubmitBusy}
             /> : <>
-              {block.title && <h3>{block.title}</h3>}
+              {block.title && block.kind !== "markdown_doc" && <h3>{block.title}</h3>}
               <BlockBody block={block} />
             </>}
             {asText(block.data.caption) && <div className="blackboard__caption"><BoardMarkdown inline source={asText(block.data.caption)} /></div>}

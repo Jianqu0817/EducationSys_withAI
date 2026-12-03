@@ -3,6 +3,8 @@
 from __future__ import annotations
 
 import ast
+import codecs
+import json
 import keyword
 import math
 import operator
@@ -13,6 +15,7 @@ import subprocess
 import sys
 from contextlib import ExitStack, contextmanager
 from dataclasses import dataclass
+from fnmatch import fnmatchcase
 from itertools import islice
 from pathlib import Path, PureWindowsPath
 from threading import Lock
@@ -20,7 +23,18 @@ from time import monotonic
 from typing import Annotated, Iterator, Literal
 
 _HELPER_FLAG = "--workspace-sandbox-helper"
-_COMMANDS = ("pwd", "ls")
+_COMMANDS = ("pwd", "ls", "find", "read")
+_OUTPUT_LIMIT = 8192
+_READ_SCAN_LIMIT = 8 * 1024 * 1024
+_FIND_SCAN_LIMIT = 20_000
+_FIND_SKIP = {".git", "node_modules", ".venv"}
+_PRIVATE_NAMES = {
+    ".aws", ".docker", ".envrc", ".git-credentials", ".gnupg", ".kube", ".netrc", "_netrc", ".npmrc", ".pypirc",
+    "id_dsa", "id_ecdsa", "id_ecdsa_sk", "id_ed25519_sk",
+}
+_KEY_SUFFIXES = (".key", ".pem", ".pfx", ".p12", ".ppk")
+_TRUNCATED_OUTPUT = "…（输出已截断）\n"
+_WIN_LIST_DIR = 0x81  # FILE_LIST_DIRECTORY | FILE_READ_ATTRIBUTES
 
 
 def _helper_write(text: str, *, error: bool = False) -> None:
@@ -43,20 +57,210 @@ def _helper_write(text: str, *, error: bool = False) -> None:
                 stream.write(data)
 
 
+def _sensitive_path(path: Path, blocked_names: tuple[str, ...], blocked_parts: tuple[str, ...]) -> bool:
+    parts = [part.lower() for part in path.parts]
+    return any(
+        part in blocked_names or part in _PRIVATE_NAMES or part.startswith(".env.")
+        or part.endswith(_KEY_SUFFIXES)
+        for part in parts
+    ) or any(part in str(path).lower() for part in blocked_parts)
+
+
+@contextmanager
+def _windows_path_handle(path: Path, access: int = _WIN_LIST_DIR) -> Iterator[int]:
+    import ctypes
+    from ctypes import wintypes
+
+    kernel = ctypes.WinDLL("kernel32", use_last_error=True)
+    open_path = kernel.CreateFileW
+    open_path.argtypes = [
+        wintypes.LPCWSTR, wintypes.DWORD, wintypes.DWORD, ctypes.c_void_p,
+        wintypes.DWORD, wintypes.DWORD, wintypes.HANDLE,
+    ]
+    open_path.restype = wintypes.HANDLE
+    close_path = kernel.CloseHandle
+    close_path.argtypes = [wintypes.HANDLE]
+    # FILE_SHARE_READ, OPEN_EXISTING, BACKUP_SEMANTICS | OPEN_REPARSE_POINT.
+    handle = open_path(str(path), access, 1, None, 3, 0x02200000, None)
+    if handle == ctypes.c_void_p(-1).value:
+        raise ctypes.WinError(ctypes.get_last_error())
+    try:
+        if access:
+            # Query the opened object itself; path-based lstat can resolve some reparse tags.
+            file_info = kernel.GetFileInformationByHandleEx
+            file_info.argtypes = [wintypes.HANDLE, ctypes.c_int, ctypes.c_void_p, wintypes.DWORD]
+            file_info.restype = wintypes.BOOL
+            attributes = (wintypes.DWORD * 2)()
+            if not file_info(handle, 9, ctypes.byref(attributes), ctypes.sizeof(attributes)):  # FileAttributeTagInfo
+                raise ctypes.WinError(ctypes.get_last_error())
+            if attributes[0] & stat.FILE_ATTRIBUTE_REPARSE_POINT:
+                raise ValueError("不能经过符号链接、挂载点或目录联接。")
+        yield handle
+    finally:
+        close_path(handle)
+
+
+def _windows_final_path(handle: int) -> Path:
+    # Resolving by name opens another handle with no share flags in CPython on Windows.
+    import ctypes
+    from ctypes import wintypes
+
+    final_path = ctypes.WinDLL("kernel32", use_last_error=True).GetFinalPathNameByHandleW
+    final_path.argtypes = [wintypes.HANDLE, wintypes.LPWSTR, wintypes.DWORD, wintypes.DWORD]
+    final_path.restype = wintypes.DWORD
+    length = final_path(handle, None, 0, 0)
+    if not length:
+        raise ctypes.WinError(ctypes.get_last_error())
+    buffer = ctypes.create_unicode_buffer(length)
+    written = final_path(handle, buffer, length, 0)
+    if not written or written >= length:
+        raise OSError("无法确认本机文件的规范路径。")
+    return Path(buffer.value)
+
+
+def _is_windows_reparse(info: os.stat_result) -> bool:
+    return os.name == "nt" and bool(info.st_file_attributes & stat.FILE_ATTRIBUTE_REPARSE_POINT)
+
+
+@contextmanager
+def _find_subdirectory(entry: os.DirEntry, target: str | int) -> Iterator[str | int]:
+    if isinstance(target, int):
+        descriptor = os.open(entry.name, os.O_RDONLY | os.O_DIRECTORY | os.O_NOFOLLOW, dir_fd=target)
+        try:
+            yield descriptor
+        finally:
+            os.close(descriptor)
+    else:
+        path = Path(entry.path)
+        with _windows_path_handle(path):
+            info = path.lstat()
+            if not stat.S_ISDIR(info.st_mode) or _is_windows_reparse(info):
+                raise ValueError("目录不再可访问。")
+            yield entry.path
+
+
+def _workspace_find(
+    target: str | int, pattern: str, max_results: int, blocked_names: tuple[str, ...], blocked_parts: tuple[str, ...],
+) -> str:
+    paths: list[str] = []
+    inspected = 0
+    partial = False
+
+    def visit(directory: str | int, prefix: Path, depth: int) -> None:
+        nonlocal inspected, partial
+        with os.scandir(directory) as entries:
+            for entry in entries:
+                inspected += 1
+                if inspected > _FIND_SCAN_LIMIT or len(paths) > max_results:
+                    partial = True
+                    break
+                folded = entry.name.lower()
+                path = prefix / entry.name
+                if folded in _FIND_SKIP or _has_windows_alias((entry.name,)) or _sensitive_path(
+                    path, blocked_names, blocked_parts,
+                ):
+                    continue
+                try:
+                    info = entry.stat(follow_symlinks=False)
+                    if _is_windows_reparse(info):
+                        continue
+                    if stat.S_ISDIR(info.st_mode):
+                        if depth >= 32:
+                            partial = True
+                            continue
+                        with _find_subdirectory(entry, directory) as nested:
+                            visit(nested, path, depth + 1)
+                    elif stat.S_ISREG(info.st_mode):
+                        candidate = folded if os.name == "nt" else entry.name
+                        if fnmatchcase(candidate, pattern):
+                            label = path.as_posix()
+                            paths.append(label if label.isprintable() else json.dumps(label, ensure_ascii=True))
+                except (OSError, ValueError):
+                    partial = True  # Inaccessible and replaced descendants are not traversed.
+
+    visit(target, Path(), 0)
+    if len(paths) > max_results:
+        partial = True
+    output = "".join(path + "\n" for path in sorted(paths[:max_results], key=str.casefold))
+    if partial:
+        output += "…（仅显示部分匹配）\n"
+    if len(output.encode("utf-8", "backslashreplace")) > _OUTPUT_LIMIT:
+        budget = _OUTPUT_LIMIT - len(_TRUNCATED_OUTPUT.encode("utf-8"))
+        prefix = output.encode("utf-8", "backslashreplace")[:budget]
+        return prefix.rpartition(b"\n")[0].decode("utf-8") + "\n" + _TRUNCATED_OUTPUT
+    return output
+
+
+def _decode_text_line(raw: bytes, number: int, *, partial: bool = False) -> str:
+    decoder = codecs.getincrementaldecoder("utf-8-sig" if number == 1 else "utf-8")()
+    text = decoder.decode(raw, final=not partial)
+    if any((ord(char) < 32 and char != "\t") or 127 <= ord(char) <= 159 for char in text):
+        raise ValueError("仅支持 UTF-8 文本文件。")
+    return text
+
+
+def _workspace_read(target: str | int, start_line: int, limit: int) -> str:
+    rows: list[str] = []
+    budget = _OUTPUT_LIMIT - len(_TRUNCATED_OUTPUT.encode("utf-8"))
+    with open(target, "rb") as stream:
+        remaining_scan = _READ_SCAN_LIMIT
+        for number in range(1, start_line):
+            line = stream.readline(remaining_scan + 1)
+            if not line:
+                return ""
+            remaining_scan -= len(line)
+            if remaining_scan < 0:
+                raise ValueError("起始行超出可读取的文件前 8 MiB。")
+            _decode_text_line(line.rstrip(b"\r\n"), number)
+        for number in range(start_line, start_line + limit):
+            prefix = f"{number:>5} | "
+            line_budget = max(0, budget - len(prefix) - 1)
+            raw = stream.readline(line_budget + 3)  # Account for CRLF plus one lookahead byte.
+            if not raw:
+                break
+            line = raw.rstrip(b"\r\n")
+            clipped = len(line) > line_budget or budget < len(prefix) + 1
+            content = _decode_text_line(line[:line_budget], number, partial=clipped)
+            if budget >= len(prefix) + 1:
+                row = prefix + content + "\n"
+                rows.append(row)
+                budget -= len(row.encode("utf-8"))
+            if clipped:
+                rows.append(_TRUNCATED_OUTPUT)
+                break
+    return "".join(rows)
+
+
 def run_workspace_helper(args: list[str]) -> int:
     """Execute exactly one of the fixed inspection operations in the isolated child."""
-    if len(args) != 3 or args[0] != _HELPER_FLAG or args[1] not in _COMMANDS:
+    if len(args) not in (3, 4) or args[0] != _HELPER_FLAG or args[1] not in _COMMANDS:
         return 2
-    _, command, raw_target = args
+    _, command, raw_target, *options = args
+    if bool(options) != (command in ("find", "read")):
+        return 2
     if command == "pwd":
         _helper_write(raw_target + "\n")
         return 0
     try:
         target = raw_target if os.name == "nt" else int(raw_target)
+        if command == "find":
+            _helper_write(_workspace_find(target, *json.loads(options[0])))
+            return 0
+        if command == "read":
+            _helper_write(_workspace_read(target, *json.loads(options[0])))
+            return 0
         with os.scandir(target) as entries:
             names = [entry.name for entry in islice(entries, 65)]
-    except (OSError, ValueError):
-        _helper_write("无法列出此目录。\n", error=True)
+    except UnicodeError:
+        _helper_write("仅支持 UTF-8 文本文件。\n", error=True)
+        return 1
+    except ValueError as exc:
+        message = str(exc) if command == "read" else "无法列出此目录。"
+        _helper_write(message + "\n", error=True)
+        return 1
+    except OSError:
+        message = "无法读取此文件。" if command == "read" else "无法列出此目录。"
+        _helper_write(message + "\n", error=True)
         return 1
     visible = [name if name.isprintable() else name.encode("unicode_escape").decode()
                for name in sorted(names[:64], key=str.casefold)]
@@ -66,17 +270,8 @@ def run_workspace_helper(args: list[str]) -> int:
     return 0
 
 
-if __name__ == "__main__":
-    # The interpreter child uses -I -S and only the standard-library entry point above.
-    raise SystemExit(run_workspace_helper(sys.argv[1:]))
-
-
-from pydantic import BaseModel, ConfigDict, Field, StrictBool, StrictFloat, StrictInt, StrictStr, model_validator
-
-
 _APPROVAL_TTL = 120
 _COMMAND_TIMEOUT = 30
-_OUTPUT_LIMIT = 8192
 _MAX_CODE = 4096
 
 
@@ -96,41 +291,30 @@ def _directory_identity(info: os.stat_result) -> tuple[int, int]:
 
 
 @contextmanager
-def _directory_chain(path: Path) -> Iterator[tuple[dict[Path, tuple[int, int]], int | None]]:
+def _directory_chain(
+    path: Path, *, pin: bool = False,
+) -> Iterator[tuple[dict[Path, tuple[int, int]], int | None, Path | None]]:
     """Walk and pin each component without following links, including Windows junctions."""
     parts = (*reversed(path.parents), path)
     identities: dict[Path, tuple[int, int]] = {}
     with ExitStack() as stack:
         if os.name == "nt":
-            # Hold read-share-only handles while inspecting: no parent can be renamed or
-            # replaced by a reparse point between authorization and the child process.
+            # Inspections that traverse or read children need data access on every held
+            # directory handle; metadata-only opens do not enforce rename sharing.
             import ctypes
             from ctypes import wintypes
 
-            kernel = ctypes.WinDLL("kernel32", use_last_error=True)
-            open_directory = kernel.CreateFileW
-            open_directory.argtypes = [
-                wintypes.LPCWSTR, wintypes.DWORD, wintypes.DWORD, ctypes.c_void_p,
-                wintypes.DWORD, wintypes.DWORD, wintypes.HANDLE,
-            ]
-            open_directory.restype = wintypes.HANDLE
-            close_directory = kernel.CloseHandle
-            close_directory.argtypes = [wintypes.HANDLE]
-            drive_type = kernel.GetDriveTypeW
+            drive_type = ctypes.WinDLL("kernel32").GetDriveTypeW
             drive_type.argtypes = [wintypes.LPCWSTR]
             if drive_type(path.anchor) not in (2, 3, 5, 6):
                 raise ValueError("请选择本机磁盘上的目录，不能使用网络驱动器。")
             for part in parts:
-                # FILE_SHARE_READ, OPEN_EXISTING, BACKUP_SEMANTICS | OPEN_REPARSE_POINT.
-                handle = open_directory(str(part), 0, 1, None, 3, 0x02200000, None)
-                if handle == ctypes.c_void_p(-1).value:
-                    raise ctypes.WinError(ctypes.get_last_error())
-                stack.callback(close_directory, handle)
+                handle = stack.enter_context(_windows_path_handle(part, _WIN_LIST_DIR if pin else 0))
                 info = part.lstat()
-                if not stat.S_ISDIR(info.st_mode) or info.st_file_attributes & stat.FILE_ATTRIBUTE_REPARSE_POINT:
+                if not stat.S_ISDIR(info.st_mode) or _is_windows_reparse(info):
                     raise ValueError("课程目录不能经过符号链接、挂载点或目录联接。")
                 identities[part] = _directory_identity(info)
-            yield identities, None
+            yield identities, None, _windows_final_path(handle) if pin else None
         else:
             descriptor = None
             for part in parts:
@@ -139,7 +323,7 @@ def _directory_chain(path: Path) -> Iterator[tuple[dict[Path, tuple[int, int]], 
                 stack.callback(os.close, descriptor)
                 identities[part] = _directory_identity(os.fstat(descriptor))
             # The child lists this exact directory, even if its pathname is replaced.
-            yield identities, descriptor
+            yield identities, descriptor, None
 
 
 def _has_windows_alias(parts: tuple[str, ...]) -> bool:
@@ -152,10 +336,73 @@ def _has_windows_alias(parts: tuple[str, ...]) -> bool:
     )
 
 
+if __name__ == "__main__":
+    # The interpreter child uses -I -S and only the standard-library entry point above.
+    raise SystemExit(run_workspace_helper(sys.argv[1:]))
+
+
+from pydantic import BaseModel, ConfigDict, Field, StrictBool, StrictFloat, StrictInt, StrictStr, model_validator
+
+from ..grounding.document_store import SensitivePathError, SensitivePathGuard
+
+
 @dataclass(frozen=True)
 class WorkspaceBinding:
     path: Path
     identity: tuple[int, int]
+
+
+def _check_sensitive(path: Path, resolved: Path | None = None) -> None:
+    if resolved is None:
+        try:
+            resolved = SensitivePathGuard.check_path(path)
+        except SensitivePathError as exc:
+            raise SandboxPermissionError("禁止访问密钥或凭据路径。") from exc
+    if any(
+        _sensitive_path(candidate, SensitivePathGuard._BLOCKED_NAMES, SensitivePathGuard._BLOCKED_SUBSTRINGS)
+        for candidate in (path, resolved)
+    ):
+        raise SandboxPermissionError("禁止访问密钥或凭据路径。")
+
+
+@contextmanager
+def _workspace_file(path: Path, parent: int | None) -> Iterator[tuple[tuple[int, int], int | None]]:
+    def check(info: os.stat_result) -> None:
+        if not stat.S_ISREG(info.st_mode) or _is_windows_reparse(info) or info.st_nlink != 1:
+            raise SandboxPermissionError("只允许读取绑定目录内的常规文件，不能读取链接。")
+
+    if parent is None:
+        # Hold the file open without write/delete sharing while the child reads its exact name.
+        with _windows_path_handle(path, 0x80000000) as handle:  # GENERIC_READ
+            info = path.lstat()
+            check(info)
+            _check_sensitive(path, _windows_final_path(handle))
+            yield _directory_identity(info), None
+    else:
+        check(os.stat(path.name, dir_fd=parent, follow_symlinks=False))
+        descriptor = os.open(path.name, os.O_RDONLY | os.O_NOFOLLOW | os.O_NONBLOCK, dir_fd=parent)
+        try:
+            info = os.fstat(descriptor)
+            check(info)
+            _check_sensitive(path)
+            yield _directory_identity(info), descriptor
+        finally:
+            os.close(descriptor)
+
+
+@dataclass(frozen=True)
+class FindInspection:
+    pattern: str
+    max_results: int
+
+
+@dataclass(frozen=True)
+class ReadInspection:
+    path: Path
+    rel_path: str
+    identity: tuple[int, int]
+    start_line: int
+    limit: int
 
 
 @dataclass(frozen=True)
@@ -165,6 +412,7 @@ class PendingCommand:
     cwd: Path
     identity: tuple[int, int]
     deadline: float
+    inspection: FindInspection | ReadInspection | None
 
 
 @dataclass(frozen=True)
@@ -200,7 +448,7 @@ class WorkspaceSandbox:
         ):
             raise ValueError("请输入本机目录的完整绝对路径。")
         try:
-            with _directory_chain(path) as (identities, _):
+            with _directory_chain(path) as (identities, _, _):
                 binding = WorkspaceBinding(path, identities[path])
         except OSError as exc:
             raise ValueError("无法打开此本机目录。") from exc
@@ -226,44 +474,107 @@ class WorkspaceSandbox:
 
     @staticmethod
     def _preview(token: str, item: PendingCommand, now: float) -> dict[str, str | int]:
-        return {
+        preview = {
             "request_id": item.request_id, "approval_token": token, "command": item.command,
             "cwd": str(item.cwd), "risk": "read_only", "expires_in": math.ceil(item.deadline - now),
         }
+        inspection = item.inspection
+        if isinstance(inspection, FindInspection):
+            pattern = json.dumps(inspection.pattern, ensure_ascii=False)
+            preview.update(
+                command=f"find（文件名模式 {pattern}；最多 {inspection.max_results} 项）",
+                operation=item.command, pattern=inspection.pattern, max_results=inspection.max_results,
+            )
+        elif isinstance(inspection, ReadInspection):
+            shown_path = inspection.path.as_posix()
+            filename = json.dumps(shown_path, ensure_ascii=not shown_path.isprintable())
+            last_line = inspection.start_line + inspection.limit - 1
+            preview.update(
+                command=f"read {filename}（第 {inspection.start_line}–{last_line} 行；最多 8 KiB）",
+                operation=item.command, rel_path=inspection.rel_path, start_line=inspection.start_line,
+                limit=inspection.limit,
+            )
+        return preview
 
     def pending(self, session_id: str) -> list[dict[str, str | int]]:
         now = monotonic()
         with self._lock:
             return [self._preview(token, item, now) for token, item in self._live_pending(session_id, now).items()]
 
-    def request_command(self, session_id: str, command: str, cwd: str = ".") -> dict[str, str | int]:
+    @staticmethod
+    def _relative_path(raw_path: str, *, file: bool = False) -> Path:
+        if not isinstance(raw_path, str) or not raw_path or len(raw_path) > 1024 or "\0" in raw_path:
+            raise SandboxPermissionError("请使用已绑定目录内的相对路径。")
+        path = Path(raw_path)
+        if path.anchor or ".." in path.parts or _has_windows_alias(path.parts) or (file and not path.name):
+            raise SandboxPermissionError("请使用已绑定目录内的相对路径。")
+        return path
+
+    def request_command(
+        self, session_id: str, command: str, cwd: str = ".", *, pattern: str | None = None,
+        max_results: int | None = None, rel_path: str | None = None, start_line: int | None = None,
+        limit: int | None = None,
+    ) -> dict[str, str | int]:
         command = command.strip()
         if command not in _COMMANDS:
-            raise ValueError("本机实验只允许 pwd 或 ls，不接受参数或组合命令。")
-        relative = Path(cwd)
+            raise ValueError("本机实验只允许 pwd、ls、find 或 read，不接受组合命令。")
+        if command != "find" and (pattern is not None or max_results is not None):
+            raise ValueError("只有 find 接受文件名模式与结果数量。")
+        if command != "read" and (rel_path is not None or start_line is not None or limit is not None):
+            raise ValueError("只有 read 接受文件相对路径与行范围。")
+        relative = self._relative_path("." if cwd == "" and command in ("pwd", "ls") else cwd)
+        inspection: FindInspection | ReadInspection | None = None
+        requested_file: Path | None = None
+        if command == "find":
+            pattern = "*" if pattern is None else pattern
+            max_results = 40 if max_results is None else max_results
+            if not isinstance(pattern, str) or not pattern.isprintable() or len(pattern) > 255 or any(
+                char in pattern for char in ("/", "\\")
+            ):
+                raise ValueError("find 仅接受文件名通配模式，目录请填在 cwd。")
+            if type(max_results) is not int or not 1 <= max_results <= 64:
+                raise ValueError("find 最多返回 64 项，项数须为正整数。")
+            inspection = FindInspection(pattern, max_results)
+        elif command == "read":
+            if rel_path is None:
+                raise ValueError("read 需要文件相对路径 rel_path。")
+            requested_file = relative / self._relative_path(rel_path, file=True)
+            relative = requested_file.parent
+            start_line = 1 if start_line is None else start_line
+            limit = 120 if limit is None else limit
+            if type(start_line) is not int or not 1 <= start_line <= _READ_SCAN_LIMIT + 1 or (
+                type(limit) is not int or not 1 <= limit <= 150
+            ):
+                raise ValueError("read 的起始行从 1 开始，最多读取 150 行。")
+
         with self._lock:
             binding = self._workspaces.get(session_id)
             if not binding:
                 raise SandboxPermissionError("请先为本课绑定本机目录。")
             target = binding.path / relative
-            if (
-                relative.anchor or ".." in relative.parts or "\0" in cwd
-                or _has_windows_alias(relative.parts) or not target.is_relative_to(binding.path)
-            ):
-                raise SandboxPermissionError("工作目录必须位于已绑定目录内，并使用相对路径。")
             try:
-                with _directory_chain(target) as (identities, _):
+                with _directory_chain(target, pin=command in ("find", "read")) as (identities, descriptor, resolved):
                     if identities[binding.path] != binding.identity:
                         raise SandboxPermissionError("绑定的目录已更换，请重新绑定。")
                     identity = identities[target]
+                    if requested_file is not None:
+                        path = binding.path / requested_file
+                        with _workspace_file(path, descriptor) as (file_identity, _):
+                            inspection = ReadInspection(path, requested_file.as_posix(), file_identity, start_line, limit)
+                    elif command == "find":
+                        _check_sensitive(target, resolved)
+                        if any(part.lower() in _FIND_SKIP for part in (resolved or target).parts):
+                            raise SandboxPermissionError("find 不检索版本库、依赖或虚拟环境目录。")
+            except SandboxPermissionError:
+                raise
             except (OSError, ValueError) as exc:
-                raise SandboxPermissionError("无法在绑定目录内打开此工作目录。") from exc
+                raise SandboxPermissionError("无法在绑定目录内打开此工作目录或文件。") from exc
             now = monotonic()
             pending = self._live_pending(session_id, now)
             if len(pending) >= 4:
                 raise ValueError("请先处理已有的本机命令审批。")
             token = secrets.token_urlsafe(32)
-            item = PendingCommand(secrets.token_urlsafe(12), command, target, identity, now + _APPROVAL_TTL)
+            item = PendingCommand(secrets.token_urlsafe(12), command, target, identity, now + _APPROVAL_TTL, inspection)
             pending[token] = item
             self._pending[session_id] = pending
             return self._preview(token, item, now)
@@ -293,12 +604,22 @@ class WorkspaceSandbox:
             raise ValueError("只有 ls 支持列表项目预测。")
         # The displayed absolute path is bound to the same directory before and after approval.
         try:
-            with _directory_chain(item.cwd) as (identities, descriptor):
+            with _directory_chain(item.cwd, pin=item.inspection is not None) as (identities, descriptor, resolved):
                 if identities[binding.path] != binding.identity or identities[item.cwd] != item.identity:
                     raise SandboxPermissionError("获批的目录已更换，请重新申请。")
-                result = self._run(item, descriptor)
-        except OSError as exc:
-            raise SandboxPermissionError("获批目录已无法访问，命令未执行。") from exc
+                if isinstance(item.inspection, ReadInspection):
+                    with _workspace_file(item.inspection.path, descriptor) as (identity, file_descriptor):
+                        if identity != item.inspection.identity:
+                            raise SandboxPermissionError("获批的文件已更换，请重新申请。")
+                        result = self._run(item, file_descriptor)
+                else:
+                    if isinstance(item.inspection, FindInspection):
+                        _check_sensitive(item.cwd, resolved)
+                    result = self._run(item, descriptor)
+        except SandboxPermissionError:
+            raise
+        except (OSError, ValueError) as exc:
+            raise SandboxPermissionError("获批目录或文件已无法访问，命令未执行。") from exc
         receipt_id = None
         if prediction and result["returncode"] == 0:
             now = monotonic()
@@ -335,11 +656,20 @@ class WorkspaceSandbox:
             args.extend(("-I", "-S", str(Path(__file__).resolve())))
         args.extend((_HELPER_FLAG, item.command))
         inherited: tuple[int, ...] = ()
-        if item.command == "ls" and descriptor is not None:
+        inspection = item.inspection
+        target = inspection.path if isinstance(inspection, ReadInspection) else item.cwd
+        if item.command != "pwd" and descriptor is not None:
             args.append(str(descriptor))
             inherited = (descriptor,)
         else:
-            args.append(str(item.cwd))
+            args.append(str(target))
+        if isinstance(inspection, FindInspection):
+            pattern = inspection.pattern.lower() if os.name == "nt" else inspection.pattern
+            args.append(json.dumps((
+                pattern, inspection.max_results, SensitivePathGuard._BLOCKED_NAMES, SensitivePathGuard._BLOCKED_SUBSTRINGS,
+            )))
+        elif isinstance(inspection, ReadInspection):
+            args.append(json.dumps((inspection.start_line, inspection.limit)))
         try:
             result = subprocess.run(
                 args, cwd=executable.resolve().parent, env=env,

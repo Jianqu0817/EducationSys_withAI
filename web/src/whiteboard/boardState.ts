@@ -1,5 +1,6 @@
 export type BoardKind =
   | "markdown_math"
+  | "markdown_doc"
   | "comparison_table"
   | "mermaid_diagram"
   | "svg_figure"
@@ -44,7 +45,7 @@ export function conceptGraphKey(block: BoardBlock): number {
 }
 
 const kinds = new Set<BoardKind>([
-  "markdown_math", "comparison_table", "mermaid_diagram", "svg_figure",
+  "markdown_math", "markdown_doc", "comparison_table", "mermaid_diagram", "svg_figure",
   "chart_spec", "concept_graph", "code_block", "code_sandbox", "pdf_figure",
 ]);
 

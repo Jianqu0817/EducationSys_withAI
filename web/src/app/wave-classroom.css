@@ -19,7 +19,90 @@
 .lesson-adjustments ul {padding-left:var(--space-4);list-style:disc}
 .summary-panel {padding:var(--space-5);background:var(--color-surface);color:var(--color-ink);border:var(--line-thin) solid var(--color-border);border-radius:var(--radius-paper)}
 .summary-history {margin-top:var(--space-4)}
-.galgame-stage__frame > .lesson-actions {background:var(--color-surface);color:var(--color-ink);padding:var(--space-2) var(--space-3);border:1px solid var(--color-border);border-radius:var(--radius-md)}
-.galgame-stage__frame > .lesson-actions small {max-width:48ch;display:block}
+.lesson-options__body, .lesson-options__guide {display:grid;gap:var(--space-4);min-width:0}
+.lesson-options__guide {gap:var(--space-2)}
+.lesson-options__guide h3 {font-weight:650}
+.lesson-options .lesson-actions {margin:0}
+.lesson-options .lesson-actions > :first-child {flex-basis:100%}
+.lesson-options .lesson-actions > .button {margin-inline-start:0}
+.lesson-options .lesson-actions small {display:block;margin-top:var(--space-1)}
+.lesson-options .lesson-adjustments, .learning-contract.interaction-card {overflow-wrap:anywhere}
+.learning-contract.interaction-card > p:not(.form-error) {white-space:pre-wrap}
+.contract-response {display:grid;gap:var(--space-2);margin-top:var(--space-2)}
+.contract-response label {display:grid;gap:var(--space-1)}
+.contract-response textarea {width:100%;resize:vertical}
+.contract-response .button {justify-self:end}
+@media (max-width:540px) {
+  .lesson-options-trigger span {display:none}
+}
 .study-settings-tabs {flex-wrap:wrap}
 @media (max-width:520px){.lesson-actions>.button{margin-left:0}.summary-panel{padding:var(--space-3)}}
+
+/* The stage and workbench show the same live tool step without moving the conversation. */
+.galgame-tool-progress { margin-block-end: var(--space-2); }
+.studio-tool-progress, .studio-continue, .galgame-dialog__actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+.studio-continue { padding-block-start: var(--space-2); }
+.classroom-tool-progress {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  padding: var(--space-1) var(--space-2);
+  border-radius: var(--radius-md);
+  background: var(--color-accent-soft);
+  color: var(--color-accent-ink);
+  font-size: var(--text-ui-sm);
+  line-height: 1.35;
+}
+.classroom-tool-progress::before {
+  content: "";
+  width: calc(var(--space-1) * 1.5);
+  height: calc(var(--space-1) * 1.5);
+  border-radius: 50%;
+  background: currentColor;
+  flex: none;
+}
+.classroom-tool-progress[data-status="done"] { background: var(--color-canvas); color: var(--color-ink-soft); }
+.classroom-tool-progress[data-status="error"] { background: var(--color-canvas); color: var(--color-danger); }
+.galgame-dialog__actions { justify-content: flex-end; gap: var(--space-1); }
+.galgame-dialog__controls .galgame-dialog__continue {
+  background: var(--button-fill);
+  color: var(--button-label);
+}
+.galgame-dialog__controls .galgame-dialog__continue:hover:not(:disabled) {
+  background: var(--color-ink);
+  color: var(--color-surface);
+}
+.galgame-dialog__continue kbd { color: inherit; opacity: .82; }
+@media (max-width: 540px) {
+  .galgame-dialog__controls { flex-wrap: wrap; }
+  .galgame-dialog__actions { margin-inline-start: auto; }
+}
+
+.classroom-rich-text { min-width: 0; overflow-wrap: anywhere; }
+.classroom-rich-text table {
+  display: block;
+  width: fit-content;
+  max-width: 100%;
+  overflow-x: auto;
+  border-collapse: collapse;
+  font-size: .92em;
+}
+.classroom-rich-text :is(th, td) {
+  padding: var(--space-1) var(--space-2);
+  text-align: start;
+  border: var(--line-thin) solid var(--board-rule, var(--color-border));
+}
+.classroom-rich-text th { background: var(--board-band, var(--color-canvas)); }
+.classroom-rich-text pre, .classroom-rich-text .katex-display { overflow-x: auto; }
+.classroom-rich-text .katex-display { padding-block: var(--space-1); }
+.log-entry .transcript-markdown p { white-space: normal; }
+.transcript-markdown blockquote {
+  border-inline-start: var(--line-thin) solid var(--color-border);
+  padding-inline-start: var(--space-2);
+  color: var(--color-ink-soft);
+}

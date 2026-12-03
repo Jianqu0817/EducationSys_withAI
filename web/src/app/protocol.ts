@@ -3,6 +3,8 @@ export type Pointer = {target_id: string; style: 'pointer_stick' | 'chalk_circle
 export type Directive = {emotion: string; pose: string; pointer?: Pointer | null; beat_index?: number; recommended_layout?: Layout | null}
 export type Source = {doc_id:string; title?:string; quote:string; anchor_id:string; page?:number; tier?:string; source_url?:string}
 export type Section = {stage_title:string; stage_index:number; total_stages:number}
+export type ToolProgress = {tool_name:string; status:'running'|'done'|'error'; label:string; round_index:number}
+export type ToolStatus = {toolName:string; status:ToolProgress['status']; label:string}
 export type Card = {card_id?:string; title:string; prompt:string; options?:string[]; card_kind?:string; hint_level?:number}
 export type Cue =
   | {type:'whiteboard_patch'; payload:Record<string, unknown>}
@@ -14,6 +16,7 @@ export type Cue =
 export type ClassroomEvent = {
   seq:number; turn_id?:string | null; session_id:string; visibility?:'user'|'internal'
 } & (Cue | {type:'command_approval_request';payload:{request_id:string;command:string;cwd:string;risk:'read_only';expires_in:number}}
+    | {type:'tool_progress';payload:ToolProgress}
     | {type:'text_message_content';payload:{message_id:string; delta:string}}
     | {type:'text_message_start'|'text_message_end'|'run_started'|'run_finished';payload:{message_id?:string; role?:"assistant"|"user"}}
     | {type:'run_error';payload:{error:string}})
@@ -30,6 +33,7 @@ export type LiveSession = {
   active_problem_id?:string|null;active_turn_id?:string|null;current_stage_id?:string;current_stage_index?:number;turn_count:number;updated_at:string
 }
 export type LearnerBlueprint = {
+  lesson_index?:number
   stages:{stage_id:string;title:string;objective:string;exit_criteria:string}[]
   adaptation_diff:string[]
 }
@@ -55,6 +59,7 @@ export type IntakeDecision = {ready:boolean;needs_web_research:boolean;goal:stri
 export type GroundingUpload = {doc_id:string;title:string;chunk_count:number}
 export type IntakeView = {
   id:string;title:string;phase:'intake'|'ready'|'lesson'
+  preparation?:'researching'|'compiling'|null
   messages:{role:'user'|'assistant'|'system';content:string;speaker?:string}[]
   source_doc_ids:string[];attached_materials:GroundingUpload[];decision:IntakeDecision
 }

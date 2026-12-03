@@ -17,8 +17,11 @@ def main() -> None:
     repo = Path(__file__).resolve().parents[1]
     web_dist = repo / "web" / "dist"
     web_assets = repo / "web" / "public" / "assets"
+    icon_path = repo / "art" / "icons" / "xiaoz.ico"
     if not (web_dist / "index.html").is_file() or not web_assets.is_dir():
         raise SystemExit("Frontend build or assets missing. Run npm --prefix web run build first.")
+    if not icon_path.is_file():
+        raise SystemExit(f"App icon missing: {icon_path}")
     project_python = repo / ".venv" / "Scripts" / "python.exe"
     stage = Path(mkdtemp(prefix="learnharness-glm-release-"))
     build_env = stage / "venv"
@@ -55,6 +58,7 @@ def main() -> None:
             "--noconfirm",
             "--onefile",
             "--name", "GLM-5.3-Flash",
+            "--icon", str(icon_path),
             # Keep stdin/stdout for CLI commands without showing a private GUI console.
             "--hide-console", "hide-early",
             "--paths", str(repo),
@@ -65,6 +69,7 @@ def main() -> None:
             "--collect-submodules", "uvicorn",
             "--collect-all", "pypdfium2_raw",
             "--collect-data", "pypdfium2",
+            "--add-data", f"{icon_path}:art/icons",
             "--add-data", f"{repo / 'skills'}:skills",
             "--add-data", f"{repo / 'knowledge-base'}:knowledge-base",
             "--add-data", f"{web_dist}:web/dist",

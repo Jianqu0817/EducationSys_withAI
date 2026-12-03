@@ -28,6 +28,7 @@ UIEventType = Literal[
     "source_highlight",
     "whiteboard_patch",
     "command_approval_request",
+    "tool_progress",
     "interaction_card",
     "evidence_logged",
     "memory_updated",
@@ -89,7 +90,7 @@ class BoardBlock(TypedDict):
 
     element_id: Annotated[str, Field(min_length=1)]
     kind: Literal["markdown_math", "comparison_table", "mermaid_diagram", "svg_figure",
-                  "chart_spec", "concept_graph", "code_block", "code_sandbox", "pdf_figure"]
+                  "chart_spec", "concept_graph", "code_block", "code_sandbox", "pdf_figure", "markdown_doc"]
     title: NotRequired[Annotated[str, Field(default="")]]
     data: Annotated[dict[str, Any], Field(description=(
         "markdown_math: {markdown, latex?, caption?}; comparison_table: {columns, rows}; "
@@ -98,10 +99,18 @@ class BoardBlock(TypedDict):
         "bar/line use labels and numeric values, scatter uses series[].points: [{x, y}] with numeric x and y. "
         "Optional axis titles: x_label, y_label. "
         "concept_graph: {nodes, edges}; code_block: {code, language}. "
+        "markdown_doc: {markdown, subtitle?, collapsible?, default_expanded?}; "
         "code_sandbox: {session_id, instructions, starter_code, function_name, assertions}; "
         "pdf_figure: {image_url, doc_id, page, bbox, caption}; page is one-based and bbox is "
         "[x0, y0, x1, y1] normalized from the page’s top-left."
     ))]
+
+
+class MarkdownDocData(BaseModel):
+    markdown: str = Field(min_length=1)
+    subtitle: str | None = None
+    collapsible: bool | None = None
+    default_expanded: bool | None = None
 
 
 class WhiteboardPatchPayload(BaseModel):
@@ -143,6 +152,13 @@ class CommandApprovalPayload(BaseModel):
     cwd: str
     risk: Literal["read_only"]
     expires_in: int
+
+
+class ToolProgressPayload(BaseModel):
+    tool_name: str
+    status: Literal["running", "done", "error"]
+    label: str
+    round_index: int = Field(default=1, ge=1)
 
 
 class InteractionCardPayload(BaseModel):
@@ -191,6 +207,7 @@ class UIEvent(BaseModel):
             ("whiteboard_patch", WhiteboardPatchPayload),
             ("stage_directive", StageDirectivePayload),
             ("command_approval_request", CommandApprovalPayload),
+            ("tool_progress", ToolProgressPayload),
         ):
             payload_schema = payload_type.model_json_schema(**kwargs)
             schema.setdefault("$defs", {}).update(payload_schema.pop("$defs", {}))

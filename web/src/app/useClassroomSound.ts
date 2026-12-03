@@ -2,7 +2,7 @@ import {useCallback, useEffect, useRef, useState, useSyncExternalStore} from 're
 import type {DashboardSettings} from '../dashboard/SettingsDialog'
 import {audioEngine} from '../multimodal/audioEngine'
 import {classroomSfx} from '../multimodal/classroomSfx'
-import {createSpeechInput} from '../multimodal/speechInput'
+import {createSpeechInput, windowsVoiceTyping} from '../multimodal/speechInput'
 import {useClassroomStore} from './classroomStore'
 
 export function useDictation(context: string | null, append: (text: string) => void, warn: (text: string) => void) {
@@ -12,7 +12,7 @@ export function useDictation(context: string | null, append: (text: string) => v
   const appendText = useRef(append)
   appendText.current = append
   useEffect(() => {
-    if (!context) {setListening(false); setSupported(false); return}
+    if (!context || windowsVoiceTyping) {setListening(false); setSupported(false); return}
     let active = true
     const input = createSpeechInput({
       onTranscript: text => {if (active && text.trim()) appendText.current(text.trim())},

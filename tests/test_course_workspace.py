@@ -60,11 +60,13 @@ async def test_open_resume_and_prepare_only_after_confirmation(tmp_path, monkeyp
     compile_session = desk.runtime.create_session
     received = []
     async def capture_plan(**kwargs):
+        assert desk.view(cid)["preparation"] == "compiling"
         received.append(kwargs)
         return await compile_session(**kwargs)
     monkeypatch.setattr(desk.runtime, "create_session", capture_plan)
     assert await desk.prepare(cid) == cid
     assert await desk.prepare(cid) == cid
+    assert desk.view(cid)["preparation"] is None
     assert len(received) == 1
     assert "还不会解特征方程" in received[0]["intake_brief"]
     assert received[0]["source_doc_ids"]

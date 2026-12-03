@@ -15,7 +15,9 @@ class AnthropicProvider(LLMProvider):
 
     provider_name = "anthropic"
 
-    def __init__(self, *, api_key: str, max_tokens: int = 2048, base_url: str | None = None) -> None:
+    def __init__(self, *, api_key: str, max_tokens: int = 2048, base_url: str | None = None,
+                 blueprint_effort: str | None = None) -> None:
+        self.blueprint_effort = blueprint_effort
         self.max_tokens = max_tokens
         self._client = AsyncAnthropic(api_key=api_key, base_url=base_url)
 
@@ -74,6 +76,8 @@ class AnthropicProvider(LLMProvider):
             "extra_body": {"temperature": temperature},
             "messages": anth_msgs,
         }
+        if self.blueprint_effort:
+            kwargs["output_config"] = {"effort": self.blueprint_effort}
         if system_parts:
             kwargs["system"] = "\n\n".join(system_parts)
         if tools:
@@ -117,4 +121,4 @@ class AnthropicProvider(LLMProvider):
                     prompt_tokens=getattr(usage, "input_tokens", 0) or 0,
                     completion_tokens=getattr(usage, "output_tokens", 0) or 0,
                 )
-        yield StreamDelta(done=True)
+        yield StreamDelta(done=True, stop_reason=final.stop_reason)

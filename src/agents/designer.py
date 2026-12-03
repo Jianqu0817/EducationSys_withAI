@@ -8,6 +8,8 @@ import uuid
 from collections.abc import Callable, Mapping, Sequence
 from pathlib import Path
 
+from pydantic import ValidationError
+
 from ..harness.kb_loader import PedagogyKBLoader
 from ..harness.models.assessment_report import AssessmentReport
 from ..harness.models.learner_state import KnowledgeConceptState, LearnerState, utc_now
@@ -25,6 +27,28 @@ from ..harness.models.lesson_blueprint import (
 from ..harness.projection import format_learner_memory_compact
 from ..harness.providers.base import LLMProvider, LLMResult, ModelSlot, ProviderMessage
 from ._prompts import load_skill_prompt
+
+
+def _blueprint_failure(result: LLMResult, error: ValueError | BlueprintCompilationError) -> tuple[str, str]:
+    if result.stop_reason in {"length", "max_tokens"}:
+        return "蓝图输出达到模型长度上限", (
+            "上一轮达到模型输出上限。按要求允许的最小规模编排本节阶段与卡片，"
+            "保留必要的检验和课程范围，给完整 JSON 留出输出空间。"
+        )
+    if not result.content.strip():
+        message = "模型未返回课程蓝图正文"
+        return message, f"上一轮{message}。"
+    if isinstance(error, json.JSONDecodeError):
+        message = "模型未返回完整、可读取的课程蓝图"
+        return message, f"上一轮{message}。"
+    if isinstance(error, BlueprintCompilationError):
+        return "课程计划未能通过校验", "请修正 course_plan 的 plan_mode、rationale 及 milestones，与本节蓝图一致。"
+    if isinstance(error, ValidationError):
+        fields = "、".join(
+            ".".join(map(str, item["loc"])) for item in error.errors(include_input=False, include_url=False)[:4]
+        )
+        return "模型生成的蓝图未达到课程结构要求", f"上一轮蓝图的字段校验失败：{fields}。"
+    return "模型生成的蓝图未达到课程结构要求", str(error)
 
 
 def _extract_json_block(text: str) -> dict:
@@ -195,6 +219,11 @@ class DesignerAgent:
                 "不要编造没有提供或不可读取的材料内容。"
                 "明确写出各阶段任务目标、退出条件及学习契约的检验方式，不输出课前访谈或通用模板。"
             )
+        messages[0].content += (
+            "\n\n## 编译输出\n"
+            "只选直接服务本节目标的范式、阶段和卡片，无需逐条推演规则或比较备选方案。"
+            "直接以 { 开始，只输出一个完整、紧凑的蓝图 JSON 对象，不输出分析、代码围栏或前后说明。"
+        )
         course_concepts = {review.concept_id for review in due_reviews}
         if previous_report is not None:
             course_concepts.update(update.concept_id for update in previous_report.proposed_mastery_updates)
@@ -233,50 +262,74 @@ class DesignerAgent:
                 ),
             )
         )
-        result = await provider.complete(
-            messages=messages,
-            model=model_name,
-            slot=ModelSlot.STRONG,
-            temperature=0.2,
-        )
-        if on_result is not None:
-            on_result(result)
-        plan_draft = None
-        try:
-            raw = _extract_json_block(result.content)
-            if not isinstance(raw, dict) or not raw.get("stages"):
-                raise ValueError("Blueprint must contain lesson stages")
-            contract = raw.get("contract")
-            if intake_brief and (
-                not isinstance(contract, dict)
-                or not isinstance(contract.get("verification_rule"), str)
-                or not contract["verification_rule"].strip()
-            ):
-                raise ValueError("Intake blueprint is missing its verification rule")
-            if intake_brief or lesson_index > 1:
-                raw["blueprint_id"] = f"bp_{uuid.uuid4().hex}"
-            elif not raw.get("blueprint_id"):
-                raw["blueprint_id"] = f"bp_{uuid.uuid4().hex[:8]}"
-            raw["topic"] = topic
-            raw["scenario"] = scenario
-            raw["control_mode"] = control_mode
-            raw["source_doc_ids"] = source_doc_ids or []
-            raw["plan_id"] = plan_id
-            raw["lesson_index"] = lesson_index
-            if isinstance(contract, dict):
-                contract["target_depth"] = target_depth
-                contract["practice_preference"] = preference
+        is_followup = lesson_index > 1 or previous_report is not None
+        requires_compiled_blueprint = bool(intake_brief) or is_followup
+        max_attempts = 2 if requires_compiled_blueprint else 1
+        prompt_tokens = completion_tokens = 0
+        bp = None
+        provided_plan = None
+        for attempt in range(max_attempts):
+            result = await provider.complete(
+                messages=messages,
+                model=model_name,
+                slot=ModelSlot.STRONG,
+                temperature=0.2,
+            )
+            prompt_tokens += result.prompt_tokens
+            completion_tokens += result.completion_tokens
+            if on_result is not None:
+                on_result(result)
+            try:
+                raw = _extract_json_block(result.content)
+                if not isinstance(raw, dict) or not raw.get("stages"):
+                    raise ValueError("蓝图须包含至少一个课程阶段（stages）。")
+                contract = raw.get("contract")
+                if intake_brief and (
+                    not isinstance(contract, dict)
+                    or not isinstance(contract.get("verification_rule"), str)
+                    or not contract["verification_rule"].strip()
+                ):
+                    raise ValueError("已约定课程须填写学习契约的检验方式（contract.verification_rule）。")
+                if intake_brief or lesson_index > 1:
+                    raw["blueprint_id"] = f"bp_{uuid.uuid4().hex}"
+                elif not raw.get("blueprint_id"):
+                    raw["blueprint_id"] = f"bp_{uuid.uuid4().hex[:8]}"
+                raw["topic"] = topic
+                raw["scenario"] = scenario
+                raw["control_mode"] = control_mode
+                raw["source_doc_ids"] = source_doc_ids or []
+                raw["plan_id"] = plan_id
+                raw["lesson_index"] = lesson_index
+                if isinstance(contract, dict):
+                    contract["target_depth"] = target_depth
+                    contract["practice_preference"] = preference
+                else:
+                    raw["contract"] = agreed_contract.model_dump()
+                if not is_followup:
+                    raw["adaptation_diff"] = []
+                bp = LessonBlueprint.model_validate(raw)
+                if is_followup and not bp.adaptation_diff:
+                    raise ValueError("接续课程须填写具体的课程调整（adaptation_diff）。")
+                if course_plan is None and raw.get("course_plan") is not None:
+                    provided_plan = self._provided_plan(raw["course_plan"], plan_id, learner.profile.learner_id, topic)
+            except (ValueError, BlueprintCompilationError) as exc:
+                if not requires_compiled_blueprint:
+                    if isinstance(exc, BlueprintCompilationError):
+                        raise  # Preserve the direct-create contract for an explicitly invalid plan.
+                    break
+                failure, repair_note = _blueprint_failure(result, exc)
+                if attempt + 1 == max_attempts:
+                    raise BlueprintCompilationError(f"备课未完成：{failure}。自动修复未成功，请重试。") from exc
+                # Recompile from the original brief rather than feeding partial output or reasoning back to the model.
+                repair_prompt = (
+                    f"{messages[0].content}\n\n## 修复蓝图输出\n{repair_note}"
+                    "沿用原目标、起点、材料与阶段约束，直接重新生成，只输出完整、紧凑的 JSON；"
+                    "每个目标和退出条件各写一句，不展开课内话术或设计过程。"
+                )
+                messages = [ProviderMessage(role="system", content=repair_prompt), *messages[1:]]
             else:
-                raw["contract"] = agreed_contract.model_dump()
-            if not (lesson_index > 1 or previous_report is not None):
-                raw["adaptation_diff"] = []
-            bp = LessonBlueprint.model_validate(raw)
-            if (lesson_index > 1 or previous_report is not None) and not bp.adaptation_diff:
-                raise ValueError("Next lesson lacks a concrete adaptation_diff")
-            plan_draft = raw.get("course_plan")
-        except ValueError as exc:
-            if intake_brief or lesson_index > 1 or previous_report is not None:
-                raise BlueprintCompilationError("备课没有生成可用的课程蓝图，请重试。") from exc
+                break
+        if bp is None:
             # Preserve the legacy create-session behavior for calls without a confirmed intake.
             bp = LessonBlueprint(
                 blueprint_id=f"bp_{uuid.uuid4().hex[:8]}",
@@ -333,7 +386,12 @@ class DesignerAgent:
             status="active",
         )
         if course_plan is None:
-            plan = self._initial_plan(plan_draft, plan_id, learner.profile.learner_id, topic, milestone)
+            # Older blueprint producers describe only the lesson already compiled.
+            plan = provided_plan or CoursePlan(
+                plan_id=plan_id, learner_id=learner.profile.learner_id, topic=topic,
+                plan_mode="rolling_single", rationale="先完成本节的具体目标，再根据学习表现决定下一步。",
+                milestones=[milestone],
+            )
         else:
             milestones = [
                 milestone if item.lesson_index == lesson_index else
@@ -345,19 +403,10 @@ class DesignerAgent:
             plan = course_plan.model_copy(update={
                 "milestones": milestones, "current_lesson_index": lesson_index, "updated_at": utc_now(),
             })
-        return bp, plan, result.prompt_tokens, result.completion_tokens
+        return bp, plan, prompt_tokens, completion_tokens
 
     @staticmethod
-    def _initial_plan(
-        draft: object, plan_id: str, learner_id: str, topic: str, milestone: LessonMilestone,
-    ) -> CoursePlan:
-        if draft is None:
-            # Older blueprint producers describe only the lesson already compiled.
-            return CoursePlan(
-                plan_id=plan_id, learner_id=learner_id, topic=topic,
-                plan_mode="rolling_single", rationale="先完成本节的具体目标，再根据学习表现决定下一步。",
-                milestones=[milestone],
-            )
+    def _provided_plan(draft: object, plan_id: str, learner_id: str, topic: str) -> CoursePlan:
         try:
             if not isinstance(draft, dict):
                 raise ValueError("course_plan must be an object")

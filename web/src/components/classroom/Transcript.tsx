@@ -1,4 +1,6 @@
 import {useClassroomStore} from '../../app/classroomStore'
+import {nativeWindow} from '../../app/connection'
+import {MarkdownText} from '../MarkdownText'
 
 export function Transcript({teacher, isDemo}: {teacher: string; isDemo: boolean}) {
   const log = useClassroomStore(state => state.log)
@@ -6,7 +8,9 @@ export function Transcript({teacher, isDemo}: {teacher: string; isDemo: boolean}
   return <div className="log-list" aria-label="完整对话记录">
     {log.map((message, index) => <article className="log-entry" key={message.id}>
       <header><b>{message.role === 'assistant' ? teacher : isDemo ? '示范学生' : '你'}</b><small>{index + 1}</small></header>
-      <p>{message.content}</p>
+      {message.role === 'assistant' ? <div className="message-copy classroom-rich-text transcript-markdown">
+        <MarkdownText source={message.content} links={nativeWindow ? 'desktop' : 'web'}/>
+      </div> : <p>{message.content}</p>}
     </article>)}
   </div>
 }

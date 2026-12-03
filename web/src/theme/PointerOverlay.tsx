@@ -202,16 +202,17 @@ function usePointerMotion(cue: PointerTarget | null | undefined, onStage: boolea
   return frame?.cue === cue ? frame ?? null : null;
 }
 
-export function PointerOverlay({ pointer, personaId, onStage, paper = !onStage }: {
+export function PointerOverlay({ pointer, personaId, onStage, spriteVisible = onStage, paper = !onStage }: {
   pointer?: PointerTarget | null;
   personaId: string;
   onStage: boolean;
+  spriteVisible?: boolean;
   paper?: boolean;
 }) {
   const frame = usePointerMotion(pointer, onStage);
   const theme = useCharacter(personaId)?.character.pointer_theme;
   if (!pointer) return null;
-  const showStick = !onStage || !theme?.sprite_holds_stick || pointer.style === "pointer_stick";
+  const showStick = !spriteVisible || !theme?.sprite_holds_stick || pointer.style === "pointer_stick";
   const pose = frame?.pose;
   const style = theme ? {
     "--pointer-shaft": theme.color,
