@@ -47,7 +47,7 @@ def test_settings_persist_apply_and_never_return_keys(tmp_path, monkeypatch):
     env.write_text(f"LLM_API_KEY={old_key}\nUNRELATED=preserve\n", encoding="utf-8")
     settings = HarnessSettings(lh_data_dir=str(tmp_path / "data"))
     app = create_app(settings=settings)
-    with TestClient(app, base_url="http://127.0.0.1:8000") as client:
+    with TestClient(app, base_url="http://127.0.0.1:8000", client=("127.0.0.1", 50000)) as client:
         initial = client.get("/api/settings")
         assert initial.status_code == 200
         assert initial.json()["has_llm_api_key"] is True

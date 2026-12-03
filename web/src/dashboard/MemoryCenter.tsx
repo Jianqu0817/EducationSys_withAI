@@ -20,6 +20,7 @@ const paceLabels = { gentle: '舒缓', balanced: '适中', fast: '快速' }
 function ProfileView({ profile }: { profile: LearnerMemory['profile'] }) {
   return (
     <>
+      <p className="study-muted">背景、认知风格与沟通偏好会在新建其他学科课程时自动延续，可随时编辑。</p>
       <dl className="study-meta-grid">
         <div><dt>称呼</dt><dd>{profile.display_name}</dd></div>
         <div><dt>目标深度</dt><dd>{depthLabels[profile.target_depth]}</dd></div>

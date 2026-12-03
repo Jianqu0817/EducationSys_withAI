@@ -127,8 +127,9 @@ async def test_consolidation_merges_then_supersedes_and_ranks_by_decayed_score(
     async def respond(*, messages, **kwargs):
         nonlocal calls
         assert "OUTPUT_ROLE: MEMORY_CONSOLIDATOR" in messages[0].content
-        snapshot = json.loads(messages[1].content.removeprefix("Current L4 insights: "))
-        transcript = messages[2].content
+        insights = next(m.content for m in messages if m.content.startswith("Current L4 insights: "))
+        snapshot = json.loads(insights.removeprefix("Current L4 insights: "))
+        transcript = next(m.content for m in messages if m.role == "user" and m.content.startswith("USER: "))
         expected_summary, evidence = [(original.summary, merge_quote), (merged_summary, change_quote)][calls]
         assert snapshot == [{"insight_id": original.insight_id, "summary": expected_summary}]
         assert f"USER: {evidence}" in transcript
@@ -201,9 +202,13 @@ def test_topic_recall_filters_mixed_subjects_and_respects_char_budget(tmp_path: 
         )
     store.upsert_proposition(learner_id, statement="秩等于列空间的维数", domain_tag="矩阵")
     store.upsert_proposition(learner_id, statement="元老院有长期影响", domain_tag="罗马史")
-    for summary, pinned in (("Prefer maps for 罗马史", False), ("矩阵例题有帮助", False), ("先给一个例子", True)):
+    for category, summary, pinned in (
+        ("interest_topic", "Prefer maps for 罗马史", False),
+        ("preference", "矩阵例题有帮助", False),
+        ("preference", "先给一个例子", True),
+    ):
         store.add_user_insight(
-            learner_id, category="preference", summary=summary, evidence_quote=summary, pinned=pinned,
+            learner_id, category=category, summary=summary, evidence_quote=summary, pinned=pinned,
         )
     learner = store.get_full_learner_state(learner_id)
 

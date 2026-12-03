@@ -26,7 +26,7 @@ export type PracticePreference = 'dual_track' | 'practice_session' | 'homework_p
 export type LiveSession = {
   session_id:string;learner_id:string;topic:string;persona_id?:string;scene_id?:string;source_doc_ids:string[]
   kind?:'teaching'|'practice';control_mode?:ControlMode;scenario?:Scenario
-  active_problem_id?:string|null;active_turn_id?:string|null;current_stage_id?:string;current_stage_index?:number;turn_count?:number
+  active_problem_id?:string|null;active_turn_id?:string|null;current_stage_id?:string;current_stage_index?:number;turn_count:number;updated_at:string
 }
 export type LearnerBlueprint = {
   stages:{stage_id:string;title:string;objective:string;exit_criteria:string}[]

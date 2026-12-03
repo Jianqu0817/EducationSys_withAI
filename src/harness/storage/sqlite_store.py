@@ -1114,6 +1114,48 @@ class SQLiteStore:
             rows = conn.execute("SELECT data_json FROM sessions ORDER BY updated_at DESC").fetchall()
             return [SessionState.model_validate_json(r["data_json"]) for r in rows]
 
+    def list_recent_learner_topics(
+        self, learner_id: str, *, exclude_session_id: str | None = None, limit: int = 4,
+    ) -> list[str]:
+        topics: list[str] = []
+        with self._conn() as conn:
+            rows = conn.execute(
+                """
+                SELECT topic FROM sessions
+                WHERE learner_id = ? AND session_id IS NOT ?
+                  AND COALESCE(json_extract(data_json, '$.kind'), 'teaching') != 'practice'
+                ORDER BY updated_at DESC, session_id
+                """,
+                (learner_id, exclude_session_id),
+            )
+            for row in rows:
+                if len(topics) >= limit:
+                    break
+                topic = row["topic"].strip()
+                if topic and topic not in topics:
+                    topics.append(topic)
+        return topics
+
+    def find_unconsolidated_session(
+        self, learner_id: str, *, exclude_session_id: str | None = None,
+    ) -> str | None:
+        with self._conn() as conn:
+            row = conn.execute(
+                """
+                SELECT s.session_id FROM sessions s
+                WHERE s.learner_id = ? AND s.session_id IS NOT ?
+                  AND COALESCE(json_extract(s.data_json, '$.kind'), 'teaching') != 'practice'
+                  AND NOT EXISTS (
+                      SELECT 1 FROM background_jobs j
+                      WHERE j.session_id = s.session_id AND j.job_type = 'consolidate_memory'
+                        AND j.status IN ('queued', 'running', 'completed')
+                  )
+                ORDER BY s.updated_at DESC, s.session_id LIMIT 1
+                """,
+                (learner_id, exclude_session_id),
+            ).fetchone()
+        return row["session_id"] if row else None
+
     @staticmethod
     def _write_practice_problem(conn: sqlite3.Connection, problem: PracticeProblem) -> None:
         conn.execute(

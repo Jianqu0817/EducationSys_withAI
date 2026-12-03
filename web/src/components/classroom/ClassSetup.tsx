@@ -1,7 +1,8 @@
 import {useEffect, useState} from 'react'
-import {BookOpenCheck, ChevronRight, X} from 'lucide-react'
+import {X} from 'lucide-react'
 import type {Catalog, LiveSession} from '../../app/protocol'
 import {sessions} from '../../app/connection'
+import {SessionListButton} from './SessionListButton'
 import {IntakeWizard} from './IntakeWizard'
 
 export function ClassSetup({choices, persona, scene, onClose, onApply}: {
@@ -38,8 +39,7 @@ export function ClassSetup({choices, persona, scene, onClose, onApply}: {
     <IntakeWizard choices={choices} persona={persona} scene={scene} busy={busy} onBusy={setBusy} onEnter={enter}/>
     {error && <p className="form-error" role="alert">{error}</p>}
     {history.length > 0 && <div className="session-history"><h3>继续已有课堂</h3>
-      {history.map(item => <button key={item.session_id} className="button" disabled={busy}
-        onClick={() => void resume(item)}><BookOpenCheck/><span>{item.topic}</span><ChevronRight/></button>)}
+      {history.map(item => <SessionListButton key={item.session_id} session={item} disabled={busy} onResume={resume}/>)}
     </div>}
   </section>
 }

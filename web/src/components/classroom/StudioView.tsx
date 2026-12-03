@@ -1,9 +1,6 @@
 import {useEffect, useRef, useState, type FormEvent, type ReactNode} from 'react'
-import {ArrowUp, BookOpen, ChevronDown, Clapperboard, Mic, MicOff, Plus, Presentation, Square} from 'lucide-react'
-import Markdown from 'react-markdown'
-import remarkGfm from 'remark-gfm'
-import remarkMath from 'remark-math'
-import rehypeKatex from 'rehype-katex'
+import {ArrowUp, BookOpen, ChevronDown, Clapperboard, Mic, MicOff, Presentation, Square} from 'lucide-react'
+import {MarkdownText} from '../MarkdownText'
 import {BlackboardStage} from '../../whiteboard/BlackboardStage'
 import {AvatarRenderer} from '../../theme/AvatarRenderer'
 import {PointerOverlay} from '../../theme/PointerOverlay'
@@ -156,8 +153,8 @@ function ContractCard({card, busy, isDemo, onAnswer}: InteractionCardProps) {
 }
 
 type StudioProps = {
-  title: string; subtitle: string; teacher: string; personaId: string; isDemo: boolean; active: boolean
-  onSetup: () => void; onDemo: () => void; onStage: () => void; onSource: () => void
+  title: string; subtitle: string; teacher: string; personaId: string; isDemo: boolean
+  onStage: () => void; onSource: () => void
   card?: ReactNode; children?: ReactNode; lessonControls?: ReactNode
   evidenceTarget?: {messageId: string}
   onSubmitConceptMap?: SubmitConceptMap
@@ -165,8 +162,8 @@ type StudioProps = {
   onAskQuote?: (quote: string) => void
 }
 
-export function StudioView({title, subtitle, teacher, personaId, isDemo, active,
-    onSetup, onDemo, onStage, onSource, card, children, lessonControls, evidenceTarget, onSubmitConceptMap, conceptSubmitBusy, onAskQuote}: StudioProps) {
+export function StudioView({title, subtitle, teacher, personaId, isDemo,
+    onStage, onSource, card, children, lessonControls, evidenceTarget, onSubmitConceptMap, conceptSubmitBusy, onAskQuote}: StudioProps) {
   const {studio, log, running, selectPage} = useClassroomStore()
   const scroller = useRef<HTMLDivElement>(null)
   const messages = useRef<HTMLDivElement>(null)
@@ -187,17 +184,6 @@ export function StudioView({title, subtitle, teacher, personaId, isDemo, active,
     message.focus({preventScroll:true})
     message.scrollIntoView({block:'center'})
   }, [evidenceTarget])
-
-  if (!active) return <section className="welcome workspace-reading">
-    <span className="welcome-symbol"><BookOpen/></span>
-    <div className="eyebrow">LEARNHARNESS</div>
-    <h1>我们今天学什么？</h1>
-    <p>带着一个问题开课。随时可以读原文、看板书，或切到沉浸课堂听老师逐拍讲解。</p>
-    <div className="inline-actions">
-      <button className="primary" onClick={onSetup}><Plus/>新建或继续课堂</button>
-      <button className="button" onClick={onDemo}><Clapperboard/>观看示范课</button>
-    </div>
-  </section>
 
   return <section className="studio-workspace">
     <div className="studio-scroll" ref={scroller} onScroll={event => {
@@ -233,10 +219,7 @@ export function StudioView({title, subtitle, teacher, personaId, isDemo, active,
               <AvatarRenderer compact personaId={personaId}/></span>}
             <div className="message-copy">
               <header>{message.role === 'assistant' ? teacher : isDemo ? '示范学生' : '你'}</header>
-              {message.role === 'assistant' ? <Markdown remarkPlugins={[remarkGfm, remarkMath]} rehypePlugins={[rehypeKatex]}
-                skipHtml components={{a: ({href, children}) => nativeWindow ?
-                  <span title={href}>{children}{href && <small>（{href}）</small>}</span> :
-                  <a href={href} target="_blank" rel="noreferrer">{children}</a>}}>{message.content}</Markdown>
+              {message.role === 'assistant' ? <MarkdownText source={message.content} links={nativeWindow ? 'desktop' : 'web'}/>
                 : <p className="student-message">{message.content}</p>}
             </div>
           </article>)}

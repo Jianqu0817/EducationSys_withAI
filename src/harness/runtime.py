@@ -433,11 +433,13 @@ class BackgroundJobManager:
                         m for m in self.jsonl_store.read_messages(session_id) if m.visibility == "user"
                     ]
                     provider, model_name = self.registry.get_provider(ModelSlot.CHEAP)
+                    prior_profile = self.sqlite_store.get_or_create_learner(session.learner_id)
                     consolidated, pt, ct = await self.consolidator.consolidate(
                         messages=messages,
                         provider=provider,
                         model_name=model_name,
                         existing_insights=self.sqlite_store.list_user_insights(session.learner_id),
+                        current_profile=prior_profile,
                     )
                     self.sqlite_store.record_usage(
                         UsageRecord(
@@ -454,11 +456,24 @@ class BackgroundJobManager:
                         )
                     )
 
-                    if consolidated.cognitive_style_summary:
-                        self.sqlite_store.update_profile(
-                            session.learner_id,
-                            {"cognitive_style_summary": consolidated.cognitive_style_summary},
-                        )
+                    # Merge into the current profile: the learner may have edited it during the model call.
+                    profile = self.sqlite_store.get_or_create_learner(session.learner_id)
+                    patch: dict[str, Any] = {}
+                    summary = consolidated.cognitive_style_summary.strip()
+                    if summary and profile.cognitive_style_summary == prior_profile.cognitive_style_summary:
+                        patch["cognitive_style_summary"] = summary
+
+                    addition = consolidated.background_addition.strip()
+                    if addition and addition not in profile.background:
+                        merged_background = "；".join(filter(None, (profile.background, addition)))
+                        if len(merged_background) <= 1500:
+                            patch["background"] = merged_background
+
+                    new_notes = [note.strip() for note in consolidated.style_notes_add if note.strip()]
+                    if any(note not in profile.style_notes for note in new_notes):
+                        patch["style_notes"] = list(dict.fromkeys([*profile.style_notes, *new_notes]))[-8:]
+                    if patch:
+                        self.sqlite_store.update_profile(session.learner_id, patch)
                     added_props = 0
                     for prop in consolidated.propositions:
                         self.sqlite_store.upsert_proposition(
@@ -620,6 +635,14 @@ class LearningHarnessRuntime:
             documents.append(f"{title} ({doc_id})\n{excerpts or '未提取到可读文字。'}")
         return "\n\n".join(documents), titles
 
+    def _maybe_consolidate_prior_session(self, learner_id: str, *, exclude_session_id: str) -> None:
+        prior_id = self.sqlite_store.find_unconsolidated_session(learner_id, exclude_session_id=exclude_session_id)
+        if prior_id is None:
+            return
+        messages = self.jsonl_store.read_messages(prior_id)
+        if sum(m.role == "user" and m.visibility == "user" for m in messages) >= 3:
+            self.jobs.submit_memory_consolidation(prior_id)
+
     async def interview_course(
         self,
         *,
@@ -639,6 +662,7 @@ class LearningHarnessRuntime:
         provider, model_name = self.registry.get_provider(ModelSlot.STRONG)
         on_result = None
         if course_id is not None:
+            self._maybe_consolidate_prior_session(learner_id, exclude_session_id=course_id)
             on_result = lambda result: self._record_agent_output(course_id, "intake", result)
         decision, pt, ct = await self.intake.interview(
             provider=provider,
@@ -647,7 +671,8 @@ class LearningHarnessRuntime:
             topic_hint=topic_hint,
             learner_background=learner.profile.background,
             learner_memory=format_learner_memory_compact(
-                learner, topic=memory_topic, include_profile_target_depth=False
+                learner, topic=memory_topic, include_profile_target_depth=False,
+                recent_topics=self.sqlite_store.list_recent_learner_topics(learner_id, exclude_session_id=course_id),
             ),
             source_excerpts=source_excerpts,
             on_result=on_result,
@@ -704,6 +729,7 @@ class LearningHarnessRuntime:
         session_id = session_id or f"sess_{uuid.uuid4().hex[:10]}"
         preference = practice_preference or learner_state.profile.practice_preference
         LearningContract(target_depth=target_depth, practice_preference=preference)
+        self._maybe_consolidate_prior_session(learner_id, exclude_session_id=session_id)
         blueprint, next_plan, pt, ct = await self.designer.compile_lesson(
             provider=provider,
             model_name=model_name,
@@ -712,6 +738,7 @@ class LearningHarnessRuntime:
             target_depth=target_depth,
             control_mode=control_mode,
             learner=learner_state,
+            recent_topics=self.sqlite_store.list_recent_learner_topics(learner_id, exclude_session_id=session_id),
             source_doc_ids=source_doc_ids,
             intake_brief=intake_brief,
             source_excerpts=source_excerpts,
@@ -811,17 +838,23 @@ class LearningHarnessRuntime:
             if plan is not None and plan.current_lesson_index != old_bp.lesson_index:
                 raise LessonProgressError("这节课已有后续课程，请从最新一节继续。")
             reports = self.sqlite_store.list_assessment_reports(previous_session_id)
-            pending = {job.job_type: job for job in self.sqlite_store.list_jobs(previous_session_id)
-                       if job.status in ("queued", "running")}
             transcript = self.jsonl_store.read_messages(previous_session_id)
             last_answer = next((m for m in reversed(transcript) if m.role == "user"), None)
+            fresh_jobs = [
+                job for job in self.sqlite_store.list_jobs(previous_session_id)
+                if not last_answer or job.created_at >= last_answer.created_at
+            ]
+            pending = {job.job_type: job for job in fresh_jobs if job.status in ("queued", "running")}
             if not reports or (last_answer and last_answer.created_at > reports[0].created_at):
                 if not last_answer:
                     raise LessonProgressError("请先完成一轮课堂对话，课后评估需要学生的作答。")
                 if "assess" not in pending:
                     pending["assess"] = self.jobs.submit_assessment(previous_session_id)
-                if "consolidate_memory" not in pending:
-                    pending["consolidate_memory"] = self.jobs.submit_memory_consolidation(previous_session_id)
+            memory_complete = any(
+                job.job_type == "consolidate_memory" and job.status == "completed" for job in fresh_jobs
+            )
+            if last_answer and not memory_complete and "consolidate_memory" not in pending:
+                pending["consolidate_memory"] = self.jobs.submit_memory_consolidation(previous_session_id)
             for kind in ("assess", "consolidate_memory"):
                 if kind in pending:
                     finished = await self.jobs.await_job(pending[kind].job_id)
@@ -1147,6 +1180,7 @@ class LearningHarnessRuntime:
                 blueprint=blueprint,
                 session=session,
                 learner=learner_state,
+                recent_topics=self.sqlite_store.list_recent_learner_topics(session.learner_id, exclude_session_id=session_id),
                 kb_loader=self.kb_loader,
                 grounding_summary=grounding_excerpts,
                 persona=self.personas.teacher(session.persona_id),
@@ -1309,11 +1343,11 @@ class LearningHarnessRuntime:
                 if provider.provider_name == "fake":
                     break
 
-            if not has_visible_text and (cleaned_preludes or not artifact_delivered):
-                reply = "\n".join(cleaned_preludes) or "这轮没有生成可显示的讲解。你可以重试。"
+            if not has_visible_text and cleaned_preludes:
                 fallback_round = _TeacherRound()
-                self._append_teacher_text(session_id, turn_id, fallback_round, reply)
+                self._append_teacher_text(session_id, turn_id, fallback_round, "\n".join(cleaned_preludes))
                 self._save_teacher_round(session_id, turn_id, session.current_stage_id, fallback_round)
+                has_visible_text = bool(fallback_round.visible_chunks)
 
             self.sqlite_store.record_usage(
                 UsageRecord(
@@ -1331,6 +1365,12 @@ class LearningHarnessRuntime:
                 )
             )
             session = self._clear_active_turn(session_id)
+            if not has_visible_text and not artifact_delivered:
+                await self._emit_event(
+                    session_id, turn_id, "run_error",
+                    {"turn_id": turn_id, "error": "这轮没有生成可显示的讲解，请重试。"},
+                )
+                return
             await self._emit_event(
                 session_id,
                 turn_id,
@@ -1517,6 +1557,13 @@ class LearningHarnessRuntime:
             try:
                 wb_payload = WhiteboardPatchPayload.model_validate(args)
                 block = wb_payload.block
+                if (
+                    wb_payload.action == "append_graph"
+                    and wb_payload.operation in ("add_node", "update_node", "add_edge")
+                    and not (wb_payload.nodes or wb_payload.edges or wb_payload.note.strip()
+                             or wb_payload.page_title.strip() or block is not None)
+                ):
+                    raise ValueError("空白板更新没有可显示的内容。请提供板书内容或继续讲解。")
                 if block is not None and block["kind"] == "pdf_figure":
                     raise ValueError("请用 blackboard_put_figure 裁切当前课堂 PDF 后再贴到板书。")
                 if block is not None and block["kind"] == "svg_figure":

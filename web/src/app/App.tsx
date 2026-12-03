@@ -1,18 +1,20 @@
 import {useCallback, useEffect, useLayoutEffect, useRef, useState} from 'react'
 import {BookOpen, Clapperboard, Clock3, Columns2, FlaskConical, MessageSquareText, PanelLeftClose,
   PanelLeftOpen, PanelRight, Plus, Settings2, Shapes, ClipboardCheck, X} from 'lucide-react'
+import {ClassroomStart} from '../components/classroom/ClassroomStart'
 import {ClassSetup} from '../components/classroom/ClassSetup'
 import {GalgameStageView} from '../components/classroom/GalgameStageView'
+import {ClassroomTimingContext, defaultClassroomTiming} from '../components/classroom/GalgameDialogBox'
 import {LessonSummaryCard} from '../components/classroom/LessonSummaryCard'
 import {useClassroomSound, useDictation} from './useClassroomSound'
 import {Composer, InteractionCard, StudioView, ClassroomControls} from '../components/classroom/StudioView'
 import {RightDrawer, type DrawerTab} from '../components/classroom/RightDrawer'
 import {MemoryCenter} from '../dashboard/MemoryCenter'
-import {SettingsDialog, type DashboardSettings, type DashboardSettingsPatch} from '../dashboard/SettingsDialog'
+import {SettingsDialog, type DashboardSettings, type DashboardSettingsPatch, type SettingsTab} from '../dashboard/SettingsDialog'
 import {ReviewQueue} from '../review/ReviewQueue'
 import {enterRoom, useClassroomStore} from './classroomStore'
 import {Modal} from './dialog'
-import {abortTurn, catalog, getDoc, getView, mockMode, nativeWindow, readSSE, request, submit, type SourceDoc} from './connection'
+import {abortTurn, catalog, getDoc, getView, mockMode, readSSE, request, submit, type SourceDoc} from './connection'
 import {demoCatalog, demoPersonaId, type Catalog, type ClassroomEvent, type LiveView, type ControlMode} from './protocol'
 import demoEvents from './paperLesson.json'
 import './wave-classroom.css'
@@ -32,6 +34,7 @@ function replayNotation(event: ClassroomEvent): ClassroomEvent {
 }
 const cleanScene = {id:'clean_white', name:'极简纯白', description:'只保留老师、黑板和对话。'}
 const defaultSettings: DashboardSettings = {theme:'light', font_scale:1, default_persona_id:demoPersonaId,
+  default_view_mode:'stage', ...defaultClassroomTiming,
   tts_enabled:false, sfx_enabled:false, white_noise:false, speech_muted:false, speech_volume:0.8,
   has_minimax_api_key:false, minimax_group_id:'', minimax_base_url:'https://api.minimaxi.com',
   minimax_tts_model:'speech-2.8-turbo', minimax_voice_id:'', minimax_persona_voice_ids:{}, llm_strong_model:'',
@@ -57,24 +60,27 @@ export default function App() {
   const [people, setPeople] = useState<Catalog | null>(null)
   const [settings, setSettings] = useState<DashboardSettings>(defaultSettings)
   const [demoStyle, setDemoStyle] = useState<DashboardSettingsPatch>({})
-  const [demo, setDemo] = useState(mockMode || new URLSearchParams(location.search).has('demo'))
+  const [demo, setDemo] = useState(() => {
+    const params = new URLSearchParams(location.search)
+    return params.has('demo') || (mockMode && !params.has('session'))
+  })
   const [live, setLive] = useState<LiveView | null>(null)
   const [latest, setLatest] = useState<LiveView|null>(null)
   const [mode, setMode] = useState<ControlMode>('guided')
   const [evidenceTarget, setEvidenceTarget] = useState<{messageId:string}>()
-  const [settingsTab, setSettingsTab] = useState<'appearance'|'audio'>('appearance')
+  const [settingsTab, setSettingsTab] = useState<SettingsTab>('appearance')
   const [sessionScene, setSessionScene] = useState<string | null>(null)
   const [docs, setDocs] = useState<SourceDoc[]>([])
   const [drawer, setDrawer] = useState<DrawerTab | null>(null)
   const [quote, setQuote] = useState('')
   const [modal, setModal] = useState<'settings'|'setup'|'summary'|null>(null)
   const [warning, setWarning] = useState('')
-  const [catalogWarning, setCatalogWarning] = useState('')
   const [connecting, setConnecting] = useState(false)
   const [sending, setSending] = useState(false)
   const [draft, setDraft] = useState('')
   const [replayVersion, setReplayVersion] = useState(0)
   const [connectVersion, setConnectVersion] = useState(0)
+  const hasChosenLayout = useRef(false)
   const generation = useRef(0)
   const pendingTurn = useRef(false)
   const liveId = demo ? undefined : live?.session.session_id
@@ -108,8 +114,9 @@ export default function App() {
   const loadLive = useCallback(async (id: string, initialScene?: string, fromGesture = false) => {
     if (fromGesture && (navigator.userActivation?.isActive ?? true) && classroomSoundEnabled(soundPreferences.current)) unlockAudio()
     const ticket = ++generation.current
+    const routeAtRequest = location.search
     const nextView = await getView(id)
-    if (ticket !== generation.current) return
+    if (ticket !== generation.current || location.search !== routeAtRequest) return
     pendingTurn.current = false
     setSending(false)
     setDraft('')
@@ -136,14 +143,23 @@ export default function App() {
     })
   }, [unlockAudio])
 
+  useLayoutEffect(() => {
+    useClassroomStore.getState().mode(defaultSettings.default_view_mode)
+  }, [])
   useEffect(() => {
     let active = true
     void catalog().then(result => {if (active) setPeople(result)})
-      .catch(() => {if (active) setCatalogWarning('未连接本机服务。可先观看示范课。')})
-    void request<DashboardSettings>('/api/settings').then(result => {if (active) setSettings({...defaultSettings,...result})})
+      .catch(() => { /* The offline classroom uses the bundled catalog. */ })
+    void request<DashboardSettings>('/api/settings').then(result => {
+      if (!active) return
+      const saved = {...defaultSettings, ...result}
+      setSettings(saved)
+      if (!hasChosenLayout.current) useClassroomStore.getState().mode(saved.default_view_mode)
+    })
       .catch(() => { /* Offline replay uses the shipped appearance. */ })
-    const session = new URLSearchParams(location.search).get('session')
-    if (session && !mockMode) void loadLive(session).catch(err => {if (active) setWarning(errorText(err))})
+    const params = new URLSearchParams(location.search)
+    const session = params.get('session')
+    if (session && !params.has('demo')) void loadLive(session).catch(err => {if (active) setWarning(errorText(err))})
     return () => { active = false; generation.current++ }
   }, [loadLive])
 
@@ -239,28 +255,43 @@ export default function App() {
 
   function watchDemo() {
     if (soundEnabled) unlockAudio()
+    const url = new URL(location.href)
+    url.searchParams.set('demo', '1')
+    history.replaceState(null, '', url)
     setDemo(true)
     setWarning('')
     setView('classroom')
-    room.mode('stage')
+    hasChosenLayout.current = true
+    room.mode(demoStyle.default_view_mode ?? settings.default_view_mode)
   }
 
   function leaveDemo() {
+    const url = new URL(location.href)
+    url.searchParams.delete('demo')
+    history.replaceState(null, '', url)
     setDemo(false)
     setView('classroom')
-    room.mode('studio')
-    if (!live) history.replaceState(null, '', location.pathname + (nativeWindow ? '?desktop=1' : ''))
+    hasChosenLayout.current = true
+    room.mode(settings.default_view_mode)
+    const session = url.searchParams.get('session')
+    if (session && session !== live?.session.session_id) {
+      void loadLive(session).catch(err => setWarning(errorText(err)))
+    }
   }
 
   function selectLayout(layout: 'studio'|'stage') {
     if (layout === 'stage' && soundEnabled) unlockAudio()
+    hasChosenLayout.current = true
     room.mode(layout)
     setView('classroom')
   }
 
   async function enterCourse(id: string, kind: 'teaching'|'practice' = 'teaching') {
     await loadLive(id, undefined, true)
-    if (kind === 'practice') room.mode('stage')
+    if (kind === 'practice') {
+      hasChosenLayout.current = true
+      room.mode('stage')
+    }
   }
 
   function showEvidence(messageId: string) {
@@ -288,15 +319,21 @@ export default function App() {
 
   async function saveSettings(patch: DashboardSettingsPatch) {
     const speechChanged = Object.keys(patch).some(key => key.startsWith('minimax_') ||
-      key === 'tts_enabled' || key === 'speech_muted' || key === 'speech_volume')
+      key === 'clear_minimax_api_key' || key === 'tts_enabled' || key === 'speech_muted' || key === 'speech_volume')
+    const applyLayout = (layout: DashboardSettings['default_view_mode']) => {
+      hasChosenLayout.current = true
+      room.mode(layout)
+    }
     if (demo) {
       if (speechChanged) sound.reset()
       setDemoStyle(previous => ({...previous, ...patch}))
+      if (patch.default_view_mode) applyLayout(patch.default_view_mode)
       return
     }
     const saved = await request<DashboardSettings>('/api/settings', {method:'PATCH', body:JSON.stringify(patch)})
     if (speechChanged) sound.reset()
     setSettings({...defaultSettings,...saved})
+    if (patch.default_view_mode) applyLayout(saved.default_view_mode)
     if (patch.default_scene_id) setSessionScene(null)
   }
 
@@ -346,6 +383,9 @@ export default function App() {
     {sound.error && notice === sound.error && <button className="button" onClick={showAudioSettings}>语音设置</button>}
   </div>
 
+  const welcome = !active && <ClassroomStart onSetup={openSetup} onDemo={watchDemo}
+    onResume={session => enterCourse(session.session_id, session.kind)}/>
+
   return <div className={'workbench' + (collapsed ? ' nav-collapsed' : '')}>
     <aside className="sidebar" aria-label="工作台导航">
       <div className="brand"><span className="brand-icon"><BookOpen/></span>
@@ -389,7 +429,7 @@ export default function App() {
     <main className="main-view">
       {view === 'memory' ? <MemoryCenter key={learnerId} learnerId={learnerId} isDemo={demo} onOpenSession={id=>{void enterCourse(id).catch(err=>setWarning(errorText(err)))}}/> :
         view === 'review' ? <ReviewQueue key={learnerId} learnerId={learnerId} personaId={persona} isDemo={demo} onOpenSession={id=>enterCourse(id,'practice')}/> :
-        stage ? <GalgameStageView title={title} subtitle={subtitle}
+        stage ? <ClassroomTimingContext.Provider value={appearance}><GalgameStageView title={title} subtitle={active ? subtitle : undefined} welcome={welcome}
           context={demo ? '论文精读 · 示范课' : '互动研习'}
           sceneId={scene} sceneName={sceneName} status={status} personaId={persona} teacher={teacher}
           modalOpen={modal !== null || drawer !== null} isDemo={demo}
@@ -403,16 +443,14 @@ export default function App() {
           }}
           onSubmitConceptMap={conceptSubmit} conceptSubmitBusy={busy}
           onLog={() => setDrawer('log')} onReplay={() => {setWarning(''); setReplayVersion(value => value + 1)}}>
-          {!active && <div className="inline-actions"><button className="primary" onClick={openSetup}><Plus/>开课</button>
-            <button className="button" onClick={watchDemo}><Clapperboard/>观看示范课</button></div>}
           {adjustments}{controls}{card}{alert}{prompt}
-        </GalgameStageView> :
-        <StudioView title={title} subtitle={subtitle} teacher={teacher} personaId={persona} isDemo={demo} active={active}
+        </GalgameStageView></ClassroomTimingContext.Provider> :
+        welcome ? <div className="workspace-reading studio-reading">{welcome}{alert}</div> :
+        <StudioView title={title} subtitle={subtitle} teacher={teacher} personaId={persona} isDemo={demo}
           evidenceTarget={evidenceTarget} onAskQuote={askQuote} onSubmitConceptMap={conceptSubmit} conceptSubmitBusy={busy}
-          lessonControls={<>{adjustments}{controls}</>} onSetup={openSetup} onDemo={watchDemo} onStage={() => selectLayout('stage')} onSource={() => setDrawer('source')} card={card}>
+          lessonControls={<>{adjustments}{controls}</>} onStage={() => selectLayout('stage')} onSource={() => setDrawer('source')} card={card}>
           {alert}{prompt}
         </StudioView>}
-      {view === 'classroom' && !active && !stage && (alert || (catalogWarning && <p className="offline-note">{catalogWarning}</p>))}
       {view !== 'classroom' && warning && <p role="alert" className="inline-alert">{warning}</p>}
       {drawer && <RightDrawer tab={drawer} onTab={tab=>{
         if (tab === 'report' && liveId && !practice) {setDrawer(null); setModal('summary')} else setDrawer(tab)
@@ -432,6 +470,6 @@ export default function App() {
         <button className="button summary-history" onClick={()=>{setModal(null);setDrawer('report')}}>评估历史与诊断记录</button>
       </section></Modal>}
     {modal === 'settings' && <SettingsDialog settings={appearance} initialTab={settingsTab} onUnlockAudio={unlockAudio} personas={available.personas} activePersonaId={persona} scenes={scenes}
-      isDemo={demo} onSave={saveSettings} onClose={() => setModal(null)}/>}
+      isDemo={demo} learnerId={learnerId} onSave={saveSettings} onClose={() => setModal(null)}/>}
   </div>
 }

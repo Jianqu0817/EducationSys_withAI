@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from "react";
+import { createContext, useContext, useEffect, useRef, useState } from "react";
 import { ArrowRight, ChevronDown, MessageSquareText, Pause, Play, Volume2, VolumeX } from "lucide-react";
 import { useClassroomStore } from "../../app/classroomStore";
 import "../../theme/galgame-dialog.css";
@@ -23,6 +23,15 @@ type GalgameDialogProps = {
   onVoice: () => void;
 };
 
+export type ClassroomTiming = {
+  typewriter_speed: "normal" | "fast" | "off";
+  auto_advance_speed: "slow" | "normal" | "fast";
+};
+
+export const defaultClassroomTiming: ClassroomTiming = { typewriter_speed: "normal", auto_advance_speed: "normal" };
+export const ClassroomTimingContext = createContext(defaultClassroomTiming);
+const advanceScale = { slow: 1.5, normal: 1, fast: 0.65 } as const;
+
 function useReducedMotion() {
   const query = "(prefers-reduced-motion: reduce)";
   const [reduced, setReduced] = useState(() => window.matchMedia(query).matches);
@@ -42,8 +51,10 @@ export function GalgameDialogBox({ teacher, pointing, modalOpen, onLog, onReplay
     isDemo ? "正在翻开讲义…" : "写下你的问题，开始这一课。");
   const [progress, setProgress] = useState({ beat, count: 0 });
   const reducedMotion = useReducedMotion();
+  const { typewriter_speed, auto_advance_speed } = useContext(ClassroomTimingContext);
+  const instant = reducedMotion || typewriter_speed === "off";
   const characters = Array.from(text);
-  const count = skip || reducedMotion || !beat ? characters.length : progress.beat === beat ? progress.count : 0;
+  const count = skip || instant || !beat ? characters.length : progress.beat === beat ? progress.count : 0;
   const full = count >= characters.length;
   const hasNext = at >= 0 && at + 1 < beats.length;
   const teacherSpeaking = beat?.role !== "user";
@@ -59,21 +70,23 @@ export function GalgameDialogBox({ teacher, pointing, modalOpen, onLog, onReplay
   const keyboardAction = useRef(advance);
   keyboardAction.current = advance;
   useEffect(() => {
-    if (!beat || skip || reducedMotion || modalOpen || full) return;
+    if (!beat || skip || instant || modalOpen || full) return;
+    const step = typewriter_speed === "fast" ? 4 : 2;
     const timer = window.setInterval(() => {
       setProgress(previous => ({
         beat,
-        count: Math.min(characters.length, (previous.beat === beat ? previous.count : 0) + 2),
+        count: Math.min(characters.length, (previous.beat === beat ? previous.count : 0) + step),
       }));
     }, 28);
     return () => window.clearInterval(timer);
-  }, [beat, skip, reducedMotion, modalOpen, full, characters.length]);
+  }, [beat, skip, instant, modalOpen, full, characters.length, typewriter_speed]);
 
   useEffect(() => {
     if (!auto || !full || !hasNext || modalOpen || voiceBusy) return;
-    const timer = window.setTimeout(next, voiceRead ? 360 : Math.min(6000, Math.max(1100, characters.length * 60)));
+    const wait = voiceRead ? 360 : Math.min(6000, Math.max(1100, characters.length * 60));
+    const timer = window.setTimeout(next, wait * advanceScale[auto_advance_speed]);
     return () => window.clearTimeout(timer);
-  }, [auto, full, hasNext, next, characters.length, modalOpen, beat, voiceRead, voiceBusy]);
+  }, [auto, full, hasNext, next, characters.length, modalOpen, beat, voiceRead, voiceBusy, auto_advance_speed]);
 
   useEffect(() => {
     if (modalOpen) return;

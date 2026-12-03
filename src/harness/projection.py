@@ -33,6 +33,9 @@ _TOPIC_FILLER = frozenset({
     "basics", "course", "intro", "introduction", "lesson", "paper", "tutorial",
     "入门", "基础", "进阶", "教程", "课程", "论文", "深读", "精读", "实战", "概论",
 })
+_CROSS_TASK_INSIGHT_CATEGORIES = frozenset({
+    "cognitive_style", "preference", "friction_trigger", "effective_analogy",
+})
 
 
 def _memory_keywords(text: str) -> set[str]:
@@ -50,24 +53,47 @@ def format_learner_memory_compact(
     learner: LearnerState,
     *,
     topic: str = "",
-    max_chars: int = 1200,
+    max_chars: int = 1500,
     include_profile_target_depth: bool = True,
+    recent_topics: list[str] | None = None,
 ) -> str:
-    """Fit topic-relevant memory into a character budget, with pins first."""
+    """Spend the character budget on the cross-task profile before topic recall."""
     if max_chars <= 0:
         return ""
 
     profile = learner.profile
     target_depth = f"target_depth={profile.target_depth}, " if include_profile_target_depth else ""
-    header = f"- Learner: {profile.display_name} (`{profile.learner_id}`), {target_depth}pace={profile.pace_preference}"
-    candidates: list[tuple[bool, int, str]] = []
+    header = (
+        f"Learner: {profile.display_name} ({profile.learner_id}), {target_depth}"
+        f"control={profile.preferred_control_mode}, pace={profile.pace_preference}"
+    )
+    resident_lines: list[str] = []
+    if profile.background:
+        resident_lines.append(f"- Background: {profile.background}")
+    if profile.cognitive_style_summary:
+        resident_lines.append(f"- Cognitive style: {profile.cognitive_style_summary}")
+    if profile.style_notes:
+        resident_lines.append(f"- Style notes: {'；'.join(profile.style_notes[:4])}")
+    if recent_topics:
+        resident_lines.append(f"- Recent topics: {'、'.join(recent_topics[:4])}")
+
+    active_insights = [insight for insight in learner.user_insights if not insight.deleted]
+    resident_insights = sorted(
+        (insight for insight in active_insights if insight.pinned or insight.category in _CROSS_TASK_INSIGHT_CATEGORIES),
+        key=lambda insight: (insight.pinned, insight.confidence),
+        reverse=True,
+    )[:5]
+    resident_insight_ids = {insight.insight_id for insight in resident_insights}
+    resident_lines.extend(f"- L4 [{insight.category}]: {insight.summary}" for insight in resident_insights)
+
+    topic_lines: list[tuple[int, str]] = []
     topic_keywords = _memory_keywords(topic)
     filter_by_topic = bool(topic.strip())
 
-    def recall(line: str, search_text: str, *, pinned: bool = False) -> None:
+    def recall(line: str, search_text: str) -> None:
         match_count = len(topic_keywords & _memory_keywords(search_text)) if topic_keywords else 0
-        if pinned or match_count or not filter_by_topic:
-            candidates.append((pinned, match_count, line))
+        if match_count or not filter_by_topic:
+            topic_lines.append((match_count, line))
 
     for state in learner.knowledge_states.values():
         label = {
@@ -89,21 +115,23 @@ def format_learner_memory_compact(
     for prop in reversed(learner.proposition_graph.propositions):
         recall(f"- L3 proposition: {prop.statement}", f"{prop.domain_tag} {prop.statement}")
 
-    for insight in learner.user_insights:
-        if not insight.deleted:
-            recall(
-                f"- L4 [{insight.category}]: {insight.summary}",
-                insight.summary,
-                pinned=insight.pinned,
-            )
+    for insight in active_insights:
+        if insight.category not in _CROSS_TASK_INSIGHT_CATEGORIES and insight.insight_id not in resident_insight_ids:
+            recall(f"- L4 [{insight.category}]: {insight.summary}", insight.summary)
 
     # Stable ties preserve the store's L4 ranking and the recency order of L3.
-    candidates.sort(key=lambda item: (item[0], item[1]), reverse=True)
+    topic_lines.sort(key=lambda item: item[0], reverse=True)
     lines = [header[:max_chars]]
     remaining = max_chars - len(lines[0])
-    if profile.cognitive_style_summary:
-        candidates.append((False, 0, f"- Cognitive style: {profile.cognitive_style_summary}"))
-    for _, _, line in candidates:
+    if sum(len(line) + 1 for line in resident_lines) > remaining:
+        # Only excerpt when there is room for useful summaries. Tight budgets still keep whole lines.
+        excerpt_chars = remaining // max(3, len(resident_lines)) - 1  # reserve the newline
+        if excerpt_chars >= 100:
+            resident_lines = [
+                f"{line[:excerpt_chars - 1].rstrip()}…" if len(line) > excerpt_chars else line
+                for line in resident_lines
+            ]
+    for line in [*resident_lines, *(line for _, line in topic_lines)]:
         line_cost = len(line) + 1  # newline separator
         if line_cost <= remaining:
             lines.append(line)
@@ -194,6 +222,7 @@ def build_dynamic_system_prompt(
     persona: Persona | None = None,
     active_directive: dict[str, str] | None = None,
     board_target_ids: list[str] | None = None,
+    recent_topics: list[str] | None = None,
 ) -> str:
     """Assemble fresh per-turn system prompt (never persisted into messages.jsonl)."""
     stage = LessonStateMachine.current_stage(blueprint, session)
@@ -220,7 +249,7 @@ def build_dynamic_system_prompt(
             f"- Current P13 hint ladder level: {session.hint_level} ({hint_name})"
         ),
         "## 4-Layer Learner Memory Snapshot",
-        format_learner_memory_compact(learner, topic=blueprint.topic),
+        format_learner_memory_compact(learner, topic=blueprint.topic, recent_topics=recent_topics),
         "## On-Demand Pedagogy Micro-Skills (1-2 Cards Only)",
         cards_block,
         "## Runtime Conflict Priority Rules (CONFLICT_PRIORITY P1-P17)",

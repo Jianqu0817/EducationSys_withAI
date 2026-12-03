@@ -88,3 +88,34 @@ def test_api_end_to_end_grounding_memory_and_mock_stream(tmp_path: Path) -> None
         mock_body = "".join(mock_sse.iter_text())
     for ev_name in ("stage_change", "source_highlight", "whiteboard_patch", "interaction_card", "evidence_logged"):
         assert f"event: {ev_name}" in mock_body
+
+
+def test_text_material_revisions_keep_their_original_anchors(tmp_path: Path) -> None:
+    settings = HarnessSettings(lh_data_dir=str(tmp_path), _env_file=None)
+    shared_intro = (
+        "Newton's laws describe how objects remain at rest, continue in uniform motion, "
+        "or change their velocity under a net force. These notes use examples involving "
+        "carts moving on a flat track, where changes in motion can be measured directly."
+    )
+    first_text = shared_intro + "\n\nExample: two newtons on one kilogram."
+    revised_text = shared_intro + "\n\nExample: four newtons on two kilograms."
+
+    app = create_app(settings=settings, force_fake=True)
+    original = {"title": "Physics notes", "text": first_text}
+    revised = {"title": original["title"], "text": revised_text}
+    legacy_id = "doc_e79a5e8b82"  # The old title + first 200 characters ID for this material.
+    app.state.runtime.grounding.ingest_text(doc_id=legacy_id, **original)
+
+    with TestClient(app) as client:
+        original_url = "/api/grounding/" + legacy_id
+        original_chunks = client.get(original_url).raise_for_status().json()["chunks"]
+        reimport = client.post("/api/grounding/ingest", json=original).raise_for_status().json()
+        assert reimport["doc_id"] == legacy_id
+
+        second = client.post("/api/grounding/ingest", json=revised).raise_for_status().json()
+        assert client.get(original_url).raise_for_status().json()["chunks"] == original_chunks
+        assert second["doc_id"] != legacy_id
+        revised_chunks = client.get("/api/grounding/" + second["doc_id"]).raise_for_status().json()["chunks"]
+        assert revised_chunks[-1]["text"] == "Example: four newtons on two kilograms."
+        repeated_revision = client.post("/api/grounding/ingest", json=revised).raise_for_status().json()
+        assert repeated_revision["doc_id"] == second["doc_id"]

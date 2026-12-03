@@ -55,7 +55,7 @@ def test_stream_then_cache_hit_without_key(tmp_path, monkeypatch):
     cache_path = tts_minimax.cache_file(tmp_path, tts_minimax.synthesis_payload(
         settings.minimax_tts_model, "example_voice", "neutral", text,
     ))
-    with TestClient(create_app(settings=settings, force_fake=True), base_url="http://localhost") as client:
+    with TestClient(create_app(settings=settings, force_fake=True), base_url="http://localhost", client=("127.0.0.1", 50000)) as client:
         response = client.post("/api/audio/tts", json=payload).raise_for_status()
         assert response.headers["content-type"] == "audio/mpeg"
         assert response.content == b"ID3\xff\xee"
@@ -67,7 +67,7 @@ def test_stream_then_cache_hit_without_key(tmp_path, monkeypatch):
 
 def test_audio_routes_tell_user_when_key_is_missing(tmp_path):
     settings = HarnessSettings(lh_data_dir=str(tmp_path), minimax_api_key="", _env_file=None)
-    with TestClient(create_app(settings=settings, force_fake=True), base_url="http://localhost") as client:
+    with TestClient(create_app(settings=settings, force_fake=True), base_url="http://localhost", client=("127.0.0.1", 50000)) as client:
         for response in (client.post("/api/audio/tts", json={"text": "你好"}), client.post("/api/audio/test")):
             assert response.status_code == 503
             assert "MiniMax API Key" in response.json()["detail"]
@@ -92,7 +92,7 @@ def test_roles_use_bound_voice_then_default_and_preview_can_override(tmp_path, m
         yield b"ID3"
 
     monkeypatch.setattr("src.api.routes_audio.stream_mp3", synthesize)
-    with TestClient(create_app(settings=settings, force_fake=True), base_url="http://localhost") as client:
+    with TestClient(create_app(settings=settings, force_fake=True), base_url="http://localhost", client=("127.0.0.1", 50000)) as client:
         for route, persona in (("tts", "zhipu_xiaoz"), ("test", "mentor_warm"), ("tts", "professor_logic")):
             response = client.post(f"/api/audio/{route}", json={"text": "同一句话", "persona_id": persona})
             assert response.raise_for_status().content == b"ID3"
@@ -120,7 +120,7 @@ def test_upstream_failure_never_caches_or_finishes_stream(tmp_path, monkeypatch,
     monkeypatch.setattr(tts_minimax.httpx, "AsyncClient", StubClient)
     app = create_app(settings=settings, force_fake=True)
     if before_audio:
-        with TestClient(app, base_url="http://localhost") as client:
+        with TestClient(app, base_url="http://localhost", client=("127.0.0.1", 50000)) as client:
             response = client.post("/api/audio/tts", json={"text": "同一句话"})
             assert response.status_code == 502
             assert "鉴权失败" in response.json()["detail"]

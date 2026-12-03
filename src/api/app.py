@@ -3,13 +3,20 @@
 from __future__ import annotations
 
 import json
+import logging
 import re
 import sys
+from asyncio import timeout
 from contextlib import asynccontextmanager
+from contextvars import ContextVar
 from email import policy
 from email.parser import BytesParser
 from io import BytesIO
+from ipaddress import ip_address
 from pathlib import Path
+from shutil import copy2
+from tempfile import NamedTemporaryFile, TemporaryDirectory
+from time import perf_counter
 from typing import Any, AsyncIterator, Literal
 from urllib.parse import urlsplit
 from uuid import uuid4
@@ -18,6 +25,7 @@ from dotenv import set_key
 from fastapi import Depends, FastAPI, HTTPException, Query, Request, UploadFile
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import FileResponse, StreamingResponse
+from openai.types.chat import ChatCompletion
 from pydantic import BaseModel, ConfigDict, Field, SecretStr, ValidationError
 from pypdf.errors import PyPdfError
 
@@ -33,7 +41,9 @@ from ..harness.models.lesson_blueprint import ControlMode, PracticePreference, S
 from ..harness.output_filter import sanitize_user_text
 from ..harness.personas import DEFAULT_PERSONA, DEFAULT_SCENE, PresentationChoiceError
 from ..harness.projection import learner_blueprint, project_view
-from ..harness.providers.base import ProviderConfigError
+from ..harness.providers.anthropic_provider import AnthropicProvider
+from ..harness.providers.base import ProviderConfigError, ProviderMessage
+from ..harness.providers.openai_compat import OpenAICompatProvider
 from ..harness.providers.registry import HarnessSettings
 from ..harness.runtime import LearningHarnessRuntime, LessonProgressError, SessionBusyError, SessionNotFoundError
 from ..grounding.tts_minimax import MINIMAX_ENDPOINTS
@@ -123,6 +133,9 @@ class PresentationSettings(BaseModel):
     font_scale: float = Field(default=1.0, ge=0.9, le=1.3)
     default_persona_id: str = "zhipu_xiaoz"
     default_scene_id: str = "clean_white"
+    default_view_mode: Literal["stage", "studio"] = "stage"
+    typewriter_speed: Literal["normal", "fast", "off"] = "normal"
+    auto_advance_speed: Literal["slow", "normal", "fast"] = "normal"
     tts_enabled: bool = False
     sfx_enabled: bool = False
     white_noise: bool = False
@@ -137,6 +150,9 @@ class SettingsPatch(BaseModel):
     font_scale: float | None = Field(default=None, ge=0.9, le=1.3)
     default_persona_id: str | None = None
     default_scene_id: str | None = None
+    default_view_mode: Literal["stage", "studio"] | None = None
+    typewriter_speed: Literal["normal", "fast", "off"] | None = None
+    auto_advance_speed: Literal["slow", "normal", "fast"] | None = None
     tts_enabled: bool | None = None
     sfx_enabled: bool | None = None
     white_noise: bool | None = None
@@ -151,11 +167,24 @@ class SettingsPatch(BaseModel):
     llm_api_key: SecretStr | None = None
     anthropic_api_key: SecretStr | None = None
     minimax_api_key: SecretStr | None = None
+    clear_llm_api_key: bool = False
+    clear_anthropic_api_key: bool = False
+    clear_minimax_api_key: bool = False
     minimax_group_id: str | None = None
     minimax_base_url: str | None = None
-    minimax_tts_model: str | None = Field(default=None, min_length=1)
+    minimax_tts_model: str | None = None
     minimax_voice_id: str | None = None
     minimax_persona_voice_ids: dict[str, str] | None = None
+
+
+class LLMConnectionRequest(BaseModel):
+    model_config = ConfigDict(extra="forbid", str_strip_whitespace=True)
+
+    provider_kind: Literal["openai_compat", "anthropic", ""] | None = None
+    base_url: str | None = None
+    model: str | None = None
+    api_key: SecretStr | None = None
+    max_tokens: int = Field(default=8, ge=1, le=64)
 
 
 _MODEL_SETTINGS = (
@@ -163,6 +192,9 @@ _MODEL_SETTINGS = (
     "minimax_group_id", "minimax_base_url", "minimax_tts_model", "minimax_voice_id", "minimax_persona_voice_ids",
 )
 _KEY_SETTINGS = ("llm_api_key", "anthropic_api_key", "minimax_api_key")
+_ANTHROPIC_URL = "https://api.anthropic.com"
+_OPENAI_URL = "https://api.openai.com/v1"
+_LLM_PROBE_ACTIVE = ContextVar("llm_probe_active", default=False)
 _LOOPBACK_ORIGIN = r"^https?://(127\.0\.0\.1|localhost|\[::1\])(:\d+)?$"
 
 
@@ -246,12 +278,61 @@ def _public_base_url(value: str) -> str:
     return ""
 
 
+def _llm_endpoint_origin(value: str) -> tuple[str, str, int] | None:
+    try:
+        url = urlsplit(value.strip() or _OPENAI_URL)
+        hostname, port = url.hostname, url.port
+    except ValueError:
+        return None
+    if not hostname or url.scheme not in ("http", "https"):
+        return None
+    default_port = 443 if url.scheme == "https" else 80
+    return url.scheme, hostname, port if port is not None else default_port
+
+
 def _local_settings_request(request: Request) -> None:
     origin = request.headers.get("origin")
-    if request.url.hostname not in ("127.0.0.1", "localhost", "::1") or (
+    try:
+        peer_is_loopback = request.client is not None and ip_address(request.client.host).is_loopback
+    except ValueError:
+        peer_is_loopback = False
+    if not peer_is_loopback or request.url.hostname not in ("127.0.0.1", "localhost", "::1") or (
         origin is not None and not re.fullmatch(_LOOPBACK_ORIGIN, origin)
     ):
         raise HTTPException(403, "请从本机工作台管理设置。")
+
+
+def _log_outside_llm_probe(_record: logging.LogRecord) -> bool:
+    return not _LLM_PROBE_ACTIVE.get()
+
+
+async def _run_llm_probe(
+    provider_kind: str, base_url: str, model: str, api_key: str, max_tokens: int,
+) -> None:
+    message = ProviderMessage(role="user", content="Reply with OK.")
+    token = _LLM_PROBE_ACTIVE.set(True)
+    try:
+        provider = (
+            AnthropicProvider(api_key=api_key, base_url=base_url, max_tokens=max_tokens)
+            if provider_kind == "anthropic"
+            else OpenAICompatProvider(api_key=api_key, base_url=base_url or _OPENAI_URL)
+        )
+        async with provider._client as client:
+            client.max_retries = 0
+            # An Anthropic-compatible endpoint can redirect with x-api-key still attached.
+            client._client.follow_redirects = False
+            if provider_kind == "anthropic":
+                await provider.complete(messages=[message], model=model)
+            else:
+                # The classroom adapter streams without an output cap; use one short SDK request here.
+                completion = await client.chat.completions.create(
+                    model=model, messages=[{"role": "user", "content": message.content}], max_tokens=max_tokens,
+                )
+                # A proxy can return an HTML page with HTTP 200 instead of a completion.
+                if not isinstance(completion, ChatCompletion) or not completion.choices:
+                    raise ValueError("No chat completion returned.")
+    finally:
+        _LLM_PROBE_ACTIVE.reset(token)
 
 
 def _static_file(root: Path, path: str) -> Path | None:
@@ -306,6 +387,13 @@ def create_app(
         return rt.personas.public_view()
 
     # -------- Local Workbench Configuration --------
+    # SDK debug output can contain upstream error details and response headers.
+    for logger_name in (
+        "openai._base_client", "anthropic._base_client", "httpx", "httpx2",
+        "httpcore.http11", "httpcore.http2", "httpcore2.http11", "httpcore2.http2",
+    ):
+        logging.getLogger(logger_name).addFilter(_log_outside_llm_probe)
+
     preferences_file = rt.data_dir / "settings.json"
     dotenv_file = Path.cwd() / ".env"
 
@@ -317,6 +405,7 @@ def create_app(
     def settings_view() -> dict[str, Any]:
         models = {key: getattr(rt.settings, key) for key in _MODEL_SETTINGS}
         models["llm_base_url"] = _public_base_url(models["llm_base_url"])
+        models["minimax_base_url"] = _public_base_url(models["minimax_base_url"])
         return {
             **read_preferences().model_dump(),
             **models,
@@ -339,10 +428,25 @@ def create_app(
             raise HTTPException(422, "设置格式不正确。") from None
 
         updates = patch.model_dump(exclude_none=True)
-        if updates.get("llm_base_url") and not _public_base_url(updates["llm_base_url"]):
-            raise HTTPException(422, "模型服务地址须为 HTTP(S) URL，不能包含凭据、查询或片段。")
+        if "llm_base_url" in updates:
+            endpoint = updates["llm_base_url"].strip()
+            endpoint_origin = _llm_endpoint_origin(endpoint)
+            if endpoint_origin is None or (endpoint and not _public_base_url(endpoint)):
+                raise HTTPException(422, "模型服务地址须为 HTTP(S) URL，不能包含凭据、查询或片段。")
+            if rt.settings.llm_api_key and endpoint_origin != _llm_endpoint_origin(rt.settings.llm_base_url):
+                draft_key = patch.llm_api_key.get_secret_value().strip() if patch.llm_api_key else ""
+                if not draft_key and not patch.clear_llm_api_key:
+                    raise HTTPException(422, "模型服务地址已更换，请填写新服务的 API Key，或清除已保存的服务密钥。")
+            updates["llm_base_url"] = endpoint
         if "minimax_base_url" in updates and updates["minimax_base_url"] not in MINIMAX_ENDPOINTS:
             raise HTTPException(422, "请选择 MiniMax 国内或国际服务节点。")
+        if "minimax_tts_model" in updates:
+            updates["minimax_tts_model"] = updates["minimax_tts_model"].strip()
+            if not updates["minimax_tts_model"]:
+                raise HTTPException(422, "请输入 MiniMax 语音模型。")
+        for key in _KEY_SETTINGS:
+            if updates.get(f"clear_{key}"):
+                updates[key] = SecretStr("")
         previous = read_preferences()
         prefs = {key: updates[key] for key in PresentationSettings.model_fields if key in updates}
         updated = previous.model_copy(update=prefs)
@@ -355,27 +459,118 @@ def create_app(
             raise HTTPException(422, "请选择已安装的教师和课堂背景。") from None
 
         try:
-            for key in (*_MODEL_SETTINGS, *_KEY_SETTINGS):
-                if key not in updates:
-                    continue
-                value = updates[key]
-                if key in _KEY_SETTINGS:
-                    persisted = value.get_secret_value()
-                elif key == "minimax_persona_voice_ids":
-                    value = {persona: voice.strip() for persona, voice in value.items() if voice.strip()}
-                    persisted = json.dumps(value, ensure_ascii=False)
-                else:
-                    persisted = str(value)
-                set_key(dotenv_file, key.upper(), persisted, encoding="utf-8")
-                setattr(rt.settings, key, value)
+            model_updates = {key: updates[key] for key in (*_MODEL_SETTINGS, *_KEY_SETTINGS) if key in updates}
+            if model_updates:
+                # A service address and its credential must change together, even if a write fails.
+                with TemporaryDirectory(dir=dotenv_file.parent) as staging_dir:
+                    staged_env = Path(staging_dir) / dotenv_file.name
+                    if dotenv_file.is_file():
+                        copy2(dotenv_file, staged_env)
+                    for key, value in model_updates.items():
+                        clearing = key in _KEY_SETTINGS and updates.get(f"clear_{key}")
+                        if clearing:
+                            persisted = '""'
+                        elif key in _KEY_SETTINGS:
+                            persisted = value.get_secret_value()
+                        elif key == "minimax_persona_voice_ids":
+                            value = {persona: voice.strip() for persona, voice in value.items() if voice.strip()}
+                            model_updates[key] = value
+                            persisted = json.dumps(value, ensure_ascii=False)
+                        else:
+                            persisted = str(value)
+                        set_key(staged_env, key.upper(), persisted, quote_mode="never" if clearing else "always", encoding="utf-8")
+                    staged_env.replace(dotenv_file)
+                for key, value in model_updates.items():
+                    setattr(rt.settings, key, value)
             if prefs:
-                temporary = preferences_file.with_suffix(".tmp")
                 fields = updated.model_fields_set | {"theme", "font_scale", "default_persona_id", "default_scene_id"}
-                temporary.write_text(updated.model_dump_json(include=fields, indent=2) + "\n", encoding="utf-8")
-                temporary.replace(preferences_file)
+                with NamedTemporaryFile(
+                    mode="w", encoding="utf-8", dir=preferences_file.parent, suffix=".tmp", delete=False,
+                ) as temporary:
+                    temporary_path = Path(temporary.name)
+                    try:
+                        temporary.write(updated.model_dump_json(include=fields, indent=2) + "\n")
+                        temporary.close()
+                        temporary_path.replace(preferences_file)
+                    finally:
+                        temporary.close()
+                        temporary_path.unlink(missing_ok=True)
         except OSError:
             raise HTTPException(500, "无法写入本机设置。") from None
         return settings_view()
+
+    @app.post("/api/settings/test-llm")
+    async def test_llm_connection(request: Request) -> dict[str, Any]:
+        _local_settings_request(request)
+        started = perf_counter()
+        public_model = ""
+        ok = False
+        try:
+            async with timeout(10):
+                try:
+                    body = await request.body()
+                    probe = LLMConnectionRequest.model_validate_json(body) if body else LLMConnectionRequest()
+                except ValueError:
+                    raise HTTPException(422, "连接测试参数不正确；输出上限须为 1–64。") from None
+
+                saved_endpoint = rt.settings.llm_base_url.strip()
+                endpoint = probe.base_url or saved_endpoint
+                endpoint_origin = _llm_endpoint_origin(endpoint)
+                if endpoint_origin is None or (endpoint and not _public_base_url(endpoint)):
+                    raise HTTPException(422, "模型服务地址须为 HTTP(S) URL，不能包含凭据、查询或片段。")
+                endpoint = endpoint.rstrip("/")
+                model = probe.model or rt.settings.llm_model.strip()
+                if not model:
+                    raise HTTPException(422, "请输入要测试的模型名称。")
+
+                draft_key = probe.api_key.get_secret_value().strip() if probe.api_key else ""
+                llm_key = rt.settings.llm_api_key.get_secret_value().strip()
+                anthropic_key = rt.settings.anthropic_api_key.get_secret_value().strip()
+                anthropic_path = urlsplit(endpoint).path.endswith("/anthropic")
+                provider_kind = probe.provider_kind
+                if not provider_kind:
+                    # Match the registry: compatibility path, Claude with a native key, then the available key.
+                    use_anthropic = anthropic_path or (
+                        anthropic_key and (model.startswith("claude") or not (draft_key or llm_key))
+                    )
+                    provider_kind = "anthropic" if use_anthropic else "openai_compat"
+
+                custom_anthropic_endpoint = anthropic_path or (
+                    probe.provider_kind == "anthropic" and endpoint and endpoint != _ANTHROPIC_URL
+                )
+                if provider_kind == "anthropic" and not custom_anthropic_endpoint:
+                    endpoint = _ANTHROPIC_URL
+                    api_key = draft_key or anthropic_key
+                else:
+                    if not draft_key and llm_key and endpoint_origin != _llm_endpoint_origin(saved_endpoint):
+                        raise HTTPException(422, "模型服务地址已更换，请填写新服务的 API Key 后再测试。")
+                    api_key = draft_key or llm_key
+                if not api_key:
+                    raise HTTPException(422, "请填写该模型服务的 API Key。")
+
+                minimax_key = rt.settings.minimax_api_key.get_secret_value().strip()
+                public_model = model
+                for secret in sorted((draft_key, llm_key, anthropic_key, minimax_key), key=len, reverse=True):
+                    if secret:
+                        public_model = public_model.replace(secret, "•••")
+                try:
+                    await _run_llm_probe(provider_kind, endpoint, model, api_key, probe.max_tokens)
+                    ok = True
+                    message = "连接成功。"
+                except TimeoutError:
+                    message = "连接测试超时，请检查服务地址和网络。"
+                except Exception:
+                    # Provider errors may contain raw upstream headers or bodies.
+                    message = "连接失败，请检查服务地址、模型名称和 API Key。"
+        except TimeoutError:
+            message = "连接测试超时，请检查服务地址和网络。"
+
+        return {
+            "ok": ok,
+            "latency_ms": int((perf_counter() - started) * 1000),
+            "model": public_model,
+            "message": message,
+        }
 
     # -------- Course Intake --------
     @app.post("/api/courses/intake")

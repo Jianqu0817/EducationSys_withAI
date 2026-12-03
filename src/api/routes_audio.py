@@ -1,10 +1,11 @@
-"""Local workbench endpoints for speech playback and a short voice preview."""
+"""Local workbench endpoints for speech playback, voice previews, and cache management."""
 
 from __future__ import annotations
 
 import logging
-from collections.abc import AsyncGenerator
+from collections.abc import AsyncGenerator, Iterator
 from pathlib import Path
+from stat import S_ISREG
 
 from anyio import CancelScope
 from fastapi import APIRouter, HTTPException
@@ -56,6 +57,37 @@ class _AudioStreamResponse(StreamingResponse):
 
 def create_audio_router(settings: HarnessSettings, data_dir: Path) -> APIRouter:
     router = APIRouter(prefix="/api/audio", tags=["audio"])
+    cache_dir = data_dir / "tts_cache"
+
+    def cached_mp3s() -> Iterator[tuple[Path, int]]:
+        if cache_dir.is_symlink() or cache_dir.is_junction() or not cache_dir.is_dir():
+            return
+        for path in cache_dir.iterdir():
+            if path.suffix != ".mp3":
+                continue
+            try:
+                metadata = path.stat(follow_symlinks=False)
+            except FileNotFoundError:
+                continue
+            if S_ISREG(metadata.st_mode):
+                yield path, metadata.st_size
+
+    @router.get("/cache-stats")
+    async def cache_stats() -> dict[str, int]:
+        sizes = [size for _, size in cached_mp3s()]
+        return {"files": len(sizes), "total_bytes": sum(sizes)}
+
+    @router.delete("/cache")
+    async def clear_cache() -> dict[str, int]:
+        deleted_files = freed_bytes = 0
+        for path, size in cached_mp3s():
+            try:
+                path.unlink()
+            except FileNotFoundError:
+                continue
+            deleted_files += 1
+            freed_bytes += size
+        return {"deleted_files": deleted_files, "freed_bytes": freed_bytes}
 
     async def audio_response(request: TtsRequest) -> Response:
         api_key = settings.minimax_api_key.get_secret_value().strip()

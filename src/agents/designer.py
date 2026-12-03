@@ -128,6 +128,7 @@ class DesignerAgent:
         due_reviews: Sequence[KnowledgeConceptState] = (),
         active_directive: Mapping[str, str] | None = None,
         practice_preference: PracticePreference | None = None,
+        recent_topics: list[str] | None = None,
     ) -> tuple[LessonBlueprint, CoursePlan, int, int]:
         preference = practice_preference or learner.profile.practice_preference
         if practice_preference is None and preference == "none" and target_depth != "overview":
@@ -210,7 +211,7 @@ class DesignerAgent:
                         "target_depth": target_depth,
                         "intake_brief": intake_brief,
                         "learner_memory": format_learner_memory_compact(
-                            learner, topic=topic, include_profile_target_depth=False
+                            learner, topic=topic, include_profile_target_depth=False, recent_topics=recent_topics,
                         ),
                         "source_excerpts": source_excerpts,
                         "lesson_index": lesson_index,

@@ -1,6 +1,6 @@
 import type {
   AssessmentJob, AssessmentReport, Catalog, ClassroomEvent, ControlMode, CoursePlan, GroundingUpload, HomeworkPack,
-  IntakeDecision, IntakeView, LearnerBlueprint, LiveSession, LiveView, PracticeProblem, Scenario, SideChatExchange,
+  IntakeDecision, IntakeView, LearnerBlueprint, LiveSession, LiveView, PracticePreference, PracticeProblem, Scenario, SideChatExchange,
   SideChatInput, TargetDepth, TtsInput,
 } from './protocol'
 
@@ -94,6 +94,34 @@ export const fetchTts = (input: TtsInput, signal?: AbortSignal) =>
   fetchResponse('/api/audio/tts', {...post(input), signal})
 export const testTts = (input?: TtsInput, signal?: AbortSignal) =>
   fetchResponse('/api/audio/test', {...post(input), signal})
+
+export type LlmProviderKind = 'openai_compat' | 'anthropic'
+export type LlmTestInput = {
+  provider_kind?: LlmProviderKind; base_url?: string; model?: string; api_key?: string; max_tokens?: number
+}
+export const testLlm = (input: LlmTestInput, signal?: AbortSignal) =>
+  request<{ok:boolean;latency_ms:number;model:string;message:string}>('/api/settings/test-llm', {...post(input), signal})
+export const getAudioCacheStats = (signal?: AbortSignal) =>
+  request<{files:number;total_bytes:number}>('/api/audio/cache-stats', {signal})
+export const clearAudioCache = () =>
+  request<{deleted_files:number;freed_bytes:number}>('/api/audio/cache', {method:'DELETE'})
+export const getHealth = (signal?: AbortSignal) =>
+  request<{status:string;data_dir:string;kb_cards_indexed:number;fake_provider:boolean}>('/api/health', {signal})
+
+export type LearnerProfilePreferences = {
+  display_name: string
+  background: string
+  target_depth: TargetDepth
+  preferred_control_mode: ControlMode
+  practice_preference: PracticePreference
+  pace_preference: 'gentle' | 'balanced' | 'fast'
+}
+const learnerMemoryPath = (id: string) => '/api/learners/' + encodeURIComponent(id) + '/memory'
+export const getLearnerProfile = async (id: string, signal?: AbortSignal) =>
+  (await request<{profile:LearnerProfilePreferences}>(learnerMemoryPath(id), {signal})).profile
+export const patchLearnerProfile = async (id: string, patch: Partial<LearnerProfilePreferences>) =>
+  (await request<{profile:LearnerProfilePreferences}>(learnerMemoryPath(id) + '/profile',
+    {method:'PATCH', body:JSON.stringify(patch)})).profile
 
 /** A fetch stream can be cancelled on course switch. Reconnect from the last accepted sequence. */
 export async function readSSE(route:string, signal:AbortSignal, accept:(event:ClassroomEvent)=>void, opened?:()=>void) {
