@@ -1,6 +1,7 @@
 import { useLayoutEffect, useRef, useState, type CSSProperties } from "react";
 import { createPortal } from "react-dom";
 import { useCharacter } from "./AvatarRenderer";
+import { setStageFocus } from "./live2dBridge";
 import { clipPointerBounds, findBoardTarget, pointerGlide, pointerRestPose, type Bounds, type Clip, type Pose } from "./pointerGeometry";
 import "./pointer.css";
 
@@ -100,7 +101,7 @@ function revealBlock(target: Element, cue: PointerTarget, issuedPage: string | u
   scroller.scrollTo({ top: scroller.scrollTop + delta / scale, behavior });
 }
 
-function usePointerMotion(cue: PointerTarget | null | undefined): PointerFrame | null {
+function usePointerMotion(cue: PointerTarget | null | undefined, onStage: boolean): PointerFrame | null {
   const [frame, setFrame] = useState<PointerFrame | null>(null);
   const lastPose = useRef<Pose | null>(null);
   useLayoutEffect(() => {
@@ -114,6 +115,7 @@ function usePointerMotion(cue: PointerTarget | null | undefined): PointerFrame |
     const motion = window.matchMedia("(prefers-reduced-motion: reduce)");
     let target: Element | null = null;
     let observedBoard: HTMLElement | null = null;
+    let focusStage: Element | null = null;
     let frameId = 0;
     let measured: PointerFrame | null | undefined;
     let travel: { start: number; from: Pose; duration: number } | null | undefined;
@@ -122,6 +124,12 @@ function usePointerMotion(cue: PointerTarget | null | undefined): PointerFrame |
     const measure = (now: number) => {
       frameId = 0;
       const board = getBoard();
+      const stage = onStage ? board?.closest(".galgame-stage") ?? null : null;
+      if (focusStage !== stage) {
+        if (focusStage) setStageFocus(focusStage, null);
+        focusStage = stage;
+        if (focusStage) setStageFocus(focusStage, measured?.pose ?? null);
+      }
       const targetMatches = target?.isConnected && board?.contains(target)
         && (target.getAttribute("data-board-id") === cue.target_id || target.id === cue.target_id);
       if (!targetMatches || observedBoard !== board) {
@@ -157,10 +165,12 @@ function usePointerMotion(cue: PointerTarget | null | undefined): PointerFrame |
         if (!measured || !sameBounds(bounds, measured.bounds) || !sameBounds(viewport, measured.viewport)
           || settled !== measured.settled || !settled) {
           measured = { cue, bounds, viewport, pose, settled, chalk: Boolean(target?.closest(".blackboard__provided-svg")) };
+          if (focusStage) setStageFocus(focusStage, pose);
           setFrame(measured);
         }
       } else if (measured !== null) {
         measured = null;
+        if (focusStage) setStageFocus(focusStage, null);
         setFrame(null);
       }
       if (target && travel) frameId = requestAnimationFrame(measure);
@@ -178,6 +188,7 @@ function usePointerMotion(cue: PointerTarget | null | undefined): PointerFrame |
     motion.addEventListener("change", queue);
     measure(performance.now());
     return () => {
+      if (focusStage) setStageFocus(focusStage, null);
       cancelAnimationFrame(frameId);
       mutations.disconnect();
       resized.disconnect();
@@ -187,7 +198,7 @@ function usePointerMotion(cue: PointerTarget | null | undefined): PointerFrame |
       visualViewport?.removeEventListener("resize", queue);
       motion.removeEventListener("change", queue);
     };
-  }, [cue]);
+  }, [cue, onStage]);
   return frame?.cue === cue ? frame ?? null : null;
 }
 
@@ -197,7 +208,7 @@ export function PointerOverlay({ pointer, personaId, onStage, paper = !onStage }
   onStage: boolean;
   paper?: boolean;
 }) {
-  const frame = usePointerMotion(pointer);
+  const frame = usePointerMotion(pointer, onStage);
   const theme = useCharacter(personaId)?.character.pointer_theme;
   if (!pointer) return null;
   const showStick = !onStage || !theme?.sprite_holds_stick || pointer.style === "pointer_stick";

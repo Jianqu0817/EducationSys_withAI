@@ -5,6 +5,7 @@ import { BoardMarkdown, BoardMermaid, BoardSvg, safeMermaidSource, sanitizeBoard
 import { asList, asText, conceptGraphKey, graphEdges, graphNodes, type BoardBlock, type BoardPage } from "./boardState";
 import { useClassroomStore } from "../app/classroomStore";
 import { emptyConceptDraft, type SubmitConceptMap } from "./conceptBuilder";
+import { CodeSandboxBlock } from "../addons/CodeSandboxBlock";
 import { PdfFigureBlock } from "./PdfFigureBlock";
 import "./blackboard.css";
 
@@ -64,6 +65,8 @@ function BlockBody({ block }: { block: BoardBlock }) {
       return <PdfFigureBlock block={block} />;
     case "chart_spec":
       return <BoardChart block={block} />;
+    case "code_sandbox":
+      return <CodeSandboxBlock block={block}/>;
     case "code_block": {
       const language = asText(data.language);
       const lines = asText(data.code).split(/\r?\n/);
@@ -131,6 +134,8 @@ function blockMarkdown(block: BoardBlock): string {
       const descriptions = nodes.map(node => `- ${labels.get(node.id)}${node.note ? `：${inlineText(node.note)}` : ""}`);
       return [inlineText(asText(data.note)), descriptions.join("\n"), connections.join("\n")].filter(Boolean).join("\n\n");
     }
+    case "code_sandbox":
+      return [asText(data.instructions), fence("python", asText(data.starter_code))].join("\n\n");
     case "code_block":
       return fence(asText(data.language), asText(data.code));
   }

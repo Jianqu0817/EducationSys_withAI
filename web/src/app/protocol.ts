@@ -13,7 +13,8 @@ export type Cue =
   | {type:'evidence_logged'; payload:{concept_name:string; final_status:string; evidence_quote:string}}
 export type ClassroomEvent = {
   seq:number; turn_id?:string | null; session_id:string; visibility?:'user'|'internal'
-} & (Cue | {type:'text_message_content';payload:{message_id:string; delta:string}}
+} & (Cue | {type:'command_approval_request';payload:{request_id:string;command:string;cwd:string;risk:'read_only';expires_in:number}}
+    | {type:'text_message_content';payload:{message_id:string; delta:string}}
     | {type:'text_message_start'|'text_message_end'|'run_started'|'run_finished';payload:{message_id?:string; role?:"assistant"|"user"}}
     | {type:'run_error';payload:{error:string}})
 export type LogEntry = {id:string;role:'user'|'assistant';content:string}

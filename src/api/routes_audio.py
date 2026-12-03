@@ -13,6 +13,7 @@ from fastapi.responses import FileResponse, Response, StreamingResponse
 from pydantic import BaseModel, ConfigDict, Field
 from starlette.types import Send
 
+from ..grounding.persona_registry import PersonaRegistry
 from ..grounding.tts_minimax import (
     SynthesisError,
     cache_file,
@@ -55,7 +56,9 @@ class _AudioStreamResponse(StreamingResponse):
                 await self.audio_stream.aclose()
 
 
-def create_audio_router(settings: HarnessSettings, data_dir: Path) -> APIRouter:
+def create_audio_router(
+    settings: HarnessSettings, data_dir: Path, personas: PersonaRegistry | None = None,
+) -> APIRouter:
     router = APIRouter(prefix="/api/audio", tags=["audio"])
     cache_dir = data_dir / "tts_cache"
 
@@ -94,6 +97,7 @@ def create_audio_router(settings: HarnessSettings, data_dir: Path) -> APIRouter:
         voice_id = (
             request.voice_id
             or settings.minimax_persona_voice_ids.get(request.persona_id, "").strip()
+            or (record.voice.minimax_voice_id if personas and (record := personas.get(request.persona_id)) else "")
             or settings.minimax_voice_id.strip()
         )
         if voice_id:

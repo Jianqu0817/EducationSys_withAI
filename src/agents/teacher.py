@@ -7,6 +7,7 @@ from typing import TYPE_CHECKING, Any
 
 from ..harness.models.ui_events import StageDirectivePayload, WhiteboardPatchPayload
 from ..harness.providers.base import ToolDefinition
+from ..harness.sandbox import SandboxCase
 from ._prompts import load_skill_prompt
 
 if TYPE_CHECKING:
@@ -25,9 +26,10 @@ def _direct_stage_parameters() -> dict[str, Any]:
 def _whiteboard_tool_parameters() -> dict[str, Any]:
     schema = WhiteboardPatchPayload.model_json_schema()
     block_properties = schema["$defs"]["BoardBlock"]["properties"]
-    block_properties["kind"]["enum"].remove("pdf_figure")
+    for dedicated_kind in ("pdf_figure", "code_sandbox"):
+        block_properties["kind"]["enum"].remove(dedicated_kind)
     data = block_properties["data"]
-    data["description"] = data["description"].split(" pdf_figure:", 1)[0]
+    data["description"] = data["description"].split(" code_sandbox:", 1)[0]
     return schema
 
 
@@ -121,6 +123,37 @@ TEACHER_TOOLS: list[ToolDefinition] = [
         },
     ),
 ]
+
+
+_CASE_LIST = {"type": "array", "minItems": 1, "maxItems": 6, "items": SandboxCase.model_json_schema()}
+SANDBOX_EXERCISE_TOOL = ToolDefinition(
+    name="blackboard_put_sandbox",
+    description=(
+        "Give the learner a Python function to implement. Put a stub (not the solution) on the board. "
+        "Provide public_cases for the displayed asserts and separate private cases for independent verification. "
+        "Use distinct inputs across all cases. "
+        "Use a small pure function with scalar inputs/results, arithmetic, comparisons and conditionals. "
+        "Never include hidden verification cases in the instructions."
+    ),
+    parameters={
+        "type": "object", "properties": {
+            "title": {"type": "string"}, "instructions": {"type": "string"},
+            "concept_id": {"type": "string"}, "concept_name": {"type": "string"},
+            "starter_code": {"type": "string"}, "function_name": {"type": "string"},
+            "public_cases": _CASE_LIST, "cases": _CASE_LIST,
+        }, "required": ["title", "instructions", "starter_code", "function_name", "public_cases",
+                        "concept_id", "concept_name", "cases"],
+    },
+)
+WORKSPACE_COMMAND_TOOL = ToolDefinition(
+    name="request_workspace_command",
+    description="Ask the learner to approve one read-only operation inside their bound course directory. "
+                "This only requests approval; do not claim the command ran.",
+    parameters={"type": "object", "properties": {
+        "command": {"type": "string", "description": "Allowed workspace operation: pwd or ls."},
+        "cwd": {"type": "string", "description": "Relative subdirectory of the bound course folder.", "default": "."},
+    }, "required": ["command"]},
+)
 
 
 def teacher_tools_for_sources(grounding: GroundingService, source_doc_ids: list[str]) -> list[ToolDefinition]:

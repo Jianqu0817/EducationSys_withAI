@@ -24,7 +24,7 @@ from uuid import uuid4
 from dotenv import set_key
 from fastapi import Depends, FastAPI, HTTPException, Query, Request, UploadFile
 from fastapi.middleware.cors import CORSMiddleware
-from fastapi.responses import FileResponse, StreamingResponse
+from fastapi.responses import FileResponse, RedirectResponse, Response, StreamingResponse
 from openai.types.chat import ChatCompletion
 from pydantic import BaseModel, ConfigDict, Field, SecretStr, ValidationError
 from pypdf.errors import PyPdfError
@@ -49,6 +49,8 @@ from ..harness.runtime import LearningHarnessRuntime, LessonProgressError, Sessi
 from ..grounding.tts_minimax import MINIMAX_ENDPOINTS
 from .mock_scenario import stream_mock_paper_events
 from .routes_pdf import create_pdf_router
+from .routes_personas import create_personas_router
+from .routes_sandbox import create_sandbox_router
 from .routes_audio import create_audio_router
 
 
@@ -363,7 +365,10 @@ def create_app(
     )
     app.state.runtime = rt
     app.include_router(create_pdf_router(rt))
-    app.include_router(create_audio_router(rt.settings, rt.data_dir), dependencies=[Depends(_local_settings_request)])
+    app.include_router(create_personas_router(rt, local_guard=_local_settings_request))
+    app.include_router(create_sandbox_router(rt), dependencies=[Depends(_local_settings_request)])
+    app.include_router(create_audio_router(rt.settings, rt.data_dir, rt.persona_registry),
+                       dependencies=[Depends(_local_settings_request)])
 
     app.add_middleware(
         CORSMiddleware,
@@ -400,7 +405,10 @@ def create_app(
     def read_preferences() -> PresentationSettings:
         if not preferences_file.is_file():
             return PresentationSettings()
-        return PresentationSettings.model_validate_json(preferences_file.read_text(encoding="utf-8"))
+        saved = PresentationSettings.model_validate_json(preferences_file.read_text(encoding="utf-8"))
+        if not any(p.id == saved.default_persona_id for p in rt.personas.personas):
+            saved.default_persona_id = PresentationSettings().default_persona_id
+        return saved
 
     def settings_view() -> dict[str, Any]:
         models = {key: getattr(rt.settings, key) for key in _MODEL_SETTINGS}
@@ -950,9 +958,15 @@ def create_app(
     user_personas = rt.data_dir / "personas"
 
     @app.get("/assets/{path:path}", include_in_schema=False)
-    async def web_asset(path: str) -> FileResponse:
+    async def web_asset(path: str) -> Response:
         if path.startswith("personas/"):
             persona_path = path.removeprefix("personas/")
+            persona_id, _, relative = persona_path.partition("/")
+            record = rt.persona_registry.get(persona_id)
+            if record and record.source == "user":
+                if relative not in record.files:
+                    raise HTTPException(404, "Asset not found")
+                return RedirectResponse(app.url_path_for("asset", persona_id=persona_id, relative=relative))
             suffix = Path(persona_path).suffix.lower()
             if not any(part.startswith(".") for part in Path(persona_path).parts) and suffix in (
                 ".json", ".webp", ".png", ".jpg", ".jpeg", ".gif", ".avif", ".svg",

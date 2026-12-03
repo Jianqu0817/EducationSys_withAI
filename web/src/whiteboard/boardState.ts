@@ -6,6 +6,7 @@ export type BoardKind =
   | "chart_spec"
   | "concept_graph"
   | "code_block"
+  | "code_sandbox"
   | "pdf_figure";
 
 export type BoardBlock = {
@@ -44,7 +45,7 @@ export function conceptGraphKey(block: BoardBlock): number {
 
 const kinds = new Set<BoardKind>([
   "markdown_math", "comparison_table", "mermaid_diagram", "svg_figure",
-  "chart_spec", "concept_graph", "code_block", "pdf_figure",
+  "chart_spec", "concept_graph", "code_block", "code_sandbox", "pdf_figure",
 ]);
 
 export function asRecord(value: unknown): Record<string, unknown> {

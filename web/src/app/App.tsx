@@ -1,6 +1,8 @@
 import {useCallback, useEffect, useLayoutEffect, useRef, useState} from 'react'
 import {BookOpen, Clapperboard, Clock3, Columns2, FlaskConical, MessageSquareText, PanelLeftClose,
-  PanelLeftOpen, PanelRight, Plus, Settings2, Shapes, ClipboardCheck, X} from 'lucide-react'
+  PanelLeftOpen, PanelRight, Plus, Settings2, Shapes, ClipboardCheck, FolderOpen, Palette, X} from 'lucide-react'
+import {CommandApprovalModal, WorkspaceModal} from '../addons/CommandApprovalModal'
+import {PersonaWorkshopModal} from '../addons/PersonaWorkshopModal'
 import {ClassroomStart} from '../components/classroom/ClassroomStart'
 import {ClassSetup} from '../components/classroom/ClassSetup'
 import {GalgameStageView} from '../components/classroom/GalgameStageView'
@@ -73,7 +75,9 @@ export default function App() {
   const [docs, setDocs] = useState<SourceDoc[]>([])
   const [drawer, setDrawer] = useState<DrawerTab | null>(null)
   const [quote, setQuote] = useState('')
-  const [modal, setModal] = useState<'settings'|'setup'|'summary'|null>(null)
+  const [modal, setModal] = useState<'settings'|'setup'|'summary'|'workshop'|'workspace'|null>(null)
+  const [approvalNotice,setApprovalNotice] = useState(0)
+  const [approvalOpen,setApprovalOpen] = useState(false)
   const [warning, setWarning] = useState('')
   const [connecting, setConnecting] = useState(false)
   const [sending, setSending] = useState(false)
@@ -105,7 +109,7 @@ export default function App() {
   const speech = useDictation(view === 'classroom' && !modal && !drawer ? liveId ?? null : null,
     text => setDraft(previous => previous ? previous + ' ' + text : text), setWarning)
   const sound = useClassroomSound(appearance, demo ? 'demo:'+replayVersion : liveId ?? '', persona,
-    view === 'classroom' && active, !!modal || !!drawer || !!speech?.listening)
+    view === 'classroom' && active, !!modal || approvalOpen || !!drawer || !!speech?.listening)
   const notice = warning || room.error || sound.error
   const {unlock:unlockAudio, armed:audioArmed} = sound
   const soundPreferences = useRef(appearance)
@@ -202,6 +206,7 @@ export default function App() {
           await readSSE(path + '/stream?stop_on_terminal=false&after_seq=' + afterSeq, controller.signal, event => {
             setConnecting(false)
             store.accept(event)
+            if (event.type === 'command_approval_request') setApprovalNotice(event.seq)
             if (event.type === 'run_started') setWarning('')
             if ((event.type === 'run_finished' || event.type === 'run_error') && historicalTurns.has(event.turn_id ?? undefined)) {
               store.settle()
@@ -371,6 +376,7 @@ export default function App() {
     speech={speech} generating={room.running} onAbort={()=>void stopGeneration()}/> : null
   const controls = liveId && !practice ? <div className="lesson-actions">
     <ClassroomControls key={liveId} sessionId={liveId} mode={mode} busy={busy} onModeChange={setMode} onSend={send}/>
+    <button type="button" className="button" onClick={()=>setModal('workspace')}><FolderOpen/>课程目录</button>
     <button type="button" className="button" disabled={busy} onClick={()=>setModal('summary')}><ClipboardCheck/>课后总结</button>
   </div> : undefined
   const conceptSubmit = liveId && !practice ? send : undefined
@@ -400,6 +406,8 @@ export default function App() {
           <Plus/><span className="nav-label">新建或继续课堂</span></button>
         <button className="nav-item" title="观看示范课" aria-label="观看示范课" onClick={watchDemo}>
           <FlaskConical/><span className="nav-label">观看示范课</span></button>
+        <button className="nav-item" title="角色工坊" aria-label="角色工坊" onClick={()=>setModal('workshop')}>
+          <Palette/><span className="nav-label">角色工坊</span></button>
         {demo && <button className="nav-item" title="退出示范回放" aria-label="退出示范回放" onClick={leaveDemo}>
           <MessageSquareText/><span className="nav-label">退出示范回放</span></button>}
       </div>
@@ -432,7 +440,7 @@ export default function App() {
         stage ? <ClassroomTimingContext.Provider value={appearance}><GalgameStageView title={title} subtitle={active ? subtitle : undefined} welcome={welcome}
           context={demo ? '论文精读 · 示范课' : '互动研习'}
           sceneId={scene} sceneName={sceneName} status={status} personaId={persona} teacher={teacher}
-          modalOpen={modal !== null || drawer !== null} isDemo={demo}
+          modalOpen={modal !== null || drawer !== null || approvalOpen} isDemo={demo}
           voiceOn={sound.narrating} voiceBusy={sound.waiting} voiceRead={sound.read} voiceFailed={!!sound.error}
           onVoice={()=>{
             if (sound.narrating) sound.pause()
@@ -459,6 +467,18 @@ export default function App() {
         quote={quote} onQuote={setQuote}/>}
     </main>
 
+    {liveId && !practice && <CommandApprovalModal key={liveId} sessionId={liveId} notice={approvalNotice}
+      available={!modal && !drawer && view==='classroom'} onOpenChange={setApprovalOpen}/>}
+    {modal === 'workspace' && liveId && <WorkspaceModal sessionId={liveId} onClose={()=>setModal(null)}/>}
+    {modal === 'workshop' && <PersonaWorkshopModal onClose={()=>setModal(null)}
+      onCatalogChanged={async()=>{
+        const [choices,saved] = await Promise.all([catalog(),request<DashboardSettings>('/api/settings')])
+        setPeople(choices);setSettings({...defaultSettings,...saved})
+      }}
+      onUsePersona={async id=>{
+        const saved=await request<DashboardSettings>('/api/settings',{method:'PATCH',body:JSON.stringify({default_persona_id:id})})
+        setSettings({...defaultSettings,...saved});setDemoStyle(previous=>({...previous,default_persona_id:id}));setModal(null)
+      }}/>}
     {modal === 'setup' && <Modal label="新建或继续课堂" onClose={() => setModal(null)}>
       <ClassSetup choices={{personas:available.personas, scenes}} persona={settings.default_persona_id}
         scene={settings.default_scene_id} onApply={async (_persona, displayScene, _topic, id) => {if (!id) throw Error('没有可打开的课程。'); await loadLive(id,displayScene,true)}} onClose={() => setModal(null)}/>

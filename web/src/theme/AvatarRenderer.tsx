@@ -1,4 +1,6 @@
-import { useEffect, useState } from 'react';
+import { useCallback, useEffect, useState } from 'react';
+import Live2DAvatarEngine from './Live2DAvatarEngine';
+import type { Live2DPackage } from './live2dBridge';
 import './avatar.css';
 
 const DEFAULT_PERSONA = 'mentor_warm';
@@ -11,6 +13,7 @@ interface CharacterPackage {
   sprites: Record<string, string> & { neutral: string };
   poses?: Record<string, string>;
   portrait: string;
+  live2d?: Live2DPackage;
   pointer_theme?: { color: string; tip_glow: string; sprite_holds_stick?: boolean };
 }
 
@@ -43,36 +46,38 @@ const poseAliases: Record<string, string> = {
   neutral: 'idle',
 };
 
-const characterRequests = new Map<string, Promise<CharacterPackage>>();
-const personaDirectory = (id: string) => '/assets/personas/' + encodeURIComponent(id) + '/';
+type CharacterSource = { directory: string; character: CharacterPackage };
+const characterRequests = new Map<string, Promise<CharacterSource>>();
+
+async function fetchCharacter(id: string): Promise<CharacterSource> {
+  const entry = encodeURIComponent(id) + '/';
+  const customDirectory = '/api/personas/assets/' + entry;
+  const staticDirectory = '/assets/personas/' + entry;
+  const custom = await fetch(customDirectory + 'character.json', { cache: 'no-cache' }).catch(() => null);
+  if (custom?.ok) return { directory: customDirectory, character: await custom.json() };
+  const fallback = await fetch(staticDirectory + 'character.json', { cache: 'no-cache' });
+  if (!fallback.ok) throw new Error('Could not load character package: ' + id);
+  return { directory: staticDirectory, character: await fallback.json() };
+}
 
 function loadCharacter(id: string) {
   const pending = characterRequests.get(id);
   if (pending) return pending;
-
-  const request = fetch(personaDirectory(id) + 'character.json')
-    .then((response) => {
-      if (!response.ok) throw new Error('Could not load character package: ' + id);
-      return response.json() as Promise<CharacterPackage>;
-    })
-    .catch((error: unknown) => {
-      characterRequests.delete(id);
-      throw error;
-    });
-
+  // Share a request between the portrait and pointer, but revalidate when the persona is selected again.
+  const request = fetchCharacter(id).finally(() => characterRequests.delete(id));
   characterRequests.set(id, request);
   return request;
 }
 
 export function useCharacter(requestedId: string) {
-  const [loaded, setLoaded] = useState<{ requestedId: string; id: string; character: CharacterPackage }>();
+  const [loaded, setLoaded] = useState<CharacterSource & { requestedId: string; id: string }>();
 
   useEffect(() => {
     if (!requestedId) return;
     let active = true;
     const showCharacter = (id: string) =>
-      loadCharacter(id).then((character) => {
-        if (active) setLoaded({ requestedId, id, character });
+      loadCharacter(id).then((source) => {
+        if (active) setLoaded({ requestedId, id, ...source });
       });
 
     void showCharacter(requestedId).catch(() => {
@@ -109,7 +114,10 @@ function AvatarPortrait({
   const loaded = useCharacter(personaId);
   const [failedSources, setFailedSources] = useState<string[]>([]);
   const [{ current, outgoing }, setFrames] = useState<SpriteTransition>({});
-  const { sprites, poses, portrait } = loaded?.character ?? {};
+  const [liveStatus, setLiveStatus] = useState<'loading' | 'ready' | 'failed'>('loading');
+  const showLive = useCallback(() => setLiveStatus('ready'), []);
+  const hideLive = useCallback(() => setLiveStatus('failed'), []);
+  const { sprites, poses, portrait, live2d } = loaded?.character ?? {};
   const posture = pointing ? 'point' : poseAliases[pose] ?? pose;
   const aliases = emotionAliases[emotion] ?? [];
   const expression = [emotion, ...aliases].find(key => sprites?.[key]) ?? aliases[0] ?? emotion;
@@ -123,10 +131,22 @@ function AvatarPortrait({
 
   // An idle pose never erases a specific expression.
   const chosenSprite = compact ? portrait : pointingSprite ?? expressionSprite ?? poseSprite;
-  const neutral = loaded && personaDirectory(loaded.id) + loaded.character.sprites.neutral;
-  const desiredSource = loaded && chosenSprite ? personaDirectory(loaded.id) + chosenSprite : undefined;
-  const source = [desiredSource, neutral].find((url) => url && !failedSources.includes(url));
+  const directory = loaded?.directory;
+  const source = [chosenSprite, sprites?.neutral, portrait]
+    .map(path => directory && path ? directory + path : undefined)
+    .find(url => url && !failedSources.includes(url));
   const name = loaded?.character.name ?? '';
+
+  const liveReady = !compact && liveStatus === 'ready';
+  const model = !compact && liveStatus !== 'failed' && loaded?.character.rig_type === 'live2d' ? live2d?.model : undefined;
+  const poseCue = posture === 'explain' ? 'explaining' : posture === 'think' ? 'curious' : posture;
+  const cues = [
+    ...(posture === 'point' ? ['point_board'] : []),
+    ...(emotion === 'neutral' ? [] : [emotion, ...aliases]),
+    poseCue, 'neutral',
+  ];
+  const liveExpression = cues.map(cue => live2d?.expression_map?.[cue]).find(Boolean);
+  const liveMotion = cues.map(cue => live2d?.motion_map?.[cue]).find(Boolean);
 
   useEffect(() => {
     if (compact || !source || source === current?.source) return;
@@ -151,11 +171,11 @@ function AvatarPortrait({
   return (
     <span
       className={['lesson-avatar', compact && 'lesson-avatar--compact', className].filter(Boolean).join(' ')}
-      data-rig={loaded?.character.rig_type}
+      data-rig={liveReady ? 'live2d' : loaded?.character.rig_type === 'live2d' ? 'sprite' : loaded?.character.rig_type}
       data-persona={loaded?.id ?? personaId}
       data-emotion={expression}
       data-pose={posture}
-      aria-hidden={!(compact ? source : current) || undefined}
+      aria-hidden={!(liveReady || (compact ? source : current)) || undefined}
     >
       {compact ? source && (
         <img
@@ -165,7 +185,7 @@ function AvatarPortrait({
           draggable={false}
           onError={() => setFailedSources(previous => [...previous, source])}
         />
-      ) : <span className="lesson-avatar__layers">
+      ) : !liveReady && <span className="lesson-avatar__layers" style={{ gridArea: '1 / 1' }}>
         {outgoing && <img
           key={outgoing.source}
           className="lesson-avatar__image lesson-avatar__image--outgoing"
@@ -183,6 +203,9 @@ function AvatarPortrait({
           draggable={false}
         />}
       </span>}
+      {model && directory && <Live2DAvatarEngine model={model} directory={directory}
+        expression={liveExpression} motion={liveMotion} name={name} ready={liveReady}
+        onReady={showLive} onFallback={hideLive} />}
     </span>
   );
 }

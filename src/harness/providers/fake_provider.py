@@ -379,7 +379,24 @@ class FakeLLMProvider(LLMProvider):
             return
 
         # 6. Teacher interactive turn
-        if not has_tool_result and tools and ("懂了" in last_user or "明白" in last_user):
+        available = {tool.name for tool in tools or []} if not has_tool_result else set()
+        if "blackboard_put_sandbox" in available and "python 实操" in last_user.lower():
+            yield StreamDelta(
+                tool_call_index=0, tool_call_id=f"call_{uuid.uuid4().hex[:8]}", tool_name="blackboard_put_sandbox",
+                tool_args_delta=json.dumps({
+                    "title": "给数字求平方", "instructions": "补全 square 函数，让它返回输入的平方，再试试负数。",
+                    "concept_id": "python_square_function", "concept_name": "用 Python 写平方函数",
+                    "function_name": "square", "starter_code": "def square(x):\n    pass",
+                    "public_cases": [{"args": [4], "expected": 16}],
+                    "cases": [{"args": [-3], "expected": 9}, {"args": [0], "expected": 0}],
+                }, ensure_ascii=False),
+            )
+            reply = "试着补全黑板上的函数。先运行看反馈，写好后提交验收。"
+        elif "request_workspace_command" in available and "列出课程目录" in last_user:
+            yield StreamDelta(tool_call_index=0, tool_call_id=f"call_{uuid.uuid4().hex[:8]}",
+                              tool_name="request_workspace_command", tool_args_delta='{"command":"ls","cwd":"."}')
+            reply = "我申请查看这门课的文件列表。你可以先猜一个文件名，再决定是否批准。"
+        elif not has_tool_result and tools and ("懂了" in last_user or "明白" in last_user):
             # Trigger anti-fake-understanding card
             tc_args = json.dumps(
                 {

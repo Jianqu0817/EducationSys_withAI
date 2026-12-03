@@ -16,8 +16,9 @@ from ..agents.designer import CoursePlanExhaustedError, DesignerAgent
 from ..agents.intake import IntakeAgent, IntakeDecision
 from ..agents.memory_consolidator import MemoryConsolidatorAgent
 from ..agents.practitioner import PractitionerAgent
-from ..agents.teacher import load_teacher_skill, teacher_tools_for_sources
+from ..agents.teacher import SANDBOX_EXERCISE_TOOL, WORKSPACE_COMMAND_TOOL, load_teacher_skill, teacher_tools_for_sources
 from ..grounding.document_store import GroundingChunk, GroundingDocument, GroundingService, SensitivePathError
+from ..grounding.persona_registry import PersonaRegistry
 from ..grounding.research import CurriculumResearcher, ResearchDossier, ResearchSettings, ResearchUnavailableError
 from .gates import ForbiddenPhraseGuard, IsolatedAssessorInput, SanitizedTurn, is_non_attempt
 from .kb_loader import PedagogyKBLoader
@@ -37,6 +38,8 @@ from .models.session import (
 from .models.ui_events import (
     EvidenceLoggedPayload,
     InteractionCardPayload,
+    CommandApprovalPayload,
+    SandboxBoardData,
     INTERNAL_EVENT_TYPES,
     SourceHighlightPayload,
     StageChangePayload,
@@ -46,7 +49,8 @@ from .models.ui_events import (
     WhiteboardPatchPayload,
 )
 from .output_filter import StreamChannelSplitter, UserTextFilter, sanitize_user_text
-from .personas import DEFAULT_PERSONA, DEFAULT_SCENE, load_personas
+from .personas import DEFAULT_PERSONA, DEFAULT_SCENE, Persona, PersonaCatalog, load_personas
+from .sandbox import SandboxExercise, WorkspaceSandbox
 from .projection import (
     CompactionManager, build_dynamic_system_prompt, current_board_target_ids, format_learner_memory_compact, to_llm_messages,
 )
@@ -98,10 +102,12 @@ class _TeacherRound:
 
 _ARTIFACT_TOOLS = frozenset({
     "patch_whiteboard", "emit_interaction_card", "highlight_source", "research_topic", "blackboard_put_figure",
+    "blackboard_put_sandbox", "request_workspace_command",
 })
 _STRUCTURED_TEACHER_ARGS = {
     "patch_whiteboard": {"nodes": list, "edges": list, "block": dict},
     "emit_interaction_card": {"options": list},
+    "blackboard_put_sandbox": {"public_cases": list, "cases": list},
 }
 
 
@@ -545,7 +551,9 @@ class LearningHarnessRuntime:
         self.data_dir = self.settings.data_dir
         self.data_dir.mkdir(parents=True, exist_ok=True)
 
-        self.personas = load_personas(self.data_dir)
+        self._base_personas = load_personas(self.data_dir)
+        self.persona_registry = PersonaRegistry(self.data_dir)
+        self.sandbox = WorkspaceSandbox()
         self.registry = ProviderRegistry(self.settings, force_fake=force_fake)
         self.jsonl_store = JsonlSessionStore(self.data_dir)
         self.sqlite_store = SQLiteStore(self.data_dir / "learnharness.db")
@@ -576,6 +584,15 @@ class LearningHarnessRuntime:
             consolidator=self.consolidator,
             emit_fn=self._emit_event,
         )
+
+    @property
+    def personas(self) -> PersonaCatalog:
+        return self.persona_registry.classroom_catalog(self._base_personas)
+
+    def _session_persona(self, persona_id: str) -> Persona:
+        # A learner can remove a workshop teacher without invalidating their archived lessons.
+        return next((p for p in self.personas.personas if p.id == persona_id),
+                    self._base_personas.teacher(DEFAULT_PERSONA))
 
     def _get_session_lock(self, session_id: str) -> asyncio.Lock:
         return self._session_locks.setdefault(session_id, asyncio.Lock())
@@ -886,7 +903,7 @@ class LearningHarnessRuntime:
             session, blueprint = await self.create_session(
                 topic=previous.topic, learner_id=previous.learner_id, scenario=previous.scenario,
                 target_depth=old_bp.contract.target_depth, control_mode=previous.control_mode,
-                source_doc_ids=previous.source_doc_ids, persona_id=previous.persona_id, scene_id=previous.scene_id,
+                source_doc_ids=previous.source_doc_ids, persona_id=self._session_persona(previous.persona_id).id, scene_id=previous.scene_id,
                 course_plan=plan, previous_report=reports[0],
             )
             updated_plan = self.sqlite_store.get_course_plan(plan.plan_id)
@@ -1175,6 +1192,7 @@ class LearningHarnessRuntime:
             research_overview = draft.decision.get("research_overview") if draft and draft.decision else None
             if research_overview:
                 grounding_excerpts += f"\n\n调研脉络（备课时留存）：\n{research_overview[:900]}"
+            board_events = self.jsonl_store.read_events(session_id)
             system_prompt = build_dynamic_system_prompt(
                 teacher_skill_prompt=load_teacher_skill(self.skills_dir, data_dir=self.data_dir),
                 blueprint=blueprint,
@@ -1183,10 +1201,15 @@ class LearningHarnessRuntime:
                 recent_topics=self.sqlite_store.list_recent_learner_topics(session.learner_id, exclude_session_id=session_id),
                 kb_loader=self.kb_loader,
                 grounding_summary=grounding_excerpts,
-                persona=self.personas.teacher(session.persona_id),
+                persona=self._session_persona(session.persona_id),
                 active_directive=self._teaching_directive(session, blueprint),
-                board_target_ids=current_board_target_ids(self.jsonl_store.read_events(session_id)),
+                board_target_ids=current_board_target_ids(board_events),
             )
+            feedback = next((e.payload for e in reversed(board_events)
+                             if e.type == "internal_thought" and e.payload.get("kind") == "sandbox_feedback"), None)
+            if feedback:
+                system_prompt += (f"\n当前课堂最近一次实操提交（服务端验收）："
+                                  f"{feedback['passed']}/{feedback['total']} 项通过。请据此给出下一步指导。")
             llm_messages = to_llm_messages(
                 system_prompt=system_prompt,
                 history=history,
@@ -1196,6 +1219,11 @@ class LearningHarnessRuntime:
 
             stage = LessonStateMachine.current_stage(blueprint, session)
             tools = teacher_tools_for_sources(self.grounding, session.source_doc_ids)
+            bound = self.sandbox.is_bound(session_id)
+            if session.scenario == "skill" or bound:
+                tools = [*tools, SANDBOX_EXERCISE_TOOL]
+            if bound:
+                tools = [*tools, WORKSPACE_COMMAND_TOOL]
             if stage.stage_id == "stage_warmup":
                 warmup_tools: list[ToolDefinition] = []
                 for tool in tools:
@@ -1492,6 +1520,18 @@ class LearningHarnessRuntime:
         self.jsonl_store.save_meta(updated)
         return updated
 
+    def _teaching_page(self, session_id: str) -> str:
+        current = "page_1"
+        pages = {current}
+        for event in self.jsonl_store.read_events(session_id):
+            if event.type == "whiteboard_patch":
+                action, page = event.payload.get("action"), event.payload.get("page_id")
+                if action == "new_page" and page:
+                    pages.add(page)
+                if action in ("new_page", "focus_page") and page in pages:
+                    current = page
+        return current
+
     async def _execute_teacher_tool(
         self,
         *,
@@ -1564,6 +1604,8 @@ class LearningHarnessRuntime:
                              or wb_payload.page_title.strip() or block is not None)
                 ):
                     raise ValueError("空白板更新没有可显示的内容。请提供板书内容或继续讲解。")
+                if block is not None and block["kind"] == "code_sandbox":
+                    raise ValueError("请用 blackboard_put_sandbox 发布可验收的实操题。")
                 if block is not None and block["kind"] == "pdf_figure":
                     raise ValueError("请用 blackboard_put_figure 裁切当前课堂 PDF 后再贴到板书。")
                 if block is not None and block["kind"] == "svg_figure":
@@ -1581,6 +1623,46 @@ class LearningHarnessRuntime:
             await self._emit_event(session.session_id, turn_id, "whiteboard_patch", wb_payload.model_dump(mode="json"))
             return json.dumps({"ok": True, "action": wb_payload.action, "operation": wb_payload.operation}), session
 
+        if tool_name == "request_workspace_command":
+            try:
+                pending = self.sandbox.request_command(session.session_id, args["command"], args.get("cwd", "."))
+                notice = CommandApprovalPayload.model_validate(pending)
+            except (KeyError, TypeError, ValueError) as exc:
+                return json.dumps({"error": str(exc)}, ensure_ascii=False), session
+            await self._emit_event(session.session_id, turn_id, "command_approval_request", notice.model_dump())
+            return json.dumps({"status": "awaiting_learner_approval", "request_id": notice.request_id}), session
+
+        if tool_name == "blackboard_put_sandbox":
+            if session.scenario != "skill" and not self.sandbox.is_bound(session.session_id):
+                return json.dumps({"error": "当前课程没有启用实操。"}, ensure_ascii=False), session
+            try:
+                public, private = args["public_cases"], args["cases"]
+                if not public or not private:
+                    raise ValueError("至少需要一个公开用例和一个独立验收用例。")
+                exercise = SandboxExercise(
+                    concept_id=args["concept_id"], concept_name=args["concept_name"],
+                    function_name=args["function_name"], starter_code=args["starter_code"], cases=public + private,
+                )
+                assertions = [
+                    f"assert {exercise.function_name}({', '.join(map(repr, case.args))}) == {case.expected!r}"
+                    for case in exercise.cases[:len(public)]
+                ]
+                data = SandboxBoardData.model_validate({**args, "session_id": session.session_id, "assertions": assertions})
+                block_id = f"lab_{uuid.uuid4().hex[:12]}"
+                patch = WhiteboardPatchPayload(
+                    action="upsert_block", page_id=self._teaching_page(session.session_id), note=data.instructions,
+                    block={"kind": "code_sandbox", "element_id": block_id,
+                           "title": args["title"], "data": data.model_dump()},
+                )
+            except (KeyError, TypeError, ValueError) as exc:
+                return json.dumps({"error": str(exc)}, ensure_ascii=False), session
+            shown = await self._emit_event(session.session_id, turn_id, "whiteboard_patch", patch.model_dump())
+            await self._emit_event(session.session_id, turn_id, "internal_thought", {
+                "kind": "sandbox_exercise", "block_id": block_id, "board_event_id": shown.event_id,
+                "exercise": exercise.model_dump(mode="json"),
+            })
+            return json.dumps({"ok": True, "element_id": block_id}), session
+
         if tool_name == "blackboard_put_figure":
             from ..grounding.pdf_vision import PdfVisionService
             from .tools_pdf import blackboard_put_figure
@@ -1594,16 +1676,7 @@ class LearningHarnessRuntime:
             except (FileNotFoundError, SensitivePathError, TypeError, ValueError) as exc:
                 return json.dumps({"error": str(exc)}, ensure_ascii=False), session
 
-            # Match the teaching page selected by the existing board events.
-            pages = {patch.page_id}
-            for event in self.jsonl_store.read_events(session.session_id):
-                if event.type != "whiteboard_patch":
-                    continue
-                action, page_id = event.payload.get("action"), event.payload.get("page_id")
-                if action == "new_page" and page_id:
-                    pages.add(page_id)
-                if action in ("new_page", "focus_page") and page_id in pages:
-                    patch.page_id = page_id
+            patch.page_id = self._teaching_page(session.session_id)
             await self._emit_event(session.session_id, turn_id, "whiteboard_patch", patch.model_dump(mode="json"))
             assert patch.block is not None
             return json.dumps({"ok": True, "element_id": patch.block["element_id"]}), session

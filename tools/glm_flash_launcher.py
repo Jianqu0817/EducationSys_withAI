@@ -9,6 +9,11 @@ from pathlib import Path
 
 
 def main() -> None:
+    if sys.argv[1:2] == ["--workspace-sandbox-helper"]:
+        from src.harness.sandbox import run_workspace_helper
+
+        raise SystemExit(run_workspace_helper(sys.argv[1:]))
+
     # HarnessSettings reads .env from this directory, not from the bundle or launch folder.
     local_app_data = Path(os.getenv("LOCALAPPDATA") or Path.home() / "AppData" / "Local")
     work_dir = local_app_data / "LearningHarness-Tryout" / "zai"
