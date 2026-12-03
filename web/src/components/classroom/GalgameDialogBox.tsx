@@ -1,5 +1,5 @@
 import { createContext, useContext, useEffect, useRef, useState, type ReactNode } from "react";
-import { ArrowRight, ChevronDown, MessageSquareText, Pause, Play, Volume2, VolumeX } from "lucide-react";
+import { ArrowRight, ChevronDown, Lightbulb, MessageSquareText, Pause, Play, Volume2, VolumeX } from "lucide-react";
 import { useClassroomStore } from "../../app/classroomStore";
 import type { ToolStatus } from "../../app/protocol";
 import "../../theme/galgame-dialog.css";
@@ -130,29 +130,31 @@ export function GalgameDialogBox({ teacher, portrait, pointing, modalOpen, onLog
         {at + 1} <span>/</span> {beats.length}
       </span>}
     </header>
-    <button className="galgame-dialog__line" type="button" onClick={advance}
-      aria-label={full ? hasNext ? "播放下一拍" : "本拍已读完" : "显示整句"}>
-      <span className="galgame-dialog__reserve" aria-hidden="true">{text}</span>
-      <span className="galgame-dialog__speech" aria-hidden="true">{characters.slice(0, count).join("")}
-        {!full && <i className="galgame-dialog__caret" />}
-      </span>
-    </button>
-    <span className="galgame-dialog__accessible" aria-live="polite">{speaker}：{text}</span>
-    {progressStatus && beat && <p className="galgame-tool-progress" role="status">
-      <span className="classroom-tool-progress" data-status={progressStatus.status}>{progressStatus.label}</span>
-    </p>}
+    <div className="galgame-dialog__body">
+      <button className="galgame-dialog__line" type="button" onClick={advance}
+        aria-label={full ? hasNext ? "播放下一拍" : "本拍已读完" : "显示整句"}>
+        <span className="galgame-dialog__reserve" aria-hidden="true">{text}</span>
+        <span className="galgame-dialog__speech" aria-hidden="true">{characters.slice(0, count).join("")}
+          {!full && <i className="galgame-dialog__caret" />}
+        </span>
+      </button>
+      <span className="galgame-dialog__accessible" aria-live="polite">{speaker}：{text}</span>
+      {progressStatus && beat && <p className="galgame-tool-progress" role="status">
+        <span className="classroom-tool-progress" data-status={progressStatus.status}>{progressStatus.label}</span>
+      </p>}
+    </div>
     <footer className="galgame-dialog__controls">
       <div className="galgame-dialog__tools">
-        <button type="button" onClick={onVoice} aria-pressed={voiceOn} title={voiceFailed ? "重试朗读" : voiceOn ? "暂停朗读" : "开启朗读"}>
-          {voiceOn ? <Volume2/> : <VolumeX/>}{voiceFailed ? "重试朗读" : "朗读"}</button>
-        <button type="button" onClick={toggleAuto} aria-pressed={auto}>{auto ? <Pause /> : <Play />}自动连播</button>
-        <button type="button" onClick={() => { settle(); onLog(); }} disabled={!beat || skip}><ChevronDown />展开全部</button>
-        <button type="button" onClick={onLog} className="galgame-dialog__history"><MessageSquareText />对话记录</button>
+        <button type="button" onClick={onVoice} aria-pressed={voiceOn} aria-label={voiceFailed ? "重试朗读" : voiceOn ? "暂停朗读" : "开启朗读"}
+          title={voiceFailed ? "重试朗读" : voiceOn ? "暂停朗读" : "开启朗读"}>{voiceOn ? <Volume2/> : <VolumeX/>}</button>
+        <button type="button" onClick={toggleAuto} aria-pressed={auto} title="自动连播" aria-label="自动连播">{auto ? <Pause /> : <Play />}</button>
+        <button type="button" onClick={() => { settle(); onLog(); }} disabled={!beat || skip} title="展开全部" aria-label="展开全部"><ChevronDown /></button>
+        <button type="button" onClick={onLog} title="对话记录" aria-label="对话记录"><MessageSquareText /></button>
       </div>
       {full && !hasNext && !running && isDemo && beat
         ? <button type="button" className="galgame-dialog__next" onClick={onReplay}>重新播放 <ArrowRight /></button>
         : showContinue ? <div className="galgame-dialog__actions">
-          {moreExample && <button type="button" onClick={moreExample}>举个例子</button>}
+          {moreExample && <button type="button" onClick={moreExample} title="举个例子" aria-label="举个例子"><Lightbulb /></button>}
           <button type="button" className="galgame-dialog__next galgame-dialog__continue" onClick={continueLesson} aria-keyshortcuts="Space">
             继续讲课 <kbd aria-hidden="true">Space</kbd><ArrowRight aria-hidden="true" />
           </button>

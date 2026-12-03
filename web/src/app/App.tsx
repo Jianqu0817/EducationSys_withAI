@@ -60,6 +60,7 @@ export default function App() {
   const room = useClassroomStore()
   const [view, setView] = useState<View>('classroom')
   const [collapsed, setCollapsed] = useState(false)
+  const [stageNavOpen, setStageNavOpen] = useState(false)
   const [people, setPeople] = useState<Catalog | null>(null)
   const [localSettings, setLocalSettings] = useState(false)
   const [settings, setSettings] = useState<DashboardSettings>(defaultSettings)
@@ -105,6 +106,8 @@ export default function App() {
   const current = room[room.layout]
   const subtitle = demo ? demoDoc.title : current.section?.stage_title ?? '互动研习'
   const stage = room.layout === 'stage'
+  const immersive = view === 'classroom' && active && stage
+  const navCollapsed = immersive ? !stageNavOpen : collapsed
   const currentDocs = demo ? [demoDoc] : docs
   const snapshot = latest?.session.session_id === liveId ? latest : live
   const practice = !demo && snapshot?.session.kind === 'practice'
@@ -434,9 +437,9 @@ export default function App() {
   const canContinue = Boolean(liveId && !demo && !practice && !busy && !connecting && !visibleCard && !pendingStageCard && !lessonEnded)
   const onContinue = canContinue ? () => { void send('请继续讲下一部分。') } : undefined
   const onMoreExample = canContinue ? () => { void send('请针对刚才这一点举一个具体例子。') } : undefined
+  const practiceAction = practice && !visibleCard && !busy && <button className="button" onClick={()=>void send('请出下一道变式题。')}>继续练一道</button>
   const card = visibleCard ? <InteractionCard key={visibleCard.card_id ?? visibleCard.title}
-    card={visibleCard} busy={busy} isDemo={demo} onAnswer={send}/> :
-    practice && !busy && <button className="button" onClick={()=>void send('请出下一道变式题。')}>继续练一道</button>
+    card={visibleCard} busy={busy} isDemo={demo} onAnswer={send}/> : practiceAction
   const prompt = liveId ? <Composer key={liveId} busy={busy} draft={draft} onDraft={setDraft} onSend={send}
     speech={speech} generating={room.running} onAbort={()=>void stopGeneration()}/> : null
   const controls = liveId && !practice ? <div className="lesson-actions">
@@ -463,7 +466,7 @@ export default function App() {
   const welcome = !active && <ClassroomStart onSetup={openSetup} onDemo={watchDemo}
     onResume={session => enterCourse(session.session_id, session.kind)}/>
 
-  return <BoardReadingContext.Provider value={{onAskQuote:askQuote,onReadingChange:setBoardReading}}><div className={'workbench' + (collapsed ? ' nav-collapsed' : '')}>
+  return <BoardReadingContext.Provider value={{onAskQuote:askQuote,onReadingChange:setBoardReading}}><div className={'workbench' + (navCollapsed ? ' nav-collapsed' : '')} data-immersive={immersive}>
     <aside className="sidebar" aria-label="工作台导航">
       <div className="brand"><span className="brand-icon"><BookOpen/></span>
         <span className="nav-label">LearnHarness</span></div>
@@ -487,13 +490,14 @@ export default function App() {
     </aside>
 
     <header className="topbar">
-      <button className="icon-btn" aria-label={collapsed ? '展开导航栏' : '折叠导航栏'}
-        title={collapsed ? '展开导航栏' : '折叠导航栏'} onClick={() => setCollapsed(!collapsed)}>
-        {collapsed ? <PanelLeftOpen/> : <PanelLeftClose/>}</button>
+      <button className="icon-btn" aria-label={navCollapsed ? '展开导航栏' : '折叠导航栏'}
+        title={navCollapsed ? '展开导航栏' : '折叠导航栏'}
+        onClick={() => immersive ? setStageNavOpen(!stageNavOpen) : setCollapsed(!collapsed)}>
+        {navCollapsed ? <PanelLeftOpen/> : <PanelLeftClose/>}</button>
       <span className="topbar-title">{navItems.find(item => item.id === view)?.label}</span>
       <nav className="layout-switch" aria-label="课堂布局">
-        <button className="button" aria-pressed={view === 'classroom' && !stage} onClick={() => selectLayout('studio')}><Columns2/>工作台</button>
-        <button className="button" aria-pressed={view === 'classroom' && stage} onClick={() => selectLayout('stage')}><Clapperboard/>沉浸课堂</button>
+        <button className="button" aria-label="工作台" title="工作台" aria-pressed={view === 'classroom' && !stage} onClick={() => selectLayout('studio')}><Columns2/><span>工作台</span></button>
+        <button className="button" aria-label="沉浸课堂" title="沉浸课堂" aria-pressed={view === 'classroom' && stage} onClick={() => selectLayout('stage')}><Clapperboard/><span>沉浸课堂</span></button>
       </nav>
       <div className="topbar-actions">
         <span className="connection-label"><i/>{status}</span>
@@ -531,9 +535,9 @@ export default function App() {
             }
           }}
           onSubmitConceptMap={conceptSubmit} conceptSubmitBusy={busy}
-          onLog={() => setDrawer('log')} onReplay={() => {setWarning(''); setReplayVersion(value => value + 1)}}>
-          {card}{alert}{prompt}
-        </GalgameStageView></ClassroomTimingContext.Provider></ClassroomActionsContext.Provider> :
+          onLog={() => setDrawer('log')} onReplay={() => {setWarning(''); setReplayVersion(value => value + 1)}}
+          composer={prompt} notice={alert} practiceAction={practiceAction}
+          exercise={visibleCard && visibleCard.card_kind !== 'learning_contract' ? {id:visibleCard.card_id ?? visibleCard.title, card} : undefined}/></ClassroomTimingContext.Provider></ClassroomActionsContext.Provider> :
         welcome ? <div className="workspace-reading studio-reading">{welcome}{alert}</div> :
         <StudioView title={title} subtitle={subtitle} teacher={teacher} personaId={persona} isDemo={demo}
           evidenceTarget={evidenceTarget} onAskQuote={askQuote} onSubmitConceptMap={conceptSubmit} conceptSubmitBusy={busy}

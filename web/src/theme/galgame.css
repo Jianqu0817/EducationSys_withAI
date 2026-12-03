@@ -52,21 +52,6 @@
   padding: var(--space-5) clamp(var(--space-4), 4vw, var(--space-16)) var(--space-3);
 }
 
-.galgame-stage__frame:has(> .composer) {
-  --stage-composer-space: var(--space-10);
-}
-
-.galgame-stage:not([data-presentation="welcome"]) .galgame-stage__frame {
-  padding-inline: clamp(var(--space-2), 2.4vw, var(--space-8));
-}
-
-.galgame-stage[data-presentation="board"] .galgame-stage__frame {
-  --board-height-gain: clamp(var(--space-8), calc(100svh - 644px), var(--space-14));
-}
-.galgame-stage[data-presentation="board"] .galgame-stage__context {
-  display: none;
-}
-
 .galgame-stage__heading {
   display: flex;
   justify-content: space-between;
@@ -167,47 +152,6 @@
   height: auto;
 }
 
-.galgame-stage[data-presentation="standing"] .galgame-stage__set[data-cast="true"] {
-  container-type: inline-size;
-  isolation: isolate;
-  --cast-span: clamp(100px, 24cqw, 288px);
-  --cast-overhang: clamp(44px, 11cqw, 152px);
-}
-
-.galgame-stage[data-presentation="standing"] .galgame-stage__set[data-cast="true"] > .galgame-stage__board {
-  margin-inline-end: var(--cast-overhang);
-  z-index: auto;
-}
-
-.galgame-stage[data-presentation="standing"] .galgame-stage__cast {
-  position: absolute;
-  inset-block: calc(2 * var(--space-10)) calc(-1 * var(--space-2));
-  inset-inline-end: 0;
-  width: var(--cast-span);
-  pointer-events: none;
-  z-index: 1;
-}
-
-.galgame-stage[data-presentation="standing"] .galgame-stage__cast .lesson-avatar {
-  inset: 0;
-}
-
-/* The teacher stands across the frame, with the writing area stopping before the silhouette. */
-.galgame-stage[data-presentation="standing"] .galgame-stage__set[data-cast="true"] :is(.blackboard__content, .blackboard__empty) {
-  width: calc(100% - var(--cast-span) + var(--cast-overhang) - var(--space-2));
-  margin-inline-start: 0;
-}
-
-.galgame-stage[data-presentation="standing"] .blackboard :is(.blackboard__toolbar, .blackboard__pagination) {
-  position: relative;
-  z-index: 2;
-  background: var(--color-surface);
-}
-
-.galgame-stage[data-presentation="standing"] .blackboard__toolbar {
-  border-radius: var(--radius-paper) var(--radius-paper) 0 0;
-}
-
 .galgame-stage > .galgame-stage__frame > .room-footer {
   color: var(--stage-muted);
 }
@@ -242,19 +186,10 @@
 }
 
 @media (max-width: 540px) {
-  .galgame-stage[data-presentation="board"] .galgame-stage__frame {
-    --board-height-gain: 0px;
-  }
-
-  .galgame-stage__frame {
+  .galgame-stage[data-presentation="welcome"] .galgame-stage__frame {
     --stage-board-height: var(--stage-mobile-board-height);
     gap: var(--space-2);
     padding: var(--space-3) var(--space-2);
-  }
-
-  .galgame-stage__frame:has(> .composer) {
-    --stage-board-height: min(var(--stage-mobile-board-height), 38svh);
-    --stage-composer-space: calc(2 * var(--space-10));
   }
 
   .galgame-stage__heading {
@@ -290,4 +225,196 @@
     inset-block: 0;
     height: 100%;
   }
+}
+
+/* Classroom chrome stays in the viewport; only the writing surface scrolls. */
+.galgame-stage:not([data-presentation="welcome"]) {
+  block-size: 100%;
+  min-block-size: 0;
+}
+
+.galgame-stage:not([data-presentation="welcome"]) .galgame-stage__frame {
+  width: 100%;
+  grid-template-rows: auto minmax(0, 1fr);
+  align-content: stretch;
+  gap: var(--space-2);
+  padding: var(--space-2) clamp(var(--space-2), 2vw, var(--space-8)) var(--space-3);
+}
+
+.galgame-stage:not([data-presentation="welcome"]) .galgame-stage__heading { align-items: center; flex-direction: row; }
+.galgame-stage:not([data-presentation="welcome"]) .galgame-stage__set { container-type: inline-size; }
+.galgame-stage:not([data-presentation="welcome"]) .galgame-stage__title {
+  display: flex;
+  align-items: baseline;
+  gap: var(--space-3);
+}
+.galgame-stage:not([data-presentation="welcome"]) .galgame-stage__title :is(h1, p) {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.galgame-stage:not([data-presentation="welcome"]) .galgame-stage__title h1 {
+  flex: 0 1 auto;
+  margin: 0;
+  font-size: var(--text-ui-xl);
+}
+.galgame-stage:not([data-presentation="welcome"]) .galgame-stage__title p { font-size: var(--text-ui-sm); }
+.galgame-stage:not([data-presentation="welcome"]) :is(.galgame-stage__context, .galgame-stage__status) { display: none; }
+.galgame-stage:not([data-presentation="welcome"]) .galgame-stage__location {
+  background: transparent;
+  padding: 0;
+  border: 0;
+  min-height: var(--control-sm);
+  color: var(--stage-muted);
+}
+
+.galgame-stage:not([data-presentation="welcome"]) .galgame-stage__board { z-index: auto; }
+.galgame-stage[data-presentation="standing"] .galgame-stage__set[data-cast="true"] {
+  --cast-span: clamp(112px, 23cqw, 320px);
+}
+.galgame-stage[data-presentation="standing"] .galgame-stage__cast {
+  position: absolute;
+  inset-block: calc(2 * var(--space-10)) clamp(76px, 13%, 116px);
+  inset-inline-end: var(--space-2);
+  width: var(--cast-span);
+  pointer-events: none;
+  z-index: 1;
+}
+.galgame-stage[data-presentation="standing"] .galgame-stage__cast .lesson-avatar { inset: 0; }
+
+/* Put the dock on the board's ledge, away from the scrollable writing and the cast's feet. */
+.galgame-stage .blackboard:has(.blackboard__ledge) .blackboard__frame {
+  display: flex;
+  flex-direction: column;
+  background: linear-gradient(145deg, var(--board-surface), var(--board-depth));
+}
+.galgame-stage .blackboard[data-variant="chalk"]:has(.blackboard__ledge) .blackboard__frame {
+  border: var(--space-1) solid color-mix(in srgb, var(--stage-warm-metal) 80%, var(--stage-warm-metal-light));
+  padding: 0;
+}
+.galgame-stage .blackboard:has(.blackboard__ledge) .blackboard__surface {
+  min-height: 0;
+  background: none;
+  border-radius: 0;
+  box-shadow: none;
+}
+.galgame-stage .blackboard:has(.blackboard__ledge) .blackboard__content { max-width: none; }
+.galgame-stage[data-presentation="standing"] .galgame-stage__set[data-cast="true"] .blackboard__surface {
+  margin-inline-end: calc(var(--cast-span) + var(--space-2));
+  box-shadow: var(--line-thin) 0 0 var(--board-rule);
+}
+.galgame-stage[data-setting="illustrated"] .blackboard:has(.blackboard__ledge) {
+  background: var(--chalk-surface);
+  border-color: var(--stage-light-border);
+}
+.galgame-stage[data-setting="illustrated"] .blackboard :is(.blackboard__toolbar, .blackboard__pagination) {
+  background: color-mix(in srgb, var(--chalk-depth) 82%, var(--chalk-surface));
+  color: var(--stage-light-ink);
+  border-color: var(--chalk-rule);
+  min-height: var(--control-md);
+}
+.galgame-stage[data-setting="illustrated"] .blackboard :is(.blackboard__heading svg, .blackboard__download,
+  .blackboard__arrows, .blackboard__page, .blackboard__page-num) { color: var(--stage-light-muted); }
+.galgame-stage[data-setting="illustrated"] .blackboard :is(.blackboard__page, .blackboard__download, .blackboard__arrows button):not(:disabled):hover,
+.galgame-stage[data-setting="illustrated"] .blackboard :is(.blackboard__focus[aria-pressed="true"], .blackboard__page[aria-current="page"]) {
+  color: var(--stage-light-ink);
+  background: var(--chalk-diagram-fill);
+  border-color: var(--chalk-rule);
+}
+
+.galgame-stage .blackboard__ledge {
+  flex: none;
+  position: relative;
+  z-index: 2;
+  padding: var(--space-1) var(--space-2) var(--space-2);
+}
+.galgame-stage__dock {
+  --dock-ink: var(--color-ink);
+  --dock-muted: var(--color-ink-soft);
+  --dock-glass: color-mix(in srgb, var(--color-surface) 84%, transparent);
+  --dock-line: color-mix(in srgb, var(--color-ink) 20%, transparent);
+  --dock-highlight: color-mix(in srgb, var(--color-accent-soft) 76%, transparent);
+  display: grid;
+  gap: var(--space-1);
+}
+.galgame-stage[data-setting="illustrated"] .galgame-stage__dock {
+  --dock-ink: var(--stage-light-ink);
+  --dock-muted: var(--stage-light-muted);
+  --dock-glass: rgb(20 30 28 / 68%);
+  --dock-line: rgb(255 248 235 / 24%);
+  --dock-highlight: rgb(250 237 215 / 15%);
+}
+.galgame-stage__response {
+  display: flex;
+  align-items: end;
+  justify-content: end;
+  gap: var(--space-2);
+}
+.galgame-stage__composer { position: relative; flex: 1 1 auto; min-width: 0; }
+.galgame-stage__composer .composer {
+  padding: 1px var(--space-1);
+  gap: var(--space-1);
+  border-radius: var(--radius-md);
+  border-color: var(--dock-line);
+  color: var(--dock-ink);
+  background: var(--dock-glass);
+  backdrop-filter: blur(var(--stage-glass-blur));
+}
+.galgame-stage__composer .composer:focus-within { border-color: var(--color-focus); }
+.galgame-stage__composer .composer input:not([type=range],[type=checkbox]) {
+  background: transparent;
+  color: inherit;
+}
+.galgame-stage__composer .composer input::placeholder { color: var(--dock-muted); }
+.galgame-stage__composer .composer .icon-btn:not(.primary) { color: var(--dock-muted); }
+.galgame-stage__composer .composer .icon-btn:not(.primary):hover { background: var(--dock-highlight); }
+.galgame-stage__composer .study-muted,
+.galgame-stage__notice {
+  position: absolute;
+  inset-inline: 0;
+  inset-block-end: 100%;
+  z-index: 2;
+  margin-block-end: var(--space-1);
+}
+.galgame-stage__composer .study-muted {
+  padding: var(--space-1) var(--space-2);
+  border-radius: var(--radius-sm);
+  color: var(--color-ink);
+  background: var(--color-surface);
+}
+.galgame-stage__notice { inset-inline: var(--space-2); }
+.galgame-stage__notice .inline-alert { margin: 0; }
+.galgame-stage__response-actions { display: flex; }
+.galgame-stage__response-actions:empty { display: none; }
+.galgame-stage__exercise-trigger.icon-btn {
+  color: var(--dock-ink);
+  background: var(--dock-glass);
+  border-color: var(--dock-line);
+}
+.galgame-stage__exercise-trigger.icon-btn:hover,
+.galgame-stage__exercise-trigger.icon-btn:has(+ :popover-open) { background: var(--dock-highlight); }
+.galgame-stage__exercise {
+  position: fixed;
+  inset: auto var(--space-8) calc(3 * var(--control-md) + var(--space-2)) auto;
+  width: min(360px, calc(100vw - var(--space-6)));
+  max-height: min(65dvh, 520px);
+  overflow: auto;
+  overscroll-behavior: contain;
+  margin: 0;
+  padding: var(--space-2);
+  border: var(--line-thin) solid var(--color-border);
+  border-radius: var(--radius-paper);
+  color: var(--color-ink);
+  background: var(--color-surface);
+  box-shadow: var(--shadow-paper);
+}
+.galgame-stage__exercise .interaction-card { margin: 0; padding-inline-end: var(--space-8); }
+.galgame-stage__exercise-close { position: absolute; inset: var(--space-2) var(--space-2) auto auto; }
+
+@media (max-width: 740px) {
+  .galgame-stage:not([data-presentation="welcome"]) :is(.galgame-stage__title p, .galgame-stage__location > span) { display: none; }
+  .galgame-stage__exercise { inset-inline-end: var(--space-2); }
+}
+@media (max-height: 460px) {
+  .galgame-stage:not([data-presentation="welcome"]) .galgame-stage__heading { gap: var(--space-1); }
 }

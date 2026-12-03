@@ -39,8 +39,7 @@
 @media (max-width:520px){.lesson-actions>.button{margin-left:0}.summary-panel{padding:var(--space-3)}}
 
 /* The stage and workbench show the same live tool step without moving the conversation. */
-.galgame-tool-progress { margin-block-end: var(--space-2); }
-.studio-tool-progress, .studio-continue, .galgame-dialog__actions {
+.studio-tool-progress, .studio-continue {
   display: flex;
   align-items: center;
   flex-wrap: wrap;
@@ -68,19 +67,28 @@
 }
 .classroom-tool-progress[data-status="done"] { background: var(--color-canvas); color: var(--color-ink-soft); }
 .classroom-tool-progress[data-status="error"] { background: var(--color-canvas); color: var(--color-danger); }
-.galgame-dialog__actions { justify-content: flex-end; gap: var(--space-1); }
-.galgame-dialog__controls .galgame-dialog__continue {
-  background: var(--button-fill);
-  color: var(--button-label);
+/* Keep the stage almost edge to edge, without taking navigation away. */
+.workbench[data-immersive="true"] { --active-sidebar-width: var(--space-12); position: relative; }
+.workbench[data-immersive="true"] .topbar,
+.workbench[data-immersive="true"] .main-view { grid-column: 2; }
+.workbench[data-immersive="true"] .main-view { overflow: clip; }
+.workbench[data-immersive="true"] .sidebar-content,
+.workbench[data-immersive="true"] .sidebar-footer { padding-inline: var(--space-1); }
+.workbench[data-immersive="true"] .brand { padding-inline: var(--space-2); }
+.workbench[data-immersive="true"]:not(.nav-collapsed) .sidebar {
+  position: absolute;
+  inset: var(--topbar-height) auto 0 0;
+  z-index: 12;
+  inline-size: min(var(--sidebar-width), 74vw);
+  box-shadow: var(--shadow-paper);
 }
-.galgame-dialog__controls .galgame-dialog__continue:hover:not(:disabled) {
-  background: var(--color-ink);
-  color: var(--color-surface);
-}
-.galgame-dialog__continue kbd { color: inherit; opacity: .82; }
-@media (max-width: 540px) {
-  .galgame-dialog__controls { flex-wrap: wrap; }
-  .galgame-dialog__actions { margin-inline-start: auto; }
+.workbench[data-immersive="true"]:not(.nav-collapsed) .sidebar :is(.nav-label, .nav-heading) { display: block; }
+.workbench[data-immersive="true"]:not(.nav-collapsed) .sidebar .nav-item { justify-content: flex-start; }
+.workbench[data-immersive="true"] .lesson-options-trigger { border-color: transparent; }
+@media (max-width: 740px) {
+  .workbench[data-immersive="true"] { --active-sidebar-width: var(--space-10); }
+  .workbench[data-immersive="true"] .brand { padding-inline: var(--space-1); }
+  .workbench[data-immersive="true"] :is(.layout-switch, .lesson-options-trigger) span { display: none; }
 }
 
 .classroom-rich-text { min-width: 0; overflow-wrap: anywhere; }

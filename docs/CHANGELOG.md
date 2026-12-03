@@ -1,5 +1,20 @@
 # Learning Harness 变更日志
 
+## [0.3.1] · 2026-12-03 · 教学 Skill 学术准则升级与沉浸课堂舞台体验打磨
+
+**版本范围：** `feat/p2-harness-core-foundation`（在 `v0.3.0` 基础上升级 4 份教学 Skill 并打磨 Galgame 沉浸舞台与板书布局）。
+
+### 核心新增与改进
+
+- **教学 Skill 学术化升级**（[assessor.md](../skills/assessor.md)、[designer.md](../skills/designer.md)、[teacher.md](../skills/teacher.md)、[practitioner.md](../skills/practitioner.md)）：
+  - **学习成效优先的逆向归因**：课后复盘先核验实质学习成效及高频即时形成性评估/反馈闭环，再按 `RU_035` 逆向追查蓝图失配与执教问题；
+  - **先备知识基线参照**：教师主课堂引擎新增前置微型学情探查（Step 0），SOLO/ICAP 评估与精准诊断显式纳入已有先备知识基线，区分结构增值与旧知惯性复述；
+  - **阶梯式泛化出题与低摩擦诊断作业**：支持单轴纠偏后向 2–3 个正交变量轴协同扰动提升知识泛化性（`MS_063`），并在诊断性微测与轻量化作业中显式启用不定项/多项选择（`MS_060`）。
+- **沉浸课堂舞台与对话框视觉打磨**：
+  - 优化 `GalgameStageView`、`GalgameDialogBox`、`BlackboardStage` 与对应样式（`galgame.css`、`galgame-dialog.css`、`wave-classroom.css`、`App.tsx`）的布局紧凑度与交互细节。
+
+---
+
 ## [0.3.0] · 2026-12-03 · 多步联网与 PDF 下载 Harness、长文精读、继续讲课与小Z桌面图标
 
 **版本范围：** `feat/p2-harness-core-foundation`（在 `v0.2.0` 基础上补齐多步工具链、课堂长文体验与桌面端品牌图标）。
