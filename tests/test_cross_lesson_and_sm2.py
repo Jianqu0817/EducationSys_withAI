@@ -5,12 +5,13 @@ from contextlib import closing
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
+import pytest
 from fastapi.testclient import TestClient
 
 from src.api.app import create_app
 from src.harness.models.assessment_report import ProposedMasteryUpdate, RevisionDirective
 from src.harness.providers.registry import HarnessSettings
-from src.harness.runtime import LearningHarnessRuntime
+from src.harness.runtime import LearningHarnessRuntime, LessonProgressError
 from src.harness.storage import SQLiteStore
 
 
@@ -61,6 +62,39 @@ def test_course_plans_and_negotiated_practice_preference(tmp_path: Path) -> None
         patched = client.patch("/api/learners/default_learner/memory/profile", json={"practice_preference": "none"})
         assert patched.status_code == 422
         assert len(runtime.sqlite_store.list_sessions()) == 2
+
+
+@pytest.mark.parametrize("memory_recovers", [True, False])
+async def test_next_lesson_requires_memory_without_repeating_fresh_assessment(tmp_path: Path, monkeypatch, memory_recovers) -> None:
+    runtime = _runtime(tmp_path)
+    session, _ = await runtime.create_session(topic="矩阵乘法", learner_id="student")
+    session_id = session.session_id
+    await runtime.submit_turn(session_id, "我不知道选哪两个向量。")
+    await runtime.wait_for_turn(session_id)
+
+    async def unavailable(**_):
+        raise RuntimeError("memory fixture error")
+
+    monkeypatch.setattr(runtime.consolidator, "consolidate", unavailable)
+    assessment_job, memory_job = await runtime.run_assessment_and_memory(session_id)
+    assert (await runtime.jobs.await_job(assessment_job.job_id)).status == "completed"
+    assert (await runtime.jobs.await_job(memory_job.job_id)).status == "failed"
+
+    reopened = _runtime(tmp_path)
+    if memory_recovers:
+        next_session, blueprint, _ = await reopened.create_next_lesson(session_id)
+        assert next_session.session_id != session_id and blueprint.lesson_index == 2
+        assert reopened.sqlite_store.list_user_insights(session.learner_id)
+    else:
+        monkeypatch.setattr(reopened.consolidator, "consolidate", unavailable)
+        with pytest.raises(LessonProgressError, match="上一节课的记忆提炼不可用"):
+            await reopened.create_next_lesson(session_id)
+        assert [s.session_id for s in reopened.sqlite_store.list_sessions()] == [session_id]
+
+    jobs = reopened.sqlite_store.list_jobs(session_id)
+    assert {job.job_id for job in jobs if job.job_type == "assess"} == {assessment_job.job_id}
+    retried, = [job for job in jobs if job.job_type == "consolidate_memory" and job.job_id != memory_job.job_id]
+    assert retried.status == ("completed" if memory_recovers else "failed")
 
 
 async def test_sm2_uses_p2_schedules_evidence_and_warms_up_next_lesson(tmp_path: Path) -> None:

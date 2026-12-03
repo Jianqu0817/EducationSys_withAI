@@ -53,6 +53,7 @@
         "stage_directive",
         "source_highlight",
         "whiteboard_patch",
+        "command_approval_request",
         "interaction_card",
         "evidence_logged",
         "memory_updated",
@@ -277,6 +278,60 @@
           "payload"
         ]
       }
+    },
+    {
+      "if": {
+        "properties": {
+          "type": {
+            "const": "command_approval_request"
+          }
+        },
+        "required": [
+          "type"
+        ]
+      },
+      "then": {
+        "properties": {
+          "payload": {
+            "description": "Public notice; only the local approval endpoint supplies the one-use token.",
+            "properties": {
+              "request_id": {
+                "title": "Request Id",
+                "type": "string"
+              },
+              "command": {
+                "title": "Command",
+                "type": "string"
+              },
+              "cwd": {
+                "title": "Cwd",
+                "type": "string"
+              },
+              "risk": {
+                "const": "read_only",
+                "title": "Risk",
+                "type": "string"
+              },
+              "expires_in": {
+                "title": "Expires In",
+                "type": "integer"
+              }
+            },
+            "required": [
+              "request_id",
+              "command",
+              "cwd",
+              "risk",
+              "expires_in"
+            ],
+            "title": "CommandApprovalPayload",
+            "type": "object"
+          }
+        },
+        "required": [
+          "payload"
+        ]
+      }
     }
   ],
   "$defs": {
@@ -296,7 +351,9 @@
             "svg_figure",
             "chart_spec",
             "concept_graph",
-            "code_block"
+            "code_block",
+            "code_sandbox",
+            "pdf_figure"
           ],
           "title": "Kind",
           "type": "string"
@@ -308,7 +365,7 @@
         },
         "data": {
           "additionalProperties": true,
-          "description": "markdown_math: {markdown, latex?, caption?}; comparison_table: {columns, rows}; mermaid_diagram: {source}; svg_figure: {svg, alt?}; chart_spec: {type: bar|line, labels, series: [{name, values}]}; concept_graph: {nodes, edges}; code_block: {code, language}.",
+          "description": "markdown_math: {markdown, latex?, caption?}; comparison_table: {columns, rows}; mermaid_diagram: {source}; svg_figure: {svg, alt?}; chart_spec: {type: bar|line|scatter, labels?, series: [{name, values?, points?}]}; bar/line use labels and numeric values, scatter uses series[].points: [{x, y}] with numeric x and y. Optional axis titles: x_label, y_label. concept_graph: {nodes, edges}; code_block: {code, language}. code_sandbox: {session_id, instructions, starter_code, function_name, assertions}; pdf_figure: {image_url, doc_id, page, bbox, caption}; page is one-based and bbox is [x0, y0, x1, y1] normalized from the page’s top-left.",
           "title": "Data",
           "type": "object"
         }

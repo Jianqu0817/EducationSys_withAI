@@ -3,7 +3,7 @@ export type Pointer = {target_id: string; style: 'pointer_stick' | 'chalk_circle
 export type Directive = {emotion: string; pose: string; pointer?: Pointer | null; beat_index?: number; recommended_layout?: Layout | null}
 export type Source = {doc_id:string; title?:string; quote:string; anchor_id:string; page?:number; tier?:string; source_url?:string}
 export type Section = {stage_title:string; stage_index:number; total_stages:number}
-export type Card = {card_id?:string; title:string; prompt:string; options?:string[]; card_kind?:string}
+export type Card = {card_id?:string; title:string; prompt:string; options?:string[]; card_kind?:string; hint_level?:number}
 export type Cue =
   | {type:'whiteboard_patch'; payload:Record<string, unknown>}
   | {type:'stage_directive'; payload:Directive}
@@ -13,14 +13,70 @@ export type Cue =
   | {type:'evidence_logged'; payload:{concept_name:string; final_status:string; evidence_quote:string}}
 export type ClassroomEvent = {
   seq:number; turn_id?:string | null; session_id:string; visibility?:'user'|'internal'
-} & (Cue | {type:'text_message_content';payload:{message_id:string; delta:string}}
+} & (Cue | {type:'command_approval_request';payload:{request_id:string;command:string;cwd:string;risk:'read_only';expires_in:number}}
+    | {type:'text_message_content';payload:{message_id:string; delta:string}}
     | {type:'text_message_start'|'text_message_end'|'run_started'|'run_finished';payload:{message_id?:string; role?:"assistant"|"user"}}
     | {type:'run_error';payload:{error:string}})
 export type LogEntry = {id:string;role:'user'|'assistant';content:string}
 export type CatalogEntry = {id:string;name:string;description:string}
 export type Catalog = {personas:CatalogEntry[];scenes:CatalogEntry[]}
-export type LiveSession = {session_id:string;learner_id:string;topic:string;persona_id?:string;scene_id?:string;source_doc_ids:string[]}
-export type LiveView = {session:LiveSession;messages:{message_id:string;role:'user'|'assistant';content:string;turn_id?:string}[]}
+export type ControlMode = 'guided' | 'hybrid' | 'self_directed'
+export type Scenario = 'exam' | 'skill' | 'paper' | 'general'
+export type TargetDepth = 'overview' | 'apply' | 'mastery'
+export type PracticePreference = 'dual_track' | 'practice_session' | 'homework_pack' | 'oral_teachback' | 'none'
+export type LiveSession = {
+  session_id:string;learner_id:string;topic:string;persona_id?:string;scene_id?:string;source_doc_ids:string[]
+  kind?:'teaching'|'practice';control_mode?:ControlMode;scenario?:Scenario
+  active_problem_id?:string|null;active_turn_id?:string|null;current_stage_id?:string;current_stage_index?:number;turn_count:number;updated_at:string
+}
+export type LearnerBlueprint = {
+  stages:{stage_id:string;title:string;objective:string;exit_criteria:string}[]
+  adaptation_diff:string[]
+}
+export type CoursePlan = {
+  plan_id:string; topic:string; current_lesson_index:number
+  milestones:{lesson_index:number;title:string;focus_concepts:string[];status:'pending'|'active'|'completed'|'skipped'}[]
+}
+export type PracticeProblem = {problem_id:string;prompt:string}
+export type SideChatInput = {question:string;selected_quote?:string;anchor_message_id?:string}
+export type SideChatExchange = {
+  exchange_id:string;question:string;answer:string;selected_quote:string|null;anchor_message_id:string|null
+}
+export type LiveView = {
+  session:LiveSession
+  messages:{message_id:string;role:'user'|'assistant';content:string;turn_id?:string|null;stage_id?:string|null;partial?:boolean}[]
+  blueprint?:LearnerBlueprint
+  side_chats?:SideChatExchange[]
+  course_plan?:CoursePlan|null
+  problem?:PracticeProblem|null
+}
+
+export type IntakeDecision = {ready:boolean;needs_web_research:boolean;goal:string;level:string}
+export type GroundingUpload = {doc_id:string;title:string;chunk_count:number}
+export type IntakeView = {
+  id:string;title:string;phase:'intake'|'ready'|'lesson'
+  messages:{role:'user'|'assistant'|'system';content:string;speaker?:string}[]
+  source_doc_ids:string[];attached_materials:GroundingUpload[];decision:IntakeDecision
+}
+
+export type HomeworkPack = {
+  preference:PracticePreference
+  quick:{duration_minutes:number;problems:{problem_id?:string;prompt:string}[]}|null
+  deep:{duration_minutes:number;problems:{problem_id?:string;prompt:string}[]}|null
+  oral:{duration_minutes:number;prompt:string;feynman_card:{label:string;prompt:string}[]}|null
+}
+export type AssessmentReport = {
+  report_id:string;summary:string;overall_solo_level:number;dominant_icap_mode:'passive'|'active'|'constructive'|'interactive'
+  proposed_mastery_updates:{
+    concept_id:string;concept_name:string;proposed_status:'unseen'|'tentative'|'mastered'
+    evidence_type:string;evidence_quote:string;solo_level:number;rationale:string;misconception_detected?:string|null
+  }[]
+  friction_points:{stage_id:string;turn_id:string|null;symptom:string;evidence_quote:string}[]
+  directive:{action:string;trigger_condition:string;acceptance_check:string}
+}
+export type AssessmentJob = {status:'queued'|'running'|'completed'|'failed'|'aborted';error:string|null}
+
+export type TtsInput = {text:string;emotion?:string;persona_id?:string;voice_id?:string}
 export const demoPersonaId = 'zhipu_xiaoz'
 export const demoCatalog:Catalog = {
   personas:[

@@ -47,7 +47,7 @@ def test_settings_persist_apply_and_never_return_keys(tmp_path, monkeypatch):
     env.write_text(f"LLM_API_KEY={old_key}\nUNRELATED=preserve\n", encoding="utf-8")
     settings = HarnessSettings(lh_data_dir=str(tmp_path / "data"))
     app = create_app(settings=settings)
-    with TestClient(app, base_url="http://127.0.0.1:8000") as client:
+    with TestClient(app, base_url="http://127.0.0.1:8000", client=("127.0.0.1", 50000)) as client:
         initial = client.get("/api/settings")
         assert initial.status_code == 200
         assert initial.json()["has_llm_api_key"] is True
@@ -65,7 +65,11 @@ def test_settings_persist_apply_and_never_return_keys(tmp_path, monkeypatch):
             assert all(key not in response.text for key in (old_key, new_key, alternate_key))
         assert app.state.runtime.registry.resolve_model_name() == "glm-test"
     reopened = HarnessSettings(_env_file=env)
-    assert reopened.llm_api_key == new_key and reopened.anthropic_api_key == alternate_key
+    assert reopened.llm_api_key.get_secret_value() == new_key
+    assert reopened.anthropic_api_key.get_secret_value() == alternate_key
+    for obj in (settings, reopened):
+        assert new_key not in repr(obj) and alternate_key not in repr(obj)
+        assert not {"llm_api_key", "anthropic_api_key", "minimax_api_key"} & obj.model_dump().keys()
     assert reopened.llm_model == "glm-test"
     assert "UNRELATED=preserve" in env.read_text(encoding="utf-8")
     persisted = json.loads((settings.data_dir / "settings.json").read_text(encoding="utf-8"))

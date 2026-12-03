@@ -1,5 +1,5 @@
-import { useEffect, useRef, useState } from "react";
-import { ArrowRight, ChevronDown, MessageSquareText, Pause, Play } from "lucide-react";
+import { createContext, useContext, useEffect, useRef, useState } from "react";
+import { ArrowRight, ChevronDown, MessageSquareText, Pause, Play, Volume2, VolumeX } from "lucide-react";
 import { useClassroomStore } from "../../app/classroomStore";
 import "../../theme/galgame-dialog.css";
 
@@ -16,7 +16,21 @@ type GalgameDialogProps = {
   onLog: () => void;
   onReplay: () => void;
   isDemo: boolean;
+  voiceOn: boolean;
+  voiceBusy: boolean;
+  voiceRead: boolean;
+  voiceFailed: boolean;
+  onVoice: () => void;
 };
+
+export type ClassroomTiming = {
+  typewriter_speed: "normal" | "fast" | "off";
+  auto_advance_speed: "slow" | "normal" | "fast";
+};
+
+export const defaultClassroomTiming: ClassroomTiming = { typewriter_speed: "normal", auto_advance_speed: "normal" };
+export const ClassroomTimingContext = createContext(defaultClassroomTiming);
+const advanceScale = { slow: 1.5, normal: 1, fast: 0.65 } as const;
 
 function useReducedMotion() {
   const query = "(prefers-reduced-motion: reduce)";
@@ -30,15 +44,17 @@ function useReducedMotion() {
   return reduced;
 }
 
-export function GalgameDialogBox({ teacher, pointing, modalOpen, onLog, onReplay, isDemo }: GalgameDialogProps) {
+export function GalgameDialogBox({ teacher, pointing, modalOpen, onLog, onReplay, isDemo, voiceOn, voiceBusy, voiceRead, voiceFailed, onVoice }: GalgameDialogProps) {
   const { beats, at, stage, next, settle, auto, skip, toggleAuto, running } = useClassroomStore();
   const beat = beats[at];
   const text = beat?.text || (beat ? "请看板书。" : running ? "老师正在组织讲解…" :
     isDemo ? "正在翻开讲义…" : "写下你的问题，开始这一课。");
   const [progress, setProgress] = useState({ beat, count: 0 });
   const reducedMotion = useReducedMotion();
+  const { typewriter_speed, auto_advance_speed } = useContext(ClassroomTimingContext);
+  const instant = reducedMotion || typewriter_speed === "off";
   const characters = Array.from(text);
-  const count = skip || reducedMotion || !beat ? characters.length : progress.beat === beat ? progress.count : 0;
+  const count = skip || instant || !beat ? characters.length : progress.beat === beat ? progress.count : 0;
   const full = count >= characters.length;
   const hasNext = at >= 0 && at + 1 < beats.length;
   const teacherSpeaking = beat?.role !== "user";
@@ -54,21 +70,23 @@ export function GalgameDialogBox({ teacher, pointing, modalOpen, onLog, onReplay
   const keyboardAction = useRef(advance);
   keyboardAction.current = advance;
   useEffect(() => {
-    if (!beat || skip || reducedMotion || modalOpen || full) return;
+    if (!beat || skip || instant || modalOpen || full) return;
+    const step = typewriter_speed === "fast" ? 4 : 2;
     const timer = window.setInterval(() => {
       setProgress(previous => ({
         beat,
-        count: Math.min(characters.length, (previous.beat === beat ? previous.count : 0) + 2),
+        count: Math.min(characters.length, (previous.beat === beat ? previous.count : 0) + step),
       }));
     }, 28);
     return () => window.clearInterval(timer);
-  }, [beat, skip, reducedMotion, modalOpen, full, characters.length]);
+  }, [beat, skip, instant, modalOpen, full, characters.length, typewriter_speed]);
 
   useEffect(() => {
-    if (!auto || !full || !hasNext || modalOpen) return;
-    const timer = window.setTimeout(next, Math.min(6000, Math.max(1100, characters.length * 60)));
+    if (!auto || !full || !hasNext || modalOpen || voiceBusy) return;
+    const wait = voiceRead ? 360 : Math.min(6000, Math.max(1100, characters.length * 60));
+    const timer = window.setTimeout(next, wait * advanceScale[auto_advance_speed]);
     return () => window.clearTimeout(timer);
-  }, [auto, full, hasNext, next, characters.length, modalOpen, beat]);
+  }, [auto, full, hasNext, next, characters.length, modalOpen, beat, voiceRead, voiceBusy, auto_advance_speed]);
 
   useEffect(() => {
     if (modalOpen) return;
@@ -103,6 +121,8 @@ export function GalgameDialogBox({ teacher, pointing, modalOpen, onLog, onReplay
     <span className="galgame-dialog__accessible" aria-live="polite">{speaker}：{text}</span>
     <footer className="galgame-dialog__controls">
       <div className="galgame-dialog__tools">
+        <button type="button" onClick={onVoice} aria-pressed={voiceOn} title={voiceFailed ? "重试朗读" : voiceOn ? "暂停朗读" : "开启朗读"}>
+          {voiceOn ? <Volume2/> : <VolumeX/>}{voiceFailed ? "重试朗读" : "朗读"}</button>
         <button type="button" onClick={toggleAuto} aria-pressed={auto}>{auto ? <Pause /> : <Play />}自动连播</button>
         <button type="button" onClick={() => { settle(); onLog(); }} disabled={!beat || skip}><ChevronDown />展开全部</button>
         <button type="button" onClick={onLog} className="galgame-dialog__history"><MessageSquareText />对话记录</button>

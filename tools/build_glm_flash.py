@@ -63,6 +63,8 @@ def main() -> None:
             "--copy-metadata", "httpx",
             "--copy-metadata", "httpx2",
             "--collect-submodules", "uvicorn",
+            "--collect-all", "pypdfium2_raw",
+            "--collect-data", "pypdfium2",
             "--add-data", f"{repo / 'skills'}:skills",
             "--add-data", f"{repo / 'knowledge-base'}:knowledge-base",
             "--add-data", f"{web_dist}:web/dist",

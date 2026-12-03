@@ -1,5 +1,6 @@
 import {create} from 'zustand'
-import {createBoardState, applyBoardPatch, type BoardState} from '../whiteboard/boardState'
+import {createBoardState, applyBoardPatch, conceptGraphKey, graphNodes, type BoardState} from '../whiteboard/boardState'
+import {emptyConceptDraft, keepConceptNodes, type ConceptDraft} from '../whiteboard/conceptBuilder'
 import {BeatPlayer, type Beat} from '../components/classroom/BeatPlayer'
 import type {ClassroomEvent, Cue, Section, Source, Card, Directive, Layout, LogEntry} from './protocol'
 
@@ -10,7 +11,7 @@ function perform(stage:Stage, cues:Cue[]):Stage {
   for(const c of cues) {
     switch(c.type) {
       case 'whiteboard_patch': {
-        const board=applyBoardPatch(s.board,c.payload)
+        const board=applyBoardPatch(s.board,c.payload,c)
         s={...s,board}
         break
       }
@@ -26,7 +27,28 @@ function perform(stage:Stage, cues:Cue[]):Stage {
   }
   return s
 }
+function reconcileConceptDrafts(drafts: ReadonlyMap<number, ConceptDraft>, board: BoardState) {
+  if (!drafts.size) return drafts
+  const next = new Map<number, ConceptDraft>()
+  for (const page of board.pages) for (const block of page.blocks) {
+    if (block.kind !== 'concept_graph') continue
+    const key = conceptGraphKey(block)
+    const draft = drafts.get(key)
+    if (!draft) continue
+    const nodes = graphNodes(block.data.nodes)
+    const edits = keepConceptNodes(draft.edits, nodes)
+    const {selection} = draft
+    const selectionMissing = selection && (!nodes.some(node => node.id === selection.from)
+      || (selection.to && !nodes.some(node => node.id === selection.to)))
+    next.set(key, selectionMissing ? {...draft, edits, selection:null, preset:'', custom:''}
+      : edits === draft.edits ? draft : {...draft, edits})
+  }
+  return next.size === drafts.size && [...next].every(([key, draft]) => drafts.get(key) === draft) ? drafts : next
+}
+
 type Room = {
+  conceptDrafts:ReadonlyMap<number, ConceptDraft>
+  editConceptDraft:(key:number, update:(draft:ConceptDraft)=>ConceptDraft)=>void
   stage:Stage; studio:Stage; layout:Layout; beats:Beat[]; at:number; log:LogEntry[]; lastSeq:number; running:boolean
   auto:boolean; skip:boolean; status:string; error:string
   init:(log?:LogEntry[])=>void; accept:(e:ClassroomEvent)=>void; next:()=>void; settle:()=>void
@@ -44,10 +66,18 @@ export const useClassroomStore=create<Room>((set,get)=>{
   }))
   player=freshPlayer()
   return {
+    conceptDrafts:new Map(),
     stage:freshStage(),studio:freshStage(),layout:'studio',beats:[],at:-1,log:[],lastSeq:0,running:false,auto:false,skip:false,status:'',error:'',
+    editConceptDraft(key, update) {
+      set(state => {
+        const draft = state.conceptDrafts.get(key) ?? emptyConceptDraft
+        const next = update(draft)
+        return next === draft ? state : {conceptDrafts:new Map(state.conceptDrafts).set(key, next)}
+      })
+    },
     init(log=[]){
       player=freshPlayer();followFirst=false;learners.clear()
-      set({stage:freshStage(),studio:freshStage(),beats:[],at:-1,log,lastSeq:0,running:false,auto:false,skip:false,status:'',error:''})
+      set({conceptDrafts:new Map(),stage:freshStage(),studio:freshStage(),beats:[],at:-1,log,lastSeq:0,running:false,auto:false,skip:false,status:'',error:''})
     },
     accept(e){
       if(e.seq<=get().lastSeq || e.visibility==='internal')return
@@ -64,7 +94,11 @@ export const useClassroomStore=create<Room>((set,get)=>{
         })
       }
       const isCue = ['stage_change','source_highlight','whiteboard_patch','interaction_card','stage_directive','evidence_logged'].includes(e.type)
-      if(isCue) set(s=>({studio:perform(s.studio,[e as Cue])}))
+      if (isCue) set(s => {
+        const studio = perform(s.studio,[e as Cue])
+        const conceptDrafts = studio.board === s.studio.board ? s.conceptDrafts : reconcileConceptDrafts(s.conceptDrafts, studio.board)
+        return {studio, conceptDrafts}
+      })
       if(isCue && !e.turn_id) set(s=>({stage:perform(s.stage,[e as Cue])}))
       else player.feed(e)
       if(e.type==='run_finished'||e.type==='run_error')set({running:false})

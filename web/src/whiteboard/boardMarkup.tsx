@@ -1,9 +1,5 @@
 import { useEffect, useId, useMemo, useState } from "react";
-import Markdown from "react-markdown";
-import rehypeKatex from "rehype-katex";
-import remarkGfm from "remark-gfm";
-import remarkMath from "remark-math";
-import "katex/dist/katex.min.css";
+export { MarkdownText as BoardMarkdown } from "../components/MarkdownText";
 
 const svgNamespace = "http://www.w3.org/2000/svg";
 const svgTags = new Set(`svg g title desc text tspan textPath path rect circle ellipse line polyline polygon
@@ -92,18 +88,6 @@ export function safeMermaidSource(source: string): boolean {
     && !/\b(?:img|icon)\s*:/i.test(source);
 }
 
-const markdownPlugins = [remarkGfm, remarkMath];
-const mathPlugins = [[rehypeKatex, { trust: false, maxExpand: 300, maxSize: 20 }]] as const;
-
-export function BoardMarkdown({ source, inline = false }: { source: string; inline?: boolean }) {
-  return <Markdown
-    remarkPlugins={markdownPlugins}
-    rehypePlugins={[...mathPlugins].map(([plugin, opts]) => [plugin, opts])}
-    disallowedElements={["img"]}
-    skipHtml
-    components={{ a: ({ children }) => <span>{children}</span>, ...(inline ? { p: ({ children }) => <>{children}</> } : {}) }}
-  >{source}</Markdown>;
-}
 
 export function BoardSvg({ source, alt }: { source: string; alt: string }) {
   const id = useId().replace(/[^\w-]/g, "");

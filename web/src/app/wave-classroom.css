@@ -1,0 +1,25 @@
+.classroom-start {
+  display:grid; align-content:center; gap:var(--space-6); min-height:100%;
+  padding:clamp(var(--space-4),4vw,var(--space-12)); border-radius:var(--radius-paper);
+  background:var(--color-canvas); color:var(--color-ink);
+}
+.classroom-start__intro {display:grid;justify-items:start;gap:var(--space-2)}
+.classroom-start h2 {font:700 var(--text-ui-2xl)/1.3 var(--font-reading)}
+.classroom-start__intro p {color:var(--color-ink-soft)}
+.classroom-start__intro .inline-actions {margin-top:var(--space-2)}
+.classroom-start__recent {display:grid;gap:var(--space-1);max-width:32rem}
+.classroom-start__recent h3 {font-size:var(--text-ui-sm);color:var(--color-ink-soft);margin-bottom:var(--space-1)}
+.button.session-list-button {justify-content:flex-start;min-height:var(--control-md);height:auto;padding-block:var(--space-2);text-align:start}
+.session-list-label {display:grid;flex:1;min-width:0;gap:var(--space-1);line-height:1.3;white-space:normal;overflow-wrap:anywhere}
+.session-list-label small {display:flex;flex-wrap:wrap;column-gap:var(--space-2);row-gap:var(--space-1);font-weight:400}
+.session-list-label small > * {white-space:nowrap}
+.lesson-actions {display:flex;flex-wrap:wrap;align-items:flex-start;gap:var(--space-3);margin-block:var(--space-3)}
+.lesson-actions > .button {margin-left:auto}
+.lesson-adjustments {border-inline-start:2px solid var(--color-accent);padding:var(--space-2) var(--space-3);background:var(--color-canvas);color:var(--color-ink);font-size:var(--text-ui-sm)}
+.lesson-adjustments ul {padding-left:var(--space-4);list-style:disc}
+.summary-panel {padding:var(--space-5);background:var(--color-surface);color:var(--color-ink);border:var(--line-thin) solid var(--color-border);border-radius:var(--radius-paper)}
+.summary-history {margin-top:var(--space-4)}
+.galgame-stage__frame > .lesson-actions {background:var(--color-surface);color:var(--color-ink);padding:var(--space-2) var(--space-3);border:1px solid var(--color-border);border-radius:var(--radius-md)}
+.galgame-stage__frame > .lesson-actions small {max-width:48ch;display:block}
+.study-settings-tabs {flex-wrap:wrap}
+@media (max-width:520px){.lesson-actions>.button{margin-left:0}.summary-panel{padding:var(--space-3)}}

@@ -37,7 +37,7 @@ export interface LearnerMemory {
   misconceptions: { misconception_id: string; concept_id: string; description: string; resolved: boolean; evidence_quote: string }[]
   evidence_records: { evidence_id: string; evidence_quote: string }[]
   proposition_graph: {
-    propositions: { prop_id: string; statement: string; domain_tag: string }[]
+    propositions: { prop_id: string; statement: string; domain_tag: string; source_session_id?: string | null }[]
     chains: { chain_id: string; premise_prop_ids: string[]; conclusion_prop_id: string; justification: string }[]
   }
   user_insights: Insight[]

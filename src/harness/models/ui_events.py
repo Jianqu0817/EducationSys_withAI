@@ -27,6 +27,7 @@ UIEventType = Literal[
     "stage_directive",
     "source_highlight",
     "whiteboard_patch",
+    "command_approval_request",
     "interaction_card",
     "evidence_logged",
     "memory_updated",
@@ -88,13 +89,18 @@ class BoardBlock(TypedDict):
 
     element_id: Annotated[str, Field(min_length=1)]
     kind: Literal["markdown_math", "comparison_table", "mermaid_diagram", "svg_figure",
-                  "chart_spec", "concept_graph", "code_block"]
+                  "chart_spec", "concept_graph", "code_block", "code_sandbox", "pdf_figure"]
     title: NotRequired[Annotated[str, Field(default="")]]
     data: Annotated[dict[str, Any], Field(description=(
         "markdown_math: {markdown, latex?, caption?}; comparison_table: {columns, rows}; "
         "mermaid_diagram: {source}; svg_figure: {svg, alt?}; "
-        "chart_spec: {type: bar|line, labels, series: [{name, values}]}; "
-        "concept_graph: {nodes, edges}; code_block: {code, language}."
+        "chart_spec: {type: bar|line|scatter, labels?, series: [{name, values?, points?}]}; "
+        "bar/line use labels and numeric values, scatter uses series[].points: [{x, y}] with numeric x and y. "
+        "Optional axis titles: x_label, y_label. "
+        "concept_graph: {nodes, edges}; code_block: {code, language}. "
+        "code_sandbox: {session_id, instructions, starter_code, function_name, assertions}; "
+        "pdf_figure: {image_url, doc_id, page, bbox, caption}; page is one-based and bbox is "
+        "[x0, y0, x1, y1] normalized from the page’s top-left."
     ))]
 
 
@@ -120,6 +126,23 @@ class WhiteboardPatchPayload(BaseModel):
         if self.action == "upsert_block" and self.block is None:
             raise ValueError("upsert_block 需要 block。")
         return self
+
+
+class SandboxBoardData(BaseModel):
+    session_id: str
+    instructions: str = Field(min_length=1, max_length=4000)
+    starter_code: str = Field(min_length=1, max_length=8000)
+    function_name: str
+    assertions: list[Annotated[str, Field(min_length=1, max_length=500)]] = Field(min_length=1, max_length=12)
+
+
+class CommandApprovalPayload(BaseModel):
+    """Public notice; only the local approval endpoint supplies the one-use token."""
+    request_id: str
+    command: str
+    cwd: str
+    risk: Literal["read_only"]
+    expires_in: int
 
 
 class InteractionCardPayload(BaseModel):
@@ -167,6 +190,7 @@ class UIEvent(BaseModel):
         for event_type, payload_type in (
             ("whiteboard_patch", WhiteboardPatchPayload),
             ("stage_directive", StageDirectivePayload),
+            ("command_approval_request", CommandApprovalPayload),
         ):
             payload_schema = payload_type.model_json_schema(**kwargs)
             schema.setdefault("$defs", {}).update(payload_schema.pop("$defs", {}))

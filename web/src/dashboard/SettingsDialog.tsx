@@ -1,8 +1,19 @@
-import { useState } from 'react'
-import type { FormEvent } from 'react'
-import { Bot, Moon, Palette, Settings2, Sun, X } from 'lucide-react'
+import { useEffect, useId, useRef, useState } from 'react'
+import type { FormEvent, ReactNode } from 'react'
+import {
+  AudioLines, Check, ChevronDown, CircleAlert, Clipboard, Database, Eye, EyeOff, Image,
+  Mic, Moon, Palette, Plug, RotateCcw, SlidersHorizontal, Sun, UserRound, Volume2, X,
+} from 'lucide-react'
 import { Modal } from '../app/dialog'
+import {
+  clearAudioCache, getAudioCacheStats, getHealth, getLearnerProfile, nativeWindow,
+  patchLearnerProfile, testLlm, testTts,
+} from '../app/connection'
+import type { LearnerProfilePreferences } from '../app/connection'
 import type { CatalogEntry } from '../app/protocol'
+import { audioEngine } from '../multimodal/audioEngine'
+import { createSpeechInput } from '../multimodal/speechInput'
+import { AvatarRenderer } from '../theme/AvatarRenderer'
 import './dashboard.css'
 
 export interface DashboardSettings {
@@ -10,6 +21,21 @@ export interface DashboardSettings {
   font_scale: number
   default_persona_id: string
   default_scene_id: string
+  default_view_mode: 'stage' | 'studio'
+  typewriter_speed: 'normal' | 'fast' | 'off'
+  auto_advance_speed: 'slow' | 'normal' | 'fast'
+  tts_enabled: boolean
+  sfx_enabled: boolean
+  white_noise: boolean
+  speech_volume: number
+  speech_muted: boolean
+  minimax_base_url: string
+  minimax_tts_model: string
+  minimax_voice_id: string
+  minimax_persona_voice_ids: Record<string, string>
+  minimax_group_id: string
+  has_minimax_api_key: boolean
+  llm_strong_model: string
   llm_model: string
   llm_cheap_model: string
   llm_vision_model: string
@@ -20,187 +46,805 @@ export interface DashboardSettings {
   fake_provider: boolean
 }
 
-type MutableSettings = Omit<DashboardSettings, 'has_llm_api_key' | 'has_anthropic_api_key' | 'fake_provider'>
-export type DashboardSettingsPatch = Partial<MutableSettings> & {
-  llm_api_key?: string
-  anthropic_api_key?: string
-}
+type MutableSettings = Omit<DashboardSettings, 'has_llm_api_key' | 'has_anthropic_api_key' | 'has_minimax_api_key' | 'fake_provider'>
+type KeyField = 'llm_api_key' | 'anthropic_api_key' | 'minimax_api_key'
+type KeyEdit = { value: string; clear?: boolean; origin?: string }
+const clearKeyFields = {
+  llm_api_key: 'clear_llm_api_key',
+  anthropic_api_key: 'clear_anthropic_api_key',
+  minimax_api_key: 'clear_minimax_api_key',
+} as const
+export type DashboardSettingsPatch = Partial<MutableSettings & Record<KeyField, string> &
+  Record<typeof clearKeyFields[KeyField], boolean>>
+export type SettingsTab = 'appearance' | 'learning' | 'models' | 'audio' | 'diagnostics'
 
 interface SettingsDialogProps {
   settings: DashboardSettings
   isDemo: boolean
+  initialTab?: SettingsTab
+  learnerId: string
+  onUnlockAudio: () => void
   onSave: (patch: DashboardSettingsPatch) => Promise<void>
   onClose: () => void
   personas: CatalogEntry[]
+  activePersonaId: string
   scenes: CatalogEntry[]
 }
 
-function Selection({ label, value, choices, onChange }: {
-  label: string
-  value: string
-  choices: CatalogEntry[]
-  onChange: (value: string) => void
-}) {
-  const selected = choices.find(item => item.id === value)
-  return (
-    <label className="study-field">
-      <span>{label}</span>
-      <select value={value} onChange={event => onChange(event.target.value)} disabled={!choices.length}>
-        {!selected && <option value={value}>{choices.length ? (value || '请选择') : '配置目录不可用'}</option>}
-        {choices.map(item => <option key={item.id} value={item.id}>{item.name}</option>)}
-      </select>
-      {selected?.description && <small>{selected.description}</small>}
-    </label>
-  )
+const tabs = [
+  { id: 'appearance', label: '外观与舞台', hint: '主题、老师和课堂的默认布置。', icon: Palette },
+  { id: 'learning', label: '学习偏好', hint: '让新课堂从适合你的目标和节奏开始。', icon: UserRound },
+  { id: 'models', label: '模型与 API', hint: '选择模型服务，填写密钥并确认连接。', icon: Plug },
+  { id: 'audio', label: '语音与音效', hint: '调整朗读、麦克风支持和本地语音缓存。', icon: AudioLines },
+  { id: 'diagnostics', label: '数据与诊断', hint: '查看当前运行状态及本机数据位置。', icon: Database },
+] as const
+
+const appearanceDefaults = {
+  theme: 'light', font_scale: 1, default_persona_id: 'zhipu_xiaoz', default_scene_id: 'clean_white',
+  default_view_mode: 'stage', typewriter_speed: 'normal', auto_advance_speed: 'normal',
+} as const
+const primarySettings = [
+  'theme', 'font_scale', 'default_persona_id', 'default_scene_id', 'default_view_mode', 'typewriter_speed',
+  'auto_advance_speed', 'tts_enabled', 'sfx_enabled', 'white_noise', 'speech_muted', 'speech_volume',
+] as const
+const voiceFields = ['minimax_base_url', 'minimax_group_id', 'minimax_tts_model', 'minimax_voice_id'] as const
+const modelFields = ['llm_base_url', 'llm_model', 'llm_strong_model', 'llm_cheap_model', 'llm_vision_model'] as const
+const advancedModels = [
+  { field: 'llm_strong_model', label: '强模型（备课与评估）' },
+  { field: 'llm_cheap_model', label: '经济模型' },
+  { field: 'llm_vision_model', label: '视觉模型' },
+] as const
+const profileFields: (keyof LearnerProfilePreferences)[] = [
+  'display_name', 'background', 'target_depth', 'preferred_control_mode', 'practice_preference', 'pace_preference',
+]
+const presets = [
+  { label: '智谱 GLM', protocol: 'OpenAI 兼容', url: 'https://open.bigmodel.cn/api/paas/v4', model: 'glm-4.5-flash', strong: 'glm-4.5' },
+  { label: '智谱 Coding', protocol: 'Anthropic 兼容', url: 'https://open.bigmodel.cn/api/anthropic', model: 'glm-4.5' },
+  { label: 'DeepSeek', url: 'https://api.deepseek.com/v1', model: 'deepseek-chat' },
+  { label: 'OpenAI', url: 'https://api.openai.com/v1', model: 'gpt-4o-mini' },
+  { label: 'Anthropic', url: '', model: 'claude-haiku-4-5' },
+  { label: '本地 Ollama', url: 'http://127.0.0.1:11434/v1', model: 'qwen2.5:14b' },
+] as const
+const anthropicOfficial = 'https://api.anthropic.com'
+const openAiOfficial = 'https://api.openai.com/v1'
+const sceneImages: Record<string, string> = {
+  study_warm: '/assets/scenes/study_warm.webp',
+  seminar_day: '/assets/scenes/seminar_day.webp',
+}
+// MiniMax's Mandarin system voices: https://platform.minimax.io/docs/faq/system-voice-id
+const voices = [
+  { label: '温暖女声', id: 'Chinese (Mandarin)_Warm_Girl' },
+  { label: '清晰女声', id: 'Chinese (Mandarin)_Crisp_Girl' },
+  { label: '温柔男声', id: 'Chinese (Mandarin)_Gentle_Youth' },
+] as const
+const keyLabels: Record<KeyField, string> = {
+  llm_api_key: '服务 API Key', anthropic_api_key: 'Anthropic API Key', minimax_api_key: 'MiniMax API Key',
+}
+const keyFields: KeyField[] = ['llm_api_key', 'anthropic_api_key', 'minimax_api_key']
+const profileOptions = {
+  target_depth: { overview: '了解', apply: '能应用', mastery: '深入掌握' },
+  preferred_control_mode: { guided: '老师引导', self_directed: '自主探索', hybrid: '混合' },
+  practice_preference: { dual_track: '互动练题＋课后作业', practice_session: '互动练题', homework_pack: '课后作业', oral_teachback: '口头复述', none: '不安排练习' },
+  pace_preference: { gentle: '慢一点', balanced: '循序渐进', fast: '快一点' },
+} satisfies { [K in Exclude<keyof LearnerProfilePreferences, 'display_name' | 'background'>]: Record<LearnerProfilePreferences[K], string> }
+
+function message(error: unknown) { return error instanceof Error ? error.message : '请求失败' }
+function assetVoiceLabel(voiceId: string) { return voices.find(choice => choice.id === voiceId)?.label ?? voiceId }
+
+function addChange<T extends object, K extends keyof T>(patch: Partial<NoInfer<T>>, base: T, key: K, value: T[K]) {
+  if (base[key] !== value) patch[key] = value
 }
 
-export function SettingsDialog({ settings, isDemo, onSave, onClose, personas, scenes }: SettingsDialogProps) {
-  const [tab, setTab] = useState<'appearance' | 'models'>('appearance')
-  const [edits, setEdits] = useState<Partial<MutableSettings>>({})
-  const [maxTokens, setMaxTokens] = useState<string | null>(null)
-  const [llmKey, setLlmKey] = useState('')
-  const [anthropicKey, setAnthropicKey] = useState('')
-  const [saving, setSaving] = useState(false)
-  const [error, setError] = useState('')
+function validEndpoint(value: string) {
+  const url = URL.canParse(value) ? new URL(value) : undefined
+  if (url && ['http:', 'https:'].includes(url.protocol) && !url.username && !url.password && !url.search && !url.hash) return url
+}
 
-  const modelInputs = [
-    { field: 'llm_model', label: '主模型' },
-    { field: 'llm_cheap_model', label: '经济模型' },
-    { field: 'llm_vision_model', label: '视觉模型' },
-  ] as const
+function formatBytes(bytes: number) {
+  return new Intl.NumberFormat('zh-CN', { maximumFractionDigits: 2 }).format(bytes / 1024 ** 2) + ' MB'
+}
+
+function Group({ label, children }: { label: string; children: ReactNode }) {
+  return <fieldset className="study-settings-group"><legend>{label}</legend>{children}</fieldset>
+}
+
+function Segment<T extends string>({ label, value, choices, onChange }: {
+  label: string; value: T; choices: ReadonlyArray<{ value: T; label: string; icon?: ReactNode }>; onChange: (value: T) => void
+}) {
+  const id = useId()
+  return <div className="study-settings-row">
+    <span id={id}>{label}</span>
+    <div className="study-segment" role="group" aria-labelledby={id}>
+      {choices.map(choice => <button type="button" key={choice.value} className="study-btn"
+        aria-pressed={choice.value === value} onClick={() => onChange(choice.value)}>{choice.icon}{choice.label}</button>)}
+    </div>
+  </div>
+}
+
+function SettingSelect<T extends string>({ label, value, choices, onChange, exclude }: {
+  label: string; value: T; choices: Record<T, string>; onChange: (value: T) => void; exclude?: T
+}) {
+  return <label className="study-field"><span>{label}</span>
+    <select value={value} onChange={event => onChange(event.target.value as T)}>
+      {(Object.keys(choices) as T[]).map(choice => <option key={choice} value={choice} disabled={choice === exclude}>{choices[choice]}</option>)}
+    </select>
+  </label>
+}
+
+function SettingToggle({ label, value, onChange }: { label: string; value: boolean; onChange: (value: boolean) => void }) {
+  return <label className="study-settings-row"><span>{label}</span>
+    <input className="study-settings-toggle" type="checkbox" role="switch" checked={value} onChange={event => onChange(event.target.checked)} />
+  </label>
+}
+
+function SettingRange({ label, value, min, max, onChange }: {
+  label: string; value: number; min: number; max: number; onChange: (value: number) => void
+}) {
+  const percent = Math.round(value * 100) + '%'
+  return <label className="study-settings-row"><span>{label}</span><span className="study-inline">
+    <input className="study-settings-range" type="range" min={min} max={max} step={0.05} value={value}
+      aria-valuetext={percent} onChange={event => onChange(event.target.valueAsNumber)} />
+    <output>{percent}</output></span>
+  </label>
+}
+
+function KeyInput({ field, saved, draft, onChange, label = keyLabels[field], hint }: {
+  field: KeyField; saved: boolean; draft?: KeyEdit; onChange: (value: string, clear?: boolean) => void; label?: string; hint?: string
+}) {
+  const [reveal, setReveal] = useState(false)
+  const inputId = useId()
+  const value = draft?.value ?? ''
+  return <div className="study-field study-key">
+    <label htmlFor={inputId}>{label}</label>
+    <div className="study-key-input">
+      <input id={inputId} type={reveal ? 'text' : 'password'} value={value} autoComplete="new-password" spellCheck={false}
+        placeholder={draft?.clear ? '保存后清除' : saved ? '已配置，留空不变' : hint ?? '输入 API Key'}
+        onChange={event => onChange(event.target.value)} />
+      <button type="button" className="study-btn study-quiet" disabled={!value} aria-label={reveal ? '隐藏' + label : '显示' + label}
+        title={reveal ? '隐藏密钥' : '显示密钥'} onClick={() => setReveal(!reveal)}>
+        {reveal ? <EyeOff aria-hidden="true" /> : <Eye aria-hidden="true" />}
+      </button>
+    </div>
+    {saved && <div className="study-inline">
+      <button type="button" className="study-btn study-quiet study-key-clear" onClick={() => { setReveal(false); onChange('', !draft?.clear) }}>
+        {draft?.clear ? '撤销清除' : '清除已存密钥'}
+      </button>
+      {draft?.clear && <small>点击「保存设置」后生效。</small>}
+    </div>}
+  </div>
+}
+
+function CatalogTiles({ type, label, items, value, settings, onChange }: {
+  type: 'teacher' | 'scene'; label: string; items: CatalogEntry[]; value: string; settings: DashboardSettings; onChange: (value: string) => void
+}) {
+  return <Group label={label}>{items.length ? (
+    <div className="study-settings-tiles" role="group" aria-label={label}>
+      {items.map(item => {
+        const selected = item.id === value
+        const voice = settings.minimax_persona_voice_ids[item.id] || settings.minimax_voice_id
+        const image = sceneImages[item.id]
+        return <button type="button" className="study-settings-tile" data-tile={type} key={item.id}
+          aria-pressed={selected} onClick={() => onChange(item.id)}>
+          <span className="study-settings-thumb" aria-hidden="true">
+            {type === 'teacher' ? <AvatarRenderer personaId={item.id} compact />
+              : image ? <img src={image} alt="" /> : <Image />}
+          </span>
+          <span className="study-settings-tile-copy">
+            <strong>{item.name}</strong><small>{item.description}</small>
+            {type === 'teacher' && <span className="study-voice-caption" title={voice}>{voice ? assetVoiceLabel(voice) : '未配置音色'}</span>}
+          </span>
+          {selected && <Check className="study-settings-tile-check" aria-hidden="true" />}
+        </button>
+      })}
+    </div>
+  ) : <p className="study-muted">暂无可用选项。</p>}</Group>
+}
+
+function VoiceInput({ label, value, onChange, placeholder, disabled }: {
+  label: string; value: string; onChange: (value: string) => void; placeholder: string; disabled?: boolean
+}) {
+  return <div className="study-settings-voice-field">
+    <label className="study-field"><span>{label}</span><input disabled={disabled} value={value} placeholder={placeholder}
+      onChange={event => onChange(event.target.value)} /></label>
+    <div className="study-inline" role="group" aria-label={label + '推荐'}>
+      {voices.map(voice => <button type="button" className="study-btn study-settings-chip" key={voice.id}
+        aria-pressed={value.trim() === voice.id} disabled={disabled} onClick={() => onChange(voice.id)}>{voice.label}</button>)}
+    </div>
+  </div>
+}
+
+export function SettingsDialog({ settings, isDemo, learnerId, onSave, onClose, onUnlockAudio, initialTab, personas, activePersonaId, scenes }: SettingsDialogProps) {
+  const [tab, setTab] = useState<SettingsTab>(initialTab ?? 'appearance')
+  const [edits, setEdits] = useState<Partial<MutableSettings>>({})
+  const [keyEdits, setKeyEdits] = useState<Partial<Record<KeyField, KeyEdit>>>({})
+  const [profile, setProfile] = useState<LearnerProfilePreferences>()
+  const [profileEdits, setProfileEdits] = useState<Partial<LearnerProfilePreferences>>({})
+  const [profileError, setProfileError] = useState('')
+  const [maxTokens, setMaxTokens] = useState<string | null>(null)
+  const [preset, setPreset] = useState<string>()
+  const [voicePersona, setVoicePersona] = useState(activePersonaId)
+  const [previewing, setPreviewing] = useState(false)
+  const [previewError, setPreviewError] = useState('')
+  const [saving, setSaving] = useState(false)
+  const [saveError, setSaveError] = useState('')
+  const [probe, setProbe] = useState<Awaited<ReturnType<typeof testLlm>>>()
+  const [probeError, setProbeError] = useState('')
+  const [testing, setTesting] = useState(false)
+  const [cache, setCache] = useState<Awaited<ReturnType<typeof getAudioCacheStats>>>()
+  const [cacheVersion, setCacheVersion] = useState(0)
+  const [cacheError, setCacheError] = useState('')
+  const [cacheNotice, setCacheNotice] = useState('')
+  const [clearingCache, setClearingCache] = useState(false)
+  const [confirmCache, setConfirmCache] = useState(false)
+  const [health, setHealth] = useState<Awaited<ReturnType<typeof getHealth>>>()
+  const [healthError, setHealthError] = useState('')
+  const [copyStatus, setCopyStatus] = useState('')
+  const activeNav = useRef<HTMLButtonElement | null>(null)
+  const probeController = useRef<AbortController | undefined>(undefined)
+  const previewActive = useRef(false)
+  const [speechSupported] = useState(() => createSpeechInput({ onTranscript: () => {} }).supported)
+  const heading = tabs.find(item => item.id === tab)!
+
+  useEffect(() => {
+    if (isDemo) return
+    const controller = new AbortController()
+    setProfile(undefined)
+    setProfileEdits({})
+    setProfileError('')
+    void getLearnerProfile(learnerId, controller.signal).then(setProfile, error => {
+      if (!controller.signal.aborted) setProfileError('无法读取学习偏好：' + message(error))
+    })
+    return () => controller.abort()
+  }, [isDemo, learnerId])
+
+  useEffect(() => {
+    if (isDemo || tab !== 'audio') return
+    const controller = new AbortController()
+    setCacheError('')
+    void getAudioCacheStats(controller.signal).then(setCache, error => {
+      if (!controller.signal.aborted) setCacheError('无法读取语音缓存：' + message(error))
+    })
+    return () => controller.abort()
+  }, [isDemo, tab, cacheVersion])
+
+  useEffect(() => {
+    if (isDemo || tab !== 'diagnostics') return
+    const controller = new AbortController()
+    setHealthError('')
+    void getHealth(controller.signal).then(setHealth, error => {
+      if (!controller.signal.aborted) setHealthError('无法读取本机服务状态：' + message(error))
+    })
+    return () => controller.abort()
+  }, [isDemo, tab])
+
+  useEffect(() => {
+    activeNav.current?.scrollIntoView({ block: 'nearest', inline: 'nearest' })
+  }, [tab])
+
+  useEffect(() => () => {
+    probeController.current?.abort()
+    if (previewActive.current) audioEngine.stop()
+  }, [])
 
   function edit<K extends keyof MutableSettings>(key: K, value: MutableSettings[K]) {
     setEdits(previous => ({ ...previous, [key]: value }))
   }
 
+  function editProfile<K extends keyof LearnerProfilePreferences>(key: K, value: LearnerProfilePreferences[K]) {
+    setProfileEdits(previous => ({ ...previous, [key]: value }))
+  }
+
   const draft = { ...settings, ...edits }
+  const draftProfile = profile && { ...profile, ...profileEdits }
+  const profilePatch: Partial<LearnerProfilePreferences> = {}
+  if (!isDemo && profile && draftProfile) {
+    for (const key of profileFields) addChange(profilePatch, profile, key, draftProfile[key])
+  }
+  const profileChanged = Object.keys(profilePatch).length
+  const voicePatch: DashboardSettingsPatch = {}
   const patch: DashboardSettingsPatch = {}
-  if (draft.theme !== settings.theme) patch.theme = draft.theme
-  if (draft.font_scale !== settings.font_scale) patch.font_scale = draft.font_scale
-  if (draft.default_persona_id !== settings.default_persona_id) patch.default_persona_id = draft.default_persona_id
-  if (draft.default_scene_id !== settings.default_scene_id) patch.default_scene_id = draft.default_scene_id
+  for (const key of primarySettings) addChange(patch, settings, key, draft[key])
+
   if (!isDemo) {
-    for (const { field } of modelInputs) {
-      const model = edits[field]?.trim()
-      if (model !== undefined && model !== settings[field]) patch[field] = model
+    for (const key of voiceFields) {
+      if (edits[key] !== undefined) addChange(voicePatch, settings, key, draft[key].trim())
     }
-    const baseUrl = edits.llm_base_url?.trim()
-    if (baseUrl !== undefined && baseUrl !== settings.llm_base_url) patch.llm_base_url = baseUrl
-    if (maxTokens !== null && Number(maxTokens) !== settings.lh_anthropic_max_tokens) patch.lh_anthropic_max_tokens = Number(maxTokens)
-    if (llmKey.trim()) patch.llm_api_key = llmKey.trim()
-    if (anthropicKey.trim()) patch.anthropic_api_key = anthropicKey.trim()
+    if (edits.minimax_persona_voice_ids) {
+      const voiceMap = Object.fromEntries(Object.entries(draft.minimax_persona_voice_ids)
+        .map(([id, voice]) => [id, voice.trim()]).filter(([, voice]) => voice))
+      const savedVoices = settings.minimax_persona_voice_ids
+      if (Object.keys(voiceMap).length !== Object.keys(savedVoices).length ||
+        Object.entries(voiceMap).some(([id, voice]) => savedVoices[id] !== voice)) {
+        voicePatch.minimax_persona_voice_ids = voiceMap
+      }
+    }
+    for (const key of modelFields) {
+      if (edits[key] !== undefined) addChange(patch, settings, key, draft[key].trim())
+    }
+    if (maxTokens !== null) addChange(patch, settings, 'lh_anthropic_max_tokens', Number(maxTokens))
+    for (const field of keyFields) {
+      const key = keyEdits[field]
+      const destination = field === 'minimax_api_key' ? voicePatch : patch
+      if (key?.clear) destination[clearKeyFields[field]] = true
+      else if (key?.value.trim()) destination[field] = key.value.trim()
+    }
+    Object.assign(patch, voicePatch)
+  }
+  const settingsChanged = Object.keys(patch).length
+  const voiceChanged = Object.keys(voicePatch).length
+  const changes = settingsChanged + profileChanged
+  const anyStreaming = previewing || clearingCache
+  const hasAppearanceChanges = (Object.keys(appearanceDefaults) as (keyof typeof appearanceDefaults)[])
+    .some(key => draft[key] !== appearanceDefaults[key])
+
+  const selectedTeacher = personas.find(persona => persona.id === voicePersona)
+  const selectedVoice = draft.minimax_persona_voice_ids[voicePersona] ?? ''
+  const savedKey = {
+    llm_api_key: settings.has_llm_api_key,
+    anthropic_api_key: settings.has_anthropic_api_key,
+    minimax_api_key: settings.has_minimax_api_key,
+  }
+  const endpoint = validEndpoint(draft.llm_base_url.trim() || openAiOfficial)
+  const savedEndpoint = validEndpoint(settings.llm_base_url.trim() || openAiOfficial)
+  const changedOrigin = Boolean(endpoint && endpoint.origin !== savedEndpoint?.origin)
+  const customAnthropic = endpoint?.pathname.replace(/\/+$/, '').endsWith('/anthropic')
+  const officialAnthropic = !customAnthropic && draft.llm_model.trim().startsWith('claude') &&
+    (!draft.llm_base_url.trim() || endpoint?.origin === anthropicOfficial ||
+      Boolean(keyEdits.anthropic_api_key?.value.trim() || (settings.has_anthropic_api_key && !keyEdits.anthropic_api_key?.clear)))
+  const modelKeyField = officialAnthropic ? 'anthropic_api_key' : 'llm_api_key'
+  const alternateKeyField = officialAnthropic ? 'llm_api_key' : 'anthropic_api_key'
+  const modelKey = keyEdits[modelKeyField]
+  const alternateLabel = officialAnthropic ? 'OpenAI 兼容服务 API Key' : 'Anthropic 官方 API Key'
+  const localOllama = endpoint?.hostname === '127.0.0.1' && endpoint.port === '11434'
+  const endpointKey = keyEdits.llm_api_key
+  const staleEndpointDraft = Boolean(endpointKey?.value.trim() && endpointKey.origin !== endpoint?.origin)
+  const savedKeyAtRisk = changedOrigin && savedKey.llm_api_key && !endpointKey?.clear && !endpointKey?.value.trim()
+  const keyWarning = staleEndpointDraft
+    ? '服务地址已更换，请在新地址下重新填写服务 API Key。'
+    : savedKeyAtRisk
+      ? '服务地址已更换。请填写新服务的 API Key，或清除原密钥，以免后续请求把原密钥送到新地址。'
+      : ''
+
+  function resetProbe() {
+    probeController.current?.abort()
+    setTesting(false)
+    setProbe(undefined)
+    setProbeError('')
+  }
+
+  function editKey(field: KeyField, value: string, clear = false) {
+    if (field !== 'minimax_api_key') resetProbe()
+    setKeyEdits(previous => ({
+      ...previous, [field]: { value, clear, origin: field === 'llm_api_key' ? endpoint?.origin : undefined },
+    }))
+  }
+
+  function pickPreset(choice: typeof presets[number]) {
+    resetProbe()
+    setPreset(choice.label)
+    const serviceChanged = draft.llm_base_url.trim().replace(/\/+$/, '') !== choice.url ||
+      officialAnthropic !== (choice.label === 'Anthropic')
+    setEdits(previous => ({
+      ...previous,
+      llm_base_url: choice.url,
+      llm_model: choice.model,
+      ...(serviceChanged ? { llm_strong_model: '', llm_cheap_model: '', llm_vision_model: '' } : {}),
+      ...('strong' in choice ? { llm_strong_model: choice.strong } : {}),
+    }))
+    if (choice.label === '本地 Ollama') {
+      setKeyEdits(previous => ({ ...previous, llm_api_key: { value: 'ollama', origin: new URL(choice.url).origin } }))
+    }
+  }
+
+  function resetAppearance() {
+    setEdits(previous => ({ ...previous, ...appearanceDefaults }))
+    setTab('appearance')
+  }
+
+  async function probeModel() {
+    resetProbe()
+    const model = draft.llm_model.trim()
+    if (!endpoint || !model) {
+      setProbeError(!model ? '请填写主模型。' : '请填写有效的 HTTP(S) 服务地址，且不要附带凭据、查询或片段。')
+      return
+    }
+    if (modelKeyField === 'llm_api_key' && keyWarning) { setProbeError(keyWarning); return }
+    if (!modelKey?.value.trim() && (!savedKey[modelKeyField] || modelKey?.clear)) {
+      setProbeError('请填写此服务的 API Key，再测试连接。')
+      return
+    }
+    const controller = new AbortController()
+    probeController.current = controller
+    setTesting(true)
+    try {
+      const result = await testLlm({
+        provider_kind: customAnthropic || officialAnthropic ? 'anthropic' : 'openai_compat',
+        base_url: officialAnthropic ? anthropicOfficial : draft.llm_base_url.trim() || openAiOfficial,
+        model, api_key: modelKey?.value.trim() || undefined,
+      }, controller.signal)
+      if (!controller.signal.aborted) setProbe(result)
+    } catch (error) {
+      if (!controller.signal.aborted) setProbeError(message(error))
+    } finally {
+      if (!controller.signal.aborted) {
+        probeController.current = undefined
+        setTesting(false)
+      }
+    }
+  }
+
+  async function preview() {
+    if (previewing || saving || draft.speech_muted || draft.speech_volume === 0) return
+    setPreviewError('')
+    setPreviewing(true)
+    previewActive.current = true
+    try {
+      await audioEngine.playPreview(async signal => {
+        if (voiceChanged) {
+          await onSave(voicePatch)
+          setEdits(previous => {
+            const remaining = { ...previous }
+            for (const field of voiceFields) delete remaining[field]
+            delete remaining.minimax_persona_voice_ids
+            return remaining
+          })
+          setKeyEdits(previous => ({ ...previous, minimax_api_key: undefined }))
+          signal.throwIfAborted()
+        }
+        return testTts({ persona_id: voicePersona, text: '你好，我是' + (selectedTeacher?.name ?? '你的老师') + '。我们从一个小例子开始吧。' }, signal)
+      }, draft.speech_volume)
+      setCacheVersion(previous => previous + 1)
+    } catch (error) {
+      if (!(error instanceof DOMException && error.name === 'AbortError')) setPreviewError(message(error))
+    } finally {
+      previewActive.current = false
+      setPreviewing(false)
+    }
+  }
+
+  async function removeCache() {
+    setClearingCache(true)
+    setConfirmCache(false)
+    setCacheError('')
+    setCacheNotice('')
+    try {
+      const result = await clearAudioCache()
+      setCacheNotice('已清除 ' + result.deleted_files + ' 个文件，释放 ' + formatBytes(result.freed_bytes) + '。')
+      setCacheVersion(previous => previous + 1)
+    } catch (error) {
+      setCacheError('无法清空语音缓存：' + message(error))
+    } finally {
+      setClearingCache(false)
+    }
+  }
+
+  async function copyDataDir() {
+    if (!health) return
+    try {
+      await navigator.clipboard.writeText(health.data_dir)
+      setCopyStatus('路径已复制。')
+    } catch {
+      setCopyStatus('无法访问剪贴板，请手动选中并复制路径。')
+    }
   }
 
   function close() {
-    if (!saving) onClose()
+    if (!saving && !previewing && !clearingCache) onClose()
   }
 
   async function save(event: FormEvent<HTMLFormElement>) {
     event.preventDefault()
-    if (saving || !Object.keys(patch).length) return
-    setError('')
-    if (!isDemo && patch.llm_model === '') {
+    if (!changes || saving || anyStreaming) return
+    setSaveError('')
+    if (patch.llm_model === '' || (patch.llm_base_url !== undefined && (!endpoint || keyWarning)) ||
+      (patch.llm_api_key && staleEndpointDraft) || (patch.lh_anthropic_max_tokens !== undefined &&
+        (!Number.isInteger(patch.lh_anthropic_max_tokens) || patch.lh_anthropic_max_tokens < 1))) {
       setTab('models')
-      setError('请填写主模型。')
+      setSaveError(patch.llm_model === '' ? '请填写主模型。' : keyWarning ||
+        (!endpoint ? '请填写有效的 HTTP(S) 服务地址，且不要附带凭据、查询或片段。' : 'Anthropic 输出上限必须是正整数。'))
       return
     }
-    if (!isDemo && patch.lh_anthropic_max_tokens !== undefined &&
-      (!Number.isInteger(patch.lh_anthropic_max_tokens) || patch.lh_anthropic_max_tokens < 1)) {
-      setTab('models')
-      setError('Anthropic 输出上限必须是正整数。')
+    if (patch.minimax_tts_model === '') {
+      setTab('audio')
+      setSaveError('请填写语音模型。')
       return
     }
+    if (profileChanged && draftProfile?.practice_preference === 'none' && draftProfile.target_depth !== 'overview') {
+      setTab('learning')
+      setSaveError('目标为「能应用」或「深入掌握」时，请选择一种练习方式。')
+      return
+    }
+    if (patch.sfx_enabled || patch.white_noise || (draft.tts_enabled && !draft.speech_muted && draft.speech_volume > 0 &&
+      (patch.tts_enabled || patch.speech_muted === false || patch.speech_volume !== undefined || voiceChanged))) onUnlockAudio()
+
     setSaving(true)
-    try {
-      await onSave(patch)
-      onClose()
-    } catch (failure) {
-      setError('未能保存设置：' + (failure instanceof Error ? failure.message : '请求失败'))
-    } finally {
-      setSaving(false)
+    const [settingsResult, profileResult] = await Promise.allSettled([
+      settingsChanged ? onSave(patch) : undefined,
+      profileChanged ? patchLearnerProfile(learnerId, profilePatch) : undefined,
+    ])
+    const failures: string[] = []
+    if (settingsResult.status === 'fulfilled') {
+      setEdits({})
+      setMaxTokens(null)
+      setKeyEdits({})
+    } else {
+      failures.push('设置未保存：' + message(settingsResult.reason))
     }
+    if (profileResult.status === 'fulfilled') {
+      if (profileResult.value) setProfile(profileResult.value)
+      setProfileEdits({})
+    } else {
+      failures.push('学习偏好未保存：' + message(profileResult.reason))
+    }
+    setSaving(false)
+    if (!failures.length) { onClose(); return }
+    setSaveError(failures.join('；'))
   }
 
-  return (
-    <Modal label="设置" onClose={close}>
-      <form className="study-settings" onSubmit={save}>
-        <header className="study-settings-heading">
-          <span className="study-view-icon"><Settings2 aria-hidden="true" /></span>
-          <div><h2>设置</h2><p>调整课堂外观、默认角色和模型连接。</p></div>
-          <button type="button" className="study-btn study-close" aria-label="关闭设置" disabled={saving} onClick={close}><X /></button>
-        </header>
-        <div className="study-settings-tabs" role="group" aria-label="设置分类">
-          <button type="button" className="study-btn study-quiet" aria-pressed={tab === 'appearance'} aria-controls="settings-content" onClick={() => setTab('appearance')}><Palette /> 外观与课堂</button>
-          <button type="button" className="study-btn study-quiet" aria-pressed={tab === 'models'} aria-controls="settings-content" onClick={() => setTab('models')}><Bot /> 模型连接</button>
-        </div>
-        <div className="study-settings-content" id="settings-content" aria-busy={saving}>
-          {tab === 'appearance' ? (
-            <>
-              <fieldset className="study-settings-group" disabled={saving}>
-                <legend>显示</legend>
-                <div className="study-settings-row">
-                  <span id="settings-theme-label">主题</span>
-                  <div className="study-segment" role="group" aria-labelledby="settings-theme-label">
-                    <button type="button" className="study-btn" aria-pressed={draft.theme === 'light'} onClick={() => edit('theme', 'light')}><Sun /> 浅色</button>
-                    <button type="button" className="study-btn" aria-pressed={draft.theme === 'dark'} onClick={() => edit('theme', 'dark')}><Moon /> 深色</button>
-                  </div>
-                </div>
-                <label className="study-settings-row">
-                  <span>字体缩放</span>
-                  <span className="study-inline">
-                    <input type="range" min={0.9} max={1.3} step={0.05} value={draft.font_scale} aria-valuetext={Math.round(draft.font_scale * 100) + '%'} onChange={event => edit('font_scale', event.target.valueAsNumber)} />
-                    <output>{Math.round(draft.font_scale * 100)}%</output>
-                  </span>
-                </label>
-              </fieldset>
-              <fieldset className="study-settings-group" disabled={saving}>
-                <legend>默认课堂</legend>
-                <div className="study-fields-grid">
-                  <Selection label="教师角色" value={draft.default_persona_id} choices={personas} onChange={value => edit('default_persona_id', value)} />
-                  <Selection label="课堂背景" value={draft.default_scene_id} choices={scenes} onChange={value => edit('default_scene_id', value)} />
-                </div>
-                <p className="study-muted">{isDemo ? '示范课堂会使用新的角色与背景。' : '背景立即应用；教师角色用于新课堂，已有课堂保留原老师。'}</p>
-              </fieldset>
-            </>
-          ) : isDemo ? (
-            <p className="study-empty">示范课堂使用预录内容。切换到在线课堂后可配置模型和 API Key。</p>
-          ) : (
-            <>
-              {settings.fake_provider && <p className="study-empty">服务正在使用模拟模型；以下设置会保存，但实机模式才会使用。</p>}
-              <fieldset className="study-settings-group" disabled={saving}>
-                <legend>模型槽位</legend>
-                {modelInputs.map(({ field, label }) => (
-                  <label className="study-field" key={field}><span>{label}</span>
-                    <input value={draft[field]} onChange={event => edit(field, event.target.value)} autoComplete="off" placeholder={field === 'llm_model' ? undefined : '留空则使用主模型'} />
-                  </label>
-                ))}
-                <label className="study-field"><span>Anthropic 输出上限（tokens）</span>
-                  <input type="number" step={1} min={1} value={maxTokens ?? settings.lh_anthropic_max_tokens} onChange={event => setMaxTokens(event.target.value)} />
-                </label>
-              </fieldset>
-              <fieldset className="study-settings-group" disabled={saving}>
-                <legend>服务连接</legend>
-                <label className="study-field"><span>OpenAI 兼容地址</span>
-                  <input type="url" value={draft.llm_base_url} onChange={event => edit('llm_base_url', event.target.value)} placeholder="留空则使用默认地址" autoComplete="off" />
-                </label>
-                <label className="study-field"><span>OpenAI 兼容 API Key</span>
-                  <input type="password" value={llmKey} placeholder={settings.has_llm_api_key ? '已配置，留空不变' : '未配置'} onChange={event => setLlmKey(event.target.value)} autoComplete="new-password" spellCheck={false} />
-                </label>
-                <label className="study-field"><span>Anthropic API Key</span>
-                  <input type="password" value={anthropicKey} placeholder={settings.has_anthropic_api_key ? '已配置，留空不变' : '未配置'} onChange={event => setAnthropicKey(event.target.value)} autoComplete="new-password" spellCheck={false} />
-                </label>
-              </fieldset>
-            </>
-          )}
-        </div>
-        <footer className="study-settings-footer">
-          {error && <p className="study-error" role="alert">{error}</p>}
-          <div className="study-inline">
-            <button type="button" className="study-btn" disabled={saving} onClick={close}>取消</button>
-            <button className="study-btn study-primary" disabled={saving || !Object.keys(patch).length}>{saving ? '正在保存…' : '保存设置'}</button>
+  function renderKey(field: KeyField, label?: string, hint?: string) {
+    return <KeyInput key={field} field={field} label={label} hint={hint} saved={savedKey[field]}
+      draft={keyEdits[field]} onChange={(value, clear) => editKey(field, value, clear)} />
+  }
+
+  return <Modal label="设置" onClose={close}>
+    <form className="study-settings" onSubmit={save} noValidate>
+      <header className="study-settings-heading">
+        <span className="study-view-icon"><SlidersHorizontal aria-hidden="true" /></span>
+        <div><h2>设置</h2><p>LearnHarness 工作台</p></div>
+        <button type="button" className="study-btn study-quiet study-close" aria-label="关闭设置" disabled={saving || anyStreaming} onClick={close}><X /></button>
+      </header>
+
+      <div className="study-settings-shell">
+        <nav className="study-settings-tabs" aria-label="设置分类">
+          {tabs.map(({ id, icon: Icon, label }) => <button type="button" key={id} className="study-btn study-quiet"
+            ref={tab === id ? activeNav : undefined} aria-pressed={tab === id} aria-controls="settings-content" onClick={() => setTab(id)}>
+            <Icon aria-hidden="true" />{label}
+          </button>)}
+        </nav>
+
+        <section key={tab} className="study-settings-content" id="settings-content" aria-labelledby="settings-page-title" aria-busy={saving}>
+          <div className="study-settings-page-header">
+            <h3 id="settings-page-title">{heading.label}</h3><p>{heading.hint}</p>
           </div>
-        </footer>
-      </form>
-    </Modal>
-  )
+          <fieldset className="study-settings-page" disabled={saving}>
+            {tab === 'appearance' && <>
+              <div className="study-settings-preview" data-theme={draft.theme} style={{ fontSize: 14 * draft.font_scale }}>
+                <span className="study-settings-preview-icon"><span aria-hidden="true">Aa</span></span>
+                <div><strong>实时效果预览</strong><p>先从一个小例子开始吧。</p></div>
+                <small>{draft.theme === 'light' ? '浅色' : '深色'} · {Math.round(draft.font_scale * 100)}%</small>
+              </div>
+              <Group label="显示">
+                <Segment label="主题" value={draft.theme} choices={[
+                  { value: 'light', label: '浅色', icon: <Sun aria-hidden="true" /> },
+                  { value: 'dark', label: '深色', icon: <Moon aria-hidden="true" /> },
+                ]} onChange={value => edit('theme', value)} />
+                <SettingRange label="字体缩放" value={draft.font_scale} min={0.9} max={1.3} onChange={value => edit('font_scale', value)} />
+              </Group>
+              <CatalogTiles type="teacher" label="教师角色" items={personas} value={draft.default_persona_id}
+                settings={draft} onChange={value => edit('default_persona_id', value)} />
+              <CatalogTiles type="scene" label="课堂背景" items={scenes} value={draft.default_scene_id}
+                settings={draft} onChange={value => edit('default_scene_id', value)} />
+              <p className="study-muted">{isDemo ? '保存后将应用到示范课堂。' : '背景保存后应用；已有课堂保留原老师。'}</p>
+              <Group label="舞台与节奏">
+                <Segment label="默认进入模式" value={draft.default_view_mode} choices={[
+                  { value: 'stage', label: '沉浸课堂' }, { value: 'studio', label: '工作台' },
+                ]} onChange={value => edit('default_view_mode', value)} />
+                <Segment label="逐字打字速度" value={draft.typewriter_speed} choices={[
+                  { value: 'normal', label: '标准' }, { value: 'fast', label: '快速' }, { value: 'off', label: '关闭' },
+                ]} onChange={value => edit('typewriter_speed', value)} />
+                <Segment label="自动推进等待" value={draft.auto_advance_speed} choices={[
+                  { value: 'slow', label: '慢' }, { value: 'normal', label: '标准' }, { value: 'fast', label: '快' },
+                ]} onChange={value => edit('auto_advance_speed', value)} />
+              </Group>
+            </>}
+
+            {tab === 'learning' && (isDemo
+              ? <p className="study-empty">示范课堂不会读取或修改你的学习画像。进入在线课堂后即可设置。</p>
+              : profileError ? <p className="study-error" role="alert">{profileError}</p>
+              : !draftProfile ? <p className="study-muted" role="status">正在读取学习偏好…</p>
+              : <>
+                <Group label="基本资料">
+                  <label className="study-field"><span>称呼</span><input value={draftProfile.display_name}
+                    onChange={event => editProfile('display_name', event.target.value)} /></label>
+                  <label className="study-field"><span>学科背景</span><textarea rows={3} value={draftProfile.background}
+                    placeholder="例如：学过线性代数，没接触过机器学习" onChange={event => editProfile('background', event.target.value)} /></label>
+                </Group>
+                <Group label="新课堂的默认偏好">
+                  <div className="study-fields-grid">
+                    <SettingSelect label="默认深度" value={draftProfile.target_depth} choices={profileOptions.target_depth} onChange={value => {
+                      setProfileEdits(previous => ({ ...previous, target_depth: value,
+                        ...(value !== 'overview' && draftProfile.practice_preference === 'none' ? { practice_preference: 'dual_track' } : {}),
+                      }))
+                    }} />
+                    <SettingSelect label="默认引导模式" value={draftProfile.preferred_control_mode}
+                      choices={profileOptions.preferred_control_mode} onChange={value => editProfile('preferred_control_mode', value)} />
+                    <SettingSelect label="练题偏好" value={draftProfile.practice_preference} choices={profileOptions.practice_preference}
+                      exclude={draftProfile.target_depth === 'overview' ? undefined : 'none'} onChange={value => editProfile('practice_preference', value)} />
+                    <SettingSelect label="教学节奏" value={draftProfile.pace_preference} choices={profileOptions.pace_preference}
+                      onChange={value => editProfile('pace_preference', value)} />
+                  </div>
+                  <p className="study-muted">目标为「能应用」或「深入掌握」时，默认安排至少一种练习。</p>
+                </Group>
+              </>)}
+
+            {tab === 'models' && (isDemo
+              ? <p className="study-empty">示范课堂使用预录内容。进入在线课堂后可配置模型和 API Key。</p>
+              : <>
+                <Group label="快速厂商预设">
+                  <div className="study-inline" role="group" aria-label="快速厂商预设">
+                    {presets.map(choice => <button key={choice.label} type="button" className="study-btn study-settings-chip"
+                      aria-pressed={(preset ?? presets.find(item => item.url === draft.llm_base_url && item.model === draft.llm_model)?.label) === choice.label}
+                      onClick={() => pickPreset(choice)}>
+                      {choice.label}{'protocol' in choice && <small>· {choice.protocol}</small>}
+                    </button>)}
+                    <button type="button" className="study-btn study-settings-chip"
+                      aria-pressed={preset === '自定义' || (!preset && !presets.some(item => item.url === draft.llm_base_url && item.model === draft.llm_model))}
+                      onClick={() => setPreset('自定义')}>自定义</button>
+                  </div>
+                </Group>
+                {settings.fake_provider && <p className="study-settings-note">课堂当前使用模拟模型；「测试连接」仍会请求所填的服务。</p>}
+                <Group label="服务连接">
+                  <label className="study-field"><span>服务地址</span>
+                    <input type="url" spellCheck={false} value={draft.llm_base_url} autoComplete="off"
+                      placeholder={officialAnthropic ? '留空使用 Anthropic 官方地址' : '留空使用 OpenAI 官方地址'}
+                      onChange={event => { resetProbe(); setPreset('自定义'); edit('llm_base_url', event.target.value) }} />
+                  </label>
+                  <label className="study-field"><span>主模型</span>
+                    <input value={draft.llm_model} autoComplete="off" spellCheck={false} placeholder="如 gpt-4o-mini"
+                      onChange={event => { resetProbe(); setPreset('自定义'); edit('llm_model', event.target.value) }} />
+                  </label>
+                  {renderKey(modelKeyField, officialAnthropic ? 'Anthropic API Key' : 'API Key', localOllama ? '本地默认填 ollama' : undefined)}
+                  {localOllama && <p className="study-muted">Ollama 默认无需鉴权，兼容接口可填写占位值 <code>ollama</code>。</p>}
+                  {officialAnthropic && !!draft.llm_base_url.trim() && endpoint?.origin !== anthropicOfficial &&
+                    <p className="study-settings-note">Claude 使用已配置的 Anthropic 官方密钥；自定义地址仅用于其他模型。</p>}
+                  {keyWarning && <div className="study-settings-note study-inline" role="status">
+                    <CircleAlert aria-hidden="true" /><span>{keyWarning}</span>
+                    {officialAnthropic && savedKeyAtRisk && <button type="button" className="study-btn study-danger"
+                      onClick={() => editKey('llm_api_key', '', true)}>清除原服务密钥</button>}
+                  </div>}
+                  <div className="study-inline study-settings-probe">
+                    <button type="button" className="study-btn" disabled={testing} onClick={() => void probeModel()}>
+                      <Plug aria-hidden="true" />{testing ? '正在测试…' : '测试连接'}
+                    </button>
+                    {probe && <span className={probe.ok ? 'study-feedback' : 'study-error'} role="status">
+                      {probe.ok ? '连接成功' : '连接失败'} · {probe.latency_ms} ms{!probe.ok ? ' · ' + probe.message : ''}
+                    </span>}
+                    {probeError && <span className="study-error" role="alert">{probeError}</span>}
+                  </div>
+                </Group>
+                <details className="study-settings-details">
+                  <summary>高级：多槽位模型路由<ChevronDown aria-hidden="true" /></summary>
+                  <div className="study-fields-grid">
+                    {advancedModels.map(({ field, label }) => <label className="study-field" key={field}><span>{label}</span>
+                      <input value={draft[field]} autoComplete="off" spellCheck={false} placeholder="留空则使用主模型"
+                        onChange={event => edit(field, event.target.value)} />
+                    </label>)}
+                    <label className="study-field"><span>Anthropic 输出上限（tokens）</span>
+                      <input type="number" step={1} min={1} value={maxTokens ?? settings.lh_anthropic_max_tokens}
+                        onChange={event => setMaxTokens(event.target.value)} />
+                    </label>
+                  </div>
+                  {renderKey(alternateKeyField, alternateLabel)}
+                </details>
+              </>)}
+
+            {tab === 'audio' && <>
+              <Group label="课堂声音">
+                <SettingToggle label="逐拍朗读老师台词" value={draft.tts_enabled} onChange={value => edit('tts_enabled', value)} />
+                <SettingRange label="朗读音量" value={draft.speech_volume} min={0} max={1} onChange={value => {
+                  if (!value && previewActive.current) audioEngine.stop()
+                  edit('speech_volume', value)
+                }} />
+                <SettingToggle label="静音朗读" value={draft.speech_muted} onChange={value => {
+                  if (value && previewActive.current) audioEngine.stop()
+                  edit('speech_muted', value)
+                }} />
+                <SettingToggle label="粉笔、翻页与证据提示音" value={draft.sfx_enabled} onChange={value => edit('sfx_enabled', value)} />
+                <SettingToggle label="背景白噪音" value={draft.white_noise} onChange={value => edit('white_noise', value)} />
+              </Group>
+              <div className="study-settings-row study-settings-note">
+                <span className="study-inline"><Mic aria-hidden="true" />语音输入 · Web Speech API</span>
+                <span className="study-tag" data-status={speechSupported ? 'mastered' : undefined}>
+                  {speechSupported ? '当前浏览器支持' : '当前浏览器不支持'}
+                </span>
+              </div>
+              {isDemo ? <p className="study-empty">进入在线课堂后可配置 MiniMax、试听音色和管理本地缓存。</p> : <>
+                <fieldset className="study-settings-group" disabled={previewing || clearingCache}>
+                  <legend>MiniMax 语音服务</legend>
+                  <label className="study-field"><span>服务节点</span>
+                    <select value={draft.minimax_base_url} onChange={event => edit('minimax_base_url', event.target.value)}>
+                      {!draft.minimax_base_url && <option value="">请选择服务节点</option>}
+                      <option value="https://api.minimaxi.com">国内 · api.minimaxi.com</option>
+                      <option value="https://api.minimax.cn">国内 · api.minimax.cn</option>
+                      <option value="https://api.minimax.io">国际 · api.minimax.io</option>
+                    </select>
+                  </label>
+                  {renderKey('minimax_api_key')}
+                  <div className="study-fields-grid">
+                    <label className="study-field"><span>Group ID（可选）</span><input value={draft.minimax_group_id}
+                      onChange={event => edit('minimax_group_id', event.target.value)} /></label>
+                    <label className="study-field"><span>语音模型</span><input value={draft.minimax_tts_model}
+                      onChange={event => edit('minimax_tts_model', event.target.value)} /></label>
+                  </div>
+                  <VoiceInput label="默认音色 ID" value={draft.minimax_voice_id} placeholder="用于未单独设置音色的老师"
+                    onChange={value => edit('minimax_voice_id', value)} />
+                  <label className="study-field"><span>教师角色</span>
+                    <select value={voicePersona} onChange={event => setVoicePersona(event.target.value)} disabled={!personas.length}>
+                      {!selectedTeacher && <option value={voicePersona}>请选择</option>}
+                      {personas.map(persona => <option key={persona.id} value={persona.id}>{persona.name}</option>)}
+                    </select>
+                  </label>
+                  <VoiceInput label="角色音色 ID" value={selectedVoice} placeholder="留空则使用默认音色" disabled={!selectedTeacher}
+                    onChange={value => edit('minimax_persona_voice_ids', { ...draft.minimax_persona_voice_ids, [voicePersona]: value })} />
+                  <div className="study-inline">
+                    <button type="button" className="study-btn" onClick={() => void preview()} disabled={Boolean(
+                      !(selectedVoice.trim() || draft.minimax_voice_id.trim()) ||
+                      !(keyEdits.minimax_api_key?.value.trim() || (settings.has_minimax_api_key && !keyEdits.minimax_api_key?.clear)) ||
+                      !draft.minimax_tts_model.trim() || draft.speech_muted || draft.speech_volume === 0
+                    )}><Volume2 aria-hidden="true" />{previewing ? '试听中…' : voiceChanged ? '保存语音配置并试听' : '试听'}{!previewing && selectedTeacher ? ' · ' + selectedTeacher.name : ''}</button>
+                    <small className="study-muted">{draft.speech_muted || draft.speech_volume === 0 ? '取消静音并调高音量后可试听。' : '首次合成使用 MiniMax 额度。'}</small>
+                  </div>
+                  {previewError && <p className="study-error" role="alert">{previewError}</p>}
+                </fieldset>
+                <Group label="本地语音缓存">
+                  <div className="study-settings-row">
+                    <span>{cache ? '共 ' + cache.files + ' 个文件 · ' + formatBytes(cache.total_bytes) : cacheError ? '统计不可用' : '正在统计…'}</span>
+                    <button type="button" className="study-btn study-danger" disabled={!cache?.files || anyStreaming || confirmCache}
+                      onClick={() => setConfirmCache(true)}>{clearingCache ? '清理中…' : '清空缓存'}</button>
+                  </div>
+                  {confirmCache && <div className="study-settings-note study-confirm">
+                    <p>清空已合成的语音。再次播放时可能需要重新合成。</p>
+                    <div className="study-inline">
+                      <button type="button" className="study-btn" onClick={() => setConfirmCache(false)}>保留缓存</button>
+                      <button type="button" className="study-btn study-danger" disabled={anyStreaming} onClick={() => void removeCache()}>确认清空</button>
+                    </div>
+                  </div>}
+                  {cacheError && <p className="study-error" role="alert">{cacheError}</p>}
+                  {cacheNotice && <p className="study-feedback" role="status">{cacheNotice}</p>}
+                </Group>
+              </>}
+            </>}
+
+            {tab === 'diagnostics' && <>
+              <Group label="运行环境">
+                <dl className="study-meta-grid study-settings-meta">
+                  <div><dt>课堂模式</dt><dd>{isDemo ? '示范回放' : health ? (health.fake_provider ? '模拟模型' : '实机模型') : '在线课堂'}</dd></div>
+                  <div><dt>前端环境</dt><dd>{nativeWindow ? '桌面' : '浏览器'} · {import.meta.env.MODE}</dd></div>
+                  {health && <>
+                    <div><dt>本机服务</dt><dd>{health.status === 'ok' ? '运行正常' : health.status}</dd></div>
+                    <div><dt>知识库</dt><dd>{health.kb_cards_indexed} 张已索引卡片</dd></div>
+                  </>}
+                </dl>
+                {isDemo ? <p className="study-muted">进入在线课堂后可查看本机服务与数据目录。</p>
+                  : healthError ? <p className="study-error" role="alert">{healthError}</p>
+                  : !health && <p className="study-muted" role="status">正在读取本机服务状态…</p>}
+              </Group>
+              {health && <Group label="数据目录">
+                <code className="study-settings-path">{health.data_dir}</code>
+                <div className="study-inline">
+                  <button type="button" className="study-btn" onClick={() => void copyDataDir()}><Clipboard aria-hidden="true" />复制数据目录路径</button>
+                  {copyStatus && <span className="study-muted" role="status">{copyStatus}</span>}
+                </div>
+              </Group>}
+            </>}
+          </fieldset>
+        </section>
+      </div>
+
+      <footer className="study-settings-footer">
+        {saveError && <p className="study-error" role="alert">{saveError}</p>}
+        <div className="study-settings-footer-row">
+          <div className="study-inline">
+            <span className="study-settings-change" role="status">{changes ? changes + ' 项未保存修改' : '没有未保存修改'}</span>
+            <button type="button" className="study-btn study-quiet" disabled={!hasAppearanceChanges || saving}
+              onClick={resetAppearance}><RotateCcw aria-hidden="true" />重置外观默认</button>
+          </div>
+          <div className="study-inline">
+            <button type="button" className="study-btn" disabled={saving || anyStreaming} onClick={close}>取消</button>
+            <button type="submit" className="study-btn study-primary" disabled={!changes || saving || anyStreaming}>{saving ? '正在保存…' : '保存设置'}</button>
+          </div>
+        </div>
+      </footer>
+    </form>
+  </Modal>
 }

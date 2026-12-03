@@ -4,6 +4,7 @@ import { useClassroomStore } from "../../app/classroomStore";
 import { AvatarRenderer } from "../../theme/AvatarRenderer";
 import { PointerOverlay } from "../../theme/PointerOverlay";
 import { BlackboardStage } from "../../whiteboard/BlackboardStage";
+import type { SubmitConceptMap } from "../../whiteboard/conceptBuilder";
 import { GalgameDialogBox } from "./GalgameDialogBox";
 import "../../theme/galgame.css";
 
@@ -11,6 +12,7 @@ type GalgameStageViewProps = {
   title: string;
   subtitle?: string;
   context?: string;
+  welcome?: ReactNode;
   sceneId: string;
   sceneName: string;
   status: string;
@@ -20,6 +22,13 @@ type GalgameStageViewProps = {
   isDemo: boolean;
   onLog: () => void;
   onReplay: () => void;
+  voiceOn: boolean;
+  voiceBusy: boolean;
+  voiceRead: boolean;
+  voiceFailed: boolean;
+  onVoice: () => void;
+  onSubmitConceptMap?: SubmitConceptMap;
+  conceptSubmitBusy?: boolean;
   footer?: ReactNode;
   children?: ReactNode;
 };
@@ -30,8 +39,8 @@ const sceneImages: Record<string, string> = {
 };
 
 export function GalgameStageView({
-  title, subtitle, context, sceneId, sceneName, status, personaId, teacher,
-  modalOpen, isDemo, onLog, onReplay, footer, children,
+  title, subtitle, context, welcome, sceneId, sceneName, status, personaId, teacher,
+  modalOpen, isDemo, onLog, onReplay, voiceOn, voiceBusy, voiceRead, voiceFailed, onVoice, onSubmitConceptMap, conceptSubmitBusy, footer, children,
 }: GalgameStageViewProps) {
   const titleId = useId();
   const board = useClassroomStore(state => state.stage.board);
@@ -57,15 +66,16 @@ export function GalgameStageView({
       </header>
       <div className="galgame-stage__set" data-cast={!!personaId}>
         <div className="galgame-stage__board">
-          <BlackboardStage pages={board.pages} activePageId={board.activePageId}
-            onPageChange={selectPage} variant={background ? "chalk" : "paper"} />
+          {welcome || <BlackboardStage pages={board.pages} activePageId={board.activePageId}
+            onPageChange={selectPage} onSubmitConceptMap={onSubmitConceptMap}
+            conceptSubmitBusy={conceptSubmitBusy} variant={background ? "chalk" : "paper"} />}
         </div>
         {personaId && <div className="galgame-stage__cast">
           <AvatarRenderer personaId={personaId} emotion={emotion} pose={pose} pointing={pointing} />
         </div>}
       </div>
-      <GalgameDialogBox teacher={teacher} pointing={pointing} modalOpen={modalOpen}
-        onLog={onLog} onReplay={onReplay} isDemo={isDemo} />
+      {!welcome && <GalgameDialogBox teacher={teacher} pointing={pointing} modalOpen={modalOpen}
+        onLog={onLog} onReplay={onReplay} isDemo={isDemo} voiceOn={voiceOn} voiceBusy={voiceBusy} voiceRead={voiceRead} voiceFailed={voiceFailed} onVoice={onVoice} />}
       {children}
       {footer}
     </div>

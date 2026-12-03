@@ -1,5 +1,26 @@
 # Learning Harness 变更日志
 
+## [0.2.0] · 2026-12-03 · 全链路闭环、多模态教学与 Wave 3 扩展能力
+
+**版本范围：** `feat/p2-harness-core-foundation`（覆盖 Wave 1–3、设置中心、跨任务记忆与实机验证）。
+
+### 核心新增与改进
+
+- **Wave 1–2 · 完整教学闭环与多模态引擎**：
+  - 接通建课访谈立约向导（`IntakeWizard`）、资料上传、Fast/Strong 模型槽位、工具参数容错与板书 `element_id` 教杆校准。
+  - 新增 `pypdfium2` 论文 PDF 视觉渲染与归一化裁图上黑板（`routes_pdf` + `PdfVisionPane` + `PdfFigureBlock`），支持红框圈选直达侧边栏追问。
+  - 新增 MiniMax T2A v2 流式语音代理与 SHA-256 磁盘去重缓存（`routes_audio` + `tts_minimax`），联动 `BeatPlayer` 预取、Web Audio 轻音效、语音提问及口型包络广播。
+  - 完成 L3 知识图谱 SVG 布局（`KnowledgeGraphCanvas`）与白板概念图交互共建（`InteractiveCardWidget` + `conceptBuilder`），并产出真实模型 Golden 20 与 VLM E2E 验证报告（[golden_real_latest.json](../eval/reports/golden_real_latest.json)、[e2e_vlm_latest.json](../eval/reports/e2e_vlm_latest.json)）。
+- **设置中心与跨任务长期画像**：
+  - 升级双栏纯白设置中心（厂商一键预设、`POST /api/settings/test-llm` 本机探针、API Key 显隐与一键清除、TTS 缓存统计/清理、`LearnerProfile` 画像直连）。
+  - 打通跨任务长期记忆：分层召回（通用画像跨学科常驻 + 主题关键词过滤）、增量融合不覆盖旧画像、换新课时自动对 `≥ 3` 轮未整合旧课后台静默整合（[test_cross_task_memory.py](../tests/test_cross_task_memory.py)）。
+- **Wave 3 · 实操代码沙盒、Live2D 与 AI 角色工坊**：
+  - **混合代码沙盒（P2-B）**：前端 Pyodide WASM Worker（10s 超时中止与重建）+ 课程目录受限本地检查命令（`ls`/`pwd`、防符号链接/联接穿越、一次性人工审批弹窗），服务端独立复验后直连 P2 证据门控（[sandbox.py](../src/harness/sandbox.py)、[routes_sandbox.py](../src/api/routes_sandbox.py)）。
+  - **Live2D 与角色工坊（P3）**：`AvatarRenderer` 新增 `rig_type: "live2d"` 支持（`pixi-live2d-display` 懒加载、6 表情映射、教杆视线追踪、口型联动，缺失 Core 时自动退回差分立绘）；新增本地角色热加载目录与防 ZipSlip 校验、ChatGPT 6 差分生图提示词生成器及预留 `ImageGenProvider` 接口（[persona_registry.py](../src/grounding/persona_registry.py)、[LIVE2D_ASSET_SPEC.md](LIVE2D_ASSET_SPEC.md)），并附带小Z 6 层拆件 PSD 模板（`art/templates/xiaoz/`）。
+- **验证基线**：后端 `uv run pytest -q` **84/84 通过**；前端 `npm run typecheck` **0 错误**、`npm test` **6/6 通过**、`vite build` 生产构建通过；详见 [Wave 3 验收记录](records/2026-12-03/wave3/README.md) 与 [工作台整机调试](records/2026-12-03/workbench-debug.md)。
+
+---
+
 ## 2026-12-02 · 从教学法资料库到可运行的一对一课堂
 
 **对照基线：** `feat/p2-harness-core-foundation` 工作区相对 `bd7662b`（V1.1 资料与工程骨架）。以下按功能归并未提交改动；它们不是逐条 Git 提交，也不是同一个 EXE 的发布说明。[逐文件清单](records/2026-12-02/files.md)列出本次快照的修改与新增。

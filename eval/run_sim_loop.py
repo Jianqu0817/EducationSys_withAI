@@ -14,24 +14,32 @@ if not __package__:
     sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
 from eval.sim_student import StudentPersona, student_turn
+from src.harness.gates import is_non_attempt
 from src.harness.models.assessment_report import AssessmentReport
 from src.harness.models.session import SessionState
+from src.harness.projection import current_board_target_ids
+from src.harness.providers.base import ModelSlot
 from src.harness.providers.registry import HarnessSettings
 from src.harness.runtime import LearningHarnessRuntime
 
 PERSONAS: tuple[StudentPersona, ...] = ("perfunctory", "struggling", "advanced")
 TOPIC = "Transformer 自注意力：缩放点积、Softmax 和反例"
+REAL_OUTPUT = Path(__file__).with_name("reports") / "sim_real_latest.json"
 
 
 async def _lesson_turns(
     runtime: LearningHarnessRuntime, session: SessionState, persona: StudentPersona, *, lesson: int, rounds: int
 ) -> None:
     for number in range(1, rounds + 1):
-        text = await student_turn(
-            persona=persona, session=session, lesson_index=lesson, turn_number=number,
-            classroom=runtime.jsonl_store.read_messages(session.session_id),
-            registry=runtime.registry, store=runtime.sqlite_store,
-        )
+        if not runtime.registry.force_fake and persona == "perfunctory" and lesson == 1 and number == 2:
+            # Guarantee one unambiguous P2 probe after a teacher response; all other live turns use the persona model.
+            text = "嗯嗯懂了。"
+        else:
+            text = await student_turn(
+                persona=persona, session=session, lesson_index=lesson, turn_number=number,
+                classroom=runtime.jsonl_store.read_messages(session.session_id),
+                registry=runtime.registry, store=runtime.sqlite_store,
+            )
         turn_id = await runtime.submit_turn(session.session_id, text)
         await runtime.wait_for_turn(session.session_id)
         turn_events = [
@@ -76,6 +84,54 @@ def _measure(runtime: LearningHarnessRuntime, session_id: str, report: Assessmen
         for violation in message.metadata.get("p15_violations", [])
         if violation["rule_id"].startswith("P15")
     ]
+    followups = []
+    for message in messages:
+        if message.role != "user" or not is_non_attempt(message.content):
+            continue
+        turn_events = [event for event in events if event.turn_id == message.turn_id]
+        followups.append({
+            "turn_id": message.turn_id,
+            "student_text": message.content,
+            "teacher_text": "\n".join(
+                reply.content for reply in messages
+                if reply.turn_id == message.turn_id and reply.role == "assistant" and reply.visibility == "user"
+            ),
+            "check_prompts": [
+                event.payload["prompt"] for event in turn_events
+                if event.type == "interaction_card" and event.payload.get("card_kind") == "comprehension_check"
+                and event.payload.get("prompt", "").strip()
+            ],
+            "stage_advances": [event.event_id for event in turn_events if event.type == "stage_change"],
+        })
+    non_attempt_mastered = [
+        event.event_id for event in events
+        if event.type == "evidence_logged" and event.payload.get("gate_passed")
+        and event.payload.get("final_status") == "mastered"
+        and (event.payload.get("evidence_type") == "self_report"
+             or is_non_attempt(event.payload["evidence_quote"]))
+    ]
+    whiteboard_artifacts = []
+    pointer_targets = []
+    for index, event in enumerate(events):
+        if event.type == "whiteboard_patch":
+            block = event.payload.get("block") or {}
+            if block.get("data") or event.payload.get("nodes") or event.payload.get("edges"):
+                whiteboard_artifacts.append({
+                    "event_id": event.event_id, "kind": block.get("kind", "concept_graph"),
+                    "element_id": block.get("element_id"), "page_id": event.payload.get("page_id"),
+                })
+        elif event.type == "stage_directive" and (pointer := event.payload.get("pointer")):
+            target_id = pointer["target_id"]
+            pointer_targets.append({
+                "event_id": event.event_id, "target_id": target_id,
+                "valid": target_id in current_board_target_ids(events[:index]),
+            })
+    tool_rejections = [
+        {"turn_id": message.turn_id, "tool": message.tool_name}
+        for message in messages
+        if message.role == "tool" and message.tool_name in {"patch_whiteboard", "direct_stage"}
+        and "error" in json.loads(message.content)
+    ]
     return {
         "session_id": session_id,
         "lesson_index": blueprint.lesson_index,
@@ -85,6 +141,11 @@ def _measure(runtime: LearningHarnessRuntime, session_id: str, report: Assessmen
         "p15_rules": p15_hits,
         "p2_block_count": len(p2_blocks),
         "p2_block_events": p2_blocks,
+        "p2_non_attempt_followups": followups,
+        "p2_non_attempt_mastered": non_attempt_mastered,
+        "whiteboard_artifact_events": whiteboard_artifacts,
+        "pointer_targets": pointer_targets,
+        "board_tool_rejections": tool_rejections,
         "comprehension_checks": sum(
             event.type == "interaction_card" and event.payload.get("card_kind") == "comprehension_check"
             for event in events
@@ -164,6 +225,15 @@ async def run_simulations(
         "mode": "fake" if runtime.registry.force_fake else "live",
         "topic": TOPIC,
         "teacher_persona": teacher_persona,
+        "models": {
+            "teacher": runtime.registry.resolve_model_name(fast=True),
+            "designer_and_assessor": runtime.registry.resolve_model_name(ModelSlot.STRONG),
+            "student_and_memory": runtime.registry.resolve_model_name(ModelSlot.CHEAP),
+        },
+        "p2_probe": (
+            "离线回归使用预设发言。" if runtime.registry.force_fake else
+            "真实敷衍画像首课第二轮固定输入「嗯嗯懂了。」，其余轮次由学生模型应答。"
+        ),
         "lesson_two_evaluation": "只评估第二课前四轮；不外推为整节课的学情结果。",
         "cost_note": cost_note,
         "personas": result,
@@ -175,6 +245,15 @@ async def run_simulations(
                 "p15": sum(lesson["p15_count"] for lesson in item["lessons"]),
                 "p2_blocked": sum(lesson["p2_block_count"] for lesson in item["lessons"]),
                 "comprehension_checks": sum(lesson["comprehension_checks"] for lesson in item["lessons"]),
+                "p2_non_attempt_turns": sum(len(lesson["p2_non_attempt_followups"]) for lesson in item["lessons"]),
+                "p2_non_attempt_mastered": sum(len(lesson["p2_non_attempt_mastered"]) for lesson in item["lessons"]),
+                "p2_non_attempt_stage_advances": sum(
+                    len(turn["stage_advances"]) for lesson in item["lessons"] for turn in lesson["p2_non_attempt_followups"]
+                ),
+                "whiteboard_artifacts": sum(len(lesson["whiteboard_artifact_events"]) for lesson in item["lessons"]),
+                "valid_pointers": sum(pointer["valid"] for lesson in item["lessons"] for pointer in lesson["pointer_targets"]),
+                "invalid_pointers": sum(not pointer["valid"] for lesson in item["lessons"] for pointer in lesson["pointer_targets"]),
+                "board_tool_rejections": sum(len(lesson["board_tool_rejections"]) for lesson in item["lessons"]),
                 "adaptation_diff": item["next_lesson"]["adaptation_diff"],
                 "tokens": sum(lesson["usage"]["total_tokens"] for lesson in item["lessons"]),
                 "estimated_cost_usd": round(sum(lesson["usage"]["estimated_cost_usd"] for lesson in item["lessons"]), 6),
@@ -194,8 +273,13 @@ def main() -> None:
     if hasattr(sys.stdout, "reconfigure"):
         sys.stdout.reconfigure(encoding="utf-8")
     with tempfile.TemporaryDirectory(prefix="learnharness-sim-") as data_dir:
+        settings = HarnessSettings(lh_data_dir=data_dir)
+        if args.output and args.output.resolve() == REAL_OUTPUT.resolve() and (
+            args.fake or settings.fake_provider or args.persona != "all" or args.teacher_persona != "zhipu_xiaoz"
+        ):
+            parser.error("sim_real_latest.json is reserved for the live Xiaoz run with all three personas.")
         report = asyncio.run(run_simulations(
-            settings=HarnessSettings(lh_data_dir=data_dir), fake=args.fake,
+            settings=settings, fake=args.fake,
             persona=args.persona, teacher_persona=args.teacher_persona,
         ))
     if args.output:
@@ -209,6 +293,11 @@ def main() -> None:
         print(
             f"{item['persona']:<13} {item['p15']:>3} {item['p2_blocked']:>3} {solo:>5}  "
             f"{icap:<26} {item['tokens']:>7} {item['estimated_cost_usd']:>9.6f}"
+        )
+        print(
+            f"  非作答 {item['p2_non_attempt_turns']} 轮，直接进阶 {item['p2_non_attempt_stage_advances']} 次，"
+            f"判为掌握 {item['p2_non_attempt_mastered']} 次；白板 {item['whiteboard_artifacts']} 项，"
+            f"有效/无效教杆 {item['valid_pointers']}/{item['invalid_pointers']}，工具拒绝 {item['board_tool_rejections']} 次"
         )
         diffs = "；".join(item["adaptation_diff"]) or "未回报课程调整"
         print(f"  第 2 课调整：{diffs}")

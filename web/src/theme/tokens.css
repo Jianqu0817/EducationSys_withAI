@@ -40,7 +40,8 @@
   --drawer-width: 320px;
   --topbar-height: 44px;
 
-  --color-surface: #FFFFFF;
+  --color-surface-light: #FFFFFF;
+  --color-surface: var(--color-surface-light);
   --color-canvas: #F7F8FA;
   --color-border: #E5E7EB;
   --color-ink: #111827;

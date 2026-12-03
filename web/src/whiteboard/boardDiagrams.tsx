@@ -1,4 +1,6 @@
-import { useId } from "react";
+import { useId, useLayoutEffect, useRef, useState, type KeyboardEvent } from "react";
+import { Link2 } from "lucide-react";
+import { addConceptLink, keepConceptNodes, removeConceptLink, serializeConceptMap, type ConceptDraft, type SubmitConceptMap } from "./conceptBuilder";
 import { asList, asRecord, asText, graphEdges, graphNodes, type BoardBlock, type GraphEdge, type GraphNode } from "./boardState";
 
 const ink = ["var(--board-accent)", "var(--board-series-2)", "var(--board-series-3)", "var(--board-series-4)", "var(--board-series-5)"];
@@ -176,7 +178,7 @@ function wrap(label: string, lineWidth: number): string[] {
   return lines;
 }
 
-function graphLink(start: GraphPosition, end: GraphPosition, layout: ReturnType<typeof graphLayout>) {
+function graphLink(start: GraphPosition, end: GraphPosition, layout: ReturnType<typeof graphLayout>, learner = false) {
   const { nodeWidth, nodeHeight, horizontal } = layout;
   if (start === end) {
     const { x, y } = start;
@@ -188,55 +190,214 @@ function graphLink(start: GraphPosition, end: GraphPosition, layout: ReturnType<
     const origin = start.x + direction * nodeWidth / 2;
     const target = end.x - direction * (nodeWidth / 2 + 4);
     const mid = (origin + target) / 2;
-    return { d: `M ${origin} ${start.y} C ${mid} ${start.y}, ${mid} ${end.y}, ${target} ${end.y}`, x: mid, y: (start.y + end.y) / 2 - 8 };
+    const lane = learner ? direction * 25 : 0;
+    return { d: `M ${origin} ${start.y + lane} C ${mid} ${start.y + lane}, ${mid} ${end.y + lane}, ${target} ${end.y + lane}`, x: mid, y: (start.y + end.y) / 2 + lane - 8 };
   }
   const direction = Math.sign(end.y - start.y);
   const origin = start.y + direction * nodeHeight / 2;
   const target = end.y - direction * (nodeHeight / 2 + 4);
   const mid = (origin + target) / 2;
-  return { d: `M ${start.x} ${origin} C ${start.x} ${mid}, ${end.x} ${mid}, ${end.x} ${target}`, x: (start.x + end.x) / 2, y: mid - 6 };
+  const lane = learner ? direction * 40 : 0;
+  return { d: `M ${start.x + lane} ${origin} C ${start.x + lane} ${mid}, ${end.x + lane} ${mid}, ${end.x + lane} ${target}`, x: (start.x + end.x) / 2 + lane, y: mid - 6 };
 }
 
-export function BoardGraph({ block }: { block: BoardBlock }) {
-  const arrowId = `board-arrow-${useId().replace(/[^\w-]/g, "")}`;
+const relationOptions = ["导致", "制约", "包含", "反例于"];
+
+type BoardGraphProps = {
+  block: BoardBlock;
+  pageId: string;
+  draft: ConceptDraft;
+  onDraft: (update: (draft: ConceptDraft) => ConceptDraft) => void;
+  onSubmit?: SubmitConceptMap;
+  submitBusy?: boolean;
+};
+
+function activateGraphItem(event: KeyboardEvent<SVGGElement>, action: () => void) {
+  if (event.key === "Enter" || event.key === " ") {
+    event.preventDefault();
+    action();
+  }
+}
+
+export function BoardGraph({ block, pageId, draft, onDraft, onSubmit, submitBusy }: BoardGraphProps) {
+  const { edits, editing, selection, preset, custom } = draft;
+  const graphId = `board-graph-${useId().replace(/[^\w-]/g, "")}`;
+  const teacherArrow = `${graphId}-teacher`;
+  const learnerArrow = `${graphId}-learner`;
   const nodes = graphNodes(block.data.nodes);
-  const ids = new Set(nodes.map(node => node.id));
-  const edges = graphEdges(block.data.edges).filter(edge => ids.has(edge.from) && ids.has(edge.to));
-  if (!nodes.length) return <p className="blackboard__figure-pending">概念图还没有节点。</p>;
+  const byId = new Map(nodes.map(node => [node.id, node]));
+  const edges = graphEdges(block.data.edges).filter(edge => byId.has(edge.from) && byId.has(edge.to));
+  const learnerEdges = keepConceptNodes(edits, nodes).edges;
   const layout = graphLayout(nodes, edges);
   const { positions, width, height, nodeWidth, nodeHeight } = layout;
+  const [bubble, setBubble] = useState({ left: 0, top: 0, reserve: 0 });
+  const canvas = useRef<HTMLDivElement>(null);
+  const viewport = useRef<HTMLDivElement>(null);
+  const target = useRef<SVGGElement>(null);
+  const relationForm = useRef<HTMLFormElement>(null);
+  const from = selection && byId.get(selection.from);
+  const to = from && selection?.to ? byId.get(selection.to) : undefined;
+  const canEdit = nodes.length > 1;
+  const relation = custom.trim() || preset;
+  const duplicate = from && to && learnerEdges.some(edge => edge.from === from.id && edge.to === to.id);
+
+  function placeRelation() {
+    if (!canvas.current || !viewport.current || !target.current || !relationForm.current) return;
+    const frame = canvas.current.getBoundingClientRect();
+    const node = target.current.getBoundingClientRect();
+    const form = relationForm.current.getBoundingClientRect();
+    const gap = 8;
+    const limit = Math.max(0, frame.width - form.width);
+    const right = node.right + gap - frame.left;
+    const left = node.left - gap - form.width - frame.left;
+    const beside = (right > 0 && right <= limit) || (left >= 0 && left < limit);
+    const nextLeft = beside ? (right > 0 && right <= limit ? right : left)
+      : Math.max(0, Math.min(limit, (node.left + node.right) / 2 - frame.left - form.width / 2));
+    const nextTop = Math.max(0, beside ? (node.top + node.bottom) / 2 - frame.top - form.height / 2 : node.bottom - frame.top + gap);
+    const next = {
+      left: Math.round(nextLeft), top: Math.round(nextTop),
+      reserve: Math.max(0, Math.ceil(nextTop + form.height - viewport.current.offsetHeight)),
+    };
+    setBubble(previous => previous.left === next.left && previous.top === next.top && previous.reserve === next.reserve ? previous : next);
+  }
+
+  useLayoutEffect(() => {
+    if (!to || !from || !viewport.current || !relationForm.current) return;
+    placeRelation();
+    const observer = new ResizeObserver(placeRelation);
+    observer.observe(viewport.current);
+    observer.observe(relationForm.current);
+    return () => observer.disconnect();
+  }, [block, from?.id, to?.id, duplicate]);
+
+  useLayoutEffect(() => {
+    if (!to) return;
+    relationForm.current?.querySelector<HTMLButtonElement>(".blackboard__graph-options button")?.focus({ preventScroll: true });
+    const frame = requestAnimationFrame(() => relationForm.current?.scrollIntoView({ block: "nearest", inline: "nearest" }));
+    return () => cancelAnimationFrame(frame);
+  }, [to?.id]);
+
+  function clearSelection(returnFocus = false) {
+    if (returnFocus) target.current?.focus({ preventScroll: true });
+    onDraft(current => ({ ...current, selection: null, preset: "", custom: "" }));
+  }
+
+  function chooseNode(node: GraphNode) {
+    if (!editing) return;
+    const selection = !from || to ? { from: node.id }
+      : from.id === node.id ? null
+      : { from: from.id, to: node.id };
+    onDraft(current => ({ ...current, selection, preset: "", custom: "" }));
+  }
+
+  const hasActions = !!edits.changes.length;
   return <figure>
-    <div className="blackboard__wide">
-      <svg className="blackboard__graph-svg" width={width} viewBox={`0 0 ${width} ${height}`} role="img" aria-label={block.title || "概念图"}>
-        <defs>
-          <marker id={arrowId} viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
-            <path d="M 1 1 L 7 4 L 1 7" fill="none" stroke="var(--board-diagram-line)" />
-          </marker>
-        </defs>
-        {edges.map(edge => {
-          const link = graphLink(positions.get(edge.from)!, positions.get(edge.to)!, layout);
-          return <g key={edge.id} data-board-id={edge.id}>
-            <title>{edge.label || `${edge.from} → ${edge.to}`}</title>
-            <path d={link.d} fill="none" stroke="var(--board-diagram-line)" strokeWidth="1.5" markerEnd={`url(#${arrowId})`} />
-            {edge.label && <text x={link.x} y={link.y} textAnchor="middle" className="blackboard__graph-edge-label">{shorten(edge.label, 14)}</text>}
-          </g>;
-        })}
-        {nodes.map(node => {
-          const { x, y } = positions.get(node.id)!;
-          const lines = wrap(node.label, (nodeWidth - 17) / 15);
-          const note = node.note ? wrap(node.note, (nodeWidth - 19) / 12)[0] : "";
-          const firstLineY = y - (lines.length > 1 ? 7 : -5) - (note ? 6 : 0);
-          return <g key={node.id} data-board-id={node.id} className={node.highlighted ? "blackboard__graph-node is-highlighted" : "blackboard__graph-node"}>
-            <title>{node.label}{node.note ? ` · ${node.note}` : ""}</title>
-            <rect x={x - nodeWidth / 2} y={y - nodeHeight / 2} width={nodeWidth} height={nodeHeight} rx="9" />
-            <text x={x} y={firstLineY} textAnchor="middle" className="blackboard__graph-node-label">
-              {lines.slice(0, 2).map((line, index) => <tspan key={index} x={x} dy={index ? 19 : 0}>{line}{index === 1 && lines.length > 2 ? "…" : ""}</tspan>)}
-            </text>
-            {note && <text x={x} y={y + (lines.length > 1 ? 29 : 22)} textAnchor="middle" className="blackboard__graph-note">{note}</text>}
-          </g>;
-        })}
-      </svg>
+    <div className="blackboard__graph-header">
+      {block.title && <h3>{block.title}</h3>}
+      {canEdit && <button type="button" className="blackboard__graph-toggle" aria-pressed={editing}
+        onClick={() => onDraft(current => ({
+          ...current, editing: !current.editing, selection: null, preset: "", custom: "",
+        }))}>
+        <Link2 size={14} aria-hidden="true" />{editing ? "完成连线" : "动手连线"}
+      </button>}
     </div>
+    {editing && canEdit && <p className="blackboard__graph-guide" role="status">
+      {!from ? "先选起点，再选终点。" : !to ? `从「${from.label}」连到哪个概念？` : `为「${from.label} → ${to.label}」选择关系。`}
+    </p>}
+    {!nodes.length ? <p className="blackboard__figure-pending">概念图还没有节点。</p> :
+      <div className="blackboard__graph-canvas" ref={canvas} style={to ? { paddingBottom: bubble.reserve } : undefined}>
+        <div className="blackboard__wide" ref={viewport} onScroll={to ? placeRelation : undefined}>
+          <svg className="blackboard__graph-svg" width={width} viewBox={`0 0 ${width} ${height}`}
+            role={editing || learnerEdges.length ? "group" : "img"} aria-label={block.title || "概念图"}>
+            <defs>
+              <marker id={teacherArrow} viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+                <path d="M 1 1 L 7 4 L 1 7" fill="none" stroke="var(--board-diagram-line)" />
+              </marker>
+              <marker id={learnerArrow} viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto">
+                <path d="M 1 1 L 7 4 L 1 7" fill="none" stroke="var(--board-accent)" />
+              </marker>
+            </defs>
+            {edges.map(edge => {
+              const link = graphLink(positions.get(edge.from)!, positions.get(edge.to)!, layout);
+              return <g key={edge.id} data-board-id={edge.id}>
+                <title>{edge.label || `${edge.from} → ${edge.to}`}</title>
+                <path d={link.d} fill="none" stroke="var(--board-diagram-line)" strokeWidth="1.5" markerEnd={`url(#${teacherArrow})`} />
+                {edge.label && <text x={link.x} y={link.y} textAnchor="middle" className="blackboard__graph-edge-label">{shorten(edge.label, 14)}</text>}
+              </g>;
+            })}
+            {nodes.map(node => {
+              const { x, y } = positions.get(node.id)!;
+              const lines = wrap(node.label, (nodeWidth - 17) / 15);
+              const note = node.note ? wrap(node.note, (nodeWidth - 19) / 12)[0] : "";
+              const firstLineY = y - (lines.length > 1 ? 7 : -5) - (note ? 6 : 0);
+              const selected = editing && (node.id === from?.id ? "from" : node.id === to?.id ? "to" : undefined);
+              return <g key={node.id} data-board-id={node.id} data-selection={selected || undefined}
+                className={node.highlighted ? "blackboard__graph-node is-highlighted" : "blackboard__graph-node"}
+                ref={selected === "to" ? target : undefined}
+                role={editing && canEdit ? "button" : undefined} tabIndex={editing && canEdit ? 0 : undefined}
+                aria-pressed={editing && canEdit ? !!selected : undefined}
+                aria-label={editing && canEdit ? node.label : undefined}
+                onClick={editing && canEdit ? () => chooseNode(node) : undefined}
+                onKeyDown={editing && canEdit ? event => activateGraphItem(event, () => chooseNode(node)) : undefined}>
+                <title>{node.label}{node.note ? ` · ${node.note}` : ""}</title>
+                <rect x={x - nodeWidth / 2} y={y - nodeHeight / 2} width={nodeWidth} height={nodeHeight} rx="9" />
+                <text x={x} y={firstLineY} textAnchor="middle" className="blackboard__graph-node-label">
+                  {lines.slice(0, 2).map((line, index) => <tspan key={index} x={x} dy={index ? 19 : 0}>{line}{index === 1 && lines.length > 2 ? "…" : ""}</tspan>)}
+                </text>
+                {note && <text x={x} y={y + (lines.length > 1 ? 29 : 22)} textAnchor="middle" className="blackboard__graph-note">{note}</text>}
+                {selected && <text x={x - nodeWidth / 2 + 8} y={y - nodeHeight / 2 + 16} className="blackboard__graph-selection">{selected === "from" ? "A" : "B"}</text>}
+              </g>;
+            })}
+            {learnerEdges.map(edge => {
+              const link = graphLink(positions.get(edge.from)!, positions.get(edge.to)!, layout, true);
+              const label = `删除我的连线：${byId.get(edge.from)?.label} → ${byId.get(edge.to)?.label}（${edge.label}）`;
+              const remove = () => onDraft(current => ({ ...current, edits: removeConceptLink(current.edits, edge.id) }));
+              return <g key={edge.id} className="blackboard__graph-learner-edge" role="button" tabIndex={0} aria-label={label}
+                onClick={remove} onKeyDown={event => activateGraphItem(event, remove)}>
+                <title>{label}</title>
+                <path d={link.d} className="blackboard__graph-edge-hit" />
+                <path d={link.d} className="blackboard__graph-edge-dash" markerEnd={`url(#${learnerArrow})`} />
+                <text x={link.x} y={link.y} textAnchor="middle" className="blackboard__graph-edge-label">{shorten(edge.label, 12)}</text>
+              </g>;
+            })}
+          </svg>
+        </div>
+        {from && to && <form ref={relationForm} className="blackboard__graph-relation" style={{ left: bubble.left, top: bubble.top }}
+          aria-label="选择概念关系"
+          onKeyDown={event => { if (event.key === "Escape") { event.stopPropagation(); clearSelection(true); } }}
+          onSubmit={event => {
+            event.preventDefault();
+            if (!relation || duplicate) return;
+            target.current?.focus({ preventScroll: true });
+            onDraft(current => ({
+              ...current, edits: addConceptLink(current.edits, from, to, relation), selection: null, preset: "", custom: "",
+            }));
+          }}>
+          <button type="button" className="blackboard__graph-dismiss" onClick={() => clearSelection(true)} aria-label="取消连线">×</button>
+          <strong>两个概念是什么关系？</strong>
+          <div className="blackboard__graph-options">
+            {relationOptions.map(option => <button key={option} type="button" aria-pressed={preset === option}
+              onClick={() => onDraft(current => ({ ...current, preset: option, custom: "" }))}>{option}</button>)}
+          </div>
+          <div className="blackboard__graph-relation-input">
+            <input value={custom} maxLength={32} placeholder="或自填关系" aria-label="自填关系"
+              onChange={event => {
+                const custom = event.target.value;
+                onDraft(current => ({ ...current, preset: "", custom }));
+              }} />
+            <button type="submit" disabled={!relation || !!duplicate}>确认</button>
+          </div>
+          {duplicate && <span className="blackboard__graph-duplicate">你已经连过这两个概念。可点原线删除。</span>}
+        </form>}
+      </div>}
     {typeof block.data.note === "string" && block.data.note && <figcaption className="blackboard__caption">{block.data.note}</figcaption>}
+    {(hasActions || (editing && canEdit)) && <div className="blackboard__graph-footer">
+      {learnerEdges.length > 0 && <span>虚线是你的连线，点击可删除。</span>}
+      {onSubmit && <button type="button" className="blackboard__graph-submit" disabled={!hasActions || submitBusy}
+        onClick={() => {
+          const { summaryText, graphSnapshot } = serializeConceptMap(pageId, block, nodes, edges, edits);
+          onSubmit(summaryText, graphSnapshot);
+        }}>请小Z点评</button>}
+    </div>}
   </figure>;
 }

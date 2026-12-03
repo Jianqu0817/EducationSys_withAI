@@ -128,3 +128,6 @@ OUTPUT_ROLE: DESIGNER_BLUEPRINT
 - `contract`: `{target_depth, surface_style, verification_rule, session_frequency_note, agreed_by_learner}`
 - `stages`: 3–5 个有序 `StageSpec`，每项包含 `stage_id`, `title`, `objective`, `target_concepts`, `bound_card_ids`（1–2 张真实卡 ID）, `fallback_card_ids`（1 张真实急救卡 ID）, `exit_criteria`（可观察表现标准）, `task_class`, `is_transfer_variant`, `max_turns_hint`
 - `source_doc_ids`, `override_reason`（若改写默认范式必填）
+- **字段类型**：`stage_id`、`title`、`objective`、`exit_criteria`、`task_class` 是字符串；`target_concepts`、`bound_card_ids`、`fallback_card_ids`、`source_doc_ids` 是字符串数组。**`task_class` 是同类任务标签，必须写为带双引号的 JSON 字符串**，不能是数字、对象或数组；同类任务沿用同一个标签，变式单独用 `is_transfer_variant` 标注。
+- `is_transfer_variant` 与 `contract.agreed_by_learner` 用 JSON 布尔值；`max_turns_hint` 用 1–30 的整数；`contract.target_depth` 取 `overview | apply | mastery`。接续的课按编译要求返回 `adaptation_diff`，写 1–2 条具体的中文字符串。
+- **局部类型示例**（不是完整环节）：`{"task_class":"core_concept","is_transfer_variant":false,"max_turns_hint":3}`。

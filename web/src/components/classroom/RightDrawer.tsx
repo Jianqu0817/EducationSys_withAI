@@ -3,6 +3,7 @@ import {BookOpen, ClipboardList, History, MessageSquareText, Send, X} from 'luci
 import {readSSE, request, type SourceDoc} from '../../app/connection'
 import type {Source} from '../../app/protocol'
 import {SourceReader} from '../../app/SourceReader'
+import type {PdfRegionQuestion} from './PdfVisionPane'
 import {Transcript} from './Transcript'
 
 const tabs = [
@@ -12,6 +13,8 @@ const tabs = [
   {id:'report', label:'评估', icon:ClipboardList},
 ] as const
 export type DrawerTab = typeof tabs[number]['id']
+
+type RegionReference = {region: PdfRegionQuestion; pageText: string}
 
 type Exchange = {exchange_id:string; question:string; answer:string; selected_quote?:string}
 type Report = {
@@ -25,8 +28,8 @@ const sessionPath = (sessionId: string) => '/api/sessions/' + encodeURIComponent
 const errorText = (error: unknown) => error instanceof Error ? error.message : '请求失败'
 
 
-function SideQuestion({sessionId, isDemo, quote, onClearQuote}: {
-  sessionId?: string; isDemo: boolean; quote: string; onClearQuote: () => void
+function SideQuestion({sessionId, isDemo, quote, regionReference, onClearQuote}: {
+  sessionId?: string; isDemo: boolean; quote: string; regionReference?: RegionReference; onClearQuote: () => void
 }) {
   const [question, setQuestion] = useState('')
   const [exchanges, setExchanges] = useState<Exchange[]>([])
@@ -49,8 +52,11 @@ function SideQuestion({sessionId, isDemo, quote, onClearQuote}: {
     setBusy(true)
     setError('')
     try {
+      const selectedQuote = regionReference
+        ? [regionReference.region.quoteLabel, regionReference.pageText && '同页文字：' + regionReference.pageText].filter(Boolean).join('\n')
+        : quote
       const {exchange} = await request<{exchange:Exchange}>(sessionPath(sessionId) + '/side-chats', {
-        method:'POST', body:JSON.stringify({question:question.trim(), selected_quote:quote || undefined}),
+        method:'POST', body:JSON.stringify({question:question.trim(), selected_quote:selectedQuote || undefined}),
       })
       setExchanges(previous => [...previous, exchange])
       setQuestion('')
@@ -71,6 +77,10 @@ function SideQuestion({sessionId, isDemo, quote, onClearQuote}: {
     <p className="empty">{sessionId ? '追问单独回答，不会打断老师的主课堂。' : '打开课堂后即可追问。'}</p>
     {quote && <blockquote>{quote}<button className="icon-btn" title="移除引用" aria-label="移除引用"
       onClick={onClearQuote}><X/></button></blockquote>}
+    {regionReference && <figure className="pdf-vision__side-reference">
+      <img src={regionReference.region.imageUrl} alt={regionReference.region.quoteLabel}/>
+      <figcaption>{regionReference.pageText ? '追问使用同页文字，截图供你对照。' : '本页没有可提取的文字，截图供你对照。'}</figcaption>
+    </figure>}
     {sessionId && <form className="side-composer" onSubmit={ask}>
       <textarea aria-label="侧边问题" value={question} onChange={event => setQuestion(event.target.value)} rows={3}
         placeholder="想单独确认什么？"/>
@@ -161,6 +171,12 @@ export function RightDrawer({tab, onTab, onClose, teacher, isDemo, sessionId, do
 }) {
   const title = {source:'原文资料', log:'完整对话', side:'侧边追问', report:'课后评估'}[tab]
   const panel = useRef<HTMLElement>(null)
+  const [reference, setReference] = useState<RegionReference & {sessionId?: string}>()
+  const regionReference = reference && reference.sessionId === sessionId && reference.region.quoteLabel === quote ? reference : undefined
+  function setQuote(text: string) {
+    setReference(undefined)
+    onQuote(text)
+  }
   useEffect(() => {
     const priorFocus = document.activeElement
     panel.current?.focus()
@@ -176,11 +192,19 @@ export function RightDrawer({tab, onTab, onClose, teacher, isDemo, sessionId, do
     </nav>
     <div className="drawer-content">
       <h3 className="drawer-section-title">{title}</h3>
-      {tab === 'source' && <SourceReader current={current} sources={sources} docs={docs}
-        onAsk={text => { onQuote(text); onTab('side') }}/>}
+      <div hidden={tab !== 'source'}>
+        <SourceReader key={sessionId ?? ''} current={current} sources={sources} docs={docs} visible={tab === 'source'}
+          onAsk={text => { setQuote(text); onTab('side') }}
+          onAskRegion={(region, pageText) => {
+            setReference({region, pageText, sessionId})
+            onQuote(region.quoteLabel)
+            onTab('side')
+          }}/>
+      </div>
       {tab === 'log' && <Transcript teacher={teacher} isDemo={isDemo}/>}
       <div hidden={tab !== 'side'}>
-        <SideQuestion key={(sessionId ?? '') + isDemo} sessionId={sessionId} isDemo={isDemo} quote={quote} onClearQuote={() => onQuote('')}/>
+        <SideQuestion key={(sessionId ?? '') + isDemo} sessionId={sessionId} isDemo={isDemo} quote={quote}
+          regionReference={regionReference} onClearQuote={() => setQuote('')}/>
       </div>
       {tab === 'report' && <Assessment key={sessionId} sessionId={sessionId} isDemo={isDemo}/>}
     </div>

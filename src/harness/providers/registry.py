@@ -3,7 +3,9 @@
 from __future__ import annotations
 
 from pathlib import Path
+from urllib.parse import urlsplit
 
+from pydantic import Field, SecretStr
 from pydantic_settings import BaseSettings, SettingsConfigDict
 
 from .anthropic_provider import AnthropicProvider
@@ -31,14 +33,21 @@ class HarnessSettings(BaseSettings):
     model_config = SettingsConfigDict(env_file=".env", env_file_encoding="utf-8", extra="ignore")
 
     llm_base_url: str = ""
-    llm_api_key: str = ""
+    llm_api_key: SecretStr = Field(default=SecretStr(""), repr=False, exclude=True)
     llm_model: str = "gpt-4o-mini"
+    llm_strong_model: str = ""
     llm_cheap_model: str = ""
     llm_vision_model: str = ""
     # .env example: LH_MODEL_PRICES_USD_PER_MTOK='{"gpt-4o-mini":[0.15,0.60]}'
     lh_model_prices_usd_per_mtok: dict[str, tuple[float, float]] = {}
-    anthropic_api_key: str = ""
+    anthropic_api_key: SecretStr = Field(default=SecretStr(""), repr=False, exclude=True)
     lh_anthropic_max_tokens: int = 2048
+    minimax_api_key: SecretStr = Field(default=SecretStr(""), repr=False, exclude=True)
+    minimax_group_id: str = ""
+    minimax_base_url: str = "https://api.minimaxi.com"
+    minimax_tts_model: str = "speech-2.8-turbo"
+    minimax_voice_id: str = ""
+    minimax_persona_voice_ids: dict[str, str] = Field(default_factory=dict)
     lh_data_dir: str = ".learnharness_data"
     lh_worker_concurrency: int = 8
     fake_provider: bool = False
@@ -67,9 +76,11 @@ class ProviderRegistry:
         input_price, output_price = prices
         return (prompt_tokens * input_price + completion_tokens * output_price) / 1_000_000
 
-    def resolve_model_name(self, slot: ModelSlot = ModelSlot.STRONG) -> str:
+    def resolve_model_name(self, slot: ModelSlot = ModelSlot.STRONG, *, fast: bool = False) -> str:
         if self.force_fake:
             return f"fake-{slot.value}"
+        if slot == ModelSlot.STRONG and not fast and self.settings.llm_strong_model:
+            return self.settings.llm_strong_model
         if slot == ModelSlot.CHEAP and self.settings.llm_cheap_model:
             return self.settings.llm_cheap_model
         if slot == ModelSlot.VISION and self.settings.llm_vision_model:
@@ -82,11 +93,29 @@ class ProviderRegistry:
         if self.force_fake:
             return self._fake, f"fake-{slot.value}"
 
-        model_name = self.resolve_model_name(slot)
+        return self._provider_for(self.resolve_model_name(slot))
+
+    def get_fast_provider(self) -> tuple[LLMProvider, str]:
+        """Use the default model for live teaching, even when planning uses a strong override."""
+        if self.force_fake:
+            return self.get_provider(ModelSlot.STRONG)
+        return self._provider_for(self.resolve_model_name(fast=True))
+
+    def _provider_for(self, model_name: str) -> tuple[LLMProvider, str]:
+        endpoint = self.settings.llm_base_url.rstrip("/")
+        if urlsplit(endpoint).path.endswith("/anthropic"):
+            # Only send the explicitly configured endpoint key to a third-party host.
+            if not self.settings.llm_api_key:
+                raise ProviderConfigError("Set LLM_API_KEY for this Anthropic-compatible endpoint.")
+            return AnthropicProvider(
+                api_key=self.settings.llm_api_key.get_secret_value(), base_url=endpoint,
+                max_tokens=self.settings.lh_anthropic_max_tokens,
+            ), model_name
+
         if model_name.startswith("claude") and self.settings.anthropic_api_key:
             return (
                 AnthropicProvider(
-                    api_key=self.settings.anthropic_api_key, max_tokens=self.settings.lh_anthropic_max_tokens
+                    api_key=self.settings.anthropic_api_key.get_secret_value(), max_tokens=self.settings.lh_anthropic_max_tokens
                 ),
                 model_name,
             )
@@ -94,7 +123,7 @@ class ProviderRegistry:
         if self.settings.llm_api_key:
             return (
                 OpenAICompatProvider(
-                    api_key=self.settings.llm_api_key,
+                    api_key=self.settings.llm_api_key.get_secret_value(),
                     base_url=self.settings.llm_base_url or None,
                 ),
                 model_name,
@@ -103,7 +132,7 @@ class ProviderRegistry:
         if self.settings.anthropic_api_key:
             return (
                 AnthropicProvider(
-                    api_key=self.settings.anthropic_api_key, max_tokens=self.settings.lh_anthropic_max_tokens
+                    api_key=self.settings.anthropic_api_key.get_secret_value(), max_tokens=self.settings.lh_anthropic_max_tokens
                 ),
                 model_name,
             )

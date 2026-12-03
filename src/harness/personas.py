@@ -66,6 +66,7 @@ def load_personas(data_dir: Path) -> PersonaCatalog:
         ),
     }
     scenes = {
+        "clean_white": Scene(id="clean_white", name="极简纯白", description="只保留老师、黑板和对话。"),
         DEFAULT_SCENE: Scene(id=DEFAULT_SCENE, name="暮色书房", description="暖灯、木桌与一块安静的板书。"),
         "seminar_day": Scene(id="seminar_day", name="日光研讨室", description="清透日光下的小班讨论。"),
     }

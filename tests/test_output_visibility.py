@@ -2,6 +2,8 @@
 
 import json
 
+import pytest
+
 from src.harness.course_workspace import CourseWorkspace
 from src.harness.models.session import CanonicalMessage
 from src.harness.output_filter import StreamChannelSplitter
@@ -95,3 +97,47 @@ async def test_tool_prelude_never_reaches_the_learner_when_an_answer_follows(tmp
     assert not any(e.type.startswith("tool_call_") for e in events)
     assert any(e.type == "source_highlight" for e in events)
     assert "highlight_source" in CourseWorkspace(rt).system_log(sid)
+
+
+@pytest.mark.parametrize("delivery", ["thinking_only", "tool_budget", "empty_board", "interaction_card", "whiteboard"])
+async def test_terminal_event_reflects_what_the_learner_receives(tmp_path, monkeypatch, delivery):
+    rt, sid = await classroom(tmp_path, monkeypatch)
+    model, _ = rt.registry.get_fast_provider()
+    calls = 0
+
+    async def stream(**_):
+        nonlocal calls
+        calls += 1
+        if delivery == "tool_budget":
+            yield StreamDelta(tool_call_index=0, tool_call_id=f"call_{calls}", tool_name="log_learning_signal",
+                              tool_args_delta='{"succeeded":true}')
+        elif delivery == "interaction_card" and calls == 1:
+            yield StreamDelta(tool_call_index=0, tool_call_id="card", tool_name="emit_interaction_card",
+                              tool_args_delta='{"title":"先判断","prompt":"矩阵乘法可以交换左右矩阵吗？"}')
+        elif delivery in {"empty_board", "whiteboard"} and calls == 1:
+            args = "{}" if delivery == "empty_board" else '{"nodes":[{"id":"row","label":"左矩阵的行"}]}'
+            yield StreamDelta(tool_call_index=0, tool_call_id="board", tool_name="patch_whiteboard",
+                              tool_args_delta=args)
+        yield StreamDelta(thinking_delta="内部判断。", completion_tokens=12)
+
+    monkeypatch.setattr(model, "stream", stream)
+    seq = rt.jsonl_store.next_event_seq(sid) - 1
+    turn_id = await rt.submit_turn(sid, "可以举个例子吗？")
+    live = [e async for e in rt.subscribe_stream(sid, after_seq=seq)]
+
+    reopened, _ = rt.get_session(sid)
+    assert reopened.active_turn_id is None
+    replay = [e async for e in rt.subscribe_stream(sid, after_seq=seq)]
+    assert replay == live
+    assert all(e.turn_id == turn_id for e in live)
+    assert not any(e.type == "text_message_content" for e in live)
+    assert not any(m.role == "assistant" and m.visibility == "user" for m in rt.jsonl_store.read_messages(sid))
+
+    if delivery in {"interaction_card", "whiteboard"}:
+        artifact_type = "interaction_card" if delivery == "interaction_card" else "whiteboard_patch"
+        assert any(e.type == artifact_type for e in live)
+        assert live[-1].type == "run_finished" and not live[-1].payload["aborted"]
+    else:
+        assert calls == (1 if delivery == "thinking_only" else 2)
+        assert live[-1].type == "run_error" and "重试" in live[-1].payload["error"]
+        assert not any(e.type == "whiteboard_patch" for e in live)

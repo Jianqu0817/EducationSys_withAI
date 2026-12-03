@@ -43,6 +43,10 @@ class SensitivePathError(PermissionError):
     """Raised when attempting to read a protected credential or secret path."""
 
 
+class EmptyMaterialError(ValueError):
+    """Raised before storing an attachment with no extractable text."""
+
+
 class SensitivePathGuard:
     """Path-based defense-in-depth blocking .env, SSH keys, auth files, and secrets."""
 
@@ -114,14 +118,30 @@ class GroundingService:
         retrieved_at: str | None = None,
         source_kind: Literal["arxiv", "openalex", "web"] | None = None,
     ) -> GroundingDocument:
-        if source_url:
+        paragraphs = self._split_paragraphs(text)
+        if doc_id:
+            resolved_id = doc_id
+        elif source_url:
             # Separate public revisions from both other URLs and Tier 1 uploads.
             revision = uuid5(NAMESPACE_URL, "\n".join((source_url, text)))
-            resolved_id = doc_id or f"doc_{revision.hex}"
+            resolved_id = f"doc_{revision.hex}"
         else:
-            digest = hashlib.sha256(f"{title}:{text[:200]}".encode("utf-8")).hexdigest()[:10]
-            resolved_id = doc_id or f"doc_{digest}"
-        paragraphs = self._split_paragraphs(text)
+            # Reuse old anchors for the same saved text, never for an edited revision.
+            legacy_key = f"{title}:{text[:200]}".encode("utf-8")
+            legacy_id = f"doc_{hashlib.sha256(legacy_key).hexdigest()[:10]}"
+            legacy = self.get_document(legacy_id)
+            if (
+                legacy is not None
+                and legacy.title == title
+                and legacy.tier == tier
+                and not legacy.source_url
+                and not legacy.source_path
+                and [chunk.text for chunk in legacy.chunks] == paragraphs
+            ):
+                resolved_id = legacy_id
+            else:
+                revision = uuid5(NAMESPACE_URL, json.dumps([title, text], ensure_ascii=False))
+                resolved_id = f"doc_{revision.hex}"
         chunks = [
             GroundingChunk(
                 anchor_id=f"{resolved_id}#p1:c{idx + 1}",
@@ -138,7 +158,9 @@ class GroundingService:
         )
         return self._save_doc(doc)
 
-    def ingest_file(self, file_path: str | Path, *, title: str | None = None) -> GroundingDocument:
+    def ingest_file(
+        self, file_path: str | Path, *, title: str | None = None, require_text: bool = False,
+    ) -> GroundingDocument:
         safe_path = SensitivePathGuard.check_path(file_path)
         if not safe_path.exists():
             raise FileNotFoundError(f"Grounding file not found: {safe_path}")
@@ -173,6 +195,11 @@ class GroundingService:
                         text=para,
                     )
                 )
+
+        if require_text and not chunks:
+            if safe_path.suffix.lower() == ".pdf":
+                raise EmptyMaterialError("没有读到文字。扫描版 PDF 可先转为可复制的文字再添加。")
+            raise EmptyMaterialError("没有读到文字，请添加非空的文本材料。")
 
         doc = GroundingDocument(
             doc_id=doc_id,

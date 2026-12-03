@@ -41,3 +41,6 @@ coverage/
 .learnharness_data/
 *.db-wal
 *.db-shm
+
+# Intermediate live eval probe scratch artifacts
+eval/reports/p0c_live/
