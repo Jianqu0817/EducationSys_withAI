@@ -1,4 +1,4 @@
-import { useContext, useLayoutEffect, useRef } from "react";
+import { useContext, useLayoutEffect, useRef, type ReactNode } from "react";
 import { ChevronLeft, ChevronRight, Download, Maximize2, Minimize2, PanelsTopLeft, PenLine } from "lucide-react";
 import { BoardChart, BoardGraph, readChart } from "./boardDiagrams";
 import { BoardMarkdown, BoardMermaid, BoardSvg, safeMermaidSource, sanitizeBoardSvg } from "./boardMarkup";
@@ -19,6 +19,7 @@ type BlackboardStageProps = {
   conceptSubmitBusy?: boolean;
   boardFocus?: boolean;
   onToggleBoardFocus?: () => void;
+  dock?: ReactNode;
 };
 
 function cellText(value: unknown): string {
@@ -171,7 +172,7 @@ function downloadBoard(pages: BoardPage[]) {
   setTimeout(() => URL.revokeObjectURL(url), 1000);
 }
 
-export function BlackboardStage({ pages, activePageId, onPageChange, variant = "chalk", onSubmitConceptMap, conceptSubmitBusy, boardFocus, onToggleBoardFocus }: BlackboardStageProps) {
+export function BlackboardStage({ pages, activePageId, onPageChange, variant = "chalk", onSubmitConceptMap, conceptSubmitBusy, boardFocus, onToggleBoardFocus, dock }: BlackboardStageProps) {
   const conceptDrafts = useClassroomStore(state => state.conceptDrafts);
   const editConceptDraft = useClassroomStore(state => state.editConceptDraft);
   const currentIndex = Math.max(0, pages.findIndex(page => page.id === activePageId));
@@ -247,6 +248,7 @@ export function BlackboardStage({ pages, activePageId, onPageChange, variant = "
           <span>讲到公式、图解和重点时，老师会写在这里。</span>
         </div>}
       </div>
+      {dock && <div className="blackboard__ledge">{dock}</div>}
     </div>
   </section>;
 }
