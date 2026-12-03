@@ -39,7 +39,7 @@ const intakePath = (id: string) => '/api/courses/intake/' + encodeURIComponent(i
 
 export const catalog = () => request<Catalog>('/api/personas')
 export const sessions = async () => (await request<{sessions:LiveSession[]}>('/api/sessions')).sessions
-export const getView = (id: string) => request<LiveView>(sessionPath(id))
+export const getView = (id: string, signal?: AbortSignal) => request<LiveView>(sessionPath(id), {signal})
 export type SessionOptions = {scenario?:Scenario; target_depth?:TargetDepth; source_doc_ids?:string[]}
 export const createSession = (topic: string, persona_id: string, scene_id: string, options: SessionOptions = {}) =>
   request<{session:LiveSession; blueprint:LearnerBlueprint; course_plan:CoursePlan|null}>(
@@ -54,8 +54,8 @@ export const startIntake = () =>
 export const getIntake = (id: string, signal?: AbortSignal) => request<IntakeView>(intakePath(id), {signal})
 export const sendIntakeMessage = (id: string, message: string) =>
   request<{view:IntakeView;decision:IntakeDecision}>(intakePath(id) + '/messages', post({message}))
-export const prepareIntake = (id: string, persona_id: string, scene_id: string) =>
-  request<{session_id:string;session:LiveSession;blueprint:LearnerBlueprint}>(intakePath(id) + '/prepare', post({persona_id, scene_id}))
+export const prepareIntake = (id: string, persona_id: string, scene_id: string, signal?: AbortSignal) =>
+  request<{session_id:string;session:LiveSession;blueprint:LearnerBlueprint}>(intakePath(id) + '/prepare', {...post({persona_id, scene_id}), signal})
 
 export type SourceDoc = {
   doc_id:string;title:string;tier:string;source_url?:string;source_path?:string|null;chunks:{anchor_id:string;text:string;page:number}[]

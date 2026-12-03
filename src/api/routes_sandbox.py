@@ -11,7 +11,7 @@ from starlette.concurrency import run_in_threadpool
 
 from ..harness.models.assessment_report import ProposedMasteryUpdate
 from ..harness.models.session import SessionState
-from ..harness.models.ui_events import EvidenceLoggedPayload, UIEvent
+from ..harness.models.ui_events import CommandApprovalPayload, EvidenceLoggedPayload, UIEvent
 from ..harness.sandbox import SandboxExercise, SandboxPermissionError, SandboxResult
 
 if TYPE_CHECKING:
@@ -29,6 +29,11 @@ class BindWorkspace(SandboxRequest):
 class RequestCommand(SandboxRequest):
     command: str = Field(min_length=1, max_length=200)
     cwd: str = Field(default=".", min_length=1, max_length=1024)
+    pattern: str | None = Field(default=None, min_length=1, max_length=255)
+    max_results: int | None = Field(default=None, strict=True, ge=1, le=64)
+    rel_path: str | None = Field(default=None, min_length=1, max_length=1024)
+    start_line: int | None = Field(default=None, strict=True, ge=1)
+    limit: int | None = Field(default=None, strict=True, ge=1, le=150)
 
 
 class ApprovalToken(SandboxRequest):
@@ -167,8 +172,10 @@ def create_sandbox_router(rt: LearningHarnessRuntime) -> APIRouter:
     ) -> dict[str, str | int]:
         session_for(session_id)
         with _sandbox_request():
-            preview = await run_in_threadpool(sandbox.request_command, session_id, request.command, request.cwd)
-            payload = {key: value for key, value in preview.items() if key != "approval_token"}
+            preview = await run_in_threadpool(
+                sandbox.request_command, session_id, **request.model_dump(exclude_none=True),
+            )
+            payload = CommandApprovalPayload.model_validate(preview).model_dump(mode="json")
             rt._append_event(session_id, None, "command_approval_request", payload)
             response.headers["Cache-Control"] = "no-store"
             return preview

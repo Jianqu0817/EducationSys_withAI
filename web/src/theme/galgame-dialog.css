@@ -21,6 +21,12 @@
   min-height: var(--space-6);
 }
 
+.galgame-dialog__portrait {
+  flex: none;
+  width: var(--control-md);
+  height: var(--control-md);
+}
+
 .galgame-dialog__speaker {
   display: inline-flex;
   align-items: center;
@@ -141,6 +147,20 @@
 @media (max-width: 540px) {
   .galgame-dialog {
     padding-inline: var(--space-3);
+  }
+  .galgame-dialog__controls,
+  .galgame-dialog__tools {
+    gap: var(--space-1);
+  }
+  .galgame-dialog__tools {
+    flex-wrap: wrap;
+  }
+  .galgame-dialog__controls button {
+    padding-inline: var(--space-1);
+  }
+  .galgame-dialog__next {
+    flex: none;
+    white-space: nowrap;
   }
   .galgame-dialog__controls .galgame-dialog__history,
   .galgame-dialog__next kbd {

@@ -118,8 +118,77 @@ async def test_interview_and_design_use_full_dialogue_real_excerpts_and_topic_me
     assert runtime.sqlite_store.get_session_usage_summary(course_id)["total_tokens"] == 450
 
 
+@pytest.mark.parametrize(("incomplete_body", "stop_reason", "repair_hint"), [
+    ('{"stages":[{"stage_id":"center_samples"', "length", "模型输出上限"),
+    ("", None, "未返回课程蓝图正文"),
+    (None, "end_turn", "course_plan"),
+])
+async def test_confirmed_preparation_repairs_an_incomplete_blueprint_once(
+    runtime, monkeypatch, incomplete_body, stop_reason, repair_hint,
+):
+    calls = []
+    source = runtime.grounding.ingest_text(
+        title="PCA 教程", text="对样本各维减去均值，以免平移影响估计的主方向。"
+    )
+    goal = "能从二维样本估计主方向，并解释为什么先中心化"
+    complete_blueprint = {
+        "contract": {"verification_rule": "独立指出一组新散点的主方向并说明中心化的作用"},
+        "stages": [{
+            "stage_id": "center_samples",
+            "title": "从二维散点估计主方向",
+            "objective": goal,
+            "target_concepts": ["pca_centering"],
+            "bound_card_ids": ["MS_003"],
+            "fallback_card_ids": ["MS_008"],
+            "exit_criteria": "对新散点指出主方向并解释平移为何不应改变结果",
+            "task_class": "center_samples",
+        }],
+    }
+
+    if incomplete_body is None:
+        incomplete_body = json.dumps({**complete_blueprint, "course_plan": {"milestones": []}})
+
+    async def simulated_model(*, messages, **_kwargs):
+        calls.append([message.model_dump() for message in messages])
+        if len(calls) == 1:
+            return LLMResult(
+                content=incomplete_body, internal_thought="不应放入修复请求的上一轮内部内容" * 1600,
+                prompt_tokens=20, completion_tokens=40, stop_reason=stop_reason,
+            )
+        return LLMResult(content=json.dumps(complete_blueprint, ensure_ascii=False), prompt_tokens=30, completion_tokens=10)
+
+    monkeypatch.setattr(runtime.registry._fake, "complete", simulated_model)
+    session, blueprint = await runtime.create_session(
+        topic="PCA", scenario="skill", learner_id="student", intake_brief=goal, source_doc_ids=[source.doc_id],
+    )
+
+    first, repaired = calls
+    assert repaired[1:] == first[1:]
+    assert "只输出" in repaired[0]["content"] and "完整" in repaired[0]["content"]
+    assert repair_hint in repaired[0]["content"]
+    assert "不应放入修复请求的上一轮内部内容" not in json.dumps(repaired, ensure_ascii=False)
+    assert len(runtime.sqlite_store.list_sessions()) == 1
+    assert blueprint.source_doc_ids == [source.doc_id]
+    assert blueprint.stages[0].objective == goal
+    assert blueprint.stages[0].bound_card_ids == ["MS_003"]
+    assert blueprint.contract.verification_rule == complete_blueprint["contract"]["verification_rule"]
+    usage = runtime.sqlite_store.get_session_usage_summary(session.session_id)
+    assert (usage["call_count"], usage["total_tokens"]) == (2, 100)
+    recorded_attempts = [
+        event.payload for event in runtime.jsonl_store.read_events(session.session_id)
+        if event.payload.get("agent") == "designer"
+    ]
+    assert len(recorded_attempts) == 2
+    assert recorded_attempts[0]["content"] == incomplete_body
+
+
 async def test_bad_model_results_do_not_create_a_draft_lesson_but_legacy_fallback_remains(runtime, monkeypatch):
-    async def invalid_output(**_kwargs):
+    designer_calls = 0
+
+    async def invalid_output(*, messages, **_kwargs):
+        nonlocal designer_calls
+        if "OUTPUT_ROLE: DESIGNER_BLUEPRINT" in messages[0].content:
+            designer_calls += 1
         return LLMResult(content="{}")
 
     monkeypatch.setattr(runtime.registry._fake, "complete", invalid_output)
@@ -129,11 +198,13 @@ async def test_bad_model_results_do_not_create_a_draft_lesson_but_legacy_fallbac
             history=[{"role": "user", "content": "我想从零学 PCA"}],
             source_doc_ids=[],
         )
-    with pytest.raises(BlueprintCompilationError):
+    with pytest.raises(BlueprintCompilationError, match="蓝图未达到课程结构要求"):
         await runtime.create_session(topic="PCA", intake_brief="零基础，独立选主成分")
+    assert designer_calls == 2
     assert runtime.sqlite_store.list_sessions() == []
 
     _, blueprint = await runtime.create_session(topic="PCA")
+    assert designer_calls == 3
     assert blueprint.stages[0].stage_id == "stage_probe"
 
 

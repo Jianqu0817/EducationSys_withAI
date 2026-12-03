@@ -191,6 +191,19 @@ h1, h2, h3, h4, p, blockquote { margin: 0; }
 .interaction-card h3 { font-size: var(--text-ui-base); font-weight: 700; }
 .card-options { display: flex; flex-wrap: wrap; gap: var(--space-2); margin-top: var(--space-1); }
 .card-options input { flex: 1; }
+.learning-contract {
+  color: var(--color-ink);
+  background: var(--color-surface);
+  border: var(--line-thin) solid var(--color-border);
+  border-inline-start: 3px solid var(--color-accent);
+  border-radius: var(--radius-md);
+  padding: var(--space-3);
+}
+.learning-contract .eyebrow { color: var(--color-accent-ink); }
+.learning-contract dt:not(:first-child) { margin-block-start: var(--space-2); }
+.learning-contract .button { color: var(--color-accent-ink); background: var(--color-accent-soft); transition-property: border-color; }
+.learning-contract .button:hover:not(:disabled) { color: var(--button-label); background: var(--button-fill); }
+.learning-contract .button:disabled { opacity: 1; color: var(--color-ink-soft); background: var(--color-canvas); }
 .inline-alert { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--space-2); border: var(--line-thin) solid var(--color-border); padding: var(--space-2) var(--space-3); background: var(--color-surface); color: var(--color-danger); border-radius: var(--radius-md); }
 
 .right-drawer {
@@ -243,6 +256,10 @@ dialog::backdrop { background: var(--color-scrim); }
 .setup-fields { gap: var(--space-3); }
 .setup-fields > .primary { justify-self: end; }
 .setup-options { display: grid; gap: var(--space-3); grid-template-columns: 1fr 1fr; }
+.setup-action-bar { display: flex; align-items: center; justify-content: flex-end; flex-wrap: wrap; gap: var(--space-3); scroll-margin-block: var(--space-2); }
+.setup-action-bar .inline-actions { justify-content: flex-end; }
+.setup-action-feedback { flex: 1 1 9rem; overflow-wrap: anywhere; font-size: var(--text-ui-sm); color: var(--color-ink-soft); }
+.setup-progress-button:disabled { opacity: 1; color: var(--color-accent-ink); background: var(--color-accent-soft); }
 .session-history { display: grid; gap: var(--space-2); margin-top: var(--space-4); }
 .session-history h3 { font-weight: 650; }
 .session-history button { justify-content: flex-start; }

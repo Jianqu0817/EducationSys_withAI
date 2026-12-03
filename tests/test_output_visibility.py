@@ -10,7 +10,7 @@ from src.harness.output_filter import StreamChannelSplitter
 from src.harness.providers.base import StreamDelta
 from src.harness.providers.fake_provider import FakeLLMProvider
 from src.harness.providers.registry import HarnessSettings
-from src.harness.runtime import LearningHarnessRuntime
+from src.harness.runtime import LearningHarnessRuntime, MAX_TOOL_ROUNDS
 
 
 class ClassroomModel(FakeLLMProvider):
@@ -138,6 +138,7 @@ async def test_terminal_event_reflects_what_the_learner_receives(tmp_path, monke
         assert any(e.type == artifact_type for e in live)
         assert live[-1].type == "run_finished" and not live[-1].payload["aborted"]
     else:
-        assert calls == (1 if delivery == "thinking_only" else 2)
+        expected_calls = {"thinking_only": 1, "tool_budget": MAX_TOOL_ROUNDS, "empty_board": 2}[delivery]
+        assert calls == expected_calls
         assert live[-1].type == "run_error" and "重试" in live[-1].payload["error"]
         assert not any(e.type == "whiteboard_patch" for e in live)

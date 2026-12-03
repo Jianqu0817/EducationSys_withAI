@@ -7,6 +7,7 @@ import socket
 import sys
 import threading
 import time
+from pathlib import Path
 from urllib.request import ProxyHandler, build_opener
 
 import uvicorn
@@ -57,7 +58,11 @@ def run_webview_desktop(runtime: LearningHarnessRuntime) -> None:
                 "学习工作台", f"{url}/?desktop=1",
                 width=1280, height=820, min_size=(900, 620), background_color="#FFFFFF",
             )
-            webview.start(gui="edgechromium" if sys.platform == "win32" else None)
+            icon_path = Path(getattr(sys, "_MEIPASS", Path(__file__).resolve().parents[2])) / "art" / "icons" / "xiaoz.ico"
+            webview.start(
+                gui="edgechromium" if sys.platform == "win32" else None,
+                icon=str(icon_path) if icon_path.is_file() else None,
+            )
         finally:
             server.should_exit = True
             server_thread.join()

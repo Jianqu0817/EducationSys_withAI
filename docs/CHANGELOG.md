@@ -1,5 +1,23 @@
 # Learning Harness 变更日志
 
+## [0.3.0] · 2026-12-03 · 多步联网与 PDF 下载 Harness、长文精读、继续讲课与小Z桌面图标
+
+**版本范围：** `feat/p2-harness-core-foundation`（在 `v0.2.0` 基础上补齐多步工具链、课堂长文体验与桌面端品牌图标）。
+
+### 核心新增与改进
+
+- **多步联网与文档/沙盒 Harness 引擎**：
+  - 将老师主回合工具循环升级为有界多步执行（支持连续检索、抓取网页、下载论文 PDF 与翻页精读，自动熔断重复工具调用并实时向前端推送 `tool_progress` 步骤状态）。
+  - 新增 `fetch_url`、`download_paper_pdf`（自动归一化 arXiv 链接、SSRF 与 `%PDF-` 魔数校验并入库左栏/裁图链路）与 `read_course_document`（有界滑窗按页读取），同时扩展工作区只读审批命令至 `find` / `read`。
+- **互动课堂长文精读与「继续讲课」交互**：
+  - 白板新增 `markdown_doc` 长文本精读块（[MarkdownDocBlock.tsx](../web/src/whiteboard/MarkdownDocBlock.tsx)），支持表格/代码/公式、全屏精读弹窗与划词追问；沉浸舞台的完整对话历史 `Transcript` 同步接入 Markdown/KaTeX 渲染。
+  - 在线课堂无待作答交互卡时，沉浸舞台与工作台统一提供「继续讲课」与「举个例子」快捷操作（遵守 P2 证据门控，不伪造掌握状态）。
+- **备课稳健性、对比度与小Z桌面应用图标**：
+  - 完善蓝图编译截断修复与契约卡片亮/暗对比度，补充 `low` 推理强度开关支持；
+  - 将桌面端 EXE 资源图标、WebView 窗口标题栏/任务栏图标与网页 Favicon 统一替换为 **小Z圆角头像图标**（[xiaoz.ico](../art/icons/xiaoz.ico)）。
+
+---
+
 ## [0.2.0] · 2026-12-03 · 全链路闭环、多模态教学与 Wave 3 扩展能力
 
 **版本范围：** `feat/p2-harness-core-foundation`（覆盖 Wave 1–3、设置中心、跨任务记忆与实机验证）。

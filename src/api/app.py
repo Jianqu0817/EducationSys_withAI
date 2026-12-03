@@ -25,6 +25,8 @@ from dotenv import set_key
 from fastapi import Depends, FastAPI, HTTPException, Query, Request, UploadFile
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import FileResponse, RedirectResponse, Response, StreamingResponse
+from anthropic import APIStatusError as AnthropicStatusError
+from openai import APIStatusError as OpenAIStatusError
 from openai.types.chat import ChatCompletion
 from pydantic import BaseModel, ConfigDict, Field, SecretStr, ValidationError
 from pypdf.errors import PyPdfError
@@ -441,10 +443,7 @@ def create_app(
             endpoint_origin = _llm_endpoint_origin(endpoint)
             if endpoint_origin is None or (endpoint and not _public_base_url(endpoint)):
                 raise HTTPException(422, "模型服务地址须为 HTTP(S) URL，不能包含凭据、查询或片段。")
-            if rt.settings.llm_api_key and endpoint_origin != _llm_endpoint_origin(rt.settings.llm_base_url):
-                draft_key = patch.llm_api_key.get_secret_value().strip() if patch.llm_api_key else ""
-                if not draft_key and not patch.clear_llm_api_key:
-                    raise HTTPException(422, "模型服务地址已更换，请填写新服务的 API Key，或清除已保存的服务密钥。")
+
             updates["llm_base_url"] = endpoint
         if "minimax_base_url" in updates and updates["minimax_base_url"] not in MINIMAX_ENDPOINTS:
             raise HTTPException(422, "请选择 MiniMax 国内或国际服务节点。")
@@ -453,6 +452,8 @@ def create_app(
             if not updates["minimax_tts_model"]:
                 raise HTTPException(422, "请输入 MiniMax 语音模型。")
         for key in _KEY_SETTINGS:
+            if key in updates and not updates[key].get_secret_value().strip():
+                updates.pop(key)  # Blank means keep the saved key; clearing is an explicit action.
             if updates.get(f"clear_{key}"):
                 updates[key] = SecretStr("")
         previous = read_preferences()
@@ -527,6 +528,8 @@ def create_app(
                 if endpoint_origin is None or (endpoint and not _public_base_url(endpoint)):
                     raise HTTPException(422, "模型服务地址须为 HTTP(S) URL，不能包含凭据、查询或片段。")
                 endpoint = endpoint.rstrip("/")
+                if endpoint == _ANTHROPIC_URL + "/v1":
+                    endpoint = _ANTHROPIC_URL
                 model = probe.model or rt.settings.llm_model.strip()
                 if not model:
                     raise HTTPException(422, "请输入要测试的模型名称。")
@@ -538,8 +541,8 @@ def create_app(
                 provider_kind = probe.provider_kind
                 if not provider_kind:
                     # Match the registry: compatibility path, Claude with a native key, then the available key.
-                    use_anthropic = anthropic_path or (
-                        anthropic_key and (model.startswith("claude") or not (draft_key or llm_key))
+                    use_anthropic = anthropic_path or endpoint.rstrip("/") == _ANTHROPIC_URL or (
+                        not endpoint and anthropic_key and (model.startswith("claude") or not (draft_key or llm_key))
                     )
                     provider_kind = "anthropic" if use_anthropic else "openai_compat"
 
@@ -567,6 +570,11 @@ def create_app(
                     message = "连接成功。"
                 except TimeoutError:
                     message = "连接测试超时，请检查服务地址和网络。"
+                except (AnthropicStatusError, OpenAIStatusError) as exc:
+                    status = exc.status_code
+                    hint = {401: "请核对 API Key", 403: "请检查模型访问权限", 404: "请核对服务地址和模型名称",
+                            429: "请求受限，请检查额度或稍后再试"}.get(status, "请检查服务端状态")
+                    message = f"模型服务返回 HTTP {status}，{hint}。"
                 except Exception:
                     # Provider errors may contain raw upstream headers or bodies.
                     message = "连接失败，请检查服务地址、模型名称和 API Key。"

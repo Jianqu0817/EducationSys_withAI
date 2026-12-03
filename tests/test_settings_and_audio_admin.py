@@ -114,8 +114,9 @@ def test_clear_api_keys_and_save_presentation_preferences(tmp_path, monkeypatch)
         assert invalid.status_code == 422 and "语音模型" in invalid.json()["detail"]
         same_origin = client.patch("/api/settings", json={"llm_base_url": "https://api.openai.com:443/alternate"})
         assert same_origin.status_code == 200 and same_origin.json()["has_llm_api_key"]
-        rejected = client.patch("/api/settings", json={"llm_base_url": "https://provider.test/v1", "llm_api_key": " "})
-        assert rejected.status_code == 422 and "新服务的 API Key" in rejected.json()["detail"]
+        switched = client.patch("/api/settings", json={"llm_base_url": "https://provider.test/v1", "llm_api_key": " "})
+        assert switched.status_code == 200 and switched.json()["has_llm_api_key"]
+        assert dotenv_values(env)["LLM_API_KEY"] == "previous-secret"
         original_set_key = api.set_key
 
         def write_except_key(path, key, *args, **kwargs):
@@ -123,14 +124,14 @@ def test_clear_api_keys_and_save_presentation_preferences(tmp_path, monkeypatch)
                 raise OSError("fixture write failure")
             return original_set_key(path, key, *args, **kwargs)
 
-        new_connection = {"llm_base_url": "https://provider.test/v1", "llm_api_key": "replacement-fixture"}
+        new_connection = {"llm_base_url": "https://replacement.test/v1", "llm_api_key": "replacement-fixture"}
         with monkeypatch.context() as fail_write:
             fail_write.setattr(api, "set_key", write_except_key)
             assert client.patch("/api/settings", json=new_connection).status_code == 500
-        assert settings.llm_base_url == dotenv_values(env)["LLM_BASE_URL"] == "https://api.openai.com:443/alternate"
+        assert settings.llm_base_url == dotenv_values(env)["LLM_BASE_URL"] == "https://provider.test/v1"
         assert dotenv_values(env)["LLM_API_KEY"] == "previous-secret"
         replacement = client.patch("/api/settings", json=new_connection)
-        assert replacement.status_code == 200 and settings.llm_base_url == "https://provider.test/v1"
+        assert replacement.status_code == 200 and settings.llm_base_url == new_connection["llm_base_url"]
         assert dotenv_values(env)["LLM_API_KEY"] == "replacement-fixture"
         response = client.patch("/api/settings", json={
             **prefs, **{f"clear_{key}": True for key in keys},

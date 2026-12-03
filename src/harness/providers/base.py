@@ -52,6 +52,7 @@ class StreamDelta(BaseModel):
     tool_args_delta: str = ""
     prompt_tokens: int = 0
     completion_tokens: int = 0
+    stop_reason: str | None = None
     done: bool = False
 
 
@@ -65,6 +66,7 @@ class LLMResult(BaseModel):
     prompt_tokens: int = 0
     completion_tokens: int = 0
     model_name: str = ""
+    stop_reason: str | None = None
 
 
 class LLMProvider(ABC):
@@ -101,6 +103,7 @@ class LLMProvider(ABC):
         tc_map: dict[int, dict[str, Any]] = {}
         prompt_tokens = 0
         completion_tokens = 0
+        stop_reason = None
 
         async for delta in self.stream(
             messages=messages,
@@ -109,6 +112,8 @@ class LLMProvider(ABC):
             tools=tools,
             temperature=temperature,
         ):
+            if delta.stop_reason:
+                stop_reason = delta.stop_reason
             if delta.thinking_delta:
                 channels.feed_thinking(delta.thinking_delta)
             if delta.text_delta:
@@ -142,4 +147,5 @@ class LLMProvider(ABC):
             prompt_tokens=prompt_tokens,
             completion_tokens=completion_tokens,
             model_name=model,
+            stop_reason=stop_reason,
         )

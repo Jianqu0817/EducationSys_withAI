@@ -1,3 +1,7 @@
+import { nativeWindow } from '../app/connection';
+
+export const windowsVoiceTyping = nativeWindow && navigator.userAgent.includes('Windows');
+
 type SpeechResult = { isFinal: boolean; 0: { transcript: string } };
 
 interface NativeRecognition {

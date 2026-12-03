@@ -1,15 +1,16 @@
-import {useEffect, useRef, useState, type FormEvent, type ReactNode} from 'react'
-import {ArrowUp, BookOpen, ChevronDown, Clapperboard, Mic, MicOff, Presentation, Square} from 'lucide-react'
+import {useEffect, useLayoutEffect, useRef, useState, type FormEvent, type ReactNode} from 'react'
+import {ArrowRight, ArrowUp, BookOpen, ChevronDown, Clapperboard, Mic, MicOff, Presentation, Square} from 'lucide-react'
 import {MarkdownText} from '../MarkdownText'
 import {BlackboardStage} from '../../whiteboard/BlackboardStage'
 import {AvatarRenderer} from '../../theme/AvatarRenderer'
 import {PointerOverlay} from '../../theme/PointerOverlay'
 import {useClassroomStore} from '../../app/classroomStore'
-import type {Card, ControlMode} from '../../app/protocol'
+import type {Card, ControlMode, ToolStatus} from '../../app/protocol'
 import {nativeWindow, updateMode} from '../../app/connection'
 import {SelectionAskButton} from '../../app/SourceReader'
 import type {SubmitConceptMap} from '../../whiteboard/conceptBuilder'
 import {InteractiveCardWidget} from '../../whiteboard/InteractiveCardWidget'
+import {windowsVoiceTyping} from '../../multimodal/speechInput'
 
 export function Composer({busy, draft, onDraft, onSend, speech, onAbort, generating}: {
   busy: boolean; draft: string; onDraft: (draft: string | ((previous: string) => string)) => void
@@ -19,6 +20,11 @@ export function Composer({busy, draft, onDraft, onSend, speech, onAbort, generat
   generating?: boolean
 }) {
   const [submitting, setSubmitting] = useState(false)
+  const [showDictationHint, setShowDictationHint] = useState(false)
+  const inputRef = useRef<HTMLInputElement>(null)
+  useLayoutEffect(() => {
+    if (showDictationHint) inputRef.current?.scrollIntoView({block:'nearest'})
+  }, [showDictationHint])
   async function send(event: FormEvent) {
     event.preventDefault()
     if (!draft.trim() || busy || submitting) return
@@ -30,17 +36,25 @@ export function Composer({busy, draft, onDraft, onSend, speech, onAbort, generat
       setSubmitting(false)
     }
   }
-  return <form className="composer" onSubmit={send}>
-    <input aria-label="给老师发消息" placeholder="输入问题或写下你的答案…" value={draft}
-      onChange={event => onDraft(event.target.value)}/>
-    {speech && <button type="button" className="icon-btn" title={speech.listening ? '停止语音输入' : '语音输入'}
-      aria-label={speech.listening ? '停止语音输入' : '语音输入'} aria-pressed={speech.listening}
-      onClick={speech.onToggle}>{speech.listening ? <MicOff aria-hidden="true"/> : <Mic aria-hidden="true"/>}</button>}
-    {generating && onAbort ? <button type="button" className="button" onClick={onAbort}>
-      <Square aria-hidden="true"/>停止生成
-    </button> : <button type="submit" className="primary icon-btn" title="发送" aria-label="发送"
-      disabled={busy || submitting || !draft.trim()}><ArrowUp/></button>}
-  </form>
+  return <>
+    {showDictationHint && <p id="classroom-dictation-hint" className="study-muted" role="status">
+      按 <kbd>Win</kbd> + <kbd>H</kbd> 启动 Windows 听写，识别结果会填到输入框。
+    </p>}
+    <form className="composer" onSubmit={send}>
+      <input ref={inputRef} aria-label="给老师发消息" placeholder="输入问题或写下你的答案…" value={draft}
+        aria-describedby={showDictationHint ? 'classroom-dictation-hint' : undefined}
+        onChange={event => onDraft(event.target.value)}/>
+      {windowsVoiceTyping ? <button type="button" className="icon-btn" title="Windows 听写（Win + H）" aria-label="Windows 听写"
+        onClick={() => {inputRef.current?.focus(); setShowDictationHint(true)}}><Mic aria-hidden="true"/></button> :
+        speech && <button type="button" className="icon-btn" title={speech.listening ? '停止语音输入' : '语音输入'}
+          aria-label={speech.listening ? '停止语音输入' : '语音输入'} aria-pressed={speech.listening}
+          onClick={speech.onToggle}>{speech.listening ? <MicOff aria-hidden="true"/> : <Mic aria-hidden="true"/>}</button>}
+      {generating && onAbort ? <button type="button" className="button" onClick={onAbort}>
+        <Square aria-hidden="true"/>停止生成
+      </button> : <button type="submit" className="primary icon-btn" title="发送" aria-label="发送"
+        disabled={busy || submitting || !draft.trim()}><ArrowUp/></button>}
+    </form>
+  </>
 }
 
 const socraticRequest = '接下来请优先用苏格拉底式追问：先问我为什么，再根据我的回答逐层追问，保留原有学习契约和验证规则。'
@@ -121,31 +135,33 @@ export function InteractionCard(props: InteractionCardProps) {
 }
 
 function ContractCard({card, busy, isDemo, onAnswer}: InteractionCardProps) {
-  const [draft, setDraft] = useState('')
-  const [sent, setSent] = useState(false)
+  const contract = useClassroomStore(state => state.learningContract?.card === card ? state.learningContract : null)
+  const editResponse = useClassroomStore(state => state.editContractResponse)
+  const draft = contract?.draft ?? ''
   const [submitting, setSubmitting] = useState(false)
   const [failed, setFailed] = useState(false)
   async function answer(text: string) {
-    if (!text.trim() || busy || submitting || sent) return
+    if (!text.trim() || busy || submitting || contract?.submitted) return
     setSubmitting(true)
     setFailed(false)
     try {
-      if (await onAnswer(text.trim())) setSent(true)
+      if (await onAnswer(text.trim())) editResponse(card, {submitted:true})
       else setFailed(true)
     } catch {
       setFailed(true)
     } finally { setSubmitting(false) }
   }
 
-  return <article className="interaction-card">
+  return <article className={card.card_kind === 'learning_contract' ? 'interaction-card learning-contract' : 'interaction-card'}>
     <div className="eyebrow">{cardLabels[card.card_kind ?? ''] ?? '课堂互动'}</div>
     <h3>{card.title}</h3><p>{card.prompt}</p>
-    {!isDemo && (sent ? <small role="status">已提交，老师会在课堂中回应。</small> :
+    {!isDemo && (contract?.submitted ? <small role="status">已提交，老师会在课堂中回应。</small> :
       card.options?.length ? <div className="card-options">
         {card.options.map(option => <button type="button" className="button" disabled={busy || submitting}
           onClick={() => void answer(option)} key={option}>{option}</button>)}
-      </div> : <form className="card-options" onSubmit={event => {event.preventDefault(); void answer(draft)}}>
-        <input value={draft} placeholder="写下你的想法" aria-label={card.title} onChange={event => setDraft(event.target.value)}/>
+      </div> : <form className="contract-response" onSubmit={event => {event.preventDefault(); void answer(draft)}}>
+        <label>你的回应<textarea rows={2} value={draft} placeholder="写下你的想法"
+          onChange={event => editResponse(card, {draft:event.target.value})}/></label>
         <button className="button" disabled={busy || submitting || !draft.trim()}>提交</button>
       </form>)}
     {failed && <p className="form-error" role="alert">回答未提交，请重试。</p>}
@@ -160,10 +176,14 @@ type StudioProps = {
   onSubmitConceptMap?: SubmitConceptMap
   conceptSubmitBusy?: boolean
   onAskQuote?: (quote: string) => void
+  onContinue?: () => void
+  onMoreExample?: () => void
+  toolStatus?: ToolStatus | null
 }
 
 export function StudioView({title, subtitle, teacher, personaId, isDemo,
-    onStage, onSource, card, children, lessonControls, evidenceTarget, onSubmitConceptMap, conceptSubmitBusy, onAskQuote}: StudioProps) {
+    onStage, onSource, card, children, lessonControls, evidenceTarget, onSubmitConceptMap, conceptSubmitBusy, onAskQuote,
+    onContinue, onMoreExample, toolStatus}: StudioProps) {
   const {studio, log, running, selectPage} = useClassroomStore()
   const scroller = useRef<HTMLDivElement>(null)
   const messages = useRef<HTMLDivElement>(null)
@@ -172,7 +192,7 @@ export function StudioView({title, subtitle, teacher, personaId, isDemo,
 
   useEffect(() => {
     if (following.current && scroller.current) scroller.current.scrollTop = scroller.current.scrollHeight
-  }, [log, running])
+  }, [log, running, toolStatus])
 
   useEffect(() => {
     if (!evidenceTarget) return
@@ -217,14 +237,20 @@ export function StudioView({title, subtitle, teacher, personaId, isDemo,
             style={evidenceTarget?.messageId === message.id ? {outline:'2px solid var(--color-accent)', outlineOffset:4, borderRadius:'var(--radius-md)'} : undefined}>
             {message.role === 'assistant' && <span className="teacher-icon">
               <AvatarRenderer compact personaId={personaId}/></span>}
-            <div className="message-copy">
+            <div className={message.role === 'assistant' ? 'message-copy classroom-rich-text' : 'message-copy'}>
               <header>{message.role === 'assistant' ? teacher : isDemo ? '示范学生' : '你'}</header>
               {message.role === 'assistant' ? <MarkdownText source={message.content} links={nativeWindow ? 'desktop' : 'web'}/>
                 : <p className="student-message">{message.content}</p>}
             </div>
           </article>)}
-          {running && <p className="empty" role="status">老师正在回复…</p>}
+          {running && <p className="studio-tool-progress empty" role="status">老师正在回复…
+            {toolStatus && <span className="classroom-tool-progress" data-status={toolStatus.status}>{toolStatus.label}</span>}
+          </p>}
           {card}
+          {!isDemo && !running && !card && onContinue && <div className="studio-continue" aria-label="继续学习" role="group">
+            <button type="button" className="primary" onClick={onContinue}>继续讲课 <ArrowRight aria-hidden="true"/></button>
+            {onMoreExample && <button type="button" className="button" onClick={onMoreExample}>换个例子</button>}
+          </div>}
         </div>
         {onAskQuote && <SelectionAskButton root={messages} onAsk={onAskQuote}/>}
       </div>

@@ -11,6 +11,9 @@ from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any, AsyncIterator, Literal
 
+import httpx
+from pydantic import ValidationError
+
 from ..agents.assessor import AssessorAgent
 from ..agents.designer import CoursePlanExhaustedError, DesignerAgent
 from ..agents.intake import IntakeAgent, IntakeDecision
@@ -19,7 +22,9 @@ from ..agents.practitioner import PractitionerAgent
 from ..agents.teacher import SANDBOX_EXERCISE_TOOL, WORKSPACE_COMMAND_TOOL, load_teacher_skill, teacher_tools_for_sources
 from ..grounding.document_store import GroundingChunk, GroundingDocument, GroundingService, SensitivePathError
 from ..grounding.persona_registry import PersonaRegistry
-from ..grounding.research import CurriculumResearcher, ResearchDossier, ResearchSettings, ResearchUnavailableError
+from ..grounding.research import (
+    CurriculumResearcher, ResearchDossier, ResearchSettings, ResearchUnavailableError, download_paper_pdf_bytes,
+)
 from .gates import ForbiddenPhraseGuard, IsolatedAssessorInput, SanitizedTurn, is_non_attempt
 from .kb_loader import PedagogyKBLoader
 from .models.assessment_report import AssessmentReport
@@ -38,12 +43,14 @@ from .models.session import (
 from .models.ui_events import (
     EvidenceLoggedPayload,
     InteractionCardPayload,
+    MarkdownDocData,
     CommandApprovalPayload,
     SandboxBoardData,
     INTERNAL_EVENT_TYPES,
     SourceHighlightPayload,
     StageChangePayload,
     StageDirectivePayload,
+    ToolProgressPayload,
     UIEvent,
     UIEventType,
     WhiteboardPatchPayload,
@@ -58,6 +65,9 @@ from .providers.base import LLMResult, ModelSlot, ProviderConfigError, ProviderM
 from .providers.registry import HarnessSettings, ProviderRegistry
 from .state_machine import LessonStateMachine
 from .svg_sanitizer import sanitize_svg
+from .tools_research import (
+    CourseDocumentArgs, FetchUrlArgs, PaperDownloadArgs, fetch_course_page, ingest_paper_pdf, read_course_document,
+)
 from .storage.jsonl_store import JsonlSessionStore
 from .storage.sqlite_store import SQLiteStore
 
@@ -100,9 +110,27 @@ class _TeacherRound:
         ]
 
 
+MAX_TOOL_ROUNDS = 6
+_TEACHER_TOOL_LABELS = {
+    "research_topic": "联网检索资料", "fetch_url": "读取网页正文", "download_paper_pdf": "下载论文 PDF",
+    "read_course_document": "阅读课程资料", "blackboard_put_figure": "裁取论文图示",
+    "patch_whiteboard": "更新黑板", "highlight_source": "定位原文", "request_workspace_command": "准备工作区审批",
+    "blackboard_put_sandbox": "准备实操作业", "emit_interaction_card": "准备课堂提问",
+    "direct_stage": "更新课堂演示", "advance_stage": "检查学习进度", "log_learning_signal": "记录课堂作答",
+}
+
+
+def _teacher_tool_key(item: ToolCallItem) -> tuple[str, str]:
+    try:
+        canonical = json.dumps(json.loads(item.arguments_json), sort_keys=True, ensure_ascii=False)
+    except json.JSONDecodeError:
+        canonical = item.arguments_json
+    return item.name, canonical
+
+
 _ARTIFACT_TOOLS = frozenset({
     "patch_whiteboard", "emit_interaction_card", "highlight_source", "research_topic", "blackboard_put_figure",
-    "blackboard_put_sandbox", "request_workspace_command",
+    "blackboard_put_sandbox", "request_workspace_command", "fetch_url", "download_paper_pdf",
 })
 _STRUCTURED_TEACHER_ARGS = {
     "patch_whiteboard": {"nodes": list, "edges": list, "block": dict},
@@ -164,7 +192,7 @@ _DIAGNOSTIC_KEYS = frozenset({
     "thinking", "tool_calls",
 })
 _BOARD_TEXT_FIELDS = frozenset({
-    "alt", "caption", "content", "description", "label", "markdown", "note", "page_title", "text", "title",
+    "alt", "caption", "content", "description", "label", "markdown", "note", "page_title", "subtitle", "text", "title",
 })
 
 
@@ -633,6 +661,8 @@ class LearningHarnessRuntime:
 
     def _record_agent_output(self, course_id: str, agent: str, result: LLMResult) -> None:
         payload = {"agent": agent, "content": result.content, "internal_thought": result.internal_thought}
+        payload.update(stop_reason=result.stop_reason, model=result.model_name,
+                       prompt_tokens=result.prompt_tokens, completion_tokens=result.completion_tokens)
         if result.raw_content is not None:
             payload["raw_content"] = result.raw_content
         self._append_event(course_id, None, "internal_thought", payload)
@@ -742,12 +772,23 @@ class LearningHarnessRuntime:
         source_excerpts = ""
         if intake_brief or previous_report:
             source_excerpts, _ = self._course_material_excerpts(source_doc_ids or [], topic)
-        provider, model_name = self.registry.get_provider(ModelSlot.STRONG)
+        provider, model_name = (self.registry.get_blueprint_provider() if intake_brief
+                                else self.registry.get_provider(ModelSlot.STRONG))
         session_id = session_id or f"sess_{uuid.uuid4().hex[:10]}"
         preference = practice_preference or learner_state.profile.practice_preference
         LearningContract(target_depth=target_depth, practice_preference=preference)
         self._maybe_consolidate_prior_session(learner_id, exclude_session_id=session_id)
-        blueprint, next_plan, pt, ct = await self.designer.compile_lesson(
+        def record_compilation(result: LLMResult) -> None:
+            self._record_agent_output(session_id, "designer", result)
+            pt, ct = result.prompt_tokens, result.completion_tokens
+            self.sqlite_store.record_usage(UsageRecord(
+                usage_id=f"use_{uuid.uuid4().hex[:10]}", session_id=session_id, role_slot="strong",
+                agent_name="designer", provider_name=provider.provider_name, model_name=model_name,
+                prompt_tokens=pt, completion_tokens=ct, total_tokens=pt + ct,
+                estimated_cost_usd=self.registry.estimate_cost_usd(model_name, pt, ct),
+            ))
+
+        blueprint, next_plan, _, _ = await self.designer.compile_lesson(
             provider=provider,
             model_name=model_name,
             topic=topic,
@@ -759,7 +800,7 @@ class LearningHarnessRuntime:
             source_doc_ids=source_doc_ids,
             intake_brief=intake_brief,
             source_excerpts=source_excerpts,
-            on_result=lambda result: self._record_agent_output(session_id, "designer", result),
+            on_result=record_compilation,
             practice_preference=preference,
             course_plan=course_plan,
             previous_report=previous_report,
@@ -789,20 +830,6 @@ class LearningHarnessRuntime:
         if practice_preference is not None:
             self.sqlite_store.update_profile(learner_id, {"practice_preference": preference, "target_depth": target_depth})
         self.jsonl_store.save_meta(session)
-        self.sqlite_store.record_usage(
-            UsageRecord(
-                usage_id=f"use_{uuid.uuid4().hex[:10]}",
-                session_id=session_id,
-                role_slot="strong",
-                agent_name="designer",
-                provider_name=provider.provider_name,
-                model_name=model_name,
-                prompt_tokens=pt,
-                completion_tokens=ct,
-                total_tokens=pt + ct,
-                estimated_cost_usd=self.registry.estimate_cost_usd(model_name, pt, ct),
-            )
-        )
 
         await self._emit_event(
             session_id,
@@ -992,22 +1019,27 @@ class LearningHarnessRuntime:
             topic, goal, provider, model_name, self.grounding,
             prefer_academic=prefer_academic, max_sources=max_sources,
         )
-        session = self.sqlite_store.get_session(course_id)
-        if session is None:
-            return dossier
+        if self.sqlite_store.get_session(course_id) is not None:
+            docs = [doc for doc_id in dossier.doc_ids if (doc := self.grounding.get_document(doc_id)) is not None]
+            await self._attach_research_documents(course_id, docs)
+        return dossier
 
-        doc_ids = list(dict.fromkeys(session.source_doc_ids + dossier.doc_ids))
-        session = session.model_copy(update={"source_doc_ids": doc_ids, "updated_at": datetime.now(timezone.utc)})
-        self.sqlite_store.save_session(session)
-        self.jsonl_store.save_meta(session)
-        for doc_id in dossier.doc_ids:
-            doc = self.grounding.get_document(doc_id)
-            if doc and doc.chunks:
+    async def _attach_research_documents(
+        self, session_id: str, docs: list[GroundingDocument],
+    ) -> SessionState:
+        session, _ = self.get_session(session_id)
+        doc_ids = list(dict.fromkeys(session.source_doc_ids + [doc.doc_id for doc in docs]))
+        if doc_ids != session.source_doc_ids:
+            session = session.model_copy(update={"source_doc_ids": doc_ids, "updated_at": datetime.now(timezone.utc)})
+            self.sqlite_store.save_session(session)
+            self.jsonl_store.save_meta(session)
+        for doc in docs:
+            if doc.chunks:
                 payload = self._source_highlight(doc, doc.chunks[0])
                 await self._emit_event(
-                    course_id, session.active_turn_id, "source_highlight", payload.model_dump(mode="json")
+                    session_id, session.active_turn_id, "source_highlight", payload.model_dump(mode="json")
                 )
-        return dossier
+        return session
 
     @staticmethod
     def _source_highlight(doc: GroundingDocument, chunk: GroundingChunk) -> SourceHighlightPayload:
@@ -1128,6 +1160,27 @@ class LearningHarnessRuntime:
             if subs is not None:
                 subs.discard(queue)
 
+    def _teacher_tools(self, session: SessionState, blueprint: LessonBlueprint) -> list[ToolDefinition]:
+        tools = list(teacher_tools_for_sources(self.grounding, session.source_doc_ids))
+        bound = self.sandbox.is_bound(session.session_id)
+        if session.scenario == "skill" or bound:
+            tools.append(SANDBOX_EXERCISE_TOOL)
+        if bound:
+            tools.append(WORKSPACE_COMMAND_TOOL)
+        stage = LessonStateMachine.current_stage(blueprint, session)
+        if stage.stage_id == "stage_warmup":
+            for index, tool in enumerate(tools):
+                if tool.name == "log_learning_signal":
+                    tool = tool.model_copy(deep=True)
+                    tool.parameters["properties"].update({
+                        "concept_id": {"type": "string", "enum": stage.target_concepts},
+                        "answer_quote": {"type": "string", "description": "Verbatim attempted answer from this learner turn (not a self-report)."},
+                    })
+                    tool.parameters["required"] += ["concept_id", "answer_quote"]
+                    tools[index] = tool
+                    break
+        return tools
+
     async def _run_turn_task(
         self,
         session_id: str,
@@ -1217,25 +1270,7 @@ class LearningHarnessRuntime:
                 undelivered_side_chats=undelivered_side,
             )
 
-            stage = LessonStateMachine.current_stage(blueprint, session)
-            tools = teacher_tools_for_sources(self.grounding, session.source_doc_ids)
-            bound = self.sandbox.is_bound(session_id)
-            if session.scenario == "skill" or bound:
-                tools = [*tools, SANDBOX_EXERCISE_TOOL]
-            if bound:
-                tools = [*tools, WORKSPACE_COMMAND_TOOL]
-            if stage.stage_id == "stage_warmup":
-                warmup_tools: list[ToolDefinition] = []
-                for tool in tools:
-                    if tool.name == "log_learning_signal":
-                        tool = tool.model_copy(deep=True)
-                        tool.parameters["properties"].update({
-                            "concept_id": {"type": "string", "enum": stage.target_concepts},
-                            "answer_quote": {"type": "string", "description": "Verbatim attempted answer from this learner turn (not a self-report)."},
-                        })
-                        tool.parameters["required"] += ["concept_id", "answer_quote"]
-                    warmup_tools.append(tool)
-                tools = warmup_tools
+            tools = self._teacher_tools(session, blueprint)
 
             # Watermark side chats once included in main context
             if undelivered_side:
@@ -1251,13 +1286,15 @@ class LearningHarnessRuntime:
             has_visible_text = False
             artifact_delivered = False
             cleaned_preludes: list[str] = []
-            for _ in range(2):
+            previous_call: tuple[str, str] | None = None
+            for round_index in range(1, MAX_TOOL_ROUNDS + 1):
+                final_round = round_index == MAX_TOOL_ROUNDS
                 turn_round = current_round = _TeacherRound()
                 async for delta in provider.stream(
                     messages=llm_messages,
                     model=model_name,
                     slot=ModelSlot.STRONG,
-                    tools=tools,
+                    tools=None if final_round else tools,
                 ):
                     if delta.thinking_delta:
                         turn_round.channels.feed_thinking(delta.thinking_delta)
@@ -1274,7 +1311,7 @@ class LearningHarnessRuntime:
                     self._append_teacher_text(
                         session_id, turn_id, turn_round, turn_round.user_filter.feed(visible)
                     )
-                    if delta.tool_call_index is not None:
+                    if not final_round and delta.tool_call_index is not None:
                         index = delta.tool_call_index
                         entry = turn_round.tool_map.setdefault(
                             index, {"id": delta.tool_call_id or f"call_{uuid.uuid4().hex[:8]}", "name": "", "arguments": ""}
@@ -1321,6 +1358,7 @@ class LearningHarnessRuntime:
                     )
                 )
 
+                tool_scope = (tuple(session.source_doc_ids), session.current_stage_id)
                 for item in tool_calls:
                     await self._emit_event(
                         session_id, turn_id, "tool_call_start",
@@ -1330,13 +1368,25 @@ class LearningHarnessRuntime:
                         session_id, turn_id, "tool_call_args",
                         {"tool_call_id": item.tool_call_id, "args": item.arguments_json},
                     )
-                    result_str, session = await self._execute_teacher_tool(
-                        session=session,
-                        blueprint=blueprint,
-                        turn_id=turn_id,
-                        tool_name=item.name,
-                        arguments_json=item.arguments_json,
+                    label = _TEACHER_TOOL_LABELS.get(item.name, "处理课堂操作")
+                    progress = ToolProgressPayload(
+                        tool_name=item.name if item.name in _TEACHER_TOOL_LABELS else "unknown",
+                        status="running", label=f"正在{label}…", round_index=round_index,
                     )
+                    await self._emit_event(session_id, turn_id, "tool_progress", progress.model_dump())
+                    key = _teacher_tool_key(item)
+                    if key == previous_call:
+                        result_str = '{"error":"已阻止重复工具调用。请换用其他策略，或按现有资料回复。"}'
+                    else:
+                        result_str, session = await self._execute_teacher_tool(
+                            session=session, blueprint=blueprint, turn_id=turn_id,
+                            tool_name=item.name, arguments_json=item.arguments_json,
+                        )
+                    previous_call = key
+                    tool_failed = "error" in json.loads(result_str)
+                    progress.status = "error" if tool_failed else "done"
+                    progress.label = f"{label}{'未完成' if tool_failed else '完成'}"
+                    await self._emit_event(session_id, turn_id, "tool_progress", progress.model_dump())
                     await self._emit_event(
                         session_id, turn_id, "tool_call_end",
                         {"tool_call_id": item.tool_call_id},
@@ -1366,10 +1416,12 @@ class LearningHarnessRuntime:
                             content=result_str,
                         )
                     )
-                    if item.name in _ARTIFACT_TOOLS and "error" not in json.loads(result_str):
+                    if item.name in _ARTIFACT_TOOLS and not tool_failed:
                         artifact_delivered = True
                 if provider.provider_name == "fake":
                     break
+                if tool_scope != (tuple(session.source_doc_ids), session.current_stage_id):
+                    tools = self._teacher_tools(session, blueprint)
 
             if not has_visible_text and cleaned_preludes:
                 fallback_round = _TeacherRound()
@@ -1573,6 +1625,36 @@ class LearningHarnessRuntime:
             result = {"topic": dossier.topic, "overview_markdown": dossier.overview_markdown, "sources": excerpts}
             return json.dumps(result, ensure_ascii=False), session
 
+        if tool_name in ("fetch_url", "download_paper_pdf", "read_course_document"):
+            try:
+                if tool_name == "read_course_document":
+                    read_args = CourseDocumentArgs.model_validate(args)
+                    result = await asyncio.to_thread(
+                        read_course_document, self.grounding, session.source_doc_ids, read_args,
+                    )
+                    return json.dumps(result, ensure_ascii=False), session
+                if not ResearchSettings().lh_enable_web_research:
+                    raise ResearchUnavailableError("联网调研已关闭。可以继续使用你提供的材料。")
+                if tool_name == "fetch_url":
+                    url_args = FetchUrlArgs.model_validate(args)
+                    doc = await fetch_course_page(self.grounding, url_args.url)
+                else:
+                    paper_args = PaperDownloadArgs.model_validate(args)
+                    data = await download_paper_pdf_bytes(paper_args.url)
+                    doc = await asyncio.to_thread(
+                        ingest_paper_pdf, self.grounding, self.data_dir / "uploads",
+                        url=paper_args.url, title=paper_args.title, data=data,
+                    )
+            except ValidationError:
+                return '{"error":"资料工具参数格式不正确，请核对链接或页码。"}', session
+            except (httpx.HTTPError, httpx.InvalidURL, OSError, TimeoutError):
+                return '{"error":"无法读取公开资料，请检查链接，或换用可公开访问的来源。"}', session
+            except (ValueError, ResearchUnavailableError) as exc:
+                return json.dumps({"error": str(exc)}, ensure_ascii=False), session
+            session = await self._attach_research_documents(session.session_id, [doc])
+            result = self._source_highlight(doc, doc.chunks[0]).model_dump(mode="json")
+            return json.dumps(result, ensure_ascii=False), session
+
         if tool_name == "highlight_source":
             query = str(args.get("query", ""))
             chunks = self.grounding.search_chunks(session.source_doc_ids, query, limit=1)
@@ -1608,12 +1690,17 @@ class LearningHarnessRuntime:
                     raise ValueError("请用 blackboard_put_sandbox 发布可验收的实操题。")
                 if block is not None and block["kind"] == "pdf_figure":
                     raise ValueError("请用 blackboard_put_figure 裁切当前课堂 PDF 后再贴到板书。")
+                if block is not None and block["kind"] == "markdown_doc":
+                    block["data"] = MarkdownDocData.model_validate(block["data"]).model_dump(exclude_none=True)
+                    if "note" not in args:
+                        wb_payload.note = block.get("title") or block["data"]["markdown"][:160]
                 if block is not None and block["kind"] == "svg_figure":
                     svg = block["data"].get("svg")
                     if not isinstance(svg, str):
                         raise ValueError("SVG 图块的 data.svg 必须是字符串。")
                     block["data"]["svg"] = sanitize_svg(svg)
-                if wb_payload.action == "upsert_block" and block is not None and "note" not in args:
+                if (wb_payload.action == "upsert_block" and block is not None
+                        and block["kind"] != "markdown_doc" and "note" not in args):
                     # The existing text classroom reads note; preserve a usable summary there.
                     data = block["data"]
                     detail = data.get("alt") or data.get("caption") or data.get("markdown")
@@ -1625,7 +1712,7 @@ class LearningHarnessRuntime:
 
         if tool_name == "request_workspace_command":
             try:
-                pending = self.sandbox.request_command(session.session_id, args["command"], args.get("cwd", "."))
+                pending = await asyncio.to_thread(self.sandbox.request_command, session.session_id, **args)
                 notice = CommandApprovalPayload.model_validate(pending)
             except (KeyError, TypeError, ValueError) as exc:
                 return json.dumps({"error": str(exc)}, ensure_ascii=False), session

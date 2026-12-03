@@ -19,7 +19,6 @@ def main() -> None:
     work_dir = local_app_data / "LearningHarness-Tryout" / "zai"
     work_dir.mkdir(parents=True, exist_ok=True)
     os.chdir(work_dir)
-    os.environ["ANTHROPIC_BASE_URL"] = "https://api.z.ai/api/anthropic"
     os.environ.setdefault("LH_DATA_DIR", str(work_dir / "data"))
 
     # A caller’s shell may be configured for a different provider or a fake run.
@@ -28,6 +27,12 @@ def main() -> None:
         "LLM_API_KEY", "LLM_MODEL", "LLM_CHEAP_MODEL", "FAKE_PROVIDER",
     ):
         os.environ.pop(name, None)
+
+    # Values explicitly saved in this workbench must win over inherited shell defaults on restart.
+    from dotenv import dotenv_values
+    for name in dotenv_values(work_dir / ".env", interpolate=False):
+        if name.startswith(("LLM_", "MINIMAX_", "ANTHROPIC_")) or name == "LH_ANTHROPIC_MAX_TOKENS":
+            os.environ.pop(name, None)
 
     args = sys.argv[1:]
     if args and args != ["--legacy-tk"]:

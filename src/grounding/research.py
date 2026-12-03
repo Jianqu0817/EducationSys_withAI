@@ -206,45 +206,89 @@ async def _pin_public_url(url: httpx.URL) -> httpx.URL:
     return url.copy_with(host=str(min(addresses, key=lambda ip: ip.version)))
 
 
-async def fetch_page_text(url: str, max_chars: int = 8000) -> str:
-    """Read public pages within 10 s. Pin each hop's socket IP but verify the original TLS hostname."""
-    current = _http_url(url)
-    if current is None:
+_PAGE_MEDIA_TYPES = {"text/html", "application/xhtml+xml", "text/plain", "text/markdown", "text/x-markdown"}
+
+
+class SourceTooLargeError(ValueError):
+    """The decoded network response exceeds the allowed download size."""
+
+
+def paper_download_url(url: str) -> httpx.URL:
+    target = _http_url(url)
+    if target is None:
         raise UnsafeSourceUrl("仅允许默认端口的公开 HTTP(S) 地址。")
+    if target.host == "arxiv.org" and target.path.startswith("/abs/"):
+        return target.copy_with(scheme="https", port=None, path="/pdf/" + target.path[5:] + ".pdf",
+                                query=None, fragment=None)
+    return target.copy_with(fragment=None)
+
+
+async def _read_public_source(
+    current: httpx.URL, *, max_bytes: int, media_types: set[str] | None = None,
+) -> tuple[bytes, str, str]:
     official = _is_official(current)
-    # Literal IP origins must not reuse TLS connections across virtual hosts.
+    arxiv = current.host == "arxiv.org"
+    # Pin each hop's socket IP; keep the original Host and TLS name, and don't reuse a pinned connection.
     limits = httpx.Limits(max_keepalive_connections=0)
-    async with asyncio.timeout(_TIMEOUT), httpx.AsyncClient(trust_env=False, limits=limits) as client:
-        for _ in range(5):
+    async with httpx.AsyncClient(trust_env=False, limits=limits, timeout=_TIMEOUT) as client:
+        for hop in range(6):
             pinned = await _pin_public_url(current)
             headers = {"Host": current.netloc.decode("ascii"), "User-Agent": "LearnHarness/0.1"}
             tls = {"sni_hostname": current.raw_host.decode("ascii")}
             async with client.stream("GET", pinned, headers=headers, extensions=tls) as response:
                 if response.is_redirect and "location" in response.headers:
+                    if hop == 5:
+                        break
                     target = _http_url(str(current.join(response.headers["location"])))
                     if not target or (current.scheme == "https" and target.scheme == "http") or (
                         official and not _is_official(target)
-                    ):
-                        raise UnsafeSourceUrl("拒绝不安全的网页重定向。")
+                    ) or (arxiv and target.host not in ("arxiv.org", "export.arxiv.org")):
+                        raise UnsafeSourceUrl("拒绝不安全的资料重定向。")
                     current = target
                     continue
                 response.raise_for_status()
                 media_type = response.headers.get("content-type", "").split(";", 1)[0].strip().lower()
-                if media_type not in ("text/html", "application/xhtml+xml", "text/plain"):
-                    return ""
+                if media_types is not None and media_type not in media_types:
+                    return b"", media_type, ""
                 payload = bytearray()
                 async for chunk in response.aiter_bytes(chunk_size=65536):
+                    if len(payload) + len(chunk) > max_bytes:
+                        raise SourceTooLargeError("资料超过下载体积上限。")
                     payload.extend(chunk)
-                    if len(payload) > 2_000_000:
-                        return ""
-                if media_type == "text/plain":
-                    return payload.decode(response.encoding or "utf-8", errors="replace")[:max_chars]
+                return bytes(payload), media_type, response.encoding or "utf-8"
+    raise UnsafeSourceUrl("资料重定向次数过多。")
 
-                from trafilatura import extract
 
-                text = await asyncio.to_thread(extract, bytes(payload), output_format="markdown", include_comments=False, include_links=False)
-                return (text or "").strip()[:max_chars]
-    raise UnsafeSourceUrl("网页重定向次数过多。")
+async def fetch_page_text(url: str, max_chars: int = 8000) -> str:
+    """Read public HTML, Markdown or plain text within 10 seconds and 2 MB."""
+    current = _http_url(url)
+    if current is None:
+        raise UnsafeSourceUrl("仅允许默认端口的公开 HTTP(S) 地址。")
+    async with asyncio.timeout(_TIMEOUT):
+        try:
+            body, media_type, encoding = await _read_public_source(
+                current, max_bytes=2_000_000, media_types=_PAGE_MEDIA_TYPES,
+            )
+        except SourceTooLargeError:
+            return ""
+        if not body:
+            return ""
+        if media_type in ("text/plain", "text/markdown", "text/x-markdown"):
+            return body.decode(encoding, errors="replace")[:max_chars]
+
+        from trafilatura import extract
+
+        text = await asyncio.to_thread(extract, body, output_format="markdown", include_comments=False, include_links=False)
+        return (text or "").strip()[:max_chars]
+
+
+async def download_paper_pdf_bytes(url: str) -> bytes:
+    """Download a public PDF. A claimed Content-Type cannot replace its file signature."""
+    async with asyncio.timeout(_TIMEOUT):
+        body, _, _ = await _read_public_source(paper_download_url(url), max_bytes=25_000_000)
+    if not body.startswith(b"%PDF-"):
+        raise ValueError("地址未返回 PDF。请提供公开可下载的 PDF 链接。")
+    return body
 
 
 def _unique_sources(sources: list[ResearchSource]) -> list[ResearchSource]:

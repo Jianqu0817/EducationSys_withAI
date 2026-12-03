@@ -1,12 +1,12 @@
 import {useCallback, useEffect, useLayoutEffect, useRef, useState} from 'react'
 import {BookOpen, Clapperboard, Clock3, Columns2, FlaskConical, MessageSquareText, PanelLeftClose,
-  PanelLeftOpen, PanelRight, Plus, Settings2, Shapes, ClipboardCheck, FolderOpen, Palette, X} from 'lucide-react'
+  PanelLeftOpen, PanelRight, Plus, Settings2, Shapes, ClipboardCheck, FolderOpen, Palette, SlidersHorizontal, X} from 'lucide-react'
 import {CommandApprovalModal, WorkspaceModal} from '../addons/CommandApprovalModal'
 import {PersonaWorkshopModal} from '../addons/PersonaWorkshopModal'
 import {ClassroomStart} from '../components/classroom/ClassroomStart'
 import {ClassSetup} from '../components/classroom/ClassSetup'
 import {GalgameStageView} from '../components/classroom/GalgameStageView'
-import {ClassroomTimingContext, defaultClassroomTiming} from '../components/classroom/GalgameDialogBox'
+import {ClassroomActionsContext, ClassroomTimingContext, defaultClassroomTiming} from '../components/classroom/GalgameDialogBox'
 import {LessonSummaryCard} from '../components/classroom/LessonSummaryCard'
 import {useClassroomSound, useDictation} from './useClassroomSound'
 import {Composer, InteractionCard, StudioView, ClassroomControls} from '../components/classroom/StudioView'
@@ -14,6 +14,7 @@ import {RightDrawer, type DrawerTab} from '../components/classroom/RightDrawer'
 import {MemoryCenter} from '../dashboard/MemoryCenter'
 import {SettingsDialog, type DashboardSettings, type DashboardSettingsPatch, type SettingsTab} from '../dashboard/SettingsDialog'
 import {ReviewQueue} from '../review/ReviewQueue'
+import {BoardReadingContext} from '../whiteboard/MarkdownDocBlock'
 import {enterRoom, useClassroomStore} from './classroomStore'
 import {Modal} from './dialog'
 import {abortTurn, catalog, getDoc, getView, mockMode, readSSE, request, submit, type SourceDoc} from './connection'
@@ -60,6 +61,7 @@ export default function App() {
   const [view, setView] = useState<View>('classroom')
   const [collapsed, setCollapsed] = useState(false)
   const [people, setPeople] = useState<Catalog | null>(null)
+  const [localSettings, setLocalSettings] = useState(false)
   const [settings, setSettings] = useState<DashboardSettings>(defaultSettings)
   const [demoStyle, setDemoStyle] = useState<DashboardSettingsPatch>({})
   const [demo, setDemo] = useState(() => {
@@ -75,7 +77,9 @@ export default function App() {
   const [docs, setDocs] = useState<SourceDoc[]>([])
   const [drawer, setDrawer] = useState<DrawerTab | null>(null)
   const [quote, setQuote] = useState('')
-  const [modal, setModal] = useState<'settings'|'setup'|'summary'|'workshop'|'workspace'|null>(null)
+  const [boardReading, setBoardReading] = useState(false)
+  const [modal, setModal] = useState<'settings'|'setup'|'summary'|'workshop'|'workspace'|'lesson-options'|null>(null)
+  const lessonOptionsTrigger = useRef<HTMLButtonElement>(null)
   const [approvalNotice,setApprovalNotice] = useState(0)
   const [approvalOpen,setApprovalOpen] = useState(false)
   const [warning, setWarning] = useState('')
@@ -109,18 +113,18 @@ export default function App() {
   const speech = useDictation(view === 'classroom' && !modal && !drawer ? liveId ?? null : null,
     text => setDraft(previous => previous ? previous + ' ' + text : text), setWarning)
   const sound = useClassroomSound(appearance, demo ? 'demo:'+replayVersion : liveId ?? '', persona,
-    view === 'classroom' && active, !!modal || approvalOpen || !!drawer || !!speech?.listening)
+    view === 'classroom' && active, !!modal || approvalOpen || !!drawer || boardReading || !!speech?.listening)
   const notice = warning || room.error || sound.error
   const {unlock:unlockAudio, armed:audioArmed} = sound
   const soundPreferences = useRef(appearance)
   soundPreferences.current = appearance
 
-  const loadLive = useCallback(async (id: string, initialScene?: string, fromGesture = false) => {
+  const loadLive = useCallback(async (id: string, initialScene?: string, fromGesture = false, signal?: AbortSignal) => {
     if (fromGesture && (navigator.userActivation?.isActive ?? true) && classroomSoundEnabled(soundPreferences.current)) unlockAudio()
     const ticket = ++generation.current
     const routeAtRequest = location.search
-    const nextView = await getView(id)
-    if (ticket !== generation.current || location.search !== routeAtRequest) return
+    const nextView = await getView(id, signal)
+    if (signal?.aborted || ticket !== generation.current || location.search !== routeAtRequest) return false
     pendingTurn.current = false
     setSending(false)
     setDraft('')
@@ -140,11 +144,7 @@ export default function App() {
     url.searchParams.delete('demo')
     url.searchParams.set('session', id)
     history.replaceState(null, '', url)
-    void Promise.all(nextView.session.source_doc_ids.map(getDoc)).then(documents => {
-      if (ticket === generation.current) setDocs(documents)
-    }).catch(err => {
-      if (ticket === generation.current) setWarning('部分课程资料未能加载：' + errorText(err))
-    })
+    return true
   }, [unlockAudio])
 
   useLayoutEffect(() => {
@@ -158,6 +158,7 @@ export default function App() {
       if (!active) return
       const saved = {...defaultSettings, ...result}
       setSettings(saved)
+      setLocalSettings(true)
       if (!hasChosenLayout.current) useClassroomStore.getState().mode(saved.default_view_mode)
     })
       .catch(() => { /* Offline replay uses the shipped appearance. */ })
@@ -197,6 +198,40 @@ export default function App() {
     const path = '/api/sessions/' + encodeURIComponent(sessionId)
     const historicalTurns = new Set(live.messages.map(message => message.turn_id).filter(Boolean))
     const store = useClassroomStore.getState()
+    const knownDocuments = new Set(live.session.source_doc_ids)
+    const requestedDocuments = new Set<string>()
+    let sourceRefreshTimer: number | undefined
+
+    function syncDocuments(ids: string[], silent = false) {
+      for (const id of ids) {
+        knownDocuments.add(id)
+        if (requestedDocuments.has(id)) continue
+        requestedDocuments.add(id)
+        void getDoc(id).then(doc => {
+          if (controller.signal.aborted) return
+          setDocs(previous => {
+            if (previous.some(item => item.doc_id === id)) return previous
+            const knownOrder = [...knownDocuments]
+            return [...previous, doc].sort((first, second) => knownOrder.indexOf(first.doc_id) - knownOrder.indexOf(second.doc_id))
+          })
+        }).catch(err => {
+          requestedDocuments.delete(id)
+          if (!silent && !controller.signal.aborted) setWarning('部分课程资料未能加载：' + errorText(err))
+        })
+      }
+    }
+
+    function refreshBoundDocuments() {
+      // A document citation and the corresponding tool completion often arrive together.
+      if (sourceRefreshTimer !== undefined) return
+      sourceRefreshTimer = window.setTimeout(() => {
+        sourceRefreshTimer = undefined
+        void getView(sessionId, controller.signal).then(updated => {
+          if (!controller.signal.aborted) syncDocuments(updated.session.source_doc_ids, true)
+        }).catch(() => { /* The terminal event also refreshes the bound documents. */ })
+      }, 60)
+    }
+
     async function connect() {
       let failures = 0
       while (!controller.signal.aborted) {
@@ -205,21 +240,31 @@ export default function App() {
           setConnecting(true)
           await readSSE(path + '/stream?stop_on_terminal=false&after_seq=' + afterSeq, controller.signal, event => {
             setConnecting(false)
+            if (event.seq <= useClassroomStore.getState().lastSeq || event.visibility === 'internal') return
             store.accept(event)
+            if (event.type === 'tool_progress' && event.payload.status === 'done' &&
+                (event.payload.tool_name === 'download_paper_pdf' || event.payload.tool_name === 'fetch_url')) {
+              refreshBoundDocuments()
+            }
+            if (event.type === 'source_highlight' && !knownDocuments.has(event.payload.doc_id)) {
+              knownDocuments.add(event.payload.doc_id)
+              refreshBoundDocuments()
+            }
             if (event.type === 'command_approval_request') setApprovalNotice(event.seq)
             if (event.type === 'run_started') setWarning('')
             if ((event.type === 'run_finished' || event.type === 'run_error') && historicalTurns.has(event.turn_id ?? undefined)) {
               store.settle()
               useClassroomStore.setState({skip:false})
             } else if (event.type === 'run_finished') {
-              void getView(sessionId).then(async updated => {
+              window.clearTimeout(sourceRefreshTimer)
+              sourceRefreshTimer = undefined
+              void getView(sessionId, controller.signal).then(updated => {
                 if (controller.signal.aborted) return
                 setLatest(updated)
                 if (!useClassroomStore.getState().running && !pendingTurn.current) {
                   useClassroomStore.setState({log:logsOf(updated)})
                 }
-                const documents = await Promise.all(updated.session.source_doc_ids.map(getDoc))
-                if (!controller.signal.aborted) setDocs(documents)
+                syncDocuments(updated.session.source_doc_ids)
               }).catch(err => {
                 if (!controller.signal.aborted) setWarning('课堂记录未能更新：' + errorText(err))
               })
@@ -235,8 +280,12 @@ export default function App() {
         }
       }
     }
+    syncDocuments(live.session.source_doc_ids)
     void connect()
-    return () => controller.abort()
+    return () => {
+      controller.abort()
+      window.clearTimeout(sourceRefreshTimer)
+    }
   }, [demo, live, connectVersion])
 
   useEffect(() => {
@@ -292,8 +341,8 @@ export default function App() {
   }
 
   async function enterCourse(id: string, kind: 'teaching'|'practice' = 'teaching') {
-    await loadLive(id, undefined, true)
-    if (kind === 'practice') {
+    const opened = await loadLive(id, undefined, true)
+    if (opened && kind === 'practice') {
       hasChosenLayout.current = true
       room.mode('stage')
     }
@@ -330,8 +379,18 @@ export default function App() {
       room.mode(layout)
     }
     if (demo) {
+      const presentation: DashboardSettingsPatch = {}
+      const servicePatch = {...patch}
+      for (const name of ['theme','font_scale','default_persona_id','default_scene_id','default_view_mode','typewriter_speed','auto_advance_speed'] as const) {
+        if (name in patch) Object.assign(presentation, {[name]:patch[name]})
+        delete servicePatch[name]
+      }
+      if (localSettings && Object.keys(servicePatch).length) {
+        const saved=await request<DashboardSettings>('/api/settings', {method:'PATCH', body:JSON.stringify(servicePatch)})
+        setSettings({...defaultSettings,...saved})
+      }
       if (speechChanged) sound.reset()
-      setDemoStyle(previous => ({...previous, ...patch}))
+      setDemoStyle(previous => ({...previous, ...(!localSettings ? patch : presentation)}))
       if (patch.default_view_mode) applyLayout(patch.default_view_mode)
       return
     }
@@ -368,7 +427,13 @@ export default function App() {
   const problem = practice ? snapshot?.problem : null
   const visibleCard = practice
     ? problem && {card_id:problem.problem_id, card_kind:'practice_task', title:'变式练习', prompt:problem.prompt}
-    : current.card
+    : current.card?.card_kind === 'learning_contract' && room.learningContract?.submitted ? null : current.card
+  const milestone = snapshot?.course_plan?.milestones.find(item => item.lesson_index === snapshot.blueprint?.lesson_index)
+  const lessonEnded = milestone?.status === 'completed' || milestone?.status === 'skipped'
+  const pendingStageCard = stage && room.studio.card && room.studio.card.card_kind !== 'learning_contract'
+  const canContinue = Boolean(liveId && !demo && !practice && !busy && !connecting && !visibleCard && !pendingStageCard && !lessonEnded)
+  const onContinue = canContinue ? () => { void send('请继续讲下一部分。') } : undefined
+  const onMoreExample = canContinue ? () => { void send('请针对刚才这一点举一个具体例子。') } : undefined
   const card = visibleCard ? <InteractionCard key={visibleCard.card_id ?? visibleCard.title}
     card={visibleCard} busy={busy} isDemo={demo} onAnswer={send}/> :
     practice && !busy && <button className="button" onClick={()=>void send('请出下一道变式题。')}>继续练一道</button>
@@ -380,10 +445,16 @@ export default function App() {
     <button type="button" className="button" disabled={busy} onClick={()=>setModal('summary')}><ClipboardCheck/>课后总结</button>
   </div> : undefined
   const conceptSubmit = liveId && !practice ? send : undefined
-  const askQuote = (text:string)=>{setQuote(text);setDrawer('side')}
+  const askQuote = useCallback((text:string)=>{setQuote(text);setDrawer('side')}, [])
   const diff = !demo && !practice && snapshot?.blueprint?.adaptation_diff
   const adjustments = diff && diff.length>0 ? <section className="lesson-adjustments" aria-label="本课调整"><strong>本课调整</strong>
     <ul>{diff.map((line,index)=><li key={index}>{line}</li>)}</ul></section> : null
+  const contract = room.learningContract?.card
+  const showLessonOptions = view === 'classroom' && stage && Boolean(controls || adjustments || contract)
+  const closeLessonOptions = () => {
+    setModal(null)
+    window.requestAnimationFrame(() => lessonOptionsTrigger.current?.focus())
+  }
   const alert = notice && <div className="inline-alert" role="alert">{notice}
     {liveId && /连接|断开|接续/.test(warning || room.error) && <button className="button" onClick={() => {setWarning(''); setConnectVersion(value => value + 1)}}>重新连接</button>}
     {sound.error && notice === sound.error && <button className="button" onClick={showAudioSettings}>语音设置</button>}
@@ -392,7 +463,7 @@ export default function App() {
   const welcome = !active && <ClassroomStart onSetup={openSetup} onDemo={watchDemo}
     onResume={session => enterCourse(session.session_id, session.kind)}/>
 
-  return <div className={'workbench' + (collapsed ? ' nav-collapsed' : '')}>
+  return <BoardReadingContext.Provider value={{onAskQuote:askQuote,onReadingChange:setBoardReading}}><div className={'workbench' + (collapsed ? ' nav-collapsed' : '')}>
     <aside className="sidebar" aria-label="工作台导航">
       <div className="brand"><span className="brand-icon"><BookOpen/></span>
         <span className="nav-label">LearnHarness</span></div>
@@ -426,6 +497,11 @@ export default function App() {
       </nav>
       <div className="topbar-actions">
         <span className="connection-label"><i/>{status}</span>
+        {showLessonOptions && <button type="button" className="button lesson-options-trigger" ref={lessonOptionsTrigger}
+          title="课堂选项" aria-label="课堂选项" aria-haspopup="dialog"
+          onClick={() => {setDrawer(null); setModal('lesson-options')}}>
+          <SlidersHorizontal aria-hidden="true"/><span>课堂选项</span>
+        </button>}
         <button className="icon-btn" title="课堂资料" aria-label="课堂资料" aria-expanded={drawer !== null}
           aria-controls="classroom-drawer" onClick={() => {
             if (drawer) setDrawer(null)
@@ -437,25 +513,31 @@ export default function App() {
     <main className="main-view">
       {view === 'memory' ? <MemoryCenter key={learnerId} learnerId={learnerId} isDemo={demo} onOpenSession={id=>{void enterCourse(id).catch(err=>setWarning(errorText(err)))}}/> :
         view === 'review' ? <ReviewQueue key={learnerId} learnerId={learnerId} personaId={persona} isDemo={demo} onOpenSession={id=>enterCourse(id,'practice')}/> :
-        stage ? <ClassroomTimingContext.Provider value={appearance}><GalgameStageView title={title} subtitle={active ? subtitle : undefined} welcome={welcome}
+        stage ? <ClassroomActionsContext.Provider value={{onContinue,onMoreExample,toolStatus:room.toolStatus}}>
+          <ClassroomTimingContext.Provider value={appearance}><GalgameStageView title={title} subtitle={active ? subtitle : undefined} welcome={welcome}
           context={demo ? '论文精读 · 示范课' : '互动研习'}
           sceneId={scene} sceneName={sceneName} status={status} personaId={persona} teacher={teacher}
-          modalOpen={modal !== null || drawer !== null || approvalOpen} isDemo={demo}
+          modalOpen={modal !== null || drawer !== null || approvalOpen || boardReading} isDemo={demo}
           voiceOn={sound.narrating} voiceBusy={sound.waiting} voiceRead={sound.read} voiceFailed={!!sound.error}
           onVoice={()=>{
-            if (sound.narrating) sound.pause()
-            else if (appearance.tts_enabled && !appearance.speech_muted && appearance.speech_volume > 0) {
-              sound.reset()
-              unlockAudio()
-            } else showAudioSettings()
+            if (sound.narrating) {sound.pause(); return}
+            if (!appearance.has_minimax_api_key) {showAudioSettings(); return}
+            unlockAudio()
+            sound.reset()
+            useClassroomStore.setState({skip:false})
+            if (!appearance.tts_enabled || appearance.speech_muted || !appearance.speech_volume) {
+              void saveSettings({tts_enabled:true, speech_muted:false, speech_volume:appearance.speech_volume || 0.8})
+                .catch(err=>setWarning('朗读设置未保存：'+errorText(err)))
+            }
           }}
           onSubmitConceptMap={conceptSubmit} conceptSubmitBusy={busy}
           onLog={() => setDrawer('log')} onReplay={() => {setWarning(''); setReplayVersion(value => value + 1)}}>
-          {adjustments}{controls}{card}{alert}{prompt}
-        </GalgameStageView></ClassroomTimingContext.Provider> :
+          {card}{alert}{prompt}
+        </GalgameStageView></ClassroomTimingContext.Provider></ClassroomActionsContext.Provider> :
         welcome ? <div className="workspace-reading studio-reading">{welcome}{alert}</div> :
         <StudioView title={title} subtitle={subtitle} teacher={teacher} personaId={persona} isDemo={demo}
           evidenceTarget={evidenceTarget} onAskQuote={askQuote} onSubmitConceptMap={conceptSubmit} conceptSubmitBusy={busy}
+          onContinue={onContinue} onMoreExample={onMoreExample} toolStatus={room.toolStatus}
           lessonControls={<>{adjustments}{controls}</>} onStage={() => selectLayout('stage')} onSource={() => setDrawer('source')} card={card}>
           {alert}{prompt}
         </StudioView>}
@@ -469,6 +551,21 @@ export default function App() {
 
     {liveId && !practice && <CommandApprovalModal key={liveId} sessionId={liveId} notice={approvalNotice}
       available={!modal && !drawer && view==='classroom'} onOpenChange={setApprovalOpen}/>}
+    {modal === 'lesson-options' && showLessonOptions && <Modal label="课堂选项" onClose={closeLessonOptions}>
+      <section className="setup-panel lesson-options">
+        <header className="panel-heading"><h2>课堂选项</h2>
+          <button type="button" className="icon-btn" aria-label="关闭课堂选项" onClick={closeLessonOptions}><X/></button>
+        </header>
+        <div className="lesson-options__body">
+          {(controls || adjustments) && <section className="lesson-options__guide" aria-label="课堂引导">
+            <h3>课堂引导</h3>
+            {controls}{adjustments}
+          </section>}
+          {contract && <InteractionCard key={contract.card_id ?? contract.title}
+            card={contract} busy={busy} isDemo={demo} onAnswer={send}/>}
+        </div>
+      </section>
+    </Modal>}
     {modal === 'workspace' && liveId && <WorkspaceModal sessionId={liveId} onClose={()=>setModal(null)}/>}
     {modal === 'workshop' && <PersonaWorkshopModal onClose={()=>setModal(null)}
       onCatalogChanged={async()=>{
@@ -479,10 +576,9 @@ export default function App() {
         const saved=await request<DashboardSettings>('/api/settings',{method:'PATCH',body:JSON.stringify({default_persona_id:id})})
         setSettings({...defaultSettings,...saved});setDemoStyle(previous=>({...previous,default_persona_id:id}));setModal(null)
       }}/>}
-    {modal === 'setup' && <Modal label="新建或继续课堂" onClose={() => setModal(null)}>
-      <ClassSetup choices={{personas:available.personas, scenes}} persona={settings.default_persona_id}
-        scene={settings.default_scene_id} onApply={async (_persona, displayScene, _topic, id) => {if (!id) throw Error('没有可打开的课程。'); await loadLive(id,displayScene,true)}} onClose={() => setModal(null)}/>
-    </Modal>}
+    {modal === 'setup' && <ClassSetup choices={{personas:available.personas, scenes}} persona={settings.default_persona_id}
+      scene={settings.default_scene_id} onEnter={(id, displayScene, signal) => loadLive(id, displayScene, true, signal)}
+      onClose={() => setModal(null)}/>}
     {modal === 'summary' && liveId && <Modal label="课后总结" onClose={()=>setModal(null)}>
       <section className="summary-panel"><header className="panel-heading"><h2>课后总结</h2><button type="button" className="icon-btn" aria-label="关闭总结" onClick={()=>setModal(null)}><X/></button></header>
         <LessonSummaryCard key={liveId} sessionId={liveId} learnerId={learnerId} personaId={persona} busy={busy}
@@ -490,6 +586,6 @@ export default function App() {
         <button className="button summary-history" onClick={()=>{setModal(null);setDrawer('report')}}>评估历史与诊断记录</button>
       </section></Modal>}
     {modal === 'settings' && <SettingsDialog settings={appearance} initialTab={settingsTab} onUnlockAudio={unlockAudio} personas={available.personas} activePersonaId={persona} scenes={scenes}
-      isDemo={demo} learnerId={learnerId} onSave={saveSettings} onClose={() => setModal(null)}/>}
-  </div>
+      isDemo={demo} localServices={!demo || localSettings} learnerId={learnerId} onSave={saveSettings} onClose={() => setModal(null)}/>}
+  </div></BoardReadingContext.Provider>
 }

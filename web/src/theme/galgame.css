@@ -42,13 +42,29 @@
 
 .galgame-stage__frame {
   display: grid;
-  grid-template-rows: auto clamp(var(--stage-board-height), calc(100svh - var(--stage-chrome-budget)), var(--stage-max-board-height)) auto;
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-rows: auto clamp(var(--stage-board-height), calc(100svh - var(--stage-chrome-budget) - var(--stage-composer-space, 0px) + var(--board-height-gain, 0px)), var(--stage-max-board-height)) auto;
   align-content: start;
   gap: var(--space-3);
   width: min(100%, var(--stage-content-width));
   min-width: 0;
   margin-inline: auto;
   padding: var(--space-5) clamp(var(--space-4), 4vw, var(--space-16)) var(--space-3);
+}
+
+.galgame-stage__frame:has(> .composer) {
+  --stage-composer-space: var(--space-10);
+}
+
+.galgame-stage:not([data-presentation="welcome"]) .galgame-stage__frame {
+  padding-inline: clamp(var(--space-2), 2.4vw, var(--space-8));
+}
+
+.galgame-stage[data-presentation="board"] .galgame-stage__frame {
+  --board-height-gain: clamp(var(--space-8), calc(100svh - 644px), var(--space-14));
+}
+.galgame-stage[data-presentation="board"] .galgame-stage__context {
+  display: none;
 }
 
 .galgame-stage__heading {
@@ -114,6 +130,7 @@
 }
 
 .galgame-stage__status {
+  display: none;
   padding-inline-start: var(--space-2);
   border-inline-start: var(--line-thin) solid var(--stage-location-border);
   color: var(--stage-muted);
@@ -125,7 +142,7 @@
   min-height: 0;
 }
 
-.galgame-stage__set[data-cast="true"] {
+.galgame-stage[data-presentation="welcome"] .galgame-stage__set[data-cast="true"] {
   grid-template-columns: minmax(0, 1fr) minmax(var(--stage-cast-width), 30%);
   gap: var(--space-2);
 }
@@ -150,6 +167,47 @@
   height: auto;
 }
 
+.galgame-stage[data-presentation="standing"] .galgame-stage__set[data-cast="true"] {
+  container-type: inline-size;
+  isolation: isolate;
+  --cast-span: clamp(100px, 24cqw, 288px);
+  --cast-overhang: clamp(44px, 11cqw, 152px);
+}
+
+.galgame-stage[data-presentation="standing"] .galgame-stage__set[data-cast="true"] > .galgame-stage__board {
+  margin-inline-end: var(--cast-overhang);
+  z-index: auto;
+}
+
+.galgame-stage[data-presentation="standing"] .galgame-stage__cast {
+  position: absolute;
+  inset-block: calc(2 * var(--space-10)) calc(-1 * var(--space-2));
+  inset-inline-end: 0;
+  width: var(--cast-span);
+  pointer-events: none;
+  z-index: 1;
+}
+
+.galgame-stage[data-presentation="standing"] .galgame-stage__cast .lesson-avatar {
+  inset: 0;
+}
+
+/* The teacher stands across the frame, with the writing area stopping before the silhouette. */
+.galgame-stage[data-presentation="standing"] .galgame-stage__set[data-cast="true"] :is(.blackboard__content, .blackboard__empty) {
+  width: calc(100% - var(--cast-span) + var(--cast-overhang) - var(--space-2));
+  margin-inline-start: 0;
+}
+
+.galgame-stage[data-presentation="standing"] .blackboard :is(.blackboard__toolbar, .blackboard__pagination) {
+  position: relative;
+  z-index: 2;
+  background: var(--color-surface);
+}
+
+.galgame-stage[data-presentation="standing"] .blackboard__toolbar {
+  border-radius: var(--radius-paper) var(--radius-paper) 0 0;
+}
+
 .galgame-stage > .galgame-stage__frame > .room-footer {
   color: var(--stage-muted);
 }
@@ -168,7 +226,7 @@
 }
 
 @media (max-width: 1020px) {
-  .galgame-stage__set[data-cast="true"] {
+  .galgame-stage[data-presentation="welcome"] .galgame-stage__set[data-cast="true"] {
     grid-template-columns: minmax(0, 1fr) minmax(var(--stage-small-cast), 23%);
   }
 
@@ -177,11 +235,26 @@
   }
 }
 
+@media (max-width: 740px) {
+  .galgame-stage__status {
+    display: inline;
+  }
+}
+
 @media (max-width: 540px) {
+  .galgame-stage[data-presentation="board"] .galgame-stage__frame {
+    --board-height-gain: 0px;
+  }
+
   .galgame-stage__frame {
     --stage-board-height: var(--stage-mobile-board-height);
     gap: var(--space-2);
     padding: var(--space-3) var(--space-2);
+  }
+
+  .galgame-stage__frame:has(> .composer) {
+    --stage-board-height: min(var(--stage-mobile-board-height), 38svh);
+    --stage-composer-space: calc(2 * var(--space-10));
   }
 
   .galgame-stage__heading {
@@ -189,15 +262,15 @@
     gap: var(--space-2);
   }
 
-  .galgame-stage[data-cast="true"] .galgame-stage__heading {
+  .galgame-stage[data-presentation="welcome"][data-cast="true"] .galgame-stage__heading {
     min-height: var(--stage-small-cast);
   }
 
-  .galgame-stage[data-cast="true"] .galgame-stage__title {
+  .galgame-stage[data-presentation="welcome"][data-cast="true"] .galgame-stage__title {
     padding-inline-end: var(--stage-small-cast);
   }
 
-  .galgame-stage__set[data-cast="true"] {
+  .galgame-stage[data-presentation="welcome"] .galgame-stage__set[data-cast="true"] {
     display: block;
   }
 
@@ -205,7 +278,7 @@
     height: 100%;
   }
 
-  .galgame-stage__cast {
+  .galgame-stage[data-presentation="welcome"] .galgame-stage__cast {
     position: absolute;
     inset-block-end: 100%;
     inset-inline-end: var(--space-1);
@@ -213,7 +286,7 @@
     height: var(--stage-small-cast);
   }
 
-  .galgame-stage__cast .lesson-avatar {
+  .galgame-stage[data-presentation="welcome"] .galgame-stage__cast .lesson-avatar {
     inset-block: 0;
     height: 100%;
   }

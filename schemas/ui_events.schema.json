@@ -54,6 +54,7 @@
         "source_highlight",
         "whiteboard_patch",
         "command_approval_request",
+        "tool_progress",
         "interaction_card",
         "evidence_logged",
         "memory_updated",
@@ -332,6 +333,59 @@
           "payload"
         ]
       }
+    },
+    {
+      "if": {
+        "properties": {
+          "type": {
+            "const": "tool_progress"
+          }
+        },
+        "required": [
+          "type"
+        ]
+      },
+      "then": {
+        "properties": {
+          "payload": {
+            "properties": {
+              "tool_name": {
+                "title": "Tool Name",
+                "type": "string"
+              },
+              "status": {
+                "enum": [
+                  "running",
+                  "done",
+                  "error"
+                ],
+                "title": "Status",
+                "type": "string"
+              },
+              "label": {
+                "title": "Label",
+                "type": "string"
+              },
+              "round_index": {
+                "default": 1,
+                "minimum": 1,
+                "title": "Round Index",
+                "type": "integer"
+              }
+            },
+            "required": [
+              "tool_name",
+              "status",
+              "label"
+            ],
+            "title": "ToolProgressPayload",
+            "type": "object"
+          }
+        },
+        "required": [
+          "payload"
+        ]
+      }
     }
   ],
   "$defs": {
@@ -353,7 +407,8 @@
             "concept_graph",
             "code_block",
             "code_sandbox",
-            "pdf_figure"
+            "pdf_figure",
+            "markdown_doc"
           ],
           "title": "Kind",
           "type": "string"
@@ -365,7 +420,7 @@
         },
         "data": {
           "additionalProperties": true,
-          "description": "markdown_math: {markdown, latex?, caption?}; comparison_table: {columns, rows}; mermaid_diagram: {source}; svg_figure: {svg, alt?}; chart_spec: {type: bar|line|scatter, labels?, series: [{name, values?, points?}]}; bar/line use labels and numeric values, scatter uses series[].points: [{x, y}] with numeric x and y. Optional axis titles: x_label, y_label. concept_graph: {nodes, edges}; code_block: {code, language}. code_sandbox: {session_id, instructions, starter_code, function_name, assertions}; pdf_figure: {image_url, doc_id, page, bbox, caption}; page is one-based and bbox is [x0, y0, x1, y1] normalized from the page’s top-left.",
+          "description": "markdown_math: {markdown, latex?, caption?}; comparison_table: {columns, rows}; mermaid_diagram: {source}; svg_figure: {svg, alt?}; chart_spec: {type: bar|line|scatter, labels?, series: [{name, values?, points?}]}; bar/line use labels and numeric values, scatter uses series[].points: [{x, y}] with numeric x and y. Optional axis titles: x_label, y_label. concept_graph: {nodes, edges}; code_block: {code, language}. markdown_doc: {markdown, subtitle?, collapsible?, default_expanded?}; code_sandbox: {session_id, instructions, starter_code, function_name, assertions}; pdf_figure: {image_url, doc_id, page, bbox, caption}; page is one-based and bbox is [x0, y0, x1, y1] normalized from the page’s top-left.",
           "title": "Data",
           "type": "object"
         }

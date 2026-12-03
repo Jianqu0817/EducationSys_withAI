@@ -73,6 +73,8 @@ class OpenAICompatProvider(LLMProvider):
                 )
             if not getattr(chunk, "choices", None):
                 continue
+            if chunk.choices[0].finish_reason:
+                yield StreamDelta(stop_reason=chunk.choices[0].finish_reason)
             delta = chunk.choices[0].delta
             # Compatible APIs use either key for native reasoning in Chat Completions.
             thinking = getattr(delta, "reasoning_content", None) or getattr(delta, "reasoning", None)
