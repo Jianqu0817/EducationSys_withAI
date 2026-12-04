@@ -1,4 +1,5 @@
 import type { ClassroomEvent, Cue } from "../../app/protocol";
+import { mathSafeSpeechCut } from "../markdownMath.ts";
 
 export type Beat = {
   role: "user" | "assistant";
@@ -16,13 +17,13 @@ const maxProseBeats = 4;
 function proseBoundary(text: string): number {
   for (const match of text.matchAll(semanticBoundary)) {
     const end = match.index + match[0].length;
-    if (end >= minBeatLength) return end;
+    if (end >= minBeatLength) return mathSafeSpeechCut(text, end);
   }
   if (text.length <= maxBeatLength) return 0;
   const pause = Math.max(...["，", "；", ",", ";", " "].map(mark => text.lastIndexOf(mark, maxBeatLength) + 1));
   // A hard cut suits unspaced Chinese; wait for the next gap rather than split an English word.
-  if (pause >= minBeatLength) return pause;
-  return /[\p{Script=Han}]/u.test(text.slice(0, maxBeatLength)) ? maxBeatLength : 0;
+  if (pause >= minBeatLength) return mathSafeSpeechCut(text, pause);
+  return /[\p{Script=Han}]/u.test(text.slice(0, maxBeatLength)) ? mathSafeSpeechCut(text, maxBeatLength) : 0;
 }
 
 /** Assemble SSE speech and actions into beats consumed by the classroom store. */

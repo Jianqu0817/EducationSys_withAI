@@ -18,6 +18,9 @@ type BlackboardStageProps = {
   onSubmitConceptMap?: SubmitConceptMap;
   conceptSubmitBusy?: boolean;
   boardFocus?: boolean;
+  boardExpanded?: boolean;
+  onToggleBoardExpanded?: () => void;
+  compactTitle?: string;
   onToggleBoardFocus?: () => void;
   dock?: ReactNode;
 };
@@ -35,7 +38,7 @@ function readTable(data: BoardBlock["data"]) {
 
 function mathSource(data: BoardBlock["data"]): string {
   const markdown = asText(data.markdown);
-  if (markdown.trim()) return markdown.replace(/^[ \t]*\$\$([^\n]+?)\$\$[ \t]*$/gm, (_, equation) => `$$\n${equation.trim()}\n$$`);
+  if (markdown.trim()) return markdown;
   const latex = asText(data.latex).trim().replace(/^\$\$|\$\$$/g, "").trim();
   return latex ? `$$\n${latex}\n$$` : "";
 }
@@ -172,7 +175,8 @@ function downloadBoard(pages: BoardPage[]) {
   setTimeout(() => URL.revokeObjectURL(url), 1000);
 }
 
-export function BlackboardStage({ pages, activePageId, onPageChange, variant = "chalk", onSubmitConceptMap, conceptSubmitBusy, boardFocus, onToggleBoardFocus, dock }: BlackboardStageProps) {
+export function BlackboardStage({ pages, activePageId, onPageChange, variant = "chalk", onSubmitConceptMap, conceptSubmitBusy,
+  boardFocus, onToggleBoardFocus, boardExpanded, onToggleBoardExpanded, compactTitle, dock }: BlackboardStageProps) {
   const conceptDrafts = useClassroomStore(state => state.conceptDrafts);
   const editConceptDraft = useClassroomStore(state => state.editConceptDraft);
   const currentIndex = Math.max(0, pages.findIndex(page => page.id === activePageId));
@@ -193,13 +197,21 @@ export function BlackboardStage({ pages, activePageId, onPageChange, variant = "
 
   return <section className="blackboard" data-variant={variant} data-board-stage data-board-page={activePage?.id} aria-label="课堂板书">
     <header className="blackboard__toolbar">
-      <div className="blackboard__heading"><PenLine size={16} strokeWidth={1.7} aria-hidden="true" /><span>课堂板书</span></div>
+      <div className="blackboard__heading"><PenLine size={16} strokeWidth={1.7} aria-hidden="true" />
+        <span title={compactTitle}>{compactTitle || "课堂板书"}</span>
+      </div>
       <div className="blackboard__tools">
         {onToggleBoardFocus && <button type="button" className="blackboard__download blackboard__focus"
           aria-pressed={boardFocus} onClick={onToggleBoardFocus} aria-label="专注黑板"
           title={boardFocus ? "恢复老师立绘" : "展开完整黑板，只显示老师头像"}>
           {boardFocus ? <Minimize2 size={15} aria-hidden="true" /> : <Maximize2 size={15} aria-hidden="true" />}
           <span>{boardFocus ? "恢复立绘" : "专注黑板"}</span>
+        </button>}
+        {onToggleBoardExpanded && <button type="button" className="blackboard__download blackboard__focus"
+          aria-pressed={boardExpanded} onClick={onToggleBoardExpanded} aria-label={boardExpanded ? "退出放大" : "放大板书"}
+          title={boardExpanded ? "退出放大（Esc）" : "放大板书，隐藏页面导航和课堂大标题"}>
+          {boardExpanded ? <Minimize2 size={15} aria-hidden="true" /> : <Maximize2 size={15} aria-hidden="true" />}
+          <span>{boardExpanded ? "退出放大" : "放大板书"}</span>
         </button>}
         <button type="button" className="blackboard__download" onClick={() => downloadBoard(pages)} disabled={!pages.some(page => page.blocks.length)} aria-label="导出笔记" title="导出全部板书为 Markdown">
           <Download size={15} strokeWidth={1.7} aria-hidden="true" /><span>导出笔记</span>

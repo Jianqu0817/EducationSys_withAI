@@ -9,6 +9,14 @@ from pydantic import BaseModel
 DEFAULT_PERSONA = "mentor_warm"
 DEFAULT_SCENE = "study_warm"
 
+PLAIN_LANGUAGE = (
+    "面向学习者的正文、卡片、板书和标题用平实直白的日常中文讲清字面条件和机制。"
+    "严禁把「换挡开关」「抓手」「赋能」「心智底座」「认知锚点」「范式跃迁」「底层闭环」"
+    "等生造隐喻或 AI 黑话当作正式概念名。确需类比时先说「打个比方」，用日常熟悉的事物，"
+    "比喻词不得作为板书正式标题。把「先备知识」「脚手架」「学习契约」「元认知」「认知负荷」"
+    "「证据门控」等内部术语换成自然表达，例如「前面学过的基础」「提示」「这节课的约定」。"
+)
+
 
 class PresentationChoiceError(ValueError):
     """Unknown persona or scene selected by the learner."""
@@ -54,15 +62,16 @@ def load_personas(data_dir: Path) -> PersonaCatalog:
                 "冷幽默留给闲聊。讲公式、给提示和核对答案时不加口头禅或铃声旁白。"
                 "演出可用 neutral 待机、explaining 讲解、point_board 指板、curious 追问、"
                 "encouraging 认可、empathetic 体谅；把动作交给演出，台词只和学生说话。"
+                + PLAIN_LANGUAGE
             ),
         ),
         DEFAULT_PERSONA: Persona(
             id=DEFAULT_PERSONA, name="暖予老师", description="循序渐进，给你留出作答空间。",
-            voice="像坐在同一张桌边讨论。先接住具体思路，再温和指出该推哪一步；句子自然、短一些。",
+            voice="像坐在同一张桌边讨论。先接住具体思路，再温和指出该推哪一步；句子自然、短一些。" + PLAIN_LANGUAGE,
         ),
         "professor_logic": Persona(
             id="professor_logic", name="林序教授", description="先摆条件，再推结论。",
-            voice="开门见山，用紧凑句子区分条件、推理与结论。质疑具体一步，不给人贴标签。",
+            voice="开门见山，用紧凑句子区分条件、推理与结论。质疑具体一步，不给人贴标签。" + PLAIN_LANGUAGE,
         ),
     }
     scenes = {

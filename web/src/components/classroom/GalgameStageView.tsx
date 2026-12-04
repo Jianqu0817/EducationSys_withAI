@@ -19,6 +19,8 @@ type GalgameStageViewProps = {
   personaId: string;
   teacher: string;
   modalOpen: boolean;
+  boardExpanded: boolean;
+  onToggleBoardExpanded: () => void;
   isDemo: boolean;
   onLog: () => void;
   onReplay: () => void;
@@ -42,7 +44,7 @@ const sceneImages: Record<string, string> = {
 
 export function GalgameStageView({
   title, subtitle, context, welcome, sceneId, sceneName, status, personaId, teacher,
-  modalOpen, isDemo, onLog, onReplay, voiceOn, voiceBusy, voiceRead, voiceFailed, onVoice, onSubmitConceptMap, conceptSubmitBusy,
+  modalOpen, boardExpanded, onToggleBoardExpanded, isDemo, onLog, onReplay, voiceOn, voiceBusy, voiceRead, voiceFailed, onVoice, onSubmitConceptMap, conceptSubmitBusy,
   composer, exercise, practiceAction, notice,
 }: GalgameStageViewProps) {
   const titleId = useId();
@@ -51,16 +53,31 @@ export function GalgameStageView({
   const [openExercise, setOpenExercise] = useState<string>();
   const exerciseOpen = !!exercise && openExercise === exercise.id;
   const stageRef = useRef<HTMLElement>(null);
+  const dockRef = useRef<HTMLDivElement>(null);
   const [narrow, setNarrow] = useState(false);
   const [boardFocus, setBoardFocus] = useState<boolean>();
   useLayoutEffect(() => {
+    if (boardExpanded) return;
     const stage = stageRef.current!;
     const resize = () => setNarrow(stage.clientWidth < 680);
     resize();
     const observer = new ResizeObserver(resize);
     observer.observe(stage);
     return () => observer.disconnect();
-  }, []);
+  }, [boardExpanded]);
+  useLayoutEffect(() => {
+    const stage = stageRef.current;
+    const ledge = dockRef.current?.parentElement;
+    if (!stage || !ledge) return;
+    const resize = () => stage.style.setProperty("--stage-dock-height", ledge.offsetHeight + "px");
+    resize();
+    const observer = new ResizeObserver(resize);
+    observer.observe(ledge);
+    return () => {
+      observer.disconnect();
+      stage.style.removeProperty("--stage-dock-height");
+    };
+  }, [!!welcome]);
   const focused = !welcome && (boardFocus ?? narrow);
   const presentation = welcome ? "welcome" : focused ? "board" : "standing";
   const board = useClassroomStore(state => state.stage.board);
@@ -69,7 +86,7 @@ export function GalgameStageView({
   const background = sceneImages[sceneId];
   const pointing = Boolean(pointer) || emotion === "point_board" || ["point", "pointing", "point_board"].includes(pose);
 
-  const dock = !welcome && <div className="galgame-stage__dock">
+  const dock = !welcome && <div className="galgame-stage__dock" ref={dockRef}>
     {notice && <div className="galgame-stage__notice">{notice}</div>}
     <GalgameDialogBox teacher={teacher} pointing={pointing} modalOpen={modalOpen || exerciseOpen}
       portrait={focused && personaId ? <AvatarRenderer compact personaId={personaId} /> : undefined}
@@ -92,7 +109,8 @@ export function GalgameStageView({
     </div>}
   </div>;
 
-  return <section ref={stageRef} aria-labelledby={titleId} className="galgame-stage"
+  return <section ref={stageRef} aria-labelledby={boardExpanded ? undefined : titleId} aria-label={boardExpanded ? title : undefined}
+    className="galgame-stage" data-board-expanded={boardExpanded}
     data-setting={background ? "illustrated" : "clean"} data-cast={!!personaId} data-presentation={presentation}>
     {background && <div className="galgame-stage__backdrop" aria-hidden="true" style={{ backgroundImage: `url("${background}")` }} />}
     <div className="galgame-stage__frame">
@@ -114,6 +132,8 @@ export function GalgameStageView({
             onPageChange={selectPage} onSubmitConceptMap={onSubmitConceptMap}
             conceptSubmitBusy={conceptSubmitBusy} variant={background ? "chalk" : "paper"}
             boardFocus={focused} onToggleBoardFocus={personaId ? () => setBoardFocus(!focused) : undefined}
+            boardExpanded={boardExpanded} onToggleBoardExpanded={onToggleBoardExpanded}
+            compactTitle={boardExpanded ? title : undefined}
             dock={dock} />}
         </div>
         {personaId && !focused && <div className="galgame-stage__cast">

@@ -1,15 +1,16 @@
 import { useEffect, useState } from 'react'
 import { BrainCircuit, BookCheck, GitFork, Layers3, List, Pencil, Pin, PinOff, Trash2, UserRound } from 'lucide-react'
 import { KnowledgeGraphCanvas } from './KnowledgeGraphCanvas'
+import { submitTextarea } from '../app/shortcuts'
 import { deleteInsight, demoMemory, formatReviewDate, getMemory, insightLabels, masteryLabels, updateInsight } from './memory'
 import type { Insight, LearnerMemory } from './memory'
 import './dashboard.css'
 
 const layers = [
-  { id: 'profile', level: 'L1', title: '学习画像', description: '目标与偏好', icon: UserRound },
-  { id: 'knowledge', level: 'L2', title: '知识状态', description: '掌握度与证据', icon: BookCheck },
-  { id: 'graph', level: 'L3', title: '命题与推理', description: '跨课知识关联', icon: GitFork },
-  { id: 'insights', level: 'L4', title: '学习洞察', description: '查看和修正 AI 的理解', icon: BrainCircuit },
+  { id: 'profile', title: '学习画像', description: '目标与偏好', icon: UserRound },
+  { id: 'knowledge', title: '知识掌握', description: '掌握进度与依据', icon: BookCheck },
+  { id: 'graph', title: '知识关联', description: '跨课知识点与推理', icon: GitFork },
+  { id: 'insights', title: '学习习惯', description: '查看和修正 AI 对你的了解', icon: BrainCircuit },
 ] as const
 
 type Layer = typeof layers[number]['id']
@@ -223,10 +224,12 @@ function InsightView({ insights, learnerId, isDemo, onUpdate }: {
                   void change(insight, { summary: draft.trim() })
                 }}>
                   <label className="study-field"><span>洞察内容</span>
-                    <textarea rows={3} autoFocus value={draft} onChange={event => setDraft(event.target.value)} disabled={pending} />
+                    <textarea rows={3} autoFocus value={draft} onChange={event => setDraft(event.target.value)} disabled={pending}
+                      onKeyDown={event => submitTextarea(event, !pending && !!draft.trim() && draft.trim() !== insight.summary)} />
                   </label>
                   <div className="study-inline">
-                    <button className="study-btn study-primary" disabled={pending || !draft.trim() || draft.trim() === insight.summary}>保存</button>
+                    <button className="study-btn study-primary" title="保存（Ctrl+Enter）"
+                      disabled={pending || !draft.trim() || draft.trim() === insight.summary}>保存</button>
                     <button className="study-btn" type="button" disabled={pending} onClick={() => setEditingId(null)}>取消</button>
                   </div>
                 </form>
@@ -291,15 +294,15 @@ export function MemoryCenter({ learnerId, isDemo, onOpenSession }: {
       ) : !memory ? <p className="study-empty" role="status">正在加载学习记忆…</p> : (
         <>
           <div className="study-layers" role="group" aria-label="记忆层级">
-            {layers.map(({ id, level, title, description, icon: Icon }) => (
+            {layers.map(({ id, title, description, icon: Icon }) => (
               <button key={id} type="button" aria-pressed={layer === id} aria-controls="memory-layer" onClick={() => setLayer(id)}>
-                <span className="study-layer-marker"><Icon aria-hidden="true" />{level}</span>
+                <span className="study-layer-marker"><Icon aria-hidden="true" /></span>
                 <strong>{title}</strong><small>{description}</small>
               </button>
             ))}
           </div>
           <section className="study-panel" id="memory-layer" aria-labelledby="memory-layer-title">
-            <header className="study-panel-header"><h2 id="memory-layer-title">{active.title}</h2><span className="study-tag">{active.level}</span></header>
+            <header className="study-panel-header"><h2 id="memory-layer-title">{active.title}</h2></header>
             <div className="study-panel-content">
               {layer === 'profile' && <ProfileView profile={memory.profile} />}
               {layer === 'knowledge' && <KnowledgeView memory={memory} />}

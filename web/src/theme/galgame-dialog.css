@@ -51,6 +51,7 @@
 
 .galgame-dialog__body { min-width: 0; }
 .galgame-dialog__line {
+  position: relative;
   display: grid;
   width: 100%;
   text-align: start;
@@ -62,14 +63,49 @@
   overflow-y: auto;
   overscroll-behavior: contain;
   scrollbar-gutter: stable;
+  cursor: pointer;
 }
 
-.galgame-dialog__line > span {
+.galgame-dialog__line > :is(.galgame-dialog__reserve, .galgame-dialog__speech) {
   grid-area: 1 / 1;
   min-width: 0;
 }
 
+.galgame-dialog__line-action {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+.galgame-dialog__line:has(.galgame-dialog__line-action:focus-visible) {
+  outline: var(--line-thin) solid var(--color-focus);
+  outline-offset: var(--line-thin);
+}
 .galgame-dialog__reserve { visibility: hidden; }
+.galgame-dialog__speech { overflow-x: auto; }
+.galgame-dialog :is(.galgame-dialog__line, .galgame-dialog__transcript) .katex-display > .katex {
+  min-width: 100%;
+  width: max-content;
+}
+
+.galgame-dialog__transcript {
+  grid-column: 1 / -1;
+  grid-row: 1;
+  block-size: min(50dvh, 26rem);
+  min-width: 0;
+  overflow: auto;
+  overflow-anchor: none;
+  overscroll-behavior: contain;
+  scrollbar-gutter: stable;
+  padding: var(--space-2);
+  border-block-end: var(--line-thin) solid var(--dock-line);
+}
+.galgame-dialog__transcript .log-entry {
+  background: var(--dock-highlight);
+  border-color: var(--dock-line);
+  color: var(--dock-ink);
+  min-width: 0;
+}
+.galgame-dialog__transcript :is(.log-entry header, .log-entry small, .empty) { color: var(--dock-muted); }
 .galgame-dialog__accessible {
   position: absolute;
   clip-path: inset(50%);
@@ -140,8 +176,8 @@
     grid-template-columns: minmax(0, 1fr) auto;
     gap: var(--space-1);
   }
-  .galgame-dialog__body { grid-area: 2 / 1 / span 1 / -1; }
-  .galgame-dialog__controls { grid-area: 1 / 2; }
+  .galgame-dialog:not(:has(.galgame-dialog__transcript)) .galgame-dialog__body { grid-area: 2 / 1 / span 1 / -1; }
+  .galgame-dialog:not(:has(.galgame-dialog__transcript)) .galgame-dialog__controls { grid-area: 1 / 2; }
   .galgame-dialog__tools { gap: 0; }
   .galgame-dialog__controls button { min-width: var(--space-6); }
   .galgame-dialog__speaker { max-inline-size: 7ch; }

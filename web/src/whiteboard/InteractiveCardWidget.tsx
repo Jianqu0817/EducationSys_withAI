@@ -1,18 +1,14 @@
 import { useId, useState } from "react";
 import type { Card } from "../app/protocol";
+import { cardLabels } from "../app/classroomLabels";
+import { submitTextarea } from "../app/shortcuts";
+import { MarkdownText } from "../components/MarkdownText";
 import "./interactive-card.css";
 
 export type InteractiveCardWidgetProps = {
   card: Card;
   disabled?: boolean;
   onRespond?: ((answerText: string) => void) | ((answerText: string) => boolean | Promise<boolean>);
-};
-
-const cardLabels: Record<string, string> = {
-  comprehension_check: "理解检查",
-  hint_ladder: "渐进提示",
-  practice_task: "课堂练习",
-  teach_back: "复述验收",
 };
 
 const hintLevels = ["暂未提示", "追问", "提示", "分步引导", "讲解后复述"];
@@ -70,7 +66,7 @@ function CardContent({ card, disabled, onRespond }: InteractiveCardWidgetProps) 
   return <article className="board-card" aria-labelledby={headingId}>
     <div className="board-card__kind">{cardLabels[card.card_kind ?? ""] ?? "课堂互动"}</div>
     <h3 id={headingId}>{card.title}</h3>
-    <p className="board-card__prompt">{card.prompt}</p>
+    <div className="board-card__prompt classroom-rich-text"><MarkdownText source={card.prompt} /></div>
     {isHintLadder && <>
       <p className="board-card__hint">当前提示阶段：{hintLevels[hintLevel]}</p>
       {onRespond && <div className="board-card__steps" role="group" aria-label="向老师请求提示">
@@ -89,18 +85,19 @@ function CardContent({ card, disabled, onRespond }: InteractiveCardWidgetProps) 
         {options.map((option, index) =>
           <label key={index} className="board-card__choice">
             <input type="radio" name={answerId} checked={selected === index} onChange={() => { setSelected(index); setDraft(""); }} />
-            <span>{option}</span>
+            <span className="classroom-rich-text"><MarkdownText inline source={option} /></span>
           </label>)}
       </fieldset> : null}
       {(isHintLadder || !options.length) && <div className="board-card__write">
         <label htmlFor={answerId}>你的回答</label>
         <textarea id={answerId} rows={2} disabled={unavailable} value={draft}
           placeholder={card.card_kind === "teach_back" ? "用自己的话讲一遍…" : "写下你的答案…"}
+          onKeyDown={event => submitTextarea(event, !unavailable && !!response && response !== answer)}
           onChange={event => { setSelected(null); setDraft(event.target.value); }} />
       </div>}
       <div className="board-card__actions">
         {answer && <p role="status">你的回答：{answer}</p>}
-        <button type="submit" disabled={unavailable || !response || response === answer}>
+        <button type="submit" title="提交（Ctrl+Enter）" disabled={unavailable || !response || response === answer}>
           {onRespond ? "提交" : "记录答案"}
         </button>
       </div>
