@@ -2,6 +2,10 @@ import assert from 'node:assert/strict'
 import {test} from 'node:test'
 import {isSubmitShortcut, submitTextarea} from '../src/app/shortcuts.ts'
 import {mathTypewriterUnits, normalizeMathDelimiters} from '../src/components/markdownMath.ts'
+import {
+  DIALOG_MIN_HEIGHT, DIALOG_SIZE_STORAGE_KEY, clampDialogRatio, dialogHeightForRatio, dialogRatioForHeight,
+  dialogScalesForRatio, maxDialogHeight, parseDialogRatio, stepDialogRatio,
+} from '../src/components/classroom/dialogResize.ts'
 
 const raw = String.raw
 
@@ -74,4 +78,45 @@ test('IME, disabled forms, and held keys never submit', () => {
   assert.equal(prevented, 2)
   submitTextarea(key({}), true)
   assert.equal(submits, 1)
+})
+
+test('dialog height and font scales map linearly within the configured limits', () => {
+  assert.equal(DIALOG_MIN_HEIGHT, 40)
+  assert.equal(dialogHeightForRatio(0, 900), 40)
+  assert.equal(maxDialogHeight(667), 200)
+  assert.equal(maxDialogHeight(720), 216)
+  assert.equal(maxDialogHeight(1080), 220)
+  assert.equal(dialogHeightForRatio(1, 667), 200)
+  assert.equal(dialogHeightForRatio(0.5, 1080), 130)
+  assert.equal(dialogRatioForHeight(130, 1080), 0.5)
+  assert.deepEqual(dialogScalesForRatio(0), {bodyScale: 1, metaScale: 1})
+  assert.deepEqual(dialogScalesForRatio(0.5), {bodyScale: 1.375, metaScale: 1.15})
+  assert.deepEqual(dialogScalesForRatio(1), {bodyScale: 1.75, metaScale: 1.3})
+})
+
+test('dialog drag values clamp at both limits and stay finite in very short windows', () => {
+  assert.equal(clampDialogRatio(-2), 0)
+  assert.equal(clampDialogRatio(2), 1)
+  assert.equal(clampDialogRatio(NaN), 0)
+  assert.equal(dialogRatioForHeight(20, 900), 0)
+  assert.equal(dialogRatioForHeight(500, 900), 1)
+  assert.equal(maxDialogHeight(100), 40)
+  assert.equal(dialogHeightForRatio(1, 100), 40)
+  assert.equal(dialogRatioForHeight(40, 100), 0)
+})
+
+test('dialog keyboard steps move by ten percentage points and stop at either end', () => {
+  assert.equal(stepDialogRatio(0.2, 1), 0.3)
+  assert.equal(stepDialogRatio(0.2, -1), 0.1)
+  assert.equal(stepDialogRatio(0.05, -1), 0)
+  assert.equal(stepDialogRatio(0.95, 1), 1)
+})
+
+test('dialog size restores a valid numeric ratio and rejects corrupt stored values', () => {
+  assert.equal(DIALOG_SIZE_STORAGE_KEY, 'lh.stage.dialogSize')
+  assert.equal(parseDialogRatio('0.65'), 0.65)
+  assert.equal(parseDialogRatio('1'), 1)
+  for (const value of [null, '', '   ', 'oops', 'NaN', 'null', '[]', '"0.8"', '1.01', '-0.01', '1e1000']) {
+    assert.equal(parseDialogRatio(value), 0)
+  }
 })

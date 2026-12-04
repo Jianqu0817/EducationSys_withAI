@@ -1,10 +1,13 @@
-import { createContext, useContext, useEffect, useId, useLayoutEffect, useMemo, useRef, useState, type ReactNode } from "react";
+import { createContext, useContext, useEffect, useId, useLayoutEffect, useMemo, useRef, useState,
+  type CSSProperties, type PointerEvent, type ReactNode } from "react";
 import { ArrowRight, ChevronDown, ChevronUp, Lightbulb, MessageSquareText, Pause, Play, Volume2, VolumeX } from "lucide-react";
 import { useClassroomStore } from "../../app/classroomStore";
 import type { ToolStatus } from "../../app/protocol";
 import { MarkdownText } from "../MarkdownText";
 import { mathTypewriterUnits } from "../markdownMath";
 import { Transcript } from "./Transcript";
+import { DIALOG_SIZE_STORAGE_KEY, dialogHeightForRatio, dialogRatioForHeight, dialogScalesForRatio,
+  parseDialogRatio, stepDialogRatio } from "./dialogResize";
 import "../../theme/galgame-dialog.css";
 
 const emotions: Record<string, string> = {
@@ -61,6 +64,23 @@ export function GalgameDialogBox({ teacher, portrait, pointing, modalOpen, onLog
   voiceOn, voiceBusy, voiceRead, voiceFailed, onVoice, onContinue, onMoreExample, toolStatus }: GalgameDialogProps) {
   const { beats, at, stage, next, settle, auto, skip, toggleAuto, running, log } = useClassroomStore();
   const [expanded, setExpanded] = useState(false);
+  const [sizeRatio, setSizeRatio] = useState(() => {
+    try {
+      return parseDialogRatio(window.localStorage.getItem(DIALOG_SIZE_STORAGE_KEY));
+    } catch {
+      return 0;
+    }
+  });
+  const [viewportHeight, setViewportHeight] = useState(() => window.innerHeight);
+  const [resizing, setResizing] = useState(false);
+  const dragStart = useRef<{ pointerId: number; y: number; height: number } | null>(null);
+  const dialogHeight = dialogHeightForRatio(sizeRatio, viewportHeight);
+  const { bodyScale, metaScale } = dialogScalesForRatio(sizeRatio);
+  const dialogStyle = {
+    "--dialog-min-height": dialogHeight + "px",
+    "--dialog-body-scale": bodyScale,
+    "--dialog-meta-scale": metaScale,
+  } as CSSProperties;
   const transcriptId = useId();
   const scroller = useRef<HTMLDivElement>(null);
   const entries = useRef<HTMLDivElement>(null);
@@ -85,6 +105,37 @@ export function GalgameDialogBox({ teacher, portrait, pointing, modalOpen, onLog
   const speaker = teacherSpeaking ? teacher : isDemo ? "示范学生" : "你";
   const { emotion, pose } = stage.directive;
   const teacherEmotion = pointing ? emotions.point_board : (emotion === "neutral" ? emotions[pose] : undefined) ?? emotions[emotion] ?? emotions.neutral;
+
+  useEffect(() => {
+    const resize = () => setViewportHeight(window.innerHeight);
+    window.addEventListener("resize", resize);
+    return () => window.removeEventListener("resize", resize);
+  }, []);
+
+  useEffect(() => {
+    try {
+      window.localStorage.setItem(DIALOG_SIZE_STORAGE_KEY, String(sizeRatio));
+    } catch {
+      // The current adjustment remains available when browser storage is disabled.
+    }
+  }, [sizeRatio]);
+
+  const startResize = (event: PointerEvent<HTMLDivElement>) => {
+    if (!event.isPrimary || event.button !== 0 || dragStart.current) return;
+    event.currentTarget.setPointerCapture(event.pointerId);
+    dragStart.current = { pointerId: event.pointerId, y: event.clientY, height: dialogHeight };
+    setResizing(true);
+  };
+  const moveResize = (event: PointerEvent<HTMLDivElement>) => {
+    const start = dragStart.current;
+    if (start?.pointerId !== event.pointerId) return;
+    setSizeRatio(dialogRatioForHeight(start.height + start.y - event.clientY, viewportHeight));
+  };
+  const endResize = (event: PointerEvent<HTMLDivElement>) => {
+    if (dragStart.current?.pointerId !== event.pointerId) return;
+    dragStart.current = null;
+    setResizing(false);
+  };
 
   const advance = () => {
     if (!full) setProgress({ beat, count: units.length });
@@ -118,7 +169,7 @@ export function GalgameDialogBox({ teacher, portrait, pointing, modalOpen, onLog
       if (event.code !== "Space" || event.repeat || event.defaultPrevented) return;
       if (document.querySelector("dialog[open]")) return;
       if (event.target instanceof Element && event.target.closest(
-        "input, textarea, button, select, a, summary, [contenteditable], [role='button'], [role='tab'], [data-board-reading]",
+        "input, textarea, button, select, a, summary, [contenteditable], [role='button'], [role='tab'], [role='slider'], [data-board-reading]",
       )) return;
       const action = keyboardAction.current;
       if (!action) return;
@@ -157,7 +208,22 @@ export function GalgameDialogBox({ teacher, portrait, pointing, modalOpen, onLog
   };
   const transcriptLabel = expanded ? "收起对话框" : "展开对话框";
 
-  return <section className="galgame-dialog" aria-label="课堂对话">
+  return <section className="galgame-dialog" aria-label="课堂对话" style={dialogStyle} data-resizing={resizing}>
+    <div className="galgame-dialog__resize-handle" role="slider" tabIndex={0} aria-orientation="vertical"
+      aria-label="调整讲课框大小与字体" aria-valuemin={0} aria-valuemax={100} aria-valuenow={Math.round(sizeRatio * 100)}
+      title="上下拖拽调整讲课框与字体大小（双击恢复默认）"
+      onPointerDown={startResize} onPointerMove={moveResize} onPointerUp={endResize}
+      onPointerCancel={endResize} onLostPointerCapture={endResize}
+      onDoubleClick={() => setSizeRatio(0)} onKeyDown={event => {
+        switch (event.key) {
+          case "ArrowUp": setSizeRatio(ratio => stepDialogRatio(ratio, 1)); break;
+          case "ArrowDown": setSizeRatio(ratio => stepDialogRatio(ratio, -1)); break;
+          case "Home": setSizeRatio(0); break;
+          case "End": setSizeRatio(1); break;
+          default: return;
+        }
+        event.preventDefault();
+      }} />
     {expanded && <div id={transcriptId} ref={scroller} tabIndex={0} role="region" aria-label="完整课堂对话"
       className="galgame-dialog__transcript" onScroll={event => {
         const panel = event.currentTarget;
