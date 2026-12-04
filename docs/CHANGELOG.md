@@ -1,5 +1,27 @@
 # Learning Harness 变更日志
 
+## [0.3.2] · 2026-12-04 · 通识概览教学契约优化、模型模式切换与对话交互修复
+
+**版本范围：** `feat/p2-harness-core-foundation`（在 `v0.3.1` 基础上优化通识概览教学流程、新增课堂模型模式切换、加固评估器与历史压缩链路并打磨沉浸对话滚动体验）。
+
+### 核心新增与改进
+
+- **通识概览（`overview`）契约与执教体验优化**（[designer.md](../skills/designer.md)、[teacher.md](../skills/teacher.md)、[designer.py](../src/agents/designer.py)、[teacher.py](../src/agents/teacher.py)、[projection.py](../src/harness/projection.py)、[fake_provider.py](../src/harness/providers/fake_provider.py)）：
+  - 明确区分 `overview / apply / mastery` 执教策略：通识概览以讲完约定要点与工作样例为退出条件，不设强制先备摸底、到期复习必答热身或必答推进门槛（复习、练习与复述均可选，推进讲解不授予掌握）；
+  - 教师主循环先接住当下学习请求（讲解 / 练习 / 检验）再按需选招与检验，避免将连贯讲解或继续听讲机械打断为必做测验。
+- **独立评估器 Schema 对齐与历史压缩恢复加固**（[assessor.py](../src/agents/assessor.py)、[projection.py](../src/harness/projection.py)）：
+  - 评估器向系统提示词注入精简后的 `AssessmentReport` JSON Schema 约束输出结构，无活动改课指令时由受信任输入规范化 `previous_directive_*` 字段；
+  - 修复历史消息压缩切分点可能拆断 `assistant(tool_calls)` 与后续 `tool` 结果组的问题，确保工具调用与返回精准对齐并兼容旧压缩标记。
+- **课堂模型模式显式切换与状态横幅**（[app.py](../src/api/app.py)、[SettingsDialog.tsx](../web/src/dashboard/SettingsDialog.tsx)、[App.tsx](../web/src/app/App.tsx)）：
+  - 设置中心「模型与接口」新增「模拟模型 / 真实模型」显式切换并原子持久化至 `.env`；切真实模型前校验全槽位模型及 API Key 配置，生成回复期间阻止切换（返回 `409`）；
+  - 非演示课堂处于模拟模型模式时显示顶部状态横幅及「模型设置」快捷跳转按钮。
+- **沉浸对话滚动与完整对话抽屉自动贴底**（[GalgameDialogBox.tsx](../web/src/components/classroom/GalgameDialogBox.tsx)、[galgame-dialog.css](../web/src/theme/galgame-dialog.css)、[RightDrawer.tsx](../web/src/components/classroom/RightDrawer.tsx)）：
+  - 解除沉浸对话框 2 行截断改为可滚动容器（切换节拍重置滚动状态）；
+  - 完整对话抽屉新增 `ResizeObserver` 自动贴底跟随，用户手动上滚回看历史时自动暂停跟随。
+- **验证基线**：后端 `uv run pytest -q` **153/153 通过**；前端 `npm --prefix web run typecheck` **0 错误**、`npm --prefix web test` **6/6 通过**、`vite build` 生产构建与 Windows 单文件打包通过。
+
+---
+
 ## [0.3.1] · 2026-12-03 · 教学 Skill 学术准则升级与沉浸课堂舞台体验打磨
 
 **版本范围：** `feat/p2-harness-core-foundation`（在 `v0.3.0` 基础上升级 4 份教学 Skill 并打磨 Galgame 沉浸舞台与板书布局）。

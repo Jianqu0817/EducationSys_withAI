@@ -157,7 +157,10 @@ class DesignerAgent:
         preference = practice_preference or learner.profile.practice_preference
         if practice_preference is None and preference == "none" and target_depth != "overview":
             preference = "dual_track"
+        overview = target_depth == "overview"
         agreed_contract = LearningContract(target_depth=target_depth, practice_preference=preference)
+        if overview:
+            agreed_contract.verification_rule = "讲完本课约定要点即可；复习、答题和复述均可选，不作为进度门槛。"
         lesson_index = 1
         next_milestone = None
         if course_plan is not None:
@@ -206,7 +209,16 @@ class DesignerAgent:
                 "保留已验证的起点。若给出有效教学指令，读取 action、trigger_condition、acceptance_check "
                 "和 target_role：教研指令落实为环节目标或退出条件；执教指令保留当场触发与检验，由老师执行。"
                 "输出 1–2 条 adaptation_diff，用自然中文说明本节哪个环节相较上一节有何变化及原因，"
-                "不用‘优化结构’之类的空话。到期概念将由系统统一放入开场提取复习，不重复安排一轮暖场。"
+                "不用‘优化结构’之类的空话。"
+            )
+            if not overview:
+                instructions += "到期概念将由系统统一放入开场提取复习，不重复安排一轮暖场。"
+        if overview:
+            instructions += (
+                "\n\n## 通识概览契约\n"
+                "安排讲解阶段。每个退出条件写教师具体讲明或演示什么；不用学员作答、复述或先备摸底来解锁进度。"
+                "到期概念可自然带入讲解，不单独安排必答热身。上课改课指令若要求检验，只能提供可选练习。"
+                f"学习契约的 verification_rule：{agreed_contract.verification_rule}"
             )
         messages = [ProviderMessage(role="system", content=instructions), ProviderMessage(role="user", content=prompt)]
         if intake_brief:
@@ -284,7 +296,7 @@ class DesignerAgent:
                 if not isinstance(raw, dict) or not raw.get("stages"):
                     raise ValueError("蓝图须包含至少一个课程阶段（stages）。")
                 contract = raw.get("contract")
-                if intake_brief and (
+                if intake_brief and not overview and (
                     not isinstance(contract, dict)
                     or not isinstance(contract.get("verification_rule"), str)
                     or not contract["verification_rule"].strip()
@@ -303,6 +315,8 @@ class DesignerAgent:
                 if isinstance(contract, dict):
                     contract["target_depth"] = target_depth
                     contract["practice_preference"] = preference
+                    if overview:
+                        contract["verification_rule"] = agreed_contract.verification_rule
                 else:
                     raw["contract"] = agreed_contract.model_dump()
                 if not is_followup:
@@ -341,6 +355,15 @@ class DesignerAgent:
                 plan_id=plan_id,
                 stages=[
                     StageSpec(
+                        stage_id="stage_overview",
+                        title="核心概念与工作样例",
+                        objective=f"讲清 {topic} 的核心概念、作用与一个使用情境。",
+                        target_concepts=[f"{topic[:24]}_core"],
+                        bound_card_ids=["MS_072", "MS_071"],
+                        exit_criteria="讲清核心概念与适用边界，并演示一个具体例子。",
+                    ),
+                ] if overview else [
+                    StageSpec(
                         stage_id="stage_probe",
                         title="先备摸底与问题定位",
                         objective=f"诊断学习者对 {topic} 的起点与核心误区。",
@@ -360,7 +383,7 @@ class DesignerAgent:
                     ),
                 ],
             )
-        if due_reviews:
+        if due_reviews and not overview:
             review_names = "、".join(review.concept_name for review in due_reviews)
             warmup = StageSpec(
                 stage_id="stage_warmup",

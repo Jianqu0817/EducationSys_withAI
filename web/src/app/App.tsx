@@ -458,10 +458,14 @@ export default function App() {
     setModal(null)
     window.requestAnimationFrame(() => lessonOptionsTrigger.current?.focus())
   }
-  const alert = notice && <div className="inline-alert" role="alert">{notice}
+  const fakeWarning = !demo && settings.fake_provider && <div className="inline-alert" role="alert">
+    <span><strong>当前为模拟模型</strong>：只播放固定的注意力示例，不能解答你的自定义问题。请在模型设置中选择真实模型并保存。</span>
+    <button className="button" onClick={() => {setSettingsTab('models'); setModal('settings')}}>模型设置</button>
+  </div>
+  const alert = (fakeWarning || notice) && <>{fakeWarning}{notice && <div className="inline-alert" role="alert">{notice}
     {liveId && /连接|断开|接续/.test(warning || room.error) && <button className="button" onClick={() => {setWarning(''); setConnectVersion(value => value + 1)}}>重新连接</button>}
     {sound.error && notice === sound.error && <button className="button" onClick={showAudioSettings}>语音设置</button>}
-  </div>
+  </div>}</>
 
   const welcome = !active && <ClassroomStart onSetup={openSetup} onDemo={watchDemo}
     onResume={session => enterCourse(session.session_id, session.kind)}/>
@@ -545,6 +549,7 @@ export default function App() {
           lessonControls={<>{adjustments}{controls}</>} onStage={() => selectLayout('stage')} onSource={() => setDrawer('source')} card={card}>
           {alert}{prompt}
         </StudioView>}
+      {view !== 'classroom' && fakeWarning}
       {view !== 'classroom' && warning && <p role="alert" className="inline-alert">{warning}</p>}
       {drawer && <RightDrawer tab={drawer} onTab={tab=>{
         if (tab === 'report' && liveId && !practice) {setDrawer(null); setModal('summary')} else setDrawer(tab)

@@ -1,4 +1,4 @@
-import {useEffect, useRef, useState, type FormEvent} from 'react'
+import {useEffect, useLayoutEffect, useRef, useState, type FormEvent} from 'react'
 import {BookOpen, ClipboardList, History, MessageSquareText, Send, X} from 'lucide-react'
 import {readSSE, request, type SourceDoc} from '../../app/connection'
 import type {Source} from '../../app/protocol'
@@ -171,6 +171,8 @@ export function RightDrawer({tab, onTab, onClose, teacher, isDemo, sessionId, do
 }) {
   const title = {source:'原文资料', log:'完整对话', side:'侧边追问', report:'课后评估'}[tab]
   const panel = useRef<HTMLElement>(null)
+  const content = useRef<HTMLDivElement>(null)
+  const transcript = useRef<HTMLDivElement>(null)
   const [reference, setReference] = useState<RegionReference & {sessionId?: string}>()
   const regionReference = reference && reference.sessionId === sessionId && reference.region.quoteLabel === quote ? reference : undefined
   function setQuote(text: string) {
@@ -183,6 +185,25 @@ export function RightDrawer({tab, onTab, onClose, teacher, isDemo, sessionId, do
     return () => { if (priorFocus instanceof HTMLElement && document.contains(priorFocus)) priorFocus.focus() }
   }, [])
 
+  useLayoutEffect(() => {
+    const scroller = content.current
+    const entries = transcript.current
+    if (tab !== 'log' || !scroller || !entries) return
+    let following = true
+    const follow = () => { if (following) scroller.scrollTop = scroller.scrollHeight }
+    const onScroll = () => {
+      following = scroller.scrollHeight - scroller.scrollTop - scroller.clientHeight < 72
+    }
+    follow()
+    scroller.addEventListener('scroll', onScroll)
+    const observer = new ResizeObserver(follow)
+    observer.observe(entries)
+    return () => {
+      observer.disconnect()
+      scroller.removeEventListener('scroll', onScroll)
+    }
+  }, [tab, sessionId, isDemo])
+
   return <aside ref={panel} tabIndex={-1} className="right-drawer" id="classroom-drawer" aria-label="课堂抽屉">
     <header className="drawer-header"><h2>课堂资料</h2>
       <button className="icon-btn" aria-label="关闭课堂抽屉" title="关闭" onClick={onClose}><X/></button></header>
@@ -190,7 +211,7 @@ export function RightDrawer({tab, onTab, onClose, teacher, isDemo, sessionId, do
       {tabs.map(({id, label, icon:Icon}) => <button key={id} className="button" aria-pressed={tab === id}
         onClick={() => onTab(id)}><Icon/>{label}</button>)}
     </nav>
-    <div className="drawer-content">
+    <div className="drawer-content" ref={content}>
       <h3 className="drawer-section-title">{title}</h3>
       <div hidden={tab !== 'source'}>
         <SourceReader key={sessionId ?? ''} current={current} sources={sources} docs={docs} visible={tab === 'source'}
@@ -201,7 +222,7 @@ export function RightDrawer({tab, onTab, onClose, teacher, isDemo, sessionId, do
             onTab('side')
           }}/>
       </div>
-      {tab === 'log' && <Transcript teacher={teacher} isDemo={isDemo}/>}
+      {tab === 'log' && <div ref={transcript}><Transcript teacher={teacher} isDemo={isDemo}/></div>}
       <div hidden={tab !== 'side'}>
         <SideQuestion key={(sessionId ?? '') + isDemo} sessionId={sessionId} isDemo={isDemo} quote={quote}
           regionReference={regionReference} onClearQuote={() => setQuote('')}/>

@@ -64,6 +64,43 @@ def test_course_plans_and_negotiated_practice_preference(tmp_path: Path) -> None
         assert len(runtime.sqlite_store.list_sessions()) == 2
 
 
+async def test_overview_progresses_without_a_quiz_and_keeps_due_review_optional(tmp_path: Path) -> None:
+    runtime = _runtime(tmp_path)
+    session, blueprint = await runtime.create_session(
+        topic="注意力机制", learner_id="listener", target_depth="overview", practice_preference="none",
+    )
+    assert "均可选" in blueprint.contract.verification_rule
+    assert [stage.stage_id for stage in blueprint.stages] == ["stage_core", "stage_example"]
+
+    await runtime.submit_turn(session.session_id, "只听讲，不做题。")
+    await runtime.wait_for_turn(session.session_id)
+    report = await _assess(runtime, session.session_id, "懂了，继续讲。")
+    current, _ = runtime.get_session(session.session_id)
+    assert current.current_stage_id == "stage_example"
+    assert current.same_class_attempts == 0
+    assert not any(
+        event.payload["card_kind"] in {"comprehension_check", "practice_task", "teach_back"}
+        for event in runtime.jsonl_store.read_events(session.session_id) if event.type == "interaction_card"
+    )
+    assert report.isolated_context_verified
+    assert not any(item.proposed_status == "mastered" for item in report.proposed_mastery_updates)
+
+    store = runtime.sqlite_store
+    _, previous_knowledge = store.apply_gated_mastery_update(
+        session.learner_id,
+        ProposedMasteryUpdate(
+            concept_id="weighted_average", concept_name="加权平均", proposed_status="mastered",
+            evidence_type="independent_solve", evidence_quote="零点七乘十加零点三乘二十，结果是十三。",
+        ),
+        session_id=session.session_id, now=datetime.now(timezone.utc) - timedelta(days=3),
+    )
+    assert previous_knowledge in store.list_due_reviews(session.learner_id, topic=session.topic)
+    next_session, next_blueprint, _ = await runtime.create_next_lesson(session.session_id)
+    assert next_session.current_stage_id == "stage_core"
+    assert not any(stage.stage_id == "stage_warmup" for stage in next_blueprint.stages)
+    assert previous_knowledge in store.list_due_reviews(session.learner_id, topic=session.topic)
+
+
 @pytest.mark.parametrize("memory_recovers", [True, False])
 async def test_next_lesson_requires_memory_without_repeating_fresh_assessment(tmp_path: Path, monkeypatch, memory_recovers) -> None:
     runtime = _runtime(tmp_path)

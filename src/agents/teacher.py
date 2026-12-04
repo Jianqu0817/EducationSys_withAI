@@ -125,11 +125,11 @@ TEACHER_TOOLS: list[ToolDefinition] = [
     ),
     ToolDefinition(
         name="advance_stage",
-        description="Advance the LessonBlueprint state machine to the next stage when exit criteria are satisfied.",
+        description="Advance to the next stage after explaining the overview stage objective or meeting the agreed verification criteria.",
         parameters={
             "type": "object",
             "properties": {
-                "reason": {"type": "string", "description": "Evidence-backed reason exit criteria are met."},
+                "reason": {"type": "string", "description": "What was explained in overview, or what learner performance satisfied the exit criteria."},
             },
             "required": ["reason"],
         },

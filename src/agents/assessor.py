@@ -35,11 +35,12 @@ def _parse_report(text: str, isolated_input: IsolatedAssessorInput) -> Assessmen
     raw["session_id"] = isolated_input.session_id
     raw["blueprint_id"] = isolated_input.blueprint_id
     raw["isolated_context_verified"] = True
-    report = AssessmentReport.model_validate(raw)
     if isolated_input.active_directive is None:
-        if report.previous_directive_passed is not None or report.previous_directive_note:
-            raise ValueError("No active directive: omit previous_directive_passed and previous_directive_note.")
-    elif not report.previous_directive_note.strip():
+        # Applicability comes from trusted input, not the model's placeholder values.
+        raw["previous_directive_passed"] = None
+        raw["previous_directive_note"] = ""
+    report = AssessmentReport.model_validate(raw)
+    if isolated_input.active_directive is not None and not report.previous_directive_note.strip():
         raise ValueError("An active directive requires previous_directive_note with evidence or why it was not assessable.")
     learner_quotes = [turn.content for turn in isolated_input.sanitized_turns if turn.role in ("user", "student")]
     for index, update in enumerate(report.proposed_mastery_updates):
@@ -82,7 +83,17 @@ class AssessorAgent:
         model_name: str,
     ) -> tuple[AssessmentReport, int, int]:
         user_payload = isolated_input.model_dump_json()
-        system_prompt = self._load_skill()
+        schema = AssessmentReport.model_json_schema()
+        for field in ("report_id", "session_id", "blueprint_id", "isolated_context_verified", "created_at"):
+            schema["properties"].pop(field)
+        schema["required"] = [field for field in schema["required"] if field in schema["properties"]]
+        system_prompt = (
+            self._load_skill()
+            + "\n\nFollow the output schema exactly, including enum values and nested object types."
+            " Identity, isolation and timestamp fields are supplied by the runtime; omit them."
+            "\nOutput JSON Schema:\n"
+            + json.dumps(schema, ensure_ascii=False, separators=(",", ":"))
+        )
         error_description = ""
         prompt_tokens = completion_tokens = 0
 
