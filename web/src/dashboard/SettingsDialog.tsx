@@ -5,7 +5,6 @@ import {
   Mic, Moon, Palette, Plug, RotateCcw, SlidersHorizontal, Sun, UserRound, Volume2, X,
 } from 'lucide-react'
 import { Modal } from '../app/dialog'
-import { submitTextarea } from '../app/shortcuts'
 import {
   clearAudioCache, getAudioCacheStats, getHealth, getLearnerProfile, nativeWindow,
   patchLearnerProfile, testLlm, testTts,
@@ -648,7 +647,6 @@ export function SettingsDialog({ settings, isDemo, localServices, learnerId, onS
                   <label className="study-field"><span>称呼</span><input value={draftProfile.display_name}
                     onChange={event => editProfile('display_name', event.target.value)} /></label>
                   <label className="study-field"><span>学科背景</span><textarea rows={3} value={draftProfile.background}
-                    onKeyDown={event => submitTextarea(event, !!changes && !saving && !anyStreaming)}
                     placeholder="例如：学过线性代数，没接触过机器学习" onChange={event => editProfile('background', event.target.value)} /></label>
                 </Group>
                 <Group label="新课堂的默认偏好">
@@ -841,8 +839,7 @@ export function SettingsDialog({ settings, isDemo, localServices, learnerId, onS
           </div>
           <div className="study-inline">
             <button type="button" className="study-btn" disabled={saving || anyStreaming} onClick={close}>取消</button>
-            <button type="submit" className="study-btn study-primary" title="保存设置（Ctrl+Enter）"
-              disabled={!changes || saving || anyStreaming}>{saving ? '正在保存…' : '保存设置'}</button>
+            <button type="submit" className="study-btn study-primary" disabled={!changes || saving || anyStreaming}>{saving ? '正在保存…' : '保存设置'}</button>
           </div>
         </div>
       </footer>

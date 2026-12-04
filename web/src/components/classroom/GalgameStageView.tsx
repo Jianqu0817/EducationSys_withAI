@@ -57,14 +57,13 @@ export function GalgameStageView({
   const [narrow, setNarrow] = useState(false);
   const [boardFocus, setBoardFocus] = useState<boolean>();
   useLayoutEffect(() => {
-    if (boardExpanded) return;
     const stage = stageRef.current!;
     const resize = () => setNarrow(stage.clientWidth < 680);
     resize();
     const observer = new ResizeObserver(resize);
     observer.observe(stage);
     return () => observer.disconnect();
-  }, [boardExpanded]);
+  }, []);
   useLayoutEffect(() => {
     const stage = stageRef.current;
     const ledge = dockRef.current?.parentElement;

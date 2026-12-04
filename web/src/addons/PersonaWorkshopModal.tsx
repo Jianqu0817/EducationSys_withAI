@@ -2,7 +2,6 @@ import { Check, ChevronRight, Copy, FileArchive, ImagePlus, Plus, Trash2, Upload
 import { useEffect, useRef, useState, type FormEvent } from 'react'
 import { request, testTts } from '../app/connection'
 import { Modal } from '../app/dialog'
-import { submitTextarea } from '../app/shortcuts'
 import { audioEngine } from '../multimodal/audioEngine'
 import './persona-workshop.css'
 
@@ -65,8 +64,6 @@ export function PersonaWorkshopModal({ onClose, onCatalogChanged, onUsePersona }
 
   const selected = catalog?.personas.find(persona => persona.id === selectedId) ?? catalog?.personas[0]
   const pictureCount = Object.keys(imageFiles).length
-  const canImport = !operation && (kind === 'live2d' ? !!archivePreview
-    : pictureCount === expressionKeys.length && !!draft.name.trim())
   const displayName = draft.name.trim() || '我的教师'
   const prompt = catalog?.prompt_template
     .replace('{{name}}', () => displayName)
@@ -358,7 +355,6 @@ export function PersonaWorkshopModal({ onClose, onCatalogChanged, onUsePersona }
           <label>一句话简介<input value={draft.description} maxLength={300}
             placeholder={archivePreview?.description || '例如：喜欢从一个小例子讲起'} onChange={event => edit('description', event.target.value)} /></label>
           <label>角色设定<textarea rows={3} value={draft.style} maxLength={2500}
-            onKeyDown={event => submitTextarea(event, canImport)}
             placeholder={archivePreview?.voice.style_prompt || '设定老师的性格、称呼与说话方式'} onChange={event => edit('style', event.target.value)} /></label>
           <div className="persona-workshop__paired">
             <label>口头禅<input value={draft.catchphrase} maxLength={250} placeholder={archivePreview?.voice.catchphrase}
@@ -416,7 +412,6 @@ export function PersonaWorkshopModal({ onClose, onCatalogChanged, onUsePersona }
               <button type="button" onClick={() => { setPictures({}); setNotice('') }}>清空图片</button></div>}
             <div className="persona-workshop__prompt">
               <label>画风和外观（用于生图提示词）<textarea rows={2} value={draft.appearance} maxLength={1200}
-                onKeyDown={event => submitTextarea(event, canImport)}
                 placeholder="例如：短发、灰蓝配色、透明框眼镜、低饱和日系插画" onChange={event => edit('appearance', event.target.value)} /></label>
               <div className="persona-workshop__actions">
                 <button type="button" disabled={!prompt} onClick={() => void copyPrompt()}>
@@ -436,7 +431,8 @@ export function PersonaWorkshopModal({ onClose, onCatalogChanged, onUsePersona }
         </fieldset>
         <footer className="persona-workshop__footer">
           <small>角色与立绘保存在本机。</small>
-          <button type="submit" className="persona-workshop__primary" title="导入角色（Ctrl+Enter）" disabled={!canImport}>
+          <button type="submit" className="persona-workshop__primary" disabled={Boolean(operation) || (kind === 'live2d'
+            ? !archivePreview : pictureCount !== expressionKeys.length || !draft.name.trim())}>
             {operation === 'import' ? '正在导入…' : '导入角色'}
           </button>
         </footer>

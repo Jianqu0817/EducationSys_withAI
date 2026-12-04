@@ -163,7 +163,7 @@ export function GalgameDialogBox({ teacher, portrait, pointing, modalOpen, onLog
         const panel = event.currentTarget;
         following.current = panel.scrollHeight - panel.scrollTop - panel.clientHeight < 48;
       }}>
-      <div ref={entries}><Transcript teacher={teacher} isDemo={isDemo} formatLearner /></div>
+      <div ref={entries}><Transcript teacher={teacher} isDemo={isDemo} /></div>
     </div>}
     <header className="galgame-dialog__meta">
       {portrait && <div className="galgame-dialog__portrait" aria-hidden="true">{portrait}</div>}
