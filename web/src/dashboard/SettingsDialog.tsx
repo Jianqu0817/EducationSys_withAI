@@ -46,7 +46,7 @@ export interface DashboardSettings {
   fake_provider: boolean
 }
 
-type MutableSettings = Omit<DashboardSettings, 'has_llm_api_key' | 'has_anthropic_api_key' | 'has_minimax_api_key' | 'fake_provider'>
+type MutableSettings = Omit<DashboardSettings, 'has_llm_api_key' | 'has_anthropic_api_key' | 'has_minimax_api_key'>
 type KeyField = 'llm_api_key' | 'anthropic_api_key' | 'minimax_api_key'
 type KeyEdit = { value: string; clear?: boolean }
 const clearKeyFields = {
@@ -348,6 +348,7 @@ export function SettingsDialog({ settings, isDemo, localServices, learnerId, onS
   for (const key of primarySettings) addChange(patch, settings, key, draft[key])
 
   if (localServices) {
+    addChange(patch, settings, 'fake_provider', draft.fake_provider)
     for (const key of voiceFields) {
       if (edits[key] !== undefined) addChange(voicePatch, settings, key, draft[key].trim())
     }
@@ -669,6 +670,13 @@ export function SettingsDialog({ settings, isDemo, localServices, learnerId, onS
             {tab === 'models' && (!localServices
               ? <p className="study-empty">当前是独立演示页面。打开本机工作台即可保存模型与 API 设置。</p>
               : <>
+                <Group label="课堂模型模式">
+                  <Segment label="模型模式" value={draft.fake_provider ? 'fake' : 'real'} choices={[
+                    { value: 'fake', label: '模拟模型' }, { value: 'real', label: '真实模型' },
+                  ]} onChange={value => edit('fake_provider', value === 'fake')} />
+                  <p className="study-settings-note">模拟模式只播放固定的注意力示例，不能解答自定义问题；真实模式会调用配置的模型服务，可能产生费用。</p>
+                  <p className="study-muted">当前课堂使用{settings.fake_provider ? '模拟模型' : '真实模型'}。模式选择在保存后生效，生成回复期间不能切换。填写密钥或测试连接不会改变模式；测试连接仍会请求所填的服务。</p>
+                </Group>
                 <Group label="快速厂商预设">
                   <div className="study-inline" role="group" aria-label="快速厂商预设">
                     {presets.map(choice => <button key={choice.label} type="button" className="study-btn study-settings-chip"
@@ -681,7 +689,6 @@ export function SettingsDialog({ settings, isDemo, localServices, learnerId, onS
                       onClick={() => setPreset('自定义')}>自定义</button>
                   </div>
                 </Group>
-                {settings.fake_provider && <p className="study-settings-note">课堂当前使用模拟模型；「测试连接」仍会请求所填的服务。</p>}
                 <Group label="服务连接">
                   <label className="study-field"><span>服务地址</span>
                     <input type="url" spellCheck={false} value={draft.llm_base_url} autoComplete="off"

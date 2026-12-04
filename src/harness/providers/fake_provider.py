@@ -191,6 +191,30 @@ class FakeLLMProvider(LLMProvider):
                         ),
                         "milestones": milestones,
                     }
+                if context["target_depth"] == "overview":
+                    payload["stages"] = [
+                        {
+                            "stage_id": "stage_core",
+                            "title": "核心概念",
+                            "objective": f"说明 {topic} 的含义与用途。",
+                            "target_concepts": [f"{topic}_core"],
+                            "bound_card_ids": ["MS_072"],
+                            "exit_criteria": "讲清核心概念和它解决的问题。",
+                        },
+                        {
+                            "stage_id": "stage_example",
+                            "title": "工作样例与边界",
+                            "objective": f"用一个例子展示 {topic} 的用法和边界。",
+                            "target_concepts": [f"{topic}_example"],
+                            "bound_card_ids": ["MS_071"],
+                            "exit_criteria": "演示一个工作样例并说明一个适用条件。",
+                        },
+                    ]
+                    if "adaptation_diff" in payload:
+                        payload["adaptation_diff"] = ["用一个对照示例承接上一课，再讲本课要点。"]
+                    if "course_plan" in payload:
+                        payload["course_plan"]["rationale"] = "本节讲清核心概念与一个使用情境。"
+                        milestones[0]["focus_concepts"] = payload["stages"][0]["target_concepts"]
             text = json.dumps(payload, ensure_ascii=False)
             yield StreamDelta(text_delta=text, prompt_tokens=180, completion_tokens=220)
             yield StreamDelta(done=True)
@@ -380,7 +404,20 @@ class FakeLLMProvider(LLMProvider):
 
         # 6. Teacher interactive turn
         available = {tool.name for tool in tools or []} if not has_tool_result else set()
-        if "blackboard_put_sandbox" in available and "python 实操" in last_user.lower():
+        if "Contract depth: overview |" in sys_text:
+            moving_to_example = (
+                "Current stage [1/2]" in sys_text and "advance_stage" in available and "继续" in last_user
+            )
+            if moving_to_example:
+                yield StreamDelta(
+                    tool_call_index=0, tool_call_id=f"call_{uuid.uuid4().hex[:8]}", tool_name="advance_stage",
+                    tool_args_delta=json.dumps({"reason": "已介绍注意力的核心概念，继续看工作样例。"}, ensure_ascii=False),
+                )
+            if moving_to_example or "Current stage [2/2]" in sys_text:
+                reply = "看一个注意力的示范：查天气时，天气相关的词拿到较高权重；权重高的词对结果贡献更大。"
+            else:
+                reply = "注意力是一种按相关程度汇总信息的方法：先比较当前需求与各个线索，再按权重合成结果。"
+        elif "blackboard_put_sandbox" in available and "python 实操" in last_user.lower():
             yield StreamDelta(
                 tool_call_index=0, tool_call_id=f"call_{uuid.uuid4().hex[:8]}", tool_name="blackboard_put_sandbox",
                 tool_args_delta=json.dumps({

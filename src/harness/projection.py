@@ -235,13 +235,23 @@ def build_dynamic_system_prompt(
 
     conflict_rules = kb_loader.get_conflict_rules()
     hint_name = HINT_LADDER_NAMES[session.hint_level]
+    depth = blueprint.contract.target_depth
+    depth_policy = {
+        "overview": (
+            "按阶段目标讲解，讲完即可推进；学员可以一路只听。复习、作答和复述均可选。"
+            "如果旧契约文案、退出条件、卡片或改课指令要求作答，把相关内容用于讲解或可选练习，不阻断进度；讲完不等于掌握。"
+        ),
+        "apply": "每阶段按契约用换词复述或边界反例等真实表现检验应用，可先讲清再验；已有足够证据就收口。",
+        "mastery": "按蓝图安排主动回忆、变式迁移和无支持验收；先讲清所缺内容，最终仍以独立表现为准。",
+    }[depth]
 
     parts = [
         teacher_skill_prompt.strip(),
         "## Runtime Lesson State (Authoritative)",
         (
             f"- Topic: {blueprint.topic} | Scenario: {blueprint.scenario} | Control mode: {session.control_mode}\n"
-            f"- Contract depth: {blueprint.contract.target_depth} | Verification rule: {blueprint.contract.verification_rule}\n"
+            f"- Contract depth: {depth} | Verification rule: {blueprint.contract.verification_rule}\n"
+            f"- 执教策略：{depth_policy}\n"
             f"- Current stage [{session.current_stage_index + 1}/{len(blueprint.stages)}]: "
             f"{stage.title} (`{stage.stage_id}`)\n"
             f"- Stage objective: {stage.objective}\n"
@@ -263,13 +273,14 @@ def build_dynamic_system_prompt(
     elif board_target_ids == [] and (stage.task_class == "mechanism_explain" or stage.stage_id == "stage_build"):
         parts.append("当前白板页为空。若有助于拆解机制，可用 patch_whiteboard 画结构图或列对比表。"
                      "需要指向重点时，再用 direct_stage 指向刚写入的目标。")
-    if stage.stage_id == "stage_warmup":
+    if stage.stage_id == "stage_warmup" and depth != "overview":
         parts.append("到期提取复习：逐个请学习者独立作答，再用 log_learning_signal 记录本概念的对错和作答原话。"
                      "只说懂了不算作答，继续追问；复习结果调整间隔，不直接授予掌握。")
     if active_directive and active_directive["target_role"] == "teacher":
-        # Keep one instruction, with the trigger and the evidence needed to retire it.
+        # A prior directive can refine the lesson but cannot require a quiz in overview.
+        heading = "## 本课改课建议（以概览契约为准）：" if depth == "overview" else "## 本课优先执行："
         parts.append("\n".join([
-            "## 本课优先执行：" + " ".join(active_directive["action"].split()),
+            heading + " ".join(active_directive["action"].split()),
             "触发时机：" + " ".join(active_directive["trigger_condition"].split()),
             "下课验收：" + " ".join(active_directive["acceptance_check"].split()),
         ]))
@@ -322,15 +333,17 @@ def to_llm_messages(
                 break
         if cutoff_pos is None:
             cutoff_pos = min(len(history), latest.cutoff_index + 1)
+        # Old markers may split a tool group; restore its parent without rewriting the log.
+        while 0 < cutoff_pos < len(history) and history[cutoff_pos].role == "tool":
+            cutoff_pos -= 1
         sliced = history[cutoff_pos:]
 
-    answered_tool_ids = {
-        m.tool_call_id for m in sliced if m.role == "tool" and m.tool_call_id
-    }
-
-    for msg in sliced:
-        if msg.role == "system_event" or (msg.visibility == "internal" and not msg.tool_calls and msg.role != "tool"):
-            continue
+    sliced = [
+        msg for msg in sliced
+        if msg.role != "system_event"
+        and (msg.visibility != "internal" or msg.tool_calls or msg.role == "tool")
+    ]
+    for index, msg in enumerate(sliced):
         if msg.role == "assistant":
             tc_dicts = [
                 {
@@ -347,27 +360,22 @@ def to_llm_messages(
                     tool_calls=tc_dicts,
                 )
             )
-            # Repair any dangling tool calls so providers never reject the next turn
+            tool_results = {}
+            next_index = index + 1
+            while next_index < len(sliced) and sliced[next_index].role == "tool":
+                result = sliced[next_index]
+                tool_results[result.tool_call_id] = result.content
+                next_index += 1
             for tc in msg.tool_calls:
-                if tc.tool_call_id not in answered_tool_ids:
-                    messages.append(
-                        ProviderMessage(
-                            role="tool",
-                            tool_call_id=tc.tool_call_id,
-                            name=tc.name,
-                            content="[Interrupted tool call recovered cleanly]",
-                        )
+                messages.append(
+                    ProviderMessage(
+                        role="tool",
+                        tool_call_id=tc.tool_call_id,
+                        name=tc.name,
+                        content=tool_results.get(tc.tool_call_id, "[Interrupted tool call recovered cleanly]"),
                     )
-        elif msg.role == "tool":
-            messages.append(
-                ProviderMessage(
-                    role="tool",
-                    tool_call_id=msg.tool_call_id,
-                    name=msg.tool_name,
-                    content=msg.content,
                 )
-            )
-        else:
+        elif msg.role != "tool":
             messages.append(ProviderMessage(role="user", content=msg.content))
 
     if undelivered_side_chats:
@@ -454,6 +462,8 @@ class CompactionManager:
         if len(history) - start_idx <= self.keep_recent_messages:
             return None
         cutoff_idx = len(history) - self.keep_recent_messages - 1
+        while cutoff_idx >= start_idx and history[cutoff_idx + 1].role == "tool":
+            cutoff_idx -= 1
         to_summarize = history[start_idx : cutoff_idx + 1]
         if not to_summarize:
             return None

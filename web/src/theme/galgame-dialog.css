@@ -58,14 +58,15 @@
   overflow-wrap: anywhere;
   font-size: var(--text-ui-base);
   line-height: 1.45;
+  max-height: min(28dvh, 16rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  scrollbar-gutter: stable;
 }
 
 .galgame-dialog__line > span {
   grid-area: 1 / 1;
-  display: -webkit-box;
-  -webkit-box-orient: vertical;
-  -webkit-line-clamp: 2;
-  overflow: hidden;
+  min-width: 0;
 }
 
 .galgame-dialog__reserve { visibility: hidden; }

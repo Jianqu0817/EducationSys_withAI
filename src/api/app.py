@@ -44,9 +44,9 @@ from ..harness.output_filter import sanitize_user_text
 from ..harness.personas import DEFAULT_PERSONA, DEFAULT_SCENE, PresentationChoiceError
 from ..harness.projection import learner_blueprint, project_view
 from ..harness.providers.anthropic_provider import AnthropicProvider
-from ..harness.providers.base import ProviderConfigError, ProviderMessage
+from ..harness.providers.base import ModelSlot, ProviderConfigError, ProviderMessage
 from ..harness.providers.openai_compat import OpenAICompatProvider
-from ..harness.providers.registry import HarnessSettings
+from ..harness.providers.registry import HarnessSettings, ProviderRegistry
 from ..harness.runtime import LearningHarnessRuntime, LessonProgressError, SessionBusyError, SessionNotFoundError
 from ..grounding.tts_minimax import MINIMAX_ENDPOINTS
 from .mock_scenario import stream_mock_paper_events
@@ -162,6 +162,7 @@ class SettingsPatch(BaseModel):
     white_noise: bool | None = None
     speech_volume: float | None = Field(default=None, ge=0, le=1)
     speech_muted: bool | None = None
+    fake_provider: bool | None = None
     llm_model: str | None = Field(default=None, min_length=1)
     llm_strong_model: str | None = None
     llm_cheap_model: str | None = None
@@ -467,8 +468,26 @@ def create_app(
         except PresentationChoiceError:
             raise HTTPException(422, "请选择已安装的教师和课堂背景。") from None
 
+        model_updates = {
+            key: updates[key] for key in (*_MODEL_SETTINGS, *_KEY_SETTINGS, "fake_provider") if key in updates
+        }
+        if patch.fake_provider is False:
+            candidate = ProviderRegistry(rt.settings.model_copy(update=model_updates))
+            try:
+                # Resolve the live teacher and all model slots; never send a probe or inference request.
+                candidate.get_fast_provider()
+                for slot in ModelSlot:
+                    candidate.get_provider(slot)
+            except ProviderConfigError:
+                raise HTTPException(422, "无法启用真实模型，请先配置模型及对应服务的 API Key。") from None
+
+        # Validation, persistence and switching do not yield to another settings request or turn.
+        if patch.fake_provider is not None and patch.fake_provider != rt.registry.force_fake and any(
+            active.task is not None and not active.task.done() for active in rt._active_turns.values()
+        ):
+            raise HTTPException(409, "课堂正在生成回复，请等待完成或停止生成后再切换模型模式。")
+
         try:
-            model_updates = {key: updates[key] for key in (*_MODEL_SETTINGS, *_KEY_SETTINGS) if key in updates}
             if model_updates:
                 # A service address and its credential must change together, even if a write fails.
                 with TemporaryDirectory(dir=dotenv_file.parent) as staging_dir:
@@ -485,12 +504,16 @@ def create_app(
                             value = {persona: voice.strip() for persona, voice in value.items() if voice.strip()}
                             model_updates[key] = value
                             persisted = json.dumps(value, ensure_ascii=False)
+                        elif key == "fake_provider":
+                            persisted = str(value).lower()
                         else:
                             persisted = str(value)
                         set_key(staged_env, key.upper(), persisted, quote_mode="never" if clearing else "always", encoding="utf-8")
                     staged_env.replace(dotenv_file)
                 for key, value in model_updates.items():
                     setattr(rt.settings, key, value)
+                if "fake_provider" in model_updates:
+                    rt.registry.force_fake = rt.settings.fake_provider
             if prefs:
                 fields = updated.model_fields_set | {"theme", "font_scale", "default_persona_id", "default_scene_id"}
                 with NamedTemporaryFile(

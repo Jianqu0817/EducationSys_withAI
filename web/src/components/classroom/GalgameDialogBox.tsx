@@ -131,7 +131,7 @@ export function GalgameDialogBox({ teacher, portrait, pointing, modalOpen, onLog
       </span>}
     </header>
     <div className="galgame-dialog__body">
-      <button className="galgame-dialog__line" type="button" onClick={advance}
+      <button key={at} className="galgame-dialog__line" type="button" onClick={advance}
         aria-label={full ? hasNext ? "播放下一拍" : "本拍已读完" : "显示整句"}>
         <span className="galgame-dialog__reserve" aria-hidden="true">{text}</span>
         <span className="galgame-dialog__speech" aria-hidden="true">{characters.slice(0, count).join("")}
