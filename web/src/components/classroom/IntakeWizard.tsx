@@ -4,11 +4,13 @@ import {
   createSession, getIntake, prepareIntake, RequestError, sendIntakeMessage, startIntake, uploadGrounding,
 } from '../../app/connection'
 import type {Catalog, IntakeView, Scenario, TargetDepth} from '../../app/protocol'
+import {submitTextarea} from '../../app/shortcuts'
+import {MarkdownText} from '../MarkdownText'
 
 const draftKey = 'lh.intake.course'
 const actions = {
-  send:'教研员正在回复…', upload:'正在读取资料…', prepare:'正在备课…',
-  direct:'正在创建课堂…', resume:'正在进入课堂…', restore:'正在恢复立约…',
+  send:'备课助手正在回复…', upload:'正在读取资料…', prepare:'正在备课…',
+  direct:'正在创建课堂…', resume:'正在进入课堂…', restore:'正在恢复上次的课前沟通…',
 }
 const preparationLabels = {researching:'正在查找课程资料…', compiling:'正在生成课程蓝图…'}
 type PreparedLesson = {id:string; title:string; displayScene?:string}
@@ -74,7 +76,7 @@ export function IntakeWizard({choices, persona, scene, busy, onBusy, onEnter}: {
         if (err instanceof RequestError && err.status === 404) {
           if (localStorage.getItem(draftKey) === savedId) localStorage.removeItem(draftKey)
           setUnreadId(null)
-        } else setError('未能恢复立约。请重新读取草稿。')
+        } else setError('未能恢复上次的课前沟通，请重新读取草稿。')
       }).finally(() => {
         if (!controller.signal.aborted) setRestoring(false)
       })
@@ -217,13 +219,13 @@ export function IntakeWizard({choices, persona, scene, busy, onBusy, onEnter}: {
     void run('prepare', async () => {
       const latest = await refresh(courseId)
       if (!mounted.current) return
-      if (!latest) throw Error('找不到原来的立约，请重新确认学习目标。')
+      if (!latest) throw Error('找不到原来的课前记录，请重新确认学习目标。')
       if (latest.phase === 'lesson') {
         await enter({id:latest.id, title:latest.title})
         return
       }
       if (latest.preparation) return
-      if (latest.phase !== 'ready' || !latest.decision.ready) throw Error('学习契约已更新，请先确认学习目标和资料。')
+      if (latest.phase !== 'ready' || !latest.decision.ready) throw Error('本课学习计划已更新，请先确认学习目标和资料。')
 
       let prepared: PreparedLesson
       const pending: NonNullable<typeof pendingPreparation.current> = {controller:new AbortController()}
@@ -275,7 +277,7 @@ export function IntakeWizard({choices, persona, scene, busy, onBusy, onEnter}: {
   </div>
 
   return <div className="setup-fields">
-    {restoring ? <p role="status">正在恢复上次的立约…</p> : unreadId ?
+    {restoring ? <p role="status">正在恢复上次的课前沟通…</p> : unreadId ?
       <div className="setup-action-bar" ref={actionBar}>
         {feedback}
         <button className="button" disabled={blocked} onClick={() => void run('restore', async () => {await refresh(unreadId)})}>
@@ -294,7 +296,7 @@ export function IntakeWizard({choices, persona, scene, busy, onBusy, onEnter}: {
       </> : <>
         {direct ? <form id="direct-course" className="setup-fields" onSubmit={openDirect}>
           <button type="button" className="button" style={{justifySelf:'start'}} disabled={!editable}
-            onClick={() => {setError(''); setDirect(false)}}><ArrowLeft/>返回立约</button>
+            onClick={() => {setError(''); setDirect(false)}}><ArrowLeft/>返回课前沟通</button>
           <label>今天想学什么？<input autoFocus value={topic} disabled={!editable} onChange={event => setTopic(event.target.value)}
             placeholder="例如：理解缩放点积注意力"/></label>
           <div className="setup-options">
@@ -309,15 +311,15 @@ export function IntakeWizard({choices, persona, scene, busy, onBusy, onEnter}: {
               <option value="skill">技能实操</option><option value="general">通识探索</option>
             </select></label>
             <label>目标深度<select value={depth} disabled={!editable} onChange={event => setDepth(event.target.value as TargetDepth)}>
-              <option value="overview">了解概念</option><option value="apply">能够应用</option><option value="mastery">独立迁移</option>
+              <option value="overview">了解概念</option><option value="apply">能够应用</option><option value="mastery">深入掌握并迁移</option>
             </select></label>
           </div>
         </form> : <>
           <div>
-            <h3>先和教研员聊两句</h3>
+            <h3>先聊聊这节课想学什么</h3>
             <p>聊清目标、材料和起点后，由{choices.personas.find(item => item.id === persona)?.name ?? '默认老师'}授课。</p>
           </div>
-          <div ref={conversation} role="log" aria-label="立约对话" style={{
+          <div ref={conversation} role="log" aria-label="课前沟通" style={{
             display:'grid', gap:'var(--space-2)', maxBlockSize:'min(15rem, 28dvh)', overflowY:'auto',
           }}>
             {view ? view.messages.map((item, index) => <div key={index} style={{
@@ -325,19 +327,22 @@ export function IntakeWizard({choices, persona, scene, busy, onBusy, onEnter}: {
               borderRadius:'var(--radius-sm)', justifySelf:item.role === 'user' ? 'end' : 'stretch',
               maxInlineSize:item.role === 'user' ? '90%' : '100%', minInlineSize:0,
             }}>
-              {item.role !== 'system' && <div className="eyebrow">{item.role === 'user' ? '我' : item.speaker ?? '教研员'}</div>}
-              <p style={{whiteSpace:'pre-wrap', overflowWrap:'anywhere'}}>{item.content}</p>
+              {item.role !== 'system' && <div className="eyebrow">{item.role === 'user' ? '我' :
+                !item.speaker?.trim() || item.speaker === '教研员' ? '备课助手' : item.speaker}</div>}
+              <div className="classroom-rich-text"><MarkdownText source={item.content}/></div>
             </div>) : <p>这次想学什么？学完希望能做什么？也可以先添加一份资料。</p>}
           </div>
           <form onSubmit={send} className="setup-fields">
-            <textarea ref={replyInput} aria-label="回复教研员" value={message} rows={2} readOnly={!editable}
+            <textarea ref={replyInput} aria-label="回复备课助手" value={message} rows={2} readOnly={!editable}
+              onKeyDown={event => submitTextarea(event, editable && !!draftMessage)}
               onChange={event => setMessage(event.target.value)} placeholder="例如：我学过矩阵，想会用特征值判断哪些方向只会缩放。"/>
-            <button type="submit" className={ready ? 'button' : 'primary'} style={{justifySelf:'end'}} disabled={!editable || !draftMessage}>
-              <Send/>{unanswered && !message.trim() ? '重试上一条' : '发送给教研员'}
+            <button type="submit" className={ready ? 'button' : 'primary'} style={{justifySelf:'end'}} disabled={!editable || !draftMessage}
+              title={unanswered && !message.trim() ? '重试上一条（Ctrl+Enter）' : '发送（Ctrl+Enter）'}>
+              <Send/>{unanswered && !message.trim() ? '重试上一条' : '发送'}
             </button>
           </form>
-          {view && (view.decision.goal || view.decision.level) && <section aria-label="学习契约" className="setup-fields learning-contract">
-            <h3>学习契约 · {ready ? '可确认' : '整理中'}</h3>
+          {view && (view.decision.goal || view.decision.level) && <section aria-label="本课学习计划" className="setup-fields learning-contract">
+            <h3>本课学习计划 · {ready ? '已确认' : '整理中'}</h3>
             <dl>
               <dt className="eyebrow">目标</dt><dd>{view.decision.goal || '待确认'}</dd>
               <dt className="eyebrow">学习起点</dt><dd>{view.decision.level || '待确认'}</dd>
@@ -374,7 +379,7 @@ export function IntakeWizard({choices, persona, scene, busy, onBusy, onEnter}: {
         </div>
         <div className="setup-action-bar" ref={actionBar}>
           {progress || error ? feedback : !direct && !ready ?
-            <p className="setup-action-feedback">教研员确认学习契约后即可备课。</p> : null}
+            <p className="setup-action-feedback">聊清学习目标和起点后，即可一键备课。</p> : null}
           <div className="inline-actions">
             {!direct && <button type="button" className="button" disabled={!editable} onClick={skip}>
               跳过直接开课

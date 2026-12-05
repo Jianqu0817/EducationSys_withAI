@@ -4,6 +4,8 @@ import { assessSession, createPractice, homeworkPack, listReports, nextLesson } 
 import { useClassroomStore } from '../../app/classroomStore'
 import type { AssessmentReport, HomeworkPack } from '../../app/protocol'
 import { isModePreferenceMessage } from './StudioView'
+import { MarkdownText } from '../MarkdownText'
+import { icapLabels } from '../../app/classroomLabels'
 
 type LessonSummaryProps = {
   sessionId: string
@@ -17,9 +19,6 @@ type LessonSummaryProps = {
 
 type Action = 'assessment' | 'homework' | 'next' | 'practice'
 
-const icapLabels: Record<string, string> = {
-  passive: '被动接收', active: '主动操作', constructive: '建构理解', interactive: '交互建构',
-}
 const evidenceLabels: Record<string, string> = {
   explain_in_own_words: '自主解释', counterexample: '举出反例', transfer_task: '迁移应用',
   independent_solve: '独立解题', teach_back: '复述讲解', solo_relational_plus: '关联推理',
@@ -119,10 +118,10 @@ export function LessonSummaryCard({
     {loading ? <p className="empty" role="status">正在读取最近一次评估…</p> : <>
       {report ? <>
         <div className="inline-actions">
-          <span className="badge">SOLO {report.overall_solo_level} / 5</span>
-          <span className="badge">ICAP · {icapLabels[report.dominant_icap_mode]}</span>
+          <span className="badge" title="SOLO 理解层级（1–5）">理解深度 {report.overall_solo_level} / 5</span>
+          <span className="badge" title="ICAP 学习投入方式">参与方式 · {icapLabels[report.dominant_icap_mode]}</span>
         </div>
-        {report.summary && <p>{report.summary}</p>}
+        {report.summary && <div className="classroom-rich-text"><MarkdownText source={report.summary}/></div>}
         {memoryWarning && <p className="form-error" role="status">{memoryWarning}</p>}
         <h3>学习表现证据</h3>
         {evidence.length ? <div className="drawer-stack">
@@ -151,11 +150,14 @@ export function LessonSummaryCard({
           </button></div> : <>
             {[homework.quick, homework.deep].map(pack => pack && <details key={pack.duration_minutes}>
               <summary>{pack.duration_minutes} 分钟 · {pack === homework.quick ? '巩固练习' : '进阶练习'}</summary>
-              <ol>{pack.problems.map((problem, index) => <li key={problem.problem_id ?? index}>{problem.prompt}</li>)}</ol>
+              <ol>{pack.problems.map((problem, index) => <li key={problem.problem_id ?? index} className="classroom-rich-text">
+                <MarkdownText source={problem.prompt}/>
+              </li>)}</ol>
             </details>)}
             {homework.oral && <details><summary>{homework.oral.duration_minutes} 分钟 · 口头复述</summary>
-              <p>{homework.oral.prompt}</p><ul>{homework.oral.feynman_card.map(card =>
-                <li key={card.label}><strong>{card.label}：</strong>{card.prompt}</li>)}</ul>
+              <div className="classroom-rich-text"><MarkdownText source={homework.oral.prompt}/></div>
+              <ul>{homework.oral.feynman_card.map(card =>
+                <li key={card.label} className="classroom-rich-text"><strong>{card.label}：</strong><MarkdownText inline source={card.prompt}/></li>)}</ul>
             </details>}
             {!homework.quick && !homework.deep && !homework.oral && <p>按你的练习偏好，本节不另外布置作业。</p>}
           </>}

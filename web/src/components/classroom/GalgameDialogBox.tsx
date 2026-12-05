@@ -1,7 +1,13 @@
-import { createContext, useContext, useEffect, useRef, useState, type ReactNode } from "react";
-import { ArrowRight, ChevronDown, Lightbulb, MessageSquareText, Pause, Play, Volume2, VolumeX } from "lucide-react";
+import { createContext, useContext, useEffect, useId, useLayoutEffect, useMemo, useRef, useState,
+  type CSSProperties, type PointerEvent, type ReactNode } from "react";
+import { ArrowRight, ChevronDown, ChevronUp, Lightbulb, MessageSquareText, Pause, Play, Volume2, VolumeX } from "lucide-react";
 import { useClassroomStore } from "../../app/classroomStore";
 import type { ToolStatus } from "../../app/protocol";
+import { MarkdownText } from "../MarkdownText";
+import { mathTypewriterUnits } from "../markdownMath";
+import { Transcript } from "./Transcript";
+import { DIALOG_SIZE_STORAGE_KEY, dialogHeightForRatio, dialogRatioForHeight, dialogScalesForRatio,
+  parseDialogRatio, stepDialogRatio } from "./dialogResize";
 import "../../theme/galgame-dialog.css";
 
 const emotions: Record<string, string> = {
@@ -56,7 +62,29 @@ function useReducedMotion() {
 
 export function GalgameDialogBox({ teacher, portrait, pointing, modalOpen, onLog, onReplay, isDemo,
   voiceOn, voiceBusy, voiceRead, voiceFailed, onVoice, onContinue, onMoreExample, toolStatus }: GalgameDialogProps) {
-  const { beats, at, stage, next, settle, auto, skip, toggleAuto, running } = useClassroomStore();
+  const { beats, at, stage, next, settle, auto, skip, toggleAuto, running, log } = useClassroomStore();
+  const [expanded, setExpanded] = useState(false);
+  const [sizeRatio, setSizeRatio] = useState(() => {
+    try {
+      return parseDialogRatio(window.localStorage.getItem(DIALOG_SIZE_STORAGE_KEY));
+    } catch {
+      return 0;
+    }
+  });
+  const [viewportHeight, setViewportHeight] = useState(() => window.innerHeight);
+  const [resizing, setResizing] = useState(false);
+  const dragStart = useRef<{ pointerId: number; y: number; height: number } | null>(null);
+  const dialogHeight = dialogHeightForRatio(sizeRatio, viewportHeight);
+  const { bodyScale, metaScale } = dialogScalesForRatio(sizeRatio);
+  const dialogStyle = {
+    "--dialog-min-height": dialogHeight + "px",
+    "--dialog-body-scale": bodyScale,
+    "--dialog-meta-scale": metaScale,
+  } as CSSProperties;
+  const transcriptId = useId();
+  const scroller = useRef<HTMLDivElement>(null);
+  const entries = useRef<HTMLDivElement>(null);
+  const following = useRef(true);
   const actions = useContext(ClassroomActionsContext);
   const continueLesson = onContinue ?? actions.onContinue;
   const moreExample = onMoreExample ?? actions.onMoreExample;
@@ -68,9 +96,9 @@ export function GalgameDialogBox({ teacher, portrait, pointing, modalOpen, onLog
   const reducedMotion = useReducedMotion();
   const { typewriter_speed, auto_advance_speed } = useContext(ClassroomTimingContext);
   const instant = reducedMotion || typewriter_speed === "off";
-  const characters = Array.from(text);
-  const count = skip || instant || !beat ? characters.length : progress.beat === beat ? progress.count : 0;
-  const full = count >= characters.length;
+  const units = useMemo(() => mathTypewriterUnits(text), [text]);
+  const count = expanded || skip || instant || !beat ? units.length : progress.beat === beat ? progress.count : 0;
+  const full = count >= units.length;
   const hasNext = at >= 0 && at + 1 < beats.length;
   const showContinue = full && !hasNext && !running && !isDemo && !!beat && !!continueLesson;
   const teacherSpeaking = beat?.role !== "user";
@@ -78,8 +106,39 @@ export function GalgameDialogBox({ teacher, portrait, pointing, modalOpen, onLog
   const { emotion, pose } = stage.directive;
   const teacherEmotion = pointing ? emotions.point_board : (emotion === "neutral" ? emotions[pose] : undefined) ?? emotions[emotion] ?? emotions.neutral;
 
+  useEffect(() => {
+    const resize = () => setViewportHeight(window.innerHeight);
+    window.addEventListener("resize", resize);
+    return () => window.removeEventListener("resize", resize);
+  }, []);
+
+  useEffect(() => {
+    try {
+      window.localStorage.setItem(DIALOG_SIZE_STORAGE_KEY, String(sizeRatio));
+    } catch {
+      // The current adjustment remains available when browser storage is disabled.
+    }
+  }, [sizeRatio]);
+
+  const startResize = (event: PointerEvent<HTMLDivElement>) => {
+    if (!event.isPrimary || event.button !== 0 || dragStart.current) return;
+    event.currentTarget.setPointerCapture(event.pointerId);
+    dragStart.current = { pointerId: event.pointerId, y: event.clientY, height: dialogHeight };
+    setResizing(true);
+  };
+  const moveResize = (event: PointerEvent<HTMLDivElement>) => {
+    const start = dragStart.current;
+    if (start?.pointerId !== event.pointerId) return;
+    setSizeRatio(dialogRatioForHeight(start.height + start.y - event.clientY, viewportHeight));
+  };
+  const endResize = (event: PointerEvent<HTMLDivElement>) => {
+    if (dragStart.current?.pointerId !== event.pointerId) return;
+    dragStart.current = null;
+    setResizing(false);
+  };
+
   const advance = () => {
-    if (!full) setProgress({ beat, count: characters.length });
+    if (!full) setProgress({ beat, count: units.length });
     else if (hasNext) next();
   };
 
@@ -91,26 +150,26 @@ export function GalgameDialogBox({ teacher, portrait, pointing, modalOpen, onLog
     const timer = window.setInterval(() => {
       setProgress(previous => ({
         beat,
-        count: Math.min(characters.length, (previous.beat === beat ? previous.count : 0) + step),
+        count: Math.min(units.length, (previous.beat === beat ? previous.count : 0) + step),
       }));
     }, 28);
     return () => window.clearInterval(timer);
-  }, [beat, skip, instant, modalOpen, full, characters.length, typewriter_speed]);
+  }, [beat, skip, instant, modalOpen, full, units.length, typewriter_speed]);
 
   useEffect(() => {
-    if (!auto || !full || !hasNext || modalOpen || voiceBusy) return;
-    const wait = voiceRead ? 360 : Math.min(6000, Math.max(1100, characters.length * 60));
+    if (!auto || !full || !hasNext || expanded || modalOpen || voiceBusy) return;
+    const wait = voiceRead ? 360 : Math.min(6000, Math.max(1100, units.length * 60));
     const timer = window.setTimeout(next, wait * advanceScale[auto_advance_speed]);
     return () => window.clearTimeout(timer);
-  }, [auto, full, hasNext, next, characters.length, modalOpen, beat, voiceRead, voiceBusy, auto_advance_speed]);
+  }, [auto, full, hasNext, next, units.length, expanded, modalOpen, beat, voiceRead, voiceBusy, auto_advance_speed]);
 
   useEffect(() => {
-    if (modalOpen) return;
+    if (modalOpen || expanded) return;
     const press = (event: KeyboardEvent) => {
       if (event.code !== "Space" || event.repeat || event.defaultPrevented) return;
       if (document.querySelector("dialog[open]")) return;
       if (event.target instanceof Element && event.target.closest(
-        "input, textarea, button, select, a, summary, [contenteditable], [role='button'], [role='tab'], [data-board-reading]",
+        "input, textarea, button, select, a, summary, [contenteditable], [role='button'], [role='tab'], [role='slider'], [data-board-reading]",
       )) return;
       const action = keyboardAction.current;
       if (!action) return;
@@ -119,25 +178,77 @@ export function GalgameDialogBox({ teacher, portrait, pointing, modalOpen, onLog
     };
     window.addEventListener("keydown", press);
     return () => window.removeEventListener("keydown", press);
-  }, [modalOpen]);
+  }, [modalOpen, expanded]);
 
-  return <section className="galgame-dialog" aria-label="课堂对话">
+  useLayoutEffect(() => {
+    const panel = scroller.current;
+    const content = entries.current;
+    if (!expanded || !panel || !content) return;
+    const follow = () => {
+      if (following.current) panel.scrollTop = panel.scrollHeight;
+    };
+    follow();
+    const observer = new ResizeObserver(follow);
+    observer.observe(content);
+    observer.observe(panel);
+    return () => observer.disconnect();
+  }, [expanded]);
+
+  useLayoutEffect(() => {
+    const panel = scroller.current;
+    if (panel && following.current) panel.scrollTop = panel.scrollHeight;
+  }, [log]);
+
+  const toggleTranscript = () => {
+    if (!expanded) {
+      following.current = true;
+      settle();
+    }
+    setExpanded(!expanded);
+  };
+  const transcriptLabel = expanded ? "收起对话框" : "展开对话框";
+
+  return <section className="galgame-dialog" aria-label="课堂对话" style={dialogStyle} data-resizing={resizing}>
+    <div className="galgame-dialog__resize-handle" role="slider" tabIndex={0} aria-orientation="vertical"
+      aria-label="调整讲课框大小与字体" aria-valuemin={0} aria-valuemax={100} aria-valuenow={Math.round(sizeRatio * 100)}
+      title="上下拖拽调整讲课框与字体大小（双击恢复默认）"
+      onPointerDown={startResize} onPointerMove={moveResize} onPointerUp={endResize}
+      onPointerCancel={endResize} onLostPointerCapture={endResize}
+      onDoubleClick={() => setSizeRatio(0)} onKeyDown={event => {
+        switch (event.key) {
+          case "ArrowUp": setSizeRatio(ratio => stepDialogRatio(ratio, 1)); break;
+          case "ArrowDown": setSizeRatio(ratio => stepDialogRatio(ratio, -1)); break;
+          case "Home": setSizeRatio(0); break;
+          case "End": setSizeRatio(1); break;
+          default: return;
+        }
+        event.preventDefault();
+      }} />
+    {expanded && <div id={transcriptId} ref={scroller} tabIndex={0} role="region" aria-label="完整课堂对话"
+      className="galgame-dialog__transcript" onScroll={event => {
+        const panel = event.currentTarget;
+        following.current = panel.scrollHeight - panel.scrollTop - panel.clientHeight < 48;
+      }}>
+      <div ref={entries}><Transcript teacher={teacher} isDemo={isDemo} /></div>
+    </div>}
     <header className="galgame-dialog__meta">
       {portrait && <div className="galgame-dialog__portrait" aria-hidden="true">{portrait}</div>}
       <strong className="galgame-dialog__speaker">{!portrait && <span aria-hidden="true" />}{speaker}</strong>
       {teacherSpeaking && beat && <span className="galgame-dialog__emotion">{teacherEmotion}</span>}
-      {beats.length > 0 && <span className="galgame-dialog__position" aria-label={`第 ${at + 1} 拍，共 ${beats.length} 拍`}>
+      {beats.length > 0 && <span className="galgame-dialog__position" aria-label={`第 ${at + 1} 句，共 ${beats.length} 句`}>
         {at + 1} <span>/</span> {beats.length}
       </span>}
     </header>
-    <div className="galgame-dialog__body">
-      <button key={at} className="galgame-dialog__line" type="button" onClick={advance}
-        aria-label={full ? hasNext ? "播放下一拍" : "本拍已读完" : "显示整句"}>
-        <span className="galgame-dialog__reserve" aria-hidden="true">{text}</span>
-        <span className="galgame-dialog__speech" aria-hidden="true">{characters.slice(0, count).join("")}
+    <div className="galgame-dialog__body" hidden={expanded}>
+      <div key={at} className="galgame-dialog__line" onClick={advance}>
+        <button type="button" className="galgame-dialog__line-action"
+          aria-label={full ? hasNext ? "播放下一句" : "本句已读完" : "显示整句"} />
+        <div className="galgame-dialog__reserve classroom-rich-text" aria-hidden="true"><MarkdownText inline source={text} /></div>
+        <div className="galgame-dialog__speech classroom-rich-text" aria-hidden="true">
+          <MarkdownText inline source={full ? text : units.slice(0, count).join("")} />
           {!full && <i className="galgame-dialog__caret" />}
-        </span>
-      </button>
+        </div>
+      </div>
       <span className="galgame-dialog__accessible" aria-live="polite">{speaker}：{text}</span>
       {progressStatus && beat && <p className="galgame-tool-progress" role="status">
         <span className="classroom-tool-progress" data-status={progressStatus.status}>{progressStatus.label}</span>
@@ -148,20 +259,24 @@ export function GalgameDialogBox({ teacher, portrait, pointing, modalOpen, onLog
         <button type="button" onClick={onVoice} aria-pressed={voiceOn} aria-label={voiceFailed ? "重试朗读" : voiceOn ? "暂停朗读" : "开启朗读"}
           title={voiceFailed ? "重试朗读" : voiceOn ? "暂停朗读" : "开启朗读"}>{voiceOn ? <Volume2/> : <VolumeX/>}</button>
         <button type="button" onClick={toggleAuto} aria-pressed={auto} title="自动连播" aria-label="自动连播">{auto ? <Pause /> : <Play />}</button>
-        <button type="button" onClick={() => { settle(); onLog(); }} disabled={!beat || skip} title="展开全部" aria-label="展开全部"><ChevronDown /></button>
+        <button type="button" onClick={toggleTranscript} aria-expanded={expanded} aria-controls={expanded ? transcriptId : undefined}
+          disabled={!expanded && !beat && !log.length} title={transcriptLabel} aria-label={transcriptLabel}>
+          {expanded ? <ChevronDown /> : <ChevronUp />}
+        </button>
         <button type="button" onClick={onLog} title="对话记录" aria-label="对话记录"><MessageSquareText /></button>
       </div>
       {full && !hasNext && !running && isDemo && beat
         ? <button type="button" className="galgame-dialog__next" onClick={onReplay}>重新播放 <ArrowRight /></button>
         : showContinue ? <div className="galgame-dialog__actions">
           {moreExample && <button type="button" onClick={moreExample} title="举个例子" aria-label="举个例子"><Lightbulb /></button>}
-          <button type="button" className="galgame-dialog__next galgame-dialog__continue" onClick={continueLesson} aria-keyshortcuts="Space">
-            继续讲课 <kbd aria-hidden="true">Space</kbd><ArrowRight aria-hidden="true" />
+          <button type="button" className="galgame-dialog__next galgame-dialog__continue" onClick={continueLesson}
+            aria-keyshortcuts={expanded ? undefined : "Space"}>
+            继续讲课 {!expanded && <kbd aria-hidden="true">Space</kbd>}<ArrowRight aria-hidden="true" />
           </button>
         </div>
         : <button type="button" className="galgame-dialog__next" disabled={full && !hasNext} onClick={advance}>
-          {!full ? "显示整句" : hasNext ? "下一拍" : running ? "聆听中" : "已读完"}
-          {hasNext && <kbd>Space</kbd>}<ArrowRight />
+          {!full ? "显示整句" : hasNext ? "下一句" : running ? "聆听中" : "已读完"}
+          {hasNext && !expanded && <kbd>Space</kbd>}<ArrowRight />
         </button>}
     </footer>
   </section>;

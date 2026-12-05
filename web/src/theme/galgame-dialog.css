@@ -14,6 +14,36 @@
   backdrop-filter: blur(var(--stage-glass-blur));
 }
 
+.galgame-dialog:not(:has(.galgame-dialog__transcript)) {
+  min-height: max(calc(var(--control-md) + var(--space-2)), var(--dialog-min-height, 0px));
+}
+
+.galgame-dialog__resize-handle {
+  position: absolute;
+  z-index: 1;
+  inset: -5px 0 auto;
+  height: 10px;
+  display: grid;
+  place-items: center;
+  cursor: ns-resize;
+  touch-action: none;
+}
+
+.galgame-dialog__resize-handle::before {
+  content: "";
+  width: 36px;
+  height: 3px;
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--dock-muted) 55%, transparent);
+}
+
+.galgame-dialog__resize-handle:is(:hover, :focus-visible)::before,
+.galgame-dialog[data-resizing="true"] .galgame-dialog__resize-handle::before {
+  background: var(--dock-ink);
+}
+
+.galgame-dialog[data-resizing="true"] { user-select: none; }
+
 .galgame-dialog__meta {
   display: flex;
   align-items: center;
@@ -32,7 +62,7 @@
   text-overflow: ellipsis;
   white-space: nowrap;
   max-inline-size: 15ch;
-  font-size: var(--text-ui-sm);
+  font-size: calc(var(--text-ui-sm) * var(--dialog-meta-scale, 1));
   font-weight: 740;
 }
 
@@ -40,7 +70,7 @@
 .galgame-dialog__position {
   flex: none;
   color: var(--dock-muted);
-  font-size: var(--text-ui-xs);
+  font-size: calc(var(--text-ui-xs) * var(--dialog-meta-scale, 1));
 }
 .galgame-dialog__emotion {
   padding-inline: var(--space-1);
@@ -51,25 +81,73 @@
 
 .galgame-dialog__body { min-width: 0; }
 .galgame-dialog__line {
+  --dialog-line-chrome: calc(2 * (var(--space-1) + var(--line-thin)) + var(--dialog-extra-row, 0px));
+  position: relative;
   display: grid;
   width: 100%;
   text-align: start;
   white-space: pre-wrap;
   overflow-wrap: anywhere;
-  font-size: var(--text-ui-base);
+  font-size: calc(var(--text-ui-base) * var(--dialog-body-scale, 1));
   line-height: 1.45;
-  max-height: min(28dvh, 16rem);
+  max-height: max(1lh, calc(max(var(--dialog-min-height, 40px), min(28dvh, 220px)) - var(--dialog-line-chrome)));
   overflow-y: auto;
   overscroll-behavior: contain;
   scrollbar-gutter: stable;
+  cursor: pointer;
 }
 
-.galgame-dialog__line > span {
+.galgame-dialog__line > :is(.galgame-dialog__reserve, .galgame-dialog__speech) {
   grid-area: 1 / 1;
   min-width: 0;
 }
 
+.galgame-dialog__line-action {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+.galgame-dialog__line:has(.galgame-dialog__line-action:focus-visible) {
+  outline: var(--line-thin) solid var(--color-focus);
+  outline-offset: var(--line-thin);
+}
 .galgame-dialog__reserve { visibility: hidden; }
+.galgame-dialog__speech { overflow-x: auto; }
+.galgame-dialog :is(.galgame-dialog__line, .galgame-dialog__transcript) .katex-display > .katex {
+  min-width: 100%;
+  width: max-content;
+}
+
+.galgame-dialog__transcript {
+  --dialog-transcript-progress: calc((var(--dialog-body-scale, 1) - 1) / .75);
+  grid-column: 1 / -1;
+  grid-row: 1;
+  block-size: min(
+    calc(50dvh + 5dvh * var(--dialog-transcript-progress)),
+    calc(26rem + 4rem * var(--dialog-transcript-progress)),
+    max(0px, calc(100dvh - 16rem))
+  );
+  min-width: 0;
+  overflow: auto;
+  overflow-anchor: none;
+  overscroll-behavior: contain;
+  scrollbar-gutter: stable;
+  padding: var(--space-2);
+  border-block-end: var(--line-thin) solid var(--dock-line);
+}
+.galgame-dialog__transcript :is(.message-copy, .log-entry p) {
+  font-size: calc(var(--text-ui-base) * var(--dialog-body-scale, 1));
+}
+.galgame-dialog__transcript .log-entry header {
+  font-size: calc(var(--text-ui-base) * var(--dialog-meta-scale, 1));
+}
+.galgame-dialog__transcript .log-entry {
+  background: var(--dock-highlight);
+  border-color: var(--dock-line);
+  color: var(--dock-ink);
+  min-width: 0;
+}
+.galgame-dialog__transcript :is(.log-entry header, .log-entry small, .empty) { color: var(--dock-muted); }
 .galgame-dialog__accessible {
   position: absolute;
   clip-path: inset(50%);
@@ -137,11 +215,12 @@
 
 @container (max-width: 640px) {
   .galgame-dialog {
+    --dialog-extra-row: calc(var(--control-sm) + var(--space-1));
     grid-template-columns: minmax(0, 1fr) auto;
     gap: var(--space-1);
   }
-  .galgame-dialog__body { grid-area: 2 / 1 / span 1 / -1; }
-  .galgame-dialog__controls { grid-area: 1 / 2; }
+  .galgame-dialog:not(:has(.galgame-dialog__transcript)) .galgame-dialog__body { grid-area: 2 / 1 / span 1 / -1; }
+  .galgame-dialog:not(:has(.galgame-dialog__transcript)) .galgame-dialog__controls { grid-area: 1 / 2; }
   .galgame-dialog__tools { gap: 0; }
   .galgame-dialog__controls button { min-width: var(--space-6); }
   .galgame-dialog__speaker { max-inline-size: 7ch; }

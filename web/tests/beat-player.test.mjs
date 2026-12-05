@@ -38,3 +38,15 @@ test("BeatPlayer keeps explicit action beats together and splits uncued prose at
   assert.ok(live.length >= 2 && live.length <= 4);
   assert.equal(live.map(beat => beat.text).join(" "), prose);
 });
+
+test("BeatPlayer keeps a formula together across sentence boundaries and streamed chunks", () => {
+  const beats = [];
+  const player = new BeatPlayer(beat => beats.push(beat));
+  const feed = delta => player.feed({ type: "text_message_content", payload: { delta }, turn_id: "live" });
+  feed("这是一段足够长的课堂推导，我们先逐步比较下面的两个量，使用这个公式：\\");
+  feed("[x=\\text{成立！}");
+  assert.equal(beats.length, 0);
+  feed("+1\\]。再把结果代回题目。");
+  player.feed({ type: "run_finished", payload: {}, turn_id: "live" });
+  assert.ok(beats[0].text.includes("\\[x=\\text{成立！}+1\\]"));
+});

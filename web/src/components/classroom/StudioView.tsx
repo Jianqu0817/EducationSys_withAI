@@ -11,6 +11,8 @@ import {SelectionAskButton} from '../../app/SourceReader'
 import type {SubmitConceptMap} from '../../whiteboard/conceptBuilder'
 import {InteractiveCardWidget} from '../../whiteboard/InteractiveCardWidget'
 import {windowsVoiceTyping} from '../../multimodal/speechInput'
+import {submitTextarea} from '../../app/shortcuts'
+import {cardLabels} from '../../app/classroomLabels'
 
 export function Composer({busy, draft, onDraft, onSend, speech, onAbort, generating}: {
   busy: boolean; draft: string; onDraft: (draft: string | ((previous: string) => string)) => void
@@ -21,7 +23,25 @@ export function Composer({busy, draft, onDraft, onSend, speech, onAbort, generat
 }) {
   const [submitting, setSubmitting] = useState(false)
   const [showDictationHint, setShowDictationHint] = useState(false)
-  const inputRef = useRef<HTMLInputElement>(null)
+  const inputRef = useRef<HTMLTextAreaElement>(null)
+  useLayoutEffect(() => {
+    const input = inputRef.current
+    const form = input?.form
+    if (!input || !form || CSS.supports('field-sizing', 'content')) return
+    const resize = () => {
+      input.style.height = 'auto'
+      input.style.height = input.scrollHeight + 'px'
+    }
+    resize()
+    let width = input.clientWidth
+    const observer = new ResizeObserver(() => {
+      if (width === input.clientWidth) return
+      width = input.clientWidth
+      resize()
+    })
+    observer.observe(form)
+    return () => observer.disconnect()
+  }, [draft])
   useLayoutEffect(() => {
     if (showDictationHint) inputRef.current?.scrollIntoView({block:'nearest'})
   }, [showDictationHint])
@@ -41,8 +61,9 @@ export function Composer({busy, draft, onDraft, onSend, speech, onAbort, generat
       按 <kbd>Win</kbd> + <kbd>H</kbd> 启动 Windows 听写，识别结果会填到输入框。
     </p>}
     <form className="composer" onSubmit={send}>
-      <input ref={inputRef} aria-label="给老师发消息" placeholder="输入问题或写下你的答案…" value={draft}
+      <textarea ref={inputRef} rows={1} aria-label="给老师发消息" placeholder="输入问题或写下你的答案…" value={draft}
         aria-describedby={showDictationHint ? 'classroom-dictation-hint' : undefined}
+        onKeyDown={event => submitTextarea(event, !busy && !generating && !submitting && !!draft.trim(), true)}
         onChange={event => onDraft(event.target.value)}/>
       {windowsVoiceTyping ? <button type="button" className="icon-btn" title="Windows 听写（Win + H）" aria-label="Windows 听写"
         onClick={() => {inputRef.current?.focus(); setShowDictationHint(true)}}><Mic aria-hidden="true"/></button> :
@@ -51,7 +72,7 @@ export function Composer({busy, draft, onDraft, onSend, speech, onAbort, generat
           onClick={speech.onToggle}>{speech.listening ? <MicOff aria-hidden="true"/> : <Mic aria-hidden="true"/>}</button>}
       {generating && onAbort ? <button type="button" className="button" onClick={onAbort}>
         <Square aria-hidden="true"/>停止生成
-      </button> : <button type="submit" className="primary icon-btn" title="发送" aria-label="发送"
+      </button> : <button type="submit" className="primary icon-btn" title="发送（Enter / Ctrl+Enter，Shift+Enter 换行）" aria-label="发送"
         disabled={busy || submitting || !draft.trim()}><ArrowUp/></button>}
     </form>
   </>
@@ -105,7 +126,7 @@ export function ClassroomControls({sessionId, mode, busy, onModeChange, onSend}:
         const choice = event.target.value
         if (choice === 'guided' || choice === 'socratic' || choice === 'self_directed') void select(choice)
       }}>
-        {selected === 'hybrid' && <option value="hybrid" disabled>混合引导（当前）</option>}
+        {selected === 'hybrid' && <option value="hybrid" disabled>老师与我共同推进（当前）</option>}
         <option value="guided">老师引导</option>
         <option value="socratic">苏格拉底追问</option>
         <option value="self_directed">自主探索</option>
@@ -115,11 +136,6 @@ export function ClassroomControls({sessionId, mode, busy, onModeChange, onSend}:
     <small className="empty">选择或退出苏格拉底追问时，会在对话中发送你的授课偏好。</small>
     {error && <p className="form-error" role="alert">{error}</p>}
   </div>
-}
-
-const cardLabels: Record<string, string> = {
-  learning_contract: '学习契约', comprehension_check: '理解检查', hint_ladder: '渐进提示',
-  practice_task: '课堂练习', teach_back: '复述验收',
 }
 
 type InteractionCardProps = {
@@ -154,15 +170,16 @@ function ContractCard({card, busy, isDemo, onAnswer}: InteractionCardProps) {
 
   return <article className={card.card_kind === 'learning_contract' ? 'interaction-card learning-contract' : 'interaction-card'}>
     <div className="eyebrow">{cardLabels[card.card_kind ?? ''] ?? '课堂互动'}</div>
-    <h3>{card.title}</h3><p>{card.prompt}</p>
+    <h3>{card.title}</h3><div className="classroom-rich-text"><MarkdownText source={card.prompt}/></div>
     {!isDemo && (contract?.submitted ? <small role="status">已提交，老师会在课堂中回应。</small> :
       card.options?.length ? <div className="card-options">
         {card.options.map(option => <button type="button" className="button" disabled={busy || submitting}
-          onClick={() => void answer(option)} key={option}>{option}</button>)}
+          onClick={() => void answer(option)} key={option}><MarkdownText inline source={option}/></button>)}
       </div> : <form className="contract-response" onSubmit={event => {event.preventDefault(); void answer(draft)}}>
         <label>你的回应<textarea rows={2} value={draft} placeholder="写下你的想法"
+          onKeyDown={event => submitTextarea(event, !busy && !submitting && !!draft.trim())}
           onChange={event => editResponse(card, {draft:event.target.value})}/></label>
-        <button className="button" disabled={busy || submitting || !draft.trim()}>提交</button>
+        <button className="button" title="提交（Ctrl+Enter）" disabled={busy || submitting || !draft.trim()}>提交</button>
       </form>)}
     {failed && <p className="form-error" role="alert">回答未提交，请重试。</p>}
   </article>

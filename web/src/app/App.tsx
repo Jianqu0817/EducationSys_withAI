@@ -79,6 +79,7 @@ export default function App() {
   const [drawer, setDrawer] = useState<DrawerTab | null>(null)
   const [quote, setQuote] = useState('')
   const [boardReading, setBoardReading] = useState(false)
+  const [boardExpanded, setBoardExpanded] = useState(false)
   const [modal, setModal] = useState<'settings'|'setup'|'summary'|'workshop'|'workspace'|'lesson-options'|null>(null)
   const lessonOptionsTrigger = useRef<HTMLButtonElement>(null)
   const [approvalNotice,setApprovalNotice] = useState(0)
@@ -298,6 +299,17 @@ export default function App() {
     return () => window.removeEventListener('keydown', close)
   }, [drawer, modal])
 
+  useEffect(() => {
+    if (!immersive || !boardExpanded || modal || drawer || approvalOpen || boardReading) return
+    const close = (event: KeyboardEvent) => {
+      if (event.key !== 'Escape' || event.repeat || event.defaultPrevented || event.isComposing
+        || document.querySelector('dialog[open], [popover]:popover-open')) return
+      setBoardExpanded(false)
+    }
+    window.addEventListener('keydown', close)
+    return () => window.removeEventListener('keydown', close)
+  }, [immersive, boardExpanded, modal, drawer, approvalOpen, boardReading])
+
   const soundEnabled = classroomSoundEnabled(appearance)
   useEffect(() => {
     if (audioArmed || !soundEnabled) return
@@ -470,7 +482,8 @@ export default function App() {
   const welcome = !active && <ClassroomStart onSetup={openSetup} onDemo={watchDemo}
     onResume={session => enterCourse(session.session_id, session.kind)}/>
 
-  return <BoardReadingContext.Provider value={{onAskQuote:askQuote,onReadingChange:setBoardReading}}><div className={'workbench' + (navCollapsed ? ' nav-collapsed' : '')} data-immersive={immersive}>
+  return <BoardReadingContext.Provider value={{onAskQuote:askQuote,onReadingChange:setBoardReading}}><div className={'workbench' + (navCollapsed ? ' nav-collapsed' : '')}
+    data-immersive={immersive} data-board-expanded={immersive && boardExpanded}>
     <aside className="sidebar" aria-label="工作台导航">
       <div className="brand"><span className="brand-icon"><BookOpen/></span>
         <span className="nav-label">LearnHarness</span></div>
@@ -526,6 +539,7 @@ export default function App() {
           context={demo ? '论文精读 · 示范课' : '互动研习'}
           sceneId={scene} sceneName={sceneName} status={status} personaId={persona} teacher={teacher}
           modalOpen={modal !== null || drawer !== null || approvalOpen || boardReading} isDemo={demo}
+          boardExpanded={immersive && boardExpanded} onToggleBoardExpanded={() => setBoardExpanded(value => !value)}
           voiceOn={sound.narrating} voiceBusy={sound.waiting} voiceRead={sound.read} voiceFailed={!!sound.error}
           onVoice={()=>{
             if (sound.narrating) {sound.pause(); return}

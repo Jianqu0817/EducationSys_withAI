@@ -5,6 +5,9 @@ import type {Source} from '../../app/protocol'
 import {SourceReader} from '../../app/SourceReader'
 import type {PdfRegionQuestion} from './PdfVisionPane'
 import {Transcript} from './Transcript'
+import {MarkdownText} from '../MarkdownText'
+import {submitTextarea} from '../../app/shortcuts'
+import {icapLabels} from '../../app/classroomLabels'
 
 const tabs = [
   {id:'source', label:'原文', icon:BookOpen},
@@ -68,8 +71,8 @@ function SideQuestion({sessionId, isDemo, quote, regionReference, onClearQuote}:
     <p className="empty">下面是固定的追问示例。正式课堂可以直接发送新问题。</p>
     {quote && <blockquote>{quote}</blockquote>}
     <details className="report-card">
-      <summary>为什么要除以 √dₖ？</summary>
-      <p>维度变大时，点积分数容易拉开。除以 √dₖ 会压回分数差，避免 Softmax 过早把权重集中给一项。</p>
+      <summary><MarkdownText inline source={String.raw`为什么要除以 $\sqrt{d_k}$？`}/></summary>
+      <MarkdownText source={String.raw`维度变大时，点积分数容易拉开。除以 $\sqrt{d_k}$ 会压回分数差，避免 Softmax 过早把权重集中给一项。`}/>
     </details>
   </section>
 
@@ -83,15 +86,16 @@ function SideQuestion({sessionId, isDemo, quote, regionReference, onClearQuote}:
     </figure>}
     {sessionId && <form className="side-composer" onSubmit={ask}>
       <textarea aria-label="侧边问题" value={question} onChange={event => setQuestion(event.target.value)} rows={3}
+        onKeyDown={event => submitTextarea(event, !loading && !busy && !!question.trim())}
         placeholder="想单独确认什么？"/>
-      <button className="primary" disabled={loading || busy || !question.trim()}><Send/>{busy ? '正在回答…' : '发送追问'}</button>
+      <button className="primary" title="发送追问（Ctrl+Enter）" disabled={loading || busy || !question.trim()}><Send/>{busy ? '正在回答…' : '发送追问'}</button>
     </form>}
     {loading && <p className="empty" role="status">正在读取追问记录…</p>}
     {error && <p className="form-error" role="alert">{error}</p>}
     {exchanges.map(exchange => <article key={exchange.exchange_id} className="report-card">
-      <h3>{exchange.question}</h3>
+      <h3><MarkdownText inline source={exchange.question}/></h3>
       {exchange.selected_quote && <blockquote>{exchange.selected_quote}</blockquote>}
-      <p>{exchange.answer}</p>
+      <div className="classroom-rich-text"><MarkdownText source={exchange.answer}/></div>
     </article>)}
   </section>
 }
@@ -142,12 +146,12 @@ function Assessment({sessionId, isDemo}: {sessionId?: string; isDemo: boolean}) 
     {reports.map(report => <article className="report-card" key={report.report_id}>
       <h3>独立评估</h3>
       <div className="inline-actions">
-        <span className="badge">SOLO {report.overall_solo_level}</span>
-        <span className="badge">ICAP {report.dominant_icap_mode}</span>
+        <span className="badge" title="SOLO 理解层级（1–5）">理解深度 {report.overall_solo_level} / 5</span>
+        <span className="badge" title="ICAP 学习投入方式">参与方式 · {icapLabels[report.dominant_icap_mode]}</span>
       </div>
       <small>教学结构 {report.structure_score}/5 · 语气 {report.tone_score}/5</small>
       {report.pseudo_effective_flag && <p className="form-error">报告提示：交流顺畅，但教学结构需要调整。</p>}
-      {report.summary && <p>{report.summary}</p>}
+      {report.summary && <div className="classroom-rich-text"><MarkdownText source={report.summary}/></div>}
       {report.friction_points?.map((point, index) => <div key={index}>
         <b>{point.symptom}</b><blockquote>{point.evidence_quote}</blockquote>
       </div>)}

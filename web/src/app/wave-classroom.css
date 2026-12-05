@@ -91,6 +91,10 @@
   .workbench[data-immersive="true"] :is(.layout-switch, .lesson-options-trigger) span { display: none; }
 }
 
+.workbench[data-board-expanded="true"] { grid-template: minmax(0, 1fr) / minmax(0, 1fr); }
+.workbench[data-board-expanded="true"] > :is(.topbar, .sidebar) { display: none; }
+.workbench[data-board-expanded="true"] > .main-view { grid-area: 1 / 1; }
+
 .classroom-rich-text { min-width: 0; overflow-wrap: anywhere; }
 .classroom-rich-text table {
   display: block;
