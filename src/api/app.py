@@ -7,7 +7,7 @@ import logging
 import re
 import sys
 from asyncio import timeout
-from contextlib import asynccontextmanager
+from contextlib import ExitStack, asynccontextmanager, suppress
 from contextvars import ContextVar
 from email import policy
 from email.parser import BytesParser
@@ -307,6 +307,46 @@ def _local_settings_request(request: Request) -> None:
         raise HTTPException(403, "请从本机工作台管理设置。")
 
 
+def _replace_settings_files(staged_files: list[tuple[Path, Path]]) -> None:
+    """Publish staged settings together, restoring earlier replacements on failure."""
+    backups: dict[Path, Path | None] = {}
+    replaced: list[Path] = []
+    keep_backups: set[Path] = set()
+    try:
+        # Same-filesystem backups allow atomic rollback after a later replacement fails.
+        for _, destination in staged_files:
+            backups[destination] = None
+            if destination.is_file():
+                with NamedTemporaryFile(
+                    dir=destination.parent, prefix=f".{destination.name}.", suffix=".bak", delete=False,
+                ) as temporary:
+                    backup = Path(temporary.name)
+                backups[destination] = backup
+                copy2(destination, backup)
+        try:
+            for staged, destination in staged_files:
+                staged.replace(destination)
+                replaced.append(destination)
+        except OSError:
+            for destination in reversed(replaced):
+                backup = backups[destination]
+                try:
+                    if backup is None:
+                        destination.unlink(missing_ok=True)
+                    else:
+                        backup.replace(destination)
+                except OSError:
+                    # Preserve the original backup if the filesystem also refuses rollback.
+                    keep_backups.add(destination)
+            raise
+    finally:
+        for destination, backup in backups.items():
+            if backup is not None and destination not in keep_backups:
+                # Cleanup failure must not turn a committed save into a reported failure.
+                with suppress(OSError):
+                    backup.unlink(missing_ok=True)
+
+
 def _log_outside_llm_probe(_record: logging.LogRecord) -> bool:
     return not _LLM_PROBE_ACTIVE.get()
 
@@ -482,15 +522,16 @@ def create_app(
                 raise HTTPException(422, "无法启用真实模型，请先配置模型及对应服务的 API Key。") from None
 
         # Validation, persistence and switching do not yield to another settings request or turn.
-        if patch.fake_provider is not None and patch.fake_provider != rt.registry.force_fake and any(
-            active.task is not None and not active.task.done() for active in rt._active_turns.values()
-        ):
-            raise HTTPException(409, "课堂正在生成回复，请等待完成或停止生成后再切换模型模式。")
+        if patch.fake_provider is not None and patch.fake_provider != rt.registry.force_fake and rt.generation_busy:
+            raise HTTPException(409, "正在生成课程、回复或处理后台任务，请等待完成后再切换模型模式。")
 
         try:
-            if model_updates:
-                # A service address and its credential must change together, even if a write fails.
-                with TemporaryDirectory(dir=dotenv_file.parent) as staging_dir:
+            with ExitStack() as staging:
+                staged_files: list[tuple[Path, Path]] = []
+                if model_updates:
+                    staging_dir = staging.enter_context(TemporaryDirectory(
+                        dir=dotenv_file.parent, ignore_cleanup_errors=True,
+                    ))
                     staged_env = Path(staging_dir) / dotenv_file.name
                     if dotenv_file.is_file():
                         copy2(dotenv_file, staged_env)
@@ -509,26 +550,25 @@ def create_app(
                         else:
                             persisted = str(value)
                         set_key(staged_env, key.upper(), persisted, quote_mode="never" if clearing else "always", encoding="utf-8")
-                    staged_env.replace(dotenv_file)
-                for key, value in model_updates.items():
-                    setattr(rt.settings, key, value)
-                if "fake_provider" in model_updates:
-                    rt.registry.force_fake = rt.settings.fake_provider
-            if prefs:
-                fields = updated.model_fields_set | {"theme", "font_scale", "default_persona_id", "default_scene_id"}
-                with NamedTemporaryFile(
-                    mode="w", encoding="utf-8", dir=preferences_file.parent, suffix=".tmp", delete=False,
-                ) as temporary:
-                    temporary_path = Path(temporary.name)
-                    try:
+                    staged_files.append((staged_env, dotenv_file))
+                if prefs:
+                    fields = updated.model_fields_set | {"theme", "font_scale", "default_persona_id", "default_scene_id"}
+                    preferences_staging = staging.enter_context(TemporaryDirectory(
+                        dir=preferences_file.parent, ignore_cleanup_errors=True,
+                    ))
+                    with NamedTemporaryFile(
+                        mode="w", encoding="utf-8", dir=preferences_staging, suffix=".tmp", delete=False,
+                    ) as temporary:
                         temporary.write(updated.model_dump_json(include=fields, indent=2) + "\n")
-                        temporary.close()
-                        temporary_path.replace(preferences_file)
-                    finally:
-                        temporary.close()
-                        temporary_path.unlink(missing_ok=True)
+                    staged_files.append((Path(temporary.name), preferences_file))
+                _replace_settings_files(staged_files)
         except OSError:
             raise HTTPException(500, "无法写入本机设置。") from None
+        # Shared runtime settings and registry change only after every file is committed.
+        for key, value in model_updates.items():
+            setattr(rt.settings, key, value)
+        if "fake_provider" in model_updates:
+            rt.registry.force_fake = rt.settings.fake_provider
         return settings_view()
 
     @app.post("/api/settings/test-llm")

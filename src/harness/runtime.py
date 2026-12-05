@@ -8,6 +8,7 @@ import re
 import uuid
 from dataclasses import dataclass, field
 from datetime import datetime, timezone
+from functools import wraps
 from pathlib import Path
 from typing import Any, AsyncIterator, Literal
 
@@ -82,6 +83,18 @@ class LessonProgressError(ValueError):
 
 class SessionNotFoundError(KeyError):
     """Raised when session_id does not exist."""
+
+
+def _generation_operation(method):
+    @wraps(method)
+    async def tracked(self, *args, **kwargs):
+        # Keep multi-call operations protected even while they await non-model work.
+        self._generation_count += 1
+        try:
+            return await method(self, *args, **kwargs)
+        finally:
+            self._generation_count -= 1
+    return tracked
 
 
 @dataclass
@@ -312,6 +325,10 @@ class BackgroundJobManager:
         runner = self._run_assessment_job if job.job_type == "assess" else self._run_memory_job
         self._tasks[job.job_id] = asyncio.create_task(runner(job.job_id, job.session_id))
 
+    @property
+    def has_pending_jobs(self) -> bool:
+        return any(not task.done() for task in self._tasks.values())
+
     async def await_job(self, job_id: str) -> JobRecord | None:
         task = self._tasks.get(job_id)
         if task is not None:
@@ -398,8 +415,9 @@ class BackgroundJobManager:
                     if event.type == "internal_thought" and event.payload.get("kind") == "review_outcome"
                 }
                 for upd in report.proposed_mastery_updates:
+                    quote = (upd.evidence_quote or "").strip()
                     evidence_turn = next((t.turn_id for t in reversed(sanitized) if t.role == "user"
-                                          and upd.evidence_quote and upd.evidence_quote in t.content), None)
+                                          and quote and quote in t.content), None)
                     decision, _ = self.sqlite_store.apply_gated_mastery_update(
                         session.learner_id,
                         upd, session_id=session_id, turn_id=evidence_turn,
@@ -598,6 +616,7 @@ class LearningHarnessRuntime:
             self.sqlite_store, skills_dir=skills_dir, data_dir=self.data_dir, registry=self.registry,
         )
 
+        self._generation_count = 0
         self._session_locks: dict[str, asyncio.Lock] = {}
         self._active_turns: dict[str, _ActiveTurn] = {}
         self._subscribers: dict[str, set[asyncio.Queue[UIEvent]]] = {}
@@ -612,6 +631,47 @@ class LearningHarnessRuntime:
             consolidator=self.consolidator,
             emit_fn=self._emit_event,
         )
+        self._recover_interrupted_turns()
+
+    @property
+    def generation_busy(self) -> bool:
+        return bool(self._generation_count or self.jobs.has_pending_jobs or any(
+            active.task is not None and not active.task.done() for active in self._active_turns.values()
+        ))
+
+    def _recover_interrupted_turns(self) -> None:
+        for session in self.sqlite_store.list_sessions():
+            events = self.jsonl_store.read_events(session.session_id)
+            terminal = {event.turn_id for event in events if event.type in ("run_finished", "run_error")}
+            pending = {event.turn_id for event in events if event.type == "run_started" and event.turn_id}
+            if session.active_turn_id:
+                pending.add(session.active_turn_id)
+            pending -= terminal
+            if pending:
+                saved_ids = {message.message_id for message in self.jsonl_store.read_messages(session.session_id)}
+                partials: dict[tuple[str, str], list[str]] = {}
+                for event in _learner_replay(events):
+                    if event.turn_id in pending and event.type == "text_message_content":
+                        message_id = event.payload["message_id"]
+                        if message_id not in saved_ids:
+                            partials.setdefault((event.turn_id, message_id), []).append(event.payload["delta"])
+                for (turn_id, message_id), chunks in partials.items():
+                    content = "".join(chunks)
+                    if content.strip():
+                        self.jsonl_store.append_message(CanonicalMessage(
+                            message_id=message_id, session_id=session.session_id, turn_id=turn_id,
+                            role="assistant", content=content, partial=True, stage_id=session.current_stage_id,
+                        ))
+                        self._append_event(session.session_id, turn_id, "text_message_end", {"message_id": message_id})
+                for turn_id in sorted(pending):
+                    self._append_event(session.session_id, turn_id, "run_error", {
+                        "turn_id": turn_id, "recovered": True,
+                        "error": "服务重启中断了上一轮回复，已保留收到的内容，可以继续提问。",
+                    })
+            if session.active_turn_id:
+                recovered = session.model_copy(update={"active_turn_id": None})
+                self.sqlite_store.save_session(recovered)
+                self.jsonl_store.save_meta(recovered)
 
     @property
     def personas(self) -> PersonaCatalog:
@@ -690,6 +750,7 @@ class LearningHarnessRuntime:
         if sum(m.role == "user" and m.visibility == "user" for m in messages) >= 3:
             self.jobs.submit_memory_consolidation(prior_id)
 
+    @_generation_operation
     async def interview_course(
         self,
         *,
@@ -741,6 +802,7 @@ class LearningHarnessRuntime:
             )
         return decision
 
+    @_generation_operation
     async def create_session(
         self,
         *,
@@ -869,6 +931,7 @@ class LearningHarnessRuntime:
         plan = self.sqlite_store.get_course_plan(course_key)
         return directive if not plan or plan.current_lesson_index == blueprint.lesson_index else None
 
+    @_generation_operation
     async def create_next_lesson(self, previous_session_id: str) -> tuple[SessionState, LessonBlueprint, CoursePlan]:
         async with self._get_session_lock(previous_session_id):
             previous, old_bp = self.get_session(previous_session_id)
@@ -937,6 +1000,7 @@ class LearningHarnessRuntime:
             assert updated_plan is not None
             return session, blueprint, updated_plan
 
+    @_generation_operation
     async def create_practice_session(
         self, *, source_session_id: str | None = None, topic: str = "",
         learner_id: str = "default_learner", persona_id: str = DEFAULT_PERSONA,
@@ -979,6 +1043,7 @@ class LearningHarnessRuntime:
                                       title="变式练习", prompt=problem["prompt"])
         self._append_event(session.session_id, turn_id, "interaction_card", card.model_dump(exclude_none=True))
 
+    @_generation_operation
     async def generate_homework_pack(self, session_id: str) -> dict[str, Any]:
         session, blueprint = self.get_session(session_id)
         if session.kind == "practice" and session.active_problem_id:
@@ -1002,6 +1067,7 @@ class LearningHarnessRuntime:
         self.jsonl_store.save_meta(updated)
         return updated
 
+    @_generation_operation
     async def research_for_course(
         self,
         course_id: str,
@@ -1677,8 +1743,25 @@ class LearningHarnessRuntime:
 
         if tool_name == "patch_whiteboard":
             try:
-                wb_payload = WhiteboardPatchPayload.model_validate(args)
+                if args.get("action") == "new_page" and not args.get("page_id"):
+                    raise ValueError("新建板书页需要明确的 page_id。")
+                patch = {"page_id": self._teaching_page(session.session_id), **args}
+                wb_payload = WhiteboardPatchPayload.model_validate(patch)
                 block = wb_payload.block
+                if block is not None:
+                    if wb_payload.action in ("focus_page", "clear_page"):
+                        raise ValueError("切换或清空页面不能同时写入图块，请单独使用 upsert_block。")
+                    if wb_payload.action == "append_graph" and ("action" not in args or block["kind"] != "concept_graph"):
+                        if wb_payload.nodes or wb_payload.edges:
+                            raise ValueError("图块写入和概念图增量更新请分开调用。")
+                        wb_payload.action = "upsert_block"
+                known_pages = {"page_1"} | {
+                    event.payload["page_id"] for event in self.jsonl_store.read_events(session.session_id)
+                    if event.type == "whiteboard_patch" and event.payload.get("action") == "new_page"
+                    and event.payload.get("page_id")
+                }
+                if wb_payload.action != "new_page" and wb_payload.page_id not in known_pages:
+                    raise ValueError("目标板书页不存在，请先用 new_page 创建页面。")
                 if (
                     wb_payload.action == "append_graph"
                     and wb_payload.operation in ("add_node", "update_node", "add_edge")
@@ -1699,7 +1782,7 @@ class LearningHarnessRuntime:
                     if not isinstance(svg, str):
                         raise ValueError("SVG 图块的 data.svg 必须是字符串。")
                     block["data"]["svg"] = sanitize_svg(svg)
-                if (wb_payload.action == "upsert_block" and block is not None
+                if (wb_payload.action in ("upsert_block", "new_page") and block is not None
                         and block["kind"] != "markdown_doc" and "note" not in args):
                     # The existing text classroom reads note; preserve a usable summary there.
                     data = block["data"]
@@ -1708,7 +1791,11 @@ class LearningHarnessRuntime:
             except ValueError as exc:
                 return json.dumps({"error": str(exc)}, ensure_ascii=False), session
             await self._emit_event(session.session_id, turn_id, "whiteboard_patch", wb_payload.model_dump(mode="json"))
-            return json.dumps({"ok": True, "action": wb_payload.action, "operation": wb_payload.operation}), session
+            receipt = {"ok": True, "action": wb_payload.action, "operation": wb_payload.operation,
+                       "page_id": wb_payload.page_id}
+            if block is not None:
+                receipt["element_id"] = block["element_id"]
+            return json.dumps(receipt), session
 
         if tool_name == "request_workspace_command":
             try:
@@ -1860,6 +1947,7 @@ class LearningHarnessRuntime:
         return json.dumps({"error": f"Unknown tool: {tool_name}"}), session
 
     # -------- Non-Blocking Side Question Helper --------
+    @_generation_operation
     async def ask_side_question(
         self,
         session_id: str,
@@ -1930,6 +2018,7 @@ class LearningHarnessRuntime:
         return exchange
 
     # -------- Manual / Explicit Compaction & Assessment Helpers --------
+    @_generation_operation
     async def force_compact(self, session_id: str) -> str | None:
         self.get_session(session_id)
         history = self.jsonl_store.read_messages(session_id)

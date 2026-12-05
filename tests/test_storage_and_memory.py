@@ -2,7 +2,12 @@
 
 from __future__ import annotations
 
+import sqlite3
+from contextlib import closing
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
+
+import pytest
 
 from src.harness.models import CanonicalMessage, ProposedMasteryUpdate, UIEvent
 from src.harness.storage import JsonlSessionStore, SQLiteStore
@@ -98,3 +103,165 @@ def test_sqlite_4_layer_memory_and_storage_p2_enforcement(tmp_path: Path) -> Non
     assert len(state.user_insights) == 1
     assert state.user_insights[0].user_edited is True
     assert state.user_insights[0].pinned is True
+
+
+def _performance_update(**changes) -> ProposedMasteryUpdate:
+    return ProposedMasteryUpdate(
+        concept_id="matrix", concept_name="Matrix product", proposed_status="mastered",
+        evidence_type="independent_solve",
+        evidence_quote="I take row two from A and column one from B, then compute their dot product.",
+        solo_level=4,
+    ).model_copy(update=changes)
+
+
+@pytest.mark.parametrize("variant", ["same_quote", "different_excerpt", "different_type"])
+def test_review_advances_once_per_learner_turn_not_evidence_excerpt(tmp_path: Path, variant: str) -> None:
+    path = tmp_path / "reviews.db"
+    now = datetime(2026, 1, 1, tzinfo=timezone.utc)
+    excerpts = ["I take row two from A", "column one from B", "compute their dot product"]
+    types = ["teach_back", "counterexample", "explain_in_own_words"]
+    update = _performance_update()
+    for index in range(4):
+        store = SQLiteStore(path)  # Dedup must survive reopening, not rely on process state.
+        candidate = update
+        if index and variant == "different_excerpt":
+            candidate = update.model_copy(update={"evidence_quote": excerpts[index - 1]})
+        elif index and variant == "different_type":
+            candidate = update.model_copy(update={"evidence_type": types[index - 1]})
+        decision, state = store.apply_gated_mastery_update(
+            "learner", candidate, session_id="lesson", turn_id="answer", now=now + timedelta(hours=index),
+        )
+        assert decision.gate_passed and state.status == "mastered"
+        assert (state.interval_days, state.review_count, state.next_review_at) == (1, 1, now + timedelta(days=1))
+
+    persisted = SQLiteStore(path).get_full_learner_state("learner")
+    assert persisted.knowledge_states["matrix"] == state
+    assert len(persisted.evidence_records) == len(state.evidence_ids) == 4
+
+    # Identical text from a genuinely later turn remains an independent retrieval.
+    for count, interval in enumerate((3, 7, 21), start=2):
+        later = now + timedelta(days=count)
+        _, state = store.apply_gated_mastery_update(
+            "learner", update, session_id="lesson", turn_id=f"answer_{count}", now=later,
+        )
+        assert (state.interval_days, state.review_count, state.next_review_at) == (
+            interval, count, later + timedelta(days=interval),
+        )
+    assert SQLiteStore(path).get_full_learner_state("learner").knowledge_states["matrix"] == state
+
+
+def test_review_turn_identity_is_scoped_by_learner_session_and_concept(tmp_path: Path) -> None:
+    store = SQLiteStore(tmp_path / "reviews.db")
+    for learner, session, concept, interval, count in (
+        ("a", "lesson", "matrix", 1, 1),
+        ("b", "lesson", "matrix", 1, 1),
+        ("a", "other_lesson", "matrix", 3, 2),
+        ("a", "lesson", "vectors", 1, 1),
+    ):
+        _, state = store.apply_gated_mastery_update(
+            learner, _performance_update(concept_id=concept), session_id=session, turn_id="same_id",
+        )
+        assert (state.interval_days, state.review_count) == (interval, count)
+        assert SQLiteStore(store.db_path).get_full_learner_state(learner).knowledge_states[concept] == state
+
+
+@pytest.mark.parametrize("initial", [
+    {"evidence_type": "self_report"},
+    {"evidence_type": "recall"},
+    {"evidence_quote": "short"},
+    {"evidence_quote": "  \t\n"},
+    {"proposed_status": "tentative"},
+    {"misconception_detected": "Reverses row and column"},
+])
+def test_rejected_or_nonpassing_evidence_does_not_consume_a_successful_review(tmp_path: Path, initial: dict) -> None:
+    store = SQLiteStore(tmp_path / "reviews.db")
+    now = datetime(2026, 1, 1, tzinfo=timezone.utc)
+    _, rejected = store.apply_gated_mastery_update(
+        "learner", _performance_update(**initial), session_id="lesson", turn_id="answer", now=now,
+    )
+    assert rejected.status == "tentative" and rejected.review_count == 0
+    store = SQLiteStore(store.db_path)
+    _, accepted = store.apply_gated_mastery_update(
+        "learner", _performance_update(), session_id="lesson", turn_id="answer", now=now,
+    )
+    assert accepted.status == "mastered"
+    assert (accepted.interval_days, accepted.review_count) == (
+        3 if initial.get("misconception_detected") else 1, 1,
+    )
+    # Another valid excerpt of that corrected assessment is still only one success.
+    _, repeated = store.apply_gated_mastery_update(
+        "learner", _performance_update(evidence_quote="compute their dot product"),
+        session_id="lesson", turn_id="answer", now=now + timedelta(hours=1),
+    )
+    assert (repeated.interval_days, repeated.review_count, repeated.next_review_at) == (
+        accepted.interval_days, accepted.review_count, accepted.next_review_at,
+    )
+    persisted = SQLiteStore(store.db_path).get_full_learner_state("learner")
+    assert persisted.knowledge_states["matrix"] == repeated
+    assert len(persisted.evidence_records) == 3
+
+
+@pytest.mark.parametrize("grade", ["failed", "partial", "passed"])
+def test_practice_review_outcomes_are_distinguished_from_stored_evidence(tmp_path: Path, grade: str) -> None:
+    store = SQLiteStore(tmp_path / "reviews.db")
+    now = datetime(2026, 1, 1, tzinfo=timezone.utc)
+    # Exercise the same transactional writer used by close_practice_problem.
+    with store._conn() as conn:
+        _, initial = store._apply_gated_mastery_update(
+            conn, "learner", _performance_update(), session_id="practice", turn_id="answer",
+            topic="Matrix product", now=now, review_grade=grade,
+        )
+    assert initial.review_count == (1 if grade == "passed" else 0)
+    _, reassessed = SQLiteStore(store.db_path).apply_gated_mastery_update(
+        "learner", _performance_update(evidence_quote="compute their dot product"),
+        session_id="practice", turn_id="answer", now=now + timedelta(hours=1),
+    )
+    assert (reassessed.interval_days, reassessed.review_count) == (3 if grade == "failed" else 1, 1)
+    if grade == "passed":
+        assert reassessed.next_review_at == initial.next_review_at
+    assert SQLiteStore(store.db_path).get_full_learner_state("learner").knowledge_states["matrix"] == reassessed
+
+
+def test_a_later_failure_does_not_make_an_old_success_a_new_review(tmp_path: Path) -> None:
+    store = SQLiteStore(tmp_path / "reviews.db")
+    store.apply_gated_mastery_update("learner", _performance_update(), session_id="lesson", turn_id="answer")
+    store.apply_gated_mastery_update(
+        "learner", _performance_update(misconception_detected="Reverses row and column"),
+        session_id="lesson", turn_id="later_failure",
+    )
+    _, repeated = SQLiteStore(store.db_path).apply_gated_mastery_update(
+        "learner", _performance_update(evidence_type="teach_back"), session_id="lesson", turn_id="answer",
+    )
+    assert (repeated.interval_days, repeated.review_count) == (1, 0)
+    assert SQLiteStore(store.db_path).get_full_learner_state("learner").knowledge_states["matrix"] == repeated
+
+
+def test_review_outcome_migration_preserves_existing_memory(tmp_path: Path) -> None:
+    store = SQLiteStore(tmp_path / "legacy.db")
+    store.update_profile("learner", {"background": "Existing learner background"})
+    store.add_user_insight("learner", category="preference", summary="Likes diagrams", evidence_quote="Draw it first")
+    store.upsert_proposition("learner", statement="Matrix product uses row-column dot products")
+    store.apply_gated_mastery_update("learner", _performance_update(), session_id="lesson", turn_id="answer")
+    store.apply_gated_mastery_update(
+        "learner", _performance_update(concept_id="rejected", evidence_type="self_report"),
+        session_id="lesson", turn_id="answer",
+    )
+    before = store.get_full_learner_state("learner")
+    with closing(sqlite3.connect(store.db_path)) as conn:
+        conn.execute("ALTER TABLE evidence_records DROP COLUMN review_advanced")
+        conn.commit()
+    reopened = SQLiteStore(store.db_path)
+    assert reopened.get_full_learner_state("learner").model_dump(exclude={"updated_at"}) == before.model_dump(
+        exclude={"updated_at"},
+    )
+    for concept in ("matrix", "rejected"):
+        _, state = reopened.apply_gated_mastery_update(
+            "learner", _performance_update(concept_id=concept, evidence_quote="compute their dot product"),
+            session_id="lesson", turn_id="answer",
+        )
+        assert (state.interval_days, state.review_count) == (1, 1)
+    after = SQLiteStore(store.db_path).get_full_learner_state("learner")
+    assert after.profile == before.profile
+    assert after.user_insights == before.user_insights
+    assert after.proposition_graph == before.proposition_graph
+    assert {e.evidence_id for e in before.evidence_records} < {e.evidence_id for e in after.evidence_records}

@@ -10,7 +10,7 @@ from httpx import ASGITransport, AsyncClient
 
 from src.api.app import create_app
 from src.harness.models import ProposedMasteryUpdate, WhiteboardPatchPayload
-from src.harness.projection import build_dynamic_system_prompt
+from src.harness.projection import build_dynamic_system_prompt, current_board_target_ids
 from src.harness.providers.base import StreamDelta
 from src.harness.providers.registry import HarnessSettings
 from src.harness.runtime import LearningHarnessRuntime
@@ -90,6 +90,67 @@ async def test_live_turn_persists_and_streams_sanitized_board_and_stage(classroo
     assert [e.model_dump(mode="json") for e in classroom.jsonl_store.read_events(sid)
             if e.type in ("whiteboard_patch", "stage_directive")] == diagrams
     assert events[-1]["type"] == "run_finished"
+
+
+async def test_board_blocks_target_current_page_and_survive_replay(classroom):
+    session, blueprint = await classroom.create_session(topic="Newton's second law")
+
+    async def patch(args):
+        result, _ = await classroom._execute_teacher_tool(
+            session=session, blueprint=blueprint, turn_id="board-turn", tool_name="patch_whiteboard",
+            arguments_json=json.dumps(args),
+        )
+        return json.loads(result)
+
+    block = {"element_id": "notes", "kind": "markdown_doc", "title": "课堂笔记",
+             "data": {"markdown": "# 牛顿第二定律\n\n$$F=ma$$\n\n|量|意义|\n|---|---|\n|m|质量|"}}
+    receipt = await patch({"action": "new_page", "page_id": "page_3", "page_title": "板块模型", "block": block})
+    assert receipt["ok"] and (receipt["page_id"], receipt["element_id"]) == ("page_3", "notes")
+    assert "notes" in current_board_target_ids(classroom.jsonl_store.read_events(session.session_id))
+    pointing, _ = await classroom._execute_teacher_tool(
+        session=session, blueprint=blueprint, turn_id="board-turn", tool_name="direct_stage",
+        arguments_json=json.dumps({"emotion": "focused", "pose": "point", "pointer_target_id": "notes"}),
+    )
+    assert "error" not in json.loads(pointing)
+    formula = {"element_id": "formula", "kind": "markdown_math", "data": {"markdown": "$a=F/m$"}}
+    implicit = await patch({"action": "upsert_block", "block": formula})
+    assert implicit["page_id"] == "page_3"
+    normalized = await patch({"page_id": "page_3", "block": {**formula, "element_id": "missing-action"}})
+    assert normalized["action"] == "upsert_block" and normalized["page_id"] == "page_3"
+    legacy = await patch({"action": "append_graph", "block": {**formula, "element_id": "legacy-block"}})
+    assert legacy["action"] == "upsert_block"
+    explicit = await patch({"action": "upsert_block", "page_id": "page_1", "block": formula})
+    assert explicit["page_id"] == "page_1" and classroom._teaching_page(session.session_id) == "page_3"
+
+    events = classroom.jsonl_store.read_events(session.session_id)
+    validator = jsonschema.Draft202012Validator(json.loads(_SCHEMA.read_text(encoding="utf-8")))
+    for event in events:
+        validator.validate(event.model_dump(mode="json"))
+    replayed = LearningHarnessRuntime(settings=classroom.settings, force_fake=True)
+    assert replayed._teaching_page(session.session_id) == "page_3"
+    assert set(current_board_target_ids(replayed.jsonl_store.read_events(session.session_id))) == {
+        "notes", "formula", "missing-action", "legacy-block",
+    }
+
+
+@pytest.mark.parametrize("args", [
+    {"action": "upsert_block", "page_id": "missing"},
+    {"action": "focus_page", "page_id": "missing"},
+    {"action": "clear_page", "page_id": "missing"},
+    {"action": "new_page"},
+    {"action": "clear_page", "page_id": "page_1"},
+    {"action": "focus_page", "page_id": "page_1"},
+])
+async def test_board_rejects_unrenderable_commands_without_persisting_success(classroom, args):
+    session, blueprint = await classroom.create_session(topic="Invalid board commands")
+    args = {**args, "block": {"element_id": "notes", "kind": "markdown_math", "data": {"markdown": "$F=ma$"}}}
+    before = classroom.jsonl_store.read_events(session.session_id)
+    result, _ = await classroom._execute_teacher_tool(
+        session=session, blueprint=blueprint, turn_id="invalid-board", tool_name="patch_whiteboard",
+        arguments_json=json.dumps(args),
+    )
+    assert "error" in json.loads(result)
+    assert classroom.jsonl_store.read_events(session.session_id) == before
 
 
 async def test_persona_changes_surface_style_without_changing_rules_or_evidence(classroom):

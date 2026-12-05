@@ -7,7 +7,7 @@ import re
 from collections.abc import Callable
 from typing import Self
 
-from pydantic import BaseModel, ConfigDict, Field, model_validator
+from pydantic import BaseModel, ConfigDict, Field, ValidationError, model_validator
 
 from ..harness.models.lesson_blueprint import ScenarioType, TargetDepth
 from ..harness.providers.base import LLMProvider, LLMResult, ModelSlot, ProviderMessage
@@ -66,21 +66,51 @@ class IntakeAgent:
             },
             ensure_ascii=False,
         )
-        result = await provider.complete(
-            messages=[
-                ProviderMessage(role="system", content=_INTAKE_PROMPT),
-                ProviderMessage(role="user", content=context),
-            ],
-            model=model_name,
-            slot=ModelSlot.STRONG,
-            temperature=0.2,
-        )
-        if on_result is not None:
-            on_result(result)
-        try:
-            decision = IntakeDecision.model_validate(_extract_json_block(result.content))
-        except ValueError as exc:
-            raise IntakeDecisionError("访谈没有产出可用的开课信息，请重试这一轮。") from exc
+        messages = [
+            ProviderMessage(role="system", content=_INTAKE_PROMPT),
+            ProviderMessage(role="user", content=context),
+        ]
+        prompt_tokens = completion_tokens = 0
+        for attempt in range(2):
+            # Only output validation failures are repairable; provider/callback errors propagate.
+            result = await provider.complete(
+                messages=messages,
+                model=model_name,
+                slot=ModelSlot.STRONG,
+                temperature=0.2,
+            )
+            prompt_tokens += result.prompt_tokens
+            completion_tokens += result.completion_tokens
+            if on_result is not None:
+                on_result(result)
+            try:
+                decision = IntakeDecision.model_validate(_extract_json_block(result.content))
+            except ValueError as exc:
+                failure, fields = _intake_failure(result, exc)
+                if attempt == 1:
+                    raise IntakeDecisionError(
+                        f"访谈没有产出可用的开课信息：{failure}。自动修复未成功，请重试这一轮。"
+                    ) from None
+                repair_context = json.dumps(
+                    {
+                        "error_category": failure,
+                        "field_paths": fields,
+                        "expected_schema": IntakeDecision.model_json_schema(),
+                    },
+                    ensure_ascii=False,
+                )
+                # Regenerate from the original interview, not partial output or private reasoning.
+                repair_prompt = (
+                    f"{_INTAKE_PROMPT}\n\n## 修复访谈输出\n"
+                    "上一轮输出未通过结构校验。仅修复输出格式，沿用原访谈与全部就绪要求；"
+                    "不要编造目标或证据，不要为了满足结构而改成 ready=true。"
+                    "只输出一个完整、紧凑的 JSON 对象，不写内部分析或代码围栏。"
+                    "若达到输出长度上限，请精简表述而非遗漏必需字段。\n"
+                    f"{repair_context}"
+                )
+                messages = [ProviderMessage(role="system", content=repair_prompt), *messages[1:]]
+            else:
+                break
         if decision.ready and not _has_current_goal_evidence(decision, history):
             decision = decision.model_copy(
                 update={
@@ -93,7 +123,23 @@ class IntakeAgent:
                     ),
                 }
             )
-        return decision, result.prompt_tokens, result.completion_tokens
+        return decision, prompt_tokens, completion_tokens
+
+
+def _intake_failure(result: LLMResult, error: ValueError) -> tuple[str, list[str]]:
+    fields: list[str] = []
+    if isinstance(error, ValidationError):
+        for item in error.errors(include_input=False, include_context=False, include_url=False):
+            location = item["loc"]
+            # Extra-field names are model-controlled text, not safe diagnostic paths.
+            field = location[0] if len(location) == 1 and location[0] in IntakeDecision.model_fields else "$"
+            if field not in fields:
+                fields.append(field)
+    if result.stop_reason in {"length", "max_tokens"}:
+        return "模型输出达到长度上限", fields
+    if isinstance(error, ValidationError):
+        return "访谈信息字段校验失败", fields
+    return "访谈输出不是完整的有效 JSON", fields
 
 
 def _has_current_goal_evidence(decision: IntakeDecision, history: list[dict[str, str]]) -> bool:

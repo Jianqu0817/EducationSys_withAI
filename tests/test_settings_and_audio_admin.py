@@ -259,34 +259,121 @@ def test_real_mode_requires_proposed_credentials_without_writing(mode_client, tm
     assert not (rt.data_dir / "settings.json").exists()
 
 
-@pytest.mark.parametrize("failure_point", ["set_key", "replace"])
-def test_mode_write_failure_leaves_disk_and_runtime_unchanged(mode_client, tmp_path, monkeypatch, failure_point):
+@pytest.mark.parametrize("env_exists", [True, False])
+@pytest.mark.parametrize("prefs_exist", [True, False])
+@pytest.mark.parametrize("failure_point", ["set_key", "preferences_stage", "env_replace", "preferences_replace"])
+def test_mode_write_failure_leaves_disk_and_runtime_unchanged(
+    mode_client, tmp_path, monkeypatch, caplog, failure_point, env_exists, prefs_exist,
+):
     rt = mode_client.app.state.runtime
-    env = tmp_path / ".env"
-    before = env.read_bytes()
+    env, preferences = tmp_path / ".env", rt.data_dir / "settings.json"
+    if env_exists:
+        env.write_bytes(b"# Preserve exact bytes on rollback\r\nUNRELATED=preserve\r\nFAKE_PROVIDER=true\r\n")
+    else:
+        env.unlink()
+    if prefs_exist:
+        preferences.write_bytes(b'{"theme": "light", "font_scale": 1.1}\r\n')
+    before_files = {path: path.read_bytes() if path.exists() else None for path in (env, preferences)}
+    before_paths = set(tmp_path.rglob("*"))
+    before_settings = rt.settings.model_copy(deep=True)
+    before_view = mode_client.get("/api/settings").json()
     original_set_key, original_replace = api.set_key, Path.replace
+    replacements = []
 
     def fail_mode_write(path, key, *args, **kwargs):
         if key == "FAKE_PROVIDER":
             raise OSError("fixture-write-secret")
         return original_set_key(path, key, *args, **kwargs)
 
-    def fail_env_replace(path, target):
-        if target == env:
-            raise OSError("fixture-write-secret")
+    def fail_preferences_stage(*args, **kwargs):
+        raise OSError("fixture-write-secret")
+
+    def track_replace(path, target):
+        target = Path(target)
+        replacements.append(target)
+        if (failure_point == "env_replace" and target == env) or (
+            failure_point == "preferences_replace" and target == preferences
+        ):
+            raise PermissionError("fixture-write-secret")
         return original_replace(path, target)
 
-    if failure_point == "set_key":
-        monkeypatch.setattr(api, "set_key", fail_mode_write)
-    else:
-        monkeypatch.setattr(Path, "replace", fail_env_replace)
-    response = mode_client.patch("/api/settings", json={
-        "fake_provider": False, "llm_api_key": "fixture-new-key", "llm_model": "fixture-new-model",
-    })
+    with monkeypatch.context() as fail_write:
+        fail_write.setattr(Path, "replace", track_replace)
+        if failure_point == "set_key":
+            fail_write.setattr(api, "set_key", fail_mode_write)
+        elif failure_point == "preferences_stage":
+            fail_write.setattr(api.PresentationSettings, "model_dump_json", fail_preferences_stage)
+        response = mode_client.patch("/api/settings", json={
+            "fake_provider": False, "llm_api_key": "fixture-new-key", "llm_model": "fixture-new-model",
+            "theme": "dark", "font_scale": 1.2,
+        })
     assert response.status_code == 500 and "fixture-" not in response.text
-    assert env.read_bytes() == before
-    assert rt.settings.fake_provider and rt.registry.force_fake
-    assert not rt.settings.llm_api_key and rt.settings.llm_model == "gpt-4o-mini"
+    assert "fixture-write-secret" not in caplog.text and "fixture-new-key" not in caplog.text
+    assert {path: path.read_bytes() if path.exists() else None for path in before_files} == before_files
+    assert set(tmp_path.rglob("*")) == before_paths  # No leaked credential staging files or backups.
+    assert rt.settings == before_settings and rt.registry.force_fake
+    assert mode_client.get("/api/settings").json() == before_view
+    if failure_point in ("set_key", "preferences_stage"):
+        assert env not in replacements and preferences not in replacements
+
+
+@pytest.mark.parametrize("env_exists", [True, False])
+@pytest.mark.parametrize("prefs_exist", [True, False])
+def test_combined_settings_save_persists_all_state(mode_client, tmp_path, env_exists, prefs_exist):
+    rt = mode_client.app.state.runtime
+    registry = rt.registry
+    env, preferences = tmp_path / ".env", rt.data_dir / "settings.json"
+    if not env_exists:
+        env.unlink()
+    if prefs_exist:
+        preferences.write_text('{"theme": "light", "font_scale": 1.1}', encoding="utf-8")
+    before_paths = set(tmp_path.rglob("*"))
+    patch = {
+        "fake_provider": False, "llm_api_key": "fixture-new-key", "llm_model": "fixture-new-model",
+        "llm_base_url": "https://provider.test/v1", "theme": "dark",
+        "minimax_persona_voice_ids": {"zhipu_xiaoz": " fixture-voice ", "unused": " "},
+    }
+    response = mode_client.patch("/api/settings", json=patch)
+    assert response.status_code == 200 and "fixture-new-key" not in response.text
+    view = response.json()
+    assert view["fake_provider"] is False and view["theme"] == "dark"
+    assert view["font_scale"] == (1.1 if prefs_exist else 1.0)
+    assert view["has_llm_api_key"] and view["llm_model"] == "fixture-new-model"
+    assert rt.registry is registry and not registry.force_fake and not rt.settings.fake_provider
+    assert rt.settings.llm_api_key.get_secret_value() == "fixture-new-key"
+    assert rt.settings.llm_model == view["llm_model"]
+    assert rt.settings.minimax_persona_voice_ids == view["minimax_persona_voice_ids"] == {"zhipu_xiaoz": "fixture-voice"}
+    persisted = dotenv_values(env)
+    assert persisted["FAKE_PROVIDER"] == "false" and persisted["LLM_API_KEY"] == "fixture-new-key"
+    assert persisted["LLM_MODEL"] == view["llm_model"] and persisted["LLM_BASE_URL"] == view["llm_base_url"]
+    assert json.loads(persisted["MINIMAX_PERSONA_VOICE_IDS"]) == rt.settings.minimax_persona_voice_ids
+    if env_exists:
+        assert persisted["UNRELATED"] == "preserve"
+    saved = json.loads(preferences.read_text(encoding="utf-8"))
+    assert saved["theme"] == view["theme"] and saved["font_scale"] == view["font_scale"]
+    assert not set(patch).difference(api.PresentationSettings.model_fields).intersection(saved)
+    assert set(tmp_path.rglob("*")) == before_paths | {env, preferences}
+    assert mode_client.get("/api/settings").json() == view
+
+
+@pytest.mark.parametrize("patch,created_file", [
+    ({"theme": "dark"}, "settings.json"),
+    ({"llm_model": "fixture-new-model"}, ".env"),
+    ({}, None),
+])
+def test_partial_settings_patch_only_creates_requested_file(mode_client, tmp_path, patch, created_file):
+    rt = mode_client.app.state.runtime
+    env, preferences = tmp_path / ".env", rt.data_dir / "settings.json"
+    env.unlink()
+    before_paths = set(tmp_path.rglob("*"))
+    response = mode_client.patch("/api/settings", json=patch)
+    assert response.status_code == 200
+    assert env.exists() is (created_file == ".env")
+    assert preferences.exists() is (created_file == "settings.json")
+    assert {key: response.json()[key] for key in patch} == patch
+    assert rt.registry.force_fake and rt.settings.fake_provider
+    created_paths = {path for path in (env, preferences) if path.name == created_file}
+    assert set(tmp_path.rglob("*")) == before_paths | created_paths
 
 
 @pytest.mark.parametrize("start_fake", [True, False])

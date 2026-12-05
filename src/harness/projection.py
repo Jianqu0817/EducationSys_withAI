@@ -168,38 +168,61 @@ def current_board_target_ids(events: list[UIEvent]) -> list[str]:
     """Replay the teacher's current page and return its addressable block and SVG IDs."""
     page_id = "page_1"
     pages: dict[str, dict[str, dict[str, Any]]] = {page_id: {}}
+    kinds = {
+        "markdown_math", "markdown_doc", "comparison_table", "mermaid_diagram", "svg_figure",
+        "chart_spec", "concept_graph", "code_block", "code_sandbox", "pdf_figure",
+    }
     for event in events:
         if event.type != "whiteboard_patch" or event.is_internal:
             continue
         patch = event.payload
-        action = patch.get("action") or ("append_graph" if patch.get("operation") else None)
-        requested_page = patch.get("page_id") or (patch.get("page") or {}).get("id")
+        block = patch.get("block") if isinstance(patch.get("block"), dict) else patch
+        valid_block = (isinstance(block.get("element_id"), str) and bool(block["element_id"])
+                       and isinstance(block.get("kind"), str) and block["kind"] in kinds)
+        action = patch.get("action") or ("upsert_block" if valid_block else "append_graph" if patch.get("operation") else None)
+        # Keep historical replay aligned with applyBoardPatch, not just new runtime events.
+        if action == "append_graph" and valid_block and block["kind"] != "concept_graph":
+            action = "upsert_block"
+        requested_page = patch.get("page_id", (patch.get("page") or {}).get("id"))
         target_page = requested_page or page_id
-        if action == "new_page" and requested_page:
+        if action == "new_page":
+            if not requested_page:
+                continue
             pages.setdefault(target_page, {})
             page_id = target_page
-        elif action == "focus_page" and target_page in pages:
-            page_id = target_page
-        elif target_page in pages:
-            blocks = pages[target_page]
-            if action == "clear_page":
-                blocks.clear()
-            elif action == "upsert_block":
-                block = patch.get("block") or patch
-                if block.get("element_id"):
-                    blocks[block["element_id"]] = block
-            elif action == "append_graph":
-                block = patch.get("block") or {}
-                data = patch.get("data") or block.get("data") or {}
-                element_id = patch.get("element_id") or block.get("element_id") or "lesson-graph"
-                nodes = patch.get("nodes", data.get("nodes", []))
-                edges = patch.get("edges", data.get("edges", []))
-                adds_node = any(node.get("id") or node.get("element_id") for node in nodes if isinstance(node, dict))
-                adds_edge = any((edge.get("from") or edge.get("source")) and (edge.get("to") or edge.get("target"))
-                                for edge in edges if isinstance(edge, dict))
-                if element_id in blocks or (patch.get("operation") not in ("remove_node", "highlight_node")
-                                            and (adds_node or adds_edge)):
-                    blocks[element_id] = {"kind": "concept_graph"}
+            action = "upsert_block"
+        elif action == "focus_page":
+            if target_page in pages:
+                page_id = target_page
+            continue
+        if target_page not in pages:
+            continue
+        blocks = pages[target_page]
+        if action == "clear_page":
+            blocks.clear()
+        elif action == "upsert_block" and valid_block:
+            blocks[block["element_id"]] = block
+        elif action == "append_graph":
+            graph = patch.get("block") or {}
+            data = patch.get("data") or {}
+            graph_data = graph.get("data") or {}
+            element_id = patch.get("element_id", graph.get("element_id")) or "lesson-graph"
+            nodes = patch.get("nodes")
+            if nodes is None:
+                nodes = data.get("nodes")
+            if nodes is None:
+                nodes = graph_data.get("nodes") or []
+            edges = patch.get("edges")
+            if edges is None:
+                edges = data.get("edges")
+            if edges is None:
+                edges = graph_data.get("edges") or []
+            adds_node = any(node.get("id", node.get("element_id")) for node in nodes if isinstance(node, dict))
+            adds_edge = any(edge.get("from", edge.get("source")) and edge.get("to", edge.get("target"))
+                            for edge in edges if isinstance(edge, dict))
+            if element_id in blocks or (patch.get("operation") not in ("remove_node", "highlight_node")
+                                        and (adds_node or adds_edge)):
+                blocks[element_id] = {"kind": "concept_graph"}
 
     targets = []
     for element_id, block in pages[page_id].items():

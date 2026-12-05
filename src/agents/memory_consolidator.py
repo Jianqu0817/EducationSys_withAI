@@ -7,7 +7,7 @@ import re
 from pathlib import Path
 from typing import Any, Literal
 
-from pydantic import BaseModel, Field
+from pydantic import BaseModel, Field, ValidationError
 
 from ..harness.models.learner_state import InsightCategory, LearnerProfile, UserInsight
 from ..harness.models.session import CanonicalMessage
@@ -105,6 +105,7 @@ class MemoryConsolidatorAgent:
         try:
             raw = _extract_json(result.content)
             parsed = MemoryConsolidationResult.model_validate(raw)
-        except Exception:
-            parsed = MemoryConsolidationResult()
+        except (json.JSONDecodeError, ValidationError):
+            # Job errors are persisted; never include model output or validation inputs.
+            raise ValueError("Memory consolidation returned invalid JSON or schema.") from None
         return parsed, result.prompt_tokens, result.completion_tokens

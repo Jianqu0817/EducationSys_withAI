@@ -10,7 +10,7 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from typing import Any, Iterator, Literal
 
-from ..gates import EvidenceGate, GateDecision
+from ..gates import MIN_EVIDENCE_QUOTE_CHARS, PERFORMANCE_EVIDENCE_TYPES, EvidenceGate, GateDecision
 from ..models.assessment_report import AssessmentReport, ProposedMasteryUpdate, RevisionDirective
 from ..models.course_intake import CourseIntake
 from ..models.learner_state import (
@@ -139,7 +139,8 @@ class SQLiteStore:
                     solo_level INTEGER,
                     session_id TEXT NOT NULL,
                     turn_id TEXT,
-                    verified_at TEXT NOT NULL
+                    verified_at TEXT NOT NULL,
+                    review_advanced INTEGER
                 );
 
                 CREATE TABLE IF NOT EXISTS misconceptions (
@@ -288,6 +289,10 @@ class SQLiteStore:
                 conn.execute("ALTER TABLE knowledge_states ADD COLUMN interval_days INTEGER NOT NULL DEFAULT 0")
             if "review_count" not in columns:
                 conn.execute("ALTER TABLE knowledge_states ADD COLUMN review_count INTEGER NOT NULL DEFAULT 0")
+            evidence_columns = {row["name"] for row in conn.execute("PRAGMA table_info(evidence_records)")}
+            if "review_advanced" not in evidence_columns:
+                # NULL retains legacy evidence without inventing a historical review outcome.
+                conn.execute("ALTER TABLE evidence_records ADD COLUMN review_advanced INTEGER")
             if not review_topics_existed:
                 rows = conn.execute(
                     """
@@ -360,13 +365,31 @@ class SQLiteStore:
         """Write performance evidence and update mastery and review scheduling together."""
         self.get_or_create_learner(learner_id)
         with self._conn() as conn:
-            # Reassessing one answer is not a second retrieval opportunity.
+            conn.execute("BEGIN IMMEDIATE")
+            # Only a successful review consumes a turn's retrieval opportunity.
             if turn_id is not None:
+                performance_types = tuple(sorted(PERFORMANCE_EVIDENCE_TYPES))
+                placeholders = ",".join("?" for _ in performance_types)
                 duplicate = conn.execute(
-                    "SELECT 1 FROM evidence_records WHERE learner_id=? AND concept_id=? AND session_id=? "
-                    "AND turn_id=? AND evidence_quote=? AND evidence_type=? LIMIT 1",
-                    (learner_id, update.concept_id, session_id, turn_id, update.evidence_quote.strip(), update.evidence_type),
+                    f"""
+                    SELECT 1 FROM evidence_records e
+                    WHERE learner_id=? AND concept_id=? AND session_id=? AND turn_id=?
+                      AND (review_advanced=1 OR (
+                        review_advanced IS NULL
+                        AND evidence_type IN ({placeholders})
+                        AND length(trim(evidence_quote)) >= ?
+                        AND evidence_quote != '(no verbatim quote)'
+                        AND NOT EXISTS (
+                            SELECT 1 FROM misconceptions m
+                            WHERE m.learner_id=e.learner_id AND m.concept_id=e.concept_id
+                              AND m.evidence_quote=e.evidence_quote AND m.first_seen_at=e.verified_at
+                        )
+                      )) LIMIT 1
+                    """,
+                    (learner_id, update.concept_id, session_id, turn_id,
+                     *performance_types, MIN_EVIDENCE_QUOTE_CHARS),
                 ).fetchone()
+                # Legacy performance evidence counts as consumed unless rejection or error is known.
                 already_reviewed = already_reviewed or duplicate is not None
             return self._apply_gated_mastery_update(
                 conn, learner_id, update, session_id=session_id, turn_id=turn_id,
@@ -392,8 +415,9 @@ class SQLiteStore:
         conn.execute(
             """
             INSERT INTO evidence_records
-            (evidence_id, learner_id, concept_id, evidence_type, evidence_quote, solo_level, session_id, turn_id, verified_at)
-            VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)
+            (evidence_id, learner_id, concept_id, evidence_type, evidence_quote, solo_level, session_id, turn_id, verified_at,
+             review_advanced)
+            VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, 0)
             """,
             (
                 ev_id,
@@ -450,6 +474,7 @@ class SQLiteStore:
             interval_days, review_count, next_review_at = _review_schedule(interval_days, review_count, False, now)
         elif not already_reviewed and review_grade in (None, "passed") and decision.gate_passed and decision.final_status == "mastered":
             interval_days, review_count, next_review_at = _review_schedule(interval_days, review_count, True, now)
+            conn.execute("UPDATE evidence_records SET review_advanced = 1 WHERE evidence_id = ?", (ev_id,))
         if topic is None:
             lesson = conn.execute("SELECT topic FROM sessions WHERE session_id = ?", (session_id,)).fetchone()
             topic = lesson["topic"] if lesson else None

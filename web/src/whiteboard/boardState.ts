@@ -153,7 +153,14 @@ function upsert(blocks: BoardBlock[], block: BoardBlock, event?: object): BoardB
 }
 
 export function applyBoardPatch(state: BoardState, patch: Record<string, unknown>, event?: object): BoardState {
-  const action = asText(patch.action) || (patch.operation ? "append_graph" : "");
+  const raw = patch.block ? asRecord(patch.block) : patch;
+  const id = asText(raw.element_id);
+  const kind = asText(raw.kind) as BoardKind;
+  const block: BoardBlock | undefined = id && kinds.has(kind)
+    ? { element_id: id, kind, title: asText(raw.title), data: asRecord(raw.data) } : undefined;
+  let action = asText(patch.action) || (block ? "upsert_block" : patch.operation ? "append_graph" : "");
+  // Historical events may carry a typed block under the old append_graph default.
+  if (action === "append_graph" && block && block.kind !== "concept_graph") action = "upsert_block";
   const pageData = asRecord(patch.page);
   const requestedPageId = asText(patch.page_id ?? pageData.id);
   const pageId = requestedPageId || state.teachingPageId;
@@ -162,10 +169,12 @@ export function applyBoardPatch(state: BoardState, patch: Record<string, unknown
   if (action === "new_page") {
     if (!requestedPageId) return state;
     const title = pageTitle || asText(patch.title) || current?.title || `第 ${state.pages.length + 1} 页`;
+    const blocks = current?.blocks ?? [];
+    const updated = { id: pageId, title, blocks: block ? upsert(blocks, block, event) : blocks };
     return {
       pages: current
-        ? state.pages.map(page => page === current && page.title !== title ? { ...page, title } : page)
-        : [...state.pages, { id: pageId, title, blocks: [] }],
+        ? state.pages.map(page => page === current ? updated : page)
+        : [...state.pages, updated],
       activePageId: pageId,
       teachingPageId: pageId,
     };
@@ -180,11 +189,8 @@ export function applyBoardPatch(state: BoardState, patch: Record<string, unknown
   } else if (action === "append_graph") {
     blocks = patchGraph(blocks, patch, event);
   } else if (action === "upsert_block") {
-    const raw = patch.block ? asRecord(patch.block) : patch;
-    const id = asText(raw.element_id);
-    const kind = asText(raw.kind) as BoardKind;
-    if (!id || !kinds.has(kind)) return state;
-    blocks = upsert(blocks, { element_id: id, kind, title: asText(raw.title), data: asRecord(raw.data) }, event);
+    if (!block) return state;
+    blocks = upsert(blocks, block, event);
   } else {
     return state;
   }
