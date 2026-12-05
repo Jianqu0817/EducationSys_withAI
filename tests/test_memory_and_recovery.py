@@ -11,7 +11,7 @@ from fastapi.testclient import TestClient
 
 from src.api.app import create_app
 from src.harness.models.assessment_report import ProposedMasteryUpdate
-from src.harness.models.session import JobRecord, UsageRecord
+from src.harness.models.session import CanonicalMessage, JobRecord, UsageRecord
 from src.harness.projection import format_learner_memory_compact
 from src.harness.providers.base import LLMResult, ModelSlot
 from src.harness.providers.registry import HarnessSettings, ProviderRegistry
@@ -186,6 +186,64 @@ async def test_consolidation_merges_then_supersedes_and_ranks_by_decayed_score(
     positions = {item.insight_id: index for index, item in enumerate(ranked)}
     assert positions[new_unpinned.insight_id] < positions[old_unpinned.insight_id]
     assert ranked[positions[old_unpinned.insight_id]].confidence == 0.95
+
+
+@pytest.mark.parametrize(("output", "expected_status"), [
+    ("not valid JSON: secret-fixture-value", "failed"),
+    ('{"insights": "secret-fixture-value"}', "failed"),
+    ('{"background_addition": "must not be applied", "insights": [{"confidence": "secret-fixture-value"}]}', "failed"),
+    ("[]", "failed"),
+    ("{}", "completed"),
+    ('{"background_addition": "Studied calculus"}', "completed"),
+])
+async def test_memory_parse_failure_is_persisted_and_retryable_without_changing_old_memory(
+    tmp_path: Path, monkeypatch: pytest.MonkeyPatch, caplog, output: str, expected_status: str,
+) -> None:
+    runtime = LearningHarnessRuntime(
+        settings=HarnessSettings(lh_data_dir=str(tmp_path), _env_file=None), force_fake=True,
+    )
+    session, _ = await runtime.create_session(topic="Memory integrity")
+    store = runtime.sqlite_store
+    store.update_profile(session.learner_id, {"background": "Existing background", "style_notes": ["Use diagrams"]})
+    store.add_user_insight(
+        session.learner_id, category="preference", summary="Likes diagrams", evidence_quote="Draw it first",
+    )
+    store.upsert_proposition(session.learner_id, statement="Existing supported proposition")
+    runtime.jsonl_store.append_message(CanonicalMessage(
+        message_id="memory-answer", session_id=session.session_id, turn_id="memory-turn", role="user",
+        content="I have studied calculus and prefer diagrams.",
+    ))
+    before = store.get_full_learner_state(session.learner_id)
+
+    async def respond(**_):
+        return LLMResult(content=output)
+
+    monkeypatch.setattr(runtime.registry._fake, "complete", respond)
+    job = runtime.jobs.submit_memory_consolidation(session.session_id)
+    finished = await runtime.jobs.await_job(job.job_id)
+    assert finished is not None and finished.status == expected_status
+    reopened = SQLiteStore(store.db_path)
+    assert reopened.get_job(job.job_id) == finished
+    assert reopened.list_incomplete_jobs() == []
+    after = reopened.get_full_learner_state(session.learner_id)
+    if expected_status == "failed":
+        assert finished.error == "Memory consolidation returned invalid JSON or schema."
+        assert finished.result is None and not finished.delivered
+        assert reopened.find_unconsolidated_session(session.learner_id) == session.session_id
+        assert after.model_dump(exclude={"updated_at"}) == before.model_dump(exclude={"updated_at"})
+        assert not any(e.type == "memory_updated" for e in runtime.jsonl_store.read_events(session.session_id))
+    else:
+        assert finished.error is None and finished.delivered
+        assert finished.result == {"propositions_added": 0, "insights_added": 0}
+        assert reopened.find_unconsolidated_session(session.learner_id) is None
+        if output == "{}":
+            assert after.model_dump(exclude={"updated_at"}) == before.model_dump(exclude={"updated_at"})
+        else:
+            assert after.profile.background == "Existing background；Studied calculus"
+            assert after.user_insights == before.user_insights
+            assert after.proposition_graph == before.proposition_graph
+    assert "secret-fixture-value" not in finished.model_dump_json()
+    assert "secret-fixture-value" not in caplog.text
 
 
 def test_topic_recall_filters_mixed_subjects_and_respects_char_budget(tmp_path: Path) -> None:

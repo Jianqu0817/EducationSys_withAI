@@ -3,12 +3,17 @@
 from __future__ import annotations
 
 import asyncio
+import json
 from pathlib import Path
 
+import httpx
 import pytest
+
+from src.api.app import create_app
 
 from src.harness.models import CanonicalMessage, CompactionMarker, SideChatExchange, ToolCallItem
 from src.harness.projection import CompactionManager, to_llm_messages
+from src.harness.providers.base import LLMResult
 from src.harness.providers.fake_provider import FakeLLMProvider
 from src.harness.providers.registry import HarnessSettings
 from src.harness.runtime import LearningHarnessRuntime, SessionBusyError
@@ -88,6 +93,210 @@ async def test_side_chat_non_blocking_watermark_and_p17_assessment_job(tmp_path:
     learner_state = runtime.sqlite_store.get_full_learner_state("l_side")
     assert len(learner_state.user_insights) >= 1
     assert len(learner_state.proposition_graph.propositions) >= 1
+
+
+@pytest.mark.asyncio
+@pytest.mark.parametrize("active_marker", [True, False])
+async def test_restart_recovers_partial_turn_once_and_allows_next_turn(tmp_path, active_marker):
+    settings = HarnessSettings(lh_data_dir=str(tmp_path), fake_provider=True, _env_file=None)
+    runtime = LearningHarnessRuntime(settings=settings, force_fake=True)
+    session, _ = await runtime.create_session(topic="Restart recovery")
+    sid, turn_id = session.session_id, "interrupted"
+    runtime.jsonl_store.append_message(CanonicalMessage(
+        message_id="question", session_id=sid, turn_id=turn_id, role="user", content="Explain this",
+    ))
+    runtime.jsonl_store.append_message(CanonicalMessage(
+        message_id="saved", session_id=sid, turn_id=turn_id, role="assistant", content="Already saved",
+    ))
+    runtime._append_event(sid, turn_id, "run_started", {"turn_id": turn_id})
+    runtime._append_event(sid, turn_id, "text_message_content", {"message_id": "saved", "delta": "Already saved"})
+    runtime._append_event(sid, turn_id, "text_message_start", {"message_id": "partial", "role": "assistant"})
+    for text in ("Visible ", "partial answer"):
+        runtime._append_event(sid, turn_id, "text_message_content", {"message_id": "partial", "delta": text})
+    runtime._append_event(sid, turn_id, "internal_thought", {"message_id": "partial", "delta": "private reasoning"})
+    if active_marker:
+        runtime.sqlite_store.save_session(session.model_copy(update={"active_turn_id": turn_id}))
+
+    restarted = LearningHarnessRuntime(settings=settings, force_fake=True)
+    assert restarted.get_session(sid)[0].active_turn_id is None
+    messages = restarted.jsonl_store.read_messages(sid)
+    assert [message.message_id for message in messages] == ["question", "saved", "partial"]
+    assert messages[-1].partial and messages[-1].content == "Visible partial answer"
+    replay = [event async for event in restarted.subscribe_stream(sid)]
+    assert replay[-1].type == "run_error" and replay[-1].payload["recovered"]
+    assert "private reasoning" not in str([event.model_dump() for event in replay])
+    replay_seq = replay[-1].seq
+    repeated = LearningHarnessRuntime(settings=settings, force_fake=True)
+    assert len(repeated.jsonl_store.read_messages(sid)) == 3
+    assert repeated.jsonl_store.read_events(sid)[-1].seq == replay_seq
+    await repeated.submit_turn(sid, "Continue")
+    await repeated.wait_for_turn(sid)
+    assert repeated.jsonl_store.read_events(sid)[-1].type == "run_finished"
+
+
+@pytest.mark.asyncio
+@pytest.mark.parametrize("terminal_saved", [True, False])
+async def test_restart_clears_stale_marker_without_duplicating_terminal(tmp_path, terminal_saved):
+    settings = HarnessSettings(lh_data_dir=str(tmp_path), fake_provider=True, _env_file=None)
+    runtime = LearningHarnessRuntime(settings=settings, force_fake=True)
+    session, _ = await runtime.create_session(topic="Startup boundary")
+    runtime.sqlite_store.save_session(session.model_copy(update={"active_turn_id": "pending"}))
+    if terminal_saved:
+        runtime._append_event(session.session_id, "pending", "run_finished", {})
+    restarted = LearningHarnessRuntime(settings=settings, force_fake=True)
+    assert restarted.get_session(session.session_id)[0].active_turn_id is None
+    assert restarted.jsonl_store.load_meta(session.session_id).active_turn_id is None
+    terminals = [event for event in restarted.jsonl_store.read_events(session.session_id)
+                 if event.type in ("run_finished", "run_error")]
+    assert len(terminals) == 1
+    assert terminals[0].type == ("run_finished" if terminal_saved else "run_error")
+
+
+@pytest.mark.asyncio
+@pytest.mark.parametrize("operation", ["side_question", "create_session", "intake", "practice", "homework", "assess", "memory"])
+async def test_mode_change_waits_for_all_generation_operations(tmp_path, monkeypatch, operation):
+    monkeypatch.chdir(tmp_path)
+    settings = HarnessSettings(
+        lh_data_dir=str(tmp_path / "data"), fake_provider=True, llm_api_key="offline-fixture",
+        llm_base_url="https://provider.test/v1", _env_file=None,
+    )
+    runtime = LearningHarnessRuntime(settings=settings, force_fake=True)
+    session, _ = await runtime.create_session(topic="Concurrent generation")
+    entered, release = asyncio.Event(), asyncio.Event()
+    original = runtime.registry._fake.stream
+
+    async def no_network(*args, **kwargs):
+        raise AssertionError("No real provider calls allowed")
+
+    async def hold_stream(**kwargs):
+        entered.set()
+        await release.wait()
+        async for delta in original(**kwargs):
+            yield delta
+
+    monkeypatch.setattr(httpx.AsyncHTTPTransport, "handle_async_request", no_network)
+    monkeypatch.setattr(runtime.registry._fake, "stream", hold_stream)
+    if operation == "side_question":
+        work = runtime.ask_side_question(session.session_id, "Explain a detail")
+    elif operation == "create_session":
+        work = runtime.create_session(topic="Another lesson")
+    elif operation == "intake":
+        work = runtime.interview_course(learner_id=session.learner_id, source_doc_ids=[],
+                                        history=[{"role": "user", "content": "Study matrix products"}])
+    elif operation == "practice":
+        work = runtime.create_practice_session(source_session_id=session.session_id)
+    elif operation == "homework":
+        work = runtime.generate_homework_pack(session.session_id)
+    else:
+        job = (runtime.jobs.submit_assessment(session.session_id) if operation == "assess"
+               else runtime.jobs.submit_memory_consolidation(session.session_id))
+        work = runtime.jobs.await_job(job.job_id)
+    task = asyncio.create_task(work)
+    try:
+        await asyncio.wait_for(entered.wait(), 5)
+        assert runtime.generation_busy
+        transport = httpx.ASGITransport(app=create_app(runtime=runtime), client=("127.0.0.1", 50000))
+        async with httpx.AsyncClient(transport=transport, base_url="http://127.0.0.1") as client:
+            denied = await client.patch("/api/settings", json={"fake_provider": False})
+            assert denied.status_code == 409
+            assert runtime.registry.force_fake and not (tmp_path / ".env").exists()
+            release.set()
+            await asyncio.wait_for(task, 10)
+            assert not runtime.generation_busy
+            assert (await client.patch("/api/settings", json={"fake_provider": False})).status_code == 200
+    finally:
+        release.set()
+        if not task.done():
+            task.cancel()
+        await asyncio.gather(task, return_exceptions=True)
+
+
+@pytest.mark.asyncio
+@pytest.mark.parametrize("cancelled", [True, False])
+async def test_generation_tracking_releases_after_cancellation_or_error(tmp_path, monkeypatch, cancelled):
+    runtime = LearningHarnessRuntime(settings=HarnessSettings(lh_data_dir=str(tmp_path), _env_file=None), force_fake=True)
+    entered, release = asyncio.Event(), asyncio.Event()
+
+    async def interrupted_stream(**kwargs):
+        entered.set()
+        await release.wait()
+        raise RuntimeError("fixture model error")
+        yield
+
+    monkeypatch.setattr(runtime.registry._fake, "stream", interrupted_stream)
+    task = asyncio.create_task(runtime.create_session(topic="Failure cleanup"))
+    await asyncio.wait_for(entered.wait(), 5)
+    assert runtime.generation_busy
+    if cancelled:
+        task.cancel()
+    else:
+        release.set()
+    with pytest.raises(asyncio.CancelledError if cancelled else RuntimeError):
+        await task
+    assert not runtime.generation_busy
+
+
+@pytest.mark.asyncio
+async def test_queued_background_jobs_block_model_switch(tmp_path, monkeypatch):
+    monkeypatch.chdir(tmp_path)
+    runtime = LearningHarnessRuntime(settings=HarnessSettings(
+        lh_data_dir=str(tmp_path / "data"), lh_worker_concurrency=1, fake_provider=True,
+        llm_api_key="offline-fixture", llm_base_url="https://provider.test/v1", _env_file=None,
+    ), force_fake=True)
+    session, _ = await runtime.create_session(topic="Queued memory")
+    await runtime.jobs._semaphore.acquire()
+    job = runtime.jobs.submit_memory_consolidation(session.session_id)
+    try:
+        assert runtime.generation_busy
+        transport = httpx.ASGITransport(app=create_app(runtime=runtime), client=("127.0.0.1", 50000))
+        async with httpx.AsyncClient(transport=transport, base_url="http://127.0.0.1") as client:
+            assert (await client.patch("/api/settings", json={"fake_provider": False})).status_code == 409
+        assert runtime.registry.force_fake and runtime.sqlite_store.get_job(job.job_id).status == "queued"
+    finally:
+        runtime.jobs._semaphore.release()
+        await runtime.jobs.await_job(job.job_id)
+    assert not runtime.generation_busy
+
+
+@pytest.mark.asyncio
+@pytest.mark.parametrize("quote_mode", ["exact", "different_excerpt", "padded"])
+async def test_reassessment_deduplicates_normalized_evidence_per_answer(tmp_path, monkeypatch, quote_mode):
+    runtime = LearningHarnessRuntime(settings=HarnessSettings(lh_data_dir=str(tmp_path), _env_file=None), force_fake=True)
+    session, _ = await runtime.create_session(topic="Matrix product")
+    answer = "I take row two from A and column one from B, then compute their dot product."
+    runtime.jsonl_store.append_message(CanonicalMessage(
+        message_id="answer", session_id=session.session_id, turn_id="one-turn", role="user", content=answer,
+    ))
+    quotes = (["I take row two from A", "column one from B", "compute their dot product", answer]
+              if quote_mode == "different_excerpt" else [(" " + answer + " ") if quote_mode == "padded" else answer] * 4)
+    pending_quotes = iter(quotes + [answer])
+
+    async def report(**kwargs):
+        return LLMResult(content=json.dumps({
+            "tone_score": 4, "structure_score": 4,
+            "directive": {"action": "Ask for a reason", "trigger_condition": "Next problem",
+                          "acceptance_check": "Learner explains"},
+            "proposed_mastery_updates": [{
+                "concept_id": "matrix", "concept_name": "Matrix product", "proposed_status": "mastered",
+                "evidence_type": "independent_solve", "evidence_quote": next(pending_quotes), "solo_level": 4,
+            }],
+        }))
+
+    monkeypatch.setattr(runtime.registry._fake, "complete", report)
+    for _ in range(4):
+        job = await runtime.jobs.await_job(runtime.jobs.submit_assessment(session.session_id).job_id)
+        assert job.status == "completed", job.error
+        learner = runtime.sqlite_store.get_full_learner_state(session.learner_id)
+        state = learner.knowledge_states["matrix"]
+        assert (state.interval_days, state.review_count) == (1, 1)
+        assert all(evidence.turn_id == "one-turn" for evidence in learner.evidence_records)
+    runtime.jsonl_store.append_message(CanonicalMessage(
+        message_id="later-answer", session_id=session.session_id, turn_id="later-turn", role="user", content=answer,
+    ))
+    await runtime.jobs.await_job(runtime.jobs.submit_assessment(session.session_id).job_id)
+    restarted = LearningHarnessRuntime(settings=runtime.settings, force_fake=True)
+    state = restarted.sqlite_store.get_full_learner_state(session.learner_id).knowledge_states["matrix"]
+    assert (state.interval_days, state.review_count) == (3, 2)
 
 
 def test_projection_repairs_dangling_tool_calls_and_applies_compaction() -> None:

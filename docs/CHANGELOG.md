@@ -1,5 +1,25 @@
 # Learning Harness 变更日志
 
+## [0.3.3] · 2026-12-05 · 课堂交互与公式渲染升级、讲课框缩放及底座可靠性加固
+
+**版本范围：** `feat/p2-harness-core-foundation`（在合入 PR #10 `feat/p3-classroom-ux-math-and-plain-language` 的 `main` 最新基线 `e022c4e` 上，叠加建课访谈、记忆整合、原子配置持久化与白板/证据状态一致性加固）。
+
+### 核心新增与改进
+
+- **课堂交互、公式渲染、平实话术与讲课框缩放（PR #10）**：
+  - **数学公式与逐字演出**：新增 [markdownMath.ts](../web/src/components/markdownMath.ts) 规范化 LaTeX 分隔符并支持公式按完整单元逐字揭示（[MarkdownRenderer.tsx](../web/src/components/MarkdownRenderer.tsx)、[BeatPlayer.ts](../web/src/components/classroom/BeatPlayer.ts)）；
+  - **讲课框拖拽缩放与交互快捷键**：新增 [dialogResize.ts](../web/src/components/classroom/dialogResize.ts) 支持沉浸讲课框高度调节与字号线性自适应（[GalgameDialogBox.tsx](../web/src/components/classroom/GalgameDialogBox.tsx)），新增 [shortcuts.ts](../web/src/app/shortcuts.ts) 与 [classroomLabels.ts](../web/src/app/classroomLabels.ts) 规范课堂快捷键与界面文案；
+  - **平实直白教学话术**：更新 [designer.md](../skills/designer.md)、[teacher.md](../skills/teacher.md)、[practitioner.md](../skills/practitioner.md)、[intake.py](../src/agents/intake.py) 与 [personas.py](../src/harness/personas.py)，要求面向学习者的正文、卡片与板书使用平实日常中文。
+- **底座可靠性与状态一致性加固**：
+  - **建课访谈自动修复重试**（[intake.py](../src/agents/intake.py)、[test_intake_agent.py](../tests/test_intake_agent.py)）：访谈 JSON 输出校验失败或触及长度上限时支持 1 次基于分类诊断（`_intake_failure`）的结构化自动修复重试；
+  - **记忆整合异常显式上抛**（[memory_consolidator.py](../src/agents/memory_consolidator.py)、[test_memory_and_recovery.py](../tests/test_memory_and_recovery.py)）：非法 JSON/Schema 不再静默吞错，显式抛出 `ValueError` 且不将模型原始输出写入持久化任务错误；
+  - **多文件原子保存与生成态保护**（[app.py](../src/api/app.py)、[runtime.py](../src/harness/runtime.py)、[test_settings_and_audio_admin.py](../tests/test_settings_and_audio_admin.py)）：`.env` 与 `settings.json` 通过同文件系统备份实现多文件联合提交与失败回滚，仅在落盘后更新内存状态；切模型模式前统一校验 `rt.generation_busy`；
+  - **中断回合恢复与白板补丁/回放对齐**（[runtime.py](../src/harness/runtime.py)、[projection.py](../src/harness/projection.py)、[boardState.ts](../web/src/whiteboard/boardState.ts)、[test_runtime_and_projection.py](../tests/test_runtime_and_projection.py)、[test_stage_and_board.py](../tests/test_stage_and_board.py)、[concept-builder.test.mjs](../web/tests/concept-builder.test.mjs)）：新增启动中断回合恢复 `_recover_interrupted_turns()`，统一 `new_page` 附带块、`append_graph` 历史图块回退与已知页面校验；
+  - **证据门控与间隔复习事务隔离**（[sqlite_store.py](../src/harness/storage/sqlite_store.py)、[test_storage_and_memory.py](../tests/test_storage_and_memory.py)）：为 `evidence_records` 新增 `review_advanced` 列并在 `BEGIN IMMEDIATE` 事务中更新，确保仅成功通过复习的记录消耗当前回合的提取机会。
+- **验证基线**：后端 `uv run pytest -q` **259/259 通过**；前端 `npm --prefix web run typecheck` **0 错误**、`npm --prefix web test` **23/23 通过**、`vite build` 生产构建与 Windows 单文件打包（`LearningHarness-v0.3.3-win64.exe`）冒烟校验通过。
+
+---
+
 ## [0.3.2] · 2026-12-04 · 通识概览教学契约优化、模型模式切换与对话交互修复
 
 **版本范围：** `feat/p2-harness-core-foundation`（在 `v0.3.1` 基础上优化通识概览教学流程、新增课堂模型模式切换、加固评估器与历史压缩链路并打磨沉浸对话滚动体验）。

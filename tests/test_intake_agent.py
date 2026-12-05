@@ -2,13 +2,14 @@
 
 import json
 from pathlib import Path
+from unittest.mock import AsyncMock
 
 import pytest
 
 from src.agents.designer import BlueprintCompilationError
-from src.agents.intake import IntakeDecisionError
+from src.agents.intake import IntakeAgent, IntakeDecision, IntakeDecisionError
 from src.harness.models.assessment_report import ProposedMasteryUpdate
-from src.harness.providers.base import LLMResult
+from src.harness.providers.base import LLMProvider, LLMResult, ModelSlot
 from src.harness.providers.registry import HarnessSettings
 from src.harness.runtime import LearningHarnessRuntime
 
@@ -281,3 +282,224 @@ async def test_topic_and_attached_material_alone_cannot_support_ready_decision(r
         learner_id=learner_id, history=history, source_doc_ids=[doc.doc_id], topic_hint=pending.topic
     )
     assert ready.ready and ready.goal_evidence == expressed_goal
+
+
+@pytest.fixture
+def intake_context():
+    return {
+        "model_name": "offline-intake",
+        "history": [{"role": "user", "content": "我想从零学 PCA，用二维样本独立选主成分。"}],
+        "topic_hint": "PCA",
+        "learner_background": "零基础",
+        "learner_memory": "旧目标：推导 PCA 的证明",
+        "source_excerpts": "PCA 讲义：先中心化，再比较投影方差。",
+    }
+
+
+@pytest.fixture
+def intake_payload():
+    return {
+        "ready": True,
+        "reply": "从二维样本开始，基于 PCA 讲义练习独立选主成分。确认后开始备课。",
+        "topic": "PCA",
+        "goal": "用二维样本独立选主成分",
+        "goal_evidence": "用二维样本独立选主成分",
+        "materials": "PCA 讲义",
+        "level": "自述零基础，从二维投影示例开始",
+        "target_depth": "apply",
+        "scenario": "skill",
+        "needs_web_research": False,
+    }
+
+
+@pytest.mark.parametrize(("bad_content", "stop_reason", "category"), [
+    ("not JSON: private-output", None, "访谈输出不是完整的有效 JSON"),
+    ('{"ready": true,', None, "访谈输出不是完整的有效 JSON"),
+    ("", None, "访谈输出不是完整的有效 JSON"),
+    ('{"ready": true,', "length", "模型输出达到长度上限"),
+    ('{"ready": true,', "max_tokens", "模型输出达到长度上限"),
+])
+async def test_intake_repairs_json_once_with_original_context_and_accounts_for_both_results(
+    intake_context, intake_payload, bad_content, stop_reason, category,
+):
+    first = LLMResult(
+        content=bad_content, stop_reason=stop_reason, prompt_tokens=10, completion_tokens=20,
+        raw_content="private-raw-output", internal_thought="private-reasoning",
+    )
+    second = LLMResult(
+        content=json.dumps(intake_payload, ensure_ascii=False), prompt_tokens=30, completion_tokens=40,
+        internal_thought="private-reasoning",
+    )
+    provider = AsyncMock(spec=LLMProvider)
+    provider.complete.side_effect = [first, second]
+    recorded = []
+
+    decision, pt, ct = await IntakeAgent().interview(provider=provider, on_result=recorded.append, **intake_context)
+
+    assert decision.model_dump(mode="json") == intake_payload
+    assert (pt, ct) == (40, 60)
+    assert recorded == [first, second]
+    assert provider.complete.await_count == 2
+    original_call, repair_call = [call.kwargs for call in provider.complete.await_args_list]
+    original, repaired = original_call["messages"], repair_call["messages"]
+    assert repaired[1:] == original[1:]
+    assert json.loads(original[1].content) == {key: value for key, value in intake_context.items() if key != "model_name"}
+    assert len(repaired) == 2
+    assert repaired[0].content.startswith(original[0].content)
+    assert {key: value for key, value in repair_call.items() if key != "messages"} == {
+        "model": "offline-intake", "slot": ModelSlot.STRONG, "temperature": 0.2,
+    }
+    repair_context = json.loads(repaired[0].content.rsplit("\n", 1)[1])
+    assert repair_context == {
+        "error_category": category, "field_paths": [], "expected_schema": IntakeDecision.model_json_schema(),
+    }
+    assert "private-" not in repaired[0].content
+    assert "private-" not in decision.model_dump_json()
+
+
+@pytest.mark.parametrize(("field", "value", "safe_path"), [
+    ("ready", "true", "ready"),
+    ("ready", None, "ready"),
+    ("reply", None, "reply"),
+    ("reply", "  ", "reply"),
+    ("goal", None, "goal"),
+    ("goal_evidence", None, "goal_evidence"),
+    ("topic", "  ", "$"),
+    ("goal", "", "$"),
+    ("materials", "", "$"),
+    ("level", "", "$"),
+    ("target_depth", "private-invalid-value", "target_depth"),
+    ("scenario", "private-invalid-value", "scenario"),
+    ("needs_web_research", "false", "needs_web_research"),
+    ("private-extra-field", "private-invalid-value", "$"),
+])
+async def test_intake_repairs_schema_without_coercing_or_echoing_invalid_values(
+    intake_context, intake_payload, field, value, safe_path,
+):
+    invalid = {**intake_payload, field: value}
+    provider = AsyncMock(spec=LLMProvider)
+    provider.complete.side_effect = [
+        LLMResult(content=json.dumps(invalid)),
+        LLMResult(content=json.dumps(intake_payload)),
+    ]
+
+    decision, _, _ = await IntakeAgent().interview(provider=provider, **intake_context)
+
+    assert provider.complete.await_count == 2
+    assert decision.model_dump(mode="json") == intake_payload
+    repair_prompt = provider.complete.await_args_list[1].kwargs["messages"][0].content
+    repair_context = json.loads(repair_prompt.rsplit("\n", 1)[1])
+    assert repair_context["error_category"] == "访谈信息字段校验失败"
+    assert repair_context["field_paths"] == [safe_path]
+    assert "private-" not in repair_prompt
+
+
+@pytest.mark.parametrize(("bad_content", "stop_reason", "category"), [
+    ("private-output is not JSON", None, "有效 JSON"),
+    ("null", None, "字段校验失败"),
+    ('{"ready": "private-invalid-value", "private-extra-field": null}', None, "字段校验失败"),
+    ('{"ready": true,', "length", "长度上限"),
+    ('{"ready": true,', "max_tokens", "长度上限"),
+])
+async def test_intake_two_invalid_outputs_fail_with_safe_diagnostics_and_no_third_call(
+    intake_context, bad_content, stop_reason, category,
+):
+    results = [
+        LLMResult(content=bad_content, stop_reason=stop_reason, prompt_tokens=10, completion_tokens=20),
+        LLMResult(content=bad_content, stop_reason=stop_reason, prompt_tokens=30, completion_tokens=40),
+    ]
+    provider = AsyncMock(spec=LLMProvider)
+    provider.complete.side_effect = results
+    recorded = []
+
+    with pytest.raises(IntakeDecisionError, match=category) as raised:
+        await IntakeAgent().interview(provider=provider, on_result=recorded.append, **intake_context)
+
+    assert provider.complete.await_count == 2
+    assert recorded == results
+    assert "自动修复未成功" in str(raised.value)
+    assert "private-" not in str(raised.value)
+    assert raised.value.__suppress_context__
+    assert "private-" not in provider.complete.await_args_list[1].kwargs["messages"][0].content
+
+
+async def test_valid_intake_uses_one_call_and_preserves_usage(intake_context, intake_payload):
+    result = LLMResult(content=json.dumps(intake_payload), prompt_tokens=11, completion_tokens=17)
+    provider = AsyncMock(spec=LLMProvider)
+    provider.complete.return_value = result
+    recorded = []
+
+    decision, pt, ct = await IntakeAgent().interview(provider=provider, on_result=recorded.append, **intake_context)
+
+    assert provider.complete.await_count == 1
+    assert decision.model_dump(mode="json") == intake_payload
+    assert (pt, ct) == (11, 17)
+    assert recorded == [result]
+
+
+@pytest.mark.parametrize("repair_first", [False, True])
+@pytest.mark.parametrize("quote", ["", "推导 PCA 的证明", "想学 PCA，材料是这份讲义。", "希望独立选主成分吗？"])
+async def test_intake_goal_evidence_gate_still_applies_after_repair(
+    intake_context, intake_payload, repair_first, quote,
+):
+    context = {
+        **intake_context,
+        "history": [
+            {"role": "assistant", "content": "希望独立选主成分吗？"},
+            {"role": "user", "content": "想学 PCA，材料是这份讲义。"},
+        ],
+    }
+    provider = AsyncMock(spec=LLMProvider)
+    provider.complete.side_effect = ([LLMResult(content="{}")] if repair_first else []) + [
+        LLMResult(content=json.dumps({**intake_payload, "goal_evidence": quote})),
+    ]
+
+    decision, _, _ = await IntakeAgent().interview(provider=provider, **context)
+
+    assert provider.complete.await_count == (2 if repair_first else 1)
+    assert not decision.ready
+    assert decision.goal == decision.goal_evidence == ""
+    assert "希望自己能做到什么" in decision.reply
+
+
+@pytest.mark.parametrize("repair_first", [False, True])
+@pytest.mark.parametrize("error_type", [TimeoutError, ConnectionError, ValueError])
+async def test_intake_does_not_retry_provider_errors(intake_context, repair_first, error_type):
+    completed = [LLMResult(content="{}", prompt_tokens=10, completion_tokens=20)] if repair_first else []
+    error = error_type("provider request failed")
+    provider = AsyncMock(spec=LLMProvider)
+    provider.complete.side_effect = [*completed, error]
+    recorded = []
+
+    with pytest.raises(error_type) as raised:
+        await IntakeAgent().interview(provider=provider, on_result=recorded.append, **intake_context)
+
+    assert raised.value is error
+    assert provider.complete.await_count == (2 if repair_first else 1)
+    assert recorded == completed
+
+
+async def test_repaired_intake_records_both_outputs_and_total_usage_without_creating_lesson(
+    runtime, monkeypatch, intake_context, intake_payload,
+):
+    results = [
+        LLMResult(content="{}", prompt_tokens=10, completion_tokens=20),
+        LLMResult(content=json.dumps(intake_payload), prompt_tokens=30, completion_tokens=40),
+    ]
+    complete = AsyncMock(side_effect=results)
+    monkeypatch.setattr(runtime.registry._fake, "complete", complete)
+    course_id = "sess_repaired_intake"
+
+    decision = await runtime.interview_course(
+        learner_id="student", history=intake_context["history"], source_doc_ids=[], course_id=course_id,
+    )
+
+    assert decision.ready
+    assert complete.await_count == 2
+    assert runtime.sqlite_store.list_sessions() == []
+    assert runtime.sqlite_store.get_session_usage_summary(course_id)["total_tokens"] == 100
+    recorded = [
+        event.payload for event in runtime.jsonl_store.read_events(course_id)
+        if event.payload.get("agent") == "intake"
+    ]
+    assert [event["content"] for event in recorded] == [result.content for result in results]
