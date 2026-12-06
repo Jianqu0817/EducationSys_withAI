@@ -1068,4 +1068,13 @@ def create_app(
     return app
 
 
-app = create_app()
+app: FastAPI
+
+
+def __getattr__(name: str) -> FastAPI:
+    """Load the default runtime when a server requests the legacy ASGI target."""
+    if name == "app":
+        from .asgi import app as default_app
+
+        return default_app
+    raise AttributeError(f"module {__name__!r} has no attribute {name!r}")

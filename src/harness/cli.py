@@ -7,12 +7,10 @@ from pathlib import Path
 from typing import Optional
 
 import typer
-import uvicorn
 from rich.console import Console
 from rich.panel import Panel
 from rich.table import Table
 
-from ..api.app import create_app
 from ..api.mock_scenario import stream_mock_paper_events
 from ..agents.designer import BlueprintCompilationError, CoursePlanExhaustedError
 from ..agents.practitioner import PracticeProtocolError
@@ -402,6 +400,10 @@ def serve(
     fake: bool = typer.Option(False, "--fake", help="Use FakeLLMProvider"),
 ) -> None:
     """Launch FastAPI AG-UI SSE server."""
+    import uvicorn
+
+    from ..api.app import create_app
+
     fastapi_app = create_app(force_fake=fake)
     uvicorn.run(fastapi_app, host=host, port=port)
 
