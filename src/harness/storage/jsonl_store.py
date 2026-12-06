@@ -51,11 +51,16 @@ class JsonlSessionStore:
             fh.write(model.model_dump_json() + "\n")
 
     @staticmethod
-    def _read_models(path: Path, model_cls: type[T]) -> list[T]:
+    def _read_models(path: Path, model_cls: type[T], *, seal_tail: bool = False) -> list[T]:
         if not path.exists():
             return []
+        # Preserve undecodable bytes as surrogates so validation rejects only the damaged row.
+        content = path.read_text(encoding="utf-8", errors="surrogateescape")
+        if seal_tail and content and not content.endswith("\n"):
+            with path.open("ab") as fh:
+                fh.write(b"\n")
         items: list[T] = []
-        for idx, line in enumerate(path.read_text(encoding="utf-8").splitlines(), start=1):
+        for idx, line in enumerate(content.splitlines(), start=1):
             stripped = line.strip()
             if not stripped:
                 continue
@@ -122,6 +127,10 @@ class JsonlSessionStore:
         path = self.session_dir(event.session_id) / "events.jsonl"
         self._append_model(path, event)
         return event
+
+    def recover_event_log(self, session_id: str) -> list[UIEvent]:
+        """Read startup history and separate its final record from subsequent appends."""
+        return self._read_models(self.session_dir(session_id) / "events.jsonl", UIEvent, seal_tail=True)
 
     def read_events(self, session_id: str, *, after_seq: int = 0) -> list[UIEvent]:
         events = self._read_models(self.session_dir(session_id) / "events.jsonl", UIEvent)

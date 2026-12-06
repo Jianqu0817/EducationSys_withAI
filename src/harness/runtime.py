@@ -641,7 +641,7 @@ class LearningHarnessRuntime:
 
     def _recover_interrupted_turns(self) -> None:
         for session in self.sqlite_store.list_sessions():
-            events = self.jsonl_store.read_events(session.session_id)
+            events = self.jsonl_store.recover_event_log(session.session_id)
             terminal = {event.turn_id for event in events if event.type in ("run_finished", "run_error")}
             pending = {event.turn_id for event in events if event.type == "run_started" and event.turn_id}
             if session.active_turn_id:
