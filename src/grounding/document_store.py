@@ -15,6 +15,10 @@ from pypdf import PdfReader
 from ..harness.storage.sqlite_store import SQLiteStore
 
 
+SourceKind = Literal["arxiv", "openalex", "web", "zhihu"]
+SourceForm = Literal["excerpt", "summary"]
+
+
 class GroundingChunk(BaseModel):
     """Anchored paragraph-level excerpt from a source document."""
 
@@ -36,7 +40,14 @@ class GroundingDocument(BaseModel):
     source_url: str | None = None
     published_at: str | None = None
     retrieved_at: str | None = None
-    source_kind: Literal["arxiv", "openalex", "web"] | None = None
+    source_kind: SourceKind | None = None
+    source_form: SourceForm | None = None
+    author: str | None = None
+
+    @property
+    def zhihu_attribution(self) -> str:
+        kind = "知乎搜索摘要" if self.source_form == "summary" else "读者提供的知乎摘录"
+        return f"{kind} · {self.author}" if self.author else kind
 
 
 class SensitivePathError(PermissionError):
@@ -116,11 +127,16 @@ class GroundingService:
         tier: Literal["tier1", "tier2", "tier3"] = "tier1",
         source_url: str | None = None, published_at: str | None = None,
         retrieved_at: str | None = None,
-        source_kind: Literal["arxiv", "openalex", "web"] | None = None,
+        source_kind: SourceKind | None = None, source_form: SourceForm | None = None,
+        author: str | None = None,
     ) -> GroundingDocument:
         paragraphs = self._split_paragraphs(text)
         if doc_id:
             resolved_id = doc_id
+        elif source_kind == "zhihu":
+            # A pasted passage and an indexed summary can have the same text but different provenance.
+            identity = json.dumps([source_url, source_form, title, author, text], ensure_ascii=False)
+            resolved_id = f"doc_{uuid5(NAMESPACE_URL, identity).hex}"
         elif source_url:
             # Separate public revisions from both other URLs and Tier 1 uploads.
             revision = uuid5(NAMESPACE_URL, "\n".join((source_url, text)))
@@ -155,6 +171,7 @@ class GroundingService:
         doc = GroundingDocument(
             doc_id=resolved_id, title=title, chunks=chunks, tier=tier, source_url=source_url,
             published_at=published_at, retrieved_at=retrieved_at, source_kind=source_kind,
+            source_form=source_form, author=author,
         )
         return self._save_doc(doc)
 
@@ -247,6 +264,8 @@ class GroundingService:
             kind = "用户材料"
             if doc.source_url:
                 kind = "论文摘要" if doc.source_kind in {"arxiv", "openalex"} else "网页正文摘录"
+            if doc.source_kind == "zhihu":
+                kind = doc.zhihu_attribution
             date_label = "页面日期" if doc.source_kind == "web" else "发布"
             date = f"{date_label} {doc.published_at}" if doc.published_at else "发布日期未知"
             if doc.retrieved_at:

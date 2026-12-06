@@ -59,8 +59,14 @@ export const prepareIntake = (id: string, persona_id: string, scene_id: string, 
 
 export type SourceDoc = {
   doc_id:string;title:string;tier:string;source_url?:string;source_path?:string|null;chunks:{anchor_id:string;text:string;page:number}[]
+  source_kind?:string|null;source_form?:'excerpt'|'summary'|null;author?:string|null
 }
 export const getDoc = (id: string) => request<SourceDoc>('/api/grounding/' + encodeURIComponent(id))
+export type ZhihuMaterial = {url:string; title:string; author?:string|null; excerpt:string; form:'excerpt'|'summary'}
+export const searchZhihu = (query:string, transport:'cli'|'api', signal:AbortSignal) =>
+  request<{results:ZhihuMaterial[]}>('/api/zhihu/search?' + new URLSearchParams({query, transport}), {signal})
+export const attachZhihu = (courseId:string, material:ZhihuMaterial) =>
+  request<GroundingUpload>('/api/courses/' + encodeURIComponent(courseId) + '/materials/zhihu', post(material))
 export function uploadGrounding(file: File, target: {course_id:string} | {session_id:string}) {
   const form = new FormData()
   form.set('file', file)
