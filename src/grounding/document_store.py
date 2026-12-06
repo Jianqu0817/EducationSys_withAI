@@ -6,6 +6,7 @@ import hashlib
 import json
 import re
 import unicodedata
+from collections.abc import Iterable
 from pathlib import Path
 from typing import Any, Literal
 from uuid import NAMESPACE_URL, uuid5
@@ -255,13 +256,18 @@ class GroundingService:
         return GroundingDocument.model_validate(raw)
 
     def search_chunks(self, doc_ids: list[str], query: str, *, limit: int = 3) -> list[GroundingChunk]:
+        return self._rank_chunks(map(self.get_document, doc_ids), query, limit=limit)
+
+    @staticmethod
+    def _rank_chunks(
+        documents: Iterable[GroundingDocument | None], query: str, *, limit: int,
+    ) -> list[GroundingChunk]:
         normalized = unicodedata.normalize("NFKC", query)
         has_han = _HAN_RUN.search(normalized) is not None
         terms = _search_terms((normalized if has_han else query).lower())
         scored: list[tuple[str, int, GroundingChunk]] = []
         first_document: GroundingDocument | None = None
-        for doc_id in doc_ids:
-            doc = self.get_document(doc_id)
+        for doc in documents:
             if doc is None:
                 continue
             if doc.chunks and (first_document is None or doc.tier < first_document.tier):
@@ -279,8 +285,8 @@ class GroundingService:
         return [chunk for _, _, chunk in scored[:limit]]
 
     def format_excerpts_for_prompt(self, doc_ids: list[str], query: str, *, limit: int = 3) -> str:
-        chunks = self.search_chunks(doc_ids, query, limit=limit)
-        documents = {doc_id: self.get_document(doc_id) for doc_id in {chunk.doc_id for chunk in chunks}}
+        documents = {doc_id: self.get_document(doc_id) for doc_id in dict.fromkeys(doc_ids)}
+        chunks = self._rank_chunks(map(documents.get, doc_ids), query, limit=limit)
         lines = []
         for chunk in chunks:
             doc = documents[chunk.doc_id]
