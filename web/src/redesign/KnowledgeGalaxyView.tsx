@@ -153,11 +153,11 @@ export function KnowledgeGalaxyView({
       <header className="relative z-30 mx-auto flex max-w-7xl items-center justify-between gap-4 px-6 pl-20 pt-5">
         <div className="flex shrink-0 items-center gap-2.5">
           <div className="flex size-9 items-center justify-center rounded-2xl bg-[#0066ff] text-white font-bold shadow-lg">
-            知
+            智
           </div>
           <div>
             <h1 className={`whitespace-nowrap text-sm font-semibold tracking-wide ${theme.textPrimary}`}>
-              知界 · 好奇心漫游星系
+              智乎 LearnHarness · 好奇心漫游星系
             </h1>
             <p className={`whitespace-nowrap text-[11px] ${theme.textMuted}`}>
               {showTopics

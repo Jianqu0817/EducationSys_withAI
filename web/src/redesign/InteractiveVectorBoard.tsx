@@ -64,7 +64,7 @@ export function InteractiveVectorBoard({
   }, [dk, scaled])
 
   const generatedCode = useMemo(() => {
-    return `// LearnHarness · 概念转矢量图 Skill 实时生成流
+    return `// 智乎 LearnHarness · 概念转矢量图 Skill 实时生成流
 diagram("scaled_dot_product_attention", {
   theme_board: "${b.variant}",
   dimension_dk: ${dk},
