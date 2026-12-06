@@ -117,8 +117,13 @@ async def test_restart_recovers_partial_turn_once_and_allows_next_turn(tmp_path,
     if active_marker:
         runtime.sqlite_store.save_session(session.model_copy(update={"active_turn_id": turn_id}))
 
+    last_before_restart = runtime.jsonl_store.read_events(sid)[-1].seq
     restarted = LearningHarnessRuntime(settings=settings, force_fake=True)
     assert restarted.get_session(sid)[0].active_turn_id is None
+    recovered = restarted.jsonl_store.read_events(sid, after_seq=last_before_restart)
+    assert [(event.type, event.seq) for event in recovered] == [
+        ("text_message_end", last_before_restart + 1), ("run_error", last_before_restart + 2),
+    ]
     messages = restarted.jsonl_store.read_messages(sid)
     assert [message.message_id for message in messages] == ["question", "saved", "partial"]
     assert messages[-1].partial and messages[-1].content == "Visible partial answer"
@@ -131,7 +136,9 @@ async def test_restart_recovers_partial_turn_once_and_allows_next_turn(tmp_path,
     assert repeated.jsonl_store.read_events(sid)[-1].seq == replay_seq
     await repeated.submit_turn(sid, "Continue")
     await repeated.wait_for_turn(sid)
-    assert repeated.jsonl_store.read_events(sid)[-1].type == "run_finished"
+    events = repeated.jsonl_store.read_events(sid)
+    assert events[-1].type == "run_finished"
+    assert [event.seq for event in events] == list(range(1, len(events) + 1))
 
 
 @pytest.mark.asyncio
