@@ -20,6 +20,7 @@ from .course_workspace import CourseWorkspace, classroom_artifact
 from .output_filter import sanitize_user_text
 from .models.export_schemas import export_all_schemas
 from .models.lesson_blueprint import ControlMode, ScenarioType, TargetDepth
+from .models.session import SessionState
 from .providers.base import ProviderConfigError
 from .runtime import LearningHarnessRuntime, LessonProgressError, SessionNotFoundError
 
@@ -90,6 +91,12 @@ def _render_memory(runtime: LearningHarnessRuntime, learner_id: str) -> None:
     console.print(ins_table)
 
 
+def _attach_session_file(runtime: LearningHarnessRuntime, session: SessionState, file_path: str) -> None:
+    workspace = CourseWorkspace(runtime, session.learner_id)
+    doc = workspace.attach_material(session.session_id, lambda: runtime.grounding.ingest_file(file_path))
+    console.print(f"[green]已挂载 Tier 1 文档 {doc.title} ({doc.doc_id})[/green]")
+
+
 async def _run_interactive_chat(
     *,
     session_id: str | None,
@@ -105,16 +112,12 @@ async def _run_interactive_chat(
 ) -> None:
     runtime = LearningHarnessRuntime(force_fake=force_fake)
     runtime.jobs.reconcile_pending_jobs()
-    doc_ids: list[str] = []
-    if file_path:
-        doc = runtime.grounding.ingest_file(file_path)
-        doc_ids.append(doc.doc_id)
-        console.print(f"[green]已挂载 Tier 1 资料：{doc.title} ({len(doc.chunks)} 段)[/green]")
-
     if session_id:
         session, blueprint = runtime.get_session(session_id)
         if practice_mode and session.kind != "practice":
             raise LessonProgressError("这是授课会话。请用 --from-session 从它开启练习。")
+        if file_path:
+            _attach_session_file(runtime, session, file_path)
         console.print(f"[cyan]已恢复持久会话：{session.session_id} | 主题：{blueprint.topic}[/cyan]")
         recent = CourseWorkspace(runtime, session.learner_id).view(session.session_id)["messages"]
         for msg in recent[-4:]:
@@ -126,6 +129,11 @@ async def _run_interactive_chat(
         )
         console.print(f"变式练习 · {session.session_id}\n{problem['prompt']}", markup=False)
     else:
+        doc_ids: list[str] = []
+        if file_path:
+            doc = runtime.grounding.ingest_file(file_path)
+            doc_ids.append(doc.doc_id)
+            console.print(f"[green]已挂载 Tier 1 资料：{doc.title} ({len(doc.chunks)} 段)[/green]")
         session, blueprint = await runtime.create_session(
             topic=topic,
             learner_id=learner_id,
@@ -311,13 +319,7 @@ async def _run_interactive_chat(
         if text.startswith("/attach "):
             fpath = text.split(maxsplit=1)[1].strip()
             try:
-                doc = runtime.grounding.ingest_file(fpath)
-                s, _ = runtime.get_session(current_sid)
-                if doc.doc_id not in s.source_doc_ids:
-                    s = s.model_copy(update={"source_doc_ids": [*s.source_doc_ids, doc.doc_id]})
-                    runtime.sqlite_store.save_session(s)
-                    runtime.jsonl_store.save_meta(s)
-                console.print(f"[green]已挂载 Tier 1 文档 {doc.title} ({doc.doc_id})[/green]")
+                _attach_session_file(runtime, session, fpath)
             except (SensitivePathError, FileNotFoundError) as exc:
                 console.print(f"[red]{exc}[/red]")
             continue
