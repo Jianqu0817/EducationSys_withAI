@@ -17,6 +17,7 @@ import { AvatarRenderer } from '../theme/AvatarRenderer'
 import './dashboard.css'
 
 export interface DashboardSettings {
+  ui_theme?: import('@/theme/themes').ThemeId
   theme: 'light' | 'dark'
   font_scale: number
   default_persona_id: string
@@ -590,7 +591,7 @@ export function SettingsDialog({ settings, isDemo, localServices, learnerId, onS
     <form className="study-settings" onSubmit={save} noValidate>
       <header className="study-settings-heading">
         <span className="study-view-icon"><SlidersHorizontal aria-hidden="true" /></span>
-        <div><h2>设置</h2><p>LearnHarness 工作台</p></div>
+        <div><h2>设置</h2><p>智乎 LearnHarness 工作台</p></div>
         <button type="button" className="study-btn study-quiet study-close" aria-label="关闭设置" disabled={saving || anyStreaming} onClick={close}><X /></button>
       </header>
 

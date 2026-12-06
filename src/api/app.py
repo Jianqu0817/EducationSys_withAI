@@ -41,7 +41,7 @@ from ..harness.course_workspace import OPENING, CourseNotFoundError, CourseState
 from ..harness.models.learner_state import InsightCategory
 from ..harness.models.lesson_blueprint import ControlMode, PracticePreference, ScenarioType, TargetDepth
 from ..harness.output_filter import sanitize_user_text
-from ..harness.personas import DEFAULT_PERSONA, DEFAULT_SCENE, PresentationChoiceError
+from ..harness.personas import DEFAULT_SCENE, PresentationChoiceError
 from ..harness.projection import learner_blueprint, project_view
 from ..harness.providers.anthropic_provider import AnthropicProvider
 from ..harness.providers.base import ModelSlot, ProviderConfigError, ProviderMessage
@@ -55,6 +55,10 @@ from .routes_personas import create_personas_router
 from .routes_sandbox import create_sandbox_router
 from .routes_audio import create_audio_router
 from .routes_zhihu import create_zhihu_router
+from .routes_redesign import create_redesign_router
+
+
+DEFAULT_WORKBENCH_PERSONA = "zhipu_xiaoz"
 
 
 class CreateSessionRequest(BaseModel):
@@ -63,7 +67,7 @@ class CreateSessionRequest(BaseModel):
     scenario: ScenarioType = "paper"
     target_depth: TargetDepth = "apply"
     control_mode: ControlMode = "guided"
-    persona_id: str = DEFAULT_PERSONA
+    persona_id: str = DEFAULT_WORKBENCH_PERSONA
     scene_id: str = DEFAULT_SCENE
     practice_preference: PracticePreference | None = None
     source_doc_ids: list[str] = Field(default_factory=list)
@@ -75,7 +79,7 @@ class CreatePracticeRequest(BaseModel):
     source_session_id: str | None = None
     topic: str = ""
     learner_id: str = "default_learner"
-    persona_id: str = DEFAULT_PERSONA
+    persona_id: str = DEFAULT_WORKBENCH_PERSONA
 
 
 class PrepareIntakeRequest(BaseModel):
@@ -133,10 +137,15 @@ class GroundingIngestRequest(BaseModel):
     file_path: str | None = None
 
 
+UiTheme = Literal["zhihu_sky", "warm_paper", "aurora_slate", "deep_space"]
+UI_THEME_POLARITY = {"zhihu_sky": "light", "warm_paper": "light", "aurora_slate": "dark", "deep_space": "dark"}
+
+
 class PresentationSettings(BaseModel):
     theme: Literal["light", "dark"] = "light"
+    ui_theme: UiTheme = "zhihu_sky"
     font_scale: float = Field(default=1.0, ge=0.9, le=1.3)
-    default_persona_id: str = "zhipu_xiaoz"
+    default_persona_id: str = DEFAULT_WORKBENCH_PERSONA
     default_scene_id: str = "clean_white"
     default_view_mode: Literal["stage", "studio"] = "stage"
     typewriter_speed: Literal["normal", "fast", "off"] = "normal"
@@ -152,6 +161,7 @@ class SettingsPatch(BaseModel):
     model_config = ConfigDict(extra="forbid")
 
     theme: Literal["light", "dark"] | None = None
+    ui_theme: UiTheme | None = None
     font_scale: float | None = Field(default=None, ge=0.9, le=1.3)
     default_persona_id: str | None = None
     default_scene_id: str | None = None
@@ -409,6 +419,7 @@ def create_app(
     )
     app.state.runtime = rt
     app.include_router(create_zhihu_router(workspace))
+    app.include_router(create_redesign_router(rt))
     app.include_router(create_pdf_router(rt))
     app.include_router(create_personas_router(rt, local_guard=_local_settings_request))
     app.include_router(create_sandbox_router(rt), dependencies=[Depends(_local_settings_request)])
@@ -451,6 +462,11 @@ def create_app(
         if not preferences_file.is_file():
             return PresentationSettings()
         saved = PresentationSettings.model_validate_json(preferences_file.read_text(encoding="utf-8"))
+        if UI_THEME_POLARITY[saved.ui_theme] != saved.theme:
+            explicit_ui_theme = "ui_theme" in saved.model_fields_set
+            saved.ui_theme = "aurora_slate" if saved.theme == "dark" else "zhihu_sky"
+            if not explicit_ui_theme:
+                saved.model_fields_set.discard("ui_theme")
         if not any(p.id == saved.default_persona_id for p in rt.personas.personas):
             saved.default_persona_id = PresentationSettings().default_persona_id
         return saved
@@ -501,6 +517,10 @@ def create_app(
                 updates[key] = SecretStr("")
         previous = read_preferences()
         prefs = {key: updates[key] for key in PresentationSettings.model_fields if key in updates}
+        if patch.ui_theme is not None:
+            prefs["theme"] = UI_THEME_POLARITY[patch.ui_theme]
+        elif patch.theme is not None and "ui_theme" in previous.model_fields_set and UI_THEME_POLARITY[previous.ui_theme] != patch.theme:
+            prefs["ui_theme"] = "aurora_slate" if patch.theme == "dark" else "zhihu_sky"
         updated = previous.model_copy(update=prefs)
         try:
             rt.personas.check_choice(

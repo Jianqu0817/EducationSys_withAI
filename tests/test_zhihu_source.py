@@ -4,6 +4,8 @@ from __future__ import annotations
 
 import asyncio
 import json
+import os
+import sys
 import time
 from pathlib import Path
 
@@ -253,15 +255,23 @@ async def test_cli_search_success_matches_http_output_and_argv():
 
 async def test_cli_binary_resolution_order_and_subprocess_exec(monkeypatch, tmp_path: Path):
     explicit_bin = tmp_path / "explicit-zhihu-cli.exe"
-    explicit_bin.write_text("stub", encoding="utf-8")
     env_bin = tmp_path / "env-zhihu-cli.exe"
-    env_bin.write_text("stub", encoding="utf-8")
-    win_default = tmp_path / "ZhihuCLI" / "current" / "zhihu-cli.exe"
-    win_default.parent.mkdir(parents=True)
-    win_default.write_text("stub", encoding="utf-8")
+    if os.name == "nt":
+        installed = tmp_path / "ZhihuCLI" / "current" / "zhihu-cli.exe"
+    elif sys.platform == "darwin":
+        monkeypatch.setattr(Path, "home", classmethod(lambda cls: tmp_path))
+        installed = tmp_path / "Library/Application Support/zhihu-cli/current/zhihu-cli"
+    else:
+        installed = tmp_path / "zhihu-cli/current/zhihu-cli"
+    installed.parent.mkdir(parents=True)
+    for binary in (explicit_bin, env_bin, installed):
+        binary.write_text("stub", encoding="utf-8")
+        binary.chmod(0o755)
 
     monkeypatch.setenv("ZHIHU_CLI_PATH", str(env_bin))
     monkeypatch.setenv("LOCALAPPDATA", str(tmp_path))
+    monkeypatch.delenv("ZHIHU_CLI_HOME", raising=False)
+    monkeypatch.setenv("XDG_DATA_HOME", str(tmp_path))
     monkeypatch.setattr(zhihu.shutil, "which", lambda name: "/usr/local/bin/zhihu-cli" if name == "zhihu-cli" else None)
 
     assert zhihu._resolve_cli_binary(str(explicit_bin), allow_virtual=False) == str(explicit_bin)
@@ -271,7 +281,7 @@ async def test_cli_binary_resolution_order_and_subprocess_exec(monkeypatch, tmp_
     assert zhihu._resolve_cli_binary(None, allow_virtual=False) == "/usr/local/bin/zhihu-cli"
 
     monkeypatch.setattr(zhihu.shutil, "which", lambda name: None)
-    assert zhihu._resolve_cli_binary(None, allow_virtual=False) == str(win_default)
+    assert zhihu._resolve_cli_binary(None, allow_virtual=False) == str(installed)
 
     # Verify real create_subprocess_exec path without spawning an actual binary.
     captured_argv: list[str] = []
@@ -293,7 +303,7 @@ async def test_cli_binary_resolution_order_and_subprocess_exec(monkeypatch, tmp_
     results = await search_zhihu("RAG", "cli", count=4, access_secret=FAKE_SECRET)
 
     assert len(results) == 2
-    assert captured_argv == [str(win_default), "search", "zhihu", "--query", "RAG", "--count", "4"]
+    assert captured_argv == [str(installed), "search", "zhihu", "--query", "RAG", "--count", "4"]
     assert all(FAKE_SECRET not in arg for arg in captured_argv)
     assert captured_env is not None and captured_env["ZHIHU_ACCESS_SECRET"] == FAKE_SECRET
 
@@ -401,6 +411,7 @@ async def test_cli_search_binary_not_found(monkeypatch, tmp_path: Path):
 async def test_cli_search_subprocess_timeout_kills_process(monkeypatch, tmp_path: Path):
     fake_bin = tmp_path / "zhihu-cli.exe"
     fake_bin.write_text("stub", encoding="utf-8")
+    fake_bin.chmod(0o755)
 
     class HangingProc:
         returncode = None
