@@ -1,0 +1,75 @@
+"""Regression tests for natural-language material search and source references."""
+
+from pathlib import Path
+
+import pytest
+
+from src.grounding.document_store import GroundingService
+from src.harness.storage.sqlite_store import SQLiteStore
+
+
+@pytest.fixture
+def grounding(tmp_path: Path) -> GroundingService:
+    return GroundingService(tmp_path, SQLiteStore(tmp_path / "grounding.sqlite"))
+
+
+def test_questions_retrieve_the_answer_paragraph_from_course_materials(grounding: GroundingService) -> None:
+    materials = Path(__file__).resolve().parents[1] / "knowledge-base"
+    cases = [
+        (
+            "03_pedagogical_patterns/PP_012_interleaving_variability.md",
+            "刚学一种新题型，正确率很低的时候，还适合做混排练习吗？",
+            "先回到块状补基础",
+        ),
+        (
+            "04_tutor_micro_skills/MS_005_diagnosis_first_fading.md",
+            "学生连续几次不靠提示也能完成任务，老师才可以逐步撤除支架？",
+            "连续2次无需该支架成功",
+        ),
+        (
+            "01_goal_and_decomposition/GD_028_reverse_design.md",
+            "做逆向设计时，应该先定评估证据还是先安排学习活动？",
+            "阶段2 先想评估证据",
+        ),
+    ]
+    docs = [grounding.ingest_file(materials / filename) for filename, _, _ in cases]
+    doc_ids = [doc.doc_id for doc in docs]
+    for doc, (_, question, answer) in zip(docs, cases, strict=True):
+        expected = next(chunk for chunk in doc.chunks if answer in chunk.text)
+        assert grounding.search_chunks(doc_ids, question, limit=1) == [expected]
+        excerpt = grounding.format_excerpts_for_prompt(doc_ids, question, limit=1)
+        assert f"[{expected.anchor_id}] {expected.text[:450]}" in excerpt
+        assert answer in excerpt
+
+
+def test_chinese_matches_keep_tier_priority_and_cite_original_source(grounding: GroundingService) -> None:
+    unrelated = grounding.ingest_text(title="使用说明", text="应该如何操作？")
+    primary = grounding.ingest_text(title="观测记录", text="扉页\n\n⾼⼭样本共五组。")
+    zhihu = grounding.ingest_text(
+        title="讨论摘录", text="高山气温观测记录。", tier="tier2", source_kind="zhihu",
+        source_form="excerpt", author="小林", source_url="https://www.zhihu.com/question/123/answer/456",
+    )
+    web = grounding.ingest_text(title="参考资料", text="高山气温观测记录包括海拔。", tier="tier3")
+    ids = [web.doc_id, zhihu.doc_id, unrelated.doc_id, primary.doc_id]
+    question = "高山气温应该如何观测？"
+    expected = [primary.chunks[1], zhihu.chunks[0], web.chunks[0]]
+    assert grounding.search_chunks(ids, question) == expected
+    assert grounding.search_chunks(ids, question, limit=1) == expected[:1]
+    assert grounding.search_chunks(ids, "如何？", limit=1) == [unrelated.chunks[0]]
+    excerpt = grounding.format_excerpts_for_prompt(ids, question).splitlines()
+    assert f"[{expected[0].anchor_id}] ⾼⼭样本共五组。" in excerpt[0]
+    assert excerpt[1] == (
+        f"（tier2 · 读者提供的知乎摘录 · 小林 · 发布日期未知 · {zhihu.source_url}） "
+        f"[{expected[1].anchor_id}] {expected[1].text}"
+    )
+
+
+def test_mixed_identifiers_ties_and_fallback(grounding: GroundingService) -> None:
+    first = grounding.ingest_text(title="旧版手册", text="序言\n\n导入 CSV 后按组统计。\n\n导入 JSON 后按组统计。")
+    second = grounding.ingest_text(title="新版手册", text="导入 JSON 后按组统计。")
+    lower = grounding.ingest_text(title="补充", text="入门", tier="tier2")
+    ids = [lower.doc_id, first.doc_id, second.doc_id]
+    for question in ["导入JSON后怎样按组统计？", "json"]:
+        assert grounding.search_chunks(ids, question, limit=2) == [first.chunks[2], second.chunks[0]]
+    assert grounding.search_chunks(ids, "板块构造学说有什么依据？", limit=2) == first.chunks[:2]
+    assert grounding.search_chunks(ids, "", limit=2) == first.chunks[:2]

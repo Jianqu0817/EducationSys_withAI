@@ -5,6 +5,7 @@ from __future__ import annotations
 import hashlib
 import json
 import re
+import unicodedata
 from pathlib import Path
 from typing import Any, Literal
 from uuid import NAMESPACE_URL, uuid5
@@ -17,6 +18,24 @@ from ..harness.storage.sqlite_store import SQLiteStore
 
 SourceKind = Literal["arxiv", "openalex", "web", "zhihu"]
 SourceForm = Literal["excerpt", "summary"]
+
+
+_HAN_RUN = re.compile(r"[\u3400-\u4dbf\u4e00-\u9fff\U00020000-\U0002fa1f\U00030000-\U000323af]+")
+_QUESTION_WORDS = re.compile(r"为什么|什么|怎么|怎样|如何|哪些|是否|可以|应该")
+
+
+def _search_terms(query: str) -> list[str]:
+    terms = [word for word in re.findall(r"\w+", _HAN_RUN.sub(" ", query)) if len(word) >= 2]
+    han_runs = _HAN_RUN.findall(query)
+    han_terms: set[str] = set()
+    for run in han_runs:
+        for phrase in _QUESTION_WORDS.split(run):
+            if len(phrase) > 2:
+                han_terms.add(phrase)  # Prefer a phrase that also occurs intact.
+            han_terms.update(phrase[i : i + 2] for i in range(len(phrase) - 1))
+    if not terms and not han_terms:
+        return [run for run in han_runs if len(run) >= 2]
+    return terms + list(han_terms)
 
 
 class GroundingChunk(BaseModel):
@@ -236,7 +255,9 @@ class GroundingService:
         return GroundingDocument.model_validate(raw)
 
     def search_chunks(self, doc_ids: list[str], query: str, *, limit: int = 3) -> list[GroundingChunk]:
-        terms = [t.lower() for t in re.findall(r"\w+", query) if len(t) >= 2]
+        normalized = unicodedata.normalize("NFKC", query)
+        has_han = _HAN_RUN.search(normalized) is not None
+        terms = _search_terms((normalized if has_han else query).lower())
         scored: list[tuple[str, int, GroundingChunk]] = []
         first_document: GroundingDocument | None = None
         for doc_id in doc_ids:
@@ -246,7 +267,9 @@ class GroundingService:
             if doc.chunks and (first_document is None or doc.tier < first_document.tier):
                 first_document = doc
             for chunk in doc.chunks:
-                low = chunk.text.lower()
+                # PDF text may use compatibility forms such as Kangxi radicals.
+                text = unicodedata.normalize("NFKC", chunk.text) if has_han else chunk.text
+                low = text.lower()
                 score = sum(1 for t in terms if t in low) if terms else 1
                 if score > 0 or not terms:
                     scored.append((doc.tier, score, chunk))
