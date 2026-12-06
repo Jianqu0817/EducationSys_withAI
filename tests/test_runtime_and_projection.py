@@ -447,3 +447,59 @@ async def test_state_machine_p6_transfer_protection_and_p13_hint_ladder(tmp_path
     s3, out3 = LessonStateMachine.record_attempt(bp, s2, succeeded=False, is_transfer_variant=False)
     assert out3.using_fallback_card is True
     assert out3.hint_level == 3
+
+
+@pytest.mark.asyncio
+@pytest.mark.parametrize("tail", [b'{"payload":', '{"delta":"\u4e2d'.encode("utf-8")[:-1]],
+                         ids=["partial-json", "partial-utf8"])
+@pytest.mark.parametrize("has_reply", [False, True], ids=["no-reply", "partial-reply"])
+async def test_restart_recovers_torn_event_log_on_first_boot(tmp_path, tail, has_reply):
+    settings = HarnessSettings(lh_data_dir=str(tmp_path), fake_provider=True, _env_file=None)
+    runtime = LearningHarnessRuntime(settings=settings, force_fake=True)
+    session, _ = await runtime.create_session(topic="Torn event log")
+    sid, turn_id = session.session_id, "interrupted"
+    last = runtime._append_event(sid, turn_id, "run_started", {"turn_id": turn_id})
+    if has_reply:
+        runtime._append_event(sid, turn_id, "text_message_start", {"message_id": "partial", "role": "assistant"})
+        last = runtime._append_event(sid, turn_id, "text_message_content", {
+            "message_id": "partial", "delta": "Visible reply",
+        })
+    path = runtime.jsonl_store.session_dir(sid) / "events.jsonl"
+    with path.open("ab") as fh:
+        fh.write(tail)
+    before = path.read_bytes()
+
+    first = LearningHarnessRuntime(settings=settings, force_fake=True)
+    recovered_events = first.jsonl_store.read_events(sid, after_seq=last.seq)
+    types = ["text_message_end", "run_error"] if has_reply else ["run_error"]
+    assert [(e.seq, e.type, e.turn_id) for e in recovered_events] == [
+        (last.seq + offset, event_type, turn_id) for offset, event_type in enumerate(types, start=1)
+    ]
+    assert recovered_events[-1].payload["recovered"] is True
+    messages = first.jsonl_store.read_messages(sid)
+    assert [(m.message_id, m.content, m.partial) for m in messages if m.turn_id == turn_id] == (
+        [("partial", "Visible reply", True)] if has_reply else []
+    )
+    after = path.read_bytes()
+    assert after.startswith(before + b"\n")
+
+    second = LearningHarnessRuntime(settings=settings, force_fake=True)
+    assert path.read_bytes() == after
+    assert second.jsonl_store.read_messages(sid) == messages
+
+
+@pytest.mark.asyncio
+async def test_restart_keeps_complete_terminal_event_without_final_newline(tmp_path):
+    settings = HarnessSettings(lh_data_dir=str(tmp_path), fake_provider=True, _env_file=None)
+    runtime = LearningHarnessRuntime(settings=settings, force_fake=True)
+    session, _ = await runtime.create_session(topic="Complete final event")
+    sid, turn_id = session.session_id, "finished"
+    runtime._append_event(sid, turn_id, "run_started", {"turn_id": turn_id})
+    terminal = runtime._append_event(sid, turn_id, "run_finished", {"turn_id": turn_id})
+    path = runtime.jsonl_store.session_dir(sid) / "events.jsonl"
+    path.write_bytes(path.read_bytes().rstrip(b"\r\n"))
+
+    first = LearningHarnessRuntime(settings=settings, force_fake=True)
+    assert first.jsonl_store.read_events(sid)[-1] == terminal
+    next_event = first._append_event(sid, None, "internal_thought", {})
+    assert first.jsonl_store.read_events(sid, after_seq=terminal.seq - 1) == [terminal, next_event]
