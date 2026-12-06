@@ -266,7 +266,10 @@ export function IntakeWizard({choices, persona, scene, busy, onBusy, onEnter}: {
   }
 
   function skip() {
-    if (!topic && view?.messages.some(item => item.role === 'user')) setTopic(view.title)
+    if (!topic.trim()) {
+      const initialTopic = view?.messages.some(item => item.role === 'user') ? view.title : message.trim()
+      setTopic(initialTopic)
+    }
     setError('')
     setDirect(true)
   }
