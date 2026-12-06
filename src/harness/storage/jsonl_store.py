@@ -9,7 +9,7 @@ import tempfile
 from pathlib import Path
 from typing import TypeVar
 
-from pydantic import BaseModel
+from pydantic import BaseModel, ValidationError
 
 from ..models.session import CanonicalMessage, CompactionMarker, SessionState, SideChatExchange
 from ..models.ui_events import UIEvent
@@ -92,10 +92,31 @@ class JsonlSessionStore:
         return self._read_models(self.session_dir(session_id) / "messages.jsonl", CanonicalMessage)
 
     def next_event_seq(self, session_id: str) -> int:
-        events = self.read_events(session_id)
-        if not events:
+        path = self.session_dir(session_id) / "events.jsonl"
+        try:
+            with path.open("rb") as fh:
+                end = fh.seek(0, os.SEEK_END)
+                window = 8 * 1024
+                while True:
+                    start = max(0, end - window)
+                    fh.seek(start)
+                    tail = fh.read(end - start)
+                    if start:
+                        # The first fragment may begin mid-record or mid-UTF-8 character.
+                        tail = tail.partition(b"\n")[2]
+                    text = tail.decode("utf-8").rstrip()
+                    if text:
+                        last_line = text.splitlines()[-1].strip()
+                        return UIEvent.model_validate_json(last_line).seq + 1
+                    if start == 0:
+                        return 1
+                    window *= 2
+        except FileNotFoundError:
             return 1
-        return events[-1].seq + 1
+        except (UnicodeDecodeError, ValidationError):
+            # Keep replay's bad-row handling and diagnostics for a damaged tail.
+            events = self.read_events(session_id)
+            return events[-1].seq + 1 if events else 1
 
     def append_event(self, event: UIEvent) -> UIEvent:
         path = self.session_dir(event.session_id) / "events.jsonl"

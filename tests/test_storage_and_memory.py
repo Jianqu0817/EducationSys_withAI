@@ -6,6 +6,7 @@ import sqlite3
 from contextlib import closing
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
+from unittest.mock import patch
 
 import pytest
 
@@ -35,6 +36,40 @@ def test_jsonl_append_replay_and_corrupt_line_tolerance(tmp_path: Path) -> None:
         )
     replayed = store.read_events(sid, after_seq=1)
     assert [e.seq for e in replayed] == [2, 3]
+
+
+@pytest.mark.parametrize("last_text", ["end", "\u5b57" * 6000], ids=["short", "multiblock-utf8"])
+def test_next_event_seq_validates_only_the_last_record(tmp_path: Path, last_text: str) -> None:
+    store = JsonlSessionStore(tmp_path)
+    sid = "seq"
+    for event_id, seq, text in [("older", 100, "x" * 100_000), ("latest", 7, last_text)]:
+        store.append_event(UIEvent(
+            event_id=event_id, seq=seq, session_id=sid, type="text_message_content", payload={"delta": text},
+        ))
+
+    # Reopen the store to exercise lookup without any in-memory state from the writer.
+    with patch.object(UIEvent, "model_validate_json", wraps=UIEvent.model_validate_json) as validate:
+        assert JsonlSessionStore(tmp_path).next_event_seq(sid) == 8
+    assert validate.call_count == 1
+
+
+@pytest.mark.parametrize("suffix", [b"", b"\r\n \r\n", b"\n{broken", b'\n{"seq":999}\n'],
+                         ids=["no-final-newline", "blank-lines", "partial-json", "invalid-event"])
+def test_next_event_seq_keeps_the_last_valid_number(tmp_path: Path, suffix: bytes) -> None:
+    store = JsonlSessionStore(tmp_path)
+    event = UIEvent(event_id="valid", seq=11, session_id="seq", type="run_started")
+    path = store.session_dir("seq") / "events.jsonl"
+    path.write_bytes(event.model_dump_json().encode("utf-8") + suffix)
+    assert store.next_event_seq("seq") == 12
+
+
+def test_next_event_seq_starts_at_one_without_a_valid_record(tmp_path: Path) -> None:
+    store = JsonlSessionStore(tmp_path)
+    assert store.next_event_seq("empty") == 1
+    path = store.session_dir("empty") / "events.jsonl"
+    for contents in (b"", b"\r\n \r\n", b'{"seq":42}\n{'):
+        path.write_bytes(contents)
+        assert store.next_event_seq("empty") == 1
 
 
 def test_sqlite_4_layer_memory_and_storage_p2_enforcement(tmp_path: Path) -> None:
