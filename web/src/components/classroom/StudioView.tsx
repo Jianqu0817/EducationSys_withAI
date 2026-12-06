@@ -196,11 +196,12 @@ type StudioProps = {
   onContinue?: () => void
   onMoreExample?: () => void
   toolStatus?: ToolStatus | null
+  boardVariant?: 'paper' | 'chalk'
 }
 
 export function StudioView({title, subtitle, teacher, personaId, isDemo,
     onStage, onSource, card, children, lessonControls, evidenceTarget, onSubmitConceptMap, conceptSubmitBusy, onAskQuote,
-    onContinue, onMoreExample, toolStatus}: StudioProps) {
+    onContinue, onMoreExample, toolStatus, boardVariant = 'paper'}: StudioProps) {
   const {studio, log, running, selectPage} = useClassroomStore()
   const scroller = useRef<HTMLDivElement>(null)
   const messages = useRef<HTMLDivElement>(null)
@@ -242,9 +243,9 @@ export function StudioView({title, subtitle, teacher, personaId, isDemo,
             <button className="studio-board-toggle" aria-expanded={boardOpen} onClick={() => setBoardOpen(!boardOpen)}>
               <Presentation/>课堂板书<ChevronDown/></button>
             {boardOpen && <>
-              <BlackboardStage variant="paper" pages={studio.board.pages} activePageId={studio.board.activePageId}
+              <BlackboardStage variant={boardVariant} pages={studio.board.pages} activePageId={studio.board.activePageId}
                 onPageChange={selectPage} onSubmitConceptMap={onSubmitConceptMap} conceptSubmitBusy={conceptSubmitBusy}/>
-              <PointerOverlay pointer={studio.directive.pointer} personaId={personaId} onStage={false} paper/>
+              <PointerOverlay pointer={studio.directive.pointer} personaId={personaId} onStage={false} paper={boardVariant === 'paper'}/>
             </>}
           </section>}
         <div className="studio-messages" ref={messages} aria-label="课堂对话" role="log" aria-live="off">

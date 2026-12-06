@@ -1,6 +1,6 @@
 import { createContext, useContext, useEffect, useId, useLayoutEffect, useMemo, useRef, useState,
   type CSSProperties, type PointerEvent, type ReactNode } from "react";
-import { ArrowRight, ChevronDown, ChevronUp, Lightbulb, MessageSquareText, Pause, Play, Volume2, VolumeX } from "lucide-react";
+import { ArrowRight, ChevronDown, ChevronUp, CircleHelp, Lightbulb, MessageSquareText, Pause, Play, Volume2, VolumeX } from "lucide-react";
 import { useClassroomStore } from "../../app/classroomStore";
 import type { ToolStatus } from "../../app/protocol";
 import { MarkdownText } from "../MarkdownText";
@@ -19,6 +19,7 @@ const emotions: Record<string, string> = {
 type ClassroomActions = {
   onContinue?: () => void;
   onMoreExample?: () => void;
+  onQuiz?: () => void;
   toolStatus?: ToolStatus | null;
 };
 
@@ -61,9 +62,10 @@ function useReducedMotion() {
 }
 
 export function GalgameDialogBox({ teacher, portrait, pointing, modalOpen, onLog, onReplay, isDemo,
-  voiceOn, voiceBusy, voiceRead, voiceFailed, onVoice, onContinue, onMoreExample, toolStatus }: GalgameDialogProps) {
+  voiceOn, voiceBusy, voiceRead, voiceFailed, onVoice, onContinue, onMoreExample, onQuiz, toolStatus }: GalgameDialogProps) {
   const { beats, at, stage, next, settle, auto, skip, toggleAuto, running, log } = useClassroomStore();
   const [expanded, setExpanded] = useState(false);
+  const [collapsed, setCollapsed] = useState(false);
   const [sizeRatio, setSizeRatio] = useState(() => {
     try {
       return parseDialogRatio(window.localStorage.getItem(DIALOG_SIZE_STORAGE_KEY));
@@ -100,7 +102,7 @@ export function GalgameDialogBox({ teacher, portrait, pointing, modalOpen, onLog
   const count = expanded || skip || instant || !beat ? units.length : progress.beat === beat ? progress.count : 0;
   const full = count >= units.length;
   const hasNext = at >= 0 && at + 1 < beats.length;
-  const showContinue = full && !hasNext && !running && !isDemo && !!beat && !!continueLesson;
+  const showContinue = full && !hasNext && !running && !isDemo && !!continueLesson;
   const teacherSpeaking = beat?.role !== "user";
   const speaker = teacherSpeaking ? teacher : isDemo ? "示范学生" : "你";
   const { emotion, pose } = stage.directive;
@@ -164,7 +166,7 @@ export function GalgameDialogBox({ teacher, portrait, pointing, modalOpen, onLog
   }, [auto, full, hasNext, next, units.length, expanded, modalOpen, beat, voiceRead, voiceBusy, auto_advance_speed]);
 
   useEffect(() => {
-    if (modalOpen || expanded) return;
+    if (modalOpen || expanded || collapsed) return;
     const press = (event: KeyboardEvent) => {
       if (event.code !== "Space" || event.repeat || event.defaultPrevented) return;
       if (document.querySelector("dialog[open]")) return;
@@ -178,7 +180,7 @@ export function GalgameDialogBox({ teacher, portrait, pointing, modalOpen, onLog
     };
     window.addEventListener("keydown", press);
     return () => window.removeEventListener("keydown", press);
-  }, [modalOpen, expanded]);
+  }, [modalOpen, expanded, collapsed]);
 
   useLayoutEffect(() => {
     const panel = scroller.current;
@@ -206,9 +208,12 @@ export function GalgameDialogBox({ teacher, portrait, pointing, modalOpen, onLog
     }
     setExpanded(!expanded);
   };
-  const transcriptLabel = expanded ? "收起对话框" : "展开对话框";
+  const transcriptLabel = expanded ? "收起对话" : "展开对话";
 
-  return <section className="galgame-dialog" aria-label="课堂对话" style={dialogStyle} data-resizing={resizing}>
+  return <section className="galgame-dialog" aria-label="课堂对话" style={dialogStyle} data-resizing={resizing} data-collapsed={collapsed}>
+    {collapsed && <button type="button" className="galgame-dialog__restore" onClick={() => setCollapsed(false)}>
+      <ChevronUp aria-hidden="true"/>展开讲课框
+    </button>}
     <div className="galgame-dialog__resize-handle" role="slider" tabIndex={0} aria-orientation="vertical"
       aria-label="调整讲课框大小与字体" aria-valuemin={0} aria-valuemax={100} aria-valuenow={Math.round(sizeRatio * 100)}
       title="上下拖拽调整讲课框与字体大小（双击恢复默认）"
@@ -256,19 +261,21 @@ export function GalgameDialogBox({ teacher, portrait, pointing, modalOpen, onLog
     </div>
     <footer className="galgame-dialog__controls">
       <div className="galgame-dialog__tools">
-        <button type="button" onClick={onVoice} aria-pressed={voiceOn} aria-label={voiceFailed ? "重试朗读" : voiceOn ? "暂停朗读" : "开启朗读"}
-          title={voiceFailed ? "重试朗读" : voiceOn ? "暂停朗读" : "开启朗读"}>{voiceOn ? <Volume2/> : <VolumeX/>}</button>
+        <button type="button" onClick={onVoice} aria-pressed={voiceOn} aria-label="朗读"
+          title={voiceFailed ? "重试朗读" : voiceOn ? "暂停朗读" : "朗读"}>{voiceOn ? <Volume2/> : <VolumeX/>}</button>
         <button type="button" onClick={toggleAuto} aria-pressed={auto} title="自动连播" aria-label="自动连播">{auto ? <Pause /> : <Play />}</button>
         <button type="button" onClick={toggleTranscript} aria-expanded={expanded} aria-controls={expanded ? transcriptId : undefined}
           disabled={!expanded && !beat && !log.length} title={transcriptLabel} aria-label={transcriptLabel}>
           {expanded ? <ChevronDown /> : <ChevronUp />}
         </button>
         <button type="button" onClick={onLog} title="对话记录" aria-label="对话记录"><MessageSquareText /></button>
+        <button type="button" onClick={() => setCollapsed(true)} title="收起讲课框" aria-label="收起讲课框"><ChevronDown/></button>
       </div>
       {full && !hasNext && !running && isDemo && beat
         ? <button type="button" className="galgame-dialog__next" onClick={onReplay}>重新播放 <ArrowRight /></button>
         : showContinue ? <div className="galgame-dialog__actions">
-          {moreExample && <button type="button" onClick={moreExample} title="举个例子" aria-label="举个例子"><Lightbulb /></button>}
+          {moreExample && <button type="button" onClick={moreExample} title="没太懂，换个例子" aria-label="没太懂，换个例子"><Lightbulb /></button>}
+          {onQuiz && <button type="button" onClick={onQuiz} title="考考我" aria-label="考考我"><CircleHelp /></button>}
           <button type="button" className="galgame-dialog__next galgame-dialog__continue" onClick={continueLesson}
             aria-keyshortcuts={expanded ? undefined : "Space"}>
             继续讲课 {!expanded && <kbd aria-hidden="true">Space</kbd>}<ArrowRight aria-hidden="true" />

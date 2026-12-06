@@ -252,12 +252,13 @@ function InsightView({ insights, learnerId, isDemo, onUpdate }: {
   )
 }
 
-export function MemoryCenter({ learnerId, isDemo, onOpenSession }: {
+export function MemoryCenter({ learnerId, isDemo, onOpenSession, initialLayer = 'profile' }: {
   learnerId: string
   isDemo: boolean
   onOpenSession?: (sessionId: string) => void
+  initialLayer?: Layer
 }) {
-  const [layer, setLayer] = useState<Layer>('profile')
+  const [layer, setLayer] = useState<Layer>(initialLayer)
   const [memory, setMemory] = useState<LearnerMemory | null>(isDemo ? demoMemory : null)
   const [error, setError] = useState('')
   const [attempt, setAttempt] = useState(0)

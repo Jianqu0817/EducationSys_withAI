@@ -17,11 +17,12 @@ const actions = {
 const preparationLabels = {researching:'正在查找课程资料…', compiling:'正在生成课程蓝图…'}
 type PreparedLesson = {id:string; title:string; displayScene?:string}
 
-export function IntakeWizard({choices, persona, scene, busy, onBusy, onEnter}: {
+export function IntakeWizard({choices, persona, scene, busy, onBusy, onEnter, material}: {
   choices: Catalog
   persona: string
   scene: string
   busy: boolean
+  material?: ZhihuMaterial
   onBusy: (value: 'intake' | 'lesson' | null) => void
   onEnter: (id: string, displayScene?: string) => Promise<boolean>
 }) {
@@ -385,6 +386,10 @@ export function IntakeWizard({choices, persona, scene, busy, onBusy, onEnter}: {
             addFiles(Array.from(event.target.files ?? []))
             event.target.value = ''
           }}/>
+          {material && !view?.attached_materials.some(item => item.title === material.title) &&
+            <button type="button" className="button" disabled={!editable || !!lesson} onClick={() => addZhihu(material)}>
+              将「{material.title}」加入本课
+            </button>}
           <ZhihuMaterials disabled={!editable} onAttach={addZhihu}/>
           {(view?.attached_materials.length ?? 0) > 0 && <ul aria-label="已添加资料">
             {view?.attached_materials.map(item => <li key={item.doc_id} className="inline-actions">

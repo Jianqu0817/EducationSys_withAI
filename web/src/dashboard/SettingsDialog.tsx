@@ -17,6 +17,7 @@ import { AvatarRenderer } from '../theme/AvatarRenderer'
 import './dashboard.css'
 
 export interface DashboardSettings {
+  ui_theme?: import('@/theme/themes').ThemeId
   theme: 'light' | 'dark'
   font_scale: number
   default_persona_id: string

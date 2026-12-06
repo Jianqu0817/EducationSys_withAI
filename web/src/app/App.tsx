@@ -1,9 +1,8 @@
 import {useCallback, useEffect, useLayoutEffect, useRef, useState} from 'react'
-import {BookOpen, Clapperboard, Clock3, Columns2, FlaskConical, MessageSquareText, PanelLeftClose,
-  PanelLeftOpen, PanelRight, Plus, Settings2, Shapes, ClipboardCheck, FolderOpen, Palette, SlidersHorizontal, X} from 'lucide-react'
+import {flushSync} from 'react-dom'
+import {Clapperboard, Columns2, ClipboardCheck, FolderOpen, SlidersHorizontal, X} from 'lucide-react'
 import {CommandApprovalModal, WorkspaceModal} from '../addons/CommandApprovalModal'
 import {PersonaWorkshopModal} from '../addons/PersonaWorkshopModal'
-import {ClassroomStart} from '../components/classroom/ClassroomStart'
 import {ClassSetup} from '../components/classroom/ClassSetup'
 import {GalgameStageView} from '../components/classroom/GalgameStageView'
 import {ClassroomActionsContext, ClassroomTimingContext, defaultClassroomTiming} from '../components/classroom/GalgameDialogBox'
@@ -17,10 +16,30 @@ import {ReviewQueue} from '../review/ReviewQueue'
 import {BoardReadingContext} from '../whiteboard/MarkdownDocBlock'
 import {enterRoom, useClassroomStore} from './classroomStore'
 import {Modal} from './dialog'
-import {abortTurn, catalog, getDoc, getView, mockMode, readSSE, request, submit, type SourceDoc} from './connection'
-import {demoCatalog, demoPersonaId, type Catalog, type ClassroomEvent, type LiveView, type ControlMode} from './protocol'
+import {abortTurn, catalog, createSession, getDoc, getView, mockMode, readSSE, request, sessions, submit,
+  type SourceDoc, type ZhihuMaterial} from './connection'
+import {demoCatalog, demoPersonaId, type Catalog, type ClassroomEvent, type LiveView, type LiveSession, type ControlMode} from './protocol'
+import {GlassToaster, toast} from '@/components/liquid-glass/glass-toast'
+import {sweepPage} from '@/components/liquid-glass/glass-sweep'
+import {GlassTabs} from '@/components/liquid-glass/glass-tabs'
+import {THEMES, THEME_LIST, type ThemeId} from '@/theme/themes'
+import {KnowledgeGalaxyView} from '@/redesign/KnowledgeGalaxyView'
+import {FloatingDock, type DockFeatureId} from '@/redesign/FloatingDock'
+import {GlassPanel} from '@/redesign/GlassPanel'
+import {HoverCourseSidebar} from '@/redesign/HoverCourseSidebar'
+import {SpotlightTour} from '@/redesign/SpotlightTour'
+import {AvatarRenderer} from '@/theme/AvatarRenderer'
+import {ApiActivationModal} from '@/redesign/ApiActivationModal'
+import {FlattenedNotesView} from '@/redesign/FlattenedNotesView'
+import {DynamicRouteMapBoard} from '@/redesign/DynamicRouteMapBoard'
+import {InteractiveVectorBoard} from '@/redesign/InteractiveVectorBoard'
+import {ATTENTION_LESSON, type GalaxyCluster} from '@/data/demoCurriculum'
+import {lessonRequest, routeLesson, type PedagogyRoute} from '@/redesign/data'
+import {getMemory, learnerPath, type KnowledgeConcept} from '@/dashboard/memory'
 import demoEvents from './paperLesson.json'
 import './wave-classroom.css'
+import '@/redesign/redesign.css'
+import '@/redesign/prototype.css'
 
 const demoTitle = '读懂缩放点积注意力'
 const demoDoc: SourceDoc = {doc_id:'doc_attention_2017', title:'Attention Is All You Need',
@@ -49,18 +68,47 @@ const errorText = (err: unknown) => err instanceof Error ? err.message : '请求
 const logsOf = (view: LiveView | null) => view?.messages.map(message => ({
   id:message.message_id, role:message.role, content:message.content,
 })) ?? []
-const navItems = [
-  {id:'classroom', label:'课堂', icon:MessageSquareText},
-  {id:'memory', label:'记忆中心', icon:Shapes},
-  {id:'review', label:'到期复习', icon:Clock3},
+type View = 'galaxy' | 'classroom' | 'notes'
+type ClassroomPage = 'route' | 'board' | 'experiment'
+const boardTabs = [
+  {value:'route', label:'第 0 页 · 教学策略闭环图'}, {value:'board', label:'第 1 页 · 课堂活黑板'},
 ] as const
-type View = typeof navItems[number]['id']
+const readPreference = (key:string) => {
+  try { return localStorage.getItem(key) } catch { return null }
+}
+function writePreference(key:string, value:string) {
+  try { localStorage.setItem(key, value) } catch { /* The current preference is still usable. */ }
+}
+function isThemeId(value:string | null): value is ThemeId {
+  return THEME_LIST.some(theme => theme.id === value)
+}
 
 export default function App() {
   const room = useClassroomStore()
-  const [view, setView] = useState<View>('classroom')
-  const [collapsed, setCollapsed] = useState(false)
-  const [stageNavOpen, setStageNavOpen] = useState(false)
+  const [view, setView] = useState<View>(() => {
+    const params = new URLSearchParams(location.search)
+    return params.has('demo') || params.has('session') || mockMode ? 'classroom' : 'galaxy'
+  })
+  const [page, setPage] = useState<ClassroomPage>('board')
+  const [quiet, setQuiet] = useState(false)
+  const [galaxyData, setGalaxyData] = useState<{galaxies:GalaxyCluster[]; zhihu_cli_available:boolean}>()
+  const [strategy, setStrategy] = useState<{sessionId:string; route:PedagogyRoute}>()
+  const [routeError, setRouteError] = useState('')
+  const [dk, setDk] = useState(64)
+  const [scaled, setScaled] = useState(true)
+  const [experimentQuiz, setExperimentQuiz] = useState(false)
+  const [tour, setTour] = useState(() => !new URLSearchParams(location.search).has('session')
+    && !new URLSearchParams(location.search).has('demo') && !mockMode && !readPreference('lh.ui.tourSeen'))
+  const [themeId, setThemeId] = useState<ThemeId | null>(() => {
+    const stored = readPreference('lh.ui.themeId')
+    return isThemeId(stored) ? stored : null
+  })
+  const [wave, setWave] = useState(() => readPreference('lh.ui.themeWave') !== 'off')
+  const [courseHistory, setHistory] = useState<LiveSession[]>([])
+  const [counts, setCounts] = useState<{learner:string; memory?:number; due?:number}>()
+  const [starting, setStarting] = useState(false)
+  const startingRef = useRef(false)
+  const [setupMaterial, setSetupMaterial] = useState<ZhihuMaterial>()
   const [people, setPeople] = useState<Catalog | null>(null)
   const [localSettings, setLocalSettings] = useState(false)
   const [settings, setSettings] = useState<DashboardSettings>(defaultSettings)
@@ -80,7 +128,7 @@ export default function App() {
   const [quote, setQuote] = useState('')
   const [boardReading, setBoardReading] = useState(false)
   const [boardExpanded, setBoardExpanded] = useState(false)
-  const [modal, setModal] = useState<'settings'|'setup'|'summary'|'workshop'|'workspace'|'lesson-options'|null>(null)
+  const [modal, setModal] = useState<'settings'|'setup'|'summary'|'workshop'|'workspace'|'lesson-options'|'theme'|'persona'|'api'|'memory'|'review'|null>(null)
   const lessonOptionsTrigger = useRef<HTMLButtonElement>(null)
   const [approvalNotice,setApprovalNotice] = useState(0)
   const [approvalOpen,setApprovalOpen] = useState(false)
@@ -97,6 +145,7 @@ export default function App() {
   const learnerId = live?.session.learner_id || 'default_learner'
   const active = demo || !!live
   const appearance = demo ? {...settings, ...demoStyle} : settings
+  const theme = THEMES[themeId ?? (appearance.theme === 'dark' ? 'aurora_slate' : 'zhihu_sky')]
   const available = people ?? demoCatalog
   const scenes = [cleanScene, ...available.scenes.filter(item => item.id !== cleanScene.id)]
   const persona = (demo ? null : live?.session.persona_id) || appearance.default_persona_id
@@ -108,7 +157,6 @@ export default function App() {
   const subtitle = demo ? demoDoc.title : current.section?.stage_title ?? '互动研习'
   const stage = room.layout === 'stage'
   const immersive = view === 'classroom' && active && stage
-  const navCollapsed = immersive ? !stageNavOpen : collapsed
   const currentDocs = demo ? [demoDoc] : docs
   const snapshot = latest?.session.session_id === liveId ? latest : live
   const practice = !demo && snapshot?.session.kind === 'practice'
@@ -117,38 +165,45 @@ export default function App() {
   const speech = useDictation(view === 'classroom' && !modal && !drawer ? liveId ?? null : null,
     text => setDraft(previous => previous ? previous + ' ' + text : text), setWarning)
   const sound = useClassroomSound(appearance, demo ? 'demo:'+replayVersion : liveId ?? '', persona,
-    view === 'classroom' && active, !!modal || approvalOpen || !!drawer || boardReading || !!speech?.listening)
+    view === 'classroom' && active, !!modal || tour || approvalOpen || !!drawer || boardReading || !!speech?.listening)
   const notice = warning || room.error || sound.error
   const {unlock:unlockAudio, armed:audioArmed} = sound
   const soundPreferences = useRef(appearance)
   soundPreferences.current = appearance
 
-  const loadLive = useCallback(async (id: string, initialScene?: string, fromGesture = false, signal?: AbortSignal) => {
+  const loadLive = useCallback(async (id: string, initialScene?: string, fromGesture = false, signal?: AbortSignal,
+    present: (show:()=>void)=>void = show => show()) => {
     if (fromGesture && (navigator.userActivation?.isActive ?? true) && classroomSoundEnabled(soundPreferences.current)) unlockAudio()
     const ticket = ++generation.current
     const routeAtRequest = location.search
     const nextView = await getView(id, signal)
-    if (signal?.aborted || ticket !== generation.current || location.search !== routeAtRequest) return false
-    pendingTurn.current = false
-    setSending(false)
-    setDraft('')
-    setWarning('')
-    setQuote('')
-    setDocs([])
-    setLatest(nextView)
-    setMode(nextView.session.control_mode ?? 'guided')
-    setEvidenceTarget(undefined)
-    setDrawer(null)
-    setModal(null)
-    setLive(nextView)
-    setSessionScene(initialScene ?? nextView.session.scene_id ?? null)
-    setDemo(false)
-    setView('classroom')
-    const url = new URL(location.href)
-    url.searchParams.delete('demo')
-    url.searchParams.set('session', id)
-    history.replaceState(null, '', url)
-    return true
+    const current = () => !signal?.aborted && ticket === generation.current && location.search === routeAtRequest
+    if (!current()) return false
+    return new Promise<boolean>(resolve => present(() => {
+      if (!current()) {resolve(false); return}
+      pendingTurn.current = false
+      setSending(false)
+      setDraft('')
+      setWarning('')
+      setQuote('')
+      setDocs([])
+      setLatest(nextView)
+      setMode(nextView.session.control_mode ?? 'guided')
+      setEvidenceTarget(undefined)
+      setDrawer(null)
+      setModal(null)
+      setLive(nextView)
+      setSessionScene(initialScene ?? nextView.session.scene_id ?? null)
+      setDemo(false)
+      setBoardExpanded(false)
+      setPage('board')
+      setView('classroom')
+      const url = new URL(location.href)
+      url.searchParams.delete('demo')
+      url.searchParams.set('session', id)
+      history.replaceState(null, '', url)
+      resolve(true)
+    }))
   }, [unlockAudio])
 
   useLayoutEffect(() => {
@@ -162,6 +217,7 @@ export default function App() {
       if (!active) return
       const saved = {...defaultSettings, ...result}
       setSettings(saved)
+      if (saved.ui_theme) setThemeId(saved.ui_theme)
       setLocalSettings(true)
       if (!hasChosenLayout.current) useClassroomStore.getState().mode(saved.default_view_mode)
     })
@@ -173,9 +229,57 @@ export default function App() {
   }, [loadLive])
 
   useEffect(() => {
-    document.documentElement.dataset.theme = appearance.theme
+    document.documentElement.classList.toggle('dark', theme.isDark)
+    document.documentElement.dataset.theme = theme.isDark ? 'dark' : 'light'
+    document.documentElement.dataset.uiTheme = theme.id
     document.documentElement.style.setProperty('--font-scale', String(appearance.font_scale))
-  }, [appearance.theme, appearance.font_scale])
+  }, [theme, appearance.font_scale])
+
+  useEffect(() => {
+    if (!people) return
+    let current = true
+    void sessions().then(result => {
+      if (current) setHistory(result)
+    }).catch(() => {if (current) setWarning('暂时无法读取课程。')})
+    return () => {current = false}
+  }, [people, liveId])
+
+  useEffect(() => {
+    if (view === 'notes' || !people) return
+    const abort = new AbortController()
+    const update = (change: {memory?:number; due?:number}) => {
+      if (!abort.signal.aborted) setCounts(old => ({...(old?.learner === learnerId ? old : {}), ...change, learner:learnerId}))
+    }
+    void getMemory(learnerId, abort.signal).then(async memory => {
+      const total = Object.keys(memory.knowledge_states).length
+      update({memory:total})
+      const {reviews} = await request<{reviews:KnowledgeConcept[]}>(learnerPath(learnerId) + '/reviews/due?limit=' + Math.max(1, total),
+        {signal:abort.signal})
+      update({due:reviews.length})
+    }).catch(() => {})
+    return () => abort.abort()
+  }, [learnerId, people, liveId, view, modal])
+
+  useEffect(() => {
+    const abort = new AbortController()
+    void request<{galaxies:GalaxyCluster[]; zhihu_cli_available:boolean}>('/api/galaxies?learner_id=' + encodeURIComponent(learnerId),
+      {signal:abort.signal}).then(setGalaxyData).catch(() => {
+      if (!abort.signal.aborted) setWarning('暂时无法加载知识星系。')
+    })
+    return () => abort.abort()
+  }, [learnerId, view, snapshot])
+
+  useEffect(() => {
+    if (!liveId || practice) return
+    const abort = new AbortController()
+    setRouteError('')
+    void lessonRequest<PedagogyRoute>(liveId, 'pedagogy-route', {signal:abort.signal}).then(route => {
+      if (!abort.signal.aborted) setStrategy({sessionId:liveId, route})
+    }).catch(() => {
+      if (!abort.signal.aborted) setRouteError('暂时无法加载教学路线。')
+    })
+    return () => abort.abort()
+  }, [liveId, practice, snapshot, mode, current.section, page])
 
   // Reset beats before render-driven audio sees a new session with the previous session’s text.
   useLayoutEffect(() => {
@@ -299,16 +403,17 @@ export default function App() {
     return () => window.removeEventListener('keydown', close)
   }, [drawer, modal])
 
-  useEffect(() => {
-    if (!immersive || !boardExpanded || modal || drawer || approvalOpen || boardReading) return
+  useLayoutEffect(() => {
+    if (!immersive || !boardExpanded || modal || drawer || tour || approvalOpen || boardReading) return
     const close = (event: KeyboardEvent) => {
-      if (event.key !== 'Escape' || event.repeat || event.defaultPrevented || event.isComposing
-        || document.querySelector('dialog[open], [popover]:popover-open')) return
+      if (event.key !== 'Escape' || event.repeat || event.isComposing
+        || document.querySelector('dialog[open], [popover="auto"]:popover-open')) return
+      event.preventDefault()
       setBoardExpanded(false)
     }
-    window.addEventListener('keydown', close)
-    return () => window.removeEventListener('keydown', close)
-  }, [immersive, boardExpanded, modal, drawer, approvalOpen, boardReading])
+    window.addEventListener('keydown', close, true)
+    return () => window.removeEventListener('keydown', close, true)
+  }, [immersive, boardExpanded, modal, drawer, tour, approvalOpen, boardReading])
 
   const soundEnabled = classroomSoundEnabled(appearance)
   useEffect(() => {
@@ -323,29 +428,30 @@ export default function App() {
   }, [audioArmed, soundEnabled, unlockAudio])
 
   function watchDemo() {
+    generation.current++
     if (soundEnabled) unlockAudio()
     const url = new URL(location.href)
     url.searchParams.set('demo', '1')
     history.replaceState(null, '', url)
     setDemo(true)
     setWarning('')
+    setDrawer(null)
+    setBoardExpanded(false)
+    setPage('board')
     setView('classroom')
     hasChosenLayout.current = true
     room.mode(demoStyle.default_view_mode ?? settings.default_view_mode)
   }
 
-  function leaveDemo() {
+  function goHome() {
+    generation.current++
+    setDrawer(null)
+    setBoardExpanded(false)
+    setView('galaxy')
     const url = new URL(location.href)
     url.searchParams.delete('demo')
+    url.searchParams.delete('session')
     history.replaceState(null, '', url)
-    setDemo(false)
-    setView('classroom')
-    hasChosenLayout.current = true
-    room.mode(settings.default_view_mode)
-    const session = url.searchParams.get('session')
-    if (session && session !== live?.session.session_id) {
-      void loadLive(session).catch(err => setWarning(errorText(err)))
-    }
   }
 
   function selectLayout(layout: 'studio'|'stage') {
@@ -376,8 +482,10 @@ export default function App() {
     catch (err) { setWarning(errorText(err)) }
   }
 
-  function openSetup() {
+  function openSetup(material?: ZhihuMaterial) {
     if (soundEnabled) unlockAudio()
+    setDrawer(null)
+    setSetupMaterial(material)
     setModal('setup')
   }
 
@@ -406,17 +514,94 @@ export default function App() {
       }
       if (speechChanged) sound.reset()
       setDemoStyle(previous => ({...previous, ...(!localSettings ? patch : presentation)}))
+      if (patch.theme !== undefined) {
+        const id = patch.theme === 'dark' ? 'aurora_slate' : 'zhihu_sky'
+        setThemeId(id)
+        writePreference('lh.ui.themeId', id)
+      }
       if (patch.default_view_mode) applyLayout(patch.default_view_mode)
       return
     }
     const saved = await request<DashboardSettings>('/api/settings', {method:'PATCH', body:JSON.stringify(patch)})
     if (speechChanged) sound.reset()
     setSettings({...defaultSettings,...saved})
+    if (patch.theme !== undefined) {
+      const id = saved.ui_theme ?? (saved.theme === 'dark' ? 'aurora_slate' : 'zhihu_sky')
+      setThemeId(id)
+      writePreference('lh.ui.themeId', id)
+    }
     if (patch.default_view_mode) applyLayout(saved.default_view_mode)
     if (patch.default_scene_id) setSessionScene(null)
   }
 
-  async function send(message: string) {
+  function transition(change:()=>void, control?:HTMLElement, colors = theme.sweepColors) {
+    const box = control?.getBoundingClientRect()
+    const at = box ? {x:box.x + box.width / 2, y:box.y + box.height / 2} : {x:window.innerWidth / 2, y:window.innerHeight / 2}
+    if (!wave || !sweepPage({at, from:'center', colors, work:Promise.resolve(), change:()=>flushSync(change)})) change()
+  }
+
+  async function startTopic(topic: string, control?: HTMLElement) {
+    if (startingRef.current || !topic.trim()) return
+    const chosen = people?.personas.find(item => item.id === settings.default_persona_id) ?? people?.personas[0]
+    const chosenScene = people?.scenes.find(item => item.id === settings.default_scene_id) ?? people?.scenes[0]
+    if (!chosen || !chosenScene) {
+      setWarning('暂时无法读取导师和场景，请确认本机服务已启动。')
+      return
+    }
+    if (soundEnabled) unlockAudio()
+    startingRef.current = true
+    setStarting(true)
+    setWarning('')
+    try {
+      const ticket = generation.current
+      const {session} = await createSession(topic, chosen.id, chosenScene.id)
+      setHistory(previous => [session, ...previous.filter(item => item.session_id !== session.session_id)])
+      if (ticket === generation.current) await loadLive(session.session_id, undefined, true, undefined, show => transition(show, control))
+    } catch (err) {
+      setWarning(errorText(err))
+    } finally {
+      setStarting(false)
+      startingRef.current = false
+    }
+  }
+
+  async function chooseTheme(id: ThemeId, control: HTMLElement) {
+    const next = THEMES[id]
+    transition(() => {
+      setThemeId(id)
+      writePreference('lh.ui.themeId', id)
+      setModal(null)
+    }, control, next.sweepColors)
+    if (!localSettings) return
+    try {
+      const saved = await request<DashboardSettings>('/api/settings', {method:'PATCH', body:JSON.stringify({ui_theme:id})})
+      setSettings(previous => ({...previous, theme:saved.theme, ui_theme:saved.ui_theme}))
+    } catch {
+      toast.error('当前主题已保存在浏览器，未能同步到本机设置。')
+    }
+  }
+
+  function showDockFeature(id: DockFeatureId, control?: HTMLElement | null) {
+    if (id === 'route' || id === 'board') {
+      setPage(id)
+      setDrawer(null)
+      selectLayout('stage')
+    } else if (id === 'source') {
+      setView('classroom')
+      setDrawer('source')
+    } else if (id === 'memory' || id === 'review') {
+      setDrawer(null)
+      setModal(id)
+    } else if (id === 'notes') {
+      setDrawer(null)
+      transition(() => setView(view === 'notes' ? 'classroom' : 'notes'), control ?? undefined)
+    } else {
+      setDrawer(null)
+      setModal(id)
+    }
+  }
+
+  async function send(message: string, action?: 'advance'|'remediate') {
     if (!liveId || pendingTurn.current || useClassroomStore.getState().running) return false
     const ticket = generation.current
     const optimisticId = crypto.randomUUID()
@@ -424,7 +609,11 @@ export default function App() {
     setSending(true)
     setWarning('')
     useClassroomStore.getState().user(message, optimisticId)
-    try { await submit(liveId, message); return true }
+    try {
+      if (action) await lessonRequest(liveId, 'pedagogy-action', {method:'POST', body:JSON.stringify({action})})
+      else await submit(liveId, message)
+      return true
+    }
     catch (err) {
       if (ticket === generation.current) {
         useClassroomStore.setState(state => ({log:state.log.filter(entry => entry.id !== optimisticId)}))
@@ -446,9 +635,11 @@ export default function App() {
   const milestone = snapshot?.course_plan?.milestones.find(item => item.lesson_index === snapshot.blueprint?.lesson_index)
   const lessonEnded = milestone?.status === 'completed' || milestone?.status === 'skipped'
   const pendingStageCard = stage && room.studio.card && room.studio.card.card_kind !== 'learning_contract'
-  const canContinue = Boolean(liveId && !demo && !practice && !busy && !connecting && !visibleCard && !pendingStageCard && !lessonEnded)
-  const onContinue = canContinue ? () => { void send('请继续讲下一部分。') } : undefined
-  const onMoreExample = canContinue ? () => { void send('请针对刚才这一点举一个具体例子。') } : undefined
+  const pendingResponse = visibleCard && visibleCard.card_kind !== 'learning_contract'
+  const canContinue = Boolean(liveId && !demo && !practice && !busy && !connecting && !pendingResponse && !pendingStageCard && !lessonEnded)
+  const onContinue = canContinue ? () => { void send('请继续讲下一部分。', 'advance') } : undefined
+  const onMoreExample = canContinue ? () => { void send('刚才这一步我没太懂。请用一个日常例子重新讲解当前难点，并说明例子和原理怎么对应。', 'remediate') } : undefined
+  const onQuiz = canContinue ? () => {void send('请出一道小题，检验我对刚才内容的理解。')} : undefined
   const practiceAction = practice && !visibleCard && !busy && <button className="button" onClick={()=>void send('请出下一道变式题。')}>继续练一道</button>
   const card = visibleCard ? <InteractionCard key={visibleCard.card_id ?? visibleCard.title}
     card={visibleCard} busy={busy} isDemo={demo} onAnswer={send}/> : practiceAction
@@ -459,7 +650,7 @@ export default function App() {
     <button type="button" className="button" onClick={()=>setModal('workspace')}><FolderOpen/>课程目录</button>
     <button type="button" className="button" disabled={busy} onClick={()=>setModal('summary')}><ClipboardCheck/>课后总结</button>
   </div> : undefined
-  const conceptSubmit = liveId && !practice ? send : undefined
+  const conceptSubmit = liveId && !practice ? (answer:string) => send(answer) : undefined
   const askQuote = useCallback((text:string)=>{setQuote(text);setDrawer('side')}, [])
   const diff = !demo && !practice && snapshot?.blueprint?.adaptation_diff
   const adjustments = diff && diff.length>0 ? <section className="lesson-adjustments" aria-label="本课调整"><strong>本课调整</strong>
@@ -470,75 +661,81 @@ export default function App() {
     setModal(null)
     window.requestAnimationFrame(() => lessonOptionsTrigger.current?.focus())
   }
-  const fakeWarning = !demo && settings.fake_provider && <div className="inline-alert" role="alert">
+  const fakeWarning = !demo && settings.fake_provider && <div className="inline-alert" role="status">
     <span><strong>当前为模拟模型</strong>：只播放固定的注意力示例，不能解答你的自定义问题。请在模型设置中选择真实模型并保存。</span>
-    <button className="button" onClick={() => {setSettingsTab('models'); setModal('settings')}}>模型设置</button>
+    <button className="button" onClick={() => setModal('api')}>配置模型</button>
   </div>
   const alert = (fakeWarning || notice) && <>{fakeWarning}{notice && <div className="inline-alert" role="alert">{notice}
     {liveId && /连接|断开|接续/.test(warning || room.error) && <button className="button" onClick={() => {setWarning(''); setConnectVersion(value => value + 1)}}>重新连接</button>}
     {sound.error && notice === sound.error && <button className="button" onClick={showAudioSettings}>语音设置</button>}
   </div>}</>
 
-  const welcome = !active && <ClassroomStart onSetup={openSetup} onDemo={watchDemo}
-    onResume={session => enterCourse(session.session_id, session.kind)}/>
+  const home = view === 'galaxy' || (view === 'classroom' && !active)
+  const boardVariant = theme.board.variant === 'whiteboard' ? 'paper' : 'chalk'
+  const engine = !localSettings ? '待连' : settings.fake_provider ? '模拟'
+    : settings.llm_model && (settings.has_llm_api_key || settings.has_anthropic_api_key) ? '在线' : '待连'
+  const route = !demo && strategy?.sessionId === liveId ? strategy?.route : undefined
+  const routeScript = demo ? ATTENTION_LESSON : route ? routeLesson(route) : undefined
+  const routePage = routeScript ? <DynamicRouteMapBoard theme={theme} lesson={routeScript} actionable={canContinue}
+    activePedagogyNodeId={route?.active_step_id ?? routeScript.pedagogySteps[0]?.id ?? ''}
+    loopCount={route?.loop_count ?? 0} branchTriggered={!!route?.branch_triggered}
+    onAdvancePedagogyStep={() => onContinue?.()} onTriggerLoopback={() => onMoreExample?.()} onGoToBoard={() => setPage('board')}/>
+    : <p className="p-4">{routeError || (practice ? '练习课可直接查看黑板。' : '正在读取教学路线…')}</p>
+  const badges = counts?.learner === learnerId ? counts : undefined
+  const pages = demo
+    ? [...boardTabs, {value:'experiment' as const, label:'互动实验 · 注意力滑块'}]
+    : boardTabs
 
-  return <BoardReadingContext.Provider value={{onAskQuote:askQuote,onReadingChange:setBoardReading}}><div className={'workbench' + (navCollapsed ? ' nav-collapsed' : '')}
-    data-immersive={immersive} data-board-expanded={immersive && boardExpanded}>
-    <aside className="sidebar" aria-label="工作台导航">
-      <div className="brand"><span className="brand-icon"><BookOpen/></span>
-        <span className="nav-label">LearnHarness</span></div>
-      <div className="sidebar-content">
-        <div className="nav-heading">学习</div>
-        {navItems.map(({id, label, icon:Icon}) => <button key={id} className="nav-item"
-          aria-label={label} aria-current={view === id ? 'page' : undefined} title={label}
-          onClick={() => {setView(id); if (id !== 'classroom') setDrawer(null)}}><Icon/><span className="nav-label">{label}</span></button>)}
-        <div className="nav-heading">课堂操作</div>
-        <button className="nav-item" title="新建或继续课堂" aria-label="新建或继续课堂" onClick={openSetup}>
-          <Plus/><span className="nav-label">新建或继续课堂</span></button>
-        <button className="nav-item" title="观看示范课" aria-label="观看示范课" onClick={watchDemo}>
-          <FlaskConical/><span className="nav-label">观看示范课</span></button>
-        <button className="nav-item" title="角色工坊" aria-label="角色工坊" onClick={()=>setModal('workshop')}>
-          <Palette/><span className="nav-label">角色工坊</span></button>
-        {demo && <button className="nav-item" title="退出示范回放" aria-label="退出示范回放" onClick={leaveDemo}>
-          <MessageSquareText/><span className="nav-label">退出示范回放</span></button>}
-      </div>
-      <footer className="sidebar-footer"><button className="nav-item" title="设置" aria-label="设置" onClick={() => {setSettingsTab('appearance');setModal('settings')}}>
-        <Settings2/><span className="nav-label">设置</span></button></footer>
-    </aside>
+  const stageActions = <>
+        {demo && page === 'experiment' && <button className="button" onClick={() => setExperimentQuiz(open => !open)}>检验一下</button>}
+        {stage && <GlassTabs<ClassroomPage> aria-label="课堂页签" size="sm" value={page} options={[...pages]} onValueChange={setPage}/>}
+        <nav className="layout-switch" aria-label="课堂布局">
+          <button className="button" aria-label="工作台双栏" title="工作台双栏" aria-pressed={!stage} onClick={() => selectLayout('studio')}><Columns2/><span>工作台双栏</span></button>
+          <button className="button" aria-label="沉浸课堂" title="沉浸课堂" aria-pressed={stage} onClick={() => selectLayout('stage')}><Clapperboard/><span>沉浸课堂</span></button>
+        </nav>
+        {showLessonOptions && <button className="button lesson-options-trigger" ref={lessonOptionsTrigger}
+          aria-label="课堂选项" aria-haspopup="dialog" onClick={() => {setDrawer(null); setModal('lesson-options')}}>
+          <SlidersHorizontal/><span>课堂选项</span></button>}
+        {active && <button className="button" onClick={event => showDockFeature('notes', event.currentTarget)}>展平为图文笔记</button>}
+  </>
 
-    <header className="topbar">
-      <button className="icon-btn" aria-label={navCollapsed ? '展开导航栏' : '折叠导航栏'}
-        title={navCollapsed ? '展开导航栏' : '折叠导航栏'}
-        onClick={() => immersive ? setStageNavOpen(!stageNavOpen) : setCollapsed(!collapsed)}>
-        {navCollapsed ? <PanelLeftOpen/> : <PanelLeftClose/>}</button>
-      <span className="topbar-title">{navItems.find(item => item.id === view)?.label}</span>
-      <nav className="layout-switch" aria-label="课堂布局">
-        <button className="button" aria-label="工作台" title="工作台" aria-pressed={view === 'classroom' && !stage} onClick={() => selectLayout('studio')}><Columns2/><span>工作台</span></button>
-        <button className="button" aria-label="沉浸课堂" title="沉浸课堂" aria-pressed={view === 'classroom' && stage} onClick={() => selectLayout('stage')}><Clapperboard/><span>沉浸课堂</span></button>
-      </nav>
-      <div className="topbar-actions">
-        <span className="connection-label"><i/>{status}</span>
-        {showLessonOptions && <button type="button" className="button lesson-options-trigger" ref={lessonOptionsTrigger}
-          title="课堂选项" aria-label="课堂选项" aria-haspopup="dialog"
-          onClick={() => {setDrawer(null); setModal('lesson-options')}}>
-          <SlidersHorizontal aria-hidden="true"/><span>课堂选项</span>
-        </button>}
-        <button className="icon-btn" title="课堂资料" aria-label="课堂资料" aria-expanded={drawer !== null}
-          aria-controls="classroom-drawer" onClick={() => {
-            if (drawer) setDrawer(null)
-            else {setView('classroom'); setDrawer('source')}
-          }}><PanelRight/></button>
-      </div>
-    </header>
+  return <BoardReadingContext.Provider value={{onAskQuote:askQuote,onReadingChange:setBoardReading}}>
+  <div className={'workbench redesign-shell ' + theme.classroomBg}
+    data-home={home} data-immersive={immersive} data-board-expanded={immersive && boardExpanded}>
+    {!(immersive && boardExpanded) && <>
+      <HoverCourseSidebar theme={theme} sessions={courseHistory} activeTopicId={liveId ?? ''} due={badges?.due} zenCollapsed={quiet}
+        currentView={home ? 'galaxy' : view === 'notes' ? 'notes' : 'classroom'}
+        onGoGalaxy={() => goHome()} onSetup={() => openSetup()} onDemo={watchDemo} onReplayTour={() => {goHome(); setQuiet(false); setTour(true)}}
+        onReview={() => showDockFeature('review')} onToggleZen={() => setQuiet(!quiet)}
+        onSelectSession={id => void enterCourse(id, courseHistory.find(session => session.session_id === id)?.kind).catch(err => setWarning(errorText(err)))}/>
+      <FloatingDock theme={theme} mode={home ? 'galaxy' : view === 'notes' ? 'notes' : 'classroom'}
+        active={active} dockCollapsed={quiet} zenAll={quiet} activeBoardPage={page === 'route' ? 'route' : 'lesson'}
+        onToggleZenAll={() => setQuiet(!quiet)} onToggleCollapse={() => setQuiet(false)} personaName={teacher} personaId={persona}
+        personaDescription={available.personas.find(item => item.id === persona)?.description}
+        providerLabel={settings.llm_model} hasApiKey={engine === '在线'} engineBadge={engine} branchTriggered={!!route?.branch_triggered}
+        memoryCount={badges?.memory} dueCount={badges?.due} onFeatureClick={showDockFeature}/>
+    </>}
+    {!home && view === 'classroom' && !stage && <header className="topbar redesign-topbar">{stageActions}</header>}
 
     <main className="main-view">
-      {view === 'memory' ? <MemoryCenter key={learnerId} learnerId={learnerId} isDemo={demo} onOpenSession={id=>{void enterCourse(id).catch(err=>setWarning(errorText(err)))}}/> :
-        view === 'review' ? <ReviewQueue key={learnerId} learnerId={learnerId} personaId={persona} isDemo={demo} onOpenSession={id=>enterCourse(id,'practice')}/> :
+      {home ? <KnowledgeGalaxyView theme={theme} busy={starting} galaxies={galaxyData?.galaxies ?? []}
+        teacher={available.personas.find(item => item.id === settings.default_persona_id)?.name ?? '小Z'}
+        cliAvailable={!!galaxyData?.zhihu_cli_available}
+        onEnterTopic={(topic, control) => void startTopic(topic.title, control ?? undefined)}
+        onOpenCustomTopic={(topic, control) => void startTopic(topic, control ?? undefined)} onSetup={openSetup} onDemo={watchDemo}/> :
+        view === 'notes' ? <FlattenedNotesView key={liveId ?? 'demo'} theme={theme} sessionId={liveId} title={title}
+          pages={room.studio.board.pages} log={room.log} docs={currentDocs} teacher={teacher}
+          onReturnToStage={control=>showDockFeature('notes', control)}/> :
         stage ? <ClassroomActionsContext.Provider value={{onContinue,onMoreExample,toolStatus:room.toolStatus}}>
-          <ClassroomTimingContext.Provider value={appearance}><GalgameStageView title={title} subtitle={active ? subtitle : undefined} welcome={welcome}
+          <ClassroomTimingContext.Provider value={appearance}><GalgameStageView title={title} subtitle={subtitle}
           context={demo ? '论文精读 · 示范课' : '互动研习'}
           sceneId={scene} sceneName={sceneName} status={status} personaId={persona} teacher={teacher}
-          modalOpen={modal !== null || drawer !== null || approvalOpen || boardReading} isDemo={demo}
+          modalOpen={modal !== null || tour || drawer !== null || approvalOpen || boardReading} isDemo={demo}
+          variant={boardVariant} specialPage={page !== 'board'} theme={theme} sessionId={liveId} stageActions={stageActions}
+          boardContent={page === 'route' ? routePage : page === 'experiment' && demo ?
+            <InteractiveVectorBoard lesson={ATTENTION_LESSON} theme={theme} revealStep={5} focusNodeId="" dk={dk} scaled={scaled}
+              onChangeDk={setDk} onChangeScaled={setScaled} showQuiz={experimentQuiz} onCloseQuiz={() => setExperimentQuiz(false)}/> : undefined}
+          onQuiz={onQuiz}
           boardExpanded={immersive && boardExpanded} onToggleBoardExpanded={() => setBoardExpanded(value => !value)}
           voiceOn={sound.narrating} voiceBusy={sound.waiting} voiceRead={sound.read} voiceFailed={!!sound.error}
           onVoice={()=>{
@@ -556,15 +753,13 @@ export default function App() {
           onLog={() => setDrawer('log')} onReplay={() => {setWarning(''); setReplayVersion(value => value + 1)}}
           composer={prompt} notice={alert} practiceAction={practiceAction}
           exercise={visibleCard && visibleCard.card_kind !== 'learning_contract' ? {id:visibleCard.card_id ?? visibleCard.title, card} : undefined}/></ClassroomTimingContext.Provider></ClassroomActionsContext.Provider> :
-        welcome ? <div className="workspace-reading studio-reading">{welcome}{alert}</div> :
-        <StudioView title={title} subtitle={subtitle} teacher={teacher} personaId={persona} isDemo={demo}
+        <StudioView title={title} subtitle={subtitle} teacher={teacher} personaId={persona} isDemo={demo} boardVariant={boardVariant}
           evidenceTarget={evidenceTarget} onAskQuote={askQuote} onSubmitConceptMap={conceptSubmit} conceptSubmitBusy={busy}
           onContinue={onContinue} onMoreExample={onMoreExample} toolStatus={room.toolStatus}
           lessonControls={<>{adjustments}{controls}</>} onStage={() => selectLayout('stage')} onSource={() => setDrawer('source')} card={card}>
           {alert}{prompt}
         </StudioView>}
-      {view !== 'classroom' && fakeWarning}
-      {view !== 'classroom' && warning && <p role="alert" className="inline-alert">{warning}</p>}
+      {(home || view !== 'classroom') && warning && <div className="redesign-notice"><p role="alert" className="inline-alert">{warning}</p></div>}
       {drawer && <RightDrawer tab={drawer} onTab={tab=>{
         if (tab === 'report' && liveId && !practice) {setDrawer(null); setModal('summary')} else setDrawer(tab)
       }} onClose={() => setDrawer(null)} teacher={teacher}
@@ -573,7 +768,47 @@ export default function App() {
     </main>
 
     {liveId && !practice && <CommandApprovalModal key={liveId} sessionId={liveId} notice={approvalNotice}
-      available={!modal && !drawer && view==='classroom'} onOpenChange={setApprovalOpen}/>}
+      available={!modal && !tour && !drawer && view==='classroom'} onOpenChange={setApprovalOpen}/>}
+    {tour && <SpotlightTour open hasApiKey={engine === '在线'}
+      onOpenApiModal={()=>{writePreference('lh.ui.tourSeen', '1'); setTour(false); setModal('api')}}
+      onClose={() => {writePreference('lh.ui.tourSeen', '1'); setTour(false)}}/>}
+    {modal === 'memory' && <GlassPanel theme={theme} label="记忆星图" onClose={()=>setModal(null)}>
+      <MemoryCenter key={learnerId} learnerId={learnerId} isDemo={!people && demo} initialLayer="graph"
+        onOpenSession={id=>{void enterCourse(id).catch(err=>setWarning(errorText(err)))}}/>
+    </GlassPanel>}
+    {modal === 'review' && <GlassPanel theme={theme} label="错题温习" onClose={()=>setModal(null)}>
+      <ReviewQueue key={learnerId} learnerId={learnerId} personaId={settings.default_persona_id}
+        isDemo={!people && demo} onOpenSession={id=>enterCourse(id,'practice')}/>
+    </GlassPanel>}
+    {modal === 'theme' && <GlassPanel theme={theme} label="主题换肤" onClose={()=>setModal(null)}>
+      <div className="theme-choices">{THEME_LIST.map(item =>
+        <button key={item.id} type="button" className="button" aria-pressed={theme.id === item.id}
+          onClick={event => void chooseTheme(item.id, event.currentTarget)}>
+          <span className="theme-swatches" aria-hidden="true">{item.swatch.map(color => <i key={color} style={{background:color}}/>)}</span>{item.name}
+        </button>)}</div>
+      <label><input type="checkbox" checked={wave} onChange={event => {
+        setWave(event.target.checked); writePreference('lh.ui.themeWave', event.target.checked ? 'on' : 'off')
+      }}/>水波切肤</label>
+    </GlassPanel>}
+    {modal === 'persona' && <GlassPanel theme={theme} label="伴学导师" onClose={()=>setModal(null)}>
+      {liveId && <p>当前课堂导师为 {teacher}。这里选择新课堂的默认导师。</p>}
+      {people?.personas.length ? <div className="theme-choices">{people.personas.map(item =>
+        <button key={item.id} type="button" className="button" aria-pressed={settings.default_persona_id === item.id}
+          onClick={() => void request<DashboardSettings>('/api/settings', {method:'PATCH', body:JSON.stringify({default_persona_id:item.id})})
+            .then(saved => {setSettings({...defaultSettings,...saved}); setDemoStyle(old => ({...old, default_persona_id:item.id})); setModal(null)})
+            .catch(() => toast.error('导师设置未保存。'))}>
+          <AvatarRenderer compact personaId={item.id}/><span>{item.id === demoPersonaId ? '默认 · 小Z' : item.name}</span><small>{item.description}</small>
+        </button>)}</div> : <p>暂时无法读取本机导师。</p>}
+      <button className="button" onClick={()=>setModal('workshop')}>打开角色工坊</button>
+    </GlassPanel>}
+    {modal === 'api' && <ApiActivationModal theme={theme} connected={engine === '在线'} providerLabel={settings.llm_model} onClose={()=>setModal(null)} onFullSettings={()=>{setSettingsTab('models');setModal('settings')}}
+      onActivate={async patch => {
+        const saved = await request<DashboardSettings>('/api/settings', {method:'PATCH', body:JSON.stringify(patch)})
+        setSettings({...defaultSettings,...saved})
+        setLocalSettings(true)
+        toast.success('模型已连接并保存。')
+      }}/>}
+    <GlassToaster side="top" align="end" offset={92} title="课堂提示"/>
     {modal === 'lesson-options' && showLessonOptions && <Modal label="课堂选项" onClose={closeLessonOptions}>
       <section className="setup-panel lesson-options">
         <header className="panel-heading"><h2>课堂选项</h2>
@@ -599,8 +834,8 @@ export default function App() {
         const saved=await request<DashboardSettings>('/api/settings',{method:'PATCH',body:JSON.stringify({default_persona_id:id})})
         setSettings({...defaultSettings,...saved});setDemoStyle(previous=>({...previous,default_persona_id:id}));setModal(null)
       }}/>}
-    {modal === 'setup' && <ClassSetup choices={{personas:available.personas, scenes}} persona={settings.default_persona_id}
-      scene={settings.default_scene_id} onEnter={(id, displayScene, signal) => loadLive(id, displayScene, true, signal)}
+    {modal === 'setup' && <ClassSetup choices={{personas:available.personas, scenes}} persona={settings.default_persona_id} material={setupMaterial}
+      scene={settings.default_scene_id} onEnter={(id, displayScene, signal) => loadLive(id, displayScene, true, signal, show => transition(show))}
       onClose={() => setModal(null)}/>}
     {modal === 'summary' && liveId && <Modal label="课后总结" onClose={()=>setModal(null)}>
       <section className="summary-panel"><header className="panel-heading"><h2>课后总结</h2><button type="button" className="icon-btn" aria-label="关闭总结" onClick={()=>setModal(null)}><X/></button></header>

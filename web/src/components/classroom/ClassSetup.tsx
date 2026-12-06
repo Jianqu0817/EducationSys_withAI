@@ -1,13 +1,14 @@
 import {useEffect, useRef, useState} from 'react'
 import {X} from 'lucide-react'
 import type {Catalog, LiveSession} from '../../app/protocol'
-import {sessions} from '../../app/connection'
+import {sessions, type ZhihuMaterial} from '../../app/connection'
 import {Modal} from '../../app/dialog'
 import {SessionListButton} from './SessionListButton'
 import {IntakeWizard} from './IntakeWizard'
 
-export function ClassSetup({choices, persona, scene, onClose, onEnter}: {
+export function ClassSetup({choices, persona, scene, onClose, onEnter, material}: {
   choices: Catalog; persona: string; scene: string; onClose: () => void
+  material?: ZhihuMaterial
   onEnter: (id: string, displayScene: string | undefined, signal: AbortSignal) => Promise<boolean>
 }) {
   const [busy, setBusy] = useState<'intake' | 'lesson' | null>(null)
@@ -56,7 +57,7 @@ export function ClassSetup({choices, persona, scene, onClose, onEnter}: {
     <header className="panel-heading"><div><div className="eyebrow">课堂</div><h2>新建或继续课堂</h2></div>
       <button className="icon-btn" aria-label="关闭开课窗口" onClick={close} disabled={busy === 'intake'}><X/></button>
     </header>
-    <IntakeWizard choices={choices} persona={persona} scene={scene} busy={busy !== null} onBusy={setBusy} onEnter={enter}/>
+    <IntakeWizard choices={choices} persona={persona} scene={scene} material={material} busy={busy !== null} onBusy={setBusy} onEnter={enter}/>
     {error && <p className="form-error" role="alert">{error}</p>}
     {history.length > 0 && <div className="session-history"><h3>继续已有课堂</h3>
       {history.map(item => <SessionListButton key={item.session_id} session={item} disabled={busy !== null}

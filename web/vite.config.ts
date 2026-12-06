@@ -6,6 +6,7 @@ export default defineConfig(({mode}) => {
   const env = loadEnv(mode, '.', 'VITE_')
   return {
     plugins: [react(), tailwindcss()],
+    resolve: {alias: {'@': decodeURIComponent(new URL('./src', import.meta.url).pathname).replace(/^\/(?=[A-Za-z]:\/)/, '')}},
     server: {proxy: {'/api': env.VITE_API_BASE || 'http://127.0.0.1:8000'}},
   }
 })

@@ -359,8 +359,8 @@ def _match_executable(candidate: str) -> str | None:
     if not cleaned:
         return None
     path = Path(cleaned)
-    if path.is_file():
-        return str(path)
+    if path.is_file() and (os.name == "nt" or os.access(path, os.X_OK)):
+        return str(path.resolve())
     return shutil.which(cleaned)
 
 
@@ -405,15 +405,15 @@ def _resolve_cli_binary(cli_path: str | None, *, allow_virtual: bool) -> str:
     local_app_data = os.environ.get("LOCALAPPDATA", "").strip()
     if install_home:
         installed = Path(install_home) / "current" / ("zhihu-cli.exe" if os.name == "nt" else "zhihu-cli")
-    elif local_app_data:
+    elif os.name == "nt" and local_app_data:
         installed = Path(local_app_data) / "ZhihuCLI" / "current" / "zhihu-cli.exe"
     elif sys.platform == "darwin":
         installed = Path.home() / "Library/Application Support/zhihu-cli/current/zhihu-cli"
     else:
         data_home = os.environ.get("XDG_DATA_HOME") or Path.home() / ".local/share"
         installed = Path(data_home) / "zhihu-cli/current/zhihu-cli"
-    if installed.is_absolute() and installed.is_file():
-        return str(installed)
+    if installed.is_absolute() and (found := _match_executable(str(installed))):
+        return found
 
     if allow_virtual:
         return "zhihu-cli"

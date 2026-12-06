@@ -1,5 +1,5 @@
-import { useContext, useLayoutEffect, useRef, type ReactNode } from "react";
-import { ChevronLeft, ChevronRight, Download, Maximize2, Minimize2, PanelsTopLeft, PenLine } from "lucide-react";
+import { useContext, useId, useLayoutEffect, useRef, type ReactNode } from "react";
+import { ChevronLeft, ChevronRight, Code2, Download, Maximize2, Minimize2, PanelsTopLeft, PenLine } from "lucide-react";
 import { BoardChart, BoardGraph, readChart } from "./boardDiagrams";
 import { BoardMarkdown, BoardMermaid, BoardSvg, safeMermaidSource, sanitizeBoardSvg } from "./boardMarkup";
 import { asList, asText, conceptGraphKey, graphEdges, graphNodes, type BoardBlock, type BoardPage } from "./boardState";
@@ -8,6 +8,7 @@ import { emptyConceptDraft, type SubmitConceptMap } from "./conceptBuilder";
 import { CodeSandboxBlock } from "../addons/CodeSandboxBlock";
 import { PdfFigureBlock } from "./PdfFigureBlock";
 import { BoardReadingContext, MarkdownDocBlock } from "./MarkdownDocBlock";
+import { BoardExplanation } from "@/redesign/BoardExplanation";
 import "./blackboard.css";
 
 type BlackboardStageProps = {
@@ -23,6 +24,9 @@ type BlackboardStageProps = {
   compactTitle?: string;
   onToggleBoardFocus?: () => void;
   dock?: ReactNode;
+  surface?: ReactNode;
+  sessionId?: string;
+  showSource?: boolean;
 };
 
 function cellText(value: unknown): string {
@@ -176,7 +180,8 @@ function downloadBoard(pages: BoardPage[]) {
 }
 
 export function BlackboardStage({ pages, activePageId, onPageChange, variant = "chalk", onSubmitConceptMap, conceptSubmitBusy,
-  boardFocus, onToggleBoardFocus, boardExpanded, onToggleBoardExpanded, compactTitle, dock }: BlackboardStageProps) {
+  boardFocus, onToggleBoardFocus, boardExpanded, onToggleBoardExpanded, compactTitle, dock, surface, sessionId, showSource }: BlackboardStageProps) {
+  const sourceId = useId();
   const conceptDrafts = useClassroomStore(state => state.conceptDrafts);
   const editConceptDraft = useClassroomStore(state => state.editConceptDraft);
   const currentIndex = Math.max(0, pages.findIndex(page => page.id === activePageId));
@@ -193,7 +198,7 @@ export function BlackboardStage({ pages, activePageId, onPageChange, variant = "
     const selected = tab.getBoundingClientRect();
     if (selected.right > available.right) list.scrollLeft += selected.right - available.right;
     if (selected.left < available.left) list.scrollLeft -= available.left - selected.left;
-  }, [activePage?.id]);
+  }, [activePage?.id, !!surface]);
 
   return <section className="blackboard" data-variant={variant} data-board-stage data-board-page={activePage?.id} aria-label="课堂板书">
     <header className="blackboard__toolbar">
@@ -201,6 +206,8 @@ export function BlackboardStage({ pages, activePageId, onPageChange, variant = "
         <span title={compactTitle}>{compactTitle || "课堂板书"}</span>
       </div>
       <div className="blackboard__tools">
+        {showSource && !surface && <button type="button" className="blackboard__download" popoverTarget={sourceId}
+          disabled={!activePage?.blocks.length}><Code2 size={15}/><span>查看绘图源码</span></button>}
         {onToggleBoardFocus && <button type="button" className="blackboard__download blackboard__focus"
           aria-pressed={boardFocus} onClick={onToggleBoardFocus} aria-label="专注黑板"
           title={boardFocus ? "恢复老师立绘" : "展开完整黑板，只显示老师头像"}>
@@ -218,7 +225,7 @@ export function BlackboardStage({ pages, activePageId, onPageChange, variant = "
         </button>
       </div>
     </header>
-    <nav className="blackboard__pagination" aria-label="板书分页">
+    {!surface && <nav className="blackboard__pagination" aria-label="板书分页">
       <div ref={pageList} className="blackboard__pages">
         {pages.map((page, index) => <button
           key={page.id}
@@ -238,11 +245,20 @@ export function BlackboardStage({ pages, activePageId, onPageChange, variant = "
         <span aria-label={`第 ${currentIndex + 1} 页，共 ${pages.length} 页`}>{currentIndex + 1} / {pages.length}</span>
         <button type="button" aria-label="下一页" title="下一页" disabled={currentIndex >= pages.length - 1} onClick={() => onPageChange(pages[currentIndex + 1].id)}><ChevronRight size={16} aria-hidden="true" /></button>
       </div>
-    </nav>
+    </nav>}
+    {showSource && !surface && <div id={sourceId} popover="auto" className="board-explain__panel">
+      <strong>当前页板书源码</strong>
+      <pre tabIndex={0}><code>{JSON.stringify(activePage?.blocks ?? [], null, 2)}</code></pre>
+    </div>}
     <div className="blackboard__frame">
       <div className="blackboard__surface" ref={scroller} data-board-viewport>
-        {activePage?.blocks.length ? <div key={activePage.id} className="blackboard__content">
-          {activePage.blocks.map(block => <article key={block.element_id} className={`blackboard__block blackboard__block--${block.kind}`} data-board-id={block.element_id} data-board-block>
+        {surface ?? (activePage?.blocks.length ? <div key={activePage.id} className="blackboard__content">
+          {activePage.blocks.map(block => <article key={block.element_id} className={`blackboard__block blackboard__block--${block.kind}`} data-board-id={block.element_id} data-board-block
+            onClick={sessionId ? event => {
+              if ((event.target as Element).closest('button, a, input, textarea, select, summary, [contenteditable], [popover]')
+                || !window.getSelection()?.isCollapsed) return;
+              event.currentTarget.querySelector<HTMLButtonElement>('.board-explain > button')?.click();
+            } : undefined}>
             {block.kind === "concept_graph" ? <BoardGraph
               key={conceptGraphKey(block)} block={block} pageId={activePage.id}
               draft={conceptDrafts.get(conceptGraphKey(block)) ?? emptyConceptDraft}
@@ -252,13 +268,14 @@ export function BlackboardStage({ pages, activePageId, onPageChange, variant = "
               {block.title && block.kind !== "markdown_doc" && <h3>{block.title}</h3>}
               <BlockBody block={block} />
             </>}
+            {sessionId && <BoardExplanation sessionId={sessionId} block={block}/>}
             {asText(block.data.caption) && <div className="blackboard__caption"><BoardMarkdown inline source={asText(block.data.caption)} /></div>}
           </article>)}
         </div> : <div className="blackboard__empty">
           <PanelsTopLeft size={30} strokeWidth={1.15} aria-hidden="true" />
           <p>这页暂时没有板书</p>
           <span>讲到公式、图解和重点时，老师会写在这里。</span>
-        </div>}
+        </div>)}
       </div>
       {dock && <div className="blackboard__ledge">{dock}</div>}
     </div>

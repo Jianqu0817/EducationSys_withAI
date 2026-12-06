@@ -3,7 +3,7 @@ import Live2DAvatarEngine from './Live2DAvatarEngine';
 import type { Live2DPackage } from './live2dBridge';
 import './avatar.css';
 
-const DEFAULT_PERSONA = 'mentor_warm';
+const DEFAULT_PERSONA = 'zhipu_xiaoz';
 
 type AvatarRig = 'sprite' | 'layered_2d' | 'live2d';
 
@@ -50,14 +50,10 @@ type CharacterSource = { directory: string; character: CharacterPackage };
 const characterRequests = new Map<string, Promise<CharacterSource>>();
 
 async function fetchCharacter(id: string): Promise<CharacterSource> {
-  const entry = encodeURIComponent(id) + '/';
-  const customDirectory = '/api/personas/assets/' + entry;
-  const staticDirectory = '/assets/personas/' + entry;
-  const custom = await fetch(customDirectory + 'character.json', { cache: 'no-cache' }).catch(() => null);
-  if (custom?.ok) return { directory: customDirectory, character: await custom.json() };
-  const fallback = await fetch(staticDirectory + 'character.json', { cache: 'no-cache' });
-  if (!fallback.ok) throw new Error('Could not load character package: ' + id);
-  return { directory: staticDirectory, character: await fallback.json() };
+  const directory = '/assets/personas/' + encodeURIComponent(id) + '/';
+  const response = await fetch(directory + 'character.json', { cache: 'no-cache' });
+  if (!response.ok) throw new Error('Could not load character package: ' + id);
+  return { directory, character: await response.json() };
 }
 
 function loadCharacter(id: string) {
