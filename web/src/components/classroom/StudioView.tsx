@@ -8,6 +8,7 @@ import {useClassroomStore} from '../../app/classroomStore'
 import type {Card, ControlMode, ToolStatus} from '../../app/protocol'
 import {nativeWindow, updateMode} from '../../app/connection'
 import {SelectionAskButton} from '../../app/SourceReader'
+import {MessageBookmark, messageTarget} from './ClassroomNotebook'
 import type {SubmitConceptMap} from '../../whiteboard/conceptBuilder'
 import {InteractiveCardWidget} from '../../whiteboard/InteractiveCardWidget'
 import {windowsVoiceTyping} from '../../multimodal/speechInput'
@@ -255,8 +256,12 @@ export function StudioView({title, subtitle, teacher, personaId, isDemo,
             {message.role === 'assistant' && <span className="teacher-icon">
               <AvatarRenderer compact personaId={personaId}/></span>}
             <div className={message.role === 'assistant' ? 'message-copy classroom-rich-text' : 'message-copy'}>
-              <header>{message.role === 'assistant' ? teacher : isDemo ? '示范学生' : '你'}</header>
-              {message.role === 'assistant' ? <MarkdownText source={message.content} links={nativeWindow ? 'desktop' : 'web'}/>
+              <header className="notebook-message-header">{message.role === 'assistant' ? teacher : isDemo ? '示范学生' : '你'}
+                {message.role === 'assistant' && <MessageBookmark messageId={message.id} text={message.content}/>}
+              </header>
+              {message.role === 'assistant' ? <div data-notebook-target={messageTarget(message.id)}>
+                <MarkdownText source={message.content} links={nativeWindow ? 'desktop' : 'web'}/>
+              </div>
                 : <p className="student-message">{message.content}</p>}
             </div>
           </article>)}
@@ -269,7 +274,7 @@ export function StudioView({title, subtitle, teacher, personaId, isDemo,
             {onMoreExample && <button type="button" className="button" onClick={onMoreExample}>换个例子</button>}
           </div>}
         </div>
-        {onAskQuote && <SelectionAskButton root={messages} onAsk={onAskQuote}/>}
+        <SelectionAskButton root={messages} onAsk={onAskQuote} annotate/>
       </div>
     </div>
     <div className="workspace-reading studio-bottom">{children}</div>

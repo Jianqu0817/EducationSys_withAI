@@ -1,10 +1,11 @@
 import {useEffect, useLayoutEffect, useRef, useState, type FormEvent} from 'react'
-import {BookOpen, ClipboardList, History, MessageSquareText, Send, X} from 'lucide-react'
+import {BookOpen, ClipboardList, History, MessageSquareText, NotebookPen, Send, X} from 'lucide-react'
 import {readSSE, request, type SourceDoc} from '../../app/connection'
 import type {Source} from '../../app/protocol'
 import {SourceReader} from '../../app/SourceReader'
 import type {PdfRegionQuestion} from './PdfVisionPane'
 import {Transcript} from './Transcript'
+import {NotebookPanel} from './ClassroomNotebook'
 import {MarkdownText} from '../MarkdownText'
 import {submitTextarea} from '../../app/shortcuts'
 import {icapLabels} from '../../app/classroomLabels'
@@ -13,6 +14,7 @@ const tabs = [
   {id:'source', label:'原文', icon:BookOpen},
   {id:'log', label:'对话', icon:History},
   {id:'side', label:'追问', icon:MessageSquareText},
+  {id:'notes', label:'笔记', icon:NotebookPen},
   {id:'report', label:'评估', icon:ClipboardList},
 ] as const
 export type DrawerTab = typeof tabs[number]['id']
@@ -168,12 +170,13 @@ function Assessment({sessionId, isDemo}: {sessionId?: string; isDemo: boolean}) 
   </section>
 }
 
-export function RightDrawer({tab, onTab, onClose, teacher, isDemo, sessionId, docs, current, sources, quote, onQuote}: {
+export function RightDrawer({tab, onTab, onClose, teacher, isDemo, sessionId, docs, current, sources, quote, onQuote, onLocate}: {
   tab: DrawerTab; onTab: (tab: DrawerTab) => void; onClose: () => void
   teacher: string; isDemo: boolean; sessionId?: string; docs: SourceDoc[]
   current: Source | null; sources: Source[]; quote: string; onQuote: (quote: string) => void
+  onLocate: (id: string) => void
 }) {
-  const title = {source:'原文资料', log:'完整对话', side:'侧边追问', report:'课后评估'}[tab]
+  const title = {source:'原文资料', log:'完整对话', side:'侧边追问', notes:'课堂笔记', report:'课后评估'}[tab]
   const panel = useRef<HTMLElement>(null)
   const content = useRef<HTMLDivElement>(null)
   const transcript = useRef<HTMLDivElement>(null)
@@ -212,7 +215,7 @@ export function RightDrawer({tab, onTab, onClose, teacher, isDemo, sessionId, do
     <header className="drawer-header"><h2>课堂资料</h2>
       <button className="icon-btn" aria-label="关闭课堂抽屉" title="关闭" onClick={onClose}><X/></button></header>
     <nav className="drawer-tabs" aria-label="课堂资料标签">
-      {tabs.map(({id, label, icon:Icon}) => <button key={id} className="button" aria-pressed={tab === id}
+      {tabs.filter(({id}) => id !== 'notes' || sessionId || isDemo).map(({id, label, icon:Icon}) => <button key={id} className="button" aria-pressed={tab === id}
         onClick={() => onTab(id)}><Icon/>{label}</button>)}
     </nav>
     <div className="drawer-content" ref={content}>
@@ -231,6 +234,7 @@ export function RightDrawer({tab, onTab, onClose, teacher, isDemo, sessionId, do
         <SideQuestion key={(sessionId ?? '') + isDemo} sessionId={sessionId} isDemo={isDemo} quote={quote}
           regionReference={regionReference} onClearQuote={() => setQuote('')}/>
       </div>
+      {tab === 'notes' && <NotebookPanel key={sessionId ?? 'demo'} docs={docs} onLocate={onLocate}/>}
       {tab === 'report' && <Assessment key={sessionId} sessionId={sessionId} isDemo={isDemo}/>}
     </div>
   </aside>

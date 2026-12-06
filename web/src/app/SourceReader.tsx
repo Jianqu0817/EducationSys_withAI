@@ -1,16 +1,18 @@
-import {Copy, ExternalLink, MessageSquareText} from 'lucide-react'
+import {Copy, ExternalLink, MessageSquareText, Underline} from 'lucide-react'
 import {useEffect, useRef, useState, type RefObject} from 'react'
 import {createPortal} from 'react-dom'
 import type {Source} from './protocol'
 import {nativeWindow, type SourceDoc} from './connection'
 import {PdfVisionPane, type PdfRegionQuestion} from '../components/classroom/PdfVisionPane'
+import {selectedPassage, sourceTarget, useNotebookUnderline} from '../components/classroom/ClassroomNotebook'
 
 const tierLabels: Record<string, string> = {tier1:'Tier 1 · 用户资料', tier2:'Tier 2 · 教法知识库', tier3:'Tier 3 · 公网资料'}
 
-export function SelectionAskButton({root, onAsk}: {
-  root: RefObject<HTMLElement | null>; onAsk: (quote: string) => void
+export function SelectionAskButton({root, onAsk, annotate = false}: {
+  root: RefObject<HTMLElement | null>; onAsk?: (quote: string) => void; annotate?: boolean
 }) {
-  const [selected, setSelected] = useState<{quote: string; x: number; y: number} | null>(null)
+  const [selected, setSelected] = useState<{quote:string; x:number; y:number; passage:ReturnType<typeof selectedPassage>} | null>(null)
+  const underline = useNotebookUnderline(root, annotate)
   useEffect(() => {
     function moveToSelection() {
       const selection = window.getSelection()
@@ -22,6 +24,7 @@ export function SelectionAskButton({root, onAsk}: {
         return
       }
       const range = selection.getRangeAt(0)
+      const passage = annotate ? selectedPassage(container, range) : undefined
       const box = range.getBoundingClientRect()
       const viewport = container.closest('.drawer-content, .studio-scroll')?.getBoundingClientRect()
       if (!box.width || box.bottom <= (viewport?.top ?? 0) ||
@@ -31,6 +34,7 @@ export function SelectionAskButton({root, onAsk}: {
       }
       setSelected({
         quote,
+        passage,
         x: Math.max(58, Math.min(window.innerWidth - 58, (box.left + box.right) / 2)),
         y: box.top >= (viewport?.top ?? 0) + 45 ? box.top - 40 : Math.min(window.innerHeight - 40, box.bottom + 6),
       })
@@ -44,17 +48,25 @@ export function SelectionAskButton({root, onAsk}: {
       window.removeEventListener('scroll', moveToSelection, true)
       window.removeEventListener('resize', moveToSelection)
     }
-  }, [root])
+  }, [root, annotate])
 
   if (!selected) return null
-  return createPortal(<button type="button" className="primary"
-    style={{ position: 'fixed', zIndex: 35, top: selected.y, left: selected.x, transform: 'translateX(-50%)', boxShadow: 'var(--shadow-paper)' }}
-    onPointerDown={event => event.preventDefault()}
-    onClick={() => {
-      onAsk(selected.quote)
-      window.getSelection()?.removeAllRanges()
-      setSelected(null)
-    }}><MessageSquareText aria-hidden="true"/>问小Z</button>, document.body)
+  const passage = selected.passage
+  const canUnderline = underline && passage
+  if (!onAsk && !canUnderline) return null
+  const margin = onAsk && canUnderline ? 95 : 58
+  const x = Math.max(margin, Math.min(window.innerWidth - margin, selected.x))
+  function dismiss() {
+    window.getSelection()?.removeAllRanges()
+    setSelected(null)
+  }
+  return createPortal(<div className="selection-actions" role="group" aria-label="选中文字操作"
+    style={{top:selected.y, left:x}} onPointerDown={event => event.preventDefault()}>
+    {canUnderline && <button type="button" className="button" onClick={() => {if (underline(passage)) dismiss()}}>
+      <Underline aria-hidden="true"/>划线</button>}
+    {onAsk && <button type="button" className="primary" onClick={() => {onAsk(selected.quote); dismiss()}}>
+      <MessageSquareText aria-hidden="true"/>问小Z</button>}
+  </div>, document.body)
 }
 
 export function SourceReader({current, sources, docs, visible, onAsk, onAskRegion}: {
@@ -127,10 +139,10 @@ export function SourceReader({current, sources, docs, visible, onAsk, onAskRegio
               onAsk(selection?.anchorNode && event.currentTarget.closest('article')?.contains(selection.anchorNode)
                 ? selection.toString().trim() || chunk.text : chunk.text)
             }}><MessageSquareText/></button></div>
-          <p>{chunk.text}</p>
+          <p data-notebook-target={activeDoc?.source_kind === 'zhihu' ? sourceTarget(chunk.anchor_id) : undefined}>{chunk.text}</p>
         </article>)}
       </div>
-      <SelectionAskButton root={scroller} onAsk={onAsk}/>
+      {visible && <SelectionAskButton root={scroller} onAsk={onAsk} annotate/>}
     </>}
   </section>
 }

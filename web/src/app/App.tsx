@@ -5,6 +5,7 @@ import {CommandApprovalModal, WorkspaceModal} from '../addons/CommandApprovalMod
 import {PersonaWorkshopModal} from '../addons/PersonaWorkshopModal'
 import {ClassroomStart} from '../components/classroom/ClassroomStart'
 import {ClassSetup} from '../components/classroom/ClassSetup'
+import {ClassroomNotebookProvider} from '../components/classroom/ClassroomNotebook'
 import {GalgameStageView} from '../components/classroom/GalgameStageView'
 import {ClassroomActionsContext, ClassroomTimingContext, defaultClassroomTiming} from '../components/classroom/GalgameDialogBox'
 import {LessonSummaryCard} from '../components/classroom/LessonSummaryCard'
@@ -339,6 +340,7 @@ export default function App() {
     url.searchParams.delete('demo')
     history.replaceState(null, '', url)
     setDemo(false)
+    setDrawer(null)
     setView('classroom')
     hasChosenLayout.current = true
     room.mode(settings.default_view_mode)
@@ -480,9 +482,11 @@ export default function App() {
   </div>}</>
 
   const welcome = !active && <ClassroomStart onSetup={openSetup} onDemo={watchDemo}
+    persona={settings.default_persona_id} scene={settings.default_scene_id}
+    onEnter={(id, displayScene, signal) => loadLive(id, displayScene, true, signal)}
     onResume={session => enterCourse(session.session_id, session.kind)}/>
 
-  return <BoardReadingContext.Provider value={{onAskQuote:askQuote,onReadingChange:setBoardReading}}><div className={'workbench' + (navCollapsed ? ' nav-collapsed' : '')}
+  return <ClassroomNotebookProvider session={demo ? 'demo' : liveId}><BoardReadingContext.Provider value={{onAskQuote:askQuote,onReadingChange:setBoardReading}}><div className={'workbench' + (navCollapsed ? ' nav-collapsed' : '')}
     data-immersive={immersive} data-board-expanded={immersive && boardExpanded}>
     <aside className="sidebar" aria-label="工作台导航">
       <div className="brand"><span className="brand-icon"><BookOpen/></span>
@@ -569,7 +573,7 @@ export default function App() {
         if (tab === 'report' && liveId && !practice) {setDrawer(null); setModal('summary')} else setDrawer(tab)
       }} onClose={() => setDrawer(null)} teacher={teacher}
         isDemo={demo} sessionId={liveId} docs={currentDocs} current={current.source} sources={current.sources}
-        quote={quote} onQuote={setQuote}/>}
+        quote={quote} onQuote={setQuote} onLocate={showEvidence}/>}
     </main>
 
     {liveId && !practice && <CommandApprovalModal key={liveId} sessionId={liveId} notice={approvalNotice}
@@ -610,5 +614,5 @@ export default function App() {
       </section></Modal>}
     {modal === 'settings' && <SettingsDialog settings={appearance} initialTab={settingsTab} onUnlockAudio={unlockAudio} personas={available.personas} activePersonaId={persona} scenes={scenes}
       isDemo={demo} localServices={!demo || localSettings} learnerId={learnerId} onSave={saveSettings} onClose={() => setModal(null)}/>}
-  </div></BoardReadingContext.Provider>
+  </div></BoardReadingContext.Provider></ClassroomNotebookProvider>
 }
