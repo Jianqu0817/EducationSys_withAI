@@ -169,3 +169,31 @@ def test_workspace_approval_limits_find_and_reads_only_allowed_file(runtime, tmp
             assert client.post(base + "/approve-command", json=approval).status_code == 403
         assert outputs[0].splitlines() == ["example.py"]
         assert "line 2" in outputs[1] and "line 1" not in outputs[1] and "line 3" not in outputs[1]
+
+
+def test_format_excerpts_reads_each_document_once_per_call(runtime, monkeypatch):
+    grounding = runtime.grounding
+    primary = grounding.ingest_text(doc_id="manual", title="手册", text="序言\n\nJSON 第一版")
+    source = grounding.ingest_text(doc_id="notes", title="摘录", text="JSON 旁注", tier="tier2")
+    ids = [source.doc_id, "missing", primary.doc_id, primary.doc_id]
+    reads = []
+    get_source_document = runtime.sqlite_store.get_source_document
+
+    def counted_read(doc_id):
+        reads.append(doc_id)
+        return get_source_document(doc_id)
+
+    monkeypatch.setattr(runtime.sqlite_store, "get_source_document", counted_read)
+    expected = [
+        f"（tier1 · 用户材料 · 发布日期未知） [{primary.chunks[1].anchor_id}] JSON 第一版",
+        f"（tier2 · 用户材料 · 发布日期未知） [{source.chunks[0].anchor_id}] JSON 旁注",
+    ]
+    assert grounding.format_excerpts_for_prompt(ids, "JSON").splitlines() == [
+        expected[0], expected[0], expected[1],
+    ]
+    assert reads == [source.doc_id, "missing", primary.doc_id]
+
+    grounding.ingest_text(doc_id="manual", title="手册", text="序言\n\nJSON 修订版")
+    reads.clear()
+    assert grounding.format_excerpts_for_prompt([primary.doc_id], "JSON").endswith("JSON 修订版")
+    assert reads == [primary.doc_id]
